@@ -505,6 +505,12 @@ window.BOE_SEARCH_SHARDS["dn"] = {
       "title3",
       "art-5",
       "Artículo 5. Formato de las facturas electrónicas y su f"
+    ],
+    [
+      "BOE-A-2013-12321",
+      "title1",
+      "art-5",
+      "Artículo 5. Solicitud de la ayuda."
     ]
   ],
   "dnsh": [

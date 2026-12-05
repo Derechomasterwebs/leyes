@@ -17693,6 +17693,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-1-2000-de-7-de-enero",
       "Artículo primero. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title3",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 1/2000, de 7 de ener"
     ]
   ],
   "efectue": [
@@ -24273,6 +24279,18 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title5",
       "art-65",
       "Artículo 65. Protección activa del dominio público radi"
+    ],
+    [
+      "BOE-A-2013-9680",
+      "title3",
+      "art-11",
+      "Artículo 11. Calificación de las lesiones."
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "efectuarlas": [
@@ -25125,6 +25143,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title6",
       "art-164",
       "Artículo 164. Comunicación edictal."
+    ],
+    [
+      "BOE-A-2013-5941",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
     ]
   ],
   "efectuaren": [

@@ -649,6 +649,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title2",
       "art-4",
       "Artículo 4. Emblemas y distintivos."
+    ],
+    [
+      "BOE-A-2013-9680",
+      "title7",
+      "art-62",
+      "Artículo 62. Descripción de las condecoraciones."
     ]
   ],
   "blanqueo": [
@@ -2735,6 +2741,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title3",
       "art-51",
       "Artículo 51. Acceso a números o servicios."
+    ],
+    [
+      "BOE-A-2013-7063",
+      "title2",
+      "art-28",
+      "Artículo 28. Condiciones adicionales por aplicación de "
     ]
   ],
   "bloque": [
@@ -3909,6 +3921,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title7",
       "art-29",
       "Artículo 29. Condecoraciones."
+    ],
+    [
+      "BOE-A-2013-9680",
+      "title7",
+      "art-62",
+      "Artículo 62. Descripción de las condecoraciones."
     ]
   ],
   "blandas": [

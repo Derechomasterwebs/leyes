@@ -6201,6 +6201,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-10",
       "Artículo 10. Ámbito objetivo."
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 38/1992, de 28 de di"
     ]
   ],
   "garantizan": [
@@ -24577,6 +24583,24 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title5",
       "art-123",
       "Artículo 123. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2013-10950",
+      "title2",
+      "art-4",
+      "Artículo 4. Locales y almacenes."
+    ],
+    [
+      "BOE-A-2013-8048",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2013-8048",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "garante": [
@@ -25125,6 +25149,30 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
       "Artículo único. Modificación del texto refundido de la "
+    ],
+    [
+      "BOE-A-2013-8187",
+      "title2",
+      "art-18",
+      "Artículo 18. Modificación del Reglamento de planes y fo"
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2013-6657",
+      "title1",
+      "art-3",
+      "Artículo 3. Naturaleza."
+    ],
+    [
+      "BOE-A-2013-4826",
+      "title1",
+      "art-7",
+      "Artículo 7. Comunicación de las variaciones del seguro "
     ]
   ],
   "garantes": [
@@ -25687,6 +25735,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title7",
       "art-84",
       "Artículo 84. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 38/1992, de 28 de di"
     ]
   ],
   "gasoleos": [
@@ -27301,6 +27355,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title5",
       "art-29",
       "Artículo 29. Limitación del precio del alquiler o de la"
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title4",
+      "art-17",
+      "Artículo 17. Ayudas y procedimiento de concesión de la "
     ]
   ],
   "gaseosas": [
@@ -28939,6 +29005,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-37-2007-de-16-de-novie",
       "Artículo único. Modificación de la Ley 37/2007, de 16 d"
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title4",
+      "art-21",
+      "Artículo 21. Sistemas de inspección ambiental."
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "gananciales": [
@@ -29969,6 +30047,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title20",
       "art-1-16",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2013-8187",
+      "title5",
+      "art-41",
+      "Artículo 41. Objetivos obligatorios mínimos de venta o "
     ]
   ],
   "gasoleo": [
@@ -30553,6 +30637,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-4",
       "Artículo 4. Conceptos subvencionables."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title5",
+      "art-31",
+      "Artículo 31. Condiciones de diseño, equipamiento, const"
     ]
   ],
   "gaseoso": [
@@ -30615,6 +30705,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 38/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title6",
+      "art-44",
+      "Artículo 44. Valores límite de emisión."
     ]
   ],
   "ganada": [
@@ -31783,6 +31885,30 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
       "Artículo único. Modificación de la Ley 21/2013, de 9 de"
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title5",
+      "art-26",
+      "Artículo 26. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title6",
+      "art-46",
+      "Artículo 46. Plan nacional transitorio."
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "gaseosa": [
@@ -31875,6 +32001,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del título III de la Ley 34/19"
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "gasoducto": [
@@ -33061,6 +33193,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-15",
       "Artículo 15. Autoevaluaciones periódicas."
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación a la Ley 15/2012, de 27 de di"
     ]
   ],
   "gatos": [
@@ -34005,6 +34143,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2013-4049",
+      "title1",
+      "art-1",
+      "Artículo 1. Establecimiento de una zona económica exclu"
     ]
   ],
   "garbanzo": [
@@ -34395,6 +34539,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-13",
       "Artículo 13. Registro de Mejores Técnicas Disponibles ("
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "ganen": [

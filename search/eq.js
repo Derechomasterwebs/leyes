@@ -7881,6 +7881,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-25",
       "Artículo 25. Concepto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2013-5670",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 22/1988, de 28"
     ]
   ],
   "equivalentes": [
@@ -9019,6 +9025,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-40",
       "Artículo 40. Transmisión de una orden europea de detenc"
+    ],
+    [
+      "BOE-A-2013-5941",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
     ]
   ],
   "equipajes": [
@@ -9495,6 +9507,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title7",
       "art-34",
       "Artículo 34. Afectación del importe de las tasas y los "
+    ],
+    [
+      "BOE-A-2013-13035",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación de la entidad ADIF-Alta Velocidad."
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "equipamiento": [
@@ -12435,6 +12459,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title7",
       "art-70-ter",
       "Artículo 70 ter. Facultades de suspensión con carácter "
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "equiparada": [
@@ -13523,6 +13553,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title1",
+      "art-5",
+      "Artículo 5. Financiación del Plan."
     ]
   ],
   "equiparado": [
@@ -15137,6 +15173,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-29",
       "Artículo 29. Contenido del Documento de Regulación Aero"
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-5",
+      "Artículo 5. Impuesto sobre los Gases Fluorados de Efect"
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "equipan": [
@@ -15535,6 +15583,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title15",
       "art-370",
       "Artículo 370."
+    ],
+    [
+      "BOE-A-2013-4049",
+      "title1",
+      "art-1",
+      "Artículo 1. Establecimiento de una zona económica exclu"
     ]
   ],
   "equivocada": [
@@ -15945,6 +15999,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-6",
       "Artículo 6. Condiciones y criterios básicos de las conv"
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title5",
+      "art-31",
+      "Artículo 31. Condiciones de diseño, equipamiento, const"
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title5",
+      "art-33",
+      "Artículo 33. Valores límite de emisión a la atmósfera."
     ]
   ],
   "equino": [
@@ -16325,6 +16391,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-29",
       "Artículo 29. Terrenos en situación de regresión grave."
+    ],
+    [
+      "BOE-A-2013-5670",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 22/1988, de 28"
     ]
   ],
   "equipada": [
@@ -16405,6 +16477,24 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-5",
       "Artículo 5. Excepciones y adaptaciones en pequeños mata"
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title6",
+      "art-44",
+      "Artículo 44. Valores límite de emisión."
+    ],
+    [
+      "BOE-A-2013-5941",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-29-1994-de-24-de-nov",
+      "Artículo primero. Modificación de la Ley 29/1994, de 24"
     ]
   ],
   "equiparando": [
@@ -16631,6 +16721,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title5",
+      "art-31",
+      "Artículo 31. Condiciones de diseño, equipamiento, const"
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title6",
+      "art-54",
+      "Artículo 54. Instalaciones de combustión con caldera mi"
     ]
   ],
   "equiparse": [
@@ -17035,6 +17137,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-hipotecaria-en-su-re",
       "Artículo primero. Modificación de la Ley Hipotecaria en"
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title6",
+      "art-30",
+      "Artículo 30. Gestión de las subvenciones."
     ]
   ],
   "equitativamente": [
@@ -17845,6 +17953,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "articulo-unico-consideracion-como-genero-prohibido-de-determ",
       "Artículo único. Consideración como género prohibido de "
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title5",
+      "art-28",
+      "Artículo 28. Solicitud de autorización."
     ]
   ],
   "equipotencial": [

@@ -10619,6 +10619,30 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-10",
       "Artículo 10. Tipos de gravamen y cuotas."
+    ],
+    [
+      "BOE-A-2013-8048",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-8048",
+      "title1",
+      "art-3",
+      "Artículo 3. Uso del logotipo."
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2013-5670",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 22/1988, de 28"
     ]
   ],
   "ampliar": [
@@ -12513,6 +12537,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-12",
       "Artículo 12. De las ampliaciones e incorporaciones de c"
+    ],
+    [
+      "BOE-A-2013-13426",
+      "title1",
+      "art-1",
+      "Artículo 1. Fomento del trabajo a tiempo parcial y de l"
     ]
   ],
   "ampare": [
@@ -12737,6 +12767,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-48",
       "Artículo 48. Autorización excepcional del Consejo de Mi"
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "ampliaciones": [
@@ -15189,6 +15225,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-9",
       "Artículo 9. Tramitación."
+    ],
+    [
+      "BOE-A-2013-5670",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 22/1988, de 28"
     ]
   ],
   "amortizacion": [
@@ -16731,6 +16773,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title7",
       "art-25",
       "Artículo 25. Criterios para la determinación de los pag"
+    ],
+    [
+      "BOE-A-2013-9680",
+      "title6",
+      "art-50",
+      "Artículo 50. Subsanación y mejora de la solicitud."
+    ],
+    [
+      "BOE-A-2013-7063",
+      "title2",
+      "art-22",
+      "Artículo 22. Medidas de apoyo en el ámbito de la partic"
     ]
   ],
   "amortizar": [
@@ -16949,6 +17003,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-61",
       "Artículo 61. Desajustes temporales entre ingresos y cos"
+    ],
+    [
+      "BOE-A-2013-13425",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-2-2012-de-2",
+      "Artículo primero. Modificación de la Ley Orgánica 2/201"
+    ],
+    [
+      "BOE-A-2013-7063",
+      "title1",
+      "art-18",
+      "Artículo 18. Especialidades del Plan de ajuste."
     ]
   ],
   "ambulancia": [
@@ -17145,6 +17211,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-12",
       "Artículo 12. Instrumentos."
+    ],
+    [
+      "BOE-A-2013-8187",
+      "title3",
+      "art-33",
+      "Artículo 33. Modificación de la Ley 3/2004, de 29 de di"
     ]
   ],
   "amortizaciones": [
@@ -17657,6 +17729,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-14",
       "Artículo 14. Restablecimiento de la proporción."
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley Hipotecaria, Texto R"
     ]
   ],
   "ampliada": [
@@ -20779,6 +20857,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-46",
       "Artículo 46. Funciones del Banco de España."
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2013-5670",
+      "title1",
+      "articulo-segundo-prorroga-de-las-concesiones-otorgadas-al-am",
+      "Artículo segundo. Prórroga de las concesiones otorgadas"
     ]
   ],
   "amparara": [
@@ -21077,6 +21167,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title11",
       "art-517",
       "Artículo 517. Requerimiento del tenedor desposeído."
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title4",
+      "art-8",
+      "Artículo 8. Modificación del Real Decreto-ley 6/2012, d"
     ]
   ],
   "ampliatorio": [
@@ -21995,6 +22091,30 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title7",
       "art-347",
       "Artículo 347. Concepto y requisitos del acto."
+    ],
+    [
+      "BOE-A-2013-9680",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2013-9680",
+      "title5",
+      "art-33",
+      "Artículo 33. Tratamiento psicológico."
+    ],
+    [
+      "BOE-A-2013-9680",
+      "title7",
+      "art-60",
+      "Artículo 60. Grados y concesión."
+    ],
+    [
+      "BOE-A-2013-5670",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 22/1988, de 28"
     ]
   ],
   "amojonamiento": [
@@ -22125,6 +22245,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title26",
       "art-15-6",
       "Artículo 15. Cimentaciones."
+    ],
+    [
+      "BOE-A-2013-5670",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 22/1988, de 28"
     ]
   ],
   "ambulante": [
@@ -22679,6 +22805,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title7",
       "art-195",
       "Artículo 195. Responsables de la infracción."
+    ],
+    [
+      "BOE-A-2013-5670",
+      "title1",
+      "articulo-segundo-prorroga-de-las-concesiones-otorgadas-al-am",
+      "Artículo segundo. Prórroga de las concesiones otorgadas"
     ]
   ],
   "amateur": [
@@ -23675,6 +23807,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title9",
       "art-437",
       "Artículo 437. Liquidación del siniestro y pago de la in"
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2013-5670",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 22/1988, de 28"
     ]
   ],
   "amortizadas": [
@@ -24297,6 +24441,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-136",
       "Artículo 136. Actividades amparadas por otra concesión "
+    ],
+    [
+      "BOE-A-2013-5670",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 22/1988, de 28"
     ]
   ],
   "amplios": [
@@ -25047,6 +25197,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-4",
       "Artículo 4. Uso de la tarjeta de movimiento equina."
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "amenace": [
@@ -25615,6 +25771,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title28",
       "art-13-4",
       "Artículo 13. Instalaciones de seguridad."
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "ambiciosos": [
@@ -25891,6 +26053,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-9",
       "Artículo 9. Recursos administrativos."
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "amenazadas": [
@@ -26241,6 +26409,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2013-9680",
+      "title2",
+      "art-5",
+      "Artículo 5. Régimen especial de ayudas a las personas a"
     ]
   ],
   "america": [
@@ -27845,6 +28019,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title10",
       "art-172",
       "Artículo 172. Guía de circulación."
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "amigable": [
@@ -27891,6 +28071,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-22",
       "Artículo 22. Elaboración y emisión de opiniones por la "
+    ],
+    [
+      "BOE-A-2013-11935",
+      "title1",
+      "art-5",
+      "Artículo 5. Elaboración de informes, opiniones y estudi"
     ]
   ],
   "ambigua": [
@@ -28805,6 +28991,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-5",
       "Artículo 5. Amortización de Notarías."
+    ],
+    [
+      "BOE-A-2013-9968",
+      "title1",
+      "art-4",
+      "Artículo 4. Supresión de la Gerencia del Sector de la C"
     ]
   ],
   "amosita": [
@@ -28881,6 +29073,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-44",
       "Artículo 44. Extensión de la zona de servidumbre de pro"
+    ],
+    [
+      "BOE-A-2013-5670",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 22/1988, de 28"
     ]
   ],
   "ambientacion": [
@@ -28900,6 +29098,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
     ],
     [
       "BOE-A-2019-3108",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-29-1994-de-24-de-nov",
+      "Artículo primero. Modificación de la Ley 29/1994, de 24"
+    ],
+    [
+      "BOE-A-2013-5941",
       "title1",
       "articulo-primero-modificacion-de-la-ley-29-1994-de-24-de-nov",
       "Artículo primero. Modificación de la Ley 29/1994, de 24"
@@ -29105,6 +29309,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-4",
       "Artículo 4. Medidas y accesorios de la bandera de Españ"
+    ],
+    [
+      "BOE-A-2013-8191",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-8191",
+      "title3",
+      "art-6",
+      "Artículo 6. Participación de los profesionales sanitari"
     ]
   ],
   "amnistiables": [
@@ -29243,6 +29459,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-70",
       "Art. 70. Clasificación. Sustancias oxidantes y peróxido"
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "amonio": [
@@ -29281,6 +29503,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "aminometilfosfonico": [
@@ -29355,6 +29583,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-7",
       "Artículo 7. Medidas ante la presencia de HLB sin presen"
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title4",
+      "art-8",
+      "Artículo 8. Modificación del Real Decreto-ley 6/2012, d"
     ]
   ],
   "amarillenta": [
@@ -29903,6 +30137,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-96",
       "Artículo 96. Objeto del incidente y supuestos en que pr"
+    ],
+    [
+      "BOE-A-2013-9680",
+      "title5",
+      "art-42",
+      "Artículo 42. Ayudas extraordinarias."
     ]
   ],
   "amenazan": [
@@ -30443,6 +30683,14 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-8",
       "Artículo 8. Indicaciones facultativas para las bebidas "
+    ]
+  ],
+  "amidas": [
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ]
 };

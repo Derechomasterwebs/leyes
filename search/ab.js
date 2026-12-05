@@ -187,6 +187,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-56",
       "Artículo 56. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "abanderamiento": [
@@ -6749,6 +6755,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-5",
       "Artículo 5. Principios generales de admisión a las ense"
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "abandono": [
@@ -8123,6 +8135,36 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title7",
       "art-201",
       "Artículo 201. Multas por infracciones graves."
+    ],
+    [
+      "BOE-A-2013-8187",
+      "title1",
+      "art-15",
+      "Artículo 15. Formalización conjunta de acuerdos marco p"
+    ],
+    [
+      "BOE-A-2013-8187",
+      "title3",
+      "art-33",
+      "Artículo 33. Modificación de la Ley 3/2004, de 29 de di"
+    ],
+    [
+      "BOE-A-2013-5670",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 22/1988, de 28"
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley Hipotecaria, Texto R"
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title3",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 1/2000, de 7 de ener"
     ]
   ],
   "abono": [
@@ -14667,6 +14709,24 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title8",
       "art-104",
       "Artículo 104. Cotización a derechos pasivos y a las Mut"
+    ],
+    [
+      "BOE-A-2013-9680",
+      "title4",
+      "art-25",
+      "Artículo 25. Alojamiento provisional."
+    ],
+    [
+      "BOE-A-2013-7063",
+      "title2",
+      "art-22",
+      "Artículo 22. Medidas de apoyo en el ámbito de la partic"
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title3",
+      "art-12",
+      "Artículo 12. Gestión, cuantía, plazo y acceso a las ayu"
     ]
   ],
   "abonara": [
@@ -18487,6 +18547,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title9",
       "art-461",
       "Artículo 461. Casos de abandono."
+    ],
+    [
+      "BOE-A-2013-9680",
+      "title4",
+      "art-25",
+      "Artículo 25. Alojamiento provisional."
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "abuso": [
@@ -19735,6 +19807,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-60",
       "Artículo 60. De la administración del dominio público r"
+    ],
+    [
+      "BOE-A-2013-8563",
+      "title2",
+      "art-4",
+      "Artículo 4. Parámetros que definen las circunscripcione"
+    ],
+    [
+      "BOE-A-2013-8563",
+      "title2",
+      "art-5",
+      "Artículo 5. Establecimiento de circunscripciones económ"
     ]
   ],
   "abstenerse": [
@@ -25491,6 +25575,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
       "Artículo único. Modificación del texto refundido de la "
+    ],
+    [
+      "BOE-A-2013-8187",
+      "title3",
+      "art-33",
+      "Artículo 33. Modificación de la Ley 3/2004, de 29 de di"
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title3",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 1/2000, de 7 de ener"
     ]
   ],
   "absolutos": [
@@ -26077,6 +26173,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-26",
       "Artículo 26. Designación de los operadores encargados d"
+    ],
+    [
+      "BOE-A-2013-8563",
+      "title2",
+      "art-5",
+      "Artículo 5. Establecimiento de circunscripciones económ"
     ]
   ],
   "abonado": [
@@ -28111,6 +28213,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-14",
       "Artículo 14. Tasa de retribución financiera del activo "
+    ],
+    [
+      "BOE-A-2013-8555",
+      "title3",
+      "art-4",
+      "Artículo 4. Situaciones de preferencia."
+    ],
+    [
+      "BOE-A-2013-3199",
+      "title1",
+      "art-1",
+      "Artículo 1. Comisión de seguimiento de instrumentos híb"
     ]
   ],
   "absorbidas": [
@@ -29245,6 +29359,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-9",
       "Artículo 9. Secretaría General de Sanidad y Consumo."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title3",
+      "art-15",
+      "Artículo 15. Procedimiento simplificado de modificación"
     ]
   ],
   "abarcara": [
@@ -29823,6 +29943,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-14",
       "Artículo 14. Calidad de la formación."
+    ],
+    [
+      "BOE-A-2013-13425",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-2-2012-de-2",
+      "Artículo primero. Modificación de la Ley Orgánica 2/201"
+    ],
+    [
+      "BOE-A-2013-9680",
+      "title4",
+      "art-28",
+      "Artículo 28. Daños en vehículos."
     ]
   ],
   "abran": [
@@ -30313,6 +30445,24 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title11",
       "art-512",
       "Artículo 512. Ámbito de aplicación y legitimación."
+    ],
+    [
+      "BOE-A-2013-8187",
+      "title3",
+      "art-33",
+      "Artículo 33. Modificación de la Ley 3/2004, de 29 de di"
+    ],
+    [
+      "BOE-A-2013-7385",
+      "title4",
+      "art-16",
+      "Artículo 16. Pago de la deuda."
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "abstractas": [
@@ -31089,6 +31239,24 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-22",
       "Artículo 22. Retribuciones de los Altos Cargos del Gobi"
+    ],
+    [
+      "BOE-A-2013-8563",
+      "title3",
+      "art-13",
+      "Artículo 13. Contribuciones financieras de los producto"
+    ],
+    [
+      "BOE-A-2013-8187",
+      "title3",
+      "art-27",
+      "Artículo 27. Cancelación de obligaciones pendientes de "
+    ],
+    [
+      "BOE-A-2013-8187",
+      "title3",
+      "art-32",
+      "Artículo 32. Cancelación de obligaciones pendientes de "
     ]
   ],
   "abonables": [
@@ -31607,6 +31775,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title7",
       "art-358",
       "Artículo 358. Concepto."
+    ],
+    [
+      "BOE-A-2013-5941",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
     ]
   ],
   "abstractos": [
@@ -32565,6 +32739,24 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
       "Artículo único. Modificación del texto refundido de la "
+    ],
+    [
+      "BOE-A-2013-8187",
+      "title3",
+      "art-33",
+      "Artículo 33. Modificación de la Ley 3/2004, de 29 de di"
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley Hipotecaria, Texto R"
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title3",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 1/2000, de 7 de ener"
     ]
   ],
   "absolucion": [
@@ -37057,6 +37249,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "articulo-segundo-modificacion-del-codigo-civil",
       "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2013-9680",
+      "title3",
+      "art-6",
+      "Artículo 6. Titulares."
+    ],
+    [
+      "BOE-A-2013-9680",
+      "title7",
+      "art-60",
+      "Artículo 60. Grados y concesión."
     ]
   ],
   "abastecimientos": [
@@ -40153,6 +40357,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title1",
+      "art-8",
+      "Artículo 8. Órganos competentes para el seguimiento del"
     ]
   ],
   "aborden": [
@@ -41441,6 +41651,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-5",
       "Artículo 5. Obligación de inscripción y contenido del r"
+    ],
+    [
+      "BOE-A-2013-4826",
+      "title1",
+      "art-6",
+      "Artículo 6. Solicitud y emisión del certificado acredit"
     ]
   ],
   "abordan": [
@@ -42201,6 +42417,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title6",
       "art-52",
       "Artículo 52. Reuniones de seguimiento de la prestación "
+    ],
+    [
+      "BOE-A-2013-10369",
+      "title3",
+      "art-6",
+      "Artículo 6. Sesiones."
     ]
   ],
   "abortos": [
@@ -42765,6 +42987,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-3",
       "Artículo 3. Incumplimiento de la obligación de asegurar"
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "abolida": [
@@ -43101,6 +43329,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
       "Artículo único. Modificación de la Ley de Enjuiciamient"
+    ],
+    [
+      "BOE-A-2013-5670",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 22/1988, de 28"
     ]
   ],
   "abarloamientos": [
@@ -44433,6 +44667,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title9",
       "art-416",
       "Artículo 416. Coaseguro."
+    ],
+    [
+      "BOE-A-2013-4826",
+      "title1",
+      "art-7",
+      "Artículo 7. Comunicación de las variaciones del seguro "
     ]
   ],
   "abdicacion": [
@@ -44449,6 +44689,14 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "articulo-unico-abdicacion-de-su-majestad-el-rey-don-juan-car",
       "Artículo único. Abdicación de Su Majestad el Rey Don Ju"
+    ]
+  ],
+  "abarcaria": [
+    [
+      "BOE-A-2013-8563",
+      "title2",
+      "art-5",
+      "Artículo 5. Establecimiento de circunscripciones económ"
     ]
   ]
 };

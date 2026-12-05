@@ -12863,6 +12863,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-10",
       "Artículo 10. Dirección del Museo."
+    ],
+    [
+      "BOE-A-2013-10950",
+      "title7",
+      "art-21",
+      "Artículo 21. Inspección."
     ]
   ],
   "halle": [
@@ -16701,6 +16707,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-97",
       "Artículo 97. Requisitos para la inscripción."
+    ],
+    [
+      "BOE-A-2013-8564",
+      "title1",
+      "art-5",
+      "Artículo 5. Autorizaciones y requisitos."
+    ],
+    [
+      "BOE-A-2013-8564",
+      "title1",
+      "art-7",
+      "Artículo 7. Documentación."
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "halla": [
@@ -18987,6 +19011,30 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-3",
       "Artículo 3. Requisitos de los comercializadores de refe"
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación a la Ley 15/2012, de 27 de di"
+    ],
+    [
+      "BOE-A-2013-5670",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 22/1988, de 28"
     ]
   ],
   "habilitante": [
@@ -25799,6 +25847,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-20",
       "Artículo 20. Reglas especiales sobre usos y aguas abrig"
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title4",
+      "art-8",
+      "Artículo 8. Modificación del Real Decreto-ley 6/2012, d"
     ]
   ],
   "habilitantes": [
@@ -26653,6 +26707,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-39-2003-de-17-de-nov",
       "Artículo primero. Modificación de la Ley 39/2003, de 17"
+    ],
+    [
+      "BOE-A-2013-8187",
+      "title4",
+      "art-37",
+      "Artículo 37. Modificación de la Ley 39/2003, de 17 de n"
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "habilitar": [
@@ -27285,6 +27351,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-31",
       "Artículo 31. Responsables del procedimiento de mediació"
+    ],
+    [
+      "BOE-A-2013-13425",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-2-2012-de-2",
+      "Artículo primero. Modificación de la Ley Orgánica 2/201"
     ]
   ],
   "hardware": [
@@ -29917,6 +29989,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-53",
       "Artículo 53. Modificación de la Ley 21/2003, de 7 de ju"
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "habilita": [
@@ -32627,6 +32705,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-20",
       "Artículo 20. Reglas especiales sobre usos y aguas abrig"
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title2",
+      "art-4",
+      "Artículo 4. Tramitación electrónica."
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "hacersele": [
@@ -33833,6 +33923,36 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-19",
       "Artículo 19. Desarrollo de la subasta pública de los bi"
+    ],
+    [
+      "BOE-A-2013-9680",
+      "title3",
+      "art-10",
+      "Artículo 10. Cuantías."
+    ],
+    [
+      "BOE-A-2013-9680",
+      "title4",
+      "art-24",
+      "Artículo 24. Daños en viviendas."
+    ],
+    [
+      "BOE-A-2013-8191",
+      "title4",
+      "art-9",
+      "Artículo 9. Obligaciones en relación con las sospechas "
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title1",
+      "art-1",
+      "Artículo 1. Suspensión de los lanzamientos sobre vivien"
     ]
   ],
   "habiendo": [
@@ -36217,6 +36337,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-63",
       "Artículo 63. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title3",
+      "art-15",
+      "Artículo 15. Procedimiento simplificado de modificación"
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title3",
+      "art-16",
+      "Artículo 16. Procedimiento de revisión de la autorizaci"
     ]
   ],
   "haberle": [
@@ -39875,6 +40007,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-105",
       "Artículo 105. Usos permitidos en la zona de servicio po"
+    ],
+    [
+      "BOE-A-2013-5670",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 22/1988, de 28"
     ]
   ],
   "habilitarse": [
@@ -42917,6 +43055,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-8",
       "Artículo 8. Instalaciones."
+    ],
+    [
+      "BOE-A-2013-9680",
+      "title4",
+      "art-24",
+      "Artículo 24. Daños en viviendas."
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title9",
+      "art-37",
+      "Artículo 37. Objeto del programa."
     ]
   ],
   "habilitara": [
@@ -43705,6 +43855,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-16",
       "Artículo 16. Acreditación y registro de las entidades d"
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "habido": [
@@ -45201,6 +45357,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-4",
       "Artículo 4. Proveedores de productos y servicios aeroná"
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-5",
+      "Artículo 5. Impuesto sobre los Gases Fluorados de Efect"
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "haberlos": [
@@ -46371,6 +46539,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-14",
       "Artículo 14. Obligaciones específicas aplicables a los "
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "hallan": [
@@ -46625,6 +46805,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-18",
       "Artículo 18. Títulos profesionales."
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "hayanse": [
@@ -47137,6 +47323,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-9",
       "Artículo 9. Cuantificación de las ayudas."
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "habiendolos": [
@@ -47423,6 +47615,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-33",
       "Artículo 33. Presupuesto."
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-5",
+      "Artículo 5. Impuesto sobre los Gases Fluorados de Efect"
+    ],
+    [
+      "BOE-A-2013-7537",
+      "title7",
+      "art-31",
+      "Artículo 31. Presupuestos anuales."
     ]
   ],
   "habria": [
@@ -48139,6 +48343,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title9",
       "art-423",
       "Artículo 423. Declaración del riesgo."
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "habitante": [
@@ -48589,6 +48799,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-5",
       "Artículo 5. Alta como residente."
+    ],
+    [
+      "BOE-A-2013-5941",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-29-1994-de-24-de-nov",
+      "Artículo primero. Modificación de la Ley 29/1994, de 24"
     ]
   ],
   "habla": [
@@ -49171,6 +49387,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-5",
       "Artículo 5. Categorización de espacios."
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title1",
+      "art-2",
+      "Artículo 2. Acreditación."
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title4",
+      "art-8",
+      "Artículo 8. Modificación del Real Decreto-ley 6/2012, d"
     ]
   ],
   "habilitando": [
@@ -49637,6 +49865,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-98",
       "Artículo 98. Procedimiento para la inscripción."
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "habilitaba": [
@@ -51391,6 +51625,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-1",
       "Artículo 1. El Registro de Matrícula Consular."
+    ],
+    [
+      "BOE-A-2013-5941",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-29-1994-de-24-de-nov",
+      "Artículo primero. Modificación de la Ley 29/1994, de 24"
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title4",
+      "art-8",
+      "Artículo 8. Modificación del Real Decreto-ley 6/2012, d"
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title5",
+      "art-21",
+      "Artículo 21. Condiciones particulares de las actuacione"
     ]
   ],
   "hacerla": [
@@ -51759,6 +52011,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-1-2000-de-7-de-enero",
       "Artículo primero. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2013-8567",
+      "title2",
+      "art-6",
+      "Artículo 6. Otras medidas para la asistencia de las víc"
     ]
   ],
   "hablantes": [
@@ -51893,6 +52151,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title19",
       "art-202",
       "Artículo 202."
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title3",
+      "art-11",
+      "Artículo 11. Beneficiarios."
     ]
   ],
   "hacerles": [
@@ -52823,6 +53087,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
       "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2013-5941",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
     ]
   ],
   "habian": [
@@ -54371,6 +54641,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-3",
       "Artículo 3. Cancelación de las operaciones de préstamo "
+    ],
+    [
+      "BOE-A-2013-7063",
+      "title1",
+      "art-11",
+      "Artículo 11. Contabilización de las obligaciones."
+    ],
+    [
+      "BOE-A-2013-7063",
+      "title1",
+      "art-18",
+      "Artículo 18. Especialidades del Plan de ajuste."
     ]
   ],
   "haria": [
@@ -54477,6 +54759,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title14",
       "art-2-10",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "halar": [
@@ -55121,6 +55409,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-113",
       "Art. 113. Emergencias."
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "hab": [
@@ -55959,6 +56253,14 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-21",
       "Artículo 21. Composición de los Comités de Coordinación"
+    ]
+  ],
+  "halogenos": [
+    [
+      "BOE-A-2013-10949",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

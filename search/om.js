@@ -2105,6 +2105,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title3",
       "art-60",
       "Artículo 60. Naturaleza e identificación del buque."
+    ],
+    [
+      "BOE-A-2013-4826",
+      "title1",
+      "art-4",
+      "Artículo 4. Forma y condiciones de pago en concepto de "
     ]
   ],
   "omitidos": [
@@ -2463,6 +2469,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title5",
       "art-13-5",
       "Artículo 13. Cimentaciones."
+    ],
+    [
+      "BOE-A-2013-8191",
+      "title4",
+      "art-13",
+      "Artículo 13. Información suministrada por el titular de"
     ]
   ],
   "omitido": [
@@ -3341,6 +3353,18 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title2",
       "art-8",
       "Artículo 8. Publicidad de la calificación por edades."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title5",
+      "art-37",
+      "Artículo 37. Periodicidad de las mediciones a la atmósf"
+    ],
+    [
+      "BOE-A-2013-5941",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
     ]
   ],
   "omfn": [

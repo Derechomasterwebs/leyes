@@ -1453,6 +1453,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-5",
       "Artículo 5. Medidas a considerar en la planificación de"
+    ],
+    [
+      "BOE-A-2013-8567",
+      "title2",
+      "art-5",
+      "Artículo 5. Medidas de los planes de protección civil o"
+    ],
+    [
+      "BOE-A-2013-8567",
+      "title3",
+      "art-15",
+      "Artículo 15. Asistencia psicológica y financiera."
     ]
   ],
   "dure": [
@@ -2489,6 +2501,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-13",
       "Artículo 13. Régimen jurídico de la contratación en ADI"
+    ],
+    [
+      "BOE-A-2013-8191",
+      "title4",
+      "art-10",
+      "Artículo 10. Obligaciones en relación a los informes pe"
     ]
   ],
   "duplicidad": [
@@ -3045,6 +3063,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-14",
       "Artículo 14. Programación y gestión de las ofertas form"
+    ],
+    [
+      "BOE-A-2013-11935",
+      "title1",
+      "art-4",
+      "Artículo 4. Facultades."
+    ],
+    [
+      "BOE-A-2013-8191",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones de las comunidades autónomas."
     ]
   ],
   "duplo": [
@@ -3245,6 +3275,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title8",
       "art-79",
       "Artículo 79. Sanciones."
+    ],
+    [
+      "BOE-A-2013-9680",
+      "title3",
+      "art-10",
+      "Artículo 10. Cuantías."
+    ],
+    [
+      "BOE-A-2013-9680",
+      "title3",
+      "art-12",
+      "Artículo 12. Pagos a cuenta."
     ]
   ],
   "dudas": [
@@ -5443,6 +5485,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-11",
       "Artículo 11. Procedimiento para el pago de facturas."
+    ],
+    [
+      "BOE-A-2013-8191",
+      "title4",
+      "art-14",
+      "Artículo 14. Persona de contacto de farmacovigilancia."
     ]
   ],
   "duda": [
@@ -6003,6 +6051,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-5",
       "Artículo 5. Procedimiento de reconocimiento."
+    ],
+    [
+      "BOE-A-2013-4826",
+      "title1",
+      "art-8",
+      "Artículo 8. Medidas de control y régimen sancionador."
     ]
   ],
   "duren": [
@@ -6113,6 +6167,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-1",
       "Artículo 1. Especialidades aplicables a los expedientes"
+    ],
+    [
+      "BOE-A-2013-9680",
+      "title4",
+      "art-25",
+      "Artículo 25. Alojamiento provisional."
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title6",
+      "art-29",
+      "Artículo 29. Tipo y cuantía de las ayudas."
     ]
   ],
   "dueno": [
@@ -7955,6 +8021,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-3",
       "Artículo 3. Emisión de la tarjeta de movimiento equina."
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "duodecimo": [
@@ -8163,6 +8235,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-27",
       "Artículo 27."
+    ],
+    [
+      "BOE-A-2013-5941",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-29-1994-de-24-de-nov",
+      "Artículo primero. Modificación de la Ley 29/1994, de 24"
     ]
   ],
   "duodecima": [
@@ -8621,6 +8699,24 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-2",
       "Artículo 2. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2013-8556",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 39/2003, de 17 de no"
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2013-5670",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 22/1988, de 28"
     ]
   ],
   "duplicadas": [
@@ -8707,6 +8803,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-23",
       "Artículo 23. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2013-8191",
+      "title4",
+      "art-9",
+      "Artículo 9. Obligaciones en relación con las sospechas "
     ]
   ],
   "duplicada": [
@@ -9927,6 +10029,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-14",
       "Artículo 14. Características y descripción de salvocond"
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 38/1992, de 28 de di"
     ]
   ],
   "dudosos": [
@@ -12101,6 +12209,20 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-3",
       "Artículo 3. Bienes de dominio público marítimo-terrestr"
+    ],
+    [
+      "BOE-A-2013-5670",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 22/1988, de 28"
+    ]
+  ],
+  "dup": [
+    [
+      "BOE-A-2013-7170",
+      "title1",
+      "art-5",
+      "Artículo 5. Solicitud de las subvenciones."
     ]
   ]
 };

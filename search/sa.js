@@ -13043,6 +13043,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "salido": [
@@ -13345,6 +13351,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-92",
       "Artículo 92. Aplicación del principio de especialidad a"
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title3",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 1/2000, de 7 de ener"
     ]
   ],
   "salvaguardar": [
@@ -26783,6 +26795,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-34",
       "Artículo 34. Requisitos para la determinación o modific"
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "salarial": [
@@ -30285,6 +30303,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-82",
       "Artículo 82. Sanciones por las infracciones tipificadas"
+    ],
+    [
+      "BOE-A-2013-13426",
+      "title1",
+      "art-1",
+      "Artículo 1. Fomento del trabajo a tiempo parcial y de l"
     ]
   ],
   "satisfaga": [
@@ -30965,6 +30989,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-35",
       "Artículo 35. Régimen general de personal."
+    ],
+    [
+      "BOE-A-2013-7385",
+      "title1",
+      "art-6",
+      "Artículo 6. Reconocimiento de la responsabilidad antes "
+    ],
+    [
+      "BOE-A-2013-7385",
+      "title4",
+      "art-17",
+      "Artículo 17. Mecanismos de repercusión de las responsab"
     ]
   ],
   "satisfechas": [
@@ -32619,6 +32655,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-31",
       "Artículo 31. Informe de gobierno corporativo e informe "
+    ],
+    [
+      "BOE-A-2013-9680",
+      "title3",
+      "art-18",
+      "Artículo 18. Subrogación del Estado en las acciones de "
+    ],
+    [
+      "BOE-A-2013-5670",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 22/1988, de 28"
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title3",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 1/2000, de 7 de ener"
     ]
   ],
   "satisfechos": [
@@ -36197,6 +36251,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-10",
       "Artículo 10. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-5",
+      "Artículo 5. Impuesto sobre los Gases Fluorados de Efect"
+    ],
+    [
+      "BOE-A-2013-8556",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "sancionada": [
@@ -39007,6 +39079,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-9",
       "Artículo 9. Derechos y deberes de los estudiantes en pr"
+    ],
+    [
+      "BOE-A-2013-5941",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
     ]
   ],
   "satisfacerla": [
@@ -41293,6 +41371,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-12",
       "Artículo 12. Marinero pescador."
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "satisface": [
@@ -41613,6 +41697,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-3",
       "Artículo 3. Carácter de la autorización de uso."
+    ],
+    [
+      "BOE-A-2013-4290",
+      "title1",
+      "art-10",
+      "Artículo 10. Vigilancia y control de la utilización de "
     ]
   ],
   "satisfagan": [
@@ -43239,6 +43329,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-33",
       "Artículo 33. Obligaciones de información de los gestore"
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title5",
+      "art-34",
+      "Artículo 34. Valores límite de emisión a las aguas."
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "sake": [
@@ -44021,6 +44123,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-33",
       "Artículo 33. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title2",
+      "art-5",
+      "Artículo 5. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title4",
+      "art-8",
+      "Artículo 8. Modificación del Real Decreto-ley 6/2012, d"
     ]
   ],
   "satisfara": [
@@ -44633,6 +44753,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-69",
       "Artículo 69. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-2013-7062",
+      "title2",
+      "art-2",
+      "Artículo 2. Ejes de la asignación tributaria del Impues"
     ]
   ],
   "salvoconductos": [
@@ -46085,6 +46211,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
       "Artículo único. Modificación del texto refundido de la "
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "sabados": [
@@ -47439,6 +47571,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-35",
       "Artículo 35. Régimen general de personal."
+    ],
+    [
+      "BOE-A-2013-11837",
+      "title1",
+      "art-5",
+      "Artículo 5. Medidas de fomento y protección en el ámbit"
+    ],
+    [
+      "BOE-A-2013-5670",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 22/1988, de 28"
     ]
   ],
   "salubridad": [
@@ -47663,6 +47807,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title8",
       "art-225",
       "Artículo 225. Competencias municipales."
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title9",
+      "art-37",
+      "Artículo 37. Objeto del programa."
     ]
   ],
   "salvaguardarse": [
@@ -49711,6 +49861,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-47",
       "Artículo 47. Actuaciones sujetas a autorización."
+    ],
+    [
+      "BOE-A-2013-5670",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 22/1988, de 28"
     ]
   ],
   "saturacion": [
@@ -49845,6 +50001,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "saca": [
@@ -50277,6 +50439,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-5",
       "Artículo 5. Régimen aplicable a los buques."
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title4",
+      "art-8",
+      "Artículo 8. Modificación del Real Decreto-ley 6/2012, d"
     ]
   ],
   "salvamentos": [
@@ -50691,6 +50859,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title8",
       "art-80",
       "Artículo 80. Criterios para la determinación de la cuan"
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "sabe": [
@@ -50871,6 +51045,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title19",
       "art-579",
       "Artículo 579. Ejecución dineraria en casos de bienes es"
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title3",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 1/2000, de 7 de ener"
     ]
   ],
   "sacros": [
@@ -50899,6 +51079,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-14",
       "Artículo 14. Destino de un eventual superávit del Secto"
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title3",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 1/2000, de 7 de ener"
     ]
   ],
   "sacarse": [
@@ -51095,6 +51281,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title7",
+      "art-57",
+      "Artículo 57. Prohibición de la eliminación de residuos."
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "salvaguardas": [
@@ -51783,6 +51981,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-2",
       "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title6",
+      "art-44",
+      "Artículo 44. Valores límite de emisión."
     ]
   ],
   "satisfactorias": [
@@ -55071,6 +55275,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title7",
       "art-43",
       "Artículo 43. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title5",
+      "art-20",
+      "Artículo 20. Actuaciones subvencionables."
     ]
   ],
   "sahel": [
@@ -55257,6 +55467,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title8",
       "art-40",
       "Artículo 40. Medidas especiales dirigidas al ámbito esc"
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "saltos": [

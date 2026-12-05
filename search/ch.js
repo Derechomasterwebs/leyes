@@ -1091,6 +1091,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title4",
       "art-83",
       "Artículo 83. Almacenes de productos terminados."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "chocolate": [
@@ -1549,6 +1555,36 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title1",
       "art-4",
       "Artículo 4. Normas de adición."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title5",
+      "art-26",
+      "Artículo 26. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title5",
+      "art-31",
+      "Artículo 31. Condiciones de diseño, equipamiento, const"
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title6",
+      "art-43",
+      "Artículo 43. Normas de adición."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title6",
+      "art-44",
+      "Artículo 44. Valores límite de emisión."
     ]
   ],
   "chapoteo": [
@@ -1711,6 +1747,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title3",
       "art-58",
       "Artículo 58. Personal y edificios del taller."
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "choque": [

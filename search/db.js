@@ -14,5 +14,13 @@ window.BOE_SEARCH_SHARDS["db"] = {
       "art-33-12",
       "Artículo 33. Criterios para el diseño de las instalacio"
     ]
+  ],
+  "dbo": [
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ]
   ]
 };

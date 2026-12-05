@@ -9329,6 +9329,18 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title5",
+      "art-37",
+      "Artículo 37. Periodicidad de las mediciones a la atmósf"
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "utilicen": [
@@ -16459,6 +16471,24 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title2",
       "art-5",
       "Artículo 5. Funciones de los organismos públicos superv"
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title6",
+      "art-44",
+      "Artículo 44. Valores límite de emisión."
+    ],
+    [
+      "BOE-A-2013-4290",
+      "title1",
+      "art-10",
+      "Artículo 10. Vigilancia y control de la utilización de "
     ]
   ],
   "utilizandolas": [
@@ -17105,6 +17135,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title5",
       "art-83",
       "Artículo 83. Sanción de utilizaciones no autorizadas pr"
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "uti": [

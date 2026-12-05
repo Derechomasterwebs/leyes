@@ -11081,6 +11081,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-5",
       "Artículo 5. Indicaciones de magnitud en los instrumento"
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title5",
+      "art-31",
+      "Artículo 31. Condiciones de diseño, equipamiento, const"
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title5",
+      "art-38",
+      "Artículo 38. Periodicidad de las mediciones de las emis"
     ]
   ],
   "multidisciplinares": [
@@ -20533,6 +20545,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-267",
       "Artículo 267. Del documento del transporte multimodal."
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "museos": [
@@ -24059,6 +24077,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-68",
       "Artículo 68. Competencias de la Administración General "
+    ],
+    [
+      "BOE-A-2013-10950",
+      "title7",
+      "art-21",
+      "Artículo 21. Inspección."
     ]
   ],
   "mutua": [
@@ -26885,6 +26909,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-66",
       "Artículo 66. Bases imponibles, tipos de gravamen y cuot"
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title1",
+      "art-6",
+      "Artículo 6. Beneficiarios."
     ]
   ],
   "mutual": [
@@ -28501,6 +28531,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-8",
       "Artículo 8. Determinación de los componentes de la fact"
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación a la Ley 15/2012, de 27 de di"
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title1",
+      "art-1",
+      "Artículo 1. Suspensión de los lanzamientos sobre vivien"
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title4",
+      "art-8",
+      "Artículo 8. Modificación del Real Decreto-ley 6/2012, d"
     ]
   ],
   "multiplo": [
@@ -29337,6 +29385,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-7",
       "Artículo 7. Cálculo de la cuantía de la remuneración."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title6",
+      "art-54",
+      "Artículo 54. Instalaciones de combustión con caldera mi"
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title5",
+      "art-23",
+      "Artículo 23. Tipo y cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title6",
+      "art-29",
+      "Artículo 29. Tipo y cuantía de las ayudas."
     ]
   ],
   "mutilacion": [
@@ -31115,6 +31181,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-2",
       "Artículo 2. Naturaleza y adscripción del Museo Naval y "
+    ],
+    [
+      "BOE-A-2013-3901",
+      "title1",
+      "art-5",
+      "Artículo 5. Distribución de vocales."
+    ],
+    [
+      "BOE-A-2013-3901",
+      "title1",
+      "art-7",
+      "Artículo 7. Composición de la Comisión de Planificación"
     ]
   ],
   "musical": [
@@ -33729,6 +33807,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-8",
       "Artículo 8. Indemnizaciones por lesiones permanentes."
+    ],
+    [
+      "BOE-A-2013-9680",
+      "title3",
+      "art-10",
+      "Artículo 10. Cuantías."
     ]
   ],
   "muface": [
@@ -36163,6 +36247,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-7",
       "Artículo 7. Productores de patata de siembra."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title6",
+      "art-54",
+      "Artículo 54. Instalaciones de combustión con caldera mi"
     ]
   ],
   "multiplicados": [
@@ -36201,6 +36291,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-14",
       "Artículo 14. Sistemas tributarios de distribución admis"
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-5",
+      "Artículo 5. Impuesto sobre los Gases Fluorados de Efect"
     ]
   ],
   "muestral": [
@@ -37821,6 +37917,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-11",
       "Artículo 11. Umbrales indicativos de patrimonio familia"
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación a la Ley 15/2012, de 27 de di"
     ]
   ],
   "mutilados": [
@@ -39205,6 +39307,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-9",
       "Artículo 9. Reducción en 2020 del rendimiento neto calc"
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "mudanza": [
@@ -39371,6 +39479,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-10",
       "Artículo 10. Reducción del precio de abonos y títulos m"
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "multiviaje": [
@@ -40653,6 +40767,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title7",
       "art-381",
       "Artículo 381. Extracción de bienes de comercio prohibid"
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-5",
+      "Artículo 5. Impuesto sobre los Gases Fluorados de Efect"
     ]
   ],
   "mutacion": [
@@ -40733,6 +40853,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-6",
       "Artículo 6. Régimen patrimonial."
+    ],
+    [
+      "BOE-A-2013-13035",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación de la entidad ADIF-Alta Velocidad."
     ]
   ],
   "mutilado": [
@@ -41261,6 +41387,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2013-4826",
+      "title1",
+      "art-6",
+      "Artículo 6. Solicitud y emisión del certificado acredit"
     ]
   ],
   "muere": [
@@ -41861,6 +41993,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title11",
       "art-113",
       "Artículo 113. Infracciones en materia de productos cosm"
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "mueve": [
@@ -42713,6 +42851,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title3",
+      "art-12",
+      "Artículo 12. Gestión, cuantía, plazo y acceso a las ayu"
     ]
   ],
   "multimetros": [

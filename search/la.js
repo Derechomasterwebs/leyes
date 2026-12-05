@@ -5823,6 +5823,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title4",
       "art-98",
       "Artículo 98. Almacenes auxiliares asociados a talleres."
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "laboratorios": [
@@ -7189,6 +7195,36 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-66",
       "Artículo 66. Costes del sistema gasista reconocidos par"
+    ],
+    [
+      "BOE-A-2013-8556",
+      "title4",
+      "art-9",
+      "Artículo 9. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2013-7170",
+      "title1",
+      "art-4",
+      "Artículo 4. Cuantía de las subvenciones."
+    ],
+    [
+      "BOE-A-2013-7170",
+      "title1",
+      "art-5",
+      "Artículo 5. Solicitud de las subvenciones."
+    ],
+    [
+      "BOE-A-2013-5941",
+      "title1",
+      "articulo-tercero-registro-de-sentencias-firmes-de-impagos-de",
+      "Artículo tercero. Registro de sentencias firmes de impa"
+    ],
+    [
+      "BOE-A-2013-3199",
+      "title1",
+      "art-1",
+      "Artículo 1. Comisión de seguimiento de instrumentos híb"
     ]
   ],
   "laudos": [
@@ -7503,6 +7539,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title4",
       "art-160",
       "Artículo 160. Clasificación del personal de a bordo."
+    ],
+    [
+      "BOE-A-2013-7170",
+      "title1",
+      "art-3",
+      "Artículo 3. Beneficiarios de las subvenciones."
+    ],
+    [
+      "BOE-A-2013-7170",
+      "title1",
+      "art-6",
+      "Artículo 6. Procedimiento de concesión y justificación "
     ]
   ],
   "lactancia": [
@@ -8909,6 +8957,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-47",
       "Artículo 47. Derechos específicos de los usuarios final"
+    ],
+    [
+      "BOE-A-2013-10950",
+      "title3",
+      "art-8",
+      "Artículo 8. Obligaciones generales de los almacenes may"
     ]
   ],
   "labores": [
@@ -10619,6 +10673,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-14",
       "Artículo 14. Programación y gestión de las ofertas form"
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "laboratorio": [
@@ -12395,6 +12455,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title1",
+      "art-1",
+      "Artículo 1. Suspensión de los lanzamientos sobre vivien"
     ]
   ],
   "laterales": [
@@ -12775,6 +12841,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title6",
       "art-184",
       "Artículo 184. Criterios para la fijación del canon."
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "lateral": [
@@ -13121,6 +13193,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title6",
       "art-84",
       "Artículo 84. Impuesto Especial sobre la Electricidad."
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 38/1992, de 28 de di"
     ]
   ],
   "lanzamiento": [
@@ -13657,6 +13735,24 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title4",
       "art-180",
       "Artículo 180. Destino de los cadáveres."
+    ],
+    [
+      "BOE-A-2013-5941",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title1",
+      "art-1",
+      "Artículo 1. Suspensión de los lanzamientos sobre vivien"
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title1",
+      "art-2",
+      "Artículo 2. Acreditación."
     ]
   ],
   "largas": [
@@ -14017,6 +14113,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "lacas": [
@@ -14145,6 +14247,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-4",
       "Artículo 4. Emblemas y distintivos."
+    ],
+    [
+      "BOE-A-2013-9680",
+      "title7",
+      "art-62",
+      "Artículo 62. Descripción de las condecoraciones."
     ]
   ],
   "latitud": [
@@ -14201,6 +14309,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-4",
       "Artículo 4. Definición de demasías."
+    ],
+    [
+      "BOE-A-2013-4049",
+      "title1",
+      "art-1",
+      "Artículo 1. Establecimiento de una zona económica exclu"
     ]
   ],
   "lazo": [
@@ -14881,6 +14995,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "articulo-segundo-modificacion-del-real-decreto-1460-2009-de-",
       "Artículo segundo. Modificación del Real Decreto 1460/20"
+    ],
+    [
+      "BOE-A-2013-9680",
+      "title7",
+      "art-62",
+      "Artículo 62. Descripción de las condecoraciones."
     ]
   ],
   "lacteo": [
@@ -15623,6 +15743,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-19-1994-de-6-de-julio-",
       "Artículo único. Modificación de la Ley 19/1994, de 6 de"
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación del texto refundido de la Ley "
     ]
   ],
   "lacustres": [
@@ -15685,6 +15811,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title5",
       "art-244-sexies",
       "Artículo 244 sexies. Catálogo Nacional de Reservas Hidr"
+    ],
+    [
+      "BOE-A-2013-4826",
+      "title1",
+      "art-3",
+      "Artículo 3. Cobertura de la responsabilidad civil media"
     ]
   ],
   "largado": [
@@ -16699,6 +16831,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title9",
       "art-51",
       "Artículo 51. Información de las administraciones públic"
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title5",
+      "art-20",
+      "Artículo 20. Actuaciones subvencionables."
     ]
   ],
   "lavarse": [
@@ -16893,6 +17031,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-5",
       "Artículo 5. Amortización de Notarías."
+    ],
+    [
+      "BOE-A-2013-10950",
+      "title1",
+      "art-3",
+      "Artículo 3. Garantía de abastecimiento."
     ]
   ],
   "lanos": [
@@ -17339,6 +17483,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-8",
       "Artículo 8. Pago de las ayudas generales para la produc"
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación del texto refundido de la Ley "
     ]
   ],
   "lasanas": [
@@ -17699,6 +17849,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-6",
       "Artículo 6. Denominaciones del pan especial."
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "lacticas": [

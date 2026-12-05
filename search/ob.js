@@ -16987,6 +16987,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "articulo-cuarto-modificacion-de-la-ley-17-2012-de-27-de-dici",
       "Artículo cuarto. Modificación de la Ley 17/2012, de 27 "
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2013-5670",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 22/1988, de 28"
     ]
   ],
   "obstaculizacion": [
@@ -27191,6 +27203,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-15",
       "Artículo 15. Solicitud de antecedentes penales de otros"
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title6",
+      "art-54",
+      "Artículo 54. Instalaciones de combustión con caldera mi"
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title6",
+      "art-55",
+      "Artículo 55. Comunicación de información a la Comisión "
     ]
   ],
   "obran": [
@@ -29913,6 +29937,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-35",
       "Artículo 35. Información suministrada."
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "observados": [
@@ -33499,6 +33529,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-12",
       "Artículo 12. Autorización para navegar con más de 12 pa"
+    ],
+    [
+      "BOE-A-2013-13426",
+      "title1",
+      "art-1",
+      "Artículo 1. Fomento del trabajo a tiempo parcial y de l"
     ]
   ],
   "obedezca": [
@@ -33741,6 +33777,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-19-1994-de-6-de-julio-",
       "Artículo único. Modificación de la Ley 19/1994, de 6 de"
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title5",
+      "art-37",
+      "Artículo 37. Periodicidad de las mediciones a la atmósf"
     ]
   ],
   "objetividad": [
@@ -41767,6 +41809,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-14",
       "Artículo 14. Organización y funcionamiento de la asambl"
+    ],
+    [
+      "BOE-A-2013-8556",
+      "title4",
+      "art-9",
+      "Artículo 9. Modificación del texto refundido de la Ley "
     ]
   ],
   "observado": [
@@ -43435,6 +43483,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-13",
       "Artículo 13. Mercados de referencia y operadores con po"
+    ],
+    [
+      "BOE-A-2013-8191",
+      "title5",
+      "art-17",
+      "Artículo 17. Modificaciones urgentes por razones de seg"
     ]
   ],
   "obligarse": [
@@ -45447,6 +45501,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-200",
       "Artículo 200. Obligaciones del arrendatario que subarri"
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación del texto refundido de la Ley "
     ]
   ],
   "obtenerla": [
@@ -46479,6 +46539,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-39",
       "Artículo 39. Secreto de las comunicaciones."
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2013-8191",
+      "title4",
+      "art-14",
+      "Artículo 14. Persona de contacto de farmacovigilancia."
     ]
   ],
   "observara": [
@@ -47339,6 +47411,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-51",
       "Artículo 51. Procedimiento de autorización excepcional "
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title5",
+      "art-30",
+      "Artículo 30. Entrega y recepción de los residuos."
     ]
   ],
   "observan": [
@@ -48783,6 +48861,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-34",
       "Artículo 34. Colaboración entre administraciones públic"
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2013-5941",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-29-1994-de-24-de-nov",
+      "Artículo primero. Modificación de la Ley 29/1994, de 24"
     ]
   ],
   "obstara": [
@@ -50181,6 +50271,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title8",
       "art-20",
       "Artículo 20. Medio propio instrumental y servicio técni"
+    ],
+    [
+      "BOE-A-2013-8567",
+      "title3",
+      "art-15",
+      "Artículo 15. Asistencia psicológica y financiera."
     ]
   ],
   "obtenerlos": [
@@ -51005,6 +51101,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title6",
       "art-63",
       "Artículo 63. Normas para la adjudicación de los subcont"
+    ],
+    [
+      "BOE-A-2013-8187",
+      "title1",
+      "art-15",
+      "Artículo 15. Formalización conjunta de acuerdos marco p"
     ]
   ],
   "obliguen": [
@@ -51409,6 +51511,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-4",
       "Artículo 4. Determinación de los títulos profesionales "
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title3",
+      "art-14",
+      "Artículo 14. Criterios de modificación sustancial."
+    ],
+    [
+      "BOE-A-2013-9680",
+      "title5",
+      "art-40",
+      "Artículo 40. Vivienda pública."
     ]
   ],
   "observaren": [
@@ -51751,6 +51865,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-8",
       "Artículo 8. Inversiones y gastos subvencionables."
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title9",
+      "art-37",
+      "Artículo 37. Objeto del programa."
     ]
   ],
   "obliterados": [
@@ -52323,6 +52443,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-36",
       "Artículo 36. Infracciones graves."
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "obtuvo": [
@@ -53669,6 +53795,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "articulo-segundo-modificacion-del-real-decreto-1434-2002-de-",
       "Artículo segundo. Modificación del Real Decreto 1434/20"
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title9",
+      "art-37",
+      "Artículo 37. Objeto del programa."
     ]
   ],
   "obesidad": [
@@ -54127,6 +54259,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title8",
       "art-74",
       "Artículo 74. Imposibilidad de ejecución de sentencia di"
+    ],
+    [
+      "BOE-A-2013-8187",
+      "title2",
+      "art-19",
+      "Artículo 19. Modificación de la Ley 24/1988, de 28 de j"
     ]
   ],
   "obraran": [
@@ -54923,6 +55061,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-111",
       "Artículo 111. Creación de un fichero de datos de caráct"
+    ],
+    [
+      "BOE-A-2013-7062",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 38/1992, de 28 de di"
     ]
   ],
   "obrante": [
@@ -55189,6 +55333,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-79",
       "Artículo 79. Certificado de Matrícula."
+    ],
+    [
+      "BOE-A-2013-5941",
+      "title1",
+      "articulo-tercero-registro-de-sentencias-firmes-de-impagos-de",
+      "Artículo tercero. Registro de sentencias firmes de impa"
     ]
   ],
   "objetivadas": [
@@ -55307,6 +55457,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title6",
       "art-21",
       "Artículo 21. Composición de los Comités de Coordinación"
+    ],
+    [
+      "BOE-A-2013-6657",
+      "title3",
+      "art-17",
+      "Artículo 17. Funciones."
     ]
   ],
   "obste": [
@@ -56663,6 +56819,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-14",
       "Artículo 14. Condiciones generales para el cumplimiento"
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "observatorios": [
@@ -56767,6 +56929,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-6",
       "Artículo 6. Escenario plurianual."
+    ],
+    [
+      "BOE-A-2013-6657",
+      "title3",
+      "art-17",
+      "Artículo 17. Funciones."
     ]
   ],
   "obteniendose": [
@@ -58141,6 +58309,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-5",
       "Artículo 5. Derecho a la información desde el primer co"
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title1",
+      "art-3",
+      "Artículo 3. Gestión de las ayudas del Plan. Convenios d"
     ]
   ],
   "observador": [
@@ -58191,6 +58365,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title6",
       "art-22",
       "Artículo 22. Subcomités de Seguimiento del uso de franj"
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title1",
+      "art-8",
+      "Artículo 8. Órganos competentes para el seguimiento del"
     ]
   ],
   "obligatario": [
@@ -58259,6 +58439,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-4",
       "Artículo 4. Actividad subvencionable y requisitos de la"
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title6",
+      "art-27",
+      "Artículo 27. Condiciones particulares de los ámbitos y "
     ]
   ],
   "obvio": [

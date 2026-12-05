@@ -3237,6 +3237,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
       "Artículo único. Modificación de la Ley Orgánica 3/2013,"
+    ],
+    [
+      "BOE-A-2013-8567",
+      "title3",
+      "art-15",
+      "Artículo 15. Asistencia psicológica y financiera."
     ]
   ],
   "ayuntamiento": [

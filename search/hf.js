@@ -39,6 +39,12 @@ window.BOE_SEARCH_SHARDS["hf"] = {
       "title6",
       "art-85",
       "Artículo 85. Tipo Impositivo."
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-5",
+      "Artículo 5. Impuesto sobre los Gases Fluorados de Efect"
     ]
   ],
   "hfp": [

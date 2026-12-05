@@ -3845,6 +3845,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-5",
       "Artículo 5. Actuaciones financiables."
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title1",
+      "art-5",
+      "Artículo 5. Financiación del Plan."
     ]
   ],
   "operen": [
@@ -16877,6 +16883,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-4",
       "Artículo 4. Obligaciones de los titulares de permisos d"
+    ],
+    [
+      "BOE-A-2013-8567",
+      "title3",
+      "art-18",
+      "Artículo 18. Contenido mínimo del plan de asistencia a "
     ]
   ],
   "operara": [
@@ -21427,6 +21439,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación del texto refundido de la Ley "
     ]
   ],
   "opiniones": [
@@ -22221,6 +22239,24 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title7",
       "art-37",
       "Artículo 37. Publicaciones."
+    ],
+    [
+      "BOE-A-2013-11935",
+      "title1",
+      "art-4",
+      "Artículo 4. Facultades."
+    ],
+    [
+      "BOE-A-2013-11935",
+      "title1",
+      "art-5",
+      "Artículo 5. Elaboración de informes, opiniones y estudi"
+    ],
+    [
+      "BOE-A-2013-11935",
+      "title2",
+      "art-23",
+      "Artículo 23. Opiniones emitidas por la Autoridad Indepe"
     ]
   ],
   "oportunidad": [
@@ -26313,6 +26349,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-8",
       "Artículo 8. Contenido de las solicitudes."
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 35/2006, de 28 de no"
     ]
   ],
   "operar": [
@@ -30729,6 +30777,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-44",
       "Artículo 44. Plan financiero."
+    ],
+    [
+      "BOE-A-2013-13425",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-2-2012-de-2",
+      "Artículo primero. Modificación de la Ley Orgánica 2/201"
     ]
   ],
   "opticos": [
@@ -32331,6 +32385,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-2",
       "Artículo 2. Fuentes e interpretación."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title4",
+      "art-22",
+      "Artículo 22. Labor de inspección ambiental."
     ]
   ],
   "oponen": [
@@ -33467,6 +33527,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-45",
       "Artículo 45. Infraestructuras comunes y redes de comuni"
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title5",
+      "art-20",
+      "Artículo 20. Actuaciones subvencionables."
     ]
   ],
   "operatividad": [
@@ -34297,6 +34363,24 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-15",
       "Artículo 15. El Consejo de Administración."
+    ],
+    [
+      "BOE-A-2013-8556",
+      "title1",
+      "art-4",
+      "Artículo 4. Cobertura financiera subsidiaria para la at"
+    ],
+    [
+      "BOE-A-2013-8187",
+      "title4",
+      "art-36",
+      "Artículo 36. Prestación de los servicios de transporte "
+    ],
+    [
+      "BOE-A-2013-8187",
+      "title4",
+      "art-37",
+      "Artículo 37. Modificación de la Ley 39/2003, de 17 de n"
     ]
   ],
   "optima": [
@@ -34527,6 +34611,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-9",
       "Artículo 9. Herramientas regulatorias para el cálculo d"
+    ],
+    [
+      "BOE-A-2013-8556",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 39/2003, de 17 de no"
     ]
   ],
   "oponible": [
@@ -34745,6 +34835,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-6",
       "Artículo 6. Contenido de la inscripción."
+    ],
+    [
+      "BOE-A-2013-8564",
+      "title1",
+      "art-3",
+      "Artículo 3. Normas técnicas."
     ]
   ],
   "opis": [
@@ -35199,6 +35295,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-6",
       "Artículo 6. Comercialización de productos de equipamien"
+    ],
+    [
+      "BOE-A-2013-6657",
+      "title3",
+      "art-10",
+      "Artículo 10. Régimen de funcionamiento."
     ]
   ],
   "opusieron": [
@@ -35537,6 +35639,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-10",
       "Artículo 10. Aseguramiento a favor de entidades financi"
+    ],
+    [
+      "BOE-A-2013-5941",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
     ]
   ],
   "opuesto": [
@@ -35815,6 +35923,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-190",
       "Artículo 190. Oponibilidad frente a terceros."
+    ],
+    [
+      "BOE-A-2013-5941",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
     ]
   ],
   "opuestas": [
@@ -36905,6 +37019,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-8567",
+      "title2",
+      "art-7",
+      "Artículo 7. Persona de contacto con las víctimas y sus "
     ]
   ],
   "operantes": [
@@ -37541,6 +37661,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title28",
       "art-13-4",
       "Artículo 13. Instalaciones de seguridad."
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "optaron": [

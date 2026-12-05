@@ -1,0 +1,199 @@
+<!-- ART:articulo-unico-aprobacion-del-estatuto-del-instituto-de-turi -->
+# Artículo único. Aprobación del Estatuto del Instituto de Turismo de España (TURESPAÑA).
+
+Se aprueba el Estatuto del organismo autónomo Instituto de Turismo de España (TURESPAÑA), cuyo texto se inserta a continuación.
+
+<!-- ART:art-1 -->
+# Artículo 1. Naturaleza, régimen jurídico y denominación.
+
+1. El Instituto de Turismo de España (TURESPAÑA) es un organismo autónomo de los comprendidos en el artículo 98 de la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público, adscrito al Ministerio de Energía, Turismo y Agenda Digital a través de la Secretaría de Estado de Turismo.
+
+2. El Instituto de Turismo de España (TURESPAÑA) tiene personalidad jurídica pública diferenciada, patrimonio y tesorería propios, así como autonomía de gestión y plena capacidad jurídica y de obrar y, dentro de su esfera de competencias, le corresponden las potestades administrativas precisas para el cumplimiento de sus fines, en los términos previstos en este estatuto, salvo la potestad expropiatoria.
+
+3. El Instituto de Turismo de España (TURESPAÑA) se regirá por el artículo 81 de la Ley 4/1990, de 29 de junio, de Presupuestos Generales del Estado para 1990; por la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público; por la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas; por el Real Decreto Legislativo 3/2011, de 14 de noviembre, por el que se aprueba el texto refundido de la Ley de Contratos del Sector Público; por la Ley 47/2003, de 26 de noviembre, General Presupuestaria; por la Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas; por este estatuto, y por las demás disposiciones legales aplicables a los organismos autónomos de la Administración General del Estado.
+
+4. Corresponde al Ministerio de Energía, Turismo y Agenda Digital, a través de la Secretaría de Estado de Turismo, la dirección estratégica, la evaluación y el control de eficacia de su actividad, en los términos previstos en los artículos 85 y 98.2 de la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público, sin perjuicio de las competencias atribuidas a la Intervención General de la Administración del Estado en cuanto a la evaluación y control de resultados de los organismos públicos integrantes del sector público estatal.
+
+5. Su denominación es Instituto de Turismo de España (TURESPAÑA), O.A.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2017-10-14 — en vigor desde 2013-06-16 | redacción BOE-A-2013-6482)
+
+# Artículo 1. Naturaleza y régimen jurídico.
+
+1. El Instituto de Turismo de España (TURESPAÑA) es un organismo autónomo de los comprendidos en el artículo 43.1.a) de la Ley 6/1997, de 14 de abril, de Organización y Funcionamiento de la Administración General del Estado, adscrito al Ministerio de Industria, Energía y Turismo a través de la Secretaría de Estado de Turismo.
+
+2. El Instituto de Turismo de España (TURESPAÑA) tiene personalidad jurídica pública diferenciada, patrimonio y tesorería propios, así como autonomía de gestión y plena capacidad jurídica y de obrar y, dentro de su esfera de competencias, le corresponden las potestades administrativas precisas para el cumplimiento de sus fines, en los términos previstos en este estatuto, salvo la potestad expropiatoria.
+
+3. El organismo autónomo Instituto de Turismo de España (TURESPAÑA) se regirá por el artículo 81 de la Ley 4/1990, de 29 de junio, de Presupuestos Generales del Estado para 1990; por la Ley 6/1997, de 14 de abril, de Organización y Funcionamiento de la Administración General del Estado; por la Ley 30/1992, de 26 de noviembre, de Régimen Jurídico de las Administraciones Públicas y del Procedimiento Administrativo Común; por el Real Decreto Legislativo 3/2011, de 14 de noviembre, por el que se aprueba el texto refundido de la Ley de Contratos del Sector Público; por la Ley 47/2003, de 26 de noviembre, General Presupuestaria; por la Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas; por este estatuto, y por las demás disposiciones legales aplicables a los organismos autónomos de la Administración General del Estado.
+
+4. Corresponde al Ministerio de Industria, Energía y Turismo la dirección estratégica, la evaluación y el control de los resultados de su actividad, a través de la Secretaría de Estado de Turismo. También le corresponde el control de eficacia, sin perjuicio de las competencias atribuidas a la Intervención General de la Administración del Estado en cuanto a la evaluación y control de resultados de los organismos públicos integrantes del sector público estatal.
+
+<!-- ART:art-2 -->
+# Artículo 2. Funciones.
+
+1. Corresponden al Instituto de Turismo de España (TURESPAÑA), en el ámbito de las competencias de la Administración General del Estado, las funciones siguientes:
+
+a) La gestión de la marca España en su dimensión turística: la imagen de España como destino de viajes, en coordinación con el Ministerio de Asuntos Exteriores y Cooperación y con el Alto Comisionado del Gobierno para la Marca España.
+
+b) La planificación, el desarrollo y la ejecución de actuaciones para la promoción del turismo español en los mercados internacionales y entre los no residentes en España, el apoyo a la comercialización de productos turísticos españoles en el exterior y entre los no residentes en España y la colaboración con las Comunidades Autónomas, los entes locales y el sector privado en programas de promoción y comercialización de sus productos en el exterior y entre los no residentes en España.
+
+c) La investigación de los factores que inciden sobre el turismo, así como la elaboración, recopilación y valoración de estadísticas, información y datos relativos al turismo, y la creación y difusión del conocimiento y la inteligencia turística y la coordinación de la información sobre el sector turístico.
+
+d) La prestación de servicios de marketing en el exterior a las empresas e instituciones turísticas españolas en relación con los extremos recogidos en los párrafos b) y c).
+
+e) La gestión y explotación de establecimientos turísticos, que tenga encomendadas, así como realizar las inversiones que le correspondan en los bienes de su patrimonio propio, adscrito o en aquellos cuyo uso tenga cedido por otros organismos o entes públicos; en particular, es de su competencia ejercer el control de eficacia de la Sociedad Paradores de Turismo de España, S.A., e instruir a la misma respecto a las líneas de actuación estratégicas de la sociedad, sin perjuicio de las competencias que tiene atribuidas la Dirección General del Patrimonio del Estado en la Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas.
+
+2. Para el cumplimiento de sus objetivos, el Instituto de Turismo de España (TURESPAÑA) podrá promover y participar directa o indirectamente en sociedades en constitución o ya constituidas, cuyo objetivo social esté vinculado a sus fines y objetivos.
+
+<!-- ART:art-3 -->
+# Artículo 3. Presidencia.
+
+1. El Presidente del Instituto de Turismo de España (TURESPAÑA) es el titular de la Secretaría de Estado de Turismo.
+
+2. Corresponde al Presidente:
+
+a) La definición, desarrollo, coordinación y ejecución de las políticas turísticas del organismo.
+
+b) La alta dirección y la representación del organismo.
+
+c) La aprobación de los planes generales de actuación del organismo, así como del anteproyecto de presupuesto y de la memoria de gestión y la aprobación de las cuentas anuales.
+
+d) La rendición de las cuentas del organismo ante el Tribunal de Cuentas, de acuerdo con lo establecido en la Ley 47/2003, de 26 de noviembre, General Presupuestaria.
+
+3. Los actos y resoluciones del Presidente del Instituto de Turismo de España (TURESPAÑA) agotan la vía administrativa en el ámbito de sus competencias.
+
+<!-- ART:art-4 -->
+# Artículo 4. Consejo Asesor de TURESPAÑA.
+
+1. Con el objeto de articular la participación formal de la iniciativa privada en el Instituto de Turismo de España (TURESPAÑA), se crea un Consejo Asesor, dependiente de la Presidencia del Instituto, que permitirá la colaboración activa entre el sector privado y la Presidencia en los siguientes temas:
+
+a) Los objetivos, misión y estructura organizativa del Instituto.
+
+b) La planificación estratégica de la actividad de marketing y comunicación del organismo.
+
+c) La participación de las empresas turísticas en la financiación de la promoción exterior del turismo español.
+
+d) Cualquier otra cuestión para la que la Presidencia requiera la opinión del Consejo Asesor de TURESPAÑA.
+
+El Consejo Asesor de TURESPAÑA tendrá en cuenta las recomendaciones e iniciativas del Consejo Español de Turismo y de la Conferencia Sectorial de Turismo, y sus funciones serán asesoras.
+
+2. El Consejo Asesor de TURESPAÑA estará presidido por el Presidente del organismo, y compuesto por:
+
+a) El titular de la Subsecretaría del Ministerio de Industria, Energía y Turismo, como Vicepresidente.
+
+b) El titular de la Dirección General del Instituto de Turismo de España (TURESPAÑA), que actuará como secretario con voz y voto.
+
+c) Un vocal con nivel orgánico de subdirector general designado por el Presidente del Organismo.
+
+d) Un vocal con nivel orgánico de subdirector general designado por la persona titular de la Subsecretaría del Ministerio de Hacienda y Administraciones Públicas.
+
+e) Un vocal designado por el Presidente del Organismo en representación de la Administración del Estado.
+
+f) El Presidente del Consejo de Turismo de la CEOE, como vocal nato.
+
+g) Dos vocales del sector privado nombrados por un periodo de un año y a título personal por el Presidente del Organismo a propuesta de la CEOE.
+
+h) Dos vocales nombrados por un periodo de un año y a título personal por el Presidente del Organismo entre profesionales de reconocida experiencia y prestigio en el ámbito del sector turístico.
+
+3. La condición de miembro del Consejo Asesor se perderá por expiración del mandato, por cesar en el cargo que determinó su nombramiento o por revocación del nombramiento por parte de la Presidencia del Organismo.
+
+4. El Consejo Asesor se reunirá en la sede del Ministerio de adscripción del Instituto de Turismo de España en sesión ordinaria al menos cinco veces al año, aunque podrá ser convocado en sesión extraordinaria por el Presidente en cualquier momento. El Presidente podrá convocar a las reuniones del Consejo Asesor a representantes de las Comunidades Autónomas y de los sectores interesados, cuando lo considere conveniente o necesario por su especial relevancia en los temas que se vayan a tratar, con voz pero sin voto.
+
+<!-- ART:art-5 -->
+# Artículo 5. Dirección General del Instituto de Turismo de España.
+
+1. El Instituto de Turismo de España (TURESPAÑA) contará con un Director General, que suplirá temporalmente al Presidente en caso de vacante, ausencia o enfermedad. El Director General será nombrado por real decreto del Consejo de Ministros a propuesta del Ministro de Industria, Energía y Turismo.
+
+2. Corresponde a la Dirección General del Instituto, bajo la superior dirección del Presidente, las siguientes funciones:
+
+a) La planificación, definición de objetivos y evaluación del rendimiento de la acción del Instituto, así como el desarrollo de las herramientas y actuaciones para la aplicación del Plan Nacional e Integral del Turismo, el impulso de su ejecución y seguimiento, así como la comunicación, difusión, participación y evaluación del mismo.
+
+b) La gestión de la Marca España en su dimensión turística, en coordinación con el Ministerio de Asuntos Exteriores y Cooperación y con el Alto Comisionado del Gobierno para la Marca España; el seguimiento de la reputación del destino España en los distintos mercados emisores y el establecimiento de comunidades virtuales en torno a España y sus recursos turísticos.
+
+c) El desarrollo y la ejecución de los planes para la promoción y apoyo a la comercialización de los productos turísticos españoles en los mercados exteriores mediante la utilización conjunta de los distintos instrumentos y medios de promoción turística y, especialmente, a través del aprovechamiento de las redes y tecnologías de la información y las comunicaciones, así como el desarrollo y ejecución de campañas de comunicación y publicidad.
+
+d) El análisis de los mercados emisores de turismo, la elaboración de proyecciones y prospectivas sobre flujos turísticos, pernoctaciones e ingresos por turismo, el análisis de los factores que inciden en la economía turística y en particular en la rentabilidad de la actividad turística, así como la recopilación y difusión del conocimiento turístico y la coordinación de la información sobre el sector turístico generada por las distintas unidades administrativas dependientes de la Secretaría de Estado de Turismo y del organismo autónomo Instituto de Turismo de España.
+
+e) La elaboración del Plan Estratégico de Marketing con carácter plurianual, donde se fijen las prioridades de impulso de marca, promoción y apoyo a la comercialización por mercados, productos y segmentos de demanda en colaboración con las Comunidades Autónomas, los entes locales y el sector turístico.
+
+f) La elaboración de los Planes Operativos Anuales por mercados emisores, donde se fije el programa de actuación en materia de promoción y apoyo a la comercialización de productos turísticos en colaboración con las Comunidades Autónomas, los entes locales y el sector turístico.
+
+g) La gestión de un catálogo de servicios de marketing y conocimiento a disposición de las empresas turísticas y entes territoriales españoles.
+
+h) El ejercicio de las relaciones inmediatas con las Oficinas Españolas de Turismo y, en particular, la coordinación y el control de gestión de sus actividades.
+
+i) La gestión y control de los recursos humanos.
+
+j) La gestión y control de los recursos económicos, la formulación de las cuentas anuales así como la planificación y coordinación de los servicios informáticos del Instituto, incluyendo las actuaciones económicas, contractuales y administrativas necesarias para el funcionamiento del organismo, la gestión de carácter patrimonial o de inversiones, y el impulso y desarrollo a la aplicación de las tecnologías de la información para la mejora de la eficiencia de los procesos de gestión y prestación de servicios que realiza el Instituto.
+
+k) La gestión y explotación de los inmuebles adscritos al Instituto de Turismo de España (TURESPAÑA).
+
+l) Ejercer el control de eficacia respecto de la Sociedad Paradores de Turismo de España, Sociedad Anónima, e instruir a la misma respecto a las líneas de actuación estratégicas de la sociedad.
+
+3. Corresponde a la Dirección General del Instituto de Turismo de España, en relación con los órganos colegiados de ámbito turístico: La Presidencia de la Mesa de Directores de la Conferencia Sectorial del Turismo y la secretaría de dicha Conferencia Sectorial, la secretaría de la Comisión Interministerial de Turismo y una vocalía nata del Consejo Español del Turismo.
+
+4. La Dirección General del Instituto de Turismo de España (TURESPAÑA) se estructura en las siguientes unidades con nivel orgánico de subdirección general:
+
+a) La Subdirección General de Marketing Exterior del Turismo, que ejercerá las funciones referidas en el apartado 2.c).
+
+b) La Subdirección General de Conocimiento y Estudios Turísticos, que ejercerá las funciones referidas en el apartado 2.d).
+
+c) La Subdirección General de Estrategia y Servicios al Sector Turístico, que ejercerá las funciones referidas en el apartado 2.e); 2.f); 2g) y 2.h).
+
+d) La Subdirección General de Gestión Económico-Administrativa y Tecnologías de la Información que, ejercerá las funciones referidas en los apartados 2.i) y 2.j) y 2.k).
+
+5. Depende del Director General del Instituto de Turismo de España el Palacio de Exposiciones y Congresos de Madrid.
+
+<!-- ART:art-6 -->
+# Artículo 6. Consejerías de Turismo.
+
+Las Consejerías de Turismo son órganos técnicos especializados de las Misiones Diplomáticas de España, bajo la dependencia jerárquica del Embajador, sin perjuicio de que dependen orgánicamente de la Secretaría de Estado de Turismo a través del Instituto de Turismo de España (TURESPAÑA) y funcionalmente, a través del Director General del organismo, del Presidente del Instituto.
+
+<!-- ART:art-7 -->
+# Artículo 7. Régimen patrimonial del Instituto de Turismo de España (TURESPAÑA).
+
+El régimen patrimonial del Instituto de Turismo de España (TURESPAÑA) será el establecido para los organismos autónomos en la Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas.
+
+<!-- ART:art-8 -->
+# Artículo 8. Recursos económicos.
+
+Para el cumplimiento de sus fines, el Instituto de Turismo de España (TURESPAÑA) dispondrá de los siguientes recursos:
+
+a) Los créditos que anualmente se consignen a su favor en los Presupuestos Generales del Estado.
+
+b) Los bienes y derechos que constituyan su patrimonio y los productos y rentas de éste y de los bienes que tengan adscritos, o cuya administración y explotación tenga atribuida.
+
+A estos efectos, forman parte del patrimonio adscrito al Instituto de Turismo de España (TURESPAÑA) los bienes del patrimonio del Estado en los que desarrolla su actividad mercantil la sociedad estatal Paradores de Turismo de España, Sociedad Anónima, y han sido puestos a disposición por el Instituto.
+
+Asimismo, se atribuye y encomienda al Instituto de Turismo de España (TURESPAÑA) la utilización y eventual comercialización de las marcas de que sea titular el Estado para la promoción y difusión del turismo español.
+
+c) Los ingresos de derecho público o privado que le corresponda percibir y los que se produzcan como consecuencia de sus actividades de gestión y de explotación o por la prestación de sus servicios.
+
+d) Las subvenciones, aportaciones voluntarias o donaciones que concedan u otorguen a su favor otras entidades públicas y organismos o personas privadas.
+
+e) Cualesquiera otros recursos económicos, ordinarios o extraordinarios, que le puedan ser atribuidos.
+
+<!-- ART:art-9 -->
+# Artículo 9. Régimen económico y financiero.
+
+1. El régimen presupuestario, económico-financiero, de contabilidad, intervención y de control financiero del Instituto de Turismo de España (TURESPAÑA) será el establecido en la Ley 47/2003, de 26 de noviembre, General Presupuestaria.
+
+2. Sin perjuicio de las competencias de fiscalización atribuidas al Tribunal de Cuentas, el Instituto de Turismo de España (TURESPAÑA) estará sometido al control interno de su gestión económico-financiera, que será ejercido por la Intervención General de la Administración del Estado, a través de la Intervención Delegada en el mismo, en las condiciones y en los términos que establece la Ley 47/2003, de 26 de noviembre, para los organismos autónomos.
+
+<!-- ART:art-10 -->
+# Artículo 10. Régimen de contratación.
+
+El régimen de contratación del organismo autónomo Instituto de Turismo de España (TURESPAÑA) será el establecido en el Real Decreto Legislativo 3/2011, de 14 de noviembre, por el que se aprueba el texto refundido de la Ley de Contratos del Sector Público.
+
+<!-- ART:art-11 -->
+# Artículo 11. Régimen de personal.
+
+1. El personal del organismo autónomo Instituto de Turismo de España (TURESPAÑA) será funcionario o laboral, en los mismos términos que los establecidos para la Administración General del Estado.
+
+2. El personal funcionario del Instituto de Turismo de España (TURESPAÑA) se regirá por la Ley 7/2007, de 12 de abril, del Estatuto Básico del Empleado Público y demás normativa reguladora de los funcionarios públicos al servicio de la Administración General del Estado.
+
+3. El personal laboral del Instituto de Turismo de España (TURESPAÑA) se regirá por el Real Decreto Legislativo 1/1995, de 24 de marzo, por el que se aprueba el texto refundido del Estatuto de los Trabajadores y demás legislación laboral, por las normas convencionales aplicables al personal laboral de la Administración General del Estado y por los preceptos del Estatuto Básico del Empleado Público que así lo dispongan.

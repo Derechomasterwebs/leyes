@@ -132,5 +132,13 @@ window.BOE_SEARCH_SHARDS["gs"] = {
       "art-24",
       "Artículo 24. Gestión de seguridad por los suministrador"
     ]
+  ],
+  "gs84": [
+    [
+      "BOE-A-2013-4049",
+      "title1",
+      "art-1",
+      "Artículo 1. Establecimiento de una zona económica exclu"
+    ]
   ]
 };

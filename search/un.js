@@ -2177,6 +2177,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title8",
       "art-20",
       "Artículo 20. Medio propio instrumental y servicio técni"
+    ],
+    [
+      "BOE-A-2013-5670",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 22/1988, de 28"
     ]
   ],
   "uniformes": [
@@ -4519,6 +4525,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-114",
       "Artículo 114. Modificación de la Ley 56/2003, de 16 de "
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "universal": [
@@ -14077,6 +14089,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title6",
       "art-19",
       "Artículo 19. Contenido mínimo de los contratos."
+    ],
+    [
+      "BOE-A-2013-13426",
+      "title1",
+      "art-1",
+      "Artículo 1. Fomento del trabajo a tiempo parcial y de l"
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "unilaterales": [
@@ -15203,6 +15227,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-4",
       "Artículo 4. Uso de la factura electrónica en el sector "
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación del texto refundido de la Ley "
     ]
   ],
   "unanimemente": [
@@ -17873,6 +17903,36 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-4",
       "Artículo 4. Asignación del nivel mínimo de protección a"
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-2",
+      "Artículo 2. Medidas temporales aplicables en el Impuest"
+    ],
+    [
+      "BOE-A-2013-8187",
+      "title1",
+      "art-1",
+      "Artículo 1. Cotización a la Seguridad Social aplicable "
+    ],
+    [
+      "BOE-A-2013-8187",
+      "title5",
+      "art-39",
+      "Artículo 39. Modificación de la Ley 34/1998, de 7 de oc"
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2013-5670",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 22/1988, de 28"
     ]
   ],
   "universalidad": [
@@ -18363,6 +18423,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title7",
       "art-339",
       "Artículo 339. Régimen jurídico y concepto de abordaje."
+    ],
+    [
+      "BOE-A-2013-8567",
+      "title3",
+      "art-15",
+      "Artículo 15. Asistencia psicológica y financiera."
     ]
   ],
   "unitario": [
@@ -24485,6 +24551,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo tercero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2013-8563",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "unvicies": [
@@ -24923,6 +24995,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title6",
       "art-19",
       "Artículo 19. Contenido mínimo de los contratos."
+    ],
+    [
+      "BOE-A-2013-8191",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones de la Agencia Española de Medicam"
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "unit": [
@@ -27631,6 +27715,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-14",
       "Artículo 14. Especificaciones particulares de las insta"
+    ],
+    [
+      "BOE-A-2013-13425",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-2-2012-de-2",
+      "Artículo primero. Modificación de la Ley Orgánica 2/201"
     ]
   ],
   "unificar": [
@@ -28687,6 +28777,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "unificadas": [
@@ -29867,6 +29963,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-32",
       "Artículo 32. Régimen de las tarifas aeroportuarias."
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title5",
+      "art-23",
+      "Artículo 23. Tipo y cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title6",
+      "art-29",
+      "Artículo 29. Tipo y cuantía de las ayudas."
     ]
   ],
   "unifilar": [
@@ -30841,6 +30949,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title7",
       "art-195",
       "Artículo 195. Responsables de la infracción."
+    ],
+    [
+      "BOE-A-2013-5670",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 22/1988, de 28"
     ]
   ]
 };

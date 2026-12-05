@@ -9279,6 +9279,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title20",
       "art-2-16",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title6",
+      "art-47",
+      "Artículo 47. Exención por vida útil limitada."
+    ],
+    [
+      "BOE-A-2013-10950",
+      "title2",
+      "art-4",
+      "Artículo 4. Locales y almacenes."
     ]
   ],
   "huida": [
@@ -10077,6 +10089,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-59",
       "Artículo 59. Polvorines subterráneos."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "humanitaria": [
@@ -10619,6 +10637,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-11",
       "Artículo 11. Polizones."
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "huelgas": [
@@ -11429,6 +11453,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos para la matanza en las explotaci"
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "humanidades": [
@@ -11849,6 +11885,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "art-48",
       "Artículo 48. La Guardia Civil como instrumento de la ac"
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "humanidad": [
@@ -12013,6 +12055,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2013-11837",
+      "title1",
+      "art-5",
+      "Artículo 5. Medidas de fomento y protección en el ámbit"
     ]
   ],
   "humillen": [
@@ -13729,6 +13777,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
       "Artículo único. Modificación de la Ley 21/2013, de 9 de"
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title6",
+      "art-55",
+      "Artículo 55. Comunicación de información a la Comisión "
     ]
   ],
   "hubo": [
@@ -13931,6 +13985,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title16",
       "art-6-6",
       "Artículo 6. Exigencias para cada categoría."
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title5",
+      "art-20",
+      "Artículo 20. Actuaciones subvencionables."
     ]
   ],
   "hungria": [

@@ -160,5 +160,13 @@ window.BOE_SEARCH_SHARDS["pf"] = {
       "art-10-bis",
       "Artículo 10 bis. Determinación del coste de la energía "
     ]
+  ],
+  "pfc": [
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-5",
+      "Artículo 5. Impuesto sobre los Gases Fluorados de Efect"
+    ]
   ]
 };

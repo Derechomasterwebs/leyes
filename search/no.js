@@ -13015,6 +13015,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title2",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 2/1981, de 25 de mar"
     ]
   ],
   "notorio": [
@@ -28553,6 +28559,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
       "Artículo único. Modificación del texto refundido de la "
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title5",
+      "art-39",
+      "Artículo 39. Condiciones anormales de funcionamiento."
     ]
   ],
   "notificadas": [
@@ -34305,6 +34317,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title8",
       "art-78",
       "Artículo 78. Infracciones leves."
+    ],
+    [
+      "BOE-A-2013-6657",
+      "title3",
+      "art-15",
+      "Artículo 15. Competencias."
     ]
   ],
   "nombraran": [
@@ -35119,6 +35137,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title7",
       "art-44",
       "Artículo 44. Régimen presupuestario."
+    ],
+    [
+      "BOE-A-2013-8555",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "nomenclatura": [
@@ -35481,6 +35505,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 38/1992, de 28 de di"
     ]
   ],
   "normativos": [
@@ -47489,6 +47519,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-44",
       "Artículo 44. Secretario del Consejo General."
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 38/1992, de 28 de di"
     ]
   ],
   "nombradas": [
@@ -49411,6 +49447,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2013-6657",
+      "title3",
+      "art-19",
+      "Artículo 19. Estructura y organización."
     ]
   ],
   "nombrarlos": [
@@ -49531,6 +49573,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title6",
       "art-112",
       "Artículo 112. Resolución por causas establecidas en el "
+    ],
+    [
+      "BOE-A-2013-9680",
+      "title6",
+      "art-51",
+      "Artículo 51. Instrucción del procedimiento."
     ]
   ],
   "normalizadoras": [
@@ -49905,6 +49953,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-20",
       "Artículo 20. Bases y coordinación de la planificación g"
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title1",
+      "art-2",
+      "Artículo 2. Acreditación."
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title4",
+      "art-8",
+      "Artículo 8. Modificación del Real Decreto-ley 6/2012, d"
     ]
   ],
   "notificandolo": [
@@ -50723,6 +50783,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-37",
       "Artículo 37. Tramitación."
+    ],
+    [
+      "BOE-A-2013-8190",
+      "title1",
+      "art-4",
+      "Artículo 4. Procedimiento para la suscripción del conve"
     ]
   ],
   "nocivos": [
@@ -52119,6 +52185,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title7",
       "art-67",
       "Artículo 67. Transmisión parcial de activos y pasivos."
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title4",
+      "art-8",
+      "Artículo 8. Modificación del Real Decreto-ley 6/2012, d"
     ]
   ],
   "notoriedad": [
@@ -53079,6 +53151,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-9",
       "Artículo 9. Transmisión de acciones y participaciones e"
+    ],
+    [
+      "BOE-A-2013-5941",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-29-1994-de-24-de-nov",
+      "Artículo primero. Modificación de la Ley 29/1994, de 24"
+    ],
+    [
+      "BOE-A-2013-5941",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
     ]
   ],
   "notificase": [
@@ -53566,6 +53650,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
     ],
     [
       "BOE-A-2015-14082",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-8191",
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
@@ -54139,6 +54229,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-11",
       "Artículo 11. Inclusión, variación o exclusión de oficio"
+    ],
+    [
+      "BOE-A-2013-4290",
+      "title1",
+      "art-9",
+      "Artículo 9. Comunicación de la concesión de la etiqueta"
     ]
   ],
   "nominaciones": [
@@ -54421,6 +54517,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-11",
       "Artículo 11. Requisitos de información y presentación d"
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title5",
+      "art-37",
+      "Artículo 37. Periodicidad de las mediciones a la atmósf"
     ]
   ],
   "noroeste": [
@@ -54855,6 +54957,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-60",
       "Artículo 60. Presunción de conformidad de los organismo"
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "notada": [
@@ -55243,6 +55351,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-18",
       "Artículo 18. Planes empresariales de prevención y ecodi"
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title5",
+      "art-28",
+      "Artículo 28. Solicitud de autorización."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title5",
+      "art-35",
+      "Artículo 35. Residuos de la incineración."
     ]
   ],
   "novillas": [
@@ -55499,6 +55619,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title7",
       "art-143",
       "Artículo 143."
+    ],
+    [
+      "BOE-A-2013-8191",
+      "title4",
+      "art-9",
+      "Artículo 9. Obligaciones en relación con las sospechas "
+    ],
+    [
+      "BOE-A-2013-8191",
+      "title4",
+      "art-14",
+      "Artículo 14. Persona de contacto de farmacovigilancia."
     ]
   ],
   "nocion": [
@@ -56593,6 +56725,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-11",
       "Artículo 11. Sujeción al Código de Buenas Prácticas por"
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title4",
+      "art-8",
+      "Artículo 8. Modificación del Real Decreto-ley 6/2012, d"
     ]
   ],
   "nominen": [
@@ -56649,6 +56787,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-3",
       "Artículo 3. Gestión de la Organización por Procesos de "
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title5",
+      "art-37",
+      "Artículo 37. Periodicidad de las mediciones a la atmósf"
     ]
   ],
   "nomenclature": [
@@ -56715,6 +56859,22 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
       "Artículo único. Modificación del texto refundido de la "
+    ]
+  ],
+  "normalizarse": [
+    [
+      "BOE-A-2013-10949",
+      "title5",
+      "art-37",
+      "Artículo 37. Periodicidad de las mediciones a la atmósf"
+    ]
+  ],
+  "noroccidental": [
+    [
+      "BOE-A-2013-4049",
+      "title1",
+      "art-1",
+      "Artículo 1. Establecimiento de una zona económica exclu"
     ]
   ]
 };

@@ -10219,6 +10219,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title5",
       "art-97",
       "Artículo 97. Cumplimiento de las disposiciones de la Le"
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title6",
+      "art-27",
+      "Artículo 27. Condiciones particulares de los ámbitos y "
     ]
   ],
   "urbana": [
@@ -11577,6 +11583,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title4",
       "art-53",
       "Artículo 53. Extensión de la servidumbre de acceso al m"
+    ],
+    [
+      "BOE-A-2013-5670",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 22/1988, de 28"
     ]
   ],
   "urbanas": [
@@ -12759,6 +12771,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title3",
       "art-34",
       "Artículo 34. La red de coordinación."
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "urbanizado": [
@@ -13643,6 +13661,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title1",
       "articulo-segundo-definiciones",
       "Artículo segundo. Definiciones."
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación a la Ley 15/2012, de 27 de di"
     ]
   ],
   "urola": [

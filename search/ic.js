@@ -629,6 +629,12 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title1",
       "art-3",
       "Artículo 3. Composición."
+    ],
+    [
+      "BOE-A-2013-8555",
+      "title3",
+      "art-4",
+      "Artículo 4. Situaciones de preferencia."
     ]
   ],
   "icom": [

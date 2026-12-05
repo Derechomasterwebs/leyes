@@ -4091,6 +4091,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title7",
       "art-24",
       "Artículo 24. Metodología para la fijación de la retribu"
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "tasa": [
@@ -7611,6 +7617,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-34-bis",
       "Artículo 34 bis. Obligaciones de los establecimientos d"
+    ],
+    [
+      "BOE-A-2013-8191",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-8191",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones de las comunidades autónomas."
     ]
   ],
   "taquillas": [
@@ -8335,6 +8353,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-9",
       "Artículo 9. Funcionamiento."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title6",
+      "art-47",
+      "Artículo 47. Exención por vida útil limitada."
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "tacita": [
@@ -8757,6 +8787,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "tablon": [
@@ -9485,6 +9521,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-6",
       "Artículo 6. Presentación de iniciativas."
+    ],
+    [
+      "BOE-A-2013-5941",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
     ]
   ],
   "tablones": [
@@ -9643,6 +9685,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-19",
       "Artículo 19. Desarrollo de la subasta pública de los bi"
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title3",
+      "art-10-bis",
+      "Artículo 10 bis. Publicidad de la autorización ambienta"
     ]
   ],
   "tasacion": [
@@ -14261,6 +14309,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-158",
       "Artículo 158. Concurso para el otorgamiento de concesio"
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title2",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 2/1981, de 25 de mar"
     ]
   ],
   "tasadora": [
@@ -14475,6 +14529,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-3",
       "Artículo 3. Fines y funciones del Colegio."
+    ],
+    [
+      "BOE-A-2013-9680",
+      "title6",
+      "art-52",
+      "Artículo 52. Suspensión del procedimiento."
     ]
   ],
   "tarifa": [
@@ -15705,6 +15765,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-16",
       "Artículo 16. Solicitudes de pago y documentación a pres"
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title2",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 2/1981, de 25 de mar"
     ]
   ],
   "talonarios": [
@@ -16369,6 +16435,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-45",
       "Artículo 45. Otros documentos a bordo."
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-5",
+      "Artículo 5. Impuesto sobre los Gases Fluorados de Efect"
     ]
   ],
   "tarjetas": [
@@ -17109,6 +17181,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
       "Artículo único. Modificación del texto refundido de la "
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "talones": [
@@ -18217,6 +18295,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-47",
       "Artículo 47. Actuaciones sujetas a autorización."
+    ],
+    [
+      "BOE-A-2013-5670",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 22/1988, de 28"
     ]
   ],
   "tampones": [
@@ -18737,6 +18821,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title8",
       "art-103",
       "Artículo 103. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2013-11837",
+      "title1",
+      "art-4",
+      "Artículo 4. Participación y colaboración entre las Admi"
+    ],
+    [
+      "BOE-A-2013-11837",
+      "title1",
+      "art-5",
+      "Artículo 5. Medidas de fomento y protección en el ámbit"
     ]
   ],
   "tarjeta": [
@@ -20333,6 +20429,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "tableros": [
@@ -20383,6 +20485,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "tara": [
@@ -22831,6 +22939,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title9",
       "art-426",
       "Artículo 426. Comunicación del siniestro."
+    ],
+    [
+      "BOE-A-2013-7385",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito objetivo de aplicación."
     ]
   ],
   "tacha": [
@@ -23285,6 +23399,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-1",
       "Artículo 1. Reconocimiento mutuo de resoluciones penale"
+    ],
+    [
+      "BOE-A-2013-9680",
+      "title5",
+      "art-40",
+      "Artículo 40. Vivienda pública."
     ]
   ],
   "tasan": [
@@ -23305,6 +23425,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-1-2000-de-7-de-enero",
       "Artículo primero. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title3",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 1/2000, de 7 de ener"
     ]
   ],
   "tasaran": [
@@ -23361,6 +23487,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-1-2000-de-7-de-enero",
       "Artículo primero. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title3",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 1/2000, de 7 de ener"
     ]
   ],
   "tarificacion": [
@@ -23973,6 +24105,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title10",
       "art-93",
       "Artículo 93."
+    ],
+    [
+      "BOE-A-2013-11837",
+      "title1",
+      "art-5",
+      "Artículo 5. Medidas de fomento y protección en el ámbit"
     ]
   ],
   "tapa": [
@@ -24061,6 +24199,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-64",
       "Artículo 64. Almacenes superficiales y semienterrados."
+    ],
+    [
+      "BOE-A-2013-5670",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 22/1988, de 28"
     ]
   ],
   "talar": [
@@ -25019,6 +25163,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-17",
       "Artículo 17. Consorcio de Compensación de Seguros."
+    ],
+    [
+      "BOE-A-2013-9680",
+      "title4",
+      "art-29",
+      "Artículo 29. Tasación de daños materiales."
     ]
   ],
   "tantalio": [
@@ -25871,6 +26021,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-12",
       "Artículo 12. Signos externos de policía personal y aspe"
+    ],
+    [
+      "BOE-A-2013-8564",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones, peso y talla de las capturas."
+    ],
+    [
+      "BOE-A-2013-8564",
+      "title1",
+      "art-4",
+      "Artículo 4. Prohibiciones."
     ]
   ],
   "tallas": [
@@ -27433,6 +27595,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-13",
       "Artículo 13. Otros requisitos que deben cumplirse duran"
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "taludes": [
@@ -28107,6 +28275,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title7",
       "art-202",
       "Artículo 202. Multa para las infracciones leves."
+    ],
+    [
+      "BOE-A-2013-5670",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 22/1988, de 28"
     ]
   ],
   "tablero": [
@@ -28607,6 +28781,36 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title10",
       "art-93",
       "Artículo 93."
+    ],
+    [
+      "BOE-A-2013-11837",
+      "title1",
+      "art-1",
+      "Artículo 1. Concepto de Tauromaquia."
+    ],
+    [
+      "BOE-A-2013-11837",
+      "title1",
+      "art-2",
+      "Artículo 2. Tauromaquia como patrimonio cultural españo"
+    ],
+    [
+      "BOE-A-2013-11837",
+      "title1",
+      "art-3",
+      "Artículo 3. Deber de protección."
+    ],
+    [
+      "BOE-A-2013-11837",
+      "title1",
+      "art-4",
+      "Artículo 4. Participación y colaboración entre las Admi"
+    ],
+    [
+      "BOE-A-2013-11837",
+      "title1",
+      "art-5",
+      "Artículo 5. Medidas de fomento y protección en el ámbit"
     ]
   ],
   "talada": [
@@ -29133,6 +29337,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title7",
       "art-129",
       "Artículo 129."
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley Hipotecaria, Texto R"
     ]
   ],
   "tau": [

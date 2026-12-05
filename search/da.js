@@ -4475,6 +4475,24 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title6",
       "art-66",
       "Artículo 66. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2013-4462",
+      "title1",
+      "art-6",
+      "Artículo 6. Designación de los vocales."
+    ],
+    [
+      "BOE-A-2013-4463",
+      "title1",
+      "art-6",
+      "Artículo 6. Designación de los vocales."
     ]
   ],
   "datos": [
@@ -10661,6 +10679,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title4",
       "art-180",
       "Artículo 180. Destino de los cadáveres."
+    ],
+    [
+      "BOE-A-2013-8191",
+      "title5",
+      "art-19",
+      "Artículo 19. Procedimiento de urgencia de la Unión Euro"
     ]
   ],
   "dada": [
@@ -12343,6 +12367,66 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-8",
       "Artículo 8. Áreas."
+    ],
+    [
+      "BOE-A-2013-6484",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la norma."
+    ],
+    [
+      "BOE-A-2013-6484",
+      "title1",
+      "art-2",
+      "Artículo 2. Especialidades docentes del Cuerpo de Cated"
+    ],
+    [
+      "BOE-A-2013-6484",
+      "title1",
+      "art-4",
+      "Artículo 4. Asignación de materias en los estudios supe"
+    ],
+    [
+      "BOE-A-2013-6484",
+      "title1",
+      "art-6",
+      "Artículo 6. Impartición de determinadas materias de los"
+    ],
+    [
+      "BOE-A-2013-6485",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la norma."
+    ],
+    [
+      "BOE-A-2013-6485",
+      "title1",
+      "art-2",
+      "Artículo 2. Especialidades docentes."
+    ],
+    [
+      "BOE-A-2013-6485",
+      "title1",
+      "art-4",
+      "Artículo 4. Asignación de asignaturas en las enseñanzas"
+    ],
+    [
+      "BOE-A-2013-6485",
+      "title1",
+      "art-5",
+      "Artículo 5. Atribución docente del profesorado de enseñ"
+    ],
+    [
+      "BOE-A-2013-6485",
+      "title1",
+      "art-6",
+      "Artículo 6. Atribución docente del profesorado de enseñ"
+    ],
+    [
+      "BOE-A-2013-6485",
+      "title1",
+      "art-7",
+      "Artículo 7. Docencia en el Bachillerato."
     ]
   ],
   "darsele": [
@@ -12413,6 +12497,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title4",
       "art-29",
       "Artículo 29. Variantes."
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "dandoles": [
@@ -13601,6 +13691,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title5",
       "art-123",
       "Artículo 123. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title4",
+      "art-8",
+      "Artículo 8. Modificación del Real Decreto-ley 6/2012, d"
     ]
   ],
   "danosa": [
@@ -13793,6 +13889,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-8-bis",
       "Artículo 8 bis. Modificación de la resolución de conces"
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title4",
+      "art-25",
+      "Artículo 25. Medidas provisionales."
     ]
   ],
   "danar": [
@@ -15951,6 +16053,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-15",
       "Artículo 15. Actuaciones en relación con la financiació"
+    ],
+    [
+      "BOE-A-2013-9680",
+      "title4",
+      "art-25",
+      "Artículo 25. Alojamiento provisional."
     ]
   ],
   "dactilologico": [
@@ -16063,6 +16171,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-4-2",
       "Artículo 4. Instalación."
+    ],
+    [
+      "BOE-A-2013-4049",
+      "title1",
+      "art-1",
+      "Artículo 1. Establecimiento de una zona económica exclu"
     ]
   ],
   "davpvmr": [

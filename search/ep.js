@@ -1561,6 +1561,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title1",
       "art-5",
       "Artículo 5. Operaciones que afecten a dos o más comunid"
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 38/1992, de 28 de di"
     ]
   ],
   "epigrafe": [
@@ -3897,6 +3903,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title1",
       "art-4",
       "Artículo 4. Derechos de las personas cooperantes."
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "epitome": [
@@ -4369,6 +4381,14 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title9",
       "art-36",
       "Artículo 36. Cálculo del valor del incentivo a la reduc"
+    ]
+  ],
+  "epoxi": [
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ]
 };

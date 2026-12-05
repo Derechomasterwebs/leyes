@@ -21391,6 +21391,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-20",
       "Artículo 20. Organización."
+    ],
+    [
+      "BOE-A-2013-8187",
+      "title3",
+      "art-25",
+      "Artículo 25. Especialidades del Plan de ajuste."
     ]
   ],
   "autoempleo": [
@@ -34711,6 +34717,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-48",
       "Artículo 48. Derecho a la protección de datos personale"
+    ],
+    [
+      "BOE-A-2013-13425",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-2-2012-de-2",
+      "Artículo primero. Modificación de la Ley Orgánica 2/201"
     ]
   ],
   "auxiliar": [
@@ -35909,6 +35921,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-29",
       "Artículo 29. Atribuciones de los Vocales."
+    ],
+    [
+      "BOE-A-2013-6657",
+      "title3",
+      "art-14",
+      "Artículo 14. Composición."
     ]
   ],
   "ausentarse": [
@@ -39085,6 +39103,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-20",
       "Artículo 20. Finalidad de los Registros de Conductores."
+    ],
+    [
+      "BOE-A-2013-6657",
+      "title2",
+      "art-6",
+      "Artículo 6. Competencias."
+    ],
+    [
+      "BOE-A-2013-6657",
+      "title3",
+      "art-15",
+      "Artículo 15. Competencias."
     ]
   ],
   "auditadas": [
@@ -42065,6 +42095,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title7",
       "art-92",
       "Artículo 92. Subvenciones a las Entidades locales por s"
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-5",
+      "Artículo 5. Impuesto sobre los Gases Fluorados de Efect"
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "autentico": [
@@ -47101,6 +47143,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-31",
       "Artículo 31. Responsables del procedimiento de mediació"
+    ],
+    [
+      "BOE-A-2013-8567",
+      "title3",
+      "art-20",
+      "Artículo 20. Auditoría de los planes de asistencia a la"
     ]
   ],
   "automoviles": [
@@ -52839,6 +52887,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
       "Artículo único. Modificación de la Ley 58/2003, de 17 d"
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-5",
+      "Artículo 5. Impuesto sobre los Gases Fluorados de Efect"
     ]
   ],
   "autoturismos": [
@@ -54409,6 +54463,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2013-10950",
+      "title5",
+      "art-17",
+      "Artículo 17. Inclusión de un tercero en la autorización"
     ]
   ],
   "ausentado": [
@@ -54751,6 +54811,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title7",
       "art-92",
       "Artículo 92. Subvenciones a las Entidades locales por s"
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "autotutela": [
@@ -55015,6 +55081,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-g",
       "Artículo cuarto. Modificación del texto refundido de la"
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "auxiliado": [
@@ -55701,6 +55773,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title10",
       "art-44",
       "Artículo 44. Disposiciones generales en materia de insp"
+    ],
+    [
+      "BOE-A-2013-10950",
+      "title7",
+      "art-21",
+      "Artículo 21. Inspección."
     ]
   ],
   "ausente": [
@@ -56579,6 +56657,48 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2013-8048",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2013-8048",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-8048",
+      "title1",
+      "art-3",
+      "Artículo 3. Uso del logotipo."
+    ],
+    [
+      "BOE-A-2013-8048",
+      "title1",
+      "art-4",
+      "Artículo 4. Compatibilidad del logotipo raza autóctona "
+    ],
+    [
+      "BOE-A-2013-8048",
+      "title1",
+      "art-5",
+      "Artículo 5. Control de la veracidad de los productos pr"
+    ],
+    [
+      "BOE-A-2013-8048",
+      "title1",
+      "art-6",
+      "Artículo 6. Obligaciones de las asociaciones de criador"
+    ],
+    [
+      "BOE-A-2013-8048",
+      "title1",
+      "art-7",
+      "Artículo 7. Deber de información y publicidad por parte"
     ]
   ],
   "autorizan": [
@@ -59015,6 +59135,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-64",
       "Artículo 64. Duración, modificación, extinción y revoca"
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title3",
+      "art-13",
+      "Artículo 13. Cese temporal de la actividad y cierre de "
+    ],
+    [
+      "BOE-A-2013-5941",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2013-5670",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 22/1988, de 28"
     ]
   ],
   "autocartera": [
@@ -59409,6 +59547,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title8",
       "art-103",
       "Artículo 103. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title6",
+      "art-44",
+      "Artículo 44. Valores límite de emisión."
     ]
   ],
   "auna": [
@@ -59737,6 +59881,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-10",
       "Artículo 10. Liquidación y pago."
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-5",
+      "Artículo 5. Impuesto sobre los Gases Fluorados de Efect"
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación a la Ley 15/2012, de 27 de di"
     ]
   ],
   "aumentarse": [
@@ -60617,6 +60773,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-5",
+      "Artículo 5. Impuesto sobre los Gases Fluorados de Efect"
     ]
   ],
   "autoliquidadas": [
@@ -60961,6 +61123,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-1-2000-de-7-de-enero",
       "Artículo primero. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title6",
+      "art-44",
+      "Artículo 44. Valores límite de emisión."
     ]
   ],
   "ausentes": [
@@ -62137,6 +62305,36 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-47",
       "Artículo 47. Actuaciones sujetas a autorización."
+    ],
+    [
+      "BOE-A-2013-8048",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2013-8048",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-8048",
+      "title1",
+      "art-3",
+      "Artículo 3. Uso del logotipo."
+    ],
+    [
+      "BOE-A-2013-8048",
+      "title1",
+      "art-4",
+      "Artículo 4. Compatibilidad del logotipo raza autóctona "
+    ],
+    [
+      "BOE-A-2013-8048",
+      "title1",
+      "art-6",
+      "Artículo 6. Obligaciones de las asociaciones de criador"
     ]
   ],
   "aularios": [
@@ -62579,6 +62777,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-12",
       "Artículo 12. Planes de emergencia interior o de autopro"
+    ],
+    [
+      "BOE-A-2013-8567",
+      "title1",
+      "art-3",
+      "Artículo 3. Coordinación y cooperación en la aplicación"
     ]
   ],
   "autoestima": [
@@ -63059,6 +63263,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
       "Artículo único. Modificación del texto refundido de la "
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title5",
+      "art-36",
+      "Artículo 36. Mediciones."
     ]
   ],
   "autocontratacion": [
@@ -64563,6 +64773,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-4",
       "Artículo 4. Entidades que pueden ser autorizadas como c"
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-5",
+      "Artículo 5. Impuesto sobre los Gases Fluorados de Efect"
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "auditables": [
@@ -64873,6 +65095,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-16",
       "Artículo 16. Programas específicos de verificación o co"
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "autenticado": [
@@ -65027,6 +65255,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-12",
       "Artículo 12. La Estrategia Española de Apoyo Activo al "
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title6",
+      "art-27",
+      "Artículo 27. Condiciones particulares de los ámbitos y "
     ]
   ],
   "autista": [
@@ -67567,6 +67801,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-45",
       "Artículo 45. Condiciones fiscales aplicables a los muni"
+    ],
+    [
+      "BOE-A-2013-7063",
+      "title2",
+      "art-26",
+      "Artículo 26. Condiciones aplicables con carácter genera"
     ]
   ],
   "autoidentificacion": [
@@ -68185,6 +68425,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title8",
       "art-53",
       "Artículo 53. Acceso a la información catastral protegid"
+    ],
+    [
+      "BOE-A-2013-7537",
+      "title4",
+      "art-10",
+      "Artículo 10. Derechos de los Académicos y Académicas de"
+    ],
+    [
+      "BOE-A-2013-7537",
+      "title4",
+      "art-14",
+      "Artículo 14. Derechos y obligaciones de los Académicos "
     ]
   ],
   "autoservicio": [

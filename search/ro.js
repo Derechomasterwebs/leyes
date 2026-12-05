@@ -283,6 +283,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-5",
       "Artículo 5. La Dirección General de Políticas de Apoyo "
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2013-7062",
+      "title2",
+      "art-2",
+      "Artículo 2. Ejes de la asignación tributaria del Impues"
     ]
   ],
   "rol": [
@@ -567,6 +579,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "articulo-quinto-modificacion-del-texto-refundido-de-la-ley-d",
       "Artículo quinto. Modificación del texto refundido de la"
+    ],
+    [
+      "BOE-A-2013-8564",
+      "title1",
+      "art-7",
+      "Artículo 7. Documentación."
     ]
   ],
   "rojo": [
@@ -833,6 +851,78 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-2013-9680",
+      "title7",
+      "art-62",
+      "Artículo 62. Descripción de las condecoraciones."
+    ],
+    [
+      "BOE-A-2013-8564",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2013-8564",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones, peso y talla de las capturas."
+    ],
+    [
+      "BOE-A-2013-8564",
+      "title1",
+      "art-3",
+      "Artículo 3. Normas técnicas."
+    ],
+    [
+      "BOE-A-2013-8564",
+      "title1",
+      "art-4",
+      "Artículo 4. Prohibiciones."
+    ],
+    [
+      "BOE-A-2013-8564",
+      "title1",
+      "art-5",
+      "Artículo 5. Autorizaciones y requisitos."
+    ],
+    [
+      "BOE-A-2013-8564",
+      "title1",
+      "art-6",
+      "Artículo 6. Solicitudes."
+    ],
+    [
+      "BOE-A-2013-8564",
+      "title1",
+      "art-7",
+      "Artículo 7. Documentación."
+    ],
+    [
+      "BOE-A-2013-8564",
+      "title1",
+      "art-13",
+      "Artículo 13. Libro de registro del coral rojo."
+    ],
+    [
+      "BOE-A-2013-8564",
+      "title1",
+      "art-14",
+      "Artículo 14. Primera venta."
+    ],
+    [
+      "BOE-A-2013-8564",
+      "title1",
+      "art-15",
+      "Artículo 15. Comisión de seguimiento."
+    ],
+    [
+      "BOE-A-2013-8564",
+      "title1",
+      "art-17",
+      "Artículo 17. Comunicación de datos."
     ]
   ],
   "rotacion": [
@@ -1243,6 +1333,30 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-5",
       "Artículo 5. Composición del Pleno."
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title4",
+      "art-14",
+      "Artículo 14. Objeto del programa."
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title4",
+      "art-15",
+      "Artículo 15. Viviendas de alquiler en rotación y de alq"
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title4",
+      "art-17",
+      "Artículo 17. Ayudas y procedimiento de concesión de la "
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title4",
+      "art-18",
+      "Artículo 18. Arrendatarios."
     ]
   ],
   "roles": [
@@ -1599,6 +1713,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-2-bis",
       "Artículo 2 bis. Comisión Paritaria."
+    ],
+    [
+      "BOE-A-2013-10369",
+      "title2",
+      "art-2",
+      "Artículo 2. Composición y adscripción."
     ]
   ],
   "robos": [
@@ -2455,6 +2575,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-6",
       "Artículo 6. Condiciones de seguridad y habitabilidad pa"
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "rotatorio": [
@@ -2589,6 +2715,24 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-14",
       "Artículo 14. Composición y organización."
+    ],
+    [
+      "BOE-A-2013-6657",
+      "title3",
+      "art-11",
+      "Artículo 11. Composición."
+    ],
+    [
+      "BOE-A-2013-6657",
+      "title3",
+      "art-14",
+      "Artículo 14. Composición."
+    ],
+    [
+      "BOE-A-2013-6657",
+      "title3",
+      "art-16",
+      "Artículo 16. Presidente."
     ]
   ],
   "rotulacion": [
@@ -3609,6 +3753,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title16",
       "art-5-6",
       "Artículo 5. Características generales de los almacenes."
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "rodante": [
@@ -3869,6 +4019,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title7",
       "art-34",
       "Artículo 34. Afectación del importe de las tasas y los "
+    ],
+    [
+      "BOE-A-2013-8187",
+      "title4",
+      "art-36",
+      "Artículo 36. Prestación de los servicios de transporte "
     ]
   ],
   "rodado": [
@@ -4311,6 +4467,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-20",
       "Artículo 20. Artículos pirotécnicos con una finalidad e"
+    ],
+    [
+      "BOE-A-2013-8048",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "rotaciones": [
@@ -4535,6 +4703,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-28",
       "Artículo 28. El Consejo Superior de Cooperación para el"
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "rocas": [
@@ -5243,6 +5417,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-22",
       "Artículo 22. Estudio geológico-geotécnico del emplazami"
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "rosarios": [

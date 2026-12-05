@@ -7091,6 +7091,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "art-9-bis",
       "Artículo 9 bis. Registro de permanencia de los animales"
+    ],
+    [
+      "BOE-A-2013-10950",
+      "title5",
+      "art-16",
+      "Artículo 16. Autorización de los almacenes de medicamen"
     ]
   ],
   "nie": [
@@ -7557,6 +7563,18 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "articulo-segundo-modificacion-del-codigo-civil",
       "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2013-9680",
+      "title3",
+      "art-6",
+      "Artículo 6. Titulares."
+    ],
+    [
+      "BOE-A-2013-9680",
+      "title7",
+      "art-60",
+      "Artículo 60. Grados y concesión."
     ]
   ],
   "ninas": [
@@ -8759,6 +8777,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title2",
       "art-8",
       "Artículo 8. Requisitos para el control adicional de las"
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "nieve": [
@@ -9179,6 +9203,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "niepi": [
@@ -9831,6 +9861,48 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title38",
       "art-7-10",
       "Artículo 7. Control de temperaturas."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title6",
+      "art-46",
+      "Artículo 46. Plan nacional transitorio."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title6",
+      "art-47",
+      "Artículo 47. Exención por vida útil limitada."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title6",
+      "art-48",
+      "Artículo 48. Pequeñas redes aisladas."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title6",
+      "art-49",
+      "Artículo 49. Instalaciones de calefacción urbana."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title6",
+      "art-55",
+      "Artículo 55. Comunicación de información a la Comisión "
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "niif": [
@@ -9985,6 +10057,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title2",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "nivel3": [
@@ -10049,6 +10127,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "nitrosilo": [
@@ -10199,6 +10283,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "art-3",
       "Artículo 3. Aguas afectadas por la contaminación por ni"
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "nitrogenadas": [
@@ -10721,6 +10811,30 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title3",
       "art-6",
       "Artículo 6. Pruebas relativas al grado de integración e"
+    ]
+  ],
+  "nitricos": [
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ]
+  ],
+  "nitrosos": [
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ]
+  ],
+  "nitrilos": [
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ]
 };

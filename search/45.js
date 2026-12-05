@@ -57,6 +57,12 @@ window.BOE_SEARCH_SHARDS["45"] = {
       "title1",
       "art-9",
       "Artículo 9. Créditos vinculantes."
+    ],
+    [
+      "BOE-A-2013-7062",
+      "title3",
+      "art-5",
+      "Artículo 5. Concesión de suplementos de créditos en el "
     ]
   ],
   "456d": [
@@ -127,6 +133,12 @@ window.BOE_SEARCH_SHARDS["45"] = {
       "title1",
       "art-8",
       "Artículo 8. Créditos vinculantes."
+    ],
+    [
+      "BOE-A-2013-7062",
+      "title3",
+      "art-5",
+      "Artículo 5. Concesión de suplementos de créditos en el "
     ]
   ],
   "453c": [
@@ -167,6 +179,14 @@ window.BOE_SEARCH_SHARDS["45"] = {
       "title1",
       "art-9",
       "Artículo 9. Créditos vinculantes."
+    ]
+  ],
+  "456a": [
+    [
+      "BOE-A-2013-7062",
+      "title3",
+      "art-5",
+      "Artículo 5. Concesión de suplementos de créditos en el "
     ]
   ]
 };

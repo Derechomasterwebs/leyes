@@ -4775,6 +4775,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title7",
       "art-372",
       "Artículo 372. Deber de balizamiento y de prevención de "
+    ],
+    [
+      "BOE-A-2013-5670",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 22/1988, de 28"
     ]
   ],
   "bancarios": [
@@ -5299,6 +5305,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-2",
       "Artículo 2. Definición, finalidad y normativa aplicable"
+    ],
+    [
+      "BOE-A-2013-7063",
+      "title2",
+      "art-24",
+      "Artículo 24. Medidas de apoyo en relación con el régime"
     ]
   ],
   "baja": [
@@ -9863,6 +9875,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-14",
       "Artículo 14. Especificaciones particulares de las insta"
+    ],
+    [
+      "BOE-A-2013-8187",
+      "title1",
+      "art-16",
+      "Artículo 16. Base de datos común de ofertas, demandas d"
     ]
   ],
   "basara": [
@@ -13369,6 +13387,54 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-5",
       "Artículo 5. Competencias de la Agencia Estatal de Segur"
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title4",
+      "art-23",
+      "Artículo 23. Planificación de la inspección ambiental."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title4",
+      "art-25",
+      "Artículo 25. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title5",
+      "art-37",
+      "Artículo 37. Periodicidad de las mediciones a la atmósf"
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title6",
+      "art-50",
+      "Artículo 50. Almacenamiento geológico de dióxido de car"
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title6",
+      "art-55",
+      "Artículo 55. Comunicación de información a la Comisión "
+    ],
+    [
+      "BOE-A-2013-8191",
+      "title4",
+      "art-8",
+      "Artículo 8. Sistema de farmacovigilancia del titular de"
+    ],
+    [
+      "BOE-A-2013-8191",
+      "title5",
+      "art-19",
+      "Artículo 19. Procedimiento de urgencia de la Unión Euro"
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "basicas": [
@@ -15795,6 +15861,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-9",
       "Artículo 9. Composición."
+    ],
+    [
+      "BOE-A-2013-8563",
+      "title3",
+      "art-10",
+      "Artículo 10. Representatividad de una organización de p"
     ]
   ],
   "baremar": [
@@ -17813,6 +17885,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2013-13425",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-2-2012-de-2",
+      "Artículo primero. Modificación de la Ley Orgánica 2/201"
     ]
   ],
   "bajas": [
@@ -23735,6 +23813,24 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title8",
       "art-82",
       "Artículo 82. Medidas cautelares en el procedimiento san"
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title3",
+      "art-10-bis",
+      "Artículo 10 bis. Publicidad de la autorización ambienta"
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2013-4826",
+      "title1",
+      "art-6",
+      "Artículo 6. Solicitud y emisión del certificado acredit"
     ]
   ],
   "bastaran": [
@@ -26319,6 +26415,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-40",
       "Artículo 40. Requisitos de los patronos."
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title3",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 1/2000, de 7 de ener"
     ]
   ],
   "basaran": [
@@ -26825,6 +26927,30 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-64",
       "Artículo 64. Duración, modificación, extinción y revoca"
+    ],
+    [
+      "BOE-A-2013-13425",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-2-2012-de-2",
+      "Artículo primero. Modificación de la Ley Orgánica 2/201"
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title3",
+      "art-10",
+      "Artículo 10. Contenido de la autorización ambiental int"
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title7",
+      "art-60",
+      "Artículo 60. Control de las emisiones."
+    ],
+    [
+      "BOE-A-2013-8191",
+      "title5",
+      "art-16",
+      "Artículo 16. Modificación de la autorización por motivo"
     ]
   ],
   "bastantes": [
@@ -27785,6 +27911,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title11",
       "art-511",
       "Artículo 511. Ejecución."
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title3",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 1/2000, de 7 de ener"
     ]
   ],
   "basen": [
@@ -28057,6 +28189,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-3",
       "Artículo 3. Información que se publicará a través de la"
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "bandas": [
@@ -30247,6 +30385,30 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title7",
       "art-30",
       "Artículo 30. Pagos por estudios de acceso y conexión a "
+    ],
+    [
+      "BOE-A-2013-9680",
+      "title3",
+      "art-10",
+      "Artículo 10. Cuantías."
+    ],
+    [
+      "BOE-A-2013-9680",
+      "title4",
+      "art-29",
+      "Artículo 29. Tasación de daños materiales."
+    ],
+    [
+      "BOE-A-2013-8564",
+      "title1",
+      "art-8",
+      "Artículo 8. Criterios de valoración y alcance de la aut"
+    ],
+    [
+      "BOE-A-2013-8564",
+      "title1",
+      "art-9",
+      "Artículo 9. Instrucción del procedimiento."
     ]
   ],
   "barnices": [
@@ -32841,6 +33003,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-8",
       "Artículo 8. Fecha de efecto de la amortización de Notar"
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title6",
+      "art-25",
+      "Artículo 25. Objeto del programa."
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title9",
+      "art-37",
+      "Artículo 37. Objeto del programa."
     ]
   ],
   "barrio": [
@@ -33311,6 +33485,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-69",
       "Artículo 69. Aportación económica de la Universidad."
+    ],
+    [
+      "BOE-A-2013-8564",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones, peso y talla de las capturas."
     ]
   ],
   "banarse": [
@@ -33863,6 +34043,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-3",
       "Artículo 3. Bienes de dominio público marítimo-terrestr"
+    ],
+    [
+      "BOE-A-2013-5670",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 22/1988, de 28"
     ]
   ],
   "bateas": [
@@ -34353,6 +34539,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
       "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2013-5941",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
     ]
   ],
   "baterias": [
@@ -34535,6 +34727,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-6",
       "Artículo 6. Cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title6",
+      "art-42",
+      "Artículo 42. Ámbito de aplicación."
     ]
   ],
   "bajada": [
@@ -34921,6 +35119,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title7",
       "art-3-3",
       "Artículo 3. Requisitos esenciales."
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "basura": [
@@ -36645,6 +36849,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-9",
       "Artículo 9. Patrón local de pesca."
+    ],
+    [
+      "BOE-A-2013-5670",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 22/1988, de 28"
     ]
   ],
   "bajura": [
@@ -37389,6 +37599,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "barriletes": [

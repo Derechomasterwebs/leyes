@@ -79,6 +79,42 @@ window.BOE_SEARCH_SHARDS["mt"] = {
       "title2",
       "art-12",
       "Artículo 12. Reducción de emisiones en la explotación."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title2",
+      "art-3",
+      "Artículo 3. Técnicas emergentes."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title3",
+      "art-10",
+      "Artículo 10. Contenido de la autorización ambiental int"
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title3",
+      "art-15",
+      "Artículo 15. Procedimiento simplificado de modificación"
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title3",
+      "art-16",
+      "Artículo 16. Procedimiento de revisión de la autorizaci"
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title6",
+      "art-44",
+      "Artículo 44. Valores límite de emisión."
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "mtds": [

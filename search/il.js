@@ -391,6 +391,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title8",
       "art-223",
       "Artículo 223. Ejercicio de las competencias por la Admi"
+    ],
+    [
+      "BOE-A-2013-10950",
+      "title2",
+      "art-4",
+      "Artículo 4. Locales y almacenes."
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title5",
+      "art-20",
+      "Artículo 20. Actuaciones subvencionables."
     ]
   ],
   "ilicitas": [
@@ -2807,6 +2819,24 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title9",
       "art-172",
       "Artículo 172. Disposición de los bienes decomisados."
+    ],
+    [
+      "BOE-A-2013-10950",
+      "title3",
+      "art-8",
+      "Artículo 8. Obligaciones generales de los almacenes may"
+    ],
+    [
+      "BOE-A-2013-10950",
+      "title4",
+      "art-11",
+      "Artículo 11. Requisitos."
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "ilegalidad": [
@@ -3001,6 +3031,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title7",
       "art-195",
       "Artículo 195. Responsables de la infracción."
+    ],
+    [
+      "BOE-A-2013-5670",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 22/1988, de 28"
     ]
   ],
   "ilimitada": [
@@ -3707,6 +3743,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title8",
       "art-121",
       "Artículo 121. Honores, tratamiento y protocolo."
+    ],
+    [
+      "BOE-A-2013-9680",
+      "title7",
+      "art-61",
+      "Artículo 61. Carácter de las condecoraciones y tratamie"
     ]
   ],
   "illes": [
@@ -5409,6 +5451,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-20",
       "Artículo 20. Matrícula."
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "ilicitamente": [
@@ -5519,6 +5567,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "ilustrada": [
@@ -6075,6 +6129,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title6",
       "art-52",
       "Artículo 52. Condecoraciones."
+    ],
+    [
+      "BOE-A-2013-9680",
+      "title7",
+      "art-60",
+      "Artículo 60. Grados y concesión."
     ]
   ],
   "iluminante": [
@@ -6315,6 +6375,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title3",
       "art-13",
       "Artículo 13. Derechos de los Académicos y Académicas."
+    ],
+    [
+      "BOE-A-2013-9680",
+      "title7",
+      "art-61",
+      "Artículo 61. Carácter de las condecoraciones y tratamie"
     ]
   ],
   "ilusoria": [
@@ -6459,6 +6525,14 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "art-5",
       "Artículo 5. Amortización de Notarías."
+    ]
+  ],
+  "ileso": [
+    [
+      "BOE-A-2013-9680",
+      "title6",
+      "art-51",
+      "Artículo 51. Instrucción del procedimiento."
     ]
   ]
 };

@@ -36063,6 +36063,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-5",
       "Artículo 5. Solicitudes de autorización de uso."
+    ],
+    [
+      "BOE-A-2013-10950",
+      "title5",
+      "art-17",
+      "Artículo 17. Inclusión de un tercero en la autorización"
     ]
   ],
   "fileteado": [
@@ -36657,6 +36663,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-50",
       "Artículo 50. Calidad de servicio."
+    ],
+    [
+      "BOE-A-2013-8048",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "fijan": [
@@ -40573,6 +40585,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-17",
       "Artículo 17. Títulos profesionales básicos y sus efecto"
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación del texto refundido de la Ley "
     ]
   ],
   "firmeza": [
@@ -51527,6 +51545,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-180",
       "Artículo 180. Destino de los cadáveres."
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title4",
+      "art-16",
+      "Artículo 16. Beneficiarios de las ayudas. Régimen de pr"
     ]
   ],
   "fijo": [
@@ -56151,6 +56175,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-16",
       "Artículo 16. Documentación y puesta en servicio de las "
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title1",
+      "art-5",
+      "Artículo 5. Financiación del Plan."
     ]
   ],
   "finiquito": [
@@ -56395,6 +56425,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios del sistema."
+    ],
+    [
+      "BOE-A-2013-7385",
+      "title4",
+      "art-17",
+      "Artículo 17. Mecanismos de repercusión de las responsab"
     ]
   ],
   "finalizo": [
@@ -57535,6 +57571,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-27",
       "Artículo 27. Designación y cese del Presidente."
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación a la Ley 15/2012, de 27 de di"
     ]
   ],
   "fijando": [
@@ -60907,6 +60949,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-9",
       "Artículo 9. Requisitos de los proyectos."
+    ],
+    [
+      "BOE-A-2013-13425",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-2-2012-de-2",
+      "Artículo primero. Modificación de la Ley Orgánica 2/201"
     ]
   ],
   "firmante": [
@@ -61365,6 +61413,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-1",
       "Artículo 1. Concesión de la nacionalidad española por c"
+    ],
+    [
+      "BOE-A-2013-8187",
+      "title3",
+      "art-33",
+      "Artículo 33. Modificación de la Ley 3/2004, de 29 de di"
     ]
   ],
   "fiscalizacion": [
@@ -62915,6 +62969,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title8",
       "art-20",
       "Artículo 20. Medio propio instrumental y servicio técni"
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2013-7063",
+      "title2",
+      "art-25",
+      "Artículo 25. Financiación del remanente negativo de tes"
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title2",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 2/1981, de 25 de mar"
     ]
   ],
   "firmara": [
@@ -63879,6 +63951,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
       "Artículo único. Modificación de la Ley 58/2003, de 17 d"
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación del texto refundido de la Ley "
     ]
   ],
   "figuras": [
@@ -64595,6 +64673,30 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-88",
       "Artículo 88. Documentos a aportar con el proyecto básic"
+    ],
+    [
+      "BOE-A-2013-8048",
+      "title1",
+      "art-4",
+      "Artículo 4. Compatibilidad del logotipo raza autóctona "
+    ],
+    [
+      "BOE-A-2013-7537",
+      "title3",
+      "art-5",
+      "Artículo 5. Actividades de la Academia."
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "fiscalia": [
@@ -66069,6 +66171,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title6",
       "art-186",
       "Artículo 186. Constitución de fianza definitiva."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title3",
+      "art-15",
+      "Artículo 15. Procedimiento simplificado de modificación"
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "firman": [
@@ -66349,6 +66463,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-14",
       "Artículo 14. Funciones de los miembros de la Junta de G"
+    ],
+    [
+      "BOE-A-2013-13425",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-2-2012-de-2",
+      "Artículo primero. Modificación de la Ley Orgánica 2/201"
+    ],
+    [
+      "BOE-A-2013-11935",
+      "title1",
+      "art-6",
+      "Artículo 6. Relaciones institucionales."
+    ],
+    [
+      "BOE-A-2013-11935",
+      "title2",
+      "art-23",
+      "Artículo 23. Opiniones emitidas por la Autoridad Indepe"
     ]
   ],
   "financiarlas": [
@@ -67193,6 +67325,36 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-5",
       "Artículo 5. Solicitudes de autorización de uso."
+    ],
+    [
+      "BOE-A-2013-8191",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-8191",
+      "title3",
+      "art-6",
+      "Artículo 6. Participación de los profesionales sanitari"
+    ],
+    [
+      "BOE-A-2013-8191",
+      "title4",
+      "art-12",
+      "Artículo 12. Obligaciones de evaluación continuada de l"
+    ],
+    [
+      "BOE-A-2013-8191",
+      "title5",
+      "art-17",
+      "Artículo 17. Modificaciones urgentes por razones de seg"
+    ],
+    [
+      "BOE-A-2013-8191",
+      "title5",
+      "art-20",
+      "Artículo 20. Medidas administrativas derivadas del proc"
     ]
   ],
   "fichas": [
@@ -67675,6 +67837,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-80",
       "Artículo 80. Registro de usos del dominio público marít"
+    ],
+    [
+      "BOE-A-2013-8191",
+      "title3",
+      "art-6",
+      "Artículo 6. Participación de los profesionales sanitari"
+    ],
+    [
+      "BOE-A-2013-8191",
+      "title5",
+      "art-21",
+      "Artículo 21. Medidas cautelares."
     ]
   ],
   "finalizados": [
@@ -68043,6 +68217,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-19-1994-de-6-de-julio-",
       "Artículo único. Modificación de la Ley 19/1994, de 6 de"
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title5",
+      "art-19",
+      "Artículo 19. Objeto del programa."
     ]
   ],
   "fiabilidad": [
@@ -70401,6 +70581,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-64",
       "Artículo 64. Duración, modificación, extinción y revoca"
+    ],
+    [
+      "BOE-A-2013-5670",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 22/1988, de 28"
     ]
   ],
   "financiado": [
@@ -71057,6 +71243,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title6",
       "art-21",
       "Artículo 21. Extensión de las redes de distribución."
+    ],
+    [
+      "BOE-A-2013-12321",
+      "title1",
+      "art-9",
+      "Artículo 9. Extinción y suspensión de la ayuda."
+    ],
+    [
+      "BOE-A-2013-9680",
+      "title3",
+      "art-11",
+      "Artículo 11. Calificación de las lesiones."
     ]
   ],
   "figurando": [
@@ -72577,6 +72775,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
       "Artículo único. Modificación de la Ley 58/2003, de 17 d"
+    ],
+    [
+      "BOE-A-2013-9680",
+      "title6",
+      "art-48",
+      "Artículo 48. Iniciación del procedimiento. Forma y luga"
     ]
   ],
   "fisicamente": [
@@ -72975,6 +73179,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
       "Artículo único. Modificación del texto refundido de la "
+    ],
+    [
+      "BOE-A-2013-5670",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 22/1988, de 28"
     ]
   ],
   "financien": [
@@ -73757,6 +73967,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-2",
       "Artículo 2. Autoridades en las que se desconcentra."
+    ],
+    [
+      "BOE-A-2013-13425",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-2-2012-de-2",
+      "Artículo primero. Modificación de la Ley Orgánica 2/201"
     ]
   ],
   "figurase": [
@@ -76529,6 +76745,30 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title7",
       "art-25",
       "Artículo 25. Criterios para la determinación de los pag"
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2013-7063",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito objetivo de aplicación."
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title6",
+      "art-30",
+      "Artículo 30. Gestión de las subvenciones."
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title9",
+      "art-40",
+      "Artículo 40. Gestión de las subvenciones."
     ]
   ],
   "finca": [
@@ -77625,6 +77865,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-19-1994-de-6-de-julio-",
       "Artículo único. Modificación de la Ley 19/1994, de 6 de"
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación del texto refundido de la Ley "
     ]
   ],
   "fitosanitario": [
@@ -78769,6 +79015,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title6",
       "art-62",
       "Artículo 62. Reducción de las rentas procedentes de det"
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación del texto refundido de la Ley "
     ]
   ],
   "firmadas": [
@@ -79365,6 +79617,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-5",
       "Artículo 5. Formato de las facturas electrónicas y su f"
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title4",
+      "art-24",
+      "Artículo 24. Documentación de la labor inspectora, su n"
+    ],
+    [
+      "BOE-A-2013-10950",
+      "title3",
+      "art-8",
+      "Artículo 8. Obligaciones generales de los almacenes may"
     ]
   ],
   "filatelico": [
@@ -79625,6 +79889,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-113",
       "Artículo 113. Autorizaciones de explotación de servicio"
+    ],
+    [
+      "BOE-A-2013-13035",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación de la entidad ADIF-Alta Velocidad."
     ]
   ],
   "finalizada": [
@@ -84195,6 +84465,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-23",
       "Artículo 23. Normas generales de las evaluaciones para "
+    ],
+    [
+      "BOE-A-2013-7063",
+      "title1",
+      "art-18",
+      "Artículo 18. Especialidades del Plan de ajuste."
     ]
   ],
   "figuracion": [
@@ -84797,6 +85073,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-3",
       "Artículo 3. Normas complementarias para la producción, "
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "finas": [
@@ -84883,6 +85165,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-5",
       "Artículo 5. Información alimentaria."
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "fiscalizando": [
@@ -85285,6 +85573,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-10",
       "Artículo 10. Aseguramiento a favor de entidades financi"
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title4",
+      "art-8",
+      "Artículo 8. Modificación del Real Decreto-ley 6/2012, d"
     ]
   ],
   "filtros": [
@@ -85635,6 +85929,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "fina": [
@@ -86699,6 +86999,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-2",
       "Artículo 2. Requisitos y procedimiento."
+    ],
+    [
+      "BOE-A-2013-9680",
+      "title6",
+      "art-52",
+      "Artículo 52. Suspensión del procedimiento."
     ]
   ],
   "fiscalizado": [
@@ -89221,6 +89527,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title8",
       "art-32",
       "Artículo 32. Funciones del organismo que ejecute el IFG"
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title7",
+      "art-31",
+      "Artículo 31. Colaboración público-privada."
     ]
   ],
   "fidedigno": [
@@ -89679,6 +89991,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-3",
       "Artículo 3. Bienes de dominio público marítimo-terrestr"
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title7",
+      "art-57",
+      "Artículo 57. Prohibición de la eliminación de residuos."
+    ],
+    [
+      "BOE-A-2013-5670",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 22/1988, de 28"
     ]
   ],
   "fiduciaria": [
@@ -90019,6 +90343,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-16",
       "Artículo 16. Finalización anticipada de las actuaciones"
+    ],
+    [
+      "BOE-A-2013-7385",
+      "title4",
+      "art-15",
+      "Artículo 15. Reconocimiento de la responsabilidad."
     ]
   ],
   "finalizadores": [
@@ -90239,6 +90569,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-9",
       "Artículo 9. Defectos."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "filtrantes": [
@@ -90473,6 +90809,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "articulo-segundo-modificacion-del-codigo-civil",
       "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2013-5941",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-29-1994-de-24-de-nov",
+      "Artículo primero. Modificación de la Ley 29/1994, de 24"
     ]
   ],
   "fisiologicos": [
@@ -92803,6 +93145,22 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-91",
       "Artículo 91. Contenido del proyecto."
+    ]
+  ],
+  "filtrados": [
+    [
+      "BOE-A-2013-10949",
+      "title7",
+      "art-57",
+      "Artículo 57. Prohibición de la eliminación de residuos."
+    ]
+  ],
+  "fibrosas": [
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ]
 };

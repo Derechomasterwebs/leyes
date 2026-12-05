@@ -8515,6 +8515,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
       "Artículo único. Modificación de la Ley de Enjuiciamient"
+    ],
+    [
+      "BOE-A-2013-8563",
+      "title2",
+      "art-5",
+      "Artículo 5. Establecimiento de circunscripciones económ"
     ]
   ],
   "quality": [
@@ -8893,6 +8899,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title8",
       "art-399",
       "Artículo 399. Límites especiales."
+    ],
+    [
+      "BOE-A-2013-7170",
+      "title1",
+      "art-4",
+      "Artículo 4. Cuantía de las subvenciones."
     ]
   ],
   "quorum": [
@@ -13067,6 +13079,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-123",
       "Artículo 123. Medios para prevenir y combatir la contam"
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title5",
+      "art-35",
+      "Artículo 35. Residuos de la incineración."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title6",
+      "art-44",
+      "Artículo 44. Valores límite de emisión."
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "quioscos": [
@@ -13293,6 +13323,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-147",
       "Artículo 147. Mantenimiento o retirada de las obras e i"
+    ],
+    [
+      "BOE-A-2013-3199",
+      "title2",
+      "art-2",
+      "Artículo 2. Modificación de la disposición adicional qu"
     ]
   ],
   "queja": [
@@ -16107,6 +16143,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-14",
       "Artículo 14. Especificaciones particulares de las insta"
+    ],
+    [
+      "BOE-A-2013-7063",
+      "title1",
+      "art-18",
+      "Artículo 18. Especialidades del Plan de ajuste."
     ]
   ],
   "quebrantos": [
@@ -17587,6 +17629,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-9",
       "Artículo 9. Requerimientos a los trabajadores para reco"
+    ],
+    [
+      "BOE-A-2013-8187",
+      "title1",
+      "art-6",
+      "Artículo 6. Régimen de cotización por contingencias pro"
     ]
   ],
   "quedo": [
@@ -19583,6 +19631,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title8",
       "art-31",
       "Artículo 31. Obligaciones de información."
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "quaterdecies": [
@@ -20265,6 +20319,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-11",
       "Artículo 11. Mecánico naval."
+    ],
+    [
+      "BOE-A-2013-8563",
+      "title3",
+      "art-11",
+      "Artículo 11. Extensión de normas en circunscripciones e"
     ]
   ],
   "quisiera": [
@@ -20357,6 +20417,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-3",
       "Artículo 3. Requisitos mínimos de las organizaciones de"
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title4",
+      "art-24",
+      "Artículo 24. Documentación de la labor inspectora, su n"
     ]
   ],
   "querella": [
@@ -21249,6 +21315,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-48",
       "Artículo 48. Indemnizaciones por daños y perjuicios."
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "quebrantado": [
@@ -21443,6 +21515,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-1-2000-de-7-de-enero",
       "Artículo primero. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title3",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 1/2000, de 7 de ener"
     ]
   ],
   "quorums": [
@@ -21627,6 +21705,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-26",
       "Artículo 26. Convenios y moratorias."
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-2",
+      "Artículo 2. Medidas temporales aplicables en el Impuest"
     ]
   ],
   "quimica": [
@@ -22319,6 +22403,36 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title6",
       "art-19",
       "Artículo 19. Convalidaciones y exenciones."
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-5",
+      "Artículo 5. Impuesto sobre los Gases Fluorados de Efect"
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 38/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title5",
+      "art-30",
+      "Artículo 30. Entrega y recepción de los residuos."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title6",
+      "art-42",
+      "Artículo 42. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "quimico": [
@@ -22993,6 +23107,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-19",
       "Artículo 19. Especificaciones técnicas para el seguimie"
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title7",
+      "art-60",
+      "Artículo 60. Control de las emisiones."
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "quiebra": [
@@ -23979,6 +24105,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-20",
       "Artículo 20. Otorgamiento de licencias previas de funci"
+    ],
+    [
+      "BOE-A-2013-9680",
+      "title5",
+      "art-32",
+      "Artículo 32. Tratamientos médicos y asistencia sanitari"
     ]
   ],
   "queriendo": [
@@ -24395,6 +24527,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title26",
       "art-1128",
       "Artículo 1128."
+    ],
+    [
+      "BOE-A-2013-5941",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-29-1994-de-24-de-nov",
+      "Artículo primero. Modificación de la Ley 29/1994, de 24"
     ]
   ],
   "quedare": [
@@ -24633,6 +24771,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-5",
       "Artículo 5. Riesgos comerciales."
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-2",
+      "Artículo 2. Medidas temporales aplicables en el Impuest"
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title4",
+      "art-8",
+      "Artículo 8. Modificación del Real Decreto-ley 6/2012, d"
     ]
   ],
   "quebrantare": [
@@ -24793,6 +24943,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title5",
+      "art-26",
+      "Artículo 26. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title5",
+      "art-31",
+      "Artículo 31. Condiciones de diseño, equipamiento, const"
     ]
   ],
   "quieren": [
@@ -24911,6 +25073,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-12-2",
       "Artículo 12. Obligaciones de las usuarias y usuarios."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title5",
+      "art-31",
+      "Artículo 31. Condiciones de diseño, equipamiento, const"
     ]
   ],
   "querida": [
@@ -25179,6 +25347,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title28",
       "art-13-4",
       "Artículo 13. Instalaciones de seguridad."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "quebrante": [
@@ -25885,6 +26059,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-49",
       "Artículo 49. Incentivos comerciales."
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "quedasen": [
@@ -26269,6 +26449,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-190",
       "Artículo 190."
+    ],
+    [
+      "BOE-A-2013-7063",
+      "title2",
+      "art-22",
+      "Artículo 22. Medidas de apoyo en el ámbito de la partic"
     ]
   ],
   "quehaceres": [
@@ -27377,6 +27563,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title5",
+      "art-28",
+      "Artículo 28. Solicitud de autorización."
     ]
   ],
   "queman": [

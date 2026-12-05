@@ -637,6 +637,12 @@ window.BOE_SEARCH_SHARDS["ht"] = {
       "title3",
       "art-8",
       "Artículo 8. Modificación de las condiciones y cancelaci"
+    ],
+    [
+      "BOE-A-2013-9680",
+      "title6",
+      "art-48",
+      "Artículo 48. Iniciación del procedimiento. Forma y luga"
     ]
   ],
   "http": [
@@ -801,6 +807,12 @@ window.BOE_SEARCH_SHARDS["ht"] = {
       "title1",
       "articulo-unico-modificacion-de-la-cuantia-de-la-tasa-por-ins",
       "Artículo único. Modificación de la cuantía de la tasa p"
+    ],
+    [
+      "BOE-A-2013-7170",
+      "title1",
+      "art-5",
+      "Artículo 5. Solicitud de las subvenciones."
     ]
   ],
   "htm": [

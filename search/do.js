@@ -13831,6 +13831,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-42",
       "Artículo 42. Aplicación de resultados."
+    ],
+    [
+      "BOE-A-2013-5670",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 22/1988, de 28"
     ]
   ],
   "dotaran": [
@@ -21249,6 +21255,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title6",
       "art-25",
       "Artículo 25. Seguimiento del cumplimiento de la polític"
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "domingos": [
@@ -23191,6 +23203,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-31",
       "Artículo 31. Informe de gobierno corporativo e informe "
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title6",
+      "art-54",
+      "Artículo 54. Instalaciones de combustión con caldera mi"
     ]
   ],
   "dota": [
@@ -24717,6 +24735,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-8",
       "Artículo 8. Matanza para consumo doméstico privado."
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "doctrina": [
@@ -26441,6 +26465,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-14",
       "Artículo 14. Director de Coordinación."
+    ],
+    [
+      "BOE-A-2013-7537",
+      "title7",
+      "art-33",
+      "Artículo 33. Otros instrumentos."
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title10",
+      "art-42",
+      "Artículo 42. Tipo y cuantía de las ayudas."
     ]
   ],
   "documentar": [
@@ -26929,6 +26965,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "domiciliado": [
@@ -28649,6 +28691,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-39",
       "Artículo 39. Hecho imponible."
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "documentaran": [
@@ -29727,6 +29775,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-27",
       "Artículo 27. Designación y cese del Presidente."
+    ],
+    [
+      "BOE-A-2013-11935",
+      "title3",
+      "art-24",
+      "Artículo 24. Presidente de la Autoridad Independiente d"
     ]
   ],
   "dominadas": [
@@ -31799,6 +31853,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-5",
       "Artículo 5. Pleno."
+    ],
+    [
+      "BOE-A-2013-6657",
+      "title3",
+      "art-19",
+      "Artículo 19. Estructura y organización."
     ]
   ],
   "documentado": [
@@ -33245,6 +33305,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "donativos": [
@@ -35783,6 +35849,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-132",
       "Artículo 132. Contenido del documento de constitución."
+    ],
+    [
+      "BOE-A-2013-5941",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title5",
+      "art-20",
+      "Artículo 20. Actuaciones subvencionables."
     ]
   ],
   "doctrinal": [
@@ -36629,6 +36707,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2013-11935",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y naturaleza de la Autoridad Indep"
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title5",
+      "art-34",
+      "Artículo 34. Valores límite de emisión a las aguas."
     ]
   ],
   "dora": [
@@ -39091,6 +39181,30 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-21",
       "Artículo 21. Inspecciones."
+    ],
+    [
+      "BOE-A-2013-5670",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 22/1988, de 28"
+    ],
+    [
+      "BOE-A-2013-4462",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones del Consejo."
+    ],
+    [
+      "BOE-A-2013-4463",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones del Consejo."
+    ],
+    [
+      "BOE-A-2013-3901",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones del Consejo."
     ]
   ],
   "donatario": [
@@ -39673,6 +39787,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-19",
       "Artículo 19. Registro central de colegiados."
+    ],
+    [
+      "BOE-A-2013-7063",
+      "title2",
+      "art-26",
+      "Artículo 26. Condiciones aplicables con carácter genera"
     ]
   ],
   "dolencias": [
@@ -40201,6 +40321,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-17",
       "Artículo 17. Obligación de remisión de las facturas."
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "domiciliarias": [
@@ -41295,6 +41421,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title40",
       "art-21-6",
       "Artículo 21. Recipientes de dosificación."
+    ],
+    [
+      "BOE-A-2013-10950",
+      "title1",
+      "art-3",
+      "Artículo 3. Garantía de abastecimiento."
     ]
   ],
   "domesticas": [
@@ -42189,6 +42321,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-15",
       "Artículo 15. Inventario de las carreteras del Estado."
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title4",
+      "art-15",
+      "Artículo 15. Viviendas de alquiler en rotación y de alq"
     ]
   ],
   "doctoradas": [
@@ -42395,6 +42533,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-4",
       "Artículo 4. Emblemas y distintivos."
+    ],
+    [
+      "BOE-A-2013-9680",
+      "title7",
+      "art-62",
+      "Artículo 62. Descripción de las condecoraciones."
     ]
   ],
   "doradas": [
@@ -44563,6 +44707,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "articulo-unico-abdicacion-de-su-majestad-el-rey-don-juan-car",
       "Artículo único. Abdicación de Su Majestad el Rey Don Ju"
+    ],
+    [
+      "BOE-A-2013-9680",
+      "title7",
+      "art-61",
+      "Artículo 61. Carácter de las condecoraciones y tratamie"
     ]
   ],
   "domiciliaciones": [
@@ -44635,6 +44785,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-155",
       "Artículo 155."
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "domiciliarse": [
@@ -44685,6 +44841,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-124",
       "Artículo 124."
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "dobladas": [
@@ -44911,6 +45073,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-42",
       "Artículo 42."
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "dormir": [
@@ -44933,6 +45101,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-32",
       "Artículo 32. Citas y reseñas e ilustración con fines ed"
+    ],
+    [
+      "BOE-A-2013-8567",
+      "title2",
+      "art-7",
+      "Artículo 7. Persona de contacto con las víctimas y sus "
+    ],
+    [
+      "BOE-A-2013-8567",
+      "title2",
+      "art-9",
+      "Artículo 9. Folleto de orientación y planes de asistenc"
     ]
   ],
   "doctorandos": [
@@ -45301,6 +45481,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-11",
       "Artículo 11. Beneficiarios."
+    ],
+    [
+      "BOE-A-2013-9680",
+      "title7",
+      "art-62",
+      "Artículo 62. Descripción de las condecoraciones."
     ]
   ],
   "dotes": [
@@ -46105,6 +46291,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2013-9680",
+      "title7",
+      "art-61",
+      "Artículo 61. Carácter de las condecoraciones y tratamie"
     ]
   ],
   "donarse": [
@@ -46271,6 +46463,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-93",
       "Artículo 93. Insignias."
+    ],
+    [
+      "BOE-A-2013-9680",
+      "title7",
+      "art-62",
+      "Artículo 62. Descripción de las condecoraciones."
     ]
   ],
   "domi": [
@@ -46445,6 +46643,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "articulo-undecimo-modificacion-del-reglamento-de-instalacion",
       "Artículo undécimo. Modificación del Reglamento de insta"
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-5",
+      "Artículo 5. Impuesto sobre los Gases Fluorados de Efect"
     ]
   ],
   "doctrinas": [

@@ -21283,6 +21283,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación de la Ley 38/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2013-7062",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 38/1992, de 28 de di"
     ]
   ],
   "publicitarias": [
@@ -24963,6 +24969,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-16",
       "Artículo 16. Atraque, amarre y fondeo de buques inactiv"
+    ],
+    [
+      "BOE-A-2013-6657",
+      "title3",
+      "art-14",
+      "Artículo 14. Composición."
     ]
   ],
   "publicado": [
@@ -28183,6 +28195,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-15",
       "Artículo 15. Funciones de la Presidencia del Consejo Ge"
+    ],
+    [
+      "BOE-A-2013-8048",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "puntual": [
@@ -29779,6 +29803,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-13",
       "Artículo 13. Informe de seguimiento intermedio e inform"
+    ],
+    [
+      "BOE-A-2013-8556",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 39/2003, de 17 de no"
     ]
   ],
   "publicandose": [
@@ -32815,6 +32845,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title7",
       "art-37",
       "Artículo 37. Publicaciones."
+    ],
+    [
+      "BOE-A-2013-7385",
+      "title4",
+      "art-15",
+      "Artículo 15. Reconocimiento de la responsabilidad."
     ]
   ],
   "punibles": [
@@ -35263,6 +35299,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-1-2000-de-7-de-enero",
       "Artículo primero. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title3",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 1/2000, de 7 de ener"
     ]
   ],
   "puntuacion": [
@@ -36681,6 +36723,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title6",
       "art-15",
       "Artículo 15. Contrato de puesta a disposición."
+    ],
+    [
+      "BOE-A-2013-11935",
+      "title1",
+      "art-7",
+      "Artículo 7. Independencia funcional."
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title4",
+      "art-8",
+      "Artículo 8. Modificación del Real Decreto-ley 6/2012, d"
     ]
   ],
   "puentes": [
@@ -37351,6 +37405,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-81",
       "Artículo 81. Publicidad."
+    ],
+    [
+      "BOE-A-2013-8048",
+      "title1",
+      "art-3",
+      "Artículo 3. Uso del logotipo."
     ]
   ],
   "publicitario": [
@@ -38373,6 +38433,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-98",
       "Artículo 98. Almacenes auxiliares asociados a talleres."
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-5",
+      "Artículo 5. Impuesto sobre los Gases Fluorados de Efect"
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "puntuales": [
@@ -38723,6 +38795,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-4",
       "Artículo 4. Reuniones por medios electrónicos."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title5",
+      "art-38",
+      "Artículo 38. Periodicidad de las mediciones de las emis"
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "punible": [
@@ -40103,6 +40187,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-2",
       "Artículo 2. Fuentes e interpretación."
+    ],
+    [
+      "BOE-A-2013-8563",
+      "title5",
+      "art-16",
+      "Artículo 16. Régimen aplicable, y órganos competentes."
+    ],
+    [
+      "BOE-A-2013-5941",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title3",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 1/2000, de 7 de ener"
     ]
   ],
   "publiquen": [
@@ -41521,6 +41623,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 38/1992, de 28 de di"
     ]
   ],
   "pusiere": [
@@ -43523,6 +43631,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title7",
       "art-202",
       "Artículo 202. Multa para las infracciones leves."
+    ],
+    [
+      "BOE-A-2013-5670",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 22/1988, de 28"
     ]
   ],
   "publicaren": [
@@ -43667,6 +43781,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-3",
       "Artículo 3. Función pública de secretaría."
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "puntualizar": [
@@ -44343,6 +44463,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title6",
+      "art-44",
+      "Artículo 44. Valores límite de emisión."
     ]
   ],
   "pubicas": [
@@ -44675,6 +44801,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-4",
       "Artículo 4. Materias primas."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title6",
+      "art-44",
+      "Artículo 44. Valores límite de emisión."
     ]
   ],
   "putrefaccion": [
@@ -45561,6 +45699,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title5",
+      "art-26",
+      "Artículo 26. Ámbito de aplicación."
     ]
   ],
   "pulido": [

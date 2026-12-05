@@ -223,6 +223,12 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title1",
       "art-2",
       "Artículo 2. Mantenimiento del poder adquisitivo de las "
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title4",
+      "art-17",
+      "Artículo 17. Ayudas y procedimiento de concesión de la "
     ]
   ],
   "iprem": [
@@ -603,6 +609,48 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title2",
       "art-6",
       "Artículo 6. Destino de los ingresos."
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title1",
+      "art-1",
+      "Artículo 1. Suspensión de los lanzamientos sobre vivien"
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title1",
+      "art-5",
+      "Artículo 5. Financiación del Plan."
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title1",
+      "art-6",
+      "Artículo 6. Beneficiarios."
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title3",
+      "art-11",
+      "Artículo 11. Beneficiarios."
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title3",
+      "art-12",
+      "Artículo 12. Gestión, cuantía, plazo y acceso a las ayu"
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title4",
+      "art-14",
+      "Artículo 14. Objeto del programa."
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title5",
+      "art-21",
+      "Artículo 21. Condiciones particulares de las actuacione"
     ]
   ],
   "ipeem": [

@@ -1599,6 +1599,78 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title36",
       "art-8-9",
       "Artículo 8. Condiciones de almacenamiento."
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-5",
+      "Artículo 5. Impuesto sobre los Gases Fluorados de Efect"
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title5",
+      "art-29",
+      "Artículo 29. Contenido de las autorizaciones."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title6",
+      "art-42",
+      "Artículo 42. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title6",
+      "art-44",
+      "Artículo 44. Valores límite de emisión."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title6",
+      "art-45",
+      "Artículo 45. Índice de desulfuración."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title6",
+      "art-46",
+      "Artículo 46. Plan nacional transitorio."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title6",
+      "art-47",
+      "Artículo 47. Exención por vida útil limitada."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title6",
+      "art-49",
+      "Artículo 49. Instalaciones de calefacción urbana."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title6",
+      "art-54",
+      "Artículo 54. Instalaciones de combustión con caldera mi"
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title6",
+      "art-55",
+      "Artículo 55. Comunicación de información a la Comisión "
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "azulejos": [
@@ -1625,6 +1697,12 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "azud": [
@@ -1757,6 +1835,12 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title7",
       "art-43",
       "Artículo 43. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title5",
+      "art-20",
+      "Artículo 20. Actuaciones subvencionables."
     ]
   ],
   "azucareros": [

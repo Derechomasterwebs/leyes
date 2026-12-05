@@ -7967,6 +7967,36 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-2013-9680",
+      "title7",
+      "art-60",
+      "Artículo 60. Grados y concesión."
+    ],
+    [
+      "BOE-A-2013-9680",
+      "title7",
+      "art-61",
+      "Artículo 61. Carácter de las condecoraciones y tratamie"
+    ],
+    [
+      "BOE-A-2013-9680",
+      "title7",
+      "art-62",
+      "Artículo 62. Descripción de las condecoraciones."
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2013-7062",
+      "title2",
+      "art-2",
+      "Artículo 2. Ejes de la asignación tributaria del Impues"
     ]
   ],
   "crean": [
@@ -8677,6 +8707,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-45",
       "Artículo 45. Reconocimiento de los complementos para mí"
+    ],
+    [
+      "BOE-A-2013-8187",
+      "title2",
+      "art-19",
+      "Artículo 19. Modificación de la Ley 24/1988, de 28 de j"
     ]
   ],
   "crudo": [
@@ -9039,6 +9075,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-20",
       "Artículo 20. Excepción para las cooperativas."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title6",
+      "art-44",
+      "Artículo 44. Valores límite de emisión."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title6",
+      "art-46",
+      "Artículo 46. Plan nacional transitorio."
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "cruzados": [
@@ -15939,6 +15993,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-6",
       "Artículo 6. Programas de armamento y material."
+    ],
+    [
+      "BOE-A-2013-8187",
+      "title2",
+      "art-19",
+      "Artículo 19. Modificación de la Ley 24/1988, de 28 de j"
+    ],
+    [
+      "BOE-A-2013-6657",
+      "title3",
+      "art-12",
+      "Artículo 12. Competencias."
     ]
   ],
   "cree": [
@@ -16367,6 +16433,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title6",
       "art-22",
       "Artículo 22. Subcomités de Seguimiento del uso de franj"
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "creados": [
@@ -18393,6 +18465,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-13",
       "Artículo 13. Resolución."
+    ],
+    [
+      "BOE-A-2013-11837",
+      "title1",
+      "art-1",
+      "Artículo 1. Concepto de Tauromaquia."
+    ],
+    [
+      "BOE-A-2013-11837",
+      "title1",
+      "art-5",
+      "Artículo 5. Medidas de fomento y protección en el ámbit"
     ]
   ],
   "crueldad": [
@@ -20403,6 +20487,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-31",
       "Artículo 31. Informe de gobierno corporativo e informe "
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title7",
+      "art-31",
+      "Artículo 31. Colaboración público-privada."
     ]
   ],
   "criticas": [
@@ -26947,6 +27037,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-9",
       "Artículo 9. Actualización de datos de la tarjeta de mov"
+    ],
+    [
+      "BOE-A-2013-11837",
+      "title1",
+      "art-1",
+      "Artículo 1. Concepto de Tauromaquia."
     ]
   ],
   "criminalizacion": [
@@ -28021,6 +28117,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-13",
       "Artículo 13. Criterios objetivos de otorgamiento, ponde"
+    ],
+    [
+      "BOE-A-2013-8048",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-8048",
+      "title1",
+      "art-3",
+      "Artículo 3. Uso del logotipo."
+    ],
+    [
+      "BOE-A-2013-8048",
+      "title1",
+      "art-6",
+      "Artículo 6. Obligaciones de las asociaciones de criador"
     ]
   ],
   "criadoras": [
@@ -29375,6 +29489,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title23",
       "art-613",
       "Artículo 613."
+    ],
+    [
+      "BOE-A-2013-9576",
+      "title1",
+      "art-2",
+      "Artículo 2. Certificados de profesionalidad que se esta"
     ]
   ],
   "credibilidad": [
@@ -30743,6 +30863,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title6",
+      "art-42",
+      "Artículo 42. Ámbito de aplicación."
     ]
   ],
   "criptograficos": [
@@ -31527,6 +31653,30 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-7",
       "Artículo 7. Indicaciones facultativas para la categoría"
+    ]
+  ],
+  "cresiduo": [
+    [
+      "BOE-A-2013-10949",
+      "title6",
+      "art-45",
+      "Artículo 45. Índice de desulfuración."
+    ]
+  ],
+  "crearlo": [
+    [
+      "BOE-A-2013-7063",
+      "title1",
+      "art-18",
+      "Artículo 18. Especialidades del Plan de ajuste."
+    ]
+  ],
+  "cromico": [
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ]
 };

@@ -2381,6 +2381,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title4",
       "art-58",
       "Artículo 58. Limitaciones sobre los yacimientos de árid"
+    ],
+    [
+      "BOE-A-2013-7062",
+      "title2",
+      "art-4",
+      "Artículo 4. Régimen de colaboración entre las entidades"
     ]
   ],
   "onomastica": [

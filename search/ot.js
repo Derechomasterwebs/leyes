@@ -6661,6 +6661,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-8",
       "Artículo 8. Acreditación de la identidad de los ciudada"
+    ],
+    [
+      "BOE-A-2013-9680",
+      "title7",
+      "art-61",
+      "Artículo 61. Carácter de las condecoraciones y tratamie"
     ]
   ],
   "otorgue": [
@@ -9803,6 +9809,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos para la matanza en las explotaci"
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title3",
+      "art-13",
+      "Artículo 13. Cese temporal de la actividad y cierre de "
     ]
   ],
   "otorgaron": [
@@ -10191,6 +10203,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "art-6",
       "Artículo 6. Modificación de la Ley 7/1996, de 15 de ene"
+    ],
+    [
+      "BOE-A-2013-5670",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 22/1988, de 28"
     ]
   ],
   "otorgandole": [
@@ -10663,6 +10681,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-7",
       "Artículo 7. Remisión de la escritura de constitución al"
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley Hipotecaria, Texto R"
     ]
   ],
   "otorgaran": [
@@ -13721,6 +13745,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "otorgarseles": [

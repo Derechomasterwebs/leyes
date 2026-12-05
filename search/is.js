@@ -1679,6 +1679,24 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title2",
       "art-11",
       "Artículo 11. Normas técnicas."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title7",
+      "art-60",
+      "Artículo 60. Control de las emisiones."
+    ],
+    [
+      "BOE-A-2013-8048",
+      "title1",
+      "art-5",
+      "Artículo 5. Control de la veracidad de los productos pr"
+    ],
+    [
+      "BOE-A-2013-5670",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 22/1988, de 28"
     ]
   ],
   "isla": [
@@ -4371,6 +4389,14 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title3",
       "art-6",
       "Artículo 6. Gestión del depósito legal de las publicaci"
+    ]
+  ],
+  "isocianatos": [
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ]
 };

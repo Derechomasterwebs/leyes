@@ -19,6 +19,12 @@ window.BOE_SEARCH_SHARDS["cb"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-8187",
+      "title5",
+      "art-41",
+      "Artículo 41. Objetivos obligatorios mínimos de venta o "
     ]
   ],
   "cbrl": [
@@ -51,6 +57,14 @@ window.BOE_SEARCH_SHARDS["cb"] = {
       "title4",
       "art-17",
       "Artículo 17. Estructuras de espacio aéreo asociadas a l"
+    ]
+  ],
+  "cbg": [
+    [
+      "BOE-A-2013-8187",
+      "title5",
+      "art-41",
+      "Artículo 41. Objetivos obligatorios mínimos de venta o "
     ]
   ]
 };

@@ -583,6 +583,12 @@ window.BOE_SEARCH_SHARDS["cn"] = {
       "title2",
       "art-11",
       "Artículo 11. Contenido y elaboración del listado de emp"
+    ],
+    [
+      "BOE-A-2013-13426",
+      "title1",
+      "art-4",
+      "Artículo 4. Concreción del requisito de procedencia de "
     ]
   ],
   "cnig": [

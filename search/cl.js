@@ -12111,6 +12111,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-3",
       "Artículo 3. Tensiones nominales. Clasificación de las i"
+    ],
+    [
+      "BOE-A-2013-5670",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 22/1988, de 28"
     ]
   ],
   "clases": [
@@ -13855,6 +13861,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-11",
       "Artículo 11. Especificaciones técnico-administrativas d"
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "clandestinamente": [
@@ -14741,6 +14753,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-9",
       "Artículo 9. Naturaleza y ejecución de las resoluciones."
+    ],
+    [
+      "BOE-A-2013-4826",
+      "title1",
+      "art-3",
+      "Artículo 3. Cobertura de la responsabilidad civil media"
     ]
   ],
   "clara": [
@@ -18541,6 +18559,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-13",
       "Artículo 13. Concesión de la moratoria."
+    ],
+    [
+      "BOE-A-2013-8187",
+      "title5",
+      "art-39",
+      "Artículo 39. Modificación de la Ley 34/1998, de 7 de oc"
     ]
   ],
   "claras": [
@@ -19983,6 +20007,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title11",
       "art-207",
       "Artículo 207. Denegación del reconocimiento y ejecución"
+    ],
+    [
+      "BOE-A-2013-10494",
+      "title1",
+      "art-2",
+      "Artículo 2. Retribuciones durante la realización del cu"
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title5",
+      "art-40",
+      "Artículo 40. Verificación del valor de eficiencia energ"
     ]
   ],
   "clasificado": [
@@ -23321,6 +23357,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-13",
       "Artículo 13. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title5",
+      "art-20",
+      "Artículo 20. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title6",
+      "art-26",
+      "Artículo 26. Actuaciones subvencionables."
     ]
   ],
   "clinicas": [
@@ -28329,6 +28377,36 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title23",
       "art-31-2",
       "Artículo 31. Revisiones antes de la puesta en servicio."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title5",
+      "art-29",
+      "Artículo 29. Contenido de las autorizaciones."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title5",
+      "art-31",
+      "Artículo 31. Condiciones de diseño, equipamiento, const"
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title5",
+      "art-32",
+      "Artículo 32. Autorización para cambiar las condiciones "
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title7",
+      "art-57",
+      "Artículo 57. Prohibición de la eliminación de residuos."
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "clones": [
@@ -29457,6 +29535,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-9",
       "Artículo 9. Ajustes en la cantidad de derechos de emisi"
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "cl50": [
@@ -29863,6 +29947,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-5",
       "Artículo 5. Objetivos de gestión."
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "clonacion": [
@@ -30023,6 +30113,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-17",
       "Artículo 17. Acceso a la ayuda."
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title3",
+      "art-12",
+      "Artículo 12. Gestión, cuantía, plazo y acceso a las ayu"
     ]
   ],
   "cl2011m": [
@@ -30259,6 +30355,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-32",
       "Artículo 32. Toma de captación."
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "clupeidae": [
@@ -30485,6 +30587,20 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-6",
       "Artículo 6. Contenido del Plan General de Residuos Radi"
+    ]
+  ],
+  "clorhidrico": [
+    [
+      "BOE-A-2013-10949",
+      "title7",
+      "art-57",
+      "Artículo 57. Prohibición de la eliminación de residuos."
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ]
 };

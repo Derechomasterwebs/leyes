@@ -10351,6 +10351,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
       "Artículo único. Modificación del texto refundido de la "
+    ],
+    [
+      "BOE-A-2013-5670",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 22/1988, de 28"
     ]
   ],
   "certificado": [
@@ -12841,6 +12847,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-1",
       "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title6",
+      "art-26",
+      "Artículo 26. Actuaciones subvencionables."
     ]
   ],
   "cerdas": [
@@ -12879,6 +12891,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-4",
       "Artículo 4. Presentación de la canal."
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "cerdo": [
@@ -13183,6 +13201,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-3",
       "Artículo 3. Clasificación obligatoria de canales y exce"
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title3",
+      "art-10",
+      "Artículo 10. Contenido de la autorización ambiental int"
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title4",
+      "art-22",
+      "Artículo 22. Labor de inspección ambiental."
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "certificacion": [
@@ -14593,6 +14629,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-3",
       "Artículo 3. Obligaciones generales."
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "censo": [
@@ -17883,6 +17925,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-21",
       "Artículo 21. Reglas especiales para actividades pesquer"
+    ],
+    [
+      "BOE-A-2013-8564",
+      "title1",
+      "art-13",
+      "Artículo 13. Libro de registro del coral rojo."
     ]
   ],
   "certificar": [
@@ -18731,6 +18779,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-21",
       "Artículo 21. Secretaría General."
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title11",
+      "art-44",
+      "Artículo 44. Control del Plan Estatal."
     ]
   ],
   "celebradas": [
@@ -19063,6 +19117,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-19-1994-de-6-de-julio-",
       "Artículo único. Modificación de la Ley 19/1994, de 6 de"
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "cedidas": [
@@ -24321,6 +24381,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-25",
       "Artículo 25. Criterios para la determinación de los pag"
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 38/1992, de 28 de di"
     ]
   ],
   "celeridad": [
@@ -27519,6 +27585,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-8556",
+      "title4",
+      "art-9",
+      "Artículo 9. Modificación del texto refundido de la Ley "
     ]
   ],
   "cesar": [
@@ -33047,6 +33119,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-2013-8564",
+      "title1",
+      "art-13",
+      "Artículo 13. Libro de registro del coral rojo."
     ]
   ],
   "celebra": [
@@ -34033,6 +34111,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-15",
       "Artículo 15. Junta Plenaria."
+    ],
+    [
+      "BOE-A-2013-7537",
+      "title5",
+      "art-25",
+      "Artículo 25. Cargos directivos de la Academia."
     ]
   ],
   "cesara": [
@@ -36609,6 +36693,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-12",
       "Artículo 12. Cálculo del término de retribución por inv"
+    ],
+    [
+      "BOE-A-2013-6482",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title3",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 1/2000, de 7 de ener"
     ]
   ],
   "cede": [
@@ -39091,6 +39187,42 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-87",
       "Artículo 87. Publicidad de los libros."
+    ],
+    [
+      "BOE-A-2013-8187",
+      "title3",
+      "art-23",
+      "Artículo 23. Especialidades del procedimiento aplicable"
+    ],
+    [
+      "BOE-A-2013-8187",
+      "title3",
+      "art-30",
+      "Artículo 30. Especialidades del procedimiento aplicable"
+    ],
+    [
+      "BOE-A-2013-7063",
+      "title1",
+      "art-12",
+      "Artículo 12. Especialidades del Procedimiento aplicable"
+    ],
+    [
+      "BOE-A-2013-7063",
+      "title1",
+      "art-15",
+      "Artículo 15. Contabilización de las obligaciones."
+    ],
+    [
+      "BOE-A-2013-7063",
+      "title1",
+      "art-16",
+      "Artículo 16. Especialidades del Procedimiento aplicable"
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title2",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 2/1981, de 25 de mar"
     ]
   ],
   "celebrando": [
@@ -43075,6 +43207,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-3",
       "Artículo 3. Información que deben contener las cédulas "
+    ],
+    [
+      "BOE-A-2013-5941",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
     ]
   ],
   "cesen": [
@@ -44733,6 +44871,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-4",
       "Artículo 4. Características de los productos terminados"
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title5",
+      "art-31",
+      "Artículo 31. Condiciones de diseño, equipamiento, const"
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title6",
+      "art-47",
+      "Artículo 47. Exención por vida útil limitada."
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "certificadas": [
@@ -45059,6 +45215,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-71",
       "Artículo 71. Cumplimiento de las obligaciones y Certifi"
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title3",
+      "art-10",
+      "Artículo 10. Contenido de la autorización ambiental int"
+    ],
+    [
+      "BOE-A-2013-7063",
+      "title1",
+      "art-4",
+      "Artículo 4. Información a los acreedores de los proveed"
+    ],
+    [
+      "BOE-A-2013-4290",
+      "title1",
+      "art-4",
+      "Artículo 4. Integración de la etiqueta ecológica en la "
     ]
   ],
   "cesionarios": [
@@ -47141,6 +47315,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-19",
       "Artículo 19. Revalidación y renovación de títulos."
+    ],
+    [
+      "BOE-A-2013-5670",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 22/1988, de 28"
     ]
   ],
   "centesima": [
@@ -47347,6 +47527,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-19",
       "Artículo 19. Calificación de la prueba de acceso para m"
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-2",
+      "Artículo 2. Medidas temporales aplicables en el Impuest"
     ]
   ],
   "celebraran": [
@@ -47835,6 +48021,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-3",
       "Artículo 3. Reserva de Competencias."
+    ],
+    [
+      "BOE-A-2013-6657",
+      "title3",
+      "art-13",
+      "Artículo 13. Funcionamiento."
+    ],
+    [
+      "BOE-A-2013-6657",
+      "title3",
+      "art-14",
+      "Artículo 14. Composición."
     ]
   ],
   "censal": [
@@ -49565,6 +49763,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-16",
       "Artículo 16. Auxilio y colaboración con la Inspección d"
+    ],
+    [
+      "BOE-A-2013-8048",
+      "title1",
+      "art-3",
+      "Artículo 3. Uso del logotipo."
     ]
   ],
   "cesaren": [
@@ -49767,6 +49971,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-29",
       "Artículo 29. Terrenos en situación de regresión grave."
+    ],
+    [
+      "BOE-A-2013-5670",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 22/1988, de 28"
     ]
   ],
   "cesaron": [
@@ -50947,6 +51157,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "articulo-tercero-modificacion-de-la-ley-10-2010-de-28-de-abr",
       "Artículo tercero. Modificación de la Ley 10/2010, de 28"
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "celulares": [
@@ -52059,6 +52275,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-21",
       "Artículo 21. Reglas especiales para actividades pesquer"
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "centenario": [
@@ -52237,6 +52459,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de la Ley 1/2013, de 14 de may"
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title1",
+      "art-1",
+      "Artículo 1. Suspensión de los lanzamientos sobre vivien"
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title4",
+      "art-8",
+      "Artículo 8. Modificación del Real Decreto-ley 6/2012, d"
     ]
   ],
   "ceso": [
@@ -53409,6 +53643,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-98",
       "Artículo 98. Procedimiento para la inscripción."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title5",
+      "art-31",
+      "Artículo 31. Condiciones de diseño, equipamiento, const"
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title5",
+      "art-37",
+      "Artículo 37. Periodicidad de las mediciones a la atmósf"
     ]
   ],
   "cercarlo": [
@@ -53745,6 +53991,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-45",
       "Artículo 45. Infraestructuras comunes y redes de comuni"
+    ],
+    [
+      "BOE-A-2013-8191",
+      "title5",
+      "art-17",
+      "Artículo 17. Modificaciones urgentes por razones de seg"
+    ],
+    [
+      "BOE-A-2013-8191",
+      "title5",
+      "art-19",
+      "Artículo 19. Procedimiento de urgencia de la Unión Euro"
+    ],
+    [
+      "BOE-A-2013-8191",
+      "title5",
+      "art-20",
+      "Artículo 20. Medidas administrativas derivadas del proc"
     ]
   ],
   "celestes": [
@@ -57475,6 +57739,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-5",
       "Artículo 5. Requisitos y obligaciones relativas a los o"
+    ],
+    [
+      "BOE-A-2013-8048",
+      "title1",
+      "art-5",
+      "Artículo 5. Control de la veracidad de los productos pr"
     ]
   ],
   "centrifugacion": [
@@ -58023,6 +58293,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2005-de-9-de-marzo-p",
       "Artículo único. Modificación de la Ley 1/2005, de 9 de "
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "cerda": [
@@ -58331,6 +58607,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-10",
       "Artículo 10. Etiquetado, presentación y publicidad."
+    ],
+    [
+      "BOE-A-2013-8564",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones, peso y talla de las capturas."
     ]
   ],
   "centralizaran": [
@@ -58949,6 +59231,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-31-ter",
       "Artículo 31 ter. Normativa aplicable y exacción de los "
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title5",
+      "art-20",
+      "Artículo 20. Actuaciones subvencionables."
     ]
   ],
   "centesimo": [
@@ -59073,6 +59361,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "cercados": [
@@ -59567,6 +59861,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title12",
       "art-8-3",
       "Artículo 8. Construcción de recipientes, equipos y tube"
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "cebra": [
@@ -62521,6 +62821,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-6",
       "Artículo 6. Vocalías."
+    ],
+    [
+      "BOE-A-2013-6482",
+      "title1",
+      "art-4",
+      "Artículo 4. Consejo Asesor de TURESPAÑA."
     ]
   ],
   "cet": [
@@ -62713,6 +63019,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2005-de-9-de-marzo-p",
       "Artículo único. Modificación de la Ley 1/2005, de 9 de "
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "cerrojo": [
@@ -63079,6 +63391,22 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-1",
       "Artículo 1. Determinación del coste de producción de en"
+    ]
+  ],
+  "cetonas": [
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ]
+  ],
+  "cederselos": [
+    [
+      "BOE-A-2013-3780",
+      "title4",
+      "art-15",
+      "Artículo 15. Viviendas de alquiler en rotación y de alq"
     ]
   ]
 };

@@ -5357,6 +5357,36 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title3",
       "art-6",
       "Artículo 6. Punto general de entrada de facturas electr"
+    ],
+    [
+      "BOE-A-2013-7385",
+      "title4",
+      "art-16",
+      "Artículo 16. Pago de la deuda."
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title3",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 1/2000, de 7 de ener"
+    ],
+    [
+      "BOE-A-2013-4462",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones del Consejo."
+    ],
+    [
+      "BOE-A-2013-4463",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones del Consejo."
+    ],
+    [
+      "BOE-A-2013-3901",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones del Consejo."
     ]
   ],
   "ultimaran": [

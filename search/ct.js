@@ -55,6 +55,12 @@ window.BOE_SEARCH_SHARDS["ct"] = {
       "title2",
       "art-6",
       "Artículo 6. Requisitos específicos de las instalaciones"
+    ],
+    [
+      "BOE-A-2013-7062",
+      "title3",
+      "art-6",
+      "Artículo 6. Concesión de suplementos de crédito en el p"
     ]
   ],
   "cts": [

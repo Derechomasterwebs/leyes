@@ -4921,6 +4921,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title5",
       "art-31",
       "Artículo 31. Fondos económicos."
+    ],
+    [
+      "BOE-A-2013-7537",
+      "title7",
+      "art-29",
+      "Artículo 29. Ingresos de la Academia."
     ]
   ],
   "helipuertos": [
@@ -8901,6 +8907,24 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-6",
       "Artículo 6. Condiciones higiénico-sanitarias y de biose"
+    ],
+    [
+      "BOE-A-2013-9680",
+      "title7",
+      "art-60",
+      "Artículo 60. Grados y concesión."
+    ],
+    [
+      "BOE-A-2013-8567",
+      "title2",
+      "art-5",
+      "Artículo 5. Medidas de los planes de protección civil o"
+    ],
+    [
+      "BOE-A-2013-8567",
+      "title2",
+      "art-6",
+      "Artículo 6. Otras medidas para la asistencia de las víc"
     ]
   ],
   "herbicidas": [
@@ -9585,6 +9609,24 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title4",
       "art-10",
       "Artículo 10. Deducciones de la renta familiar."
+    ],
+    [
+      "BOE-A-2013-9680",
+      "title3",
+      "art-6",
+      "Artículo 6. Titulares."
+    ],
+    [
+      "BOE-A-2013-9680",
+      "title5",
+      "art-35",
+      "Artículo 35. Titulares."
+    ],
+    [
+      "BOE-A-2013-9680",
+      "title7",
+      "art-60",
+      "Artículo 60. Grados y concesión."
     ]
   ],
   "hepatitis": [
@@ -10065,6 +10107,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-5",
       "Artículo 5. Declaraciones obligatorias en el INFOVI."
+    ],
+    [
+      "BOE-A-2013-7062",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 38/1992, de 28 de di"
     ]
   ],
   "hectolitro": [
@@ -10175,6 +10223,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación de la Ley 38/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2013-7062",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 38/1992, de 28 de di"
     ]
   ],
   "heredero": [
@@ -11661,6 +11715,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title6",
       "art-85",
       "Artículo 85. Tipo Impositivo."
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-5",
+      "Artículo 5. Impuesto sobre los Gases Fluorados de Efect"
     ]
   ],
   "helados": [
@@ -13729,6 +13789,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title5",
       "art-43",
       "Artículo 43. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title5",
+      "art-20",
+      "Artículo 20. Actuaciones subvencionables."
     ]
   ],
   "hermetico": [
@@ -14389,6 +14455,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title8",
       "art-34",
       "Artículo 34. Fabricación e importación de los medicamen"
+    ],
+    [
+      "BOE-A-2013-10950",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales."
     ]
   ],
   "helsinki": [
@@ -15457,6 +15529,14 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "hendidos": [
+    [
+      "BOE-A-2013-9680",
+      "title7",
+      "art-62",
+      "Artículo 62. Descripción de las condecoraciones."
     ]
   ]
 };

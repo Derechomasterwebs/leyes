@@ -1163,6 +1163,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title33",
       "art-20-6",
       "Artículo 20. Cargaderos."
+    ],
+    [
+      "BOE-A-2013-9680",
+      "title7",
+      "art-62",
+      "Artículo 62. Descripción de las condecoraciones."
     ]
   ],
   "brecha": [
@@ -2455,6 +2461,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title33",
       "art-20-6",
       "Artículo 20. Cargaderos."
+    ],
+    [
+      "BOE-A-2013-9680",
+      "title7",
+      "art-62",
+      "Artículo 62. Descripción de las condecoraciones."
     ]
   ],
   "bruselas": [
@@ -4361,6 +4373,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title3",
       "art-27",
       "Artículo 27. Coste y financiación del servicio universa"
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "bruta": [
@@ -5021,6 +5039,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "brillo": [
@@ -7169,6 +7193,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title1",
       "art-10",
       "Artículo 10. Eficiencia energética."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title6",
+      "art-44",
+      "Artículo 44. Valores límite de emisión."
     ]
   ],
   "bridadas": [
@@ -7207,6 +7237,30 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title1",
       "art-3",
       "Artículo 3. Normas complementarias para la producción, "
+    ]
+  ],
+  "brokers": [
+    [
+      "BOE-A-2013-10950",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ]
+  ],
+  "broker": [
+    [
+      "BOE-A-2013-10950",
+      "title4",
+      "art-11",
+      "Artículo 11. Requisitos."
+    ]
+  ],
+  "brunidas": [
+    [
+      "BOE-A-2013-9680",
+      "title7",
+      "art-62",
+      "Artículo 62. Descripción de las condecoraciones."
     ]
   ]
 };

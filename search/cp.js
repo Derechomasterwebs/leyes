@@ -322,5 +322,13 @@ window.BOE_SEARCH_SHARDS["cp"] = {
       "art-9",
       "Artículo 9. Determinación del coste de producción de la"
     ]
+  ],
+  "cproceso": [
+    [
+      "BOE-A-2013-10949",
+      "title6",
+      "art-45",
+      "Artículo 45. Índice de desulfuración."
+    ]
   ]
 };

@@ -3247,6 +3247,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-7",
       "Artículo 7. Expropiaciones."
+    ],
+    [
+      "BOE-A-2013-8187",
+      "title5",
+      "art-40",
+      "Artículo 40. Modificación del Real Decreto-ley 6/2000, "
     ]
   ],
   "impacto": [
@@ -7649,6 +7655,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-20",
       "Artículo 20. Reglas especiales sobre usos y aguas abrig"
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "importacion": [
@@ -12541,6 +12553,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-27",
       "Artículo 27. Desistimiento del promotor en la construcc"
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "imponer": [
@@ -28963,6 +28981,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title6",
       "art-21",
       "Artículo 21. Infracciones."
+    ],
+    [
+      "BOE-A-2013-7385",
+      "title4",
+      "art-17",
+      "Artículo 17. Mecanismos de repercusión de las responsab"
     ]
   ],
   "implementar": [
@@ -29523,6 +29547,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-44",
       "Artículo 44. Plan financiero."
+    ],
+    [
+      "BOE-A-2013-8191",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones de las comunidades autónomas."
     ]
   ],
   "importes": [
@@ -33417,6 +33447,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title7",
       "art-372",
       "Artículo 372. Deber de balizamiento y de prevención de "
+    ],
+    [
+      "BOE-A-2013-6484",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la norma."
     ]
   ],
   "impartidos": [
@@ -36977,6 +37013,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-10",
       "Artículo 10. Mecánico mayor naval."
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "implican": [
@@ -39987,6 +40029,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-174",
       "Artículo 174. Deber de obediencia a los buques de Estad"
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "implementen": [
@@ -40765,6 +40813,24 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title8",
       "art-71",
       "Artículo 71. Acciones contra las decisiones y acuerdos "
+    ],
+    [
+      "BOE-A-2013-8556",
+      "title4",
+      "art-9",
+      "Artículo 9. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2013-8556",
+      "title4",
+      "art-11",
+      "Artículo 11. Modificación de la Ley 36/2011, de 10 de o"
+    ],
+    [
+      "BOE-A-2013-8187",
+      "title1",
+      "art-4",
+      "Artículo 4. Ampliación de las posibilidades de aplicaci"
     ]
   ],
   "impresos": [
@@ -41403,6 +41469,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-33",
       "Artículo 33. Formularios."
+    ],
+    [
+      "BOE-A-2013-9680",
+      "title6",
+      "art-55",
+      "Artículo 55. Designación y funciones de la autoridad de"
+    ],
+    [
+      "BOE-A-2013-9680",
+      "title6",
+      "art-57",
+      "Artículo 57. Impresos para la transmisión de solicitude"
     ]
   ],
   "imprevisible": [
@@ -42881,6 +42959,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-53",
       "Artículo 53. Avales para garantizar valores de renta fi"
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title3",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 1/2000, de 7 de ener"
     ]
   ],
   "implicando": [
@@ -42931,6 +43015,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2013-8191",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones de las comunidades autónomas."
     ]
   ],
   "imposibilite": [
@@ -43251,6 +43341,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-64",
       "Artículo 64. Duración, modificación, extinción y revoca"
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "impugnarla": [
@@ -44759,6 +44855,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title8",
       "art-72",
       "Artículo 72. Especialidades del recurso contra las deci"
+    ],
+    [
+      "BOE-A-2013-8556",
+      "title4",
+      "art-9",
+      "Artículo 9. Modificación del texto refundido de la Ley "
     ]
   ],
   "improcedente": [
@@ -46319,6 +46421,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title10",
       "art-496",
       "Artículo 496. Auto de formación del estado pasivo."
+    ],
+    [
+      "BOE-A-2013-8556",
+      "title4",
+      "art-11",
+      "Artículo 11. Modificación de la Ley 36/2011, de 10 de o"
     ]
   ],
   "imputable": [
@@ -47853,6 +47961,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-5",
       "Artículo 5. Documentación exigida."
+    ],
+    [
+      "BOE-A-2013-7170",
+      "title1",
+      "art-6",
+      "Artículo 6. Procedimiento de concesión y justificación "
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title3",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 1/2000, de 7 de ener"
     ]
   ],
   "impida": [
@@ -49255,6 +49375,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-34",
       "Artículo 34. Documentación y expediente."
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "impugnable": [
@@ -63389,6 +63515,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title8",
       "art-36",
       "Artículo 36. Convenio para la gestión del Fondo de Rese"
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 38/1992, de 28 de di"
     ]
   ],
   "imposible": [
@@ -66825,6 +66957,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
       "Artículo único. Modificación de la Ley de Enjuiciamient"
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-2",
+      "Artículo 2. Medidas temporales aplicables en el Impuest"
     ]
   ],
   "imputadas": [
@@ -67217,6 +67361,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-6",
       "Artículo 6. Acreditación de la aportación de las comuni"
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación del texto refundido de la Ley "
     ]
   ],
   "imprescindibles": [
@@ -68207,6 +68357,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-68",
       "Artículo 68"
+    ],
+    [
+      "BOE-A-2013-8187",
+      "title2",
+      "art-18",
+      "Artículo 18. Modificación del Reglamento de planes y fo"
     ]
   ],
   "imputarse": [
@@ -69401,6 +69557,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y adscripción."
+    ],
+    [
+      "BOE-A-2013-8187",
+      "title5",
+      "art-39",
+      "Artículo 39. Modificación de la Ley 34/1998, de 7 de oc"
     ]
   ],
   "impedido": [
@@ -69847,6 +70009,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-6",
       "Artículo 6. Propuestas de alta médica formuladas por la"
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title5",
+      "art-40",
+      "Artículo 40. Verificación del valor de eficiencia energ"
     ]
   ],
   "impugnadas": [
@@ -70411,6 +70579,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "articulo-unico-reduccion-de-las-cotizaciones-empresariales-p",
       "Artículo único. Reducción de las cotizaciones empresari"
+    ],
+    [
+      "BOE-A-2013-7385",
+      "title3",
+      "art-11",
+      "Artículo 11. Actuaciones y alegaciones."
     ]
   ],
   "impediran": [
@@ -70793,6 +70967,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title6",
       "art-16",
       "Artículo 16. Solicitud del certificado fitosanitario."
+    ],
+    [
+      "BOE-A-2013-9680",
+      "title3",
+      "art-12",
+      "Artículo 12. Pagos a cuenta."
     ]
   ],
   "impuso": [
@@ -71477,6 +71657,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-16-bis",
       "Artículo 16 bis. Facultad de prohibir determinadas dist"
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "impracticable": [
@@ -73851,6 +74037,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-25",
       "Artículo 25. Concepto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title3",
+      "art-10-bis",
+      "Artículo 10 bis. Publicidad de la autorización ambienta"
     ]
   ],
   "importaciones": [
@@ -77559,6 +77751,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-123",
       "Artículo 123. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-2",
+      "Artículo 2. Medidas temporales aplicables en el Impuest"
     ]
   ],
   "importarse": [
@@ -80897,6 +81101,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-17",
       "Artículo 17. Cuantía de la indemnización."
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación del texto refundido de la Ley "
     ]
   ],
   "imposiciones": [
@@ -84131,6 +84341,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-22",
       "Artículo 22. Curso para la obtención del diploma de est"
+    ],
+    [
+      "BOE-A-2013-6485",
+      "title1",
+      "art-3",
+      "Artículo 3. Asignación de asignaturas en las enseñanzas"
+    ],
+    [
+      "BOE-A-2013-6485",
+      "title1",
+      "art-4",
+      "Artículo 4. Asignación de asignaturas en las enseñanzas"
     ]
   ],
   "implicado": [
@@ -84613,6 +84835,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-17",
       "Artículo 17. Responsable técnico y personal adscrito."
+    ],
+    [
+      "BOE-A-2013-10950",
+      "title3",
+      "art-8",
+      "Artículo 8. Obligaciones generales de los almacenes may"
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "imponerla": [
@@ -85127,6 +85361,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-8",
       "Artículo 8. Política de prevención de accidentes graves"
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "impugnarlo": [
@@ -85299,6 +85539,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto."
+    ],
+    [
+      "BOE-A-2013-6732",
+      "title1",
+      "art-3",
+      "Artículo 3. Protección de la salud en el deporte."
     ]
   ],
   "imprescriptibles": [
@@ -87331,6 +87577,24 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios generales."
+    ],
+    [
+      "BOE-A-2013-6484",
+      "title1",
+      "art-4",
+      "Artículo 4. Asignación de materias en los estudios supe"
+    ],
+    [
+      "BOE-A-2013-6484",
+      "title1",
+      "art-6",
+      "Artículo 6. Impartición de determinadas materias de los"
+    ],
+    [
+      "BOE-A-2013-6485",
+      "title1",
+      "art-3",
+      "Artículo 3. Asignación de asignaturas en las enseñanzas"
     ]
   ],
   "implementado": [
@@ -87407,6 +87671,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-7",
       "Artículo 7. Subcontratación."
+    ],
+    [
+      "BOE-A-2013-6657",
+      "title2",
+      "art-8",
+      "Artículo 8. Función consultiva."
     ]
   ],
   "imperativas": [
@@ -88053,6 +88323,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title7",
       "art-42",
       "Artículo 42. Aplicación de resultados."
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title3",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 1/2000, de 7 de ener"
     ]
   ],
   "impedida": [
@@ -88109,6 +88385,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-6",
       "Artículo 6. Lugar en el que han de practicarse las actu"
+    ],
+    [
+      "BOE-A-2013-9680",
+      "title3",
+      "art-10",
+      "Artículo 10. Cuantías."
     ]
   ],
   "imprescriptibilidad": [
@@ -88583,6 +88865,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title11",
       "art-207",
       "Artículo 207. Denegación del reconocimiento y ejecución"
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "imprevistos": [
@@ -90339,6 +90627,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-13",
       "Artículo 13. Cálculo del término de retribución por otr"
+    ],
+    [
+      "BOE-A-2013-5941",
+      "title1",
+      "articulo-tercero-registro-de-sentencias-firmes-de-impagos-de",
+      "Artículo tercero. Registro de sentencias firmes de impa"
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title7",
+      "art-31",
+      "Artículo 31. Colaboración público-privada."
     ]
   ],
   "imposibilitar": [
@@ -91123,6 +91423,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2013-6485",
+      "title1",
+      "art-6",
+      "Artículo 6. Atribución docente del profesorado de enseñ"
     ]
   ],
   "imprimiran": [
@@ -92437,6 +92743,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-11",
       "Artículo 11. Remisión de la propuesta de informe."
+    ],
+    [
+      "BOE-A-2013-11935",
+      "title1",
+      "art-5",
+      "Artículo 5. Elaboración de informes, opiniones y estudi"
     ]
   ],
   "imponerseles": [
@@ -93775,6 +94087,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-35",
       "Artículo 35."
+    ],
+    [
+      "BOE-A-2013-5941",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-29-1994-de-24-de-nov",
+      "Artículo primero. Modificación de la Ley 29/1994, de 24"
     ]
   ],
   "implementase": [
@@ -94383,6 +94701,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title6",
       "art-198",
       "Artículo 198."
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "imprimirse": [
@@ -94403,6 +94727,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-9",
       "Artículo 9. Obligaciones de los fabricantes."
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "imposibilito": [
@@ -96399,6 +96729,22 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-298",
       "Artículo 298. Régimen de responsabilidad."
+    ]
+  ],
+  "impregnarlos": [
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ]
+  ],
+  "impermeabilizarlos": [
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ]
 };

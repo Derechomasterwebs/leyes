@@ -475,6 +475,24 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title10",
       "art-484",
       "Artículo 484. Efectos de la venta forzosa."
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley Hipotecaria, Texto R"
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación de la Ley 41/2007, de 7 de dic"
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title4",
+      "art-8",
+      "Artículo 8. Modificación del Real Decreto-ley 6/2012, d"
     ]
   ],
   "historico": [
@@ -7593,6 +7611,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-6",
       "Artículo 6. Publicidad del periodo medio de pago a prov"
+    ],
+    [
+      "BOE-A-2013-7537",
+      "title3",
+      "art-5",
+      "Artículo 5. Actividades de la Academia."
     ]
   ],
   "historicos": [
@@ -9237,6 +9261,24 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title21",
       "art-24-3",
       "Artículo 24. Otras condiciones."
+    ],
+    [
+      "BOE-A-2013-4462",
+      "title1",
+      "art-5",
+      "Artículo 5. Distribución de vocales."
+    ],
+    [
+      "BOE-A-2013-4463",
+      "title1",
+      "art-5",
+      "Artículo 5. Distribución de vocales."
+    ],
+    [
+      "BOE-A-2013-3901",
+      "title1",
+      "art-5",
+      "Artículo 5. Distribución de vocales."
     ]
   ],
   "hierbas": [
@@ -12969,6 +13011,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-general-de-la-ley",
       "Artículo único. Modificación del Reglamento general de "
+    ],
+    [
+      "BOE-A-2013-7705",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 54/1997, de 27 de no"
     ]
   ],
   "hidricos": [
@@ -13445,6 +13493,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-27",
       "Artículo 27. Revisión del deslinde."
+    ],
+    [
+      "BOE-A-2013-5670",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 22/1988, de 28"
     ]
   ],
   "hidraulico": [
@@ -16585,6 +16639,24 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-123",
       "Artículo 123. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title1",
+      "art-1",
+      "Artículo 1. Suspensión de los lanzamientos sobre vivien"
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title2",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 2/1981, de 25 de mar"
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title4",
+      "art-8",
+      "Artículo 8. Modificación del Real Decreto-ley 6/2012, d"
     ]
   ],
   "hidrologicos": [
@@ -17351,6 +17423,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-10",
       "Artículo 10. Colaboración en la conservación de las pub"
+    ],
+    [
+      "BOE-A-2013-5941",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-29-1994-de-24-de-nov",
+      "Artículo primero. Modificación de la Ley 29/1994, de 24"
     ]
   ],
   "hipotecaria": [
@@ -19113,6 +19191,42 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-4",
       "Artículo 4. Uso de la factura electrónica en el sector "
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title1",
+      "art-1",
+      "Artículo 1. Suspensión de los lanzamientos sobre vivien"
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley Hipotecaria, Texto R"
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title2",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 2/1981, de 25 de mar"
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación de la Ley 41/2007, de 7 de dic"
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title3",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 1/2000, de 7 de ener"
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title4",
+      "art-8",
+      "Artículo 8. Modificación del Real Decreto-ley 6/2012, d"
     ]
   ],
   "hipotesis": [
@@ -20179,6 +20293,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-69",
       "Artículo 69. Bienes inscribibles."
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley Hipotecaria, Texto R"
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title3",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 1/2000, de 7 de ener"
     ]
   ],
   "historial": [
@@ -21021,6 +21147,24 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-5",
       "Artículo 5. Condiciones para la autorización específica"
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title4",
+      "art-23",
+      "Artículo 23. Planificación de la inspección ambiental."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title6",
+      "art-47",
+      "Artículo 47. Exención por vida útil limitada."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title6",
+      "art-55",
+      "Artículo 55. Comunicación de información a la Comisión "
     ]
   ],
   "hipotecar": [
@@ -21255,6 +21399,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-1-2000-de-7-de-enero",
       "Artículo primero. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title3",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 1/2000, de 7 de ener"
     ]
   ],
   "hiciere": [
@@ -21953,6 +22103,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title11",
       "art-513",
       "Artículo 513. Solicitud."
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title3",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 1/2000, de 7 de ener"
     ]
   ],
   "hipotecarias": [
@@ -22249,6 +22405,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-123",
       "Artículo 123. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title4",
+      "art-8",
+      "Artículo 8. Modificación del Real Decreto-ley 6/2012, d"
     ]
   ],
   "hipotecado": [
@@ -22401,6 +22563,30 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-140",
       "Artículo 140. Ejercicio del derecho de hipoteca."
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley Hipotecaria, Texto R"
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title2",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 2/1981, de 25 de mar"
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title3",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 1/2000, de 7 de ener"
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title4",
+      "art-8",
+      "Artículo 8. Modificación del Real Decreto-ley 6/2012, d"
     ]
   ],
   "hipotecante": [
@@ -22547,6 +22733,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-132",
       "Artículo 132. Contenido del documento de constitución."
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley Hipotecaria, Texto R"
     ]
   ],
   "hilo": [
@@ -23949,6 +24141,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-10",
       "Artículo 10. Metas de rendimiento en materia de segurid"
+    ],
+    [
+      "BOE-A-2013-5670",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 22/1988, de 28"
     ]
   ],
   "hidroelectricos": [
@@ -24673,6 +24871,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
       "Artículo único. Modificación del texto refundido de la "
+    ],
+    [
+      "BOE-A-2013-8564",
+      "title1",
+      "art-7",
+      "Artículo 7. Documentación."
     ]
   ],
   "hipocarbonicos": [
@@ -25051,6 +25255,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-28",
       "Artículo 28. Sistema de recogida y custodia de la infor"
+    ],
+    [
+      "BOE-A-2013-5941",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-29-1994-de-24-de-nov",
+      "Artículo primero. Modificación de la Ley 29/1994, de 24"
     ]
   ],
   "higienicas": [
@@ -27447,6 +27657,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-12",
       "Artículo 12. Medidas administrativas excepcionales."
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title5",
+      "art-20",
+      "Artículo 20. Actuaciones subvencionables."
     ]
   ],
   "hidrogeologicas": [
@@ -28975,6 +29191,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
       "Artículo primero. Modificación de la Ley Orgánica 1/199"
+    ],
+    [
+      "BOE-A-2013-10950",
+      "title2",
+      "art-4",
+      "Artículo 4. Locales y almacenes."
     ]
   ],
   "hibridada": [
@@ -29003,6 +29225,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-11",
       "Artículo 11. Restricciones a la venta e instalación de "
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-5",
+      "Artículo 5. Impuesto sobre los Gases Fluorados de Efect"
     ]
   ],
   "higienizado": [
@@ -29565,6 +29793,24 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title7",
       "art-92",
       "Artículo 92. Subvenciones a las Entidades locales por s"
+    ],
+    [
+      "BOE-A-2013-8048",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-3199",
+      "title1",
+      "art-1",
+      "Artículo 1. Comisión de seguimiento de instrumentos híb"
+    ],
+    [
+      "BOE-A-2013-3199",
+      "title2",
+      "art-2",
+      "Artículo 2. Modificación de la disposición adicional qu"
     ]
   ],
   "hibridaciones": [
@@ -30457,6 +30703,24 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-6",
       "Artículo 6. Requisitos de los proyectos de inversión."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title6",
+      "art-42",
+      "Artículo 42. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "historias": [
@@ -30739,6 +31003,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-15",
       "Artículo 15. Pago de las ayudas."
+    ],
+    [
+      "BOE-A-2013-5670",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 22/1988, de 28"
     ]
   ],
   "hidrica": [
@@ -33561,6 +33831,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title7",
       "art-169",
       "Artículo 169."
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley Hipotecaria, Texto R"
     ]
   ],
   "histocompatibilidad": [
@@ -33599,6 +33875,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title20",
       "art-19-3",
       "Artículo 19. Generalidades."
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "hidrolizadas": [
@@ -33723,6 +34005,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-10",
       "Artículo 10. Fiadores, avalistas e hipotecantes no deud"
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title4",
+      "art-8",
+      "Artículo 8. Modificación del Real Decreto-ley 6/2012, d"
     ]
   ],
   "hipc": [
@@ -34661,6 +34949,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-4",
       "Artículo 4. Prácticas prohibidas."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title7",
+      "art-57",
+      "Artículo 57. Prohibición de la eliminación de residuos."
     ]
   ],
   "hidroplaneador": [

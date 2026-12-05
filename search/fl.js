@@ -841,6 +841,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2013-8564",
+      "title1",
+      "art-5",
+      "Artículo 5. Autorizaciones y requisitos."
     ]
   ],
   "flotante": [
@@ -1139,6 +1145,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title5",
       "art-286",
       "Artículo 286. Prescripción de acciones."
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación del texto refundido de la Ley "
     ]
   ],
   "flotantes": [
@@ -3357,6 +3369,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title4",
       "art-14",
       "Artículo 14. Director de Coordinación."
+    ],
+    [
+      "BOE-A-2013-13426",
+      "title1",
+      "art-1",
+      "Artículo 1. Fomento del trabajo a tiempo parcial y de l"
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "flexible": [
@@ -3911,6 +3935,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title4",
       "art-12",
       "Artículo 12. Organización y metodología de estas enseña"
+    ],
+    [
+      "BOE-A-2013-9680",
+      "title5",
+      "art-44",
+      "Artículo 44. Derechos laborales."
     ]
   ],
   "flora": [
@@ -6055,6 +6085,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title3",
       "art-3",
       "Artículo 3. Bienes de dominio público marítimo-terrestr"
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title5",
+      "art-38",
+      "Artículo 38. Periodicidad de las mediciones de las emis"
+    ],
+    [
+      "BOE-A-2013-5670",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 22/1988, de 28"
     ]
   ],
   "fluviales": [
@@ -6351,6 +6393,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2013-4826",
+      "title1",
+      "art-3",
+      "Artículo 3. Cobertura de la responsabilidad civil media"
     ]
   ],
   "fletamento": [
@@ -6895,6 +6943,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title5",
       "art-31",
       "Artículo 31. Tratamiento especifico de RAEE."
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title5",
+      "art-20",
+      "Artículo 20. Actuaciones subvencionables."
     ]
   ],
   "fletamiento": [
@@ -8403,6 +8457,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title13",
       "art-2-9",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-5",
+      "Artículo 5. Impuesto sobre los Gases Fluorados de Efect"
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "flexibilizarse": [
@@ -8725,6 +8791,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title9",
       "art-51",
       "Artículo 51. Información de las administraciones públic"
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-5",
+      "Artículo 5. Impuesto sobre los Gases Fluorados de Efect"
     ]
   ],
   "fluorado": [
@@ -8757,6 +8829,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-3",
       "Artículo 3. Liquidación y pago del impuesto."
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-5",
+      "Artículo 5. Impuesto sobre los Gases Fluorados de Efect"
     ]
   ],
   "fluor": [
@@ -8777,6 +8855,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title3",
       "art-8",
       "Artículo 8. Información a suministrar."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title5",
+      "art-29",
+      "Artículo 29. Contenido de las autorizaciones."
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "fluyentes": [
@@ -10821,6 +10911,22 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ]
+  ],
+  "floruro": [
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ]
+  ],
+  "fluorhidrico": [
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ]
 };

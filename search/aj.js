@@ -5565,6 +5565,18 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title4",
       "art-114",
       "Artículo 114. Modificación de la Ley 56/2003, de 16 de "
+    ],
+    [
+      "BOE-A-2013-8556",
+      "title4",
+      "art-11",
+      "Artículo 11. Modificación de la Ley 36/2011, de 10 de o"
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "ajustan": [
@@ -6341,6 +6353,18 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title7",
       "art-29",
       "Artículo 29. Pagos por derechos de enganche, verificaci"
+    ],
+    [
+      "BOE-A-2013-8567",
+      "title3",
+      "art-20",
+      "Artículo 20. Auditoría de los planes de asistencia a la"
+    ],
+    [
+      "BOE-A-2013-8563",
+      "title3",
+      "art-11",
+      "Artículo 11. Extensión de normas en circunscripciones e"
     ]
   ],
   "ajusta": [
@@ -14095,6 +14119,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
       "Artículo único. Modificación del texto refundido de la "
+    ],
+    [
+      "BOE-A-2013-8567",
+      "title3",
+      "art-19",
+      "Artículo 19. Formación del personal, actualización del "
     ]
   ],
   "ajuar": [
@@ -14425,6 +14455,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title4",
       "art-178",
       "Artículo 178. Actas de registro civil."
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title2",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 2/1981, de 25 de mar"
     ]
   ],
   "ajustarla": [
@@ -14513,6 +14549,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title2",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "ajardinados": [

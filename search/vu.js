@@ -1841,6 +1841,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación, adscripción y objeto."
+    ],
+    [
+      "BOE-A-2013-8556",
+      "title4",
+      "art-11",
+      "Artículo 11. Modificación de la Ley 36/2011, de 10 de o"
     ]
   ],
   "vulneraciones": [
@@ -3419,6 +3425,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title2",
       "art-53",
       "Artículo 53. Modificación de la Ley 21/2003, de 7 de ju"
+    ],
+    [
+      "BOE-A-2013-8567",
+      "title3",
+      "art-18",
+      "Artículo 18. Contenido mínimo del plan de asistencia a "
     ]
   ],
   "vuelo": [
@@ -5823,6 +5835,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title3",
       "art-35",
       "Artículo 35. Mecanismos de colaboración entre el Minist"
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación a la Ley 15/2012, de 27 de di"
     ]
   ],
   "vulnerada": [
@@ -6175,6 +6193,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title1",
       "art-7",
       "Artículo 7. Limitación de la exposición."
+    ],
+    [
+      "BOE-A-2013-10950",
+      "title2",
+      "art-7",
+      "Artículo 7. Funciones del director técnico farmacéutico"
     ]
   ],
   "vuelen": [

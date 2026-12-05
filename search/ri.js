@@ -349,6 +349,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title8",
       "art-227",
       "Artículo 227. Tramitación del planeamiento territorial "
+    ],
+    [
+      "BOE-A-2013-5670",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 22/1988, de 28"
     ]
   ],
   "rias": [
@@ -429,6 +435,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-6",
       "Artículo 6. Disposiciones adicionales sobre los bienes "
+    ],
+    [
+      "BOE-A-2013-5670",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 22/1988, de 28"
     ]
   ],
   "ria": [
@@ -1327,6 +1339,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2013-5670",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 22/1988, de 28"
     ]
   ],
   "riesgo": [
@@ -4125,6 +4143,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-11",
       "Artículo 11. Cálculo de la retribución base."
+    ],
+    [
+      "BOE-A-2013-13425",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-2-2012-de-2",
+      "Artículo primero. Modificación de la Ley Orgánica 2/201"
     ]
   ],
   "rigen": [
@@ -7719,6 +7743,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-13",
       "Artículo 13. Régimen jurídico de la contratación en ADI"
+    ],
+    [
+      "BOE-A-2013-8187",
+      "title5",
+      "art-40",
+      "Artículo 40. Modificación del Real Decreto-ley 6/2000, "
     ]
   ],
   "rite": [
@@ -8349,6 +8379,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2013-13035",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación de la entidad ADIF-Alta Velocidad."
+    ],
+    [
+      "BOE-A-2013-6657",
+      "title3",
+      "art-14",
+      "Artículo 14. Composición."
     ]
   ],
   "rigurosa": [
@@ -9007,6 +9049,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-17",
       "Artículo 17. Información que deberá facilitar el indust"
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "riberas": [
@@ -9883,6 +9931,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-5",
       "Artículo 5. Aplicación a buques nacionales."
+    ],
+    [
+      "BOE-A-2013-4049",
+      "title1",
+      "art-1",
+      "Artículo 1. Establecimiento de una zona económica exclu"
     ]
   ],
   "rigurosos": [
@@ -13007,6 +13061,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title4",
       "art-174",
       "Artículo 174. Deber de obediencia a los buques de Estad"
+    ],
+    [
+      "BOE-A-2013-4049",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la zona establecida en el a"
     ]
   ],
   "risk": [

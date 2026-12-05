@@ -12947,6 +12947,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-6",
       "Artículo 6. Contratos para la formación y el aprendizaj"
+    ],
+    [
+      "BOE-A-2013-9576",
+      "title1",
+      "art-6",
+      "Artículo 6. Contratos para la formación y el aprendizaj"
     ]
   ],
   "alcanzar": [
@@ -18135,6 +18141,30 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title9",
       "art-460",
       "Artículo 460. Extensión de la cobertura durante el viaj"
+    ],
+    [
+      "BOE-A-2013-10950",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales."
+    ],
+    [
+      "BOE-A-2013-10950",
+      "title2",
+      "art-6",
+      "Artículo 6. Requisitos del director técnico farmacéutic"
+    ],
+    [
+      "BOE-A-2013-10950",
+      "title3",
+      "art-8",
+      "Artículo 8. Obligaciones generales de los almacenes may"
+    ],
+    [
+      "BOE-A-2013-10950",
+      "title5",
+      "art-13",
+      "Artículo 13. Autorización previa para la distribución d"
     ]
   ],
   "almacena": [
@@ -24981,6 +25011,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-8187",
+      "title2",
+      "art-17",
+      "Artículo 17. Modificación del Reglamento de ordenación "
+    ],
+    [
+      "BOE-A-2013-8187",
+      "title2",
+      "art-18",
+      "Artículo 18. Modificación del Reglamento de planes y fo"
     ]
   ],
   "alternativos": [
@@ -26479,6 +26521,30 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-13",
       "Artículo 13. Informe sobre la metodología para el cálcu"
+    ],
+    [
+      "BOE-A-2013-11935",
+      "title2",
+      "art-15",
+      "Artículo 15. Informe sobre la metodología para calcular"
+    ],
+    [
+      "BOE-A-2013-8556",
+      "title4",
+      "art-9",
+      "Artículo 9. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2013-7385",
+      "title1",
+      "art-6",
+      "Artículo 6. Reconocimiento de la responsabilidad antes "
+    ],
+    [
+      "BOE-A-2013-7385",
+      "title4",
+      "art-15",
+      "Artículo 15. Reconocimiento de la responsabilidad."
     ]
   ],
   "alegada": [
@@ -27419,6 +27485,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-20",
       "Artículo 20. Reglas especiales sobre usos y aguas abrig"
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2013-5670",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 22/1988, de 28"
     ]
   ],
   "alegarse": [
@@ -27987,6 +28065,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title8",
       "art-403",
       "Artículo 403. Condición del derecho a limitar."
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "alertas": [
@@ -29733,6 +29817,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title9",
       "art-44",
       "Artículo 44. Modificación de los Estatutos de la Academ"
+    ],
+    [
+      "BOE-A-2013-8556",
+      "title4",
+      "art-9",
+      "Artículo 9. Modificación del texto refundido de la Ley "
     ]
   ],
   "alcanzarse": [
@@ -40881,6 +40971,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación de la disposi"
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "alcaldesa": [
@@ -42225,6 +42321,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title11",
       "art-198",
       "Artículo 198. Inspección y sanciones."
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "altera": [
@@ -42965,6 +43067,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-163",
       "Artículo 163. Extinción del derecho a la ocupación del "
+    ],
+    [
+      "BOE-A-2013-5670",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 22/1988, de 28"
     ]
   ],
   "alineados": [
@@ -44129,6 +44237,24 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-29",
       "Artículo 29. Composición y funciones de las Comisiones "
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title5",
+      "art-31",
+      "Artículo 31. Condiciones de diseño, equipamiento, const"
+    ],
+    [
+      "BOE-A-2013-8187",
+      "title1",
+      "art-1",
+      "Artículo 1. Cotización a la Seguridad Social aplicable "
     ]
   ],
   "alojado": [
@@ -46109,6 +46235,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-16",
       "Artículo 16. Planes de inversión y autorización del vol"
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "alzado": [
@@ -46789,6 +46921,42 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-45",
       "Artículo 45. Reconocimiento de los complementos para mí"
+    ],
+    [
+      "BOE-A-2013-12321",
+      "title1",
+      "art-4",
+      "Artículo 4. Modalidades, contenido y cuantía de la ayud"
+    ],
+    [
+      "BOE-A-2013-12321",
+      "title1",
+      "art-5",
+      "Artículo 5. Solicitud de la ayuda."
+    ],
+    [
+      "BOE-A-2013-7385",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito objetivo de aplicación."
+    ],
+    [
+      "BOE-A-2013-7385",
+      "title1",
+      "art-5",
+      "Artículo 5. Responsabilidad concurrente."
+    ],
+    [
+      "BOE-A-2013-7385",
+      "title2",
+      "art-9",
+      "Artículo 9. Contenido del Acuerdo de iniciación."
+    ],
+    [
+      "BOE-A-2013-7385",
+      "title3",
+      "art-12",
+      "Artículo 12. Informes."
     ]
   ],
   "alterando": [
@@ -48543,6 +48711,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-13",
       "Artículo 13. Autorizaciones de liberación o puesta a di"
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title4",
+      "art-18",
+      "Artículo 18. Arrendatarios."
     ]
   ],
   "alcanzasen": [
@@ -48977,6 +49151,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title8",
       "art-77",
       "Artículo 77. Infracciones graves."
+    ],
+    [
+      "BOE-A-2013-8567",
+      "title3",
+      "art-14",
+      "Artículo 14. Transporte y alojamiento de los familiares"
     ]
   ],
   "alojarse": [
@@ -50193,6 +50373,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-4",
       "Artículo 4. Asignación del nivel mínimo de protección a"
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "alojamiento": [
@@ -52635,6 +52821,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-3",
       "Artículo 3. Normas complementarias para la producción, "
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "alcoholica": [
@@ -54621,6 +54813,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-5",
       "Artículo 5. Sujetos obligados al pago de la remuneració"
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title7",
+      "art-31",
+      "Artículo 31. Colaboración público-privada."
     ]
   ],
   "aliviar": [
@@ -55293,6 +55497,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
       "Artículo único. Modificación del texto refundido de la "
+    ],
+    [
+      "BOE-A-2013-9680",
+      "title5",
+      "art-43",
+      "Artículo 43. Anticipos."
     ]
   ],
   "alimento": [
@@ -55673,6 +55883,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title7",
       "art-11",
       "Artículo 11. Comunicación al operador de la información"
+    ],
+    [
+      "BOE-A-2013-8048",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "alhajas": [
@@ -56227,6 +56443,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-3",
       "Artículo 3. Valores mensuales de los consumos de refere"
+    ],
+    [
+      "BOE-A-2013-3901",
+      "title1",
+      "art-5",
+      "Artículo 5. Distribución de vocales."
+    ],
+    [
+      "BOE-A-2013-3901",
+      "title1",
+      "art-6",
+      "Artículo 6. Designación de los vocales."
     ]
   ],
   "alcanzable": [
@@ -56259,6 +56487,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-35",
       "Artículo 35. Evaluaciones para el curso de capacitación"
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "alarma": [
@@ -58997,6 +59231,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-65",
       "Artículo 65. Protección activa del dominio público radi"
+    ],
+    [
+      "BOE-A-2013-5941",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
     ]
   ],
   "alegando": [
@@ -59445,6 +59685,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title7",
       "art-102",
       "Artículo 102. Fondos de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-2013-8555",
+      "title5",
+      "art-6",
+      "Artículo 6. Financiación de las ayudas."
     ]
   ],
   "alegasen": [
@@ -61123,6 +61369,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title7",
       "art-206",
       "Artículo 206. Competencia para la imposición de las mul"
+    ],
+    [
+      "BOE-A-2013-5670",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 22/1988, de 28"
     ]
   ],
   "alterados": [
@@ -61233,6 +61485,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title11",
       "art-523",
       "Artículo 523. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-5",
+      "Artículo 5. Impuesto sobre los Gases Fluorados de Efect"
     ]
   ],
   "alcaldias": [
@@ -62089,6 +62347,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title7",
       "art-26",
       "Artículo 26. Reserva de uso de locales."
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title6",
+      "art-26",
+      "Artículo 26. Actuaciones subvencionables."
     ]
   ],
   "alcantarillado": [
@@ -62397,6 +62667,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-general-de-la-ley",
       "Artículo único. Modificación del Reglamento general de "
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title5",
+      "art-20",
+      "Artículo 20. Actuaciones subvencionables."
     ]
   ],
   "alzar": [
@@ -62643,6 +62919,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
       "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2013-5941",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
     ]
   ],
   "altamente": [
@@ -64281,6 +64563,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2013-5670",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 22/1988, de 28"
     ]
   ],
   "alivio": [
@@ -67599,6 +67893,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-8",
       "Artículo 8. Indicaciones facultativas para las bebidas "
+    ],
+    [
+      "BOE-A-2013-7062",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 38/1992, de 28 de di"
     ]
   ],
   "alquitranes": [
@@ -67703,6 +68003,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-5",
       "Artículo 5. Definición de potencia instalada a efectos "
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 38/1992, de 28 de di"
     ]
   ],
   "allane": [
@@ -67817,6 +68123,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-13",
       "Artículo 13. Acciones de protección del dominio público"
+    ],
+    [
+      "BOE-A-2013-5941",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
     ]
   ],
   "allanadas": [
@@ -68179,6 +68491,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
       "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title3",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 1/2000, de 7 de ener"
     ]
   ],
   "alegaren": [
@@ -74313,6 +74631,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-4",
       "Artículo 4. Redes de distribución."
+    ],
+    [
+      "BOE-A-2013-5670",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 22/1988, de 28"
     ]
   ],
   "alimentarse": [
@@ -74321,6 +74645,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-12",
       "Artículo 12. Conexión del distribuidor con las redes de"
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title5",
+      "art-31",
+      "Artículo 31. Condiciones de diseño, equipamiento, const"
     ]
   ],
   "alimentada": [
@@ -75391,6 +75727,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title6",
       "art-136",
       "Artículo 136. Adquisición de cartuchería."
+    ],
+    [
+      "BOE-A-2013-7063",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito objetivo de aplicación."
     ]
   ],
   "aladas": [
@@ -77747,6 +78089,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2013-8191",
+      "title5",
+      "art-22",
+      "Artículo 22. Comunicaciones a las comunidades autónomas"
     ]
   ],
   "alacha": [
@@ -77833,6 +78181,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y definiciones."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title5",
+      "art-40",
+      "Artículo 40. Verificación del valor de eficiencia energ"
     ]
   ],
   "alboran": [
@@ -78617,6 +78971,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-5",
       "Artículo 5. Declaraciones obligatorias en el INFOVI."
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-5",
+      "Artículo 5. Impuesto sobre los Gases Fluorados de Efect"
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "almidon": [
@@ -78771,6 +79137,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-4",
       "Artículo 4. Sistema de Información de Mercados del Sect"
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-5",
+      "Artículo 5. Impuesto sobre los Gases Fluorados de Efect"
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "aluminios": [
@@ -79791,6 +80169,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-3",
       "Artículo 3. Condiciones de cría en las explotaciones de"
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title5",
+      "art-32",
+      "Artículo 32. Autorización para cambiar las condiciones "
     ]
   ],
   "almenados": [
@@ -80049,6 +80433,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-11",
       "Artículo 11. Placa de Normas Básicas de Seguridad."
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title4",
+      "art-14",
+      "Artículo 14. Objeto del programa."
     ]
   ],
   "alineada": [
@@ -81697,6 +82087,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title8",
       "art-60",
       "Artículo 60. Actuaciones de restauración hidrológico-fo"
+    ],
+    [
+      "BOE-A-2013-5670",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 22/1988, de 28"
     ]
   ],
   "alevinaje": [
@@ -82345,6 +82741,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title6",
       "art-9-5",
       "Artículo 9. Inspección visual."
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "allowance": [
@@ -82661,6 +83063,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title8",
       "art-101",
       "Artículo 101. Instituto para la Vivienda de las Fuerzas"
+    ],
+    [
+      "BOE-A-2013-7537",
+      "title3",
+      "art-5",
+      "Artículo 5. Actividades de la Academia."
     ]
   ],
   "almirante": [
@@ -84893,6 +85301,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-3",
       "Artículo 3. Bienes de dominio público marítimo-terrestr"
+    ],
+    [
+      "BOE-A-2013-5670",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 22/1988, de 28"
     ]
   ],
   "alcoholizados": [
@@ -84929,6 +85343,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-3",
       "Artículo 3. Normas complementarias para la producción, "
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "alfareria": [
@@ -84937,6 +85357,38 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ]
+  ],
+  "alternandose": [
+    [
+      "BOE-A-2013-9680",
+      "title7",
+      "art-62",
+      "Artículo 62. Descripción de las condecoraciones."
+    ]
+  ],
+  "alberto": [
+    [
+      "BOE-A-2013-7170",
+      "title1",
+      "art-5",
+      "Artículo 5. Solicitud de las subvenciones."
+    ]
+  ],
+  "albura": [
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ]
+  ],
+  "alifaticos": [
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ]
 };

@@ -2387,6 +2387,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-34",
       "Artículo 34. Obligación de transformación de las cajas "
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "afectos": [
@@ -15005,6 +15011,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title7",
       "art-44",
       "Artículo 44. Régimen presupuestario."
+    ],
+    [
+      "BOE-A-2013-8556",
+      "title4",
+      "art-9",
+      "Artículo 9. Modificación del texto refundido de la Ley "
     ]
   ],
   "afiliado": [
@@ -17745,6 +17757,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-35",
       "Artículo 35. Procedimiento de transformación de las caj"
+    ],
+    [
+      "BOE-A-2013-9968",
+      "title1",
+      "art-1",
+      "Artículo 1. Extinción del Organismo Autónomo Cría Cabal"
+    ],
+    [
+      "BOE-A-2013-5670",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 22/1988, de 28"
     ]
   ],
   "afectiva": [
@@ -19091,6 +19115,24 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-46",
       "Artículo 46. Determinación inicial y revalorización de "
+    ],
+    [
+      "BOE-A-2013-9680",
+      "title3",
+      "art-6",
+      "Artículo 6. Titulares."
+    ],
+    [
+      "BOE-A-2013-9680",
+      "title7",
+      "art-60",
+      "Artículo 60. Grados y concesión."
+    ],
+    [
+      "BOE-A-2013-5941",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-29-1994-de-24-de-nov",
+      "Artículo primero. Modificación de la Ley 29/1994, de 24"
     ]
   ],
   "afluencia": [
@@ -19849,6 +19891,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-10",
       "Artículo 10. Control de actuaciones y planes de ENRESA."
+    ],
+    [
+      "BOE-A-2013-7537",
+      "title4",
+      "art-6",
+      "Artículo 6. Requisitos para la incorporación a la Acade"
     ]
   ],
   "afirmativos": [

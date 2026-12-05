@@ -2175,6 +2175,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title5",
       "art-17",
       "Artículo 17. Asamblea General."
+    ],
+    [
+      "BOE-A-2013-10369",
+      "title2",
+      "art-4",
+      "Artículo 4. Vocales."
     ]
   ],
   "rubrica": [
@@ -2633,6 +2639,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title4",
       "art-114",
       "Artículo 114. Modificación de la Ley 56/2003, de 16 de "
+    ],
+    [
+      "BOE-A-2013-8187",
+      "title3",
+      "art-33",
+      "Artículo 33. Modificación de la Ley 3/2004, de 29 de di"
     ]
   ],
   "rurales": [
@@ -3949,6 +3961,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title2",
       "art-6",
       "Artículo 6. Comunicación de los resultados. Plazos y ef"
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "ruinosas": [
@@ -4313,6 +4331,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo segundo. Modificación del texto refundido de l"
+    ],
+    [
+      "BOE-A-2013-5941",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
     ]
   ],
   "rusticos": [
@@ -5765,6 +5789,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title5",
       "art-81",
       "Artículo 81. Publicidad."
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title5",
+      "art-20",
+      "Artículo 20. Actuaciones subvencionables."
     ]
   ],
   "rumores": [
@@ -6297,6 +6333,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title5",
+      "art-30",
+      "Artículo 30. Entrega y recepción de los residuos."
     ]
   ],
   "rumania": [
@@ -7619,6 +7661,14 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title2",
       "art-11",
       "Artículo 11. Aportaciones."
+    ]
+  ],
+  "rubrum": [
+    [
+      "BOE-A-2013-8564",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ]
 };

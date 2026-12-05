@@ -5267,6 +5267,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-4",
       "Artículo 4. Cualificación y formación del personal asis"
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "llevarse": [
@@ -7661,6 +7673,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
       "Artículo único. Modificación del texto refundido de la "
+    ],
+    [
+      "BOE-A-2013-8567",
+      "title3",
+      "art-12",
+      "Artículo 12. Atención de las consultas."
     ]
   ],
   "llevando": [
@@ -8173,6 +8191,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-17",
       "Artículo 17. Separación funcional voluntaria."
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "llevan": [
@@ -8883,6 +8907,30 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos para la matanza en las explotaci"
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title3",
+      "art-13",
+      "Artículo 13. Cese temporal de la actividad y cierre de "
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title3",
+      "art-14",
+      "Artículo 14. Criterios de modificación sustancial."
+    ],
+    [
+      "BOE-A-2013-8563",
+      "title3",
+      "art-11",
+      "Artículo 11. Extensión de normas en circunscripciones e"
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "llamamiento": [
@@ -10153,6 +10201,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "articulo-cuarto-modificacion-de-la-ley-17-2012-de-27-de-dici",
       "Artículo cuarto. Modificación de la Ley 17/2012, de 27 "
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "llevadas": [
@@ -12283,6 +12337,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-41",
       "Artículo 41. Protección de los datos de carácter person"
+    ],
+    [
+      "BOE-A-2013-8564",
+      "title1",
+      "art-5",
+      "Artículo 5. Autorizaciones y requisitos."
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "llegasen": [
@@ -13405,6 +13471,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-17",
       "Artículo 17. Exenciones."
+    ],
+    [
+      "BOE-A-2013-8191",
+      "title5",
+      "art-23",
+      "Artículo 23. Inspecciones de farmacovigilancia."
     ]
   ],
   "llegado": [
@@ -14061,6 +14133,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-19",
       "Artículo 19. Deberes de información del Coordinador."
+    ],
+    [
+      "BOE-A-2013-8187",
+      "title1",
+      "art-8",
+      "Artículo 8. Incentivos en el ámbito del Impuesto sobre "
+    ],
+    [
+      "BOE-A-2013-5941",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-29-1994-de-24-de-nov",
+      "Artículo primero. Modificación de la Ley 29/1994, de 24"
     ]
   ],
   "llevaron": [
@@ -14915,6 +14999,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-17",
       "Artículo 17. Acceso a los sistemas de información y her"
+    ],
+    [
+      "BOE-A-2013-8556",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 21/2003, de 7 de jul"
     ]
   ],
   "llengua": [
@@ -15629,6 +15719,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-5",
       "Artículo 5. Cuentas de situación de fondos destinadas a"
+    ],
+    [
+      "BOE-A-2013-8564",
+      "title1",
+      "art-7",
+      "Artículo 7. Documentación."
     ]
   ],
   "llamamientos": [
@@ -16335,6 +16431,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-2",
       "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2013-8555",
+      "title2",
+      "art-3",
+      "Artículo 3. Reconocimiento de las entidades asociativas"
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "llamados": [
@@ -17765,6 +17873,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "llenado": [
@@ -18217,6 +18331,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title11",
       "art-2-7",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "llull": [
@@ -18633,6 +18753,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title21",
       "art-22-3",
       "Artículo 22. Recipientes semi-móviles."
+    ],
+    [
+      "BOE-A-2013-5670",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 22/1988, de 28"
     ]
   ],
   "llevaria": [
@@ -19207,6 +19333,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
       "Artículo único. Modificación del texto refundido de la "
+    ],
+    [
+      "BOE-A-2013-9680",
+      "title7",
+      "art-62",
+      "Artículo 62. Descripción de las condecoraciones."
     ]
   ],
   "llegase": [
@@ -19405,6 +19537,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title9",
       "art-456",
       "Artículo 456. Cláusula de almacén a almacén."
+    ],
+    [
+      "BOE-A-2013-8191",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones de las comunidades autónomas."
+    ],
+    [
+      "BOE-A-2013-5941",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-29-1994-de-24-de-nov",
+      "Artículo primero. Modificación de la Ley 29/1994, de 24"
     ]
   ],
   "llubi": [
@@ -19813,6 +19957,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title11",
       "art-517",
       "Artículo 517. Requerimiento del tenedor desposeído."
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "lleida": [
@@ -20197,6 +20347,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-27",
       "Artículo 27. Revisión del deslinde."
+    ],
+    [
+      "BOE-A-2013-5670",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 22/1988, de 28"
     ]
   ],
   "llevandolas": [
@@ -20211,6 +20367,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title6",
       "art-199",
       "Artículo 199."
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "llanos": [
@@ -20803,6 +20965,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title6",
       "art-198",
       "Artículo 198."
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "llegaron": [

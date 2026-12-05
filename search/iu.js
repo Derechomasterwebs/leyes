@@ -41,6 +41,12 @@ window.BOE_SEARCH_SHARDS["iu"] = {
       "title3",
       "art-17",
       "Artículo 17. Acceso a la ayuda."
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title3",
+      "art-12",
+      "Artículo 12. Gestión, cuantía, plazo y acceso a las ayu"
     ]
   ]
 };

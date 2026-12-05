@@ -565,6 +565,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-35",
       "Artículo 35. Mecanismos de colaboración entre el Minist"
+    ],
+    [
+      "BOE-A-2013-8556",
+      "title4",
+      "art-9",
+      "Artículo 9. Modificación del texto refundido de la Ley "
     ]
   ],
   "evaluacion": [
@@ -11465,6 +11471,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title8",
       "art-82",
       "Artículo 82. Medidas cautelares en el procedimiento san"
+    ],
+    [
+      "BOE-A-2013-8191",
+      "title5",
+      "art-19",
+      "Artículo 19. Procedimiento de urgencia de la Unión Euro"
     ]
   ],
   "evaluativo": [
@@ -15211,6 +15223,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-54",
       "Artículo 54. Transparencia y publicación de información"
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title5",
+      "art-35",
+      "Artículo 35. Residuos de la incineración."
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "evaluada": [
@@ -15555,6 +15579,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title8",
       "art-82",
       "Artículo 82. Medidas cautelares en el procedimiento san"
+    ],
+    [
+      "BOE-A-2013-10950",
+      "title5",
+      "art-16",
+      "Artículo 16. Autorización de los almacenes de medicamen"
     ]
   ],
   "evita": [
@@ -16411,6 +16441,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-16",
       "Artículo 16. Planes de inversión y autorización del vol"
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "evaluadas": [
@@ -17155,6 +17191,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-16",
       "Artículo 16. Competencias del Consejo de Administración"
+    ],
+    [
+      "BOE-A-2013-11935",
+      "title1",
+      "art-5",
+      "Artículo 5. Elaboración de informes, opiniones y estudi"
+    ],
+    [
+      "BOE-A-2013-9680",
+      "title3",
+      "art-11",
+      "Artículo 11. Calificación de las lesiones."
     ]
   ],
   "evacuara": [
@@ -17283,6 +17331,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-54",
       "Artículo 54. Accesos públicos al mar y aparcamientos."
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "evidente": [
@@ -18561,6 +18615,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title1",
+      "art-6",
+      "Artículo 6. Beneficiarios."
     ]
   ],
   "evitarla": [
@@ -19489,6 +19549,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-47",
       "Artículo 47. Seguridad de las instalaciones."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title5",
+      "art-28",
+      "Artículo 28. Solicitud de autorización."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title7",
+      "art-59",
+      "Artículo 59. Prevención y control de las emisiones a la"
     ]
   ],
   "evaluarle": [
@@ -22573,6 +22645,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title6",
       "art-46",
       "Artículo 46. Reconocimiento contractual de la recapital"
+    ],
+    [
+      "BOE-A-2013-8191",
+      "title5",
+      "art-19",
+      "Artículo 19. Procedimiento de urgencia de la Unión Euro"
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title4",
+      "art-8",
+      "Artículo 8. Modificación del Real Decreto-ley 6/2012, d"
     ]
   ],
   "evaluadoras": [
@@ -22783,6 +22867,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title10",
       "art-182",
       "Artículo 182. Denegación del reconocimiento y ejecución"
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title11",
+      "art-46",
+      "Artículo 46. Cumplimiento."
     ]
   ],
   "evitaran": [
@@ -23043,6 +23133,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-17",
       "Artículo 17. Condiciones de recogida y transporte de RA"
+    ],
+    [
+      "BOE-A-2013-8187",
+      "title5",
+      "art-39",
+      "Artículo 39. Modificación de la Ley 34/1998, de 7 de oc"
     ]
   ],
   "eventualidad": [
@@ -23135,6 +23231,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-7",
       "Artículo 7. Ensayos clínicos en situaciones de urgencia"
+    ],
+    [
+      "BOE-A-2013-8567",
+      "title2",
+      "art-7",
+      "Artículo 7. Persona de contacto con las víctimas y sus "
     ]
   ],
   "evacuarse": [

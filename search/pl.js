@@ -12099,6 +12099,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2013-5670",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 22/1988, de 28"
     ]
   ],
   "pleno": [
@@ -14655,6 +14661,30 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-3",
       "Artículo 3. Normas relativas a la determinación de la c"
+    ],
+    [
+      "BOE-A-2013-13426",
+      "title1",
+      "art-1",
+      "Artículo 1. Fomento del trabajo a tiempo parcial y de l"
+    ],
+    [
+      "BOE-A-2013-8187",
+      "title3",
+      "art-23",
+      "Artículo 23. Especialidades del procedimiento aplicable"
+    ],
+    [
+      "BOE-A-2013-8187",
+      "title3",
+      "art-25",
+      "Artículo 25. Especialidades del Plan de ajuste."
+    ],
+    [
+      "BOE-A-2013-7063",
+      "title1",
+      "art-17",
+      "Artículo 17. Especialidades del Procedimiento aplicable"
     ]
   ],
   "plenamente": [
@@ -17357,6 +17387,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "plurianuales": [
@@ -18247,6 +18283,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-18",
       "Artículo 18. Contenido y formato detallado de los plane"
+    ],
+    [
+      "BOE-A-2013-13425",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-2-2012-de-2",
+      "Artículo primero. Modificación de la Ley Orgánica 2/201"
     ]
   ],
   "plantillas": [
@@ -18867,6 +18909,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-10",
       "Artículo 10. Formación programada por las empresas."
+    ],
+    [
+      "BOE-A-2013-6485",
+      "title1",
+      "art-7",
+      "Artículo 7. Docencia en el Bachillerato."
     ]
   ],
   "plantee": [
@@ -19581,6 +19629,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-40",
       "Artículo 40. Plazo para resolver y decisión provisional"
+    ],
+    [
+      "BOE-A-2013-8556",
+      "title4",
+      "art-9",
+      "Artículo 9. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2013-8187",
+      "title5",
+      "art-39",
+      "Artículo 39. Modificación de la Ley 34/1998, de 7 de oc"
     ]
   ],
   "plantearse": [
@@ -20901,6 +20961,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-7",
       "Artículo 7. Estudio de iniciativas."
+    ],
+    [
+      "BOE-A-2013-8556",
+      "title4",
+      "art-9",
+      "Artículo 9. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2013-6657",
+      "title2",
+      "art-8",
+      "Artículo 8. Función consultiva."
     ]
   ],
   "pluralidad": [
@@ -27519,6 +27591,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-7",
       "Artículo 7. Estudio de iniciativas."
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley Hipotecaria, Texto R"
     ]
   ],
   "planos": [
@@ -28859,6 +28937,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-17",
       "Artículo 17. Condiciones de recogida y transporte de RA"
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "plasticos": [
@@ -29059,6 +29143,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-19-1994-de-6-de-julio-",
       "Artículo único. Modificación de la Ley 19/1994, de 6 de"
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "plasma": [
@@ -29181,6 +29271,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-41",
       "Artículo 41. Autorización previa de lotes de fabricació"
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title5",
+      "art-26",
+      "Artículo 26. Ámbito de aplicación."
     ]
   ],
   "plasmaticas": [
@@ -29749,6 +29851,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-13-ter",
       "Artículo 13 ter. Obligaciones vinculadas al Plan de Rec"
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "plastico": [
@@ -30575,6 +30683,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-16",
       "Artículo 16. Obligaciones de los organismos independien"
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "plantacion": [
@@ -31941,6 +32055,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title7",
       "art-202",
       "Artículo 202. Multa para las infracciones leves."
+    ],
+    [
+      "BOE-A-2013-5670",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 22/1988, de 28"
     ]
   ],
   "plantas": [
@@ -33103,6 +33223,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-22",
       "Artículo 22. Garantías para el mantenimiento de la red "
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación del texto refundido de la Ley "
     ]
   ],
   "planchas": [
@@ -33731,6 +33857,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-10",
       "Artículo 10. Procedimientos generales de admisión."
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "platicas": [
@@ -33939,6 +34071,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
       "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "pluripatologias": [
@@ -34815,6 +34953,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title7",
       "art-42",
       "Artículo 42. Placa de la Real Academia."
+    ],
+    [
+      "BOE-A-2013-9680",
+      "title7",
+      "art-62",
+      "Artículo 62. Descripción de las condecoraciones."
     ]
   ],
   "pleito": [
@@ -36843,6 +36987,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-34",
       "Artículo 34. Clases de reuniones."
+    ],
+    [
+      "BOE-A-2013-7537",
+      "title6",
+      "art-28",
+      "Artículo 28. Actos de la Academia."
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title1",
+      "art-8",
+      "Artículo 8. Órganos competentes para el seguimiento del"
     ]
   ],
   "plenarios": [
@@ -37577,6 +37733,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-14",
       "Artículo 14. Planes de resolución de grupo."
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "planificadas": [
@@ -38031,6 +38193,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title31",
       "art-30-3",
       "Artículo 30. Cubetos y sistemas de drenaje."
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title5",
+      "art-20",
+      "Artículo 20. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title6",
+      "art-26",
+      "Artículo 26. Actuaciones subvencionables."
     ]
   ],
   "planificaciones": [
@@ -38107,6 +38281,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-41",
       "Artículo 41. Elaboración de los planes hidrológicos de "
+    ],
+    [
+      "BOE-A-2013-4462",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones del Consejo."
+    ],
+    [
+      "BOE-A-2013-4463",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones del Consejo."
+    ],
+    [
+      "BOE-A-2013-3901",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones del Consejo."
     ]
   ],
   "pluriactividad": [
@@ -38645,6 +38837,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "articulo-tercero-modificacion-del-real-decreto-1159-2010-de-",
       "Artículo tercero. Modificación del Real Decreto 1159/20"
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title3",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 1/2000, de 7 de ener"
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title4",
+      "art-8",
+      "Artículo 8. Modificación del Real Decreto-ley 6/2012, d"
     ]
   ],
   "playa": [
@@ -38947,6 +39151,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title7",
       "art-201",
       "Artículo 201. Multas por infracciones graves."
+    ],
+    [
+      "BOE-A-2013-5670",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 22/1988, de 28"
     ]
   ],
   "plastica": [
@@ -40221,6 +40431,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-74",
       "Artículo 74. Normas generales para la ocupación de las "
+    ],
+    [
+      "BOE-A-2013-5670",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 22/1988, de 28"
     ]
   ],
   "planeado": [
@@ -41057,6 +41273,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-5",
       "Artículo 5. Amortización de Notarías."
+    ],
+    [
+      "BOE-A-2013-3901",
+      "title1",
+      "art-5",
+      "Artículo 5. Distribución de vocales."
     ]
   ],
   "plumas": [
@@ -41711,6 +41933,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-17",
       "Artículo 17. Base imponible."
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación a la Ley 15/2012, de 27 de di"
     ]
   ],
   "plumbismo": [

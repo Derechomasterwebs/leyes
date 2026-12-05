@@ -16183,6 +16183,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
       "Artículo único. Modificación del texto refundido de la "
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title3",
+      "art-17",
+      "Artículo 17. Ámbito de aplicación del procedimiento de "
     ]
   ],
   "encomiende": [
@@ -37715,6 +37721,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
       "Artículo único. Modificación del texto refundido de la "
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "enteros": [
@@ -37897,6 +37909,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-5",
       "Artículo 5. Precintado de la patata de siembra."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title5",
+      "art-26",
+      "Artículo 26. Ámbito de aplicación."
     ]
   ],
   "encefalopatias": [
@@ -40179,6 +40197,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "articulo-cuarto-modificacion-de-la-ley-17-2012-de-27-de-dici",
       "Artículo cuarto. Modificación de la Ley 17/2012, de 27 "
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-5",
+      "Artículo 5. Impuesto sobre los Gases Fluorados de Efect"
     ]
   ],
   "entienda": [
@@ -40985,6 +41009,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-26",
       "Artículo 26. Funciones de la comisión de control."
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación a la Ley 15/2012, de 27 de di"
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "energetica": [
@@ -43125,6 +43161,24 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-6",
       "Artículo 6. Equivalencias y exenciones."
+    ],
+    [
+      "BOE-A-2013-8191",
+      "title3",
+      "art-6",
+      "Artículo 6. Participación de los profesionales sanitari"
+    ],
+    [
+      "BOE-A-2013-8191",
+      "title5",
+      "art-16",
+      "Artículo 16. Modificación de la autorización por motivo"
+    ],
+    [
+      "BOE-A-2013-8191",
+      "title5",
+      "art-20",
+      "Artículo 20. Medidas administrativas derivadas del proc"
     ]
   ],
   "enmarcadas": [
@@ -48079,6 +48133,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title9",
       "art-434",
       "Artículo 434. Declaración de abandono."
+    ],
+    [
+      "BOE-A-2013-13426",
+      "title1",
+      "art-1",
+      "Artículo 1. Fomento del trabajo a tiempo parcial y de l"
     ]
   ],
   "entregando": [
@@ -48297,6 +48357,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title4",
       "art-37",
       "Artículo 37. Cancelación, devolución y ejecución de gar"
+    ],
+    [
+      "BOE-A-2013-13426",
+      "title1",
+      "art-1",
+      "Artículo 1. Fomento del trabajo a tiempo parcial y de l"
     ]
   ],
   "entregar": [
@@ -54531,6 +54597,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
       "Artículo único. Modificación del texto refundido de la "
+    ],
+    [
+      "BOE-A-2013-8191",
+      "title4",
+      "art-10",
+      "Artículo 10. Obligaciones en relación a los informes pe"
     ]
   ],
   "encomiendas": [
@@ -54971,6 +55043,30 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title8",
       "art-20",
       "Artículo 20. Medio propio instrumental y servicio técni"
+    ],
+    [
+      "BOE-A-2013-13035",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación de la entidad ADIF-Alta Velocidad."
+    ],
+    [
+      "BOE-A-2013-8187",
+      "title3",
+      "art-22",
+      "Artículo 22. Ámbito objetivo de aplicación."
+    ],
+    [
+      "BOE-A-2013-8187",
+      "title3",
+      "art-29",
+      "Artículo 29. Ámbito objetivo de aplicación."
+    ],
+    [
+      "BOE-A-2013-7063",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito objetivo de aplicación."
     ]
   ],
   "encomendante": [
@@ -61505,6 +61601,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title8",
       "art-31",
       "Artículo 31. Obligaciones de información."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title6",
+      "art-44",
+      "Artículo 44. Valores límite de emisión."
     ]
   ],
   "enmendados": [
@@ -66135,6 +66237,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2013-11837",
+      "title1",
+      "art-3",
+      "Artículo 3. Deber de protección."
     ]
   ],
   "envases": [
@@ -68397,6 +68505,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
       "Artículo único. Modificación del texto refundido de la "
+    ],
+    [
+      "BOE-A-2013-8191",
+      "title4",
+      "art-13",
+      "Artículo 13. Información suministrada por el titular de"
     ]
   ],
   "encuadrarse": [
@@ -68641,6 +68755,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title4",
       "art-170",
       "Artículo 170. Detención de buques extranjeros."
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "enumerados": [
@@ -70307,6 +70427,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-45",
       "Artículo 45. Infraestructuras comunes y redes de comuni"
+    ],
+    [
+      "BOE-A-2013-8563",
+      "title3",
+      "art-10",
+      "Artículo 10. Representatividad de una organización de p"
     ]
   ],
   "encomendarse": [
@@ -70549,6 +70675,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-11",
       "Artículo 11. Explotación de la infraestructura ferrovia"
+    ],
+    [
+      "BOE-A-2013-13035",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación de la entidad ADIF-Alta Velocidad."
     ]
   ],
   "encontrandose": [
@@ -71641,6 +71773,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-23-ter",
       "Artículo 23 ter. Acuerdos escritos con proveedores de t"
+    ],
+    [
+      "BOE-A-2013-8191",
+      "title5",
+      "art-16",
+      "Artículo 16. Modificación de la autorización por motivo"
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "enumeracion": [
@@ -71979,6 +72123,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-7",
       "Artículo 7. Funciones del Consejo de Administración."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title3",
+      "art-14",
+      "Artículo 14. Criterios de modificación sustancial."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title5",
+      "art-29",
+      "Artículo 29. Contenido de las autorizaciones."
     ]
   ],
   "ensayo": [
@@ -74069,6 +74225,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2013-8191",
+      "title4",
+      "art-13",
+      "Artículo 13. Información suministrada por el titular de"
     ]
   ],
   "encargos": [
@@ -74737,6 +74899,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title7",
       "art-36",
       "Artículo 36. Propiedad académica de los textos."
+    ],
+    [
+      "BOE-A-2013-7537",
+      "title4",
+      "art-14",
+      "Artículo 14. Derechos y obligaciones de los Académicos "
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "encargarseles": [
@@ -75571,6 +75745,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-6",
       "Artículo 6. Criterios generales de retribución de la ac"
+    ],
+    [
+      "BOE-A-2013-8191",
+      "title5",
+      "art-15",
+      "Artículo 15. Órgano de asesoramiento y participación de"
     ]
   ],
   "entredicho": [
@@ -76219,6 +76399,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title5",
       "art-286",
       "Artículo 286. Prescripción de acciones."
+    ],
+    [
+      "BOE-A-2013-5941",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
     ]
   ],
   "envasado": [
@@ -77675,6 +77861,24 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title5",
       "art-32",
       "Artículo 32. Sistema de información general."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title3",
+      "art-10-bis",
+      "Artículo 10 bis. Publicidad de la autorización ambienta"
+    ],
+    [
+      "BOE-A-2013-8187",
+      "title3",
+      "art-25",
+      "Artículo 25. Especialidades del Plan de ajuste."
+    ],
+    [
+      "BOE-A-2013-8191",
+      "title3",
+      "art-6",
+      "Artículo 6. Participación de los profesionales sanitari"
     ]
   ],
   "enumeraran": [
@@ -77889,6 +78093,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title5",
       "art-19",
       "Artículo 19. Requisitos mínimos del contrato."
+    ],
+    [
+      "BOE-A-2013-8191",
+      "title4",
+      "art-13",
+      "Artículo 13. Información suministrada por el titular de"
+    ],
+    [
+      "BOE-A-2013-6657",
+      "title3",
+      "art-10",
+      "Artículo 10. Régimen de funcionamiento."
     ]
   ],
   "encaminados": [
@@ -78293,6 +78509,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2013-8191",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones de la Agencia Española de Medicam"
     ]
   ],
   "enumera": [
@@ -79543,6 +79765,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title6",
       "art-333",
       "Artículo 333. Fundamento de la responsabilidad del mani"
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "entregare": [
@@ -83281,6 +83509,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-5",
+      "Artículo 5. Impuesto sobre los Gases Fluorados de Efect"
     ]
   ],
   "enuncian": [
@@ -85639,6 +85873,24 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-6",
       "Artículo 6. Grupos de trabajo."
+    ],
+    [
+      "BOE-A-2013-4462",
+      "title1",
+      "art-3",
+      "Artículo 3. Estructura."
+    ],
+    [
+      "BOE-A-2013-4463",
+      "title1",
+      "art-3",
+      "Artículo 3. Estructura."
+    ],
+    [
+      "BOE-A-2013-3901",
+      "title1",
+      "art-3",
+      "Artículo 3. Estructura."
     ]
   ],
   "entradas": [
@@ -87701,6 +87953,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title11",
       "art-204",
       "Artículo 204. Notificación al Estado miembro en el que "
+    ],
+    [
+      "BOE-A-2013-9680",
+      "title7",
+      "art-62",
+      "Artículo 62. Descripción de las condecoraciones."
     ]
   ],
   "enfermeria": [
@@ -88953,6 +89211,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title4",
       "art-11",
       "Artículo 11. Fines y actividades."
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "enroladas": [
@@ -90337,6 +90601,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-15",
       "Artículo 15. Registro de Sociedades Profesionales."
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "encomendara": [
@@ -90835,6 +91105,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "enfermo": [
@@ -91419,6 +91695,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title4",
       "art-14",
       "Artículo 14. Calidad de la formación."
+    ],
+    [
+      "BOE-A-2013-8567",
+      "title2",
+      "art-8",
+      "Artículo 8. Coordinación de las distintas administracio"
     ]
   ],
   "entorpezca": [
@@ -92711,6 +92993,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-18",
       "Artículo 18. Causas de incompatibilidad."
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title3",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 1/2000, de 7 de ener"
     ]
   ],
   "ensena": [
@@ -93441,6 +93729,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-6",
       "Artículo 6. Condiciones de seguridad y habitabilidad pa"
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "energeticas": [
@@ -98625,6 +98919,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title1",
+      "art-2",
+      "Artículo 2. Actuaciones y situaciones subvencionables. "
     ]
   ],
   "enumerado": [
@@ -99213,6 +99513,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-29",
       "Artículo 29. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "entable": [
@@ -99697,6 +100003,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "articulo-undecimo-modificacion-de-la-ley-22-2013-de-23-de-di",
       "Artículo undécimo. Modificación de la ley 22/2013, de 2"
+    ],
+    [
+      "BOE-A-2013-8187",
+      "title1",
+      "art-1",
+      "Artículo 1. Cotización a la Seguridad Social aplicable "
+    ],
+    [
+      "BOE-A-2013-8187",
+      "title1",
+      "art-4",
+      "Artículo 4. Ampliación de las posibilidades de aplicaci"
     ]
   ],
   "enviadas": [
@@ -99909,6 +100227,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-40",
       "Artículo 40. Transmisión de una orden europea de detenc"
+    ],
+    [
+      "BOE-A-2013-7063",
+      "title1",
+      "art-4",
+      "Artículo 4. Información a los acreedores de los proveed"
     ]
   ],
   "encuadrada": [
@@ -101387,6 +101711,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "articulo-tercero-modificacion-de-la-ley-1-2000-de-7-de-enero",
       "Artículo tercero. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2013-5941",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
     ]
   ],
   "enervacion": [
@@ -101449,6 +101779,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-18",
       "Artículo 18. Base de cálculo. Determinación de la cuant"
+    ],
+    [
+      "BOE-A-2013-5941",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
     ]
   ],
   "enervada": [
@@ -101463,6 +101799,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "articulo-decimoquinto-modificacion-de-la-ley-1-2000-de-7-de-",
       "Artículo decimoquinto. Modificación de la Ley 1/2000, d"
+    ],
+    [
+      "BOE-A-2013-5941",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
     ]
   ],
   "enervar": [
@@ -101515,6 +101857,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title4",
       "art-168",
       "Artículo 168. Rehabilitación de contratos de arrendamie"
+    ],
+    [
+      "BOE-A-2013-5941",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
     ]
   ],
   "entendiere": [
@@ -104051,6 +104399,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title9",
       "art-47",
       "Artículo 47. Faltas disciplinarias muy graves."
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "envolvente": [
@@ -104305,6 +104659,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-6",
       "Artículo 6. Requisitos generales y contenido de los pro"
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title5",
+      "art-20",
+      "Artículo 20. Actuaciones subvencionables."
     ]
   ],
   "encaminaran": [
@@ -106745,6 +107105,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title6",
       "art-29",
       "Artículo 29. Plan presupuestario a medio plazo."
+    ],
+    [
+      "BOE-A-2013-13425",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-2-2012-de-2",
+      "Artículo primero. Modificación de la Ley Orgánica 2/201"
     ]
   ],
   "encargan": [
@@ -107441,6 +107807,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2013-8555",
+      "title3",
+      "art-4",
+      "Artículo 4. Situaciones de preferencia."
     ]
   ],
   "entrenados": [
@@ -107841,6 +108213,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title9",
       "art-35",
       "Artículo 35. Definiciones de pérdidas a efectos del inc"
+    ],
+    [
+      "BOE-A-2013-9680",
+      "title5",
+      "art-32",
+      "Artículo 32. Tratamientos médicos y asistencia sanitari"
     ]
   ],
   "entregarle": [
@@ -109195,6 +109573,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-4",
       "Artículo 4. Evaluación de peligros de accidente grave p"
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-5",
+      "Artículo 5. Impuesto sobre los Gases Fluorados de Efect"
     ]
   ],
   "enarbola": [
@@ -110119,6 +110503,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-1",
       "Artículo 1."
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title1",
+      "art-6",
+      "Artículo 6. Beneficiarios."
     ]
   ],
   "encomendando": [
@@ -110831,6 +111221,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-10",
       "Artículo 10. Comercialización de motores."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title5",
+      "art-20",
+      "Artículo 20. Actuaciones subvencionables."
     ]
   ],
   "entregan": [
@@ -110893,6 +111295,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title5",
       "art-31",
       "Artículo 31. Responsables del procedimiento de mediació"
+    ],
+    [
+      "BOE-A-2013-10950",
+      "title3",
+      "art-8",
+      "Artículo 8. Obligaciones generales de los almacenes may"
     ]
   ],
   "envasadoras": [
@@ -113421,6 +113829,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title5",
       "art-121",
       "Artículo 121."
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "entranaria": [
@@ -113441,6 +113855,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title4",
       "art-36",
       "Artículo 36. Consulta previa a la autoridad de protecci"
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "enfocado": [
@@ -114609,6 +115029,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title38",
       "art-13-8",
       "Artículo 13. Requisitos del equipo eléctrico."
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-5",
+      "Artículo 5. Impuesto sobre los Gases Fluorados de Efect"
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title5",
+      "art-20",
+      "Artículo 20. Actuaciones subvencionables."
     ]
   ],
   "encaminamientos": [
@@ -115969,6 +116401,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title25",
       "art-1024",
       "Artículo 1024."
+    ],
+    [
+      "BOE-A-2013-5941",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-29-1994-de-24-de-nov",
+      "Artículo primero. Modificación de la Ley 29/1994, de 24"
     ]
   ],
   "entregase": [
@@ -116637,6 +117075,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title5",
       "art-34",
       "Artículo 34. Sistema europeo de codificación."
+    ],
+    [
+      "BOE-A-2013-10950",
+      "title5",
+      "art-15",
+      "Artículo 15. Principios generales en relación con la co"
     ]
   ],
   "encomendantes": [
@@ -119145,6 +119589,22 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-9",
       "Artículo 9. Herramientas regulatorias para el cálculo d"
+    ]
+  ],
+  "enriquecida": [
+    [
+      "BOE-A-2013-10949",
+      "title5",
+      "art-37",
+      "Artículo 37. Periodicidad de las mediciones a la atmósf"
+    ]
+  ],
+  "enlacarlos": [
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ]
 };

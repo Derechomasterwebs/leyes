@@ -12661,6 +12661,36 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title7",
       "art-43",
       "Artículo 43. Régimen tributario."
+    ],
+    [
+      "BOE-A-2013-13035",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación de la entidad ADIF-Alta Velocidad."
+    ],
+    [
+      "BOE-A-2013-13035",
+      "title1",
+      "art-2",
+      "Artículo 2. Asignación de los bienes que constituían la"
+    ],
+    [
+      "BOE-A-2013-13035",
+      "title1",
+      "art-3",
+      "Artículo 3. Inventario de terrenos de ADIF y de ADIF-Al"
+    ],
+    [
+      "BOE-A-2013-8556",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 17/2012, de 27 de di"
+    ],
+    [
+      "BOE-A-2013-8187",
+      "title4",
+      "art-34",
+      "Artículo 34. Transmisión a la entidad pública empresari"
     ]
   ],
   "adecuado": [
@@ -15319,6 +15349,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-38",
       "Artículo 38. Patronato."
+    ],
+    [
+      "BOE-A-2013-8191",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones de la Agencia Española de Medicam"
     ]
   ],
   "adecuadamente": [
@@ -20269,6 +20305,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-10",
       "Artículo 10. Vigilancia e inspección."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title4",
+      "art-24",
+      "Artículo 24. Documentación de la labor inspectora, su n"
+    ],
+    [
+      "BOE-A-2013-8187",
+      "title4",
+      "art-37",
+      "Artículo 37. Modificación de la Ley 39/2003, de 17 de n"
     ]
   ],
   "administrativos": [
@@ -37065,6 +37113,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-114",
       "Artículo 114. Modificación de la Ley 56/2003, de 16 de "
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2013-5941",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
     ]
   ],
   "adoptaran": [
@@ -40161,6 +40221,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title8",
       "art-5-4",
       "Artículo 5. Inhabilitación para el servicio."
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title4",
+      "art-8",
+      "Artículo 8. Modificación del Real Decreto-ley 6/2012, d"
     ]
   ],
   "adulto": [
@@ -41035,6 +41101,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-8",
       "Artículo 8. Indicaciones facultativas para las bebidas "
+    ],
+    [
+      "BOE-A-2013-13426",
+      "title1",
+      "art-1",
+      "Artículo 1. Fomento del trabajo a tiempo parcial y de l"
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title6",
+      "art-43",
+      "Artículo 43. Normas de adición."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title6",
+      "art-55",
+      "Artículo 55. Comunicación de información a la Comisión "
     ]
   ],
   "adultos": [
@@ -41220,6 +41304,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
     ],
     [
       "BOE-A-2014-1218",
+      "title1",
+      "art-5",
+      "Artículo 5. Formadores."
+    ],
+    [
+      "BOE-A-2013-9576",
       "title1",
       "art-5",
       "Artículo 5. Formadores."
@@ -42867,6 +42957,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-9",
       "Artículo 9. Herramientas regulatorias para el cálculo d"
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title5",
+      "art-20",
+      "Artículo 20. Actuaciones subvencionables."
     ]
   ],
   "advertidos": [
@@ -45137,6 +45239,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-1-2000-de-7-de-enero",
       "Artículo primero. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title3",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 1/2000, de 7 de ener"
     ]
   ],
   "admitido": [
@@ -48747,6 +48855,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-27",
       "Artículo 27. Secciones: composición y funciones."
+    ],
+    [
+      "BOE-A-2013-6657",
+      "title3",
+      "art-19",
+      "Artículo 19. Estructura y organización."
     ]
   ],
   "adquiridos": [
@@ -50233,6 +50347,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-30",
       "Artículo 30. Tramitación abreviada."
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title4",
+      "art-8",
+      "Artículo 8. Modificación del Real Decreto-ley 6/2012, d"
     ]
   ],
   "adecua": [
@@ -50343,6 +50469,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-14",
       "Artículo 14. Calidad de la formación."
+    ],
+    [
+      "BOE-A-2013-8556",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 39/2003, de 17 de no"
     ]
   ],
   "adquiere": [
@@ -53595,6 +53727,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-28",
       "Artículo 28. Aplicación y seguimiento."
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title6",
+      "art-26",
+      "Artículo 26. Actuaciones subvencionables."
     ]
   ],
   "advirtiera": [
@@ -54049,6 +54187,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title7",
       "art-374",
       "Artículo 374. Prescripción a favor del Estado."
+    ],
+    [
+      "BOE-A-2013-3199",
+      "title2",
+      "art-2",
+      "Artículo 2. Modificación de la disposición adicional qu"
     ]
   ],
   "adquiriran": [
@@ -54351,6 +54495,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-155",
       "Artículo 155. Derecho de adquisición preferente."
+    ],
+    [
+      "BOE-A-2013-7537",
+      "title4",
+      "art-11",
+      "Artículo 11. Académicos y Académicas Supernumerarios."
     ]
   ],
   "adoptado": [
@@ -55573,6 +55723,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
       "Artículo único. Modificación del texto refundido de la "
+    ],
+    [
+      "BOE-A-2013-7385",
+      "title1",
+      "art-6",
+      "Artículo 6. Reconocimiento de la responsabilidad antes "
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title3",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 1/2000, de 7 de ener"
     ]
   ],
   "adaptado": [
@@ -56079,6 +56241,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title7",
       "art-26",
       "Artículo 26. Reserva de uso de locales."
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2013-5670",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 22/1988, de 28"
     ]
   ],
   "adverso": [
@@ -56575,6 +56749,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-54-2007-de-28-de-dic",
       "Artículo tercero. Modificación de la Ley 54/2007, de 28"
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación del texto refundido de la Ley "
     ]
   ],
   "adoptante": [
@@ -59647,6 +59827,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-14",
       "Artículo 14. Extensión de normas en circunscripciones e"
+    ],
+    [
+      "BOE-A-2013-8556",
+      "title4",
+      "art-9",
+      "Artículo 9. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2013-8191",
+      "title5",
+      "art-17",
+      "Artículo 17. Modificaciones urgentes por razones de seg"
     ]
   ],
   "adversos": [
@@ -60525,6 +60717,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-41",
       "Artículo 41. Protección de los datos de carácter person"
+    ],
+    [
+      "BOE-A-2013-8191",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "adelante": [
@@ -61947,6 +62145,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-5",
       "Artículo 5. Tramitación de los expedientes de demasías."
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "adjudicacion": [
@@ -63289,6 +63493,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-5",
       "Artículo 5. El currículo de los ciclos de Formación Pro"
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "adaptando": [
@@ -63587,6 +63797,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "articulo-quinto-modificacion-del-texto-refundido-de-la-ley-d",
       "Artículo quinto. Modificación del texto refundido de la"
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "adherirse": [
@@ -65633,6 +65849,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-2",
       "Artículo 2. Ámbito territorial, sede y relación adminis"
+    ],
+    [
+      "BOE-A-2013-7537",
+      "title2",
+      "art-2",
+      "Artículo 2. Capacidad de obrar y relación administrativ"
     ]
   ],
   "admitidas": [
@@ -69379,6 +69601,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-33",
       "Artículo 33. Otras normas comunes."
+    ],
+    [
+      "BOE-A-2013-11935",
+      "title1",
+      "art-7",
+      "Artículo 7. Independencia funcional."
     ]
   ],
   "adscribira": [
@@ -69905,6 +70133,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
       "Artículo único. Modificación de la Ley 58/2003, de 17 d"
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "adicionados": [
@@ -72279,6 +72513,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-6",
       "Artículo 6. Criterios de valoración."
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "aduanero": [
@@ -78877,6 +79117,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-2",
       "Artículo 2. Certificados de profesionalidad que se esta"
+    ],
+    [
+      "BOE-A-2013-5670",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 22/1988, de 28"
     ]
   ],
   "adaptara": [
@@ -79527,6 +79773,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-12",
       "Artículo 12. Organización y metodología de estas enseña"
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "adhieran": [
@@ -80351,6 +80603,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-16",
       "Artículo 16. Competencias del Consejo de Administración"
+    ],
+    [
+      "BOE-A-2013-8191",
+      "title3",
+      "art-6",
+      "Artículo 6. Participación de los profesionales sanitari"
     ]
   ],
   "admitir": [
@@ -81599,6 +81857,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-4",
       "Artículo 4. Exclusiones."
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "admitirse": [
@@ -82189,6 +82453,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-66",
       "Artículo 66. Coordinación entre Registros."
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "adheridas": [
@@ -82659,6 +82929,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-10",
       "Artículo 10. Requisitos de comercialización."
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title4",
+      "art-8",
+      "Artículo 8. Modificación del Real Decreto-ley 6/2012, d"
+    ],
+    [
+      "BOE-A-2013-3199",
+      "title2",
+      "art-2",
+      "Artículo 2. Modificación de la disposición adicional qu"
     ]
   ],
   "admisibles": [
@@ -84007,6 +84289,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-9",
       "Artículo 9. Tramitación."
+    ],
+    [
+      "BOE-A-2013-12321",
+      "title1",
+      "art-5",
+      "Artículo 5. Solicitud de la ayuda."
+    ],
+    [
+      "BOE-A-2013-10950",
+      "title3",
+      "art-8",
+      "Artículo 8. Obligaciones generales de los almacenes may"
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title9",
+      "art-37",
+      "Artículo 37. Objeto del programa."
     ]
   ],
   "advertencia": [
@@ -85759,6 +86059,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-155",
       "Artículo 155. Derecho de adquisición preferente."
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-5",
+      "Artículo 5. Impuesto sobre los Gases Fluorados de Efect"
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 38/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2013-5941",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-29-1994-de-24-de-nov",
+      "Artículo primero. Modificación de la Ley 29/1994, de 24"
     ]
   ],
   "adversas": [
@@ -86241,6 +86559,60 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-12",
       "Artículo 12. Farmacovigilancia."
+    ],
+    [
+      "BOE-A-2013-8191",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-8191",
+      "title1",
+      "art-3",
+      "Artículo 3. Fuentes de información en farmacovigilancia"
+    ],
+    [
+      "BOE-A-2013-8191",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones de la Agencia Española de Medicam"
+    ],
+    [
+      "BOE-A-2013-8191",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones de las comunidades autónomas."
+    ],
+    [
+      "BOE-A-2013-8191",
+      "title3",
+      "art-6",
+      "Artículo 6. Participación de los profesionales sanitari"
+    ],
+    [
+      "BOE-A-2013-8191",
+      "title3",
+      "art-7",
+      "Artículo 7. Participación de los ciudadanos."
+    ],
+    [
+      "BOE-A-2013-8191",
+      "title4",
+      "art-9",
+      "Artículo 9. Obligaciones en relación con las sospechas "
+    ],
+    [
+      "BOE-A-2013-8191",
+      "title4",
+      "art-14",
+      "Artículo 14. Persona de contacto de farmacovigilancia."
+    ],
+    [
+      "BOE-A-2013-8191",
+      "title5",
+      "art-17",
+      "Artículo 17. Modificaciones urgentes por razones de seg"
     ]
   ],
   "administrado": [
@@ -86963,6 +87335,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title7",
       "art-211",
       "Artículo 211. Tramitación del procedimiento sancionador"
+    ],
+    [
+      "BOE-A-2013-5941",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
     ]
   ],
   "adjudicatarias": [
@@ -88049,6 +88427,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-16",
       "Artículo 16. Competencias del Consejo de Administración"
+    ],
+    [
+      "BOE-A-2013-8187",
+      "title1",
+      "art-15",
+      "Artículo 15. Formalización conjunta de acuerdos marco p"
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title7",
+      "art-31",
+      "Artículo 31. Colaboración público-privada."
     ]
   ],
   "adjudicarse": [
@@ -89647,6 +90037,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-31",
       "Artículo 31. Subasta electrónica."
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "administre": [
@@ -89835,6 +90231,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-3",
       "Artículo 3. Competencias y funciones de ADIF-Alta Veloc"
+    ],
+    [
+      "BOE-A-2013-8556",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 39/2003, de 17 de no"
     ]
   ],
   "admitira": [
@@ -91611,6 +92013,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title1",
+      "art-1",
+      "Artículo 1. Suspensión de los lanzamientos sobre vivien"
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title3",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 1/2000, de 7 de ener"
     ]
   ],
   "adopto": [
@@ -91805,6 +92225,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-87",
       "Artículo 87. Medidas cautelares restrictivas de la libe"
+    ],
+    [
+      "BOE-A-2013-10950",
+      "title7",
+      "art-21",
+      "Artículo 21. Inspección."
     ]
   ],
   "adjuntara": [
@@ -94461,6 +94887,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "art-34",
       "Artículo 34. Tramitación de las modificaciones de insta"
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title5",
+      "art-20",
+      "Artículo 20. Actuaciones subvencionables."
     ]
   ],
   "advertido": [
@@ -95579,6 +96011,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-13",
       "Artículo 13. Obligaciones de los propietarios de los bu"
+    ],
+    [
+      "BOE-A-2013-4826",
+      "title1",
+      "art-8",
+      "Artículo 8. Medidas de control y régimen sancionador."
     ]
   ],
   "adjudicadoras": [
@@ -96009,6 +96447,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-9",
       "Artículo 9. Procedimiento para la tramitación de factur"
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title1",
+      "art-1",
+      "Artículo 1. Suspensión de los lanzamientos sobre vivien"
     ]
   ],
   "adyacentes": [
@@ -96851,6 +97295,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title7",
       "art-111",
       "Artículo 111."
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "adquirieron": [
@@ -97245,6 +97695,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title36",
       "art-778",
       "Artículo 778."
+    ],
+    [
+      "BOE-A-2013-12321",
+      "title1",
+      "art-5",
+      "Artículo 5. Solicitud de la ayuda."
     ]
   ],
   "adecuara": [
@@ -98941,6 +99397,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
       "Artículo único. Modificación de la Ley 58/2003, de 17 d"
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title5",
+      "art-20",
+      "Artículo 20. Actuaciones subvencionables."
     ]
   ],
   "adultas": [
@@ -101451,6 +101913,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-13",
       "Artículo 13. Publicidad."
+    ],
+    [
+      "BOE-A-2013-8564",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones, peso y talla de las capturas."
     ]
   ],
   "advertidas": [
@@ -104025,6 +104493,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title7",
       "art-195",
       "Artículo 195. Responsables de la infracción."
+    ],
+    [
+      "BOE-A-2013-5670",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 22/1988, de 28"
     ]
   ],
   "aducidas": [
@@ -104359,6 +104833,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title6",
       "art-149",
       "Artículo 149. Sistemas comunes de información para la p"
+    ],
+    [
+      "BOE-A-2013-7063",
+      "title2",
+      "art-27",
+      "Artículo 27. Condiciones aplicables con carácter genera"
     ]
   ],
   "adaptabilidad": [
@@ -106223,6 +106703,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-5",
       "Artículo 5. Solicitudes de autorización de uso."
+    ],
+    [
+      "BOE-A-2013-8191",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-8191",
+      "title3",
+      "art-6",
+      "Artículo 6. Participación de los profesionales sanitari"
     ]
   ],
   "adaptable": [
@@ -107707,6 +108199,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-5",
       "Artículo 5. Comercialización y registro."
+    ],
+    [
+      "BOE-A-2013-9680",
+      "title6",
+      "art-51",
+      "Artículo 51. Instrucción del procedimiento."
     ]
   ],
   "adjuntados": [
@@ -107905,6 +108403,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
       "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2013-5941",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
     ]
   ],
   "adjuntaran": [
@@ -108939,6 +109443,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-1-2000-de-7-de-enero",
       "Artículo primero. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title3",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 1/2000, de 7 de ener"
     ]
   ],
   "adjuntarse": [
@@ -109139,6 +109649,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-8",
       "Artículo 8. Contenido de las solicitudes."
+    ],
+    [
+      "BOE-A-2013-9680",
+      "title6",
+      "art-48",
+      "Artículo 48. Iniciación del procedimiento. Forma y luga"
     ]
   ],
   "aditivo": [
@@ -110071,6 +110587,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "articulo-segundo-modificacion-del-real-decreto-1515-2007-de-",
       "Artículo segundo. Modificación del Real Decreto 1515/20"
+    ],
+    [
+      "BOE-A-2013-9968",
+      "title1",
+      "art-4",
+      "Artículo 4. Supresión de la Gerencia del Sector de la C"
     ]
   ],
   "adjudicada": [
@@ -111485,6 +112007,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
       "Artículo primero. Modificación de la Ley Orgánica 1/199"
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title3",
+      "art-12",
+      "Artículo 12. Gestión, cuantía, plazo y acceso a las ayu"
     ]
   ],
   "adverbios": [
@@ -112501,6 +113029,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-21-2003-de-7-de-juli",
       "Artículo tercero. Modificación de la Ley 21/2003, de 7 "
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-21-2003-de-7-de-juli",
+      "Artículo segundo. Modificación de la Ley 21/2003, de 7 "
     ]
   ],
   "adenda": [
@@ -112985,6 +113519,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "art-27",
       "Artículo 27. Entidad puente."
+    ],
+    [
+      "BOE-A-2013-10950",
+      "title7",
+      "art-22",
+      "Artículo 22. Cooperación con las autoridades inspectora"
     ]
   ],
   "adeudara": [
@@ -113085,6 +113625,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title10",
       "art-494",
       "Artículo 494. Formación de piezas y reparto provisional"
+    ],
+    [
+      "BOE-A-2013-8567",
+      "title3",
+      "art-15",
+      "Artículo 15. Asistencia psicológica y financiera."
     ]
   ],
   "advirtiendoseles": [
@@ -114593,6 +115139,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-g",
       "Artículo cuarto. Modificación del texto refundido de la"
+    ],
+    [
+      "BOE-A-2013-8187",
+      "title4",
+      "art-37",
+      "Artículo 37. Modificación de la Ley 39/2003, de 17 de n"
     ]
   ],
   "admitirlo": [
@@ -114983,6 +115535,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-33",
       "Artículo 33."
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "adamuz": [
@@ -115525,6 +116083,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-5",
       "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2013-8191",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones de las comunidades autónomas."
     ]
   ],
   "adherir": [
@@ -117503,6 +118067,14 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-21",
       "Artículo 21. Marcas en la obra muerta del buque."
+    ]
+  ],
+  "adherencias": [
+    [
+      "BOE-A-2013-8564",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones, peso y talla de las capturas."
     ]
   ]
 };

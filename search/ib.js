@@ -213,6 +213,12 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title3",
       "art-68",
       "Artículo 68. Modificación de la Ley 22/1973, de 21 de j"
+    ],
+    [
+      "BOE-A-2013-8048",
+      "title1",
+      "art-4",
+      "Artículo 4. Compatibilidad del logotipo raza autóctona "
     ]
   ],
   "iberico": [
@@ -461,6 +467,12 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title1",
       "art-2",
       "Artículo 2. Mecanismo de cobertura de los comercializad"
+    ],
+    [
+      "BOE-A-2013-8048",
+      "title1",
+      "art-4",
+      "Artículo 4. Compatibilidad del logotipo raza autóctona "
     ]
   ],
   "ibericas": [

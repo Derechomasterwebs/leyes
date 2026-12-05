@@ -152,5 +152,13 @@ window.BOE_SEARCH_SHARDS["ln"] = {
       "articulo-septimo",
       "Artículo séptimo."
     ]
+  ],
+  "lndemnizacion": [
+    [
+      "BOE-A-2013-4826",
+      "title1",
+      "art-3",
+      "Artículo 3. Cobertura de la responsabilidad civil media"
+    ]
   ]
 };

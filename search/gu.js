@@ -4613,6 +4613,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title5",
       "art-42",
       "Artículo 42. Reparación del daño e indemnización."
+    ],
+    [
+      "BOE-A-2013-9680",
+      "title5",
+      "art-35",
+      "Artículo 35. Titulares."
     ]
   ],
   "guardador": [
@@ -6933,6 +6939,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title5",
       "art-30",
       "Artículo 30. Ingresos de la Academia."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title3",
+      "art-6",
+      "Artículo 6. Alcance de la autorización ambiental integr"
+    ],
+    [
+      "BOE-A-2013-9680",
+      "title5",
+      "art-32",
+      "Artículo 32. Tratamientos médicos y asistencia sanitari"
     ]
   ],
   "gubernativas": [
@@ -7627,6 +7645,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title4",
       "art-43",
       "Artículo 43. Limitación del importe de la revalorizació"
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title4",
+      "art-8",
+      "Artículo 8. Modificación del Real Decreto-ley 6/2012, d"
     ]
   ],
   "guie": [
@@ -8429,6 +8459,36 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-4",
       "Artículo 4. Ámbito subjetivo."
+    ],
+    [
+      "BOE-A-2013-7062",
+      "title2",
+      "art-2",
+      "Artículo 2. Ejes de la asignación tributaria del Impues"
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title4",
+      "art-8",
+      "Artículo 8. Modificación del Real Decreto-ley 6/2012, d"
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title1",
+      "art-7",
+      "Artículo 7. Entidades colaboradoras."
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title4",
+      "art-16",
+      "Artículo 16. Beneficiarios de las ayudas. Régimen de pr"
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title4",
+      "art-18",
+      "Artículo 18. Arrendatarios."
     ]
   ],
   "guerra": [
@@ -13141,6 +13201,66 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title5",
       "art-23",
       "Artículo 23. Relaciones con las Delegaciones del Gobier"
+    ],
+    [
+      "BOE-A-2013-4462",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición del Pleno."
+    ],
+    [
+      "BOE-A-2013-4462",
+      "title1",
+      "art-6",
+      "Artículo 6. Designación de los vocales."
+    ],
+    [
+      "BOE-A-2013-4462",
+      "title1",
+      "art-7",
+      "Artículo 7. Composición de la Comisión de Planificación"
+    ],
+    [
+      "BOE-A-2013-4462",
+      "title1",
+      "art-8",
+      "Artículo 8. Régimen de funcionamiento."
+    ],
+    [
+      "BOE-A-2013-4462",
+      "title1",
+      "art-9",
+      "Artículo 9. Órganos de apoyo."
+    ],
+    [
+      "BOE-A-2013-4463",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición del Pleno."
+    ],
+    [
+      "BOE-A-2013-4463",
+      "title1",
+      "art-6",
+      "Artículo 6. Designación de los vocales."
+    ],
+    [
+      "BOE-A-2013-4463",
+      "title1",
+      "art-7",
+      "Artículo 7. Composición de la Comisión de Planificación"
+    ],
+    [
+      "BOE-A-2013-4463",
+      "title1",
+      "art-8",
+      "Artículo 8. Régimen de funcionamiento."
+    ],
+    [
+      "BOE-A-2013-4463",
+      "title1",
+      "art-9",
+      "Artículo 9. Órganos de apoyo."
     ]
   ],
   "guardan": [
@@ -13197,6 +13317,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-23",
       "Artículo 23. Prestación de servicios en Presidencia del"
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "guiarse": [
@@ -13721,6 +13847,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-8",
       "Artículo 8. Características de las cualificaciones de n"
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "guardiamarina": [
@@ -13943,6 +14075,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
       "Artículo primero. Modificación de la Ley Orgánica 1/199"
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "guarnicion": [
@@ -14835,6 +14973,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-3",
       "Artículo 3. Bienes de dominio público marítimo-terrestr"
+    ],
+    [
+      "BOE-A-2013-5670",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 22/1988, de 28"
     ]
   ],
   "guilloche": [

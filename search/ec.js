@@ -10155,6 +10155,18 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title4",
       "art-47",
       "Artículo 47. Actuaciones sujetas a autorización."
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2013-4290",
+      "title1",
+      "art-5",
+      "Artículo 5. Participación en el Comité de Etiquetado Ec"
     ]
   ],
   "economizando": [
@@ -10343,6 +10355,24 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-3",
       "Artículo 3. Composición."
+    ],
+    [
+      "BOE-A-2013-4462",
+      "title1",
+      "art-5",
+      "Artículo 5. Distribución de vocales."
+    ],
+    [
+      "BOE-A-2013-4463",
+      "title1",
+      "art-5",
+      "Artículo 5. Distribución de vocales."
+    ],
+    [
+      "BOE-A-2013-3901",
+      "title1",
+      "art-5",
+      "Artículo 5. Distribución de vocales."
     ]
   ],
   "ecodiseno": [
@@ -12857,6 +12887,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title3",
       "art-27",
       "Artículo 27. Programa ICEX Internacionalización para em"
+    ],
+    [
+      "BOE-A-2013-8191",
+      "title5",
+      "art-16",
+      "Artículo 16. Modificación de la autorización por motivo"
     ]
   ],
   "ecuestre": [
@@ -13537,6 +13573,14 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title2",
       "art-10",
       "Artículo 10. Consultas sobre antecedentes penales."
+    ]
+  ],
+  "ecobarrios": [
+    [
+      "BOE-A-2013-3780",
+      "title9",
+      "art-37",
+      "Artículo 37. Objeto del programa."
     ]
   ]
 };

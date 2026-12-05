@@ -8463,6 +8463,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-13",
       "Artículo 13. Funciones de la asamblea general."
+    ],
+    [
+      "BOE-A-2013-5670",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 22/1988, de 28"
     ]
   ],
   "facultada": [
@@ -8939,6 +8945,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-2",
       "Artículo 2. Declaraciones médicas de baja y de confirma"
+    ],
+    [
+      "BOE-A-2013-9680",
+      "title6",
+      "art-51",
+      "Artículo 51. Instrucción del procedimiento."
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title4",
+      "art-8",
+      "Artículo 8. Modificación del Real Decreto-ley 6/2012, d"
     ]
   ],
   "facturar": [
@@ -13175,6 +13193,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos y principios de la Ley."
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2013-5670",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 22/1988, de 28"
     ]
   ],
   "facultado": [
@@ -13927,6 +13957,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-39",
       "Artículo 39. Secreto de las comunicaciones."
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-5",
+      "Artículo 5. Impuesto sobre los Gases Fluorados de Efect"
+    ],
+    [
+      "BOE-A-2013-8187",
+      "title5",
+      "art-39",
+      "Artículo 39. Modificación de la Ley 34/1998, de 7 de oc"
+    ],
+    [
+      "BOE-A-2013-7537",
+      "title5",
+      "art-19",
+      "Artículo 19. Competencias del Pleno."
     ]
   ],
   "faciliten": [
@@ -25271,6 +25319,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-15",
       "Artículo 15. Nombramiento y cese del Director de Coordi"
+    ],
+    [
+      "BOE-A-2013-8567",
+      "title2",
+      "art-6",
+      "Artículo 6. Otras medidas para la asistencia de las víc"
     ]
   ],
   "factores": [
@@ -27809,6 +27863,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-6",
       "Artículo 6. Funciones de los organismos públicos que se"
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title4",
+      "art-8",
+      "Artículo 8. Modificación del Real Decreto-ley 6/2012, d"
     ]
   ],
   "facilitado": [
@@ -30715,6 +30775,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-15",
       "Artículo 15. Ampliación y suspensión del plazo."
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "facultativa": [
@@ -31293,6 +31359,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-5",
       "Artículo 5. Indicaciones facultativas para la categoría"
+    ],
+    [
+      "BOE-A-2013-9680",
+      "title5",
+      "art-33",
+      "Artículo 33. Tratamiento psicológico."
     ]
   ],
   "facultadas": [
@@ -31613,6 +31685,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title11",
       "art-210",
       "Artículo 210. Participación de las autoridades del Esta"
+    ],
+    [
+      "BOE-A-2013-10950",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales."
+    ],
+    [
+      "BOE-A-2013-8187",
+      "title2",
+      "art-19",
+      "Artículo 19. Modificación de la Ley 24/1988, de 28 de j"
     ]
   ],
   "fabricacion": [
@@ -34515,6 +34599,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-48",
       "Artículo 48. Informe anual de gobierno corporativo."
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-5",
+      "Artículo 5. Impuesto sobre los Gases Fluorados de Efect"
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 38/1992, de 28 de di"
     ]
   ],
   "favorecida": [
@@ -46651,6 +46747,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title12",
       "art-56",
       "Artículo 56. Vigilancia del mercado, control de product"
+    ],
+    [
+      "BOE-A-2013-4290",
+      "title1",
+      "art-6",
+      "Artículo 6. Solicitud de la etiqueta ecológica de la Un"
     ]
   ],
   "facturacion": [
@@ -47621,6 +47723,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-64",
       "Artículo 64. Duración, modificación, extinción y revoca"
+    ],
+    [
+      "BOE-A-2013-8187",
+      "title1",
+      "art-15",
+      "Artículo 15. Formalización conjunta de acuerdos marco p"
     ]
   ],
   "factoring": [
@@ -48877,6 +48985,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-45",
       "Artículo 45. Infraestructuras comunes y redes de comuni"
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title5",
+      "art-20",
+      "Artículo 20. Actuaciones subvencionables."
     ]
   ],
   "fachada": [
@@ -49423,6 +49537,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-17",
       "Artículo 17. Junta de Gobierno: elección de cargos y du"
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title3",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 1/2000, de 7 de ener"
     ]
   ],
   "facture": [
@@ -49503,6 +49623,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-14",
       "Artículo 14. Obligaciones de los perceptores de peaje."
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación del texto refundido de la Ley "
     ]
   ],
   "favorablemente": [
@@ -51429,6 +51555,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "articulo-cuarto-modificacion-del-reglamento-de-la-ley-organi",
       "Artículo cuarto. Modificación del Reglamento de la Ley "
+    ],
+    [
+      "BOE-A-2013-10950",
+      "title2",
+      "art-4",
+      "Artículo 4. Locales y almacenes."
+    ],
+    [
+      "BOE-A-2013-10950",
+      "title3",
+      "art-8",
+      "Artículo 8. Obligaciones generales de los almacenes may"
     ]
   ],
   "favorezca": [
@@ -51997,6 +52135,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación, adscripción y objeto."
+    ],
+    [
+      "BOE-A-2013-10950",
+      "title4",
+      "art-11",
+      "Artículo 11. Requisitos."
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "factico": [
@@ -53025,6 +53175,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title7",
       "art-28",
       "Artículo 28. Importación de productos cosméticos."
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "falsas": [
@@ -54037,6 +54193,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-5",
       "Artículo 5. Solicitudes de autorización de uso."
+    ],
+    [
+      "BOE-A-2013-10950",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales."
     ]
   ],
   "faltando": [
@@ -54697,6 +54859,30 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-16",
       "Artículo 16. Separación funcional obligatoria."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title5",
+      "art-29",
+      "Artículo 29. Contenido de las autorizaciones."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title5",
+      "art-31",
+      "Artículo 31. Condiciones de diseño, equipamiento, const"
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title5",
+      "art-37",
+      "Artículo 37. Periodicidad de las mediciones a la atmósf"
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "facilitados": [
@@ -57067,6 +57253,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-8",
       "Artículo 8. Donación y obtención de tejidos y células e"
+    ],
+    [
+      "BOE-A-2013-9680",
+      "title7",
+      "art-60",
+      "Artículo 60. Grados y concesión."
+    ],
+    [
+      "BOE-A-2013-8567",
+      "title3",
+      "art-14",
+      "Artículo 14. Transporte y alojamiento de los familiares"
     ]
   ],
   "falsedades": [
@@ -58327,6 +58525,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-7",
       "Artículo 7. Funciones de la Comisión Permanente de Farm"
+    ],
+    [
+      "BOE-A-2013-8191",
+      "title1",
+      "art-3",
+      "Artículo 3. Fuentes de información en farmacovigilancia"
     ]
   ],
   "falseen": [
@@ -58667,6 +58871,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-8",
       "Artículo 8. Donación y obtención de tejidos y células e"
+    ],
+    [
+      "BOE-A-2013-9680",
+      "title3",
+      "art-8",
+      "Artículo 8. Gastos de sepelio e inhumación."
+    ],
+    [
+      "BOE-A-2013-9680",
+      "title5",
+      "art-39",
+      "Artículo 39. Tasas académicas."
     ]
   ],
   "fair": [
@@ -59183,6 +59399,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2013-9680",
+      "title3",
+      "art-6",
+      "Artículo 6. Titulares."
+    ],
+    [
+      "BOE-A-2013-9680",
+      "title6",
+      "art-48",
+      "Artículo 48. Iniciación del procedimiento. Forma y luga"
     ]
   ],
   "fallecido": [
@@ -61615,6 +61843,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-5-2",
       "Artículo 5. Modulo B: Examen de tipo."
+    ],
+    [
+      "BOE-A-2013-7062",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 38/1992, de 28 de di"
     ]
   ],
   "fallido": [
@@ -61713,6 +61947,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-17",
       "Artículo 17. Operativa funcional del sistema en las pre"
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "fallidos": [
@@ -62797,6 +63037,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-g",
       "Artículo cuarto. Modificación del texto refundido de la"
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-21-2003-de-7-de-juli",
+      "Artículo segundo. Modificación de la Ley 21/2003, de 7 "
     ]
   ],
   "facturando": [
@@ -63201,6 +63453,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "articulo-primero-modificacion-del-real-decreto-949-2001-de-3",
       "Artículo primero. Modificación del Real Decreto 949/200"
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "faltan": [
@@ -63811,6 +64069,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-9",
       "Artículo 9. Autorización de actividades en los centros "
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title5",
+      "art-30",
+      "Artículo 30. Entrega y recepción de los residuos."
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "fabrique": [
@@ -64649,6 +64919,66 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title8",
       "art-34",
       "Artículo 34. Fabricación e importación de los medicamen"
+    ],
+    [
+      "BOE-A-2013-10950",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2013-10950",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales."
+    ],
+    [
+      "BOE-A-2013-10950",
+      "title1",
+      "art-3",
+      "Artículo 3. Garantía de abastecimiento."
+    ],
+    [
+      "BOE-A-2013-10950",
+      "title2",
+      "art-5",
+      "Artículo 5. Director técnico farmacéutico y personal ad"
+    ],
+    [
+      "BOE-A-2013-10950",
+      "title2",
+      "art-6",
+      "Artículo 6. Requisitos del director técnico farmacéutic"
+    ],
+    [
+      "BOE-A-2013-10950",
+      "title2",
+      "art-7",
+      "Artículo 7. Funciones del director técnico farmacéutico"
+    ],
+    [
+      "BOE-A-2013-10950",
+      "title3",
+      "art-8",
+      "Artículo 8. Obligaciones generales de los almacenes may"
+    ],
+    [
+      "BOE-A-2013-10950",
+      "title5",
+      "art-16",
+      "Artículo 16. Autorización de los almacenes de medicamen"
+    ],
+    [
+      "BOE-A-2013-10950",
+      "title5",
+      "art-17",
+      "Artículo 17. Inclusión de un tercero en la autorización"
+    ],
+    [
+      "BOE-A-2013-10950",
+      "title7",
+      "art-21",
+      "Artículo 21. Inspección."
     ]
   ],
   "farmacologia": [
@@ -64843,6 +65173,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-33",
       "Artículo 33. El Departamento de Medicamentos de Uso Hum"
+    ],
+    [
+      "BOE-A-2013-8191",
+      "title1",
+      "art-3",
+      "Artículo 3. Fuentes de información en farmacovigilancia"
+    ],
+    [
+      "BOE-A-2013-8191",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones de la Agencia Española de Medicam"
     ]
   ],
   "farmacoepizootiologia": [
@@ -65315,6 +65657,120 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-12",
       "Artículo 12. Farmacovigilancia."
+    ],
+    [
+      "BOE-A-2013-8191",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2013-8191",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-8191",
+      "title1",
+      "art-3",
+      "Artículo 3. Fuentes de información en farmacovigilancia"
+    ],
+    [
+      "BOE-A-2013-8191",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones de la Agencia Española de Medicam"
+    ],
+    [
+      "BOE-A-2013-8191",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones de las comunidades autónomas."
+    ],
+    [
+      "BOE-A-2013-8191",
+      "title3",
+      "art-6",
+      "Artículo 6. Participación de los profesionales sanitari"
+    ],
+    [
+      "BOE-A-2013-8191",
+      "title3",
+      "art-7",
+      "Artículo 7. Participación de los ciudadanos."
+    ],
+    [
+      "BOE-A-2013-8191",
+      "title4",
+      "art-8",
+      "Artículo 8. Sistema de farmacovigilancia del titular de"
+    ],
+    [
+      "BOE-A-2013-8191",
+      "title4",
+      "art-9",
+      "Artículo 9. Obligaciones en relación con las sospechas "
+    ],
+    [
+      "BOE-A-2013-8191",
+      "title4",
+      "art-10",
+      "Artículo 10. Obligaciones en relación a los informes pe"
+    ],
+    [
+      "BOE-A-2013-8191",
+      "title4",
+      "art-11",
+      "Artículo 11. Obligaciones en relación con los sistemas "
+    ],
+    [
+      "BOE-A-2013-8191",
+      "title4",
+      "art-13",
+      "Artículo 13. Información suministrada por el titular de"
+    ],
+    [
+      "BOE-A-2013-8191",
+      "title4",
+      "art-14",
+      "Artículo 14. Persona de contacto de farmacovigilancia."
+    ],
+    [
+      "BOE-A-2013-8191",
+      "title5",
+      "art-15",
+      "Artículo 15. Órgano de asesoramiento y participación de"
+    ],
+    [
+      "BOE-A-2013-8191",
+      "title5",
+      "art-16",
+      "Artículo 16. Modificación de la autorización por motivo"
+    ],
+    [
+      "BOE-A-2013-8191",
+      "title5",
+      "art-18",
+      "Artículo 18. Suspensión o revocación de la autorización"
+    ],
+    [
+      "BOE-A-2013-8191",
+      "title5",
+      "art-19",
+      "Artículo 19. Procedimiento de urgencia de la Unión Euro"
+    ],
+    [
+      "BOE-A-2013-8191",
+      "title5",
+      "art-21",
+      "Artículo 21. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2013-8191",
+      "title5",
+      "art-23",
+      "Artículo 23. Inspecciones de farmacovigilancia."
     ]
   ],
   "farmacoepidemiologia": [
@@ -65359,6 +65815,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-55",
       "Artículo 55. Farmacoepidemiología y gestión de los ries"
+    ],
+    [
+      "BOE-A-2013-8191",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones de la Agencia Española de Medicam"
     ]
   ],
   "farmacologicamente": [
@@ -66735,6 +67197,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-15",
       "Artículo 15. Información a las víctimas, familiares y a"
+    ],
+    [
+      "BOE-A-2013-8567",
+      "title2",
+      "art-6",
+      "Artículo 6. Otras medidas para la asistencia de las víc"
     ]
   ],
   "factorias": [
@@ -66817,6 +67285,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title22",
       "art-283",
       "Artículo 283."
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "falle": [
@@ -67793,6 +68267,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2013-8048",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "faenas": [
@@ -68003,6 +68483,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-7",
       "Artículo 7. La Casa de la Arquitectura."
+    ],
+    [
+      "BOE-A-2013-9680",
+      "title7",
+      "art-62",
+      "Artículo 62. Descripción de las condecoraciones."
     ]
   ],
   "factibilidad": [
@@ -68379,6 +68865,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title10",
       "art-44",
       "Artículo 44. Anulación del certificado de aeronavegabil"
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "fallecieron": [
@@ -70383,6 +70875,14 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
       "Artículo único. Modificación de la Ley 58/2003, de 17 d"
+    ]
+  ],
+  "factuales": [
+    [
+      "BOE-A-2013-8567",
+      "title2",
+      "art-6",
+      "Artículo 6. Otras medidas para la asistencia de las víc"
     ]
   ]
 };

@@ -13471,6 +13471,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-43",
       "Artículo 43. Infracciones."
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "titulados": [
@@ -14235,6 +14247,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-6",
       "Artículo 6. Organismos, entidades y corporaciones oblig"
+    ],
+    [
+      "BOE-A-2013-13426",
+      "title1",
+      "art-1",
+      "Artículo 1. Fomento del trabajo a tiempo parcial y de l"
     ]
   ],
   "tituladas": [
@@ -18677,6 +18695,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-4",
       "Artículo 4. Uso de la factura electrónica en el sector "
+    ],
+    [
+      "BOE-A-2013-7705",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 54/1997, de 27 de no"
+    ],
+    [
+      "BOE-A-2013-7705",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 17/2012, de 27 de di"
     ]
   ],
   "timbrados": [
@@ -20619,6 +20649,24 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title8",
       "art-74",
       "Artículo 74. Responsabilidad por las infracciones en ma"
+    ],
+    [
+      "BOE-A-2013-8556",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2013-4826",
+      "title1",
+      "art-8",
+      "Artículo 8. Medidas de control y régimen sancionador."
     ]
   ],
   "tie": [
@@ -21679,6 +21727,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-19",
       "Artículo 19. Enrole en categoría superior."
+    ],
+    [
+      "BOE-A-2013-5670",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 22/1988, de 28"
     ]
   ],
   "ticket": [
@@ -22019,6 +22073,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-78",
       "Artículo 78. Infracciones."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title5",
+      "art-31",
+      "Artículo 31. Condiciones de diseño, equipamiento, const"
     ]
   ],
   "titularidades": [
@@ -22459,6 +22519,24 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-65",
       "Artículo 65. Registro y matrícula."
+    ],
+    [
+      "BOE-A-2013-8187",
+      "title5",
+      "art-41",
+      "Artículo 41. Objetivos obligatorios mínimos de venta o "
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title1",
+      "art-2",
+      "Artículo 2. Acreditación."
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title4",
+      "art-8",
+      "Artículo 8. Modificación del Real Decreto-ley 6/2012, d"
     ]
   ],
   "tireostatico": [
@@ -22643,6 +22721,30 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-7",
       "Artículo 7. Valores límite de emisión y medidas técnica"
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title7",
+      "art-56",
+      "Artículo 56. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title7",
+      "art-57",
+      "Artículo 57. Prohibición de la eliminación de residuos."
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "timbradas": [
@@ -23659,6 +23761,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-9",
       "Artículo 9. Reducción en 2020 del rendimiento neto calc"
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "tiraje": [

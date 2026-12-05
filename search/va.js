@@ -12035,6 +12035,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-12",
       "Artículo 12. Empaquetado, etiquetado y transporte hasta"
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title5",
+      "art-37",
+      "Artículo 37. Periodicidad de las mediciones a la atmósf"
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title7",
+      "art-60",
+      "Artículo 60. Control de las emisiones."
+    ],
+    [
+      "BOE-A-2013-10950",
+      "title6",
+      "art-20",
+      "Artículo 20. Buenas prácticas de distribución."
     ]
   ],
   "vayan": [
@@ -14123,6 +14141,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-27",
       "Artículo 27. Acceso a las células y tejidos y condicion"
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "valorada": [
@@ -14569,6 +14593,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-16",
       "Artículo 16. Planes de inversión y autorización del vol"
+    ],
+    [
+      "BOE-A-2013-7705",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 54/1997, de 27 de no"
+    ],
+    [
+      "BOE-A-2013-7063",
+      "title1",
+      "art-13",
+      "Artículo 13. Revisión del Plan de ajuste."
+    ],
+    [
+      "BOE-A-2013-7063",
+      "title1",
+      "art-18",
+      "Artículo 18. Especialidades del Plan de ajuste."
     ]
   ],
   "validaciones": [
@@ -14771,6 +14813,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title7",
       "art-202",
       "Artículo 202. Multa para las infracciones leves."
+    ],
+    [
+      "BOE-A-2013-5670",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 22/1988, de 28"
     ]
   ],
   "valores": [
@@ -18913,6 +18961,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title8",
       "art-20",
       "Artículo 20. Medio propio instrumental y servicio técni"
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title3",
+      "art-20",
+      "Artículo 20. Formulación de la declaración de impacto a"
     ]
   ],
   "variables": [
@@ -21493,6 +21547,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
       "Artículo único. Modificación del texto refundido de la "
+    ],
+    [
+      "BOE-A-2013-8187",
+      "title1",
+      "art-5",
+      "Artículo 5. Suspensión y reanudación del cobro de la pr"
     ]
   ],
   "vacantes": [
@@ -22955,6 +23015,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-23",
       "Artículo 23. Actuaciones y alegaciones."
+    ],
+    [
+      "BOE-A-2013-7385",
+      "title3",
+      "art-11",
+      "Artículo 11. Actuaciones y alegaciones."
     ]
   ],
   "valoraciones": [
@@ -25229,6 +25295,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-29",
       "Artículo 29. Actuaciones previas y expediente sancionad"
+    ],
+    [
+      "BOE-A-2013-3199",
+      "title2",
+      "art-2",
+      "Artículo 2. Modificación de la disposición adicional qu"
     ]
   ],
   "valorando": [
@@ -26505,6 +26577,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-3",
       "Artículo 3. Composición del Tribunal Administrativo Cen"
+    ],
+    [
+      "BOE-A-2013-11935",
+      "title3",
+      "art-24",
+      "Artículo 24. Presidente de la Autoridad Independiente d"
     ]
   ],
   "vasco": [
@@ -28143,6 +28221,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title8",
       "art-41",
       "Artículo 41. Obligaciones comunes a los sistemas indivi"
+    ],
+    [
+      "BOE-A-2013-13035",
+      "title1",
+      "art-3",
+      "Artículo 3. Inventario de terrenos de ADIF y de ADIF-Al"
+    ],
+    [
+      "BOE-A-2013-8187",
+      "title3",
+      "art-25",
+      "Artículo 25. Especialidades del Plan de ajuste."
+    ],
+    [
+      "BOE-A-2013-7063",
+      "title2",
+      "art-32",
+      "Artículo 32. Procedimiento."
     ]
   ],
   "valoren": [
@@ -29779,6 +29875,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-138",
       "Artículo 138. Créditos refaccionarios."
+    ],
+    [
+      "BOE-A-2013-7063",
+      "title2",
+      "art-26",
+      "Artículo 26. Condiciones aplicables con carácter genera"
     ]
   ],
   "varien": [
@@ -29925,6 +30027,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-8",
       "Artículo 8. Normas de obligado cumplimiento."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title3",
+      "art-15",
+      "Artículo 15. Procedimiento simplificado de modificación"
     ]
   ],
   "validas": [
@@ -30665,6 +30773,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-27",
       "Artículo 27. Secciones: composición y funciones."
+    ],
+    [
+      "BOE-A-2013-8556",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación del texto refundido de la Ley "
     ]
   ],
   "variantes": [
@@ -30961,6 +31075,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-13",
       "Artículo 13. Régimen jurídico de la contratación en ADI"
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "variaran": [
@@ -31361,6 +31481,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
       "Artículo primero. Modificación de la Ley Orgánica 1/199"
+    ],
+    [
+      "BOE-A-2013-9680",
+      "title4",
+      "art-29",
+      "Artículo 29. Tasación de daños materiales."
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "valorados": [
@@ -31981,6 +32113,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-13",
       "Artículo 13. Informe sobre la metodología para el cálcu"
+    ],
+    [
+      "BOE-A-2013-13035",
+      "title1",
+      "art-3",
+      "Artículo 3. Inventario de terrenos de ADIF y de ADIF-Al"
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación del texto refundido de la Ley "
     ]
   ],
   "valorizacion": [
@@ -32817,6 +32961,30 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-19-1994-de-6-de-julio-",
       "Artículo único. Modificación de la Ley 19/1994, de 6 de"
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title5",
+      "art-35",
+      "Artículo 35. Residuos de la incineración."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title5",
+      "art-40",
+      "Artículo 40. Verificación del valor de eficiencia energ"
+    ],
+    [
+      "BOE-A-2013-8555",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "vaciados": [
@@ -33783,6 +33951,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-69",
       "Artículo 69. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-2013-3901",
+      "title1",
+      "art-5",
+      "Artículo 5. Distribución de vocales."
+    ],
+    [
+      "BOE-A-2013-3901",
+      "title1",
+      "art-6",
+      "Artículo 6. Designación de los vocales."
     ]
   ],
   "valenciana": [
@@ -34355,6 +34535,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title7",
       "art-102",
       "Artículo 102. Fondos de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-2013-3901",
+      "title1",
+      "art-5",
+      "Artículo 5. Distribución de vocales."
+    ],
+    [
+      "BOE-A-2013-3901",
+      "title1",
+      "art-6",
+      "Artículo 6. Designación de los vocales."
+    ],
+    [
+      "BOE-A-2013-3901",
+      "title1",
+      "art-7",
+      "Artículo 7. Composición de la Comisión de Planificación"
     ]
   ],
   "valenciano": [
@@ -36147,6 +36345,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-45",
       "Artículo 45. Otros documentos a bordo."
+    ],
+    [
+      "BOE-A-2013-8564",
+      "title1",
+      "art-8",
+      "Artículo 8. Criterios de valoración y alcance de la aut"
     ]
   ],
   "variara": [
@@ -38065,6 +38269,30 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-4",
       "Artículo 4. Evaluación de peligros de accidente grave p"
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title5",
+      "art-28",
+      "Artículo 28. Solicitud de autorización."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title5",
+      "art-37",
+      "Artículo 37. Periodicidad de las mediciones a la atmósf"
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title6",
+      "art-49",
+      "Artículo 49. Instalaciones de calefacción urbana."
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "variante": [
@@ -38877,6 +39105,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "vainilla": [
@@ -39161,6 +39395,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "varian": [
@@ -41447,6 +41687,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-12",
       "Artículo 12. Suplencias y vacancias de los Vocales."
+    ],
+    [
+      "BOE-A-2013-6657",
+      "title3",
+      "art-14",
+      "Artículo 14. Composición."
     ]
   ],
   "valorativo": [
@@ -44029,6 +44275,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-4",
       "Articulo 4. Obligaciones de los operadores."
+    ],
+    [
+      "BOE-A-2013-8048",
+      "title1",
+      "art-4",
+      "Artículo 4. Compatibilidad del logotipo raza autóctona "
     ]
   ],
   "valorizara": [
@@ -46933,6 +47185,14 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-3",
       "Artículo 3. Enseñanzas mínimas."
+    ]
+  ],
+  "valorizaran": [
+    [
+      "BOE-A-2013-10949",
+      "title5",
+      "art-35",
+      "Artículo 35. Residuos de la incineración."
     ]
   ]
 };

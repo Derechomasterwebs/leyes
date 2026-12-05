@@ -13497,6 +13497,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-71",
       "Artículo 71. Inscripción y cierre."
+    ],
+    [
+      "BOE-A-2013-5670",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 22/1988, de 28"
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title5",
+      "art-19",
+      "Artículo 19. Objeto del programa."
     ]
   ],
   "formulados": [
@@ -33269,6 +33281,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-11",
       "Artículo 11. Competencias y contenidos de carácter tran"
+    ],
+    [
+      "BOE-A-2013-11837",
+      "title1",
+      "art-5",
+      "Artículo 5. Medidas de fomento y protección en el ámbit"
     ]
   ],
   "for": [
@@ -38569,6 +38587,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-36",
       "Artículo 36. Procedimiento de transformación de las fun"
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title3",
+      "art-11",
+      "Artículo 11. Beneficiarios."
     ]
   ],
   "formalizarse": [
@@ -43049,6 +43073,24 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title8",
       "art-20",
       "Artículo 20. Medio propio instrumental y servicio técni"
+    ],
+    [
+      "BOE-A-2013-8556",
+      "title4",
+      "art-9",
+      "Artículo 9. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2013-3199",
+      "title1",
+      "art-1",
+      "Artículo 1. Comisión de seguimiento de instrumentos híb"
     ]
   ],
   "formulando": [
@@ -43375,6 +43417,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-20",
       "Artículo 20. Derechos de los colegiados."
+    ],
+    [
+      "BOE-A-2013-5941",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
     ]
   ],
   "formadas": [
@@ -45825,6 +45873,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title5",
       "art-91",
       "Artículo 91. Contenido del proyecto."
+    ],
+    [
+      "BOE-A-2013-13035",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación de la entidad ADIF-Alta Velocidad."
+    ],
+    [
+      "BOE-A-2013-11935",
+      "title1",
+      "art-5",
+      "Artículo 5. Elaboración de informes, opiniones y estudi"
     ]
   ],
   "formulan": [
@@ -46165,6 +46225,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-7",
       "Artículo 7. Órgano de control de la gestión de los dere"
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "formalizados": [
@@ -48313,6 +48379,42 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title7",
       "art-89",
       "Artículo 89. Participación de los Territorios Histórico"
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-5",
+      "Artículo 5. Impuesto sobre los Gases Fluorados de Efect"
+    ],
+    [
+      "BOE-A-2013-8187",
+      "title3",
+      "art-21",
+      "Artículo 21. Ámbito subjetivo de aplicación."
+    ],
+    [
+      "BOE-A-2013-8187",
+      "title3",
+      "art-25",
+      "Artículo 25. Especialidades del Plan de ajuste."
+    ],
+    [
+      "BOE-A-2013-7385",
+      "title4",
+      "art-17",
+      "Artículo 17. Mecanismos de repercusión de las responsab"
+    ],
+    [
+      "BOE-A-2013-7063",
+      "title1",
+      "art-14",
+      "Artículo 14. Ámbito de aplicación subjetivo."
+    ],
+    [
+      "BOE-A-2013-7063",
+      "title1",
+      "art-18",
+      "Artículo 18. Especialidades del Plan de ajuste."
     ]
   ],
   "forestales": [
@@ -49927,6 +50029,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-12",
       "Artículo 12. Acuerdos del Consejo Médico Forense."
+    ],
+    [
+      "BOE-A-2013-8567",
+      "title2",
+      "art-5",
+      "Artículo 5. Medidas de los planes de protección civil o"
+    ],
+    [
+      "BOE-A-2013-8567",
+      "title2",
+      "art-6",
+      "Artículo 6. Otras medidas para la asistencia de las víc"
     ]
   ],
   "foros": [
@@ -53573,6 +53687,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-25",
       "Artículo 25. Base imponible."
+    ],
+    [
+      "BOE-A-2013-8567",
+      "title2",
+      "art-7",
+      "Artículo 7. Persona de contacto con las víctimas y sus "
     ]
   ],
   "formalicen": [
@@ -56451,6 +56571,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-general-de-la-ley",
       "Artículo único. Modificación del Reglamento general de "
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title5",
+      "art-20",
+      "Artículo 20. Actuaciones subvencionables."
     ]
   ],
   "formularios": [
@@ -57329,6 +57455,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title5",
       "art-34",
       "Artículo 34. Documentación y expediente."
+    ],
+    [
+      "BOE-A-2013-8191",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones de la Agencia Española de Medicam"
+    ],
+    [
+      "BOE-A-2013-4826",
+      "title1",
+      "art-6",
+      "Artículo 6. Solicitud y emisión del certificado acredit"
     ]
   ],
   "fotograficas": [
@@ -59717,6 +59855,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-7",
       "Artículo 7. Diseño y personalización gráfica."
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "formulase": [
@@ -61085,6 +61229,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title8",
       "articulo-veintinueve-situaciones-de-los-funcionarios",
       "Artículo veintinueve. Situaciones de los funcionarios."
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "formalizando": [
@@ -62391,6 +62541,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-16",
       "Artículo 16. Acreditación de los períodos de embarco."
+    ],
+    [
+      "BOE-A-2013-8564",
+      "title1",
+      "art-7",
+      "Artículo 7. Documentación."
     ]
   ],
   "fortalecimiento": [
@@ -63105,6 +63261,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-5",
       "Artículo 5. Formadores."
+    ],
+    [
+      "BOE-A-2013-9576",
+      "title1",
+      "art-3",
+      "Artículo 3. Estructura y contenido."
+    ],
+    [
+      "BOE-A-2013-9576",
+      "title1",
+      "art-5",
+      "Artículo 5. Formadores."
     ]
   ],
   "fotogrametria": [
@@ -63239,6 +63407,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-40",
       "Artículo 40. Exención de requisitos."
+    ],
+    [
+      "BOE-A-2013-8187",
+      "title2",
+      "art-19",
+      "Artículo 19. Modificación de la Ley 24/1988, de 28 de j"
     ]
   ],
   "formalidad": [
@@ -63985,6 +64159,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-8190",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "forestalmente": [
@@ -64225,6 +64405,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title6",
       "art-84",
       "Artículo 84. Impuesto Especial sobre la Electricidad."
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 38/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "formularla": [
@@ -65221,6 +65413,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "formador": [
@@ -65529,6 +65727,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-5",
       "Artículo 5. Formadores."
+    ],
+    [
+      "BOE-A-2013-9576",
+      "title1",
+      "art-5",
+      "Artículo 5. Formadores."
     ]
   ],
   "formadoras": [
@@ -65821,6 +66025,36 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title3",
+      "art-6",
+      "Artículo 6. Alcance de la autorización ambiental integr"
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title3",
+      "art-8",
+      "Artículo 8. Contenido de la solicitud de la autorizació"
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title3",
+      "art-10",
+      "Artículo 10. Contenido de la autorización ambiental int"
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title3",
+      "art-14",
+      "Artículo 14. Criterios de modificación sustancial."
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "foco": [
@@ -66165,6 +66399,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title28",
       "art-13-4",
       "Artículo 13. Instalaciones de seguridad."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title3",
+      "art-6",
+      "Artículo 6. Alcance de la autorización ambiental integr"
     ]
   ],
   "fortaleciendo": [
@@ -67465,6 +67705,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-17",
       "Artículo 17. Condiciones de recogida y transporte de RA"
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "fonograficas": [
@@ -68485,6 +68737,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "forrajeros": [
@@ -68735,6 +68993,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-20",
       "Artículo 20. Reglas para la denominación de venta de lo"
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "forata": [
@@ -68827,6 +69091,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-11",
       "Artículo 11. Mecánico naval."
+    ],
+    [
+      "BOE-A-2013-8187",
+      "title4",
+      "art-36",
+      "Artículo 36. Prestación de los servicios de transporte "
     ]
   ],
   "fosfatasa": [
@@ -70089,6 +70359,22 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title9",
       "art-440",
       "Artículo 440. Comienzo y fin de la cobertura en el segu"
+    ]
+  ],
+  "fosforados": [
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ]
+  ],
+  "fosforico": [
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ]
 };

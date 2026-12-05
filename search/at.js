@@ -6991,6 +6991,66 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-63",
       "Artículo 63. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2013-9680",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2013-9680",
+      "title3",
+      "art-8",
+      "Artículo 8. Gastos de sepelio e inhumación."
+    ],
+    [
+      "BOE-A-2013-9680",
+      "title3",
+      "art-22",
+      "Artículo 22. Carácter subsidiario."
+    ],
+    [
+      "BOE-A-2013-9680",
+      "title5",
+      "art-30",
+      "Artículo 30. Asistencia psicológica y psiquiátrica inme"
+    ],
+    [
+      "BOE-A-2013-9680",
+      "title5",
+      "art-37",
+      "Artículo 37. Requisitos."
+    ],
+    [
+      "BOE-A-2013-9680",
+      "title5",
+      "art-40",
+      "Artículo 40. Vivienda pública."
+    ],
+    [
+      "BOE-A-2013-9680",
+      "title5",
+      "art-42",
+      "Artículo 42. Ayudas extraordinarias."
+    ],
+    [
+      "BOE-A-2013-9680",
+      "title6",
+      "art-49",
+      "Artículo 49. Plazo de presentación de solicitudes."
+    ],
+    [
+      "BOE-A-2013-9680",
+      "title6",
+      "art-51",
+      "Artículo 51. Instrucción del procedimiento."
+    ],
+    [
+      "BOE-A-2013-9680",
+      "title7",
+      "art-60",
+      "Artículo 60. Grados y concesión."
     ]
   ],
   "ateniendose": [
@@ -10711,6 +10771,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-28",
       "Artículo 28. Otras obligaciones de servicio público."
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title4",
+      "art-18",
+      "Artículo 18. Arrendatarios."
     ]
   ],
   "atienden": [
@@ -11303,6 +11375,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-21",
       "Artículo 21. Autonomía de los centros."
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "atribucion": [
@@ -13115,6 +13193,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-41",
       "Artículo 41. Protección de los datos de carácter person"
+    ],
+    [
+      "BOE-A-2013-8556",
+      "title4",
+      "art-9",
+      "Artículo 9. Modificación del texto refundido de la Ley "
     ]
   ],
   "atribuir": [
@@ -13753,6 +13837,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-29",
       "Artículo 29. Comisión de retribuciones y nombramientos."
+    ],
+    [
+      "BOE-A-2013-8556",
+      "title4",
+      "art-9",
+      "Artículo 9. Modificación del texto refundido de la Ley "
     ]
   ],
   "atribuyendose": [
@@ -14521,6 +14611,30 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-5",
       "Artículo 5. Consejeros generales elegidos en representa"
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2013-8567",
+      "title3",
+      "art-18",
+      "Artículo 18. Contenido mínimo del plan de asistencia a "
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title5",
+      "art-22",
+      "Artículo 22. Beneficiarios."
     ]
   ],
   "atribuyen": [
@@ -15725,6 +15839,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-35",
       "Artículo 35. Sistema de biovigilancia."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title5",
+      "art-34",
+      "Artículo 34. Valores límite de emisión a las aguas."
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley Hipotecaria, Texto R"
     ]
   ],
   "atendera": [
@@ -18091,6 +18217,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-6",
       "Artículo 6. Competencias de la comisión negociadora."
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "atendidas": [
@@ -19291,6 +19423,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-5",
       "Artículo 5. Actuaciones financiables."
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-5",
+      "Artículo 5. Impuesto sobre los Gases Fluorados de Efect"
     ]
   ],
   "atestigua": [
@@ -20197,6 +20335,72 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-51",
       "Artículo 51. Modificación de la Ley 48/1960, de 21 de j"
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title3",
+      "art-6",
+      "Artículo 6. Alcance de la autorización ambiental integr"
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title3",
+      "art-8",
+      "Artículo 8. Contenido de la solicitud de la autorizació"
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title5",
+      "art-27",
+      "Artículo 27. Autorización de las instalaciones."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title5",
+      "art-28",
+      "Artículo 28. Solicitud de autorización."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title5",
+      "art-29",
+      "Artículo 29. Contenido de las autorizaciones."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title5",
+      "art-30",
+      "Artículo 30. Entrega y recepción de los residuos."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title5",
+      "art-33",
+      "Artículo 33. Valores límite de emisión a la atmósfera."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title5",
+      "art-36",
+      "Artículo 36. Mediciones."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title5",
+      "art-37",
+      "Artículo 37. Periodicidad de las mediciones a la atmósf"
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title5",
+      "art-39",
+      "Artículo 39. Condiciones anormales de funcionamiento."
     ]
   ],
   "atendido": [
@@ -21385,6 +21589,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-42",
       "Artículo 42. El Centro Español de Metrología y los Labo"
+    ],
+    [
+      "BOE-A-2013-8567",
+      "title3",
+      "art-14",
+      "Artículo 14. Transporte y alojamiento de los familiares"
     ]
   ],
   "atribuibles": [
@@ -22339,6 +22549,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title7",
       "art-79",
       "Artículo 79. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2013-7385",
+      "title3",
+      "art-12",
+      "Artículo 12. Informes."
     ]
   ],
   "atribuyera": [
@@ -23617,6 +23833,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title34",
       "art-23-5",
       "Artículo 23. Emisión de contaminantes a la atmósfera."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title3",
+      "art-10",
+      "Artículo 10. Contenido de la autorización ambiental int"
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title5",
+      "art-27",
+      "Artículo 27. Autorización de las instalaciones."
     ]
   ],
   "athos": [
@@ -24519,6 +24747,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-7",
       "Artículo 7. Identificación del medicamento, garantías d"
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title1",
+      "art-6",
+      "Artículo 6. Beneficiarios."
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title5",
+      "art-23",
+      "Artículo 23. Tipo y cuantía de las ayudas."
     ]
   ],
   "atribuyese": [
@@ -24583,6 +24823,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
       "Artículo primero. Modificación de la Ley Orgánica 1/199"
+    ],
+    [
+      "BOE-A-2013-6657",
+      "title2",
+      "art-6",
+      "Artículo 6. Competencias."
+    ],
+    [
+      "BOE-A-2013-6657",
+      "title3",
+      "art-12",
+      "Artículo 12. Competencias."
     ]
   ],
   "atravesar": [
@@ -25469,6 +25721,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-19",
       "Artículo 19. Valores unitarios de inversión y de operac"
+    ],
+    [
+      "BOE-A-2013-8567",
+      "title3",
+      "art-12",
+      "Artículo 12. Atención de las consultas."
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "atribuyendoles": [
@@ -27225,6 +27489,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-14",
       "Artículo 14. Obligaciones específicas aplicables a los "
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "atentar": [
@@ -27431,6 +27701,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-37",
       "Artículo 37. Derecho de paso inocente."
+    ],
+    [
+      "BOE-A-2013-9680",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "atane": [
@@ -27763,6 +28039,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-3",
       "Artículo 3. Autoridades competentes."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title6",
+      "art-46",
+      "Artículo 46. Plan nacional transitorio."
     ]
   ],
   "atraviesen": [
@@ -27867,6 +28149,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-2",
       "Artículo 2. Creación de un Fondo de apoyo a la solvenci"
+    ],
+    [
+      "BOE-A-2013-8187",
+      "title4",
+      "art-37",
+      "Artículo 37. Modificación de la Ley 39/2003, de 17 de n"
     ]
   ],
   "atlantic": [
@@ -28543,6 +28831,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
       "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2013-5941",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
     ]
   ],
   "atendiera": [
@@ -28649,6 +28943,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-1-2000-de-7-de-enero",
       "Artículo primero. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title3",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 1/2000, de 7 de ener"
     ]
   ],
   "atmosfericos": [
@@ -28933,6 +29233,24 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-20",
       "Artículo 20. Matrícula."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title3",
+      "art-6",
+      "Artículo 6. Alcance de la autorización ambiental integr"
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title3",
+      "art-8",
+      "Artículo 8. Contenido de la solicitud de la autorizació"
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title3",
+      "art-14",
+      "Artículo 14. Criterios de modificación sustancial."
     ]
   ],
   "atenderlo": [
@@ -29155,6 +29473,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title1",
+      "art-4",
+      "Artículo 4. Colaboración Público-Privada."
     ]
   ],
   "atenuacion": [
@@ -29647,6 +29971,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-96",
       "Artículo 96. Régimen de las garantías reales en caso de"
+    ],
+    [
+      "BOE-A-2013-3199",
+      "title1",
+      "art-1",
+      "Artículo 1. Comisión de seguimiento de instrumentos híb"
     ]
   ],
   "atributo": [
@@ -32305,6 +32635,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title7",
       "art-386",
       "Artículo 386. Fundamento de la responsabilidad."
+    ],
+    [
+      "BOE-A-2013-9680",
+      "title2",
+      "art-4",
+      "Artículo 4. Delimitación de las ayudas, resarcimientos,"
+    ],
+    [
+      "BOE-A-2013-9680",
+      "title3",
+      "art-20",
+      "Artículo 20. Titulares."
     ]
   ],
   "atractivos": [
@@ -33383,6 +33725,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title38",
       "art-10-10",
       "Artículo 10. Construcción y soluciones constructivas."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title3",
+      "art-14",
+      "Artículo 14. Criterios de modificación sustancial."
     ]
   ],
   "atomos": [
@@ -34515,6 +34863,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "articulo-segundo",
       "Artículo segundo."
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "atributiva": [
@@ -34739,6 +35093,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-298",
       "Artículo 298. Régimen de responsabilidad."
+    ],
+    [
+      "BOE-A-2013-4826",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2013-4826",
+      "title1",
+      "art-4",
+      "Artículo 4. Forma y condiciones de pago en concepto de "
     ]
   ],
   "atomicas": [

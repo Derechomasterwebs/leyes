@@ -307,6 +307,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-31",
       "Artículo 31. Normativa aplicable a la ocupación del dom"
+    ],
+    [
+      "BOE-A-2013-8187",
+      "title3",
+      "art-33",
+      "Artículo 33. Modificación de la Ley 3/2004, de 29 de di"
+    ],
+    [
+      "BOE-A-2013-8048",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "lecho": [
@@ -573,6 +585,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-59",
       "Artículo 59. Plataforma fija."
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2013-5670",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 22/1988, de 28"
     ]
   ],
   "les": [
@@ -13269,6 +13293,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-3",
       "Artículo 3. Valores mensuales de los consumos de refere"
+    ],
+    [
+      "BOE-A-2013-5941",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
     ]
   ],
   "lenguaje": [
@@ -14739,6 +14769,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-14",
       "Artículo 14. Tutoría."
+    ],
+    [
+      "BOE-A-2013-9680",
+      "title5",
+      "art-37",
+      "Artículo 37. Requisitos."
     ]
   ],
   "legitimada": [
@@ -15549,6 +15585,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-11",
       "Artículo 11. Derechos de los colegiados."
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "legitimados": [
@@ -18497,6 +18539,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-22",
       "Artículo 22. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "legitimacion": [
@@ -24877,6 +24925,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-31",
       "Artículo 31. Fondos económicos."
+    ],
+    [
+      "BOE-A-2013-7537",
+      "title7",
+      "art-29",
+      "Artículo 29. Ingresos de la Academia."
     ]
   ],
   "lesivas": [
@@ -32765,6 +32819,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "articulo-cuarto-modificacion-de-la-ley-17-2012-de-27-de-dici",
       "Artículo cuarto. Modificación de la Ley 17/2012, de 27 "
+    ],
+    [
+      "BOE-A-2013-10950",
+      "title7",
+      "art-21",
+      "Artículo 21. Inspección."
     ]
   ],
   "letrada": [
@@ -36375,6 +36435,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-3",
       "Artículo 3. Necesidad de formación de los mediadores."
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "lesionen": [
@@ -37077,6 +37143,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-143",
       "Artículo 143. Procedimiento para la transmisión mortis "
+    ],
+    [
+      "BOE-A-2013-5670",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 22/1988, de 28"
     ]
   ],
   "lectivo": [
@@ -37843,6 +37915,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-31",
       "Artículo 31. Petición de levantamiento de inmunidades."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title4",
+      "art-24",
+      "Artículo 24. Documentación de la labor inspectora, su n"
     ]
   ],
   "legatarios": [
@@ -41913,6 +41991,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-22",
       "Artículo 22. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "lenguajes": [
@@ -43273,6 +43357,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-122",
       "Artículo 122."
+    ],
+    [
+      "BOE-A-2013-9680",
+      "title3",
+      "art-11",
+      "Artículo 11. Calificación de las lesiones."
     ]
   ],
   "legaciones": [
@@ -46045,6 +46135,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-36",
       "Artículo 36. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title5",
+      "art-20",
+      "Artículo 20. Actuaciones subvencionables."
     ]
   ],
   "levantare": [
@@ -46101,6 +46197,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-7",
       "Artículo 7. Rectificación de deficiencias, prohibición "
+    ],
+    [
+      "BOE-A-2013-7537",
+      "title5",
+      "art-25",
+      "Artículo 25. Cargos directivos de la Academia."
     ]
   ],
   "letizia": [

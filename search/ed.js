@@ -2231,6 +2231,24 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title10",
       "art-482",
       "Artículo 482. Plazo y contenido de la notificación."
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2013-5941",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title3",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 1/2000, de 7 de ener"
     ]
   ],
   "edicto": [
@@ -2461,6 +2479,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo segundo. Modificación del texto refundido de l"
+    ],
+    [
+      "BOE-A-2013-5941",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
     ]
   ],
   "editar": [
@@ -12165,6 +12189,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title7",
       "art-38",
       "Artículo 38. Biblioteca."
+    ],
+    [
+      "BOE-A-2013-7537",
+      "title7",
+      "art-30",
+      "Artículo 30. Gastos de la Academia."
     ]
   ],
   "ediciones": [
@@ -12475,6 +12505,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-21",
       "Artículo 21. Contenido del acuerdo de iniciación."
+    ],
+    [
+      "BOE-A-2013-5941",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
     ]
   ],
   "edificabilidad": [
@@ -12663,6 +12699,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title8",
       "art-48",
       "Artículo 48. Requisitos de las áreas de regeneración y "
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title6",
+      "art-27",
+      "Artículo 27. Condiciones particulares de los ámbitos y "
     ]
   ],
   "editoras": [
@@ -13279,6 +13321,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-51",
       "Artículo 51. Funciones."
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title9",
+      "art-37",
+      "Artículo 37. Objeto del programa."
     ]
   ],
   "editado": [
@@ -13719,6 +13767,48 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-3",
       "Artículo 3. Alcance de la exigencia y criterios mínimos"
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y régimen jurídico."
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title1",
+      "art-2",
+      "Artículo 2. Actuaciones y situaciones subvencionables. "
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title1",
+      "art-4",
+      "Artículo 4. Colaboración Público-Privada."
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title1",
+      "art-5",
+      "Artículo 5. Financiación del Plan."
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title6",
+      "art-28",
+      "Artículo 28. Beneficiarios."
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title7",
+      "art-31",
+      "Artículo 31. Colaboración público-privada."
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title9",
+      "art-38",
+      "Artículo 38. Beneficiarios."
     ]
   ],
   "editen": [
@@ -14049,6 +14139,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-118",
       "Artículo 118. Objeto del programa."
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title4",
+      "art-15",
+      "Artículo 15. Viviendas de alquiler en rotación y de alq"
     ]
   ],
   "edifica": [

@@ -2815,6 +2815,18 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title2",
       "art-1",
       "Artículo 1. Organizaciones Colegiales. Definición. Pers"
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 38/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2013-10369",
+      "title3",
+      "art-7",
+      "Artículo 7. Convocatorias."
     ]
   ],
   "gozar": [
@@ -4219,6 +4231,18 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2013-5941",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-29-1994-de-24-de-nov",
+      "Artículo primero. Modificación de la Ley 29/1994, de 24"
     ]
   ],
   "gozara": [
@@ -6297,6 +6321,18 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title7",
       "art-366",
       "Artículo 366. Buques y cargamentos extranjeros con inmu"
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title3",
+      "art-15",
+      "Artículo 15. Procedimiento simplificado de modificación"
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "gob": [
@@ -7061,6 +7097,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title3",
       "art-8",
       "Artículo 8. Modificación de las condiciones y cancelaci"
+    ],
+    [
+      "BOE-A-2013-9680",
+      "title6",
+      "art-48",
+      "Artículo 48. Iniciación del procedimiento. Forma y luga"
     ]
   ],
   "goya": [
@@ -9079,6 +9121,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title7",
+      "art-59",
+      "Artículo 59. Prevención y control de las emisiones a la"
     ]
   ],
   "goteros": [

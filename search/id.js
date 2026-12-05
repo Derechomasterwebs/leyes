@@ -2591,6 +2591,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "articulo-quinto-modificacion-del-texto-refundido-de-la-ley-d",
       "Artículo quinto. Modificación del texto refundido de la"
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "identicas": [
@@ -3301,6 +3307,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-114",
       "Artículo 114. Modificación de la Ley 56/2003, de 16 de "
+    ],
+    [
+      "BOE-A-2013-13426",
+      "title1",
+      "art-3",
+      "Artículo 3. Contratos de trabajo en prácticas por las e"
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "identificara": [
@@ -10283,6 +10301,24 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title6",
       "art-25",
       "Artículo 25. Seguimiento del cumplimiento de la polític"
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title5",
+      "art-28",
+      "Artículo 28. Solicitud de autorización."
+    ],
+    [
+      "BOE-A-2013-8191",
+      "title4",
+      "art-14",
+      "Artículo 14. Persona de contacto de farmacovigilancia."
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "idioma": [
@@ -13471,6 +13507,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-111",
       "Artículo 111. Creación de un fichero de datos de caráct"
+    ],
+    [
+      "BOE-A-2013-10950",
+      "title4",
+      "art-12",
+      "Artículo 12. Registro de entidades de intermediación de"
     ]
   ],
   "ideas": [
@@ -14459,6 +14501,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-9",
       "Artículo 9. Procedimiento para la tramitación de factur"
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title3",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 1/2000, de 7 de ener"
     ]
   ],
   "idoneos": [
@@ -17367,6 +17415,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-3",
       "Artículo 3. Fines y funciones."
+    ],
+    [
+      "BOE-A-2013-13425",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-2-2012-de-2",
+      "Artículo primero. Modificación de la Ley Orgánica 2/201"
     ]
   ],
   "ideologicas": [
@@ -18453,6 +18507,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2013-6732",
+      "title1",
+      "art-2",
+      "Artículo 2. Actuación de los poderes públicos en materi"
     ]
   ],
   "identifique": [
@@ -20457,6 +20517,30 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-5",
       "Artículo 5. Formadores."
+    ],
+    [
+      "BOE-A-2013-9680",
+      "title5",
+      "art-36",
+      "Artículo 36. Contenido."
+    ],
+    [
+      "BOE-A-2013-9680",
+      "title5",
+      "art-37",
+      "Artículo 37. Requisitos."
+    ],
+    [
+      "BOE-A-2013-9576",
+      "title1",
+      "art-5",
+      "Artículo 5. Formadores."
+    ],
+    [
+      "BOE-A-2013-6485",
+      "title1",
+      "art-3",
+      "Artículo 3. Asignación de asignaturas en las enseñanzas"
     ]
   ],
   "idea": [
@@ -23637,6 +23721,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-7",
       "Artículo 7. Expropiaciones."
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "ideales": [
@@ -24653,6 +24743,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-7",
       "Artículo 7. Tratamiento integral de la seguridad."
+    ],
+    [
+      "BOE-A-2013-8555",
+      "title5",
+      "art-6",
+      "Artículo 6. Financiación de las ayudas."
     ]
   ],
   "identificadoras": [

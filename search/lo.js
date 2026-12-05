@@ -1365,6 +1365,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title4",
       "art-23",
       "Artículo 23. Información sobre la recogida y transporte"
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "lograr": [
@@ -2545,6 +2551,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-6",
       "Artículo 6. Representantes de aeronavegabilidad."
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "localizada": [
@@ -4769,6 +4781,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-8048",
+      "title1",
+      "art-4",
+      "Artículo 4. Compatibilidad del logotipo raza autóctona "
     ]
   ],
   "lote": [
@@ -5851,6 +5869,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2013-8048",
+      "title1",
+      "art-3",
+      "Artículo 3. Uso del logotipo."
     ]
   ],
   "lotes": [
@@ -6651,6 +6675,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-13",
       "Artículo 13. Informe anual."
+    ],
+    [
+      "BOE-A-2013-8048",
+      "title1",
+      "art-3",
+      "Artículo 3. Uso del logotipo."
     ]
   ],
   "lonchas": [
@@ -7009,6 +7039,48 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-13-ter",
       "Artículo 13 ter. Obligaciones vinculadas al Plan de Rec"
+    ],
+    [
+      "BOE-A-2013-8048",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2013-8048",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-8048",
+      "title1",
+      "art-3",
+      "Artículo 3. Uso del logotipo."
+    ],
+    [
+      "BOE-A-2013-8048",
+      "title1",
+      "art-4",
+      "Artículo 4. Compatibilidad del logotipo raza autóctona "
+    ],
+    [
+      "BOE-A-2013-8048",
+      "title1",
+      "art-5",
+      "Artículo 5. Control de la veracidad de los productos pr"
+    ],
+    [
+      "BOE-A-2013-8048",
+      "title1",
+      "art-6",
+      "Artículo 6. Obligaciones de las asociaciones de criador"
+    ],
+    [
+      "BOE-A-2013-8048",
+      "title1",
+      "art-7",
+      "Artículo 7. Deber de información y publicidad por parte"
     ]
   ],
   "localizara": [
@@ -9779,6 +9851,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-7",
       "Artículo 7. Del Real Patronato."
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "localizarse": [
@@ -9793,6 +9871,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title4",
       "art-22",
       "Artículo 22. Contenido de la autorización."
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "lonjas": [
@@ -10235,6 +10319,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-5670",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 22/1988, de 28"
     ]
   ],
   "localizadas": [
@@ -10589,6 +10679,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-hipotecaria-en-su-re",
       "Artículo primero. Modificación de la Ley Hipotecaria en"
+    ],
+    [
+      "BOE-A-2013-6657",
+      "title3",
+      "art-10",
+      "Artículo 10. Régimen de funcionamiento."
     ]
   ],
   "logisticas": [
@@ -10825,6 +10921,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title7",
       "art-37",
       "Artículo 37. Comunicación, autorización y registro de l"
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "logren": [
@@ -12115,6 +12217,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title7",
       "art-130",
       "Artículo 130. Orden europea de protección."
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "localicen": [
@@ -12731,6 +12839,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2013-8555",
+      "title5",
+      "art-6",
+      "Artículo 6. Financiación de las ayudas."
     ]
   ],
   "locomocion": [
@@ -14509,6 +14623,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title37",
       "art-15-7",
       "Artículo 15. Lodos y residuos sólidos."
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "logran": [
@@ -14919,6 +15039,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-9680",
+      "title5",
+      "art-31",
+      "Artículo 31. Asistencia sanitaria de urgencia."
+    ],
+    [
+      "BOE-A-2013-8567",
+      "title3",
+      "art-12",
+      "Artículo 12. Atención de las consultas."
     ]
   ],
   "logo": [
@@ -15199,6 +15331,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-13-ter",
       "Artículo 13 ter. Obligaciones vinculadas al Plan de Rec"
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title3",
+      "art-13",
+      "Artículo 13. Control del desarrollo del programa."
     ]
   ],
   "lobo": [
@@ -15423,6 +15561,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title4",
       "art-19",
       "Artículo 19. Desarrollo de la subasta pública de los bi"
+    ],
+    [
+      "BOE-A-2013-8564",
+      "title1",
+      "art-14",
+      "Artículo 14. Primera venta."
     ]
   ],
   "logrono": [
@@ -15765,6 +15909,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-5",
       "Artículo 5. Representación por otro Estado miembro."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "locomotores": [
@@ -15965,6 +16115,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-3",
       "Artículo 3. Valores mensuales de los consumos de refere"
+    ],
+    [
+      "BOE-A-2013-9968",
+      "title1",
+      "art-5",
+      "Artículo 5. Supresión del Comisionado del Gobierno para"
     ]
   ],
   "loteria": [

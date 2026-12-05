@@ -2231,6 +2231,36 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title4",
       "art-9",
       "Artículo 9. Composición."
+    ],
+    [
+      "BOE-A-2013-10369",
+      "title4",
+      "art-11",
+      "Artículo 11. Composición y funciones de las Comisiones "
+    ],
+    [
+      "BOE-A-2013-8567",
+      "title3",
+      "art-13",
+      "Artículo 13. Suministro de instalaciones."
+    ],
+    [
+      "BOE-A-2013-8567",
+      "title3",
+      "art-17",
+      "Artículo 17. Otras medidas de asistencia a las víctimas"
+    ],
+    [
+      "BOE-A-2013-8567",
+      "title3",
+      "art-19",
+      "Artículo 19. Formación del personal, actualización del "
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-21-2003-de-7-de-juli",
+      "Artículo segundo. Modificación de la Ley 21/2003, de 7 "
     ]
   ],
   "aereas": [
@@ -3091,6 +3121,48 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title6",
       "art-21",
       "Artículo 21. Composición de los Comités de Coordinación"
+    ],
+    [
+      "BOE-A-2013-8567",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2013-8567",
+      "title1",
+      "art-3",
+      "Artículo 3. Coordinación y cooperación en la aplicación"
+    ],
+    [
+      "BOE-A-2013-8567",
+      "title2",
+      "art-8",
+      "Artículo 8. Coordinación de las distintas administracio"
+    ],
+    [
+      "BOE-A-2013-8567",
+      "title2",
+      "art-9",
+      "Artículo 9. Folleto de orientación y planes de asistenc"
+    ],
+    [
+      "BOE-A-2013-8567",
+      "title3",
+      "art-10",
+      "Artículo 10. Obligaciones de las compañías aéreas."
+    ],
+    [
+      "BOE-A-2013-8567",
+      "title3",
+      "art-12",
+      "Artículo 12. Atención de las consultas."
+    ],
+    [
+      "BOE-A-2013-8567",
+      "title3",
+      "art-13",
+      "Artículo 13. Suministro de instalaciones."
     ]
   ],
   "aeronaves": [
@@ -5347,6 +5419,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title4",
       "art-17",
       "Artículo 17. Acceso a los sistemas de información y her"
+    ],
+    [
+      "BOE-A-2013-8567",
+      "title2",
+      "art-8",
+      "Artículo 8. Coordinación de las distintas administracio"
     ]
   ],
   "aeroportuarias": [
@@ -7371,6 +7449,36 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title2",
       "art-3",
       "Artículo 3. Determinación de la capacidad aeroportuaria"
+    ],
+    [
+      "BOE-A-2013-10369",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2013-10369",
+      "title2",
+      "art-2",
+      "Artículo 2. Composición y adscripción."
+    ],
+    [
+      "BOE-A-2013-10369",
+      "title3",
+      "art-6",
+      "Artículo 6. Sesiones."
+    ],
+    [
+      "BOE-A-2013-10369",
+      "title3",
+      "art-9",
+      "Artículo 9. Otras normas de funcionamiento."
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-21-2003-de-7-de-juli",
+      "Artículo segundo. Modificación de la Ley 21/2003, de 7 "
     ]
   ],
   "aeronave": [
@@ -9025,6 +9133,24 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title6",
       "art-22",
       "Artículo 22. Subcomités de Seguimiento del uso de franj"
+    ],
+    [
+      "BOE-A-2013-8567",
+      "title2",
+      "art-8",
+      "Artículo 8. Coordinación de las distintas administracio"
+    ],
+    [
+      "BOE-A-2013-8567",
+      "title2",
+      "art-9",
+      "Artículo 9. Folleto de orientación y planes de asistenc"
+    ],
+    [
+      "BOE-A-2013-8567",
+      "title3",
+      "art-17",
+      "Artículo 17. Otras medidas de asistencia a las víctimas"
     ]
   ],
   "aeronautica": [
@@ -9645,6 +9771,24 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title3",
       "art-16",
       "Artículo 16. Medidas en caso de incumplimiento."
+    ],
+    [
+      "BOE-A-2013-8567",
+      "title2",
+      "art-7",
+      "Artículo 7. Persona de contacto con las víctimas y sus "
+    ],
+    [
+      "BOE-A-2013-8567",
+      "title2",
+      "art-9",
+      "Artículo 9. Folleto de orientación y planes de asistenc"
+    ],
+    [
+      "BOE-A-2013-8567",
+      "title3",
+      "art-21",
+      "Artículo 21. Inspección y control."
     ]
   ],
   "aerodromo": [
@@ -11519,6 +11663,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title5",
       "art-49",
       "Artículo 49. Medidas de carácter provisional."
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-5",
+      "Artículo 5. Impuesto sobre los Gases Fluorados de Efect"
     ]
   ],
   "aeepp": [
@@ -13003,6 +13153,24 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title6",
       "art-21",
       "Artículo 21. Composición de los Comités de Coordinación"
+    ],
+    [
+      "BOE-A-2013-10369",
+      "title2",
+      "art-2",
+      "Artículo 2. Composición y adscripción."
+    ],
+    [
+      "BOE-A-2013-10369",
+      "title2",
+      "art-5",
+      "Artículo 5. Secretario."
+    ],
+    [
+      "BOE-A-2013-8556",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 21/2003, de 7 de jul"
     ]
   ],
   "aede": [

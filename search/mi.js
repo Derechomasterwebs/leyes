@@ -3069,6 +3069,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-21",
       "Artículo 21. Reglas especiales para actividades pesquer"
+    ],
+    [
+      "BOE-A-2013-4049",
+      "title1",
+      "art-1",
+      "Artículo 1. Establecimiento de una zona económica exclu"
     ]
   ],
   "militar": [
@@ -11987,6 +11993,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title7",
       "art-388",
       "Artículo 388. Alcance de la indemnización."
+    ],
+    [
+      "BOE-A-2013-8191",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-8191",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones de la Agencia Española de Medicam"
+    ],
+    [
+      "BOE-A-2013-8191",
+      "title4",
+      "art-8",
+      "Artículo 8. Sistema de farmacovigilancia del titular de"
     ]
   ],
   "millon": [
@@ -12337,6 +12361,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title8",
       "art-399",
       "Artículo 399. Límites especiales."
+    ],
+    [
+      "BOE-A-2013-7063",
+      "title2",
+      "art-21",
+      "Artículo 21. Ámbito subjetivo."
     ]
   ],
   "mientras": [
@@ -19143,6 +19173,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-9",
       "Artículo 9. Determinación del coste de producción de la"
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title5",
+      "art-37",
+      "Artículo 37. Periodicidad de las mediciones a la atmósf"
+    ],
+    [
+      "BOE-A-2013-4049",
+      "title1",
+      "art-1",
+      "Artículo 1. Establecimiento de una zona económica exclu"
     ]
   ],
   "ministerial": [
@@ -21821,6 +21863,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-14",
       "Artículo 14. Planes de resolución de grupo."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title6",
+      "art-54",
+      "Artículo 54. Instalaciones de combustión con caldera mi"
     ]
   ],
   "minero": [
@@ -23037,6 +23085,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-19-1994-de-6-de-julio-",
       "Artículo único. Modificación de la Ley 19/1994, de 6 de"
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "minas": [
@@ -24585,6 +24639,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-136",
       "Artículo 136. Actividades amparadas por otra concesión "
+    ],
+    [
+      "BOE-A-2013-5670",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 22/1988, de 28"
     ]
   ],
   "mixtos": [
@@ -25109,6 +25169,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-106",
       "Artículo 106. Medidas y acciones."
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title9",
+      "art-37",
+      "Artículo 37. Objeto del programa."
     ]
   ],
   "mixta": [
@@ -26603,6 +26669,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "articulo-septimo-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo séptimo. Modificación del texto refundido de l"
+    ],
+    [
+      "BOE-A-2013-7063",
+      "title2",
+      "art-26",
+      "Artículo 26. Condiciones aplicables con carácter genera"
     ]
   ],
   "minusvalias": [
@@ -28319,6 +28391,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-43",
       "Artículo 43. Limitación del importe de la revalorizació"
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2013-7063",
+      "title2",
+      "art-25",
+      "Artículo 25. Financiación del remanente negativo de tes"
     ]
   ],
   "mineras": [
@@ -29229,6 +29313,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-20",
       "Artículo 20. Base liquidable."
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 38/1992, de 28 de di"
     ]
   ],
   "minorias": [
@@ -29567,6 +29657,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 38/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "minoraciones": [
@@ -30125,6 +30227,30 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-17",
       "Artículo 17. Control de ejecución de los planes de inve"
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-2",
+      "Artículo 2. Medidas temporales aplicables en el Impuest"
+    ],
+    [
+      "BOE-A-2013-8187",
+      "title1",
+      "art-8",
+      "Artículo 8. Incentivos en el ámbito del Impuesto sobre "
+    ],
+    [
+      "BOE-A-2013-7063",
+      "title2",
+      "art-21",
+      "Artículo 21. Ámbito subjetivo."
     ]
   ],
   "mineralogia": [
@@ -31041,6 +31167,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-2",
       "Artículo 2. Definición, finalidad y normativa aplicable"
+    ],
+    [
+      "BOE-A-2013-4290",
+      "title1",
+      "art-3",
+      "Artículo 3. Promoción de la etiqueta ecológica de la Un"
     ]
   ],
   "minorista": [
@@ -32979,6 +33111,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-17",
       "Artículo 17. Control de ejecución de los planes de inve"
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-2",
+      "Artículo 2. Medidas temporales aplicables en el Impuest"
+    ],
+    [
+      "BOE-A-2013-7063",
+      "title2",
+      "art-21",
+      "Artículo 21. Ámbito subjetivo."
     ]
   ],
   "migracion": [
@@ -36141,6 +36285,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-49",
       "Artículo 49. Guías de abonados."
+    ],
+    [
+      "BOE-A-2013-8191",
+      "title4",
+      "art-11",
+      "Artículo 11. Obligaciones en relación con los sistemas "
+    ],
+    [
+      "BOE-A-2013-8191",
+      "title4",
+      "art-13",
+      "Artículo 13. Información suministrada por el titular de"
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "microrredes": [
@@ -36755,6 +36917,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-10",
       "Artículo 10. Procedimiento especial de rectificación de"
+    ],
+    [
+      "BOE-A-2013-5670",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 22/1988, de 28"
     ]
   ],
   "milla": [
@@ -37109,6 +37277,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación del texto refundido de la Ley "
     ]
   ],
   "microbuses": [
@@ -37313,6 +37487,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-5",
+      "Artículo 5. Impuesto sobre los Gases Fluorados de Efect"
     ]
   ],
   "miles": [
@@ -38511,6 +38691,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-2013-9680",
+      "title7",
+      "art-62",
+      "Artículo 62. Descripción de las condecoraciones."
     ]
   ],
   "mililitro": [
@@ -38661,6 +38847,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 38/1992, de 28 de di"
     ]
   ],
   "minorar": [
@@ -39161,6 +39353,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-15",
       "Artículo 15. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-5",
+      "Artículo 5. Impuesto sobre los Gases Fluorados de Efect"
+    ],
+    [
+      "BOE-A-2013-7063",
+      "title2",
+      "art-28",
+      "Artículo 28. Condiciones adicionales por aplicación de "
     ]
   ],
   "miercoles": [
@@ -40669,6 +40873,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-5",
       "Artículo 5. Consejeros generales elegidos en representa"
+    ],
+    [
+      "BOE-A-2013-9680",
+      "title3",
+      "art-6",
+      "Artículo 6. Titulares."
     ]
   ],
   "milimetro": [
@@ -40695,6 +40905,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
       "Artículo único. Modificación del texto refundido de la "
+    ],
+    [
+      "BOE-A-2013-9680",
+      "title7",
+      "art-62",
+      "Artículo 62. Descripción de las condecoraciones."
     ]
   ],
   "migrantes": [
@@ -42803,6 +43019,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "migas": [
@@ -42853,6 +43075,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "articulo-primero-modificacion-del-plan-general-de-contabilid",
       "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-2013-9680",
+      "title7",
+      "art-62",
+      "Artículo 62. Descripción de las condecoraciones."
     ]
   ],
   "minuciosa": [
@@ -43257,6 +43485,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-31",
       "Artículo 31. Documentación para acreditar la profesiona"
+    ],
+    [
+      "BOE-A-2013-8555",
+      "title3",
+      "art-4",
+      "Artículo 4. Situaciones de preferencia."
     ]
   ],
   "mie": [
@@ -44833,6 +45067,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-6",
       "Artículo 6. Dirección General de Coordinación y Estudio"
+    ],
+    [
+      "BOE-A-2013-9680",
+      "title6",
+      "art-48",
+      "Artículo 48. Iniciación del procedimiento. Forma y luga"
     ]
   ],
   "microtitulos": [
@@ -45479,6 +45719,14 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-11",
       "Artículo 11. Procedimiento de obtención."
+    ]
+  ],
+  "minimizarlos": [
+    [
+      "BOE-A-2013-8191",
+      "title3",
+      "art-6",
+      "Artículo 6. Participación de los profesionales sanitari"
     ]
   ]
 };

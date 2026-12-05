@@ -1479,6 +1479,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title7",
       "art-201",
       "Artículo 201. Multas por infracciones graves."
+    ],
+    [
+      "BOE-A-2013-5670",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 22/1988, de 28"
     ]
   ],
   "oceanografia": [
@@ -4621,6 +4627,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title7",
       "art-71",
       "Artículo 71. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2013-8191",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "ocasion": [
@@ -6095,6 +6107,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-119",
       "Artículo 119. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "ocupada": [
@@ -6565,6 +6583,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-13",
       "Artículo 13. Derechos de los Académicos y Académicas."
+    ],
+    [
+      "BOE-A-2013-5670",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 22/1988, de 28"
     ]
   ],
   "ocasione": [
@@ -7299,6 +7323,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-40",
       "Artículo 40. Requisitos de los patronos."
+    ],
+    [
+      "BOE-A-2013-8191",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-5670",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 22/1988, de 28"
     ]
   ],
   "ocupabilidad": [
@@ -7385,6 +7421,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-10",
       "Artículo 10. Reducción del número mínimo de jornadas re"
+    ],
+    [
+      "BOE-A-2013-8187",
+      "title1",
+      "art-1",
+      "Artículo 1. Cotización a la Seguridad Social aplicable "
+    ],
+    [
+      "BOE-A-2013-8187",
+      "title1",
+      "art-4",
+      "Artículo 4. Ampliación de las posibilidades de aplicaci"
     ]
   ],
   "ocupacional": [
@@ -7681,6 +7729,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-5",
       "Artículo 5. Formadores."
+    ],
+    [
+      "BOE-A-2013-9576",
+      "title1",
+      "art-5",
+      "Artículo 5. Formadores."
+    ],
+    [
+      "BOE-A-2013-8191",
+      "title1",
+      "art-3",
+      "Artículo 3. Fuentes de información en farmacovigilancia"
     ]
   ],
   "ocupaciones": [
@@ -8571,6 +8631,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "articulo-sexto-modificacion-de-la-ley-8-1972-de-10-de-mayo-d",
       "Artículo sexto. Modificación de la Ley 8/1972, de 10 de"
+    ],
+    [
+      "BOE-A-2013-13426",
+      "title1",
+      "art-2",
+      "Artículo 2. Contrato de trabajo por tiempo indefinido d"
+    ],
+    [
+      "BOE-A-2013-5670",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 22/1988, de 28"
     ]
   ],
   "ocupadas": [
@@ -9421,6 +9493,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-114",
       "Artículo 114. Modificación de la Ley 56/2003, de 16 de "
+    ],
+    [
+      "BOE-A-2013-8563",
+      "title3",
+      "art-11",
+      "Artículo 11. Extensión de normas en circunscripciones e"
+    ],
+    [
+      "BOE-A-2013-8563",
+      "title3",
+      "art-12",
+      "Artículo 12. Extensión de normas en circunscripciones e"
     ]
   ],
   "ocupados": [
@@ -10245,6 +10329,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-21",
       "Artículo 21. Espacios y equipamientos."
+    ],
+    [
+      "BOE-A-2013-5670",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 22/1988, de 28"
     ]
   ],
   "ocasional": [
@@ -11617,6 +11707,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-29",
       "Artículo 29. Composición y funciones de las Comisiones "
+    ],
+    [
+      "BOE-A-2013-7537",
+      "title5",
+      "art-27",
+      "Artículo 27. Gerente."
     ]
   ],
   "ocupe": [
@@ -12875,6 +12971,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-11",
       "Artículo 11. Implantación de enseñanzas universitarias "
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "ochenta": [
@@ -14055,6 +14157,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-24",
       "Artículo 24. Retribuciones de los funcionarios del Esta"
+    ],
+    [
+      "BOE-A-2013-9680",
+      "title7",
+      "art-62",
+      "Artículo 62. Descripción de las condecoraciones."
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2013-5670",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 22/1988, de 28"
     ]
   ],
   "ocurra": [
@@ -14243,6 +14363,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-12",
       "Artículo 12. Publicación de vacantes y presentación de "
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-8",
+      "Artículo 8. Tipos de gravamen del Impuesto sobre Bienes"
     ]
   ],
   "octavo": [
@@ -15055,6 +15181,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "articulo-octavo-concesion-de-un-credito-extraordinario-en-el",
       "Artículo octavo. Concesión de un crédito extraordinario"
+    ],
+    [
+      "BOE-A-2013-13426",
+      "title1",
+      "art-1",
+      "Artículo 1. Fomento del trabajo a tiempo parcial y de l"
+    ],
+    [
+      "BOE-A-2013-8187",
+      "title2",
+      "art-17",
+      "Artículo 17. Modificación del Reglamento de ordenación "
     ]
   ],
   "ocupen": [
@@ -17643,6 +17781,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-79",
       "Artículo 79. Facultades de la Administración General de"
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title3",
+      "art-6",
+      "Artículo 6. Alcance de la autorización ambiental integr"
     ]
   ],
   "ocurridas": [
@@ -17735,6 +17879,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title12",
       "art-51",
       "Artículo 51. Notificación de sospechas de reacción adve"
+    ],
+    [
+      "BOE-A-2013-8191",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones de la Agencia Española de Medicam"
+    ],
+    [
+      "BOE-A-2013-8191",
+      "title4",
+      "art-9",
+      "Artículo 9. Obligaciones en relación con las sospechas "
     ]
   ],
   "ocasiono": [
@@ -18607,6 +18763,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-43",
       "Artículo 43. Cese en el ejercicio de la profesión de lo"
+    ],
+    [
+      "BOE-A-2013-7537",
+      "title4",
+      "art-11",
+      "Artículo 11. Académicos y Académicas Supernumerarios."
     ]
   ],
   "oculten": [
@@ -18669,6 +18831,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-58",
       "Artículo 58."
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "ocultarlos": [
@@ -20977,6 +21145,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-16",
       "Artículo 16. Procedimiento de recuperación posesoria de"
+    ],
+    [
+      "BOE-A-2013-8567",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "ocde": [
@@ -21321,6 +21495,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-12",
       "Artículo 12. Los Consejeros de Empleo y Seguridad Socia"
+    ],
+    [
+      "BOE-A-2013-8187",
+      "title2",
+      "art-17",
+      "Artículo 17. Modificación del Reglamento de ordenación "
     ]
   ],
   "ocurrencia": [
@@ -21905,6 +22085,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-5",
+      "Artículo 5. Impuesto sobre los Gases Fluorados de Efect"
     ]
   ],
   "octiesdecies": [
@@ -22409,6 +22595,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-35",
       "Artículo 35. Presidencia de los actos corporativos públ"
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title3",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 1/2000, de 7 de ener"
     ]
   ],
   "ocasionan": [
@@ -23351,6 +23543,30 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-15",
       "Artículo 15. Peculiaridades en la conducción de vehícul"
+    ],
+    [
+      "BOE-A-2013-8567",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title6",
+      "art-26",
+      "Artículo 26. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title6",
+      "art-27",
+      "Artículo 27. Condiciones particulares de los ámbitos y "
     ]
   ],
   "ocasionadas": [
@@ -25255,6 +25471,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-35",
       "Artículo 35. Sistema de biovigilancia."
+    ],
+    [
+      "BOE-A-2013-8556",
+      "title1",
+      "art-4",
+      "Artículo 4. Cobertura financiera subsidiaria para la at"
     ]
   ],
   "octanaje": [
@@ -25649,6 +25871,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-20-2011-de-21-de-jul",
       "Artículo segundo. Modificación de la Ley 20/2011, de 21"
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title4",
+      "art-24",
+      "Artículo 24. Documentación de la labor inspectora, su n"
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "ocurrio": [
@@ -26235,6 +26469,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-3",
       "Artículo 3. Requisitos para la obtención de las ayudas."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title7",
+      "art-57",
+      "Artículo 57. Prohibición de la eliminación de residuos."
+    ],
+    [
+      "BOE-A-2013-5670",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 22/1988, de 28"
     ]
   ],
   "oceanica": [
@@ -26389,6 +26635,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-10",
       "Artículo 10. Zonas y períodos permitidos de navegación."
+    ],
+    [
+      "BOE-A-2013-8564",
+      "title1",
+      "art-3",
+      "Artículo 3. Normas técnicas."
     ]
   ],
   "oceanografica": [
@@ -27623,6 +27875,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-16",
       "Artículo 16. Disposiciones sobre el mecanismo de almace"
+    ],
+    [
+      "BOE-A-2013-8563",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "oculto": [

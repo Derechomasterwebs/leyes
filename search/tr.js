@@ -1389,6 +1389,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-18",
       "Artículo 18. Cocinero y camarero."
+    ],
+    [
+      "BOE-A-2013-8564",
+      "title1",
+      "art-7",
+      "Artículo 7. Documentación."
     ]
   ],
   "transporte": [
@@ -7683,6 +7689,30 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title10",
       "art-39",
       "Artículo 39. Cálculo del valor del incentivo a la mejor"
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación a la Ley 15/2012, de 27 de di"
+    ],
+    [
+      "BOE-A-2013-7705",
+      "title1",
+      "art-4",
+      "Artículo 4. Método de retribución de la actividad de di"
+    ],
+    [
+      "BOE-A-2013-7705",
+      "title1",
+      "art-5",
+      "Artículo 5. Método de retribución de la actividad de tr"
+    ],
+    [
+      "BOE-A-2013-7705",
+      "title1",
+      "art-6",
+      "Artículo 6. Tasa de retribución durante la vigencia de "
     ]
   ],
   "tramos": [
@@ -10979,6 +11009,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-5",
       "Artículo 5. Composición del Pleno."
+    ],
+    [
+      "BOE-A-2013-13035",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación de la entidad ADIF-Alta Velocidad."
     ]
   ],
   "traslado": [
@@ -16831,6 +16867,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title7",
       "art-365",
       "Artículo 365. Derecho de retención."
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-21-2003-de-7-de-juli",
+      "Artículo segundo. Modificación de la Ley 21/2003, de 7 "
     ]
   ],
   "transmita": [
@@ -20747,6 +20795,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-7",
       "Artículo 7. Entrada en puerto."
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "tramitados": [
@@ -26235,6 +26289,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title10",
       "art-173",
       "Artículo 173. Regulación."
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2013-5670",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 22/1988, de 28"
     ]
   ],
   "transito": [
@@ -29711,6 +29777,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-12",
       "Artículo 12. Marinero pescador."
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "traspasar": [
@@ -39073,6 +39145,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-114",
       "Artículo 114. Modificación de la Ley 56/2003, de 16 de "
+    ],
+    [
+      "BOE-A-2013-13426",
+      "title1",
+      "art-1",
+      "Artículo 1. Fomento del trabajo a tiempo parcial y de l"
     ]
   ],
   "tripartito": [
@@ -48313,6 +48391,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "articulo-cuarto-modificacion-de-la-ley-17-2012-de-27-de-dici",
       "Artículo cuarto. Modificación de la Ley 17/2012, de 27 "
+    ],
+    [
+      "BOE-A-2013-9680",
+      "title5",
+      "art-33",
+      "Artículo 33. Tratamiento psicológico."
+    ],
+    [
+      "BOE-A-2013-8556",
+      "title4",
+      "art-9",
+      "Artículo 9. Modificación del texto refundido de la Ley "
     ]
   ],
   "trimestralmente": [
@@ -52321,6 +52411,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-5670",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 22/1988, de 28"
     ]
   ],
   "transmisibles": [
@@ -52815,6 +52911,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-15",
       "Artículo 15. Modos de transmisión."
+    ],
+    [
+      "BOE-A-2013-5670",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 22/1988, de 28"
     ]
   ],
   "trasladara": [
@@ -58683,6 +58785,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-12",
       "Artículo 12. Principios generales aplicables al acceso "
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2013-8187",
+      "title1",
+      "art-7",
+      "Artículo 7. Incentivos para entidades de nueva creación"
     ]
   ],
   "transmisor": [
@@ -64885,6 +64999,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-14",
       "Artículo 14. Protección y mejora del dominio público hi"
+    ],
+    [
+      "BOE-A-2013-9680",
+      "title3",
+      "art-14",
+      "Artículo 14. Cuantía."
     ]
   ],
   "trabajasen": [
@@ -67157,6 +67277,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-5",
       "Artículo 5. Declaraciones médicas de alta en los proces"
+    ],
+    [
+      "BOE-A-2013-8556",
+      "title4",
+      "art-9",
+      "Artículo 9. Modificación del texto refundido de la Ley "
     ]
   ],
   "transmisiones": [
@@ -68421,6 +68547,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-41",
       "Artículo 41. Deber de confidencialidad."
+    ],
+    [
+      "BOE-A-2013-11935",
+      "title1",
+      "art-4",
+      "Artículo 4. Facultades."
     ]
   ],
   "tramitado": [
@@ -69239,6 +69371,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-34",
       "Artículo 34. Documentación y expediente."
+    ],
+    [
+      "BOE-A-2013-8048",
+      "title1",
+      "art-3",
+      "Artículo 3. Uso del logotipo."
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title8",
+      "art-33",
+      "Artículo 33. Objeto del programa."
     ]
   ],
   "tratase": [
@@ -71945,6 +72089,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-9",
       "Artículo 9. Cuantificación de las ayudas."
+    ],
+    [
+      "BOE-A-2013-8556",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación del texto refundido de la Ley "
     ]
   ],
   "transcurrir": [
@@ -72757,6 +72907,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-19",
       "Artículo 19. Convocatoria y quórum del Consejo de Admin"
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title3",
+      "art-16",
+      "Artículo 16. Procedimiento de revisión de la autorizaci"
+    ],
+    [
+      "BOE-A-2013-5670",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 22/1988, de 28"
     ]
   ],
   "tratan": [
@@ -74557,6 +74719,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-6",
       "Artículo 6. Deber de información al Ministerio de Justi"
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley Hipotecaria, Texto R"
     ]
   ],
   "transmitidos": [
@@ -75387,6 +75561,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-41",
       "Artículo 41. Protección de los datos de carácter person"
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación del texto refundido de la Ley "
     ]
   ],
   "tratamientos": [
@@ -78191,6 +78371,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-8",
       "Artículo 8. Divisiones de riesgo."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title3",
+      "art-14",
+      "Artículo 14. Criterios de modificación sustancial."
     ]
   ],
   "transformarse": [
@@ -83521,6 +83707,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-3",
       "Artículo 3. Normas complementarias para la producción, "
+    ],
+    [
+      "BOE-A-2013-11837",
+      "title1",
+      "art-1",
+      "Artículo 1. Concepto de Tauromaquia."
+    ],
+    [
+      "BOE-A-2013-8048",
+      "title1",
+      "art-4",
+      "Artículo 4. Compatibilidad del logotipo raza autóctona "
     ]
   ],
   "traten": [
@@ -83997,6 +84195,30 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title6",
       "art-34",
       "Artículo 34. Traslado de RAEE en el interior del territ"
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title5",
+      "art-34",
+      "Artículo 34. Valores límite de emisión a las aguas."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title5",
+      "art-37",
+      "Artículo 37. Periodicidad de las mediciones a la atmósf"
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title5",
+      "art-38",
+      "Artículo 38. Periodicidad de las mediciones de las emis"
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "transfieran": [
@@ -84883,6 +85105,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-8",
       "Artículo 8. Comité de seguimiento y control del Fondo p"
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación a la Ley 15/2012, de 27 de di"
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "tributo": [
@@ -86033,6 +86267,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-24",
       "Artículo 24. Relaciones entre los establecimientos de t"
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title5",
+      "art-34",
+      "Artículo 34. Valores límite de emisión a las aguas."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title5",
+      "art-38",
+      "Artículo 38. Periodicidad de las mediciones de las emis"
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "transversalidad": [
@@ -87787,6 +88039,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-10",
       "Artículo 10. Validez y renovación de la autorización."
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "traslada": [
@@ -92835,6 +93093,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-14",
       "Artículo 14. Restablecimiento de la proporción."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title6",
+      "art-46",
+      "Artículo 46. Plan nacional transitorio."
     ]
   ],
   "transferido": [
@@ -94261,6 +94525,36 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-4",
       "Artículo 4. Servicios de telecomunicaciones para la def"
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title6",
+      "art-46",
+      "Artículo 46. Plan nacional transitorio."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title6",
+      "art-47",
+      "Artículo 47. Exención por vida útil limitada."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title6",
+      "art-55",
+      "Artículo 55. Comunicación de información a la Comisión "
+    ],
+    [
+      "BOE-A-2013-8187",
+      "title5",
+      "art-42",
+      "Artículo 42. Modificación del Real Decreto 1597/2011, d"
     ]
   ],
   "transfronterizas": [
@@ -94773,6 +95067,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-5",
       "Artículo 5. Programa de control de vigilancia."
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "transposicion": [
@@ -95327,6 +95627,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-11",
       "Artículo 11. Control de la gestión de fondos públicos."
+    ],
+    [
+      "BOE-A-2013-7385",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito objetivo de aplicación."
     ]
   ],
   "traducidas": [
@@ -95745,6 +96051,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title6",
       "art-119",
       "Artículo 119. Recuperación de la competencia para la su"
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title4",
+      "art-8",
+      "Artículo 8. Modificación del Real Decreto-ley 6/2012, d"
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title1",
+      "art-8",
+      "Artículo 8. Órganos competentes para el seguimiento del"
     ]
   ],
   "traspasando": [
@@ -98743,6 +99061,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-15",
       "Artículo 15. Resolución de conflictos."
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2013-7063",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición de proveedor."
     ]
   ],
   "transparentes": [
@@ -100207,6 +100537,36 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-9",
       "Artículo 9. Procedimiento para la tramitación de factur"
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-2",
+      "Artículo 2. Medidas temporales aplicables en el Impuest"
+    ],
+    [
+      "BOE-A-2013-8187",
+      "title1",
+      "art-1",
+      "Artículo 1. Cotización a la Seguridad Social aplicable "
+    ],
+    [
+      "BOE-A-2013-8187",
+      "title1",
+      "art-8",
+      "Artículo 8. Incentivos en el ámbito del Impuesto sobre "
+    ],
+    [
+      "BOE-A-2013-8187",
+      "title1",
+      "art-15",
+      "Artículo 15. Formalización conjunta de acuerdos marco p"
     ]
   ],
   "trasmitida": [
@@ -100427,6 +100787,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-61",
       "Artículo 61. Entrega ulterior a una extradición."
+    ],
+    [
+      "BOE-A-2013-9680",
+      "title6",
+      "art-58",
+      "Artículo 58. Recurso administrativo."
     ]
   ],
   "trazado": [
@@ -102019,6 +102385,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-123",
       "Artículo 123. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-2",
+      "Artículo 2. Medidas temporales aplicables en el Impuest"
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-5",
+      "Artículo 5. Impuesto sobre los Gases Fluorados de Efect"
     ]
   ],
   "transmitirse": [
@@ -103759,6 +104143,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title11",
       "art-512",
       "Artículo 512. Ámbito de aplicación y legitimación."
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-5",
+      "Artículo 5. Impuesto sobre los Gases Fluorados de Efect"
+    ],
+    [
+      "BOE-A-2013-8567",
+      "title3",
+      "art-18",
+      "Artículo 18. Contenido mínimo del plan de asistencia a "
     ]
   ],
   "transformados": [
@@ -104073,6 +104469,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-2",
       "Artículo 2. Requisitos y procedimiento."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title5",
+      "art-26",
+      "Artículo 26. Ámbito de aplicación."
     ]
   ],
   "transportaron": [
@@ -104269,6 +104671,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title6",
       "art-63",
       "Artículo 63. Devolución parcial por el gasóleo empleado"
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación del texto refundido de la Ley "
     ]
   ],
   "transportado": [
@@ -105059,6 +105467,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-278",
       "Artículo 278. Porteador contractual y porteador efectiv"
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "transportables": [
@@ -106439,6 +106853,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title7",
       "art-97",
       "Artículo 97. Información a suministrar por las Corporac"
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2013-7063",
+      "title2",
+      "art-30",
+      "Artículo 30. Condiciones adicionales por aplicación de "
     ]
   ],
   "tren": [
@@ -106807,6 +107233,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-304",
       "Artículo 304. Responsabilidad por daños."
+    ],
+    [
+      "BOE-A-2013-8187",
+      "title4",
+      "art-37",
+      "Artículo 37. Modificación de la Ley 39/2003, de 17 de n"
     ]
   ],
   "trayectos": [
@@ -108147,6 +108579,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title10",
       "art-490",
       "Artículo 490. Contenido de la solicitud."
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "transmitiesen": [
@@ -108711,6 +109149,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-6",
       "Artículo 6. Autoridades competentes."
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "transfronterizo": [
@@ -110171,6 +110615,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-232",
       "Artículo 232. Embarque de mercancías peligrosas."
+    ],
+    [
+      "BOE-A-2013-8563",
+      "title3",
+      "art-10",
+      "Artículo 10. Representatividad de una organización de p"
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "transportistas": [
@@ -111715,6 +112171,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-49",
       "Artículo 49. Régimen fiscal."
+    ],
+    [
+      "BOE-A-2013-8187",
+      "title1",
+      "art-7",
+      "Artículo 7. Incentivos para entidades de nueva creación"
     ]
   ],
   "tradiciones": [
@@ -112181,6 +112643,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-13",
       "Artículo 13. Informe del análisis de las quejas."
+    ],
+    [
+      "BOE-A-2013-8555",
+      "title3",
+      "art-4",
+      "Artículo 4. Situaciones de preferencia."
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title4",
+      "art-8",
+      "Artículo 8. Modificación del Real Decreto-ley 6/2012, d"
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title1",
+      "art-3",
+      "Artículo 3. Gestión de las ayudas del Plan. Convenios d"
     ]
   ],
   "transitos": [
@@ -112363,6 +112843,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title6",
       "art-25",
       "Artículo 25. Normas generales para el reconocimiento de"
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "transitado": [
@@ -116859,6 +117345,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-38",
       "Artículo 38. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-2013-10494",
+      "title1",
+      "art-5",
+      "Artículo 5. Cómputo a efectos de trienios del periodo d"
     ]
   ],
   "transcurrida": [
@@ -117285,6 +117777,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-39-2003-de-17-de-nov",
       "Artículo primero. Modificación de la Ley 39/2003, de 17"
+    ],
+    [
+      "BOE-A-2013-9968",
+      "title1",
+      "art-1",
+      "Artículo 1. Extinción del Organismo Autónomo Cría Cabal"
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "trebep": [
@@ -117625,6 +118129,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-14",
       "Artículo 14. Programación y gestión de las ofertas form"
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title5",
+      "art-36",
+      "Artículo 36. Mediciones."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title6",
+      "art-52",
+      "Artículo 52. Control de las emisiones a la atmósfera."
+    ],
+    [
+      "BOE-A-2013-8191",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "traigan": [
@@ -117963,6 +118485,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
       "Artículo único. Modificación del texto refundido de la "
+    ],
+    [
+      "BOE-A-2013-9680",
+      "title3",
+      "art-16",
+      "Artículo 16. Cuantía."
+    ],
+    [
+      "BOE-A-2013-7385",
+      "title2",
+      "art-9",
+      "Artículo 9. Contenido del Acuerdo de iniciación."
+    ],
+    [
+      "BOE-A-2013-7385",
+      "title4",
+      "art-16",
+      "Artículo 16. Pago de la deuda."
     ]
   ],
   "tranquilidad": [
@@ -120633,6 +121173,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "articulo-cuarto-modificacion-de-la-ley-17-2012-de-27-de-dici",
       "Artículo cuarto. Modificación de la Ley 17/2012, de 27 "
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title5",
+      "art-37",
+      "Artículo 37. Periodicidad de las mediciones a la atmósf"
+    ],
+    [
+      "BOE-A-2013-7063",
+      "title2",
+      "art-21",
+      "Artículo 21. Ámbito subjetivo."
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title11",
+      "art-46",
+      "Artículo 46. Cumplimiento."
     ]
   ],
   "traspasarle": [
@@ -120875,6 +121433,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-29",
       "Artículo 29. Régimen de la transmisión de activos."
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "traspasen": [
@@ -120949,6 +121513,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-22",
       "Artículo 22. Participaciones significativas en el capit"
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title2",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 2/1981, de 25 de mar"
     ]
   ],
   "transcurrieran": [
@@ -121335,6 +121905,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-7",
       "Artículo 7. Declaraciones de baja."
+    ],
+    [
+      "BOE-A-2013-8187",
+      "title1",
+      "art-7",
+      "Artículo 7. Incentivos para entidades de nueva creación"
     ]
   ],
   "transmitentes": [
@@ -125471,6 +126047,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-4",
       "Artículo 4. Obligaciones de los fabricantes."
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 38/1992, de 28 de di"
     ]
   ],
   "trasmitido": [
@@ -125677,6 +126259,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-general-de-circ",
       "Artículo primero. Modificación del Reglamento General d"
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "tratare": [
@@ -126111,6 +126699,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title7",
       "art-368",
       "Artículo 368. Bienes salvados de propiedad desconocida."
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title3",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 1/2000, de 7 de ener"
     ]
   ],
   "trabajase": [
@@ -127063,6 +127657,48 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title10",
       "art-175",
       "Artículo 175. Destino de las cantidades cobradas."
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title3",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 1/2000, de 7 de ener"
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title3",
+      "art-12",
+      "Artículo 12. Gestión, cuantía, plazo y acceso a las ayu"
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title4",
+      "art-17",
+      "Artículo 17. Ayudas y procedimiento de concesión de la "
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title5",
+      "art-24",
+      "Artículo 24. Gestión de las subvenciones."
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title6",
+      "art-30",
+      "Artículo 30. Gestión de las subvenciones."
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title8",
+      "art-35",
+      "Artículo 35. Gestión y cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title9",
+      "art-40",
+      "Artículo 40. Gestión de las subvenciones."
     ]
   ],
   "trabara": [
@@ -128449,6 +129085,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title6",
       "art-197",
       "Artículo 197."
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "transportarlos": [
@@ -130841,6 +131483,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-19",
       "Artículo 19. Normativa general en materia de protección"
+    ],
+    [
+      "BOE-A-2013-9680",
+      "title3",
+      "art-18",
+      "Artículo 18. Subrogación del Estado en las acciones de "
     ]
   ],
   "traductor": [
@@ -131607,6 +132255,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-18",
       "Artículo 18. Normativa aplicable."
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación del texto refundido de la Ley "
     ]
   ],
   "trlmv": [
@@ -131897,6 +132551,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title6",
       "art-336",
       "Artículo 336. Legitimación y acciones."
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "transcurrieren": [
@@ -132517,6 +133177,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-5",
       "Artículo 5. Valores límite de exposición y niveles de a"
+    ],
+    [
+      "BOE-A-2013-8564",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones, peso y talla de las capturas."
     ]
   ],
   "traccionadas": [
@@ -133221,6 +133887,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-8",
       "Artículo 8. Medidas de control."
+    ],
+    [
+      "BOE-A-2013-8564",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones, peso y talla de las capturas."
     ]
   ],
   "transbordarse": [
@@ -133367,6 +134039,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-23",
       "Artículo 23. Información sobre la recogida y transporte"
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "traducidos": [
@@ -133667,6 +134345,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title7",
       "art-3-3",
       "Artículo 3. Requisitos esenciales."
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-5",
+      "Artículo 5. Impuesto sobre los Gases Fluorados de Efect"
     ]
   ],
   "trasladandolos": [
@@ -136323,6 +137007,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-121",
       "Artículo 121."
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "trono": [
@@ -138673,6 +139363,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title10",
       "art-63",
       "Artículo 63. Régimen de participación de los profesiona"
+    ],
+    [
+      "BOE-A-2013-8191",
+      "title4",
+      "art-14",
+      "Artículo 14. Persona de contacto de farmacovigilancia."
     ]
   ],
   "trasponga": [
@@ -138891,6 +139587,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-3",
       "Artículo 3. Zonas de navegación y categorías de diseño."
+    ],
+    [
+      "BOE-A-2013-4049",
+      "title1",
+      "art-1",
+      "Artículo 1. Establecimiento de una zona económica exclu"
     ]
   ],
   "traseras": [
@@ -139537,6 +140239,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-23",
       "Artículo 23. Garantía de especialización profesional a "
+    ],
+    [
+      "BOE-A-2013-9680",
+      "title5",
+      "art-33",
+      "Artículo 33. Tratamiento psicológico."
     ]
   ],
   "traducira": [
@@ -141721,6 +142429,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-5",
       "Artículo 5. Cuantía de las subvenciones."
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "traidas": [
@@ -142359,6 +143073,14 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-12",
       "Artículo 12. Cálculo del término de retribución por inv"
+    ]
+  ],
+  "tramitandola": [
+    [
+      "BOE-A-2013-8563",
+      "title2",
+      "art-6",
+      "Artículo 6. Establecimiento de circunscripciones económ"
     ]
   ]
 };

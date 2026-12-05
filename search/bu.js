@@ -6189,6 +6189,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title4",
       "art-20",
       "Artículo 20. Adopción de acuerdos."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title6",
+      "art-46",
+      "Artículo 46. Plan nacional transitorio."
     ]
   ],
   "bulto": [
@@ -6425,6 +6431,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title5",
       "art-282",
       "Artículo 282. Limitación de la responsabilidad por pérd"
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "buceo": [
@@ -7045,6 +7057,18 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-1",
       "Artículo 1. Calificación del Centro de Referencia Nacio"
+    ],
+    [
+      "BOE-A-2013-8564",
+      "title1",
+      "art-3",
+      "Artículo 3. Normas técnicas."
+    ],
+    [
+      "BOE-A-2013-8564",
+      "title1",
+      "art-7",
+      "Artículo 7. Documentación."
     ]
   ],
   "bursatil": [
@@ -7239,6 +7263,18 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-76",
       "Artículo 76. Cuotas."
+    ],
+    [
+      "BOE-A-2013-8187",
+      "title2",
+      "art-17",
+      "Artículo 17. Modificación del Reglamento de ordenación "
+    ],
+    [
+      "BOE-A-2013-8187",
+      "title2",
+      "art-18",
+      "Artículo 18. Modificación del Reglamento de planes y fo"
     ]
   ],
   "busquen": [
@@ -9119,6 +9155,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title4",
       "art-183",
       "Artículo 183. Peligro, abandono del buque y salvamento."
+    ],
+    [
+      "BOE-A-2013-9680",
+      "title5",
+      "art-30",
+      "Artículo 30. Asistencia psicológica y psiquiátrica inme"
     ]
   ],
   "buscaran": [
@@ -9431,6 +9473,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title6",
       "art-114",
       "Artículo 114. Procedimiento para la transmisión de la r"
+    ],
+    [
+      "BOE-A-2013-8048",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "burgos": [
@@ -9801,6 +9849,30 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-6",
       "Artículo 6. Requisitos para solicitar los reconocimient"
+    ],
+    [
+      "BOE-A-2013-8564",
+      "title1",
+      "art-3",
+      "Artículo 3. Normas técnicas."
+    ],
+    [
+      "BOE-A-2013-8564",
+      "title1",
+      "art-5",
+      "Artículo 5. Autorizaciones y requisitos."
+    ],
+    [
+      "BOE-A-2013-8564",
+      "title1",
+      "art-7",
+      "Artículo 7. Documentación."
+    ],
+    [
+      "BOE-A-2013-8564",
+      "title1",
+      "art-13",
+      "Artículo 13. Libro de registro del coral rojo."
     ]
   ],
   "bucle": [
@@ -10123,6 +10195,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title3",
       "art-19",
       "Artículo 19. Sustituciones y autorizaciones de los prof"
+    ],
+    [
+      "BOE-A-2013-6657",
+      "title3",
+      "art-13",
+      "Artículo 13. Funcionamiento."
     ]
   ],
   "buscadores": [

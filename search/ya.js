@@ -427,6 +427,12 @@ window.BOE_SEARCH_SHARDS["ya"] = {
       "title8",
       "art-220",
       "Artículo 220. Competencias de la Administración General"
+    ],
+    [
+      "BOE-A-2013-5670",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 22/1988, de 28"
     ]
   ],
   "yacentes": [

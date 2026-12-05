@@ -2279,6 +2279,18 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title3",
       "art-11",
       "Artículo 11. Presentación, tramitación y resolución ini"
+    ],
+    [
+      "BOE-A-2013-10369",
+      "title2",
+      "art-2",
+      "Artículo 2. Composición y adscripción."
+    ],
+    [
+      "BOE-A-2013-6482",
+      "title1",
+      "art-6",
+      "Artículo 6. Consejerías de Turismo."
     ]
   ],
   "jerarquicamente": [

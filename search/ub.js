@@ -1797,6 +1797,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title5",
       "art-70",
       "Artículo 70. Instalaciones destinadas a actividades dep"
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title3",
+      "art-9",
+      "Artículo 9. Tramitación de la autorización ambiental in"
     ]
   ],
   "ubicados": [
@@ -4933,6 +4939,18 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title8",
       "art-73",
       "Artículo 73. Facultades de inspección."
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title1",
+      "art-5",
+      "Artículo 5. Financiación del Plan."
     ]
   ],
   "ubica": [
@@ -5373,6 +5391,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title6",
       "art-21",
       "Artículo 21. Composición de los Comités de Coordinación"
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title3",
+      "art-15",
+      "Artículo 15. Procedimiento simplificado de modificación"
     ]
   ],
   "ubicada": [
@@ -6107,6 +6131,48 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title1",
       "art-20",
       "Artículo 20. Reglas especiales sobre usos y aguas abrig"
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title3",
+      "art-7",
+      "Artículo 7. Informe urbanístico del Ayuntamiento."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title6",
+      "art-44",
+      "Artículo 44. Valores límite de emisión."
+    ],
+    [
+      "BOE-A-2013-10950",
+      "title4",
+      "art-11",
+      "Artículo 11. Requisitos."
+    ],
+    [
+      "BOE-A-2013-8563",
+      "title2",
+      "art-6",
+      "Artículo 6. Establecimiento de circunscripciones económ"
+    ],
+    [
+      "BOE-A-2013-8563",
+      "title2",
+      "art-9",
+      "Artículo 9. Censo de productores de las circunscripción"
+    ],
+    [
+      "BOE-A-2013-8563",
+      "title3",
+      "art-11",
+      "Artículo 11. Extensión de normas en circunscripciones e"
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title9",
+      "art-37",
+      "Artículo 37. Objeto del programa."
     ]
   ],
   "ubicarla": [
@@ -6213,6 +6279,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title8",
       "art-77",
       "Artículo 77. Infracciones graves."
+    ],
+    [
+      "BOE-A-2013-13035",
+      "title1",
+      "art-3",
+      "Artículo 3. Inventario de terrenos de ADIF y de ADIF-Al"
     ]
   ],
   "ubicado": [
@@ -6983,6 +7055,18 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title3",
       "art-45",
       "Artículo 45. Infraestructuras comunes y redes de comuni"
+    ],
+    [
+      "BOE-A-2013-10950",
+      "title5",
+      "art-17",
+      "Artículo 17. Inclusión de un tercero en la autorización"
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title3",
+      "art-11",
+      "Artículo 11. Beneficiarios."
     ]
   ],
   "ubicaran": [
@@ -7215,6 +7299,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title3",
       "art-34",
       "Artículo 34. Colaboración entre administraciones públic"
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title6",
+      "art-50",
+      "Artículo 50. Almacenamiento geológico de dióxido de car"
     ]
   ],
   "ubicara": [
@@ -7313,6 +7403,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title4",
       "art-52",
       "Artículo 52. Extensión y régimen de la servidumbre de t"
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "ubicuidad": [

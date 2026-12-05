@@ -4969,6 +4969,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "usados": [
@@ -5865,6 +5871,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-19-1994-de-6-de-julio-",
       "Artículo único. Modificación de la Ley 19/1994, de 6 de"
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-5",
+      "Artículo 5. Impuesto sobre los Gases Fluorados de Efect"
     ]
   ],
   "usuario": [
@@ -8201,6 +8213,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-4",
       "Artículo 4. Emblemas y distintivos."
+    ],
+    [
+      "BOE-A-2013-8564",
+      "title1",
+      "art-3",
+      "Artículo 3. Normas técnicas."
     ]
   ],
   "usuaria": [
@@ -8875,6 +8893,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title8",
       "art-18",
       "Artículo 18. Obligaciones de información a la empresa u"
+    ],
+    [
+      "BOE-A-2013-13426",
+      "title1",
+      "art-3",
+      "Artículo 3. Contratos de trabajo en prácticas por las e"
     ]
   ],
   "usen": [
@@ -9593,6 +9617,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title7",
       "art-107",
       "Artículo 107."
+    ],
+    [
+      "BOE-A-2013-5941",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-29-1994-de-24-de-nov",
+      "Artículo primero. Modificación de la Ley 29/1994, de 24"
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title3",
+      "art-11",
+      "Artículo 11. Beneficiarios."
     ]
   ],
   "usufructos": [
@@ -10363,6 +10399,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title5",
       "art-188",
       "Artículo 188. Concepto."
+    ],
+    [
+      "BOE-A-2013-8048",
+      "title1",
+      "art-3",
+      "Artículo 3. Uso del logotipo."
     ]
   ],
   "usa": [
@@ -11377,6 +11419,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title7",
       "art-79",
       "Artículo 79."
+    ],
+    [
+      "BOE-A-2013-5941",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-29-1994-de-24-de-nov",
+      "Artículo primero. Modificación de la Ley 29/1994, de 24"
     ]
   ],
   "usurpado": [

@@ -29,6 +29,12 @@ window.BOE_SEARCH_SHARDS["fs"] = {
       "title5",
       "art-18",
       "Artículo 18. Dirección de Programación y Seguimiento Ec"
+    ],
+    [
+      "BOE-A-2013-9968",
+      "title1",
+      "art-4",
+      "Artículo 4. Supresión de la Gerencia del Sector de la C"
     ]
   ],
   "fss": [

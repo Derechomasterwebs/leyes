@@ -453,6 +453,12 @@ window.BOE_SEARCH_SHARDS["sc"] = {
       "title1",
       "art-7",
       "Artículo 7. Presentación de documentación."
+    ],
+    [
+      "BOE-A-2013-10950",
+      "title1",
+      "art-3",
+      "Artículo 3. Garantía de abastecimiento."
     ]
   ],
   "scb": [

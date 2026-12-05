@@ -16175,6 +16175,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-21",
       "Artículo 21. Secretaría General."
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title1",
+      "art-2",
+      "Artículo 2. Acreditación."
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title4",
+      "art-8",
+      "Artículo 8. Modificación del Real Decreto-ley 6/2012, d"
     ]
   ],
   "jurisdiccional": [
@@ -28807,6 +28825,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-5",
       "Artículo 5. Autorización y registro de operadores produ"
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "justificado": [
@@ -30053,6 +30077,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-12",
       "Artículo 12. Justificación de los gastos y pago de las "
+    ],
+    [
+      "BOE-A-2013-8556",
+      "title4",
+      "art-9",
+      "Artículo 9. Modificación del texto refundido de la Ley "
     ]
   ],
   "juntas": [
@@ -35357,6 +35387,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-33",
       "Artículo 33. Otras servidumbres y limitaciones a la pro"
+    ],
+    [
+      "BOE-A-2013-5670",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 22/1988, de 28"
     ]
   ],
   "jueces": [
@@ -42617,6 +42653,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title7",
       "art-96",
       "Artículo 96. Normas de gestión presupuestaria de determ"
+    ],
+    [
+      "BOE-A-2013-12321",
+      "title1",
+      "art-10",
+      "Artículo 10. Pago de la ayuda y régimen de justificació"
     ]
   ],
   "justificandose": [
@@ -44855,6 +44897,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-33",
       "Artículo 33. Contabilidad."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title5",
+      "art-40",
+      "Artículo 40. Verificación del valor de eficiencia energ"
     ]
   ],
   "justificables": [
@@ -46087,6 +46135,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-15",
       "Artículo 15. Acceso a los ciclos formativos de Formació"
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title1",
+      "art-5",
+      "Artículo 5. Financiación del Plan."
     ]
   ],
   "justificaciones": [
@@ -46707,6 +46761,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-8",
       "Artículo 8. Procedimiento para la pérdida de notorio ar"
+    ],
+    [
+      "BOE-A-2013-7385",
+      "title3",
+      "art-13",
+      "Artículo 13. Audiencia y propuesta de resolución."
     ]
   ],
   "justificase": [
@@ -50229,6 +50289,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title9",
       "art-407",
       "Artículo 407. Carácter dispositivo."
+    ],
+    [
+      "BOE-A-2013-7385",
+      "title3",
+      "art-12",
+      "Artículo 12. Informes."
     ]
   ],
   "jurados": [
@@ -51053,6 +51119,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-48",
       "Artículo 48. Denegación de la ejecución de una orden eu"
+    ],
+    [
+      "BOE-A-2013-8556",
+      "title4",
+      "art-11",
+      "Artículo 11. Modificación de la Ley 36/2011, de 10 de o"
+    ],
+    [
+      "BOE-A-2013-5941",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
     ]
   ],
   "juzgador": [
@@ -51149,6 +51227,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-1-2000-de-7-de-enero",
       "Artículo primero. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2013-8191",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "justificasen": [
@@ -51815,6 +51899,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-3",
       "Artículo 3. Valores mensuales de los consumos de refere"
+    ],
+    [
+      "BOE-A-2013-3901",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2013-3901",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición del Pleno."
     ]
   ],
   "judicatura": [

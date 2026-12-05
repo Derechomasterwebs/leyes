@@ -2877,6 +2877,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-5",
       "Artículo 5. Formato de las facturas electrónicas y su f"
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "aviso": [
@@ -4481,6 +4487,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-15",
       "Artículo 15. Junta Plenaria."
+    ],
+    [
+      "BOE-A-2013-8187",
+      "title2",
+      "art-17",
+      "Artículo 17. Modificación del Reglamento de ordenación "
+    ],
+    [
+      "BOE-A-2013-8187",
+      "title2",
+      "art-18",
+      "Artículo 18. Modificación del Reglamento de planes y fo"
     ]
   ],
   "avanza": [
@@ -4761,6 +4779,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-12",
       "Artículo 12. Informe sobre las previsiones macroeconómi"
+    ],
+    [
+      "BOE-A-2013-11935",
+      "title2",
+      "art-14",
+      "Artículo 14. Informe sobre las previsiones macroeconómi"
+    ],
+    [
+      "BOE-A-2013-7063",
+      "title2",
+      "art-26",
+      "Artículo 26. Condiciones aplicables con carácter genera"
     ]
   ],
   "avalar": [
@@ -4877,6 +4907,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title5",
       "art-53",
       "Artículo 53. Avales para garantizar valores de renta fi"
+    ],
+    [
+      "BOE-A-2013-8555",
+      "title2",
+      "art-3",
+      "Artículo 3. Reconocimiento de las entidades asociativas"
     ]
   ],
   "avanzadas": [
@@ -5283,6 +5319,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
       "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley Hipotecaria, Texto R"
     ]
   ],
   "avances": [
@@ -6131,6 +6173,30 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-6",
       "Artículo 6. Contenido del Plan General de Residuos Radi"
+    ],
+    [
+      "BOE-A-2013-8567",
+      "title2",
+      "art-6",
+      "Artículo 6. Otras medidas para la asistencia de las víc"
+    ],
+    [
+      "BOE-A-2013-7537",
+      "title3",
+      "art-5",
+      "Artículo 5. Actividades de la Academia."
+    ],
+    [
+      "BOE-A-2013-7537",
+      "title4",
+      "art-6",
+      "Artículo 6. Requisitos para la incorporación a la Acade"
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "averias": [
@@ -7109,6 +7175,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title10",
       "art-193",
       "Artículo 193. Vehículos."
+    ],
+    [
+      "BOE-A-2013-7062",
+      "title3",
+      "art-5",
+      "Artículo 5. Concesión de suplementos de créditos en el "
     ]
   ],
   "aviacion": [
@@ -10175,6 +10247,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-27",
       "Artículo 27. Secciones: composición y funciones."
+    ],
+    [
+      "BOE-A-2013-6657",
+      "title3",
+      "art-12",
+      "Artículo 12. Competencias."
     ]
   ],
   "avanzados": [
@@ -10963,6 +11041,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title11",
       "art-520",
       "Artículo 520. Publicación del requerimiento y sobreseim"
+    ],
+    [
+      "BOE-A-2013-5941",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
     ]
   ],
   "averiguar": [
@@ -11345,6 +11429,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-1-2000-de-7-de-enero",
       "Artículo primero. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title4",
+      "art-8",
+      "Artículo 8. Modificación del Real Decreto-ley 6/2012, d"
     ]
   ],
   "averiguados": [
@@ -12749,6 +12839,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title11",
       "art-523",
       "Artículo 523. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title5",
+      "art-39",
+      "Artículo 39. Condiciones anormales de funcionamiento."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title6",
+      "art-51",
+      "Artículo 51. Procedimientos relativos al mal funcionami"
     ]
   ],
   "avanzaran": [
@@ -13587,6 +13689,30 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-5",
       "Artículo 5. Condiciones para la autorización específica"
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title3",
+      "art-10",
+      "Artículo 10. Contenido de la autorización ambiental int"
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title4",
+      "art-22",
+      "Artículo 22. Labor de inspección ambiental."
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "avocarlas": [
@@ -14339,6 +14465,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title11",
       "art-523",
       "Artículo 523. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "avisara": [

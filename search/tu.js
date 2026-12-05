@@ -3001,6 +3001,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-12",
       "Artículo 12. Derechos y deberes del tutor académico de "
+    ],
+    [
+      "BOE-A-2013-11837",
+      "title1",
+      "art-5",
+      "Artículo 5. Medidas de fomento y protección en el ámbit"
     ]
   ],
   "tuviere": [
@@ -4721,6 +4727,24 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-7",
       "Artículo 7. Modificación de la Ley 1/2004, de 21 de dic"
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2013-6482",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2013-6482",
+      "title1",
+      "art-5",
+      "Artículo 5. Dirección General del Instituto de Turismo "
     ]
   ],
   "tuvieran": [
@@ -9869,6 +9893,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2013-8556",
+      "title4",
+      "art-9",
+      "Artículo 9. Modificación del texto refundido de la Ley "
     ]
   ],
   "tuviese": [
@@ -10765,6 +10795,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-8",
       "Artículo 8. Condiciones para la actuación temprana."
+    ],
+    [
+      "BOE-A-2013-9680",
+      "title4",
+      "art-29",
+      "Artículo 29. Tasación de daños materiales."
     ]
   ],
   "turno": [
@@ -12491,6 +12527,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-21",
       "Artículo 21. Información a proporcionar al Registro."
+    ],
+    [
+      "BOE-A-2013-10494",
+      "title1",
+      "art-2",
+      "Artículo 2. Retribuciones durante la realización del cu"
     ]
   ],
   "tuvo": [
@@ -13845,6 +13887,30 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-3",
       "Artículo 3. Información que deben contener las cédulas "
+    ],
+    [
+      "BOE-A-2013-13035",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación de la entidad ADIF-Alta Velocidad."
+    ],
+    [
+      "BOE-A-2013-10494",
+      "title1",
+      "art-3",
+      "Artículo 3. Retribuciones durante el módulo de formació"
+    ],
+    [
+      "BOE-A-2013-9680",
+      "title5",
+      "art-45",
+      "Artículo 45. Derechos de los empleados públicos."
+    ],
+    [
+      "BOE-A-2013-8187",
+      "title3",
+      "art-25",
+      "Artículo 25. Especialidades del Plan de ajuste."
     ]
   ],
   "tutelado": [
@@ -14813,6 +14879,36 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
       "Artículo único. Modificación del texto refundido de la "
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2013-6482",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2013-6482",
+      "title1",
+      "art-4",
+      "Artículo 4. Consejo Asesor de TURESPAÑA."
+    ],
+    [
+      "BOE-A-2013-6482",
+      "title1",
+      "art-5",
+      "Artículo 5. Dirección General del Instituto de Turismo "
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title9",
+      "art-37",
+      "Artículo 37. Objeto del programa."
     ]
   ],
   "tumultuosos": [
@@ -15401,6 +15497,36 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-3",
       "Artículo 3. Composición."
+    ],
+    [
+      "BOE-A-2013-6482",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2013-6482",
+      "title1",
+      "art-3",
+      "Artículo 3. Presidencia."
+    ],
+    [
+      "BOE-A-2013-6482",
+      "title1",
+      "art-4",
+      "Artículo 4. Consejo Asesor de TURESPAÑA."
+    ],
+    [
+      "BOE-A-2013-6482",
+      "title1",
+      "art-5",
+      "Artículo 5. Dirección General del Instituto de Turismo "
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title9",
+      "art-37",
+      "Artículo 37. Objeto del programa."
     ]
   ],
   "tumbas": [
@@ -16609,6 +16735,48 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-7",
       "Artículo 7. Modificación de la Ley 1/2004, de 21 de dic"
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 38/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2013-8187",
+      "title4",
+      "art-37",
+      "Artículo 37. Modificación de la Ley 39/2003, de 17 de n"
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2013-6482",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2013-6482",
+      "title1",
+      "art-5",
+      "Artículo 5. Dirección General del Instituto de Turismo "
+    ],
+    [
+      "BOE-A-2013-5941",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-29-1994-de-24-de-nov",
+      "Artículo primero. Modificación de la Ley 29/1994, de 24"
+    ],
+    [
+      "BOE-A-2013-5670",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 22/1988, de 28"
     ]
   ],
   "tuberia": [
@@ -17447,6 +17615,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-43",
       "Artículo 43. Garantía financiera o equivalente para el "
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title6",
+      "art-55",
+      "Artículo 55. Comunicación de información a la Comisión "
     ]
   ],
   "turnados": [
@@ -17681,6 +17855,30 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-1-2000-de-7-de-enero",
       "Artículo primero. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2013-10950",
+      "title5",
+      "art-15",
+      "Artículo 15. Principios generales en relación con la co"
+    ],
+    [
+      "BOE-A-2013-8048",
+      "title1",
+      "art-6",
+      "Artículo 6. Obligaciones de las asociaciones de criador"
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "tutelante": [
@@ -17975,6 +18173,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-5-2",
       "Artículo 5. Área de las instalaciones."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title6",
+      "art-42",
+      "Artículo 42. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title6",
+      "art-46",
+      "Artículo 46. Plan nacional transitorio."
     ]
   ],
   "tutorial": [
@@ -18475,6 +18685,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title6",
+      "art-55",
+      "Artículo 55. Comunicación de información a la Comisión "
     ]
   ],
   "tubos": [
@@ -19129,6 +19351,78 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-5",
       "Artículo 5. Comité Ejecutivo."
+    ],
+    [
+      "BOE-A-2013-6482",
+      "title1",
+      "articulo-unico-aprobacion-del-estatuto-del-instituto-de-turi",
+      "Artículo único. Aprobación del Estatuto del Instituto d"
+    ],
+    [
+      "BOE-A-2013-6482",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza, régimen jurídico y denominación"
+    ],
+    [
+      "BOE-A-2013-6482",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2013-6482",
+      "title1",
+      "art-3",
+      "Artículo 3. Presidencia."
+    ],
+    [
+      "BOE-A-2013-6482",
+      "title1",
+      "art-4",
+      "Artículo 4. Consejo Asesor de TURESPAÑA."
+    ],
+    [
+      "BOE-A-2013-6482",
+      "title1",
+      "art-5",
+      "Artículo 5. Dirección General del Instituto de Turismo "
+    ],
+    [
+      "BOE-A-2013-6482",
+      "title1",
+      "art-6",
+      "Artículo 6. Consejerías de Turismo."
+    ],
+    [
+      "BOE-A-2013-6482",
+      "title1",
+      "art-7",
+      "Artículo 7. Régimen patrimonial del Instituto de Turism"
+    ],
+    [
+      "BOE-A-2013-6482",
+      "title1",
+      "art-8",
+      "Artículo 8. Recursos económicos."
+    ],
+    [
+      "BOE-A-2013-6482",
+      "title1",
+      "art-9",
+      "Artículo 9. Régimen económico y financiero."
+    ],
+    [
+      "BOE-A-2013-6482",
+      "title1",
+      "art-10",
+      "Artículo 10. Régimen de contratación."
+    ],
+    [
+      "BOE-A-2013-6482",
+      "title1",
+      "art-11",
+      "Artículo 11. Régimen de personal."
     ]
   ],
   "tuy": [

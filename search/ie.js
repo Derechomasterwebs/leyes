@@ -283,6 +283,18 @@ window.BOE_SEARCH_SHARDS["ie"] = {
       "title1",
       "art-7",
       "Artículo 7. Laboratorios."
+    ],
+    [
+      "BOE-A-2013-10949",
+      "title7",
+      "art-60",
+      "Artículo 60. Control de las emisiones."
+    ],
+    [
+      "BOE-A-2013-8048",
+      "title1",
+      "art-5",
+      "Artículo 5. Control de la veracidad de los productos pr"
     ]
   ],
   "iet": [
@@ -423,6 +435,12 @@ window.BOE_SEARCH_SHARDS["ie"] = {
       "title3",
       "art-62",
       "Artículo 62. Retribución de las actividades reguladas d"
+    ],
+    [
+      "BOE-A-2013-7705",
+      "title1",
+      "art-3",
+      "Artículo 3. Retribución de la actividad distribución y "
     ]
   ],
   "ie2004": [

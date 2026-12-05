@@ -1,0 +1,101 @@
+// Índice de artículos de BOE-A-2013-6484 agrupados por Título.
+window.BOE_INDICES = window.BOE_INDICES || {};
+window.BOE_INDICES["BOE-A-2013-6484"] = {
+  "idBoe": "BOE-A-2013-6484",
+  "titulo": "Real Decreto 427/2013, de 14 de junio, por el que se establecen las especialidades docentes del Cuerpo de Catedráticos de Música y Artes Escénicas vinculadas a las enseñanzas superiores de Música y de Danza.",
+  "rango": "Real Decreto",
+  "ambito": "Estatal",
+  "fechaDisposicion": "20130614",
+  "fechaPublicacion": "20130615",
+  "fechaVigencia": "20130616",
+  "fechaActualizacionBoe": "20251219T174431Z",
+  "estatusDerogacion": "",
+  "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
+  "vigenciaAgotada": "N",
+  "urlEli": "https://www.boe.es/eli/es/rd/2013/06/14/427",
+  "actualizadoLocal": "2026-12-05",
+  "proximaVigenciaBoe": "",
+  "totalBloques": 1,
+  "articulos": [
+    {
+      "id": "art-1",
+      "titulo": "Artículo 1. Objeto de la norma.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2013-6484/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-2",
+      "titulo": "Artículo 2. Especialidades docentes del Cuerpo de Catedráticos de Música y Artes Escénicas.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2013-6484/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-3",
+      "titulo": "Artículo 3. Adscripción del profesorado actual.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2013-6484/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-4",
+      "titulo": "Artículo 4. Asignación de materias en los estudios superiores de Música y de Danza establecidos en el artículo 54 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2013-6484/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-5",
+      "titulo": "Artículo 5. Atribución docente.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2013-6484/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-6",
+      "titulo": "Artículo 6. Impartición de determinadas materias de los estudios superiores de Música y de Danza establecidos en el artículo 54 de la Ley Orgánica 2/2006, de 3 de mayo, por el Cuerpo de Profesores de Música y Artes Escénicas.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2013-6484/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    }
+  ]
+};

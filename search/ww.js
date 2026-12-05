@@ -703,6 +703,12 @@ window.BOE_SEARCH_SHARDS["ww"] = {
       "title3",
       "art-14",
       "Artículo 14. Organismos independientes de control."
+    ],
+    [
+      "BOE-A-2013-7170",
+      "title1",
+      "art-5",
+      "Artículo 5. Solicitud de las subvenciones."
     ]
   ],
   "wwwx": [

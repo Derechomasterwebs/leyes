@@ -5769,6 +5769,24 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title5",
       "art-62",
       "Artículo 62. Títulos habilitantes para el uso del domin"
+    ],
+    [
+      "BOE-A-2013-8563",
+      "title3",
+      "art-13",
+      "Artículo 13. Contribuciones financieras de los producto"
+    ],
+    [
+      "BOE-A-2013-8190",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2013-3199",
+      "title1",
+      "art-1",
+      "Artículo 1. Comisión de seguimiento de instrumentos híb"
     ]
   ],
   "ostentando": [
@@ -6131,6 +6149,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title3",
       "art-13",
       "Artículo 13. Derechos de los Académicos y Académicas."
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-5",
+      "Artículo 5. Impuesto sobre los Gases Fluorados de Efect"
     ]
   ],
   "ostentaria": [

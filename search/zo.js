@@ -3031,6 +3031,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title4",
       "art-17",
       "Artículo 17. Plazo y validez de las inscripciones."
+    ],
+    [
+      "BOE-A-2013-8048",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "zorro": [

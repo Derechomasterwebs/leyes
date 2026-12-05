@@ -4681,6 +4681,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-6",
       "Artículo 6. Deber de información al Ministerio de Justi"
+    ],
+    [
+      "BOE-A-2013-12321",
+      "title1",
+      "art-5",
+      "Artículo 5. Solicitud de la ayuda."
+    ],
+    [
+      "BOE-A-2013-6270",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+      "Artículo primero. Modificación de la Ley 16/2002, de 1 "
     ]
   ],
   "bolsa": [
@@ -7539,6 +7551,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title6",
       "art-20",
       "Artículo 20. Obligaciones de información."
+    ],
+    [
+      "BOE-A-2013-7705",
+      "title1",
+      "art-8",
+      "Artículo 8. Reparto del coste del bono social."
     ]
   ],
   "botanicos": [
@@ -9035,6 +9053,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-15",
       "Artículo 15. Estructura y funcionamiento."
+    ],
+    [
+      "BOE-A-2013-9680",
+      "title8",
+      "art-67",
+      "Artículo 67. Carta Europea de Derechos de las Víctimas "
     ]
   ],
   "bonificara": [
@@ -9927,6 +9951,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title4",
       "art-141",
       "Artículo 141. Aplicación del tipo impositivo reducido."
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 38/1992, de 28 de di"
     ]
   ],
   "bonificados": [
@@ -11033,6 +11063,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title10",
       "art-176",
       "Artículo 176. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-5",
+      "Artículo 5. Impuesto sobre los Gases Fluorados de Efect"
     ]
   ],
   "boquillas": [
@@ -11659,6 +11695,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-5",
       "Artículo 5. Definición y condiciones de aplicación de l"
+    ],
+    [
+      "BOE-A-2013-8187",
+      "title5",
+      "art-40",
+      "Artículo 40. Modificación del Real Decreto-ley 6/2000, "
     ]
   ],
   "bovino": [
@@ -12303,6 +12345,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title5",
       "art-296",
       "Artículo 296. Privilegio y derecho de retención."
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "boyas": [
@@ -13613,6 +13661,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-2013-9680",
+      "title7",
+      "art-62",
+      "Artículo 62. Descripción de las condecoraciones."
     ]
   ],
   "bordillo": [

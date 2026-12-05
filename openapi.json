@@ -14,7 +14,7 @@
     "/api/v1/catalogo.json": {
       "get": {
         "operationId": "getCatalogo",
-        "summary": "Lista todas las normas consolidadas indexadas y sus metadatos.",
+        "summary": "Lista todas las normas consolidadas indexadas, su relevancia y alias.",
         "responses": {
           "200": {
             "description": "Catálogo completo de normas.",

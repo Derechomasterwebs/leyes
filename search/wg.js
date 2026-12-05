@@ -14,5 +14,13 @@ window.BOE_SEARCH_SHARDS["wg"] = {
       "art-10",
       "Artículo 10. Chip y personalización de las estructuras "
     ]
+  ],
+  "wgs": [
+    [
+      "BOE-A-2013-4049",
+      "title1",
+      "art-1",
+      "Artículo 1. Establecimiento de una zona económica exclu"
+    ]
   ]
 };

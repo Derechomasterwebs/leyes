@@ -3891,6 +3891,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-23",
       "Artículo 23. Porcentajes de reserva de plazas."
+    ],
+    [
+      "BOE-A-2013-10950",
+      "title4",
+      "art-11",
+      "Artículo 11. Requisitos."
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "ofrecer": [
@@ -6203,6 +6215,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-54-2007-de-28-de-dic",
       "Artículo tercero. Modificación de la Ley 54/2007, de 28"
+    ],
+    [
+      "BOE-A-2013-6657",
+      "title3",
+      "art-17",
+      "Artículo 17. Funciones."
     ]
   ],
   "oficiales": [
@@ -9625,6 +9643,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
       "Artículo único. Modificación del texto refundido de la "
+    ],
+    [
+      "BOE-A-2013-8567",
+      "title3",
+      "art-14",
+      "Artículo 14. Transporte y alojamiento de los familiares"
     ]
   ],
   "ofertados": [
@@ -11767,6 +11791,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-53",
       "Artículo 53. Contratos."
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-5",
+      "Artículo 5. Impuesto sobre los Gases Fluorados de Efect"
     ]
   ],
   "ofertan": [
@@ -12559,6 +12589,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-27",
       "Artículo 27. Plazas reservadas a deportistas de alto ni"
+    ],
+    [
+      "BOE-A-2013-8187",
+      "title4",
+      "art-37",
+      "Artículo 37. Modificación de la Ley 39/2003, de 17 de n"
     ]
   ],
   "ofertada": [
@@ -15193,6 +15229,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-25",
       "Artículo 25. Base imponible."
+    ],
+    [
+      "BOE-A-2013-8187",
+      "title4",
+      "art-37",
+      "Artículo 37. Modificación de la Ley 39/2003, de 17 de n"
     ]
   ],
   "ofrecen": [
@@ -16791,6 +16833,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
       "Artículo único. Modificación del texto refundido de la "
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "ofreceran": [
@@ -17777,6 +17825,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-56",
       "Artículo 56. Normalización técnica."
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "oficinales": [
@@ -18658,6 +18712,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
     ],
     [
       "BOE-A-2014-1218",
+      "title1",
+      "art-7",
+      "Artículo 7. Formación mediante teleformación."
+    ],
+    [
+      "BOE-A-2013-9576",
       "title1",
       "art-7",
       "Artículo 7. Formación mediante teleformación."

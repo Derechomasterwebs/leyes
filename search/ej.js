@@ -11099,6 +11099,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-26",
       "Artículo 26. Reconocimiento de los ingresos y del coste"
+    ],
+    [
+      "BOE-A-2013-8567",
+      "title3",
+      "art-21",
+      "Artículo 21. Inspección y control."
     ]
   ],
   "ejecuta": [
@@ -11467,6 +11473,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title7",
       "art-195",
       "Artículo 195. Responsables de la infracción."
+    ],
+    [
+      "BOE-A-2013-5670",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 22/1988, de 28"
     ]
   ],
   "ejecutar": [
@@ -12877,6 +12889,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-114",
       "Artículo 114. Modificación de la Ley 56/2003, de 16 de "
+    ],
+    [
+      "BOE-A-2013-7062",
+      "title2",
+      "art-2",
+      "Artículo 2. Ejes de la asignación tributaria del Impues"
     ]
   ],
   "eje": [
@@ -13245,6 +13263,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2013-8564",
+      "title1",
+      "art-3",
+      "Artículo 3. Normas técnicas."
+    ],
+    [
+      "BOE-A-2013-7320",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+      "Artículo primero. Modificación de la Ley 16/1987, de 30"
     ]
   ],
   "ejecutiva": [
@@ -22735,6 +22765,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title8",
       "art-221",
       "Artículo 221. Calificación de obras de interés general."
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title6",
+      "art-30",
+      "Artículo 30. Gestión de las subvenciones."
+    ],
+    [
+      "BOE-A-2013-3780",
+      "title9",
+      "art-40",
+      "Artículo 40. Gestión de las subvenciones."
     ]
   ],
   "ejecutivos": [
@@ -25159,6 +25201,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
       "Artículo único. Modificación del texto refundido de la "
+    ],
+    [
+      "BOE-A-2013-5941",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
     ]
   ],
   "ejemplo": [
@@ -28333,6 +28381,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-3",
       "Artículo 3. Información que deben contener las cédulas "
+    ],
+    [
+      "BOE-A-2013-6657",
+      "title3",
+      "art-14",
+      "Artículo 14. Composición."
     ]
   ],
   "ejecuten": [
@@ -31629,6 +31683,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-4",
       "Artículo 4. Mecanismo de reconocimiento y control de la"
+    ],
+    [
+      "BOE-A-2013-8187",
+      "title3",
+      "art-26",
+      "Artículo 26. Aplicación de la disposición adicional cua"
+    ],
+    [
+      "BOE-A-2013-7537",
+      "title5",
+      "art-27",
+      "Artículo 27. Gerente."
+    ],
+    [
+      "BOE-A-2013-7063",
+      "title1",
+      "art-17",
+      "Artículo 17. Especialidades del Procedimiento aplicable"
     ]
   ],
   "ejecutarla": [
@@ -33387,6 +33459,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-300",
       "Artículo 300. Seguro obligatorio."
+    ],
+    [
+      "BOE-A-2013-8191",
+      "title4",
+      "art-8",
+      "Artículo 8. Sistema de farmacovigilancia del titular de"
     ]
   ],
   "ejerciendolos": [
@@ -37949,6 +38027,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title1",
+      "art-1",
+      "Artículo 1. Suspensión de los lanzamientos sobre vivien"
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title3",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 1/2000, de 7 de ener"
     ]
   ],
   "ejerciera": [

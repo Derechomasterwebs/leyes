@@ -241,6 +241,12 @@ window.BOE_SEARCH_SHARDS["00"] = {
       "title1",
       "art-9",
       "Artículo 9. Créditos vinculantes."
+    ],
+    [
+      "BOE-A-2013-7062",
+      "title3",
+      "art-6",
+      "Artículo 6. Concesión de suplementos de crédito en el p"
     ]
   ]
 };

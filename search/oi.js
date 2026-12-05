@@ -2621,6 +2621,18 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title4",
       "art-27",
       "Artículo 27. Designación y cese del Presidente."
+    ],
+    [
+      "BOE-A-2013-11935",
+      "title3",
+      "art-24",
+      "Artículo 24. Presidente de la Autoridad Independiente d"
+    ],
+    [
+      "BOE-A-2013-5670",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 22/1988, de 28"
     ]
   ],
   "oidas": [
@@ -3469,6 +3481,18 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title1",
       "art-5",
       "Artículo 5. Plan General de Residuos Radiactivos."
+    ],
+    [
+      "BOE-A-2013-8187",
+      "title4",
+      "art-37",
+      "Artículo 37. Modificación de la Ley 39/2003, de 17 de n"
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title3",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 1/2000, de 7 de ener"
     ]
   ],
   "oicvm": [
@@ -4195,6 +4219,12 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title10",
       "art-178",
       "Artículo 178. Procedimiento para la transmisión de la r"
+    ],
+    [
+      "BOE-A-2013-5073",
+      "title3",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 1/2000, de 7 de ener"
     ]
   ],
   "oiran": [

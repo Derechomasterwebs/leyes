@@ -1,0 +1,101 @@
+// Índice de artículos de BOE-A-2013-8555 agrupados por Título.
+window.BOE_INDICES = window.BOE_INDICES || {};
+window.BOE_INDICES["BOE-A-2013-8555"] = {
+  "idBoe": "BOE-A-2013-8555",
+  "titulo": "Ley 13/2013, de 2 de agosto, de fomento de la integración de cooperativas y de otras entidades asociativas de carácter agroalimentario.",
+  "rango": "Ley",
+  "ambito": "Estatal",
+  "fechaDisposicion": "20130802",
+  "fechaPublicacion": "20130803",
+  "fechaVigencia": "20130823",
+  "fechaActualizacionBoe": "20251219T174449Z",
+  "estatusDerogacion": "",
+  "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
+  "vigenciaAgotada": "N",
+  "urlEli": "https://www.boe.es/eli/es/l/2013/08/02/13",
+  "actualizadoLocal": "2026-12-05",
+  "proximaVigenciaBoe": "",
+  "totalBloques": 5,
+  "articulos": [
+    {
+      "id": "art-1",
+      "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2013-8555/title1.md",
+      "historial": true,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO I — Disposiciones generales",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-2",
+      "titulo": "Artículo 2. Fines.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2013-8555/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO I — Disposiciones generales",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-3",
+      "titulo": "Artículo 3. Reconocimiento de las entidades asociativas prioritarias.",
+      "bloque": "title2",
+      "archivo": "leyes/BOE-A-2013-8555/title2.md",
+      "historial": true,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO II — Entidades asociativas prioritarias",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-4",
+      "titulo": "Artículo 4. Situaciones de preferencia.",
+      "bloque": "title3",
+      "archivo": "leyes/BOE-A-2013-8555/title3.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO III — Ayudas y beneficios previstos",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-5",
+      "titulo": "Artículo 5. Creación y funcionamiento.",
+      "bloque": "title4",
+      "archivo": "leyes/BOE-A-2013-8555/title4.md",
+      "historial": true,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO IV — Registro Nacional de Entidades Asociativas Prioritarias",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-6",
+      "titulo": "Artículo 6. Financiación de las ayudas.",
+      "bloque": "title5",
+      "archivo": "leyes/BOE-A-2013-8555/title5.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO V — Financiación de las ayudas y colaboración de las comunidades autónomas",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    }
+  ]
+};

@@ -423,6 +423,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title10",
       "art-490",
       "Artículo 490. Contenido de la solicitud."
+    ],
+    [
+      "BOE-A-2013-4826",
+      "title1",
+      "art-4",
+      "Artículo 4. Forma y condiciones de pago en concepto de "
     ]
   ],
   "girar": [
@@ -927,6 +933,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title3",
       "art-6",
       "Artículo 6. Supuestos en los que puede aprobarse un rég"
+    ],
+    [
+      "BOE-A-2013-7705",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 54/1997, de 27 de no"
     ]
   ],
   "girada": [
@@ -1049,6 +1061,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title6",
       "art-82",
       "Artículo 82. Impuesto sobre Hidrocarburos."
+    ],
+    [
+      "BOE-A-2013-11331",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 38/1992, de 28 de di"
     ]
   ],
   "giraran": [

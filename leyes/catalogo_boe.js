@@ -1,7 +1,7 @@
 // Catálogo maestro de legislación consolidada BOE.
 window.BOE_CATALOGO = {
-  "actualizado": "2026-12-05T15:09:10.117553+00:00",
-  "totalNormas": 1980,
+  "actualizado": "2026-12-05T15:38:08.707932+00:00",
+  "totalNormas": 2030,
   "meta": {},
   "normas": {
     "BOE-A-2014-318": {
@@ -133,7 +133,11 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "20140112",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 2,
+      "alias": [
+        "4/2014"
+      ]
     },
     "BOE-A-2013-3906": {
       "idBoe": "BOE-A-2013-3906",
@@ -240,7 +244,15 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "20130414",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 2,
+      "alias": [
+        "239/2013",
+        "1221/2009",
+        "761/2001",
+        "ce",
+        "emas"
+      ]
     },
     "BOE-A-2013-12630": {
       "idBoe": "BOE-A-2013-12630",
@@ -359,7 +371,11 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "20140303",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 2,
+      "alias": [
+        "892/2013"
+      ]
     },
     "BOE-A-2011-18536": {
       "idBoe": "BOE-A-2011-18536",
@@ -442,7 +458,11 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "20111126",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 2,
+      "alias": [
+        "1632/2011"
+      ]
     },
     "BOE-A-2011-17835": {
       "idBoe": "BOE-A-2011-17835",
@@ -621,7 +641,12 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "20111116",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 2,
+      "alias": [
+        "1613/2011",
+        "13/2011"
+      ]
     },
     "BOE-A-2021-15781": {
       "idBoe": "BOE-A-2021-15781",
@@ -800,7 +825,11 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "20211019",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 2,
+      "alias": [
+        "822/2021"
+      ]
     },
     "BOE-A-2010-9274": {
       "idBoe": "BOE-A-2010-9274",
@@ -931,7 +960,11 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "20101001",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 2,
+      "alias": [
+        "713/2010"
+      ]
     },
     "BOE-A-2015-11430": {
       "idBoe": "BOE-A-2015-11430",
@@ -1110,7 +1143,14 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "20151113",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 5,
+      "alias": [
+        "et",
+        "estatuto trabajadores",
+        "estatuto de los trabajadores",
+        "2/2015"
+      ]
     },
     "BOE-A-2015-10566": {
       "idBoe": "BOE-A-2015-10566",
@@ -1289,7 +1329,14 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "20161002",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 5,
+      "alias": [
+        "lrjsp",
+        "regimen juridico sector publico",
+        "ley 40/2015",
+        "40/2015"
+      ]
     },
     "BOE-A-2011-11264": {
       "idBoe": "BOE-A-2011-11264",
@@ -1330,7 +1377,12 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "20110702",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 1,
+      "alias": [
+        "6/2011",
+        "12/1995"
+      ]
     },
     "BOE-A-2010-20138": {
       "idBoe": "BOE-A-2010-20138",
@@ -1365,7 +1417,12 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "20110102",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 1,
+      "alias": [
+        "42/2010",
+        "28/2005"
+      ]
     },
     "BOE-A-2014-12326": {
       "idBoe": "BOE-A-2014-12326",
@@ -1544,7 +1601,11 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "20141218",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 3,
+      "alias": [
+        "25/2014"
+      ]
     },
     "BOE-A-1982-20824": {
       "idBoe": "BOE-A-1982-20824",
@@ -1723,7 +1784,11 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "19820816",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 3,
+      "alias": [
+        "13/1982"
+      ]
     },
     "BOE-A-1983-6317": {
       "idBoe": "BOE-A-1983-6317",
@@ -1902,7 +1967,11 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "19830301",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 3,
+      "alias": [
+        "3/1983"
+      ]
     },
     "BOE-A-2006-13087": {
       "idBoe": "BOE-A-2006-13087",
@@ -2081,7 +2150,11 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "20060809",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 1,
+      "alias": [
+        "6/2006"
+      ]
     },
     "BOE-A-2023-2027": {
       "idBoe": "BOE-A-2023-2027",
@@ -2248,7 +2321,11 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "20230126",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 2,
+      "alias": [
+        "36/2023"
+      ]
     },
     "BOE-A-2002-24252": {
       "idBoe": "BOE-A-2002-24252",
@@ -2427,7 +2504,11 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "20021214",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 3,
+      "alias": [
+        "1/2002"
+      ]
     },
     "BOE-A-2004-3453": {
       "idBoe": "BOE-A-2004-3453",
@@ -2606,7 +2687,11 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "20040226",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 2,
+      "alias": [
+        "304/2004"
+      ]
     },
     "BOE-A-2017-12902": {
       "idBoe": "BOE-A-2017-12902",
@@ -2785,7 +2870,14 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "20180309",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 5,
+      "alias": [
+        "lcsp",
+        "contratos sector publico",
+        "ley 9/2017",
+        "9/2017"
+      ]
     },
     "BOE-A-2009-7352": {
       "idBoe": "BOE-A-2009-7352",
@@ -2964,7 +3056,12 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "20090503",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 2,
+      "alias": [
+        "716/2009",
+        "2/1981"
+      ]
     },
     "BOE-A-1992-28740": {
       "idBoe": "BOE-A-1992-28740",
@@ -3143,7 +3240,11 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "19930101",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 3,
+      "alias": [
+        "37/1992"
+      ]
     },
     "BOE-A-2009-19915": {
       "idBoe": "BOE-A-2009-19915",
@@ -3178,7 +3279,12 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "20091212",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 1,
+      "alias": [
+        "1826/2009",
+        "1027/2007"
+      ]
     },
     "BOE-A-2019-4717": {
       "idBoe": "BOE-A-2019-4717",
@@ -3297,7 +3403,11 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "20190402",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 2,
+      "alias": [
+        "147/2019"
+      ]
     },
     "BOE-A-2020-6473": {
       "idBoe": "BOE-A-2020-6473",
@@ -3404,7 +3514,11 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "20200621",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 2,
+      "alias": [
+        "552/2020"
+      ]
     },
     "BOE-A-2005-16996": {
       "idBoe": "BOE-A-2005-16996",
@@ -3499,7 +3613,11 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "20051015",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 2,
+      "alias": [
+        "1226/2005"
+      ]
     },
     "BOE-A-2005-13122": {
       "idBoe": "BOE-A-2005-13122",
@@ -3582,7 +3700,11 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "20050731",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 2,
+      "alias": [
+        "950/2005"
+      ]
     },
     "BOE-A-1982-6884": {
       "idBoe": "BOE-A-1982-6884",
@@ -3701,7 +3823,11 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "19820413",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 2,
+      "alias": [
+        "581/1982"
+      ]
     },
     "BOE-A-1982-13818": {
       "idBoe": "BOE-A-1982-13818",
@@ -3868,7 +3994,11 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "19820610",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 3,
+      "alias": [
+        "18/1982"
+      ]
     },
     "BOE-A-1983-15108": {
       "idBoe": "BOE-A-1983-15108",
@@ -3987,7 +4117,11 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "19830527",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 2,
+      "alias": [
+        "1358/1983"
+      ]
     },
     "BOE-A-1982-17235": {
       "idBoe": "BOE-A-1982-17235",
@@ -4166,7 +4300,11 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "19820710",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 3,
+      "alias": [
+        "5/1982"
+      ]
     },
     "BOE-A-1981-9564": {
       "idBoe": "BOE-A-1981-9564",
@@ -4345,7 +4483,11 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "19810518",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 3,
+      "alias": [
+        "1/1981"
+      ]
     },
     "BOE-A-2024-24099": {
       "idBoe": "BOE-A-2024-24099",
@@ -4524,7 +4666,12 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "20250520",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 2,
+      "alias": [
+        "1155/2024",
+        "4/2000"
+      ]
     },
     "BOE-A-1985-12666": {
       "idBoe": "BOE-A-1985-12666",
@@ -4703,7 +4850,14 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "19850703",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 5,
+      "alias": [
+        "lopj",
+        "poder judicial",
+        "lo 6/1985",
+        "6/1985"
+      ]
     },
     "BOE-A-2015-11719": {
       "idBoe": "BOE-A-2015-11719",
@@ -4882,7 +5036,11 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "20151101",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 3,
+      "alias": [
+        "5/2015"
+      ]
     },
     "BOE-A-1986-21944": {
       "idBoe": "BOE-A-1986-21944",
@@ -5061,7 +5219,11 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "19860815",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 2,
+      "alias": [
+        "1690/1986"
+      ]
     },
     "BOE-A-2007-4233": {
       "idBoe": "BOE-A-2007-4233",
@@ -5240,7 +5402,11 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "20070302",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 1,
+      "alias": [
+        "1/2007"
+      ]
     },
     "BOE-A-1985-5392": {
       "idBoe": "BOE-A-1985-5392",
@@ -5419,7 +5585,11 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "19850423",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 3,
+      "alias": [
+        "7/1985"
+      ]
     },
     "BOE-A-2007-8444": {
       "idBoe": "BOE-A-2007-8444",
@@ -5598,7 +5768,11 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "20070423",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 1,
+      "alias": [
+        "5/2007"
+      ]
     },
     "BOE-A-2006-13371": {
       "idBoe": "BOE-A-2006-13371",
@@ -5777,7 +5951,12 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "20061025",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 2,
+      "alias": [
+        "887/2006",
+        "38/2003"
+      ]
     },
     "BOE-A-2003-20977": {
       "idBoe": "BOE-A-2003-20977",
@@ -5956,7 +6135,11 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "20040218",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 3,
+      "alias": [
+        "38/2003"
+      ]
     },
     "BOE-A-2012-14301": {
       "idBoe": "BOE-A-2012-14301",
@@ -6099,7 +6282,11 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "20121122",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 3,
+      "alias": [
+        "10/2012"
+      ]
     },
     "BOE-A-2011-4117": {
       "idBoe": "BOE-A-2011-4117",
@@ -6278,7 +6465,11 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "20110306",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 3,
+      "alias": [
+        "2/2011"
+      ]
     },
     "BOE-A-2024-4865": {
       "idBoe": "BOE-A-2024-4865",
@@ -6409,7 +6600,12 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "20240313",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 2,
+      "alias": [
+        "253/2024",
+        "1009/2023"
+      ]
     },
     "BOE-A-2022-24430": {
       "idBoe": "BOE-A-2022-24430",
@@ -6588,7 +6784,11 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "20230101",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 3,
+      "alias": [
+        "39/2022"
+      ]
     },
     "BOE-A-1991-30862": {
       "idBoe": "BOE-A-1991-30862",
@@ -6767,7 +6967,11 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "19911231",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 2,
+      "alias": [
+        "1835/1991"
+      ]
     },
     "BOE-A-2001-8436": {
       "idBoe": "BOE-A-2001-8436",
@@ -6856,7 +7060,11 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "20010505",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 2,
+      "alias": [
+        "374/2001"
+      ]
     },
     "BOE-A-2015-3178": {
       "idBoe": "BOE-A-2015-3178",
@@ -6999,7 +7207,11 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "20150326",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 3,
+      "alias": [
+        "1/2015"
+      ]
     },
     "BOE-A-1993-25359": {
       "idBoe": "BOE-A-1993-25359",
@@ -7178,7 +7390,11 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "19931021",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 3,
+      "alias": [
+        "1/1993"
+      ]
     },
     "BOE-A-2023-7500": {
       "idBoe": "BOE-A-2023-7500",
@@ -7357,7 +7573,11 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "20230412",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 3,
+      "alias": [
+        "2/2023"
+      ]
     },
     "BOE-A-2001-14276": {
       "idBoe": "BOE-A-2001-14276",
@@ -7536,7 +7756,11 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "20010725",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 3,
+      "alias": [
+        "1/2001"
+      ]
     },
     "BOE-A-2002-25039": {
       "idBoe": "BOE-A-2002-25039",
@@ -7715,7 +7939,11 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "20021225",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 3,
+      "alias": [
+        "49/2002"
+      ]
     },
     "BOE-A-2026-11397": {
       "idBoe": "BOE-A-2026-11397",
@@ -7762,7 +7990,11 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "20260528",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 2,
+      "alias": [
+        "12/2026"
+      ]
     },
     "BOE-A-2000-12139": {
       "idBoe": "BOE-A-2000-12139",
@@ -7941,7 +8173,11 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "20000629",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 3,
+      "alias": [
+        "3/2000"
+      ]
     },
     "BOE-A-2000-11121": {
       "idBoe": "BOE-A-2000-11121",
@@ -8120,7 +8356,11 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "20000615",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 3,
+      "alias": [
+        "1/2000"
+      ]
     },
     "BOE-A-2000-12140": {
       "idBoe": "BOE-A-2000-12140",
@@ -8299,7 +8539,11 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "20000629",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 3,
+      "alias": [
+        "4/2000"
+      ]
     },
     "BOE-A-2015-11724": {
       "idBoe": "BOE-A-2015-11724",
@@ -8478,7 +8722,14 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "20160102",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 5,
+      "alias": [
+        "trlgss",
+        "lgss",
+        "seguridad social",
+        "8/2015"
+      ]
     },
     "BOE-A-2015-11346": {
       "idBoe": "BOE-A-2015-11346",
@@ -8657,7 +8908,11 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "20151101",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 3,
+      "alias": [
+        "47/2015"
+      ]
     },
     "BOE-A-2004-4214": {
       "idBoe": "BOE-A-2004-4214",
@@ -8836,7 +9091,11 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "20040310",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 3,
+      "alias": [
+        "2/2004"
+      ]
     },
     "BOE-A-1992-28741": {
       "idBoe": "BOE-A-1992-28741",
@@ -9015,7 +9274,11 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "19930101",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 3,
+      "alias": [
+        "38/1992"
+      ]
     },
     "BOE-A-2003-23186": {
       "idBoe": "BOE-A-2003-23186",
@@ -9194,7 +9457,14 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "20040701",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 5,
+      "alias": [
+        "lgt",
+        "ley general tributaria",
+        "ley 58/2003",
+        "58/2003"
+      ]
     },
     "BOE-A-2000-323": {
       "idBoe": "BOE-A-2000-323",
@@ -9373,7 +9643,14 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "20010108",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 5,
+      "alias": [
+        "lec",
+        "enjuiciamiento civil",
+        "ley 1/2000",
+        "1/2000"
+      ]
     },
     "BOE-A-2000-24019": {
       "idBoe": "BOE-A-2000-24019",
@@ -9552,7 +9829,11 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "20010116",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 2,
+      "alias": [
+        "1955/2000"
+      ]
     },
     "BOE-A-2026-3212": {
       "idBoe": "BOE-A-2026-3212",
@@ -9731,7 +10012,11 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "20260212",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 2,
+      "alias": [
+        "88/2026"
+      ]
     },
     "BOE-A-2007-19744": {
       "idBoe": "BOE-A-2007-19744",
@@ -9910,7 +10195,11 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "20071117",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 3,
+      "alias": [
+        "34/2007"
+      ]
     },
     "BOE-A-2026-24437": {
       "idBoe": "BOE-A-2026-24437",
@@ -10089,7 +10378,11 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "20261121",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 2,
+      "alias": [
+        "40/2026"
+      ]
     },
     "BOE-A-2022-17045": {
       "idBoe": "BOE-A-2022-17045",
@@ -10268,7 +10561,11 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "20221108",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 2,
+      "alias": [
+        "889/2022"
+      ]
     },
     "BOE-A-2026-25029": {
       "idBoe": "BOE-A-2026-25029",
@@ -10429,7 +10726,11 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "20270117",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 2,
+      "alias": [
+        "1074/2026"
+      ]
     },
     "BOE-A-2010-4132": {
       "idBoe": "BOE-A-2010-4132",
@@ -10584,7 +10885,11 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "20100313",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 2,
+      "alias": [
+        "132/2010"
+      ]
     },
     "BOE-A-2026-2553": {
       "idBoe": "BOE-A-2026-2553",
@@ -10763,7 +11068,11 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "20260205",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 2,
+      "alias": [
+        "65/2026"
+      ]
     },
     "BOE-A-2019-5089": {
       "idBoe": "BOE-A-2019-5089",
@@ -10942,7 +11251,11 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "20190407",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 2,
+      "alias": [
+        "244/2019"
+      ]
     },
     "BOE-A-2017-6585": {
       "idBoe": "BOE-A-2017-6585",
@@ -11121,7 +11434,11 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "20170611",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 2,
+      "alias": [
+        "579/2017"
+      ]
     },
     "BOE-A-1998-10407": {
       "idBoe": "BOE-A-1998-10407",
@@ -11192,7 +11509,11 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "19980525",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 3,
+      "alias": [
+        "13/1998"
+      ]
     },
     "BOE-A-2017-1679": {
       "idBoe": "BOE-A-2017-1679",
@@ -11299,7 +11620,11 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "20170219",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 2,
+      "alias": [
+        "115/2017"
+      ]
     },
     "BOE-A-2014-3520": {
       "idBoe": "BOE-A-2014-3520",
@@ -11478,7 +11803,11 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "20140403",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 3,
+      "alias": [
+        "4/2014"
+      ]
     },
     "BOE-A-2015-10440": {
       "idBoe": "BOE-A-2015-10440",
@@ -11657,7 +11986,11 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "20151001",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 3,
+      "alias": [
+        "38/2015"
+      ]
     },
     "BOE-A-2026-24928": {
       "idBoe": "BOE-A-2026-24928",
@@ -11806,7 +12139,11 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "20270102",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 2,
+      "alias": [
+        "1066/2026"
+      ]
     },
     "BOE-A-2022-5809": {
       "idBoe": "BOE-A-2022-5809",
@@ -11985,7 +12322,11 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "20220410",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 3,
+      "alias": [
+        "7/2022"
+      ]
     },
     "BOE-A-2017-6586": {
       "idBoe": "BOE-A-2017-6586",
@@ -12164,7 +12505,13 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "20170611",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 1,
+      "alias": [
+        "581/2017",
+        "1024/2012",
+        "ue"
+      ]
     },
     "BOE-A-2011-2705": {
       "idBoe": "BOE-A-2011-2705",
@@ -12343,7 +12690,11 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "20110213",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 2,
+      "alias": [
+        "170/2011"
+      ]
     },
     "BOE-A-2010-884": {
       "idBoe": "BOE-A-2010-884",
@@ -12408,7 +12759,11 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "20100121",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 2,
+      "alias": [
+        "2033/2009"
+      ]
     },
     "BOE-A-2013-11332": {
       "idBoe": "BOE-A-2013-11332",
@@ -12473,7 +12828,11 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "20131031",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 3,
+      "alias": [
+        "17/2013"
+      ]
     },
     "BOE-A-2013-13645": {
       "idBoe": "BOE-A-2013-13645",
@@ -12652,7 +13011,11 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "20131228",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 3,
+      "alias": [
+        "24/2013"
+      ]
     },
     "BOE-A-2015-8646": {
       "idBoe": "BOE-A-2015-8646",
@@ -12831,7 +13194,11 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "20150901",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 2,
+      "alias": [
+        "738/2015"
+      ]
     },
     "BOE-A-2009-5391": {
       "idBoe": "BOE-A-2009-5391",
@@ -13010,7 +13377,11 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "20090402",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 3,
+      "alias": [
+        "2/2009"
+      ]
     },
     "BOE-A-2005-21534": {
       "idBoe": "BOE-A-2005-21534",
@@ -13141,7 +13512,11 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "20051231",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 2,
+      "alias": [
+        "1558/2005"
+      ]
     },
     "BOE-A-2023-16889": {
       "idBoe": "BOE-A-2023-16889",
@@ -13320,7 +13695,11 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "20230723",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 2,
+      "alias": [
+        "659/2023"
+      ]
     },
     "BOE-A-2026-24916": {
       "idBoe": "BOE-A-2026-24916",
@@ -13499,7 +13878,14 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "20270102",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 2,
+      "alias": [
+        "1047/2026",
+        "1558/2005",
+        "229/2008",
+        "659/2023"
+      ]
     },
     "BOE-A-2019-6484": {
       "idBoe": "BOE-A-2019-6484",
@@ -13618,7 +14004,11 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "20190502",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 2,
+      "alias": [
+        "262/2019"
+      ]
     },
     "BOE-A-2009-13761": {
       "idBoe": "BOE-A-2009-13761",
@@ -13683,7 +14073,11 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "20090825",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 2,
+      "alias": [
+        "1305/2009"
+      ]
     },
     "BOE-A-1987-11621": {
       "idBoe": "BOE-A-1987-11621",
@@ -13862,7 +14256,11 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "19870514",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 2,
+      "alias": [
+        "620/1987"
+      ]
     },
     "BOE-A-2011-1643": {
       "idBoe": "BOE-A-2011-1643",
@@ -13945,7 +14343,11 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "20110130",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 1,
+      "alias": [
+        "100/2011"
+      ]
     },
     "BOE-A-2026-24932": {
       "idBoe": "BOE-A-2026-24932",
@@ -14124,7 +14526,11 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "20261227",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 2,
+      "alias": [
+        "1069/2026"
+      ]
     },
     "BOE-A-2011-19242": {
       "idBoe": "BOE-A-2011-19242",
@@ -14261,7 +14667,11 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "20111209",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 2,
+      "alias": [
+        "1699/2011"
+      ]
     },
     "BOE-A-2026-24919": {
       "idBoe": "BOE-A-2026-24919",
@@ -14440,7 +14850,11 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "20261128",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 2,
+      "alias": [
+        "1050/2026"
+      ]
     },
     "BOE-A-2026-24926": {
       "idBoe": "BOE-A-2026-24926",
@@ -14571,7 +14985,11 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "20270101",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 2,
+      "alias": [
+        "1064/2026"
+      ]
     },
     "BOE-A-2015-6645": {
       "idBoe": "BOE-A-2015-6645",
@@ -14678,7 +15096,11 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "20150617",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 2,
+      "alias": [
+        "460/2015"
+      ]
     },
     "BOE-A-2006-7899": {
       "idBoe": "BOE-A-2006-7899",
@@ -14857,7 +15279,11 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "20060524",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 3,
+      "alias": [
+        "2/2006"
+      ]
     },
     "BOE-A-2022-5139": {
       "idBoe": "BOE-A-2022-5139",
@@ -15036,7 +15462,11 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "20220421",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 3,
+      "alias": [
+        "3/2022"
+      ]
     },
     "BOE-A-1985-12534": {
       "idBoe": "BOE-A-1985-12534",
@@ -15215,7 +15645,11 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "19850719",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 3,
+      "alias": [
+        "16/1985"
+      ]
     },
     "BOE-A-2005-19154": {
       "idBoe": "BOE-A-2005-19154",
@@ -15394,7 +15828,11 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "20051123",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 2,
+      "alias": [
+        "1337/2005"
+      ]
     },
     "BOE-A-2002-25180": {
       "idBoe": "BOE-A-2002-25180",
@@ -15573,7 +16011,11 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "20030101",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 3,
+      "alias": [
+        "50/2002"
+      ]
     },
     "BOE-A-2026-24931": {
       "idBoe": "BOE-A-2026-24931",
@@ -15674,7 +16116,12 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "20261217",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 2,
+      "alias": [
+        "1068/2026",
+        "1337/2005"
+      ]
     },
     "BOE-A-1991-7270": {
       "idBoe": "BOE-A-1991-7270",
@@ -15853,7 +16300,12 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "19910322",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 2,
+      "alias": [
+        "357/1991",
+        "26/1990"
+      ]
     },
     "BOE-A-2008-3526": {
       "idBoe": "BOE-A-2008-3526",
@@ -15936,7 +16388,11 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "20080226",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 2,
+      "alias": [
+        "229/2008"
+      ]
     },
     "BOE-A-2006-839": {
       "idBoe": "BOE-A-2006-839",
@@ -16115,7 +16571,11 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "20060121",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 2,
+      "alias": [
+        "1608/2005"
+      ]
     },
     "BOE-A-2026-24927": {
       "idBoe": "BOE-A-2026-24927",
@@ -16246,7 +16706,11 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "20261128",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 2,
+      "alias": [
+        "1065/2026"
+      ]
     },
     "BOE-A-2007-6115": {
       "idBoe": "BOE-A-2007-6115",
@@ -16425,7 +16889,11 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "20070324",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 3,
+      "alias": [
+        "3/2007"
+      ]
     },
     "BOE-A-2026-24914": {
       "idBoe": "BOE-A-2026-24914",
@@ -16574,7 +17042,11 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "20261128",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 2,
+      "alias": [
+        "1042/2026"
+      ]
     },
     "BOE-A-2026-24909": {
       "idBoe": "BOE-A-2026-24909",
@@ -16681,7 +17153,11 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "20261128",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 2,
+      "alias": [
+        "1037/2026"
+      ]
     },
     "BOE-A-2008-978": {
       "idBoe": "BOE-A-2008-978",
@@ -16860,7 +17336,11 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "20080120",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 2,
+      "alias": [
+        "1611/2007"
+      ]
     },
     "BOE-A-2002-22188": {
       "idBoe": "BOE-A-2002-22188",
@@ -17027,7 +17507,11 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "20030516",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 3,
+      "alias": [
+        "41/2002"
+      ]
     },
     "BOE-A-2010-3514": {
       "idBoe": "BOE-A-2010-3514",
@@ -17206,7 +17690,11 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "20100705",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 3,
+      "alias": [
+        "2/2010"
+      ]
     },
     "BOE-A-2007-5825": {
       "idBoe": "BOE-A-2007-5825",
@@ -17385,7 +17873,11 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "20070320",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 1,
+      "alias": [
+        "2/2007"
+      ]
     },
     "BOE-A-2020-6621": {
       "idBoe": "BOE-A-2020-6621",
@@ -17486,7 +17978,11 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "20200625",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 2,
+      "alias": [
+        "23/2020"
+      ]
     },
     "BOE-A-2007-16478": {
       "idBoe": "BOE-A-2007-16478",
@@ -17665,7 +18161,11 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "20070919",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 2,
+      "alias": [
+        "1110/2007"
+      ]
     },
     "BOE-A-2026-24912": {
       "idBoe": "BOE-A-2026-24912",
@@ -17844,7 +18344,11 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "20261128",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 2,
+      "alias": [
+        "1040/2026"
+      ]
     },
     "BOE-A-2026-24908": {
       "idBoe": "BOE-A-2026-24908",
@@ -18023,7 +18527,11 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "20261128",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 2,
+      "alias": [
+        "1036/2026"
+      ]
     },
     "BOE-A-2026-24907": {
       "idBoe": "BOE-A-2026-24907",
@@ -18106,7 +18614,11 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "20270527",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 2,
+      "alias": [
+        "1035/2026"
+      ]
     },
     "BOE-A-2026-24906": {
       "idBoe": "BOE-A-2026-24906",
@@ -18255,7 +18767,11 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "20261128",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 2,
+      "alias": [
+        "1034/2026"
+      ]
     },
     "BOE-A-2020-7439": {
       "idBoe": "BOE-A-2020-7439",
@@ -18368,7 +18884,11 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "20200709",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 2,
+      "alias": [
+        "647/2020"
+      ]
     },
     "BOE-A-2022-21677": {
       "idBoe": "BOE-A-2022-21677",
@@ -18547,7 +19067,11 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "20221222",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 3,
+      "alias": [
+        "27/2022"
+      ]
     },
     "BOE-A-2014-3248": {
       "idBoe": "BOE-A-2014-3248",
@@ -18726,7 +19250,11 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "20140327",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 3,
+      "alias": [
+        "2/2014"
+      ]
     },
     "BOE-A-2021-8447": {
       "idBoe": "BOE-A-2021-8447",
@@ -18905,7 +19433,11 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "20210522",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 3,
+      "alias": [
+        "7/2021"
+      ]
     },
     "BOE-A-2025-8159": {
       "idBoe": "BOE-A-2025-8159",
@@ -19030,7 +19562,13 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "20250424",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 2,
+      "alias": [
+        "345/2025",
+        "tragsa",
+        "tragsatec"
+      ]
     },
     "BOE-A-2011-17630": {
       "idBoe": "BOE-A-2011-17630",
@@ -19083,7 +19621,12 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "20111110",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 2,
+      "alias": [
+        "1594/2011",
+        "2/2006"
+      ]
     },
     "BOE-A-2011-9617": {
       "idBoe": "BOE-A-2011-9617",
@@ -19262,7 +19805,11 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "20111202",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 3,
+      "alias": [
+        "14/2011"
+      ]
     },
     "BOE-A-2008-19174": {
       "idBoe": "BOE-A-2008-19174",
@@ -19345,7 +19892,11 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "20081129",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 2,
+      "alias": [
+        "1834/2008"
+      ]
     },
     "BOE-A-2010-5663": {
       "idBoe": "BOE-A-2010-5663",
@@ -19380,7 +19931,12 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "20100410",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 2,
+      "alias": [
+        "336/2010",
+        "2/2006"
+      ]
     },
     "BOE-A-2020-17278": {
       "idBoe": "BOE-A-2020-17278",
@@ -19559,7 +20115,11 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "20201231",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 2,
+      "alias": [
+        "1183/2020"
+      ]
     },
     "BOE-A-2014-6123": {
       "idBoe": "BOE-A-2014-6123",
@@ -19738,7 +20298,11 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "20140611",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 2,
+      "alias": [
+        "413/2014"
+      ]
     },
     "BOE-A-1998-23284": {
       "idBoe": "BOE-A-1998-23284",
@@ -19917,7 +20481,11 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "19981009",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 3,
+      "alias": [
+        "34/1998"
+      ]
     },
     "BOE-A-2002-25421": {
       "idBoe": "BOE-A-2002-25421",
@@ -20096,7 +20664,11 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "20030101",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 2,
+      "alias": [
+        "1434/2002"
+      ]
     },
     "BOE-A-2024-10239": {
       "idBoe": "BOE-A-2024-10239",
@@ -20233,7 +20805,12 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "20240523",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 2,
+      "alias": [
+        "503/2024",
+        "1009/2023"
+      ]
     },
     "BOE-A-1995-27964": {
       "idBoe": "BOE-A-1995-27964",
@@ -20412,7 +20989,11 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "19960101",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 2,
+      "alias": [
+        "12/1995"
+      ]
     },
     "BOE-A-2003-21614": {
       "idBoe": "BOE-A-2003-21614",
@@ -20591,7 +21172,11 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "20050101",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 3,
+      "alias": [
+        "47/2003"
+      ]
     },
     "BOE-A-2021-9347": {
       "idBoe": "BOE-A-2021-9347",
@@ -20770,7 +21355,11 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "fechaVigencia": "20210625",
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 3,
+      "alias": [
+        "8/2021"
+      ]
     },
     "BOE-A-1980-15955": {
       "idBoe": "BOE-A-1980-15955",
@@ -20848,7 +21437,11 @@ window.BOE_CATALOGO = {
       "seoPendiente": false,
       "busquedaIndexada": true,
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 3,
+      "alias": [
+        "7/1980"
+      ]
     },
     "BOE-A-2010-6737": {
       "idBoe": "BOE-A-2010-6737",
@@ -21028,7 +21621,11 @@ window.BOE_CATALOGO = {
       "seoPendiente": false,
       "busquedaIndexada": true,
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 3,
+      "alias": [
+        "10/2010"
+      ]
     },
     "BOE-A-2022-23049": {
       "idBoe": "BOE-A-2022-23049",
@@ -21184,7 +21781,12 @@ window.BOE_CATALOGO = {
       "seoPendiente": false,
       "busquedaIndexada": true,
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 2,
+      "alias": [
+        "1049/2022",
+        "posei"
+      ]
     },
     "BOE-A-2022-23047": {
       "idBoe": "BOE-A-2022-23047",
@@ -21364,7 +21966,11 @@ window.BOE_CATALOGO = {
       "seoPendiente": false,
       "busquedaIndexada": true,
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 2,
+      "alias": [
+        "1047/2022"
+      ]
     },
     "BOE-A-2011-10970": {
       "idBoe": "BOE-A-2011-10970",
@@ -21544,7 +22150,11 @@ window.BOE_CATALOGO = {
       "seoPendiente": false,
       "busquedaIndexada": true,
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 3,
+      "alias": [
+        "16/2011"
+      ]
     },
     "BOE-A-2019-3814": {
       "idBoe": "BOE-A-2019-3814",
@@ -21724,7 +22334,11 @@ window.BOE_CATALOGO = {
       "seoPendiente": false,
       "busquedaIndexada": true,
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 3,
+      "alias": [
+        "5/2019"
+      ]
     },
     "BOE-A-2026-24809": {
       "idBoe": "BOE-A-2026-24809",
@@ -21760,7 +22374,11 @@ window.BOE_CATALOGO = {
       "seoPendiente": false,
       "busquedaIndexada": true,
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 2,
+      "alias": [
+        "1072/2026"
+      ]
     },
     "BOE-A-2015-4607": {
       "idBoe": "BOE-A-2015-4607",
@@ -21940,7 +22558,11 @@ window.BOE_CATALOGO = {
       "seoPendiente": false,
       "busquedaIndexada": true,
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 3,
+      "alias": [
+        "5/2015"
+      ]
     },
     "BOE-A-2026-24702": {
       "idBoe": "BOE-A-2026-24702",
@@ -22120,7 +22742,11 @@ window.BOE_CATALOGO = {
       "seoPendiente": false,
       "busquedaIndexada": true,
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 2,
+      "alias": [
+        "44/2026"
+      ]
     },
     "BOE-A-2007-20555": {
       "idBoe": "BOE-A-2007-20555",
@@ -22300,7 +22926,14 @@ window.BOE_CATALOGO = {
       "seoPendiente": false,
       "busquedaIndexada": true,
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 5,
+      "alias": [
+        "trlgdcu",
+        "lgdcu",
+        "consumidores y usuarios",
+        "1/2007"
+      ]
     },
     "BOE-A-2002-22807": {
       "idBoe": "BOE-A-2002-22807",
@@ -22480,7 +23113,11 @@ window.BOE_CATALOGO = {
       "seoPendiente": false,
       "busquedaIndexada": true,
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 1,
+      "alias": [
+        "44/2002"
+      ]
     },
     "BOE-A-2011-15623": {
       "idBoe": "BOE-A-2011-15623",
@@ -22660,7 +23297,11 @@ window.BOE_CATALOGO = {
       "seoPendiente": false,
       "busquedaIndexada": true,
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 3,
+      "alias": [
+        "33/2011"
+      ]
     },
     "BOE-A-2025-15652": {
       "idBoe": "BOE-A-2025-15652",
@@ -22738,7 +23379,12 @@ window.BOE_CATALOGO = {
       "seoPendiente": false,
       "busquedaIndexada": true,
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 3,
+      "alias": [
+        "7/2025",
+        "33/2011"
+      ]
     },
     "BOE-A-2024-8194": {
       "idBoe": "BOE-A-2024-8194",
@@ -22852,7 +23498,11 @@ window.BOE_CATALOGO = {
       "seoPendiente": false,
       "busquedaIndexada": true,
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 2,
+      "alias": [
+        "410/2024"
+      ]
     },
     "BOE-A-2020-4859": {
       "idBoe": "BOE-A-2020-4859",
@@ -23032,7 +23682,14 @@ window.BOE_CATALOGO = {
       "seoPendiente": false,
       "busquedaIndexada": true,
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 5,
+      "alias": [
+        "trlc",
+        "ley concursal",
+        "concursal",
+        "1/2020"
+      ]
     },
     "BOE-A-2022-22127": {
       "idBoe": "BOE-A-2022-22127",
@@ -23212,7 +23869,11 @@ window.BOE_CATALOGO = {
       "seoPendiente": false,
       "busquedaIndexada": true,
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 3,
+      "alias": [
+        "30/2022"
+      ]
     },
     "BOE-A-1992-28925": {
       "idBoe": "BOE-A-1992-28925",
@@ -23392,7 +24053,15 @@ window.BOE_CATALOGO = {
       "seoPendiente": false,
       "busquedaIndexada": true,
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 2,
+      "alias": [
+        "1624/1992",
+        "1041/1990",
+        "338/1990",
+        "2402/1985",
+        "1326/1987"
+      ]
     },
     "BOE-A-2013-5940": {
       "idBoe": "BOE-A-2013-5940",
@@ -23572,7 +24241,11 @@ window.BOE_CATALOGO = {
       "seoPendiente": false,
       "busquedaIndexada": true,
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 3,
+      "alias": [
+        "3/2013"
+      ]
     },
     "BOE-A-2007-6820": {
       "idBoe": "BOE-A-2007-6820",
@@ -23752,7 +24425,12 @@ window.BOE_CATALOGO = {
       "seoPendiente": false,
       "busquedaIndexada": true,
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 2,
+      "alias": [
+        "439/2007",
+        "304/2004"
+      ]
     },
     "BOE-A-2007-13411": {
       "idBoe": "BOE-A-2007-13411",
@@ -23890,7 +24568,11 @@ window.BOE_CATALOGO = {
       "seoPendiente": false,
       "busquedaIndexada": true,
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 3,
+      "alias": [
+        "22/2007"
+      ]
     },
     "BOE-A-2013-12529": {
       "idBoe": "BOE-A-2013-12529",
@@ -23944,7 +24626,11 @@ window.BOE_CATALOGO = {
       "seoPendiente": false,
       "busquedaIndexada": true,
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 2,
+      "alias": [
+        "14/2013"
+      ]
     },
     "BOE-A-1996-28535": {
       "idBoe": "BOE-A-1996-28535",
@@ -24076,7 +24762,11 @@ window.BOE_CATALOGO = {
       "seoPendiente": false,
       "busquedaIndexada": true,
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 2,
+      "alias": [
+        "2606/1996"
+      ]
     },
     "BOE-A-2001-15221": {
       "idBoe": "BOE-A-2001-15221",
@@ -24256,7 +24946,11 @@ window.BOE_CATALOGO = {
       "seoPendiente": false,
       "busquedaIndexada": true,
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 2,
+      "alias": [
+        "948/2001"
+      ]
     },
     "BOE-A-2006-20764": {
       "idBoe": "BOE-A-2006-20764",
@@ -24436,7 +25130,11 @@ window.BOE_CATALOGO = {
       "seoPendiente": false,
       "busquedaIndexada": true,
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 3,
+      "alias": [
+        "35/2006"
+      ]
     },
     "BOE-A-2013-12888": {
       "idBoe": "BOE-A-2013-12888",
@@ -24616,7 +25314,11 @@ window.BOE_CATALOGO = {
       "seoPendiente": false,
       "busquedaIndexada": true,
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 3,
+      "alias": [
+        "20/2013"
+      ]
     },
     "BOE-A-2014-6726": {
       "idBoe": "BOE-A-2014-6726",
@@ -24796,7 +25498,11 @@ window.BOE_CATALOGO = {
       "seoPendiente": false,
       "busquedaIndexada": true,
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 3,
+      "alias": [
+        "10/2014"
+      ]
     },
     "BOE-A-2003-20331": {
       "idBoe": "BOE-A-2003-20331",
@@ -24976,7 +25682,11 @@ window.BOE_CATALOGO = {
       "seoPendiente": false,
       "busquedaIndexada": true,
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 3,
+      "alias": [
+        "35/2003"
+      ]
     },
     "BOE-A-2009-17000": {
       "idBoe": "BOE-A-2009-17000",
@@ -25084,7 +25794,11 @@ window.BOE_CATALOGO = {
       "seoPendiente": false,
       "busquedaIndexada": true,
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 3,
+      "alias": [
+        "11/2009"
+      ]
     },
     "BOE-A-2014-11714": {
       "idBoe": "BOE-A-2014-11714",
@@ -25264,7 +25978,12 @@ window.BOE_CATALOGO = {
       "seoPendiente": false,
       "busquedaIndexada": true,
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 1,
+      "alias": [
+        "22/2014",
+        "35/2003"
+      ]
     },
     "BOE-A-2005-3941": {
       "idBoe": "BOE-A-2005-3941",
@@ -25444,7 +26163,11 @@ window.BOE_CATALOGO = {
       "seoPendiente": false,
       "busquedaIndexada": true,
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 3,
+      "alias": [
+        "1/2005"
+      ]
     },
     "BOE-A-2023-15135": {
       "idBoe": "BOE-A-2023-15135",
@@ -25624,7 +26347,11 @@ window.BOE_CATALOGO = {
       "seoPendiente": false,
       "busquedaIndexada": true,
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 2,
+      "alias": [
+        "5/2023"
+      ]
     },
     "BOE-A-2023-24840": {
       "idBoe": "BOE-A-2023-24840",
@@ -25762,7 +26489,11 @@ window.BOE_CATALOGO = {
       "seoPendiente": false,
       "busquedaIndexada": true,
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 2,
+      "alias": [
+        "1007/2023"
+      ]
     },
     "BOE-A-2024-26694": {
       "idBoe": "BOE-A-2024-26694",
@@ -25942,7 +26673,11 @@ window.BOE_CATALOGO = {
       "seoPendiente": false,
       "busquedaIndexada": true,
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 3,
+      "alias": [
+        "7/2024"
+      ]
     },
     "BOE-A-1989-10767": {
       "idBoe": "BOE-A-1989-10767",
@@ -26122,7 +26857,11 @@ window.BOE_CATALOGO = {
       "seoPendiente": false,
       "busquedaIndexada": true,
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 3,
+      "alias": [
+        "12/1989"
+      ]
     },
     "BOE-A-2026-22615": {
       "idBoe": "BOE-A-2026-22615",
@@ -26188,7 +26927,11 @@ window.BOE_CATALOGO = {
       "seoPendiente": false,
       "busquedaIndexada": true,
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 1,
+      "alias": [
+        "926/2026"
+      ]
     },
     "BOE-A-2003-23101": {
       "idBoe": "BOE-A-2003-23101",
@@ -26368,7 +27111,11 @@ window.BOE_CATALOGO = {
       "seoPendiente": false,
       "busquedaIndexada": true,
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 3,
+      "alias": [
+        "55/2003"
+      ]
     },
     "BOE-A-2021-4628": {
       "idBoe": "BOE-A-2021-4628",
@@ -26512,7 +27259,11 @@ window.BOE_CATALOGO = {
       "seoPendiente": false,
       "busquedaIndexada": true,
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 3,
+      "alias": [
+        "3/2021"
+      ]
     },
     "BOE-A-2026-23176": {
       "idBoe": "BOE-A-2026-23176",
@@ -26656,7 +27407,11 @@ window.BOE_CATALOGO = {
       "seoPendiente": false,
       "busquedaIndexada": true,
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 2,
+      "alias": [
+        "957/2026"
+      ]
     },
     "BOE-A-2026-23177": {
       "idBoe": "BOE-A-2026-23177",
@@ -26728,7 +27483,11 @@ window.BOE_CATALOGO = {
       "seoPendiente": false,
       "busquedaIndexada": true,
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 2,
+      "alias": [
+        "958/2026"
+      ]
     },
     "BOE-A-2025-24545": {
       "idBoe": "BOE-A-2025-24545",
@@ -26908,7 +27667,11 @@ window.BOE_CATALOGO = {
       "seoPendiente": false,
       "busquedaIndexada": true,
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 3,
+      "alias": [
+        "9/2025"
+      ]
     },
     "BOE-A-2011-16467": {
       "idBoe": "BOE-A-2011-16467",
@@ -27088,7 +27851,11 @@ window.BOE_CATALOGO = {
       "seoPendiente": false,
       "busquedaIndexada": true,
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 3,
+      "alias": [
+        "2/2011"
+      ]
     },
     "BOE-A-1976-11506": {
       "idBoe": "BOE-A-1976-11506",
@@ -27268,7 +28035,11 @@ window.BOE_CATALOGO = {
       "seoPendiente": false,
       "busquedaIndexada": true,
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 2,
+      "alias": [
+        "1346/1976"
+      ]
     },
     "BOE-A-2009-17493": {
       "idBoe": "BOE-A-2009-17493",
@@ -27406,7 +28177,11 @@ window.BOE_CATALOGO = {
       "seoPendiente": false,
       "busquedaIndexada": true,
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 1,
+      "alias": [
+        "13/2009"
+      ]
     },
     "BOE-A-2026-20528": {
       "idBoe": "BOE-A-2026-20528",
@@ -27448,7 +28223,13 @@ window.BOE_CATALOGO = {
       "seoPendiente": false,
       "busquedaIndexada": true,
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 1,
+      "alias": [
+        "4/2026",
+        "1/2013",
+        "39/2006"
+      ]
     },
     "BOE-A-2026-12038": {
       "idBoe": "BOE-A-2026-12038",
@@ -27628,7 +28409,11 @@ window.BOE_CATALOGO = {
       "seoPendiente": false,
       "busquedaIndexada": true,
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 2,
+      "alias": [
+        "452/2026"
+      ]
     },
     "BOE-A-2022-23044": {
       "idBoe": "BOE-A-2022-23044",
@@ -27808,7 +28593,11 @@ window.BOE_CATALOGO = {
       "seoPendiente": false,
       "busquedaIndexada": true,
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 2,
+      "alias": [
+        "1044/2022"
+      ]
     },
     "BOE-A-2003-13616": {
       "idBoe": "BOE-A-2003-13616",
@@ -27988,7 +28777,11 @@ window.BOE_CATALOGO = {
       "seoPendiente": false,
       "busquedaIndexada": true,
       "estatusAnulacion": "",
-      "fechaAnulacion": ""
+      "fechaAnulacion": "",
+      "relevancia": 3,
+      "alias": [
+        "21/2003"
+      ]
     },
     "BOE-A-2014-10517": {
       "idBoe": "BOE-A-2014-10517",
@@ -28169,7 +28962,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "18/2014"
+      ]
     },
     "BOE-A-2022-19911": {
       "idBoe": "BOE-A-2022-19911",
@@ -28272,7 +29069,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "988/2022"
+      ]
     },
     "BOE-A-2026-24439": {
       "idBoe": "BOE-A-2026-24439",
@@ -28381,7 +29182,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1032/2026"
+      ]
     },
     "BOE-A-2026-6544": {
       "idBoe": "BOE-A-2026-6544",
@@ -28562,7 +29367,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "7/2026"
+      ]
     },
     "BOE-A-2014-12328": {
       "idBoe": "BOE-A-2014-12328",
@@ -28743,7 +29552,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "27/2014"
+      ]
     },
     "BOE-A-1985-151": {
       "idBoe": "BOE-A-1985-151",
@@ -28894,7 +29707,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "53/1984"
+      ]
     },
     "BOE-A-2015-7897": {
       "idBoe": "BOE-A-2015-7897",
@@ -29075,7 +29892,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "20/2015"
+      ]
     },
     "BOE-A-2023-625": {
       "idBoe": "BOE-A-2023-625",
@@ -29256,7 +30077,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1/2023"
+      ]
     },
     "BOE-A-2014-6276": {
       "idBoe": "BOE-A-2014-6276",
@@ -29347,7 +30172,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "475/2014"
+      ]
     },
     "BOE-A-2024-11613": {
       "idBoe": "BOE-A-2024-11613",
@@ -29528,7 +30357,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "1/2024"
+      ]
     },
     "BOE-A-2025-17189": {
       "idBoe": "BOE-A-2025-17189",
@@ -29637,7 +30470,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "715/2025"
+      ]
     },
     "BOE-A-2026-24307": {
       "idBoe": "BOE-A-2026-24307",
@@ -29818,7 +30655,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1017/2026"
+      ]
     },
     "BOE-A-1994-12553": {
       "idBoe": "BOE-A-1994-12553",
@@ -29999,7 +30840,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "13/1994"
+      ]
     },
     "BOE-A-1982-635": {
       "idBoe": "BOE-A-1982-635",
@@ -30180,7 +31025,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "8/1981"
+      ]
     },
     "BOE-A-2022-10675": {
       "idBoe": "BOE-A-2022-10675",
@@ -30361,7 +31210,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "502/2022"
+      ]
     },
     "BOE-A-1985-11578": {
       "idBoe": "BOE-A-1985-11578",
@@ -30542,7 +31395,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "898/1985"
+      ]
     },
     "BOE-A-2026-24316": {
       "idBoe": "BOE-A-2026-24316",
@@ -30603,7 +31460,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1025/2026",
+        "898/1985"
+      ]
     },
     "BOE-A-2026-24299": {
       "idBoe": "BOE-A-2026-24299",
@@ -30784,7 +31646,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1003/2026"
+      ]
     },
     "BOE-A-2026-24315": {
       "idBoe": "BOE-A-2026-24315",
@@ -30845,7 +31711,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1024/2026",
+        "678/2023"
+      ]
     },
     "BOE-A-2026-24301": {
       "idBoe": "BOE-A-2026-24301",
@@ -30966,7 +31837,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1005/2026"
+      ]
     },
     "BOE-A-2026-24302": {
       "idBoe": "BOE-A-2026-24302",
@@ -31039,7 +31914,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1006/2026"
+      ]
     },
     "BOE-A-2002-19804": {
       "idBoe": "BOE-A-2002-19804",
@@ -31100,7 +31979,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1052/2002"
+      ]
     },
     "BOE-A-2023-19027": {
       "idBoe": "BOE-A-2023-19027",
@@ -31281,7 +32164,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "678/2023"
+      ]
     },
     "BOE-A-2011-6099": {
       "idBoe": "BOE-A-2011-6099",
@@ -31462,7 +32349,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "347/2011"
+      ]
     },
     "BOE-A-1984-18430": {
       "idBoe": "BOE-A-1984-18430",
@@ -31613,7 +32504,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1521/1984"
+      ]
     },
     "BOE-A-2024-15213": {
       "idBoe": "BOE-A-2024-15213",
@@ -31710,7 +32605,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "718/2024"
+      ]
     },
     "BOE-A-1977-23050": {
       "idBoe": "BOE-A-1977-23050",
@@ -31765,7 +32664,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "2398/1977"
+      ]
     },
     "BOE-A-2026-23604": {
       "idBoe": "BOE-A-2026-23604",
@@ -31844,7 +32747,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "35/2026"
+      ]
     },
     "BOE-A-1982-20820": {
       "idBoe": "BOE-A-1982-20820",
@@ -31874,7 +32781,11 @@ window.BOE_CATALOGO = {
       "historialCompleto": true,
       "remisionesPendientes": false,
       "seoPendiente": false,
-      "busquedaIndexada": true
+      "busquedaIndexada": true,
+      "relevancia": 3,
+      "alias": [
+        "9/1982"
+      ]
     },
     "BOE-A-2026-23603": {
       "idBoe": "BOE-A-2026-23603",
@@ -31917,7 +32828,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "34/2026"
+      ]
     },
     "BOE-A-2026-23104": {
       "idBoe": "BOE-A-2026-23104",
@@ -32002,7 +32917,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "32/2026"
+      ]
     },
     "BOE-A-2026-21872": {
       "idBoe": "BOE-A-2026-21872",
@@ -32093,7 +33012,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "31/2026"
+      ]
     },
     "BOE-A-2023-7052": {
       "idBoe": "BOE-A-2023-7052",
@@ -32274,7 +33197,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "5/2023"
+      ]
     },
     "BOE-A-2005-6970": {
       "idBoe": "BOE-A-2005-6970",
@@ -32455,7 +33382,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "424/2005"
+      ]
     },
     "BOE-A-1996-1579": {
       "idBoe": "BOE-A-1996-1579",
@@ -32636,7 +33567,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "2064/1995"
+      ]
     },
     "BOE-A-2017-2991": {
       "idBoe": "BOE-A-2017-2991",
@@ -32793,7 +33728,13 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "267/2017",
+        "6/2015",
+        "12/2013"
+      ]
     },
     "BOE-A-2018-12837": {
       "idBoe": "BOE-A-2018-12837",
@@ -32854,7 +33795,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1181/2018"
+      ]
     },
     "BOE-A-2026-5875": {
       "idBoe": "BOE-A-2026-5875",
@@ -33035,7 +33980,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "189/2026"
+      ]
     },
     "BOE-A-2022-17475": {
       "idBoe": "BOE-A-2022-17475",
@@ -33216,7 +34165,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "905/2022"
+      ]
     },
     "BOE-A-2017-2312": {
       "idBoe": "BOE-A-2017-2312",
@@ -33361,7 +34314,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "197/2017"
+      ]
     },
     "BOE-A-2024-9155": {
       "idBoe": "BOE-A-2024-9155",
@@ -33446,7 +34403,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "472/2024"
+      ]
     },
     "BOE-A-2006-2779": {
       "idBoe": "BOE-A-2006-2779",
@@ -33549,7 +34510,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "61/2006"
+      ]
     },
     "BOE-A-2015-5288": {
       "idBoe": "BOE-A-2015-5288",
@@ -33730,7 +34695,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "6/2015"
+      ]
     },
     "BOE-A-2016-12601": {
       "idBoe": "BOE-A-2016-12601",
@@ -33911,7 +34880,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "1/2016"
+      ]
     },
     "BOE-A-2024-8193": {
       "idBoe": "BOE-A-2024-8193",
@@ -34002,7 +34975,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "409/2024"
+      ]
     },
     "BOE-A-1978-23729": {
       "idBoe": "BOE-A-1978-23729",
@@ -34183,7 +35160,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "2159/1978"
+      ]
     },
     "BOE-A-1978-23852": {
       "idBoe": "BOE-A-1978-23852",
@@ -34364,7 +35345,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "2187/1978"
+      ]
     },
     "BOE-A-1979-2886": {
       "idBoe": "BOE-A-1979-2886",
@@ -34545,7 +35530,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "3288/1978"
+      ]
     },
     "BOE-A-2009-8961": {
       "idBoe": "BOE-A-2009-8961",
@@ -34726,7 +35715,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "899/2009"
+      ]
     },
     "BOE-A-2026-24190": {
       "idBoe": "BOE-A-2026-24190",
@@ -34907,7 +35900,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1026/2026"
+      ]
     },
     "BOE-A-2026-24189": {
       "idBoe": "BOE-A-2026-24189",
@@ -34962,7 +35959,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1013/2026"
+      ]
     },
     "BOE-A-1947-11795": {
       "idBoe": "BOE-A-1947-11795",
@@ -35143,7 +36144,8 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2
     },
     "BOE-A-2022-10757": {
       "idBoe": "BOE-A-2022-10757",
@@ -35324,7 +36326,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "11/2022"
+      ]
     },
     "BOE-A-2026-3815": {
       "idBoe": "BOE-A-2026-3815",
@@ -35379,7 +36385,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "126/2026"
+      ]
     },
     "BOE-A-2015-10565": {
       "idBoe": "BOE-A-2015-10565",
@@ -35560,7 +36570,15 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 5,
+      "alias": [
+        "lpacap",
+        "lpac",
+        "procedimiento administrativo",
+        "ley 39/2015",
+        "39/2015"
+      ]
     },
     "BOE-A-2026-22614": {
       "idBoe": "BOE-A-2026-22614",
@@ -35699,7 +36717,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "925/2026"
+      ]
     },
     "BOE-A-2022-22128": {
       "idBoe": "BOE-A-2022-22128",
@@ -35880,7 +36902,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "31/2022"
+      ]
     },
     "BOE-A-2012-5730": {
       "idBoe": "BOE-A-2012-5730",
@@ -36061,7 +37087,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "2/2012"
+      ]
     },
     "BOE-A-2020-12215": {
       "idBoe": "BOE-A-2020-12215",
@@ -36188,7 +37218,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "902/2020"
+      ]
     },
     "BOE-A-2000-15060": {
       "idBoe": "BOE-A-2000-15060",
@@ -36369,7 +37403,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "5/2000"
+      ]
     },
     "BOE-A-2023-5365": {
       "idBoe": "BOE-A-2023-5365",
@@ -36550,7 +37588,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "3/2023"
+      ]
     },
     "BOE-A-2026-19200": {
       "idBoe": "BOE-A-2026-19200",
@@ -36665,7 +37707,13 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "723/2026",
+        "2019/1152",
+        "ue"
+      ]
     },
     "BOE-A-2026-11848": {
       "idBoe": "BOE-A-2026-11848",
@@ -36726,7 +37774,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "13/2026"
+      ]
     },
     "BOE-A-2026-18429": {
       "idBoe": "BOE-A-2026-18429",
@@ -36907,7 +37959,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "22/2026"
+      ]
     },
     "BOE-A-2020-16350": {
       "idBoe": "BOE-A-2020-16350",
@@ -37088,7 +38144,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1106/2020"
+      ]
     },
     "BOE-A-2009-20375": {
       "idBoe": "BOE-A-2009-20375",
@@ -37269,7 +38329,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "22/2009"
+      ]
     },
     "BOE-A-2011-1638": {
       "idBoe": "BOE-A-2011-1638",
@@ -37299,7 +38363,11 @@ window.BOE_CATALOGO = {
       "historialCompleto": true,
       "remisionesPendientes": false,
       "seoPendiente": false,
-      "busquedaIndexada": true
+      "busquedaIndexada": true,
+      "relevancia": 1,
+      "alias": [
+        "1/2011"
+      ]
     },
     "BOE-A-2026-24003": {
       "idBoe": "BOE-A-2026-24003",
@@ -37342,7 +38410,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "995/2026"
+      ]
     },
     "BOE-A-2021-3698": {
       "idBoe": "BOE-A-2021-3698",
@@ -37523,7 +38595,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "141/2021"
+      ]
     },
     "BOE-A-1988-29622": {
       "idBoe": "BOE-A-1988-29622",
@@ -37704,7 +38780,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "38/1988"
+      ]
     },
     "BOE-A-2025-11069": {
       "idBoe": "BOE-A-2025-11069",
@@ -37783,7 +38863,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "422/2025"
+      ]
     },
     "BOE-A-2026-14879": {
       "idBoe": "BOE-A-2026-14879",
@@ -37826,7 +38910,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "560/2026"
+      ]
     },
     "BOE-A-2025-76": {
       "idBoe": "BOE-A-2025-76",
@@ -38001,7 +39089,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "1/2025"
+      ]
     },
     "BOE-A-1982-837": {
       "idBoe": "BOE-A-1982-837",
@@ -38182,7 +39274,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "50/1981"
+      ]
     },
     "BOE-A-2009-5489": {
       "idBoe": "BOE-A-2009-5489",
@@ -38333,7 +39429,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "243/2009"
+      ]
     },
     "BOE-A-2001-19995": {
       "idBoe": "BOE-A-2001-19995",
@@ -38514,7 +39614,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1098/2001"
+      ]
     },
     "BOE-A-2002-22544": {
       "idBoe": "BOE-A-2002-22544",
@@ -38605,7 +39709,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1135/2002"
+      ]
     },
     "BOE-A-2026-22079": {
       "idBoe": "BOE-A-2026-22079",
@@ -38786,7 +39894,14 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "845/2026",
+        "2024/1252",
+        "2024/1735",
+        "ue"
+      ]
     },
     "BOE-A-2026-22081": {
       "idBoe": "BOE-A-2026-22081",
@@ -38961,7 +40076,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "847/2026"
+      ]
     },
     "BOE-A-2005-19005": {
       "idBoe": "BOE-A-2005-19005",
@@ -39142,7 +40261,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "24/2005"
+      ]
     },
     "BOE-A-1982-15031": {
       "idBoe": "BOE-A-1982-15031",
@@ -39323,7 +40446,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "4/1982"
+      ]
     },
     "BOE-A-1997-24617": {
       "idBoe": "BOE-A-1997-24617",
@@ -39498,7 +40625,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1684/1997"
+      ]
     },
     "BOE-A-2023-9553": {
       "idBoe": "BOE-A-2023-9553",
@@ -39559,7 +40690,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "286/2023"
+      ]
     },
     "BOE-A-2005-14803": {
       "idBoe": "BOE-A-2005-14803",
@@ -39740,7 +40875,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "939/2005"
+      ]
     },
     "BOE-A-2023-24842": {
       "idBoe": "BOE-A-2023-24842",
@@ -39909,7 +41048,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1009/2023"
+      ]
     },
     "BOE-A-2026-23760": {
       "idBoe": "BOE-A-2026-23760",
@@ -39976,7 +41119,13 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "981/2026",
+        "1009/2023",
+        "253/2024"
+      ]
     },
     "BOE-A-2022-7190": {
       "idBoe": "BOE-A-2022-7190",
@@ -40145,7 +41294,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "309/2022"
+      ]
     },
     "BOE-A-2026-23763": {
       "idBoe": "BOE-A-2026-23763",
@@ -40224,7 +41377,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "986/2026"
+      ]
     },
     "BOE-A-2026-23759": {
       "idBoe": "BOE-A-2026-23759",
@@ -40405,7 +41562,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "980/2026"
+      ]
     },
     "BOE-A-1995-6058": {
       "idBoe": "BOE-A-1995-6058",
@@ -40478,7 +41639,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "278/1995"
+      ]
     },
     "BOE-A-2021-1193": {
       "idBoe": "BOE-A-2021-1193",
@@ -40659,7 +41824,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "45/2021"
+      ]
     },
     "BOE-A-2026-20823": {
       "idBoe": "BOE-A-2026-20823",
@@ -40816,7 +41985,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "29/2026"
+      ]
     },
     "BOE-A-2022-11311": {
       "idBoe": "BOE-A-2022-11311",
@@ -40997,7 +42170,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "13/2022"
+      ]
     },
     "BOE-A-1994-26003": {
       "idBoe": "BOE-A-1994-26003",
@@ -41178,7 +42355,14 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 5,
+      "alias": [
+        "lau",
+        "arrendamientos urbanos",
+        "ley 29/1994",
+        "29/1994"
+      ]
     },
     "BOE-A-2003-8510": {
       "idBoe": "BOE-A-2003-8510",
@@ -41359,7 +42543,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "8/2003"
+      ]
     },
     "BOE-A-2023-7936": {
       "idBoe": "BOE-A-2023-7936",
@@ -41540,7 +42728,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "7/2023"
+      ]
     },
     "BOE-A-2005-19153": {
       "idBoe": "BOE-A-2005-19153",
@@ -41601,7 +42793,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1336/2005"
+      ]
     },
     "BOE-A-2011-9280": {
       "idBoe": "BOE-A-2011-9280",
@@ -41782,7 +42978,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "13/2011"
+      ]
     },
     "BOE-A-2013-13811": {
       "idBoe": "BOE-A-2013-13811",
@@ -41933,7 +43133,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1051/2013",
+        "39/2006"
+      ]
     },
     "BOE-A-1996-2468": {
       "idBoe": "BOE-A-1996-2468",
@@ -42114,7 +43319,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "2200/1995"
+      ]
     },
     "BOE-A-2015-8049": {
       "idBoe": "BOE-A-2015-8049",
@@ -42295,7 +43504,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "669/2015",
+        "4/2014"
+      ]
     },
     "BOE-A-1979-25084": {
       "idBoe": "BOE-A-1979-25084",
@@ -42362,7 +43576,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "27/1979"
+      ]
     },
     "BOE-A-2018-11841": {
       "idBoe": "BOE-A-2018-11841",
@@ -42465,7 +43683,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1047/2018",
+        "595/2018"
+      ]
     },
     "BOE-A-1985-12978": {
       "idBoe": "BOE-A-1985-12978",
@@ -42646,7 +43869,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "8/1985"
+      ]
     },
     "BOE-A-2018-15138": {
       "idBoe": "BOE-A-2018-15138",
@@ -42827,7 +44054,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "1/2018"
+      ]
     },
     "BOE-A-2026-8872": {
       "idBoe": "BOE-A-2026-8872",
@@ -43008,7 +44239,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "326/2026"
+      ]
     },
     "BOE-A-2023-4512": {
       "idBoe": "BOE-A-2023-4512",
@@ -43189,7 +44424,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "1/2023"
+      ]
     },
     "BOE-A-2006-17498": {
       "idBoe": "BOE-A-2006-17498",
@@ -43322,7 +44561,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1146/2006"
+      ]
     },
     "BOE-A-2026-23606": {
       "idBoe": "BOE-A-2026-23606",
@@ -43419,7 +44662,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "956/2026"
+      ]
     },
     "BOE-A-2003-21052": {
       "idBoe": "BOE-A-2003-21052",
@@ -43564,7 +44811,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "40/2003"
+      ]
     },
     "BOE-A-2020-13115": {
       "idBoe": "BOE-A-2020-13115",
@@ -43745,7 +44996,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "929/2020"
+      ]
     },
     "BOE-A-2007-21500": {
       "idBoe": "BOE-A-2007-21500",
@@ -43926,7 +45181,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1618/2007"
+      ]
     },
     "BOE-A-1979-23708": {
       "idBoe": "BOE-A-1979-23708",
@@ -44107,7 +45366,14 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 5,
+      "alias": [
+        "logp",
+        "general penitenciaria",
+        "lo 1/1979",
+        "1/1979"
+      ]
     },
     "BOE-A-2006-21990": {
       "idBoe": "BOE-A-2006-21990",
@@ -44288,7 +45554,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "39/2006"
+      ]
     },
     "BOE-A-2006-22865": {
       "idBoe": "BOE-A-2006-22865",
@@ -44469,7 +45739,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "42/2006"
+      ]
     },
     "BOE-A-2008-1264": {
       "idBoe": "BOE-A-2008-1264",
@@ -44650,7 +45924,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "8/2008"
+      ]
     },
     "BOE-A-2026-23384": {
       "idBoe": "BOE-A-2026-23384",
@@ -44831,7 +46109,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "954/2026",
+        "40/2006"
+      ]
     },
     "BOE-A-2006-21991": {
       "idBoe": "BOE-A-2006-21991",
@@ -45012,7 +46295,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "40/2006"
+      ]
     },
     "BOE-A-2021-4630": {
       "idBoe": "BOE-A-2021-4630",
@@ -45163,7 +46450,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "179/2021"
+      ]
     },
     "BOE-A-2026-6401": {
       "idBoe": "BOE-A-2026-6401",
@@ -45206,7 +46497,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "214/2026"
+      ]
     },
     "BOE-A-2023-7410": {
       "idBoe": "BOE-A-2023-7410",
@@ -45387,7 +46682,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "186/2023"
+      ]
     },
     "BOE-A-2022-22689": {
       "idBoe": "BOE-A-2022-22689",
@@ -45508,7 +46807,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1052/2022"
+      ]
     },
     "BOE-A-1984-1791": {
       "idBoe": "BOE-A-1984-1791",
@@ -45629,7 +46932,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "3349/1983"
+      ]
     },
     "BOE-A-1986-10499": {
       "idBoe": "BOE-A-1986-10499",
@@ -45810,7 +47117,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "14/1986"
+      ]
     },
     "BOE-A-2026-23267": {
       "idBoe": "BOE-A-2026-23267",
@@ -45991,7 +47302,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "952/2026"
+      ]
     },
     "BOE-A-2025-7659": {
       "idBoe": "BOE-A-2025-7659",
@@ -46118,7 +47433,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "315/2025",
+        "17/2011"
+      ]
     },
     "BOE-A-2010-11157": {
       "idBoe": "BOE-A-2010-11157",
@@ -46203,7 +47523,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "830/2010"
+      ]
     },
     "BOE-A-2013-10580": {
       "idBoe": "BOE-A-2013-10580",
@@ -46330,7 +47654,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "742/2013"
+      ]
     },
     "BOE-A-2002-19923": {
       "idBoe": "BOE-A-2002-19923",
@@ -46511,7 +47839,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1054/2002"
+      ]
     },
     "BOE-A-2026-23265": {
       "idBoe": "BOE-A-2026-23265",
@@ -46680,7 +48012,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "950/2026"
+      ]
     },
     "BOE-A-1984-2215": {
       "idBoe": "BOE-A-1984-2215",
@@ -46831,7 +48167,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "3360/1983"
+      ]
     },
     "BOE-A-2021-2981": {
       "idBoe": "BOE-A-2021-2981",
@@ -46910,7 +48250,13 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "84/2021",
+        "1308/2013",
+        "ue"
+      ]
     },
     "BOE-A-2011-11604": {
       "idBoe": "BOE-A-2011-11604",
@@ -47091,7 +48437,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "17/2011"
+      ]
     },
     "BOE-A-1995-24292": {
       "idBoe": "BOE-A-1995-24292",
@@ -47272,7 +48622,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "31/1995"
+      ]
     },
     "BOE-A-2023-7053": {
       "idBoe": "BOE-A-2023-7053",
@@ -47453,7 +48807,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "6/2023"
+      ]
     },
     "BOE-A-1982-634": {
       "idBoe": "BOE-A-1982-634",
@@ -47634,7 +48992,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "7/1981"
+      ]
     },
     "BOE-A-1999-16218": {
       "idBoe": "BOE-A-1999-16218",
@@ -47713,7 +49075,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1287/1999"
+      ]
     },
     "BOE-A-2011-13119": {
       "idBoe": "BOE-A-2011-13119",
@@ -47798,7 +49164,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1148/2011"
+      ]
     },
     "BOE-A-2011-5834": {
       "idBoe": "BOE-A-2011-5834",
@@ -47925,7 +49295,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "346/2011"
+      ]
     },
     "BOE-A-2002-12756": {
       "idBoe": "BOE-A-2002-12756",
@@ -48046,7 +49420,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "6/2002"
+      ]
     },
     "BOE-A-2011-5708": {
       "idBoe": "BOE-A-2011-5708",
@@ -48167,7 +49545,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "5/2011"
+      ]
     },
     "BOE-A-1985-11672": {
       "idBoe": "BOE-A-1985-11672",
@@ -48348,7 +49730,14 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 5,
+      "alias": [
+        "loreg",
+        "regimen electoral",
+        "lo 5/1985",
+        "5/1985"
+      ]
     },
     "BOE-A-1988-8678": {
       "idBoe": "BOE-A-1988-8678",
@@ -48529,7 +49918,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "7/1988"
+      ]
     },
     "BOE-A-1987-17803": {
       "idBoe": "BOE-A-1987-17803",
@@ -48710,7 +50103,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "16/1987"
+      ]
     },
     "BOE-A-2021-5032": {
       "idBoe": "BOE-A-2021-5032",
@@ -48891,7 +50288,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "203/2021"
+      ]
     },
     "BOE-A-2026-2023": {
       "idBoe": "BOE-A-2026-2023",
@@ -48970,7 +50371,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1/2026"
+      ]
     },
     "BOE-A-2014-7656": {
       "idBoe": "BOE-A-2014-7656",
@@ -49127,7 +50532,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "627/2014"
+      ]
     },
     "BOE-A-2026-2622": {
       "idBoe": "BOE-A-2026-2622",
@@ -49308,7 +50717,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "68/2026"
+      ]
     },
     "BOE-A-1978-31229": {
       "idBoe": "BOE-A-1978-31229",
@@ -49489,7 +50902,13 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 5,
+      "alias": [
+        "ce",
+        "constitucion",
+        "constitucion espanola"
+      ]
     },
     "BOE-A-2026-21955": {
       "idBoe": "BOE-A-2026-21955",
@@ -49670,7 +51089,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "855/2026"
+      ]
     },
     "BOE-A-2024-5482": {
       "idBoe": "BOE-A-2024-5482",
@@ -49749,7 +51172,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "274/2024"
+      ]
     },
     "BOE-A-2013-3669": {
       "idBoe": "BOE-A-2013-3669",
@@ -49930,7 +51357,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "188/2013"
+      ]
     },
     "BOE-A-2015-10439": {
       "idBoe": "BOE-A-2015-10439",
@@ -50111,7 +51542,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "37/2015"
+      ]
     },
     "BOE-A-2014-2110": {
       "idBoe": "BOE-A-2014-2110",
@@ -50292,7 +51727,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "97/2014"
+      ]
     },
     "BOE-A-2022-4972": {
       "idBoe": "BOE-A-2022-4972",
@@ -50473,7 +51912,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "6/2022"
+      ]
     },
     "BOE-A-1987-12158": {
       "idBoe": "BOE-A-1987-12158",
@@ -50576,7 +52019,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "640/1987"
+      ]
     },
     "BOE-A-2019-315": {
       "idBoe": "BOE-A-2019-315",
@@ -50643,7 +52090,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1/2019"
+      ]
     },
     "BOE-A-2022-17099": {
       "idBoe": "BOE-A-2022-17099",
@@ -50824,7 +52275,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "20/2022"
+      ]
     },
     "BOE-A-2024-5481": {
       "idBoe": "BOE-A-2024-5481",
@@ -50939,7 +52394,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "273/2024"
+      ]
     },
     "BOE-A-1987-12636": {
       "idBoe": "BOE-A-1987-12636",
@@ -51120,7 +52579,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "670/1987"
+      ]
     },
     "BOE-A-2009-8053": {
       "idBoe": "BOE-A-2009-8053",
@@ -51301,7 +52764,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "817/2009",
+        "30/2007"
+      ]
     },
     "BOE-A-2022-22679": {
       "idBoe": "BOE-A-2022-22679",
@@ -51338,7 +52806,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "33/2022",
+        "26/2010"
+      ]
     },
     "BOE-A-2022-17040": {
       "idBoe": "BOE-A-2022-17040",
@@ -51513,7 +52986,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "18/2022"
+      ]
     },
     "BOE-A-2021-16477": {
       "idBoe": "BOE-A-2021-16477",
@@ -51610,7 +53087,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "14/2021",
+        "17/2020"
+      ]
     },
     "BOE-A-2018-10939": {
       "idBoe": "BOE-A-2018-10939",
@@ -51737,7 +53219,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "861/2018",
+        "772/2017"
+      ]
     },
     "BOE-A-2026-20910": {
       "idBoe": "BOE-A-2026-20910",
@@ -51822,7 +53309,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "807/2026"
+      ]
     },
     "BOE-A-2004-5404": {
       "idBoe": "BOE-A-2004-5404",
@@ -51895,7 +53386,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "435/2004"
+      ]
     },
     "BOE-A-2022-7191": {
       "idBoe": "BOE-A-2022-7191",
@@ -52076,7 +53571,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "311/2022"
+      ]
     },
     "BOE-A-2022-8121": {
       "idBoe": "BOE-A-2022-8121",
@@ -52221,7 +53720,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "376/2022"
+      ]
     },
     "BOE-A-2023-12203": {
       "idBoe": "BOE-A-2023-12203",
@@ -52402,7 +53905,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "12/2023"
+      ]
     },
     "BOE-A-2007-21490": {
       "idBoe": "BOE-A-2007-21490",
@@ -52583,7 +54090,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "42/2007"
+      ]
     },
     "BOE-A-1995-7241": {
       "idBoe": "BOE-A-1995-7241",
@@ -52764,7 +54275,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "3/1995"
+      ]
     },
     "BOE-A-2020-17279": {
       "idBoe": "BOE-A-2020-17279",
@@ -52945,7 +54460,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1184/2020"
+      ]
     },
     "BOE-A-2004-21760": {
       "idBoe": "BOE-A-2004-21760",
@@ -53126,7 +54645,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "1/2004"
+      ]
     },
     "BOE-A-2008-14855": {
       "idBoe": "BOE-A-2008-14855",
@@ -53193,7 +54716,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1424/2008"
+      ]
     },
     "BOE-A-2003-20254": {
       "idBoe": "BOE-A-2003-20254",
@@ -53374,7 +54901,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "33/2003"
+      ]
     },
     "BOE-A-2015-5794": {
       "idBoe": "BOE-A-2015-5794",
@@ -53489,7 +55020,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "10/2015"
+      ]
     },
     "BOE-A-2021-6624": {
       "idBoe": "BOE-A-2021-6624",
@@ -53670,7 +55205,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "284/2021",
+        "1211/1990"
+      ]
     },
     "BOE-A-1983-28126": {
       "idBoe": "BOE-A-1983-28126",
@@ -53749,7 +55289,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "16/1983"
+      ]
     },
     "BOE-A-2024-4616": {
       "idBoe": "BOE-A-2024-4616",
@@ -53822,7 +55366,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "246/2024",
+        "1009/2023"
+      ]
     },
     "BOE-A-2002-8129": {
       "idBoe": "BOE-A-2002-8129",
@@ -53919,7 +55468,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "329/2002"
+      ]
     },
     "BOE-A-2008-4144": {
       "idBoe": "BOE-A-2008-4144",
@@ -53986,7 +55539,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "326/2008"
+      ]
     },
     "BOE-A-1972-927": {
       "idBoe": "BOE-A-1972-927",
@@ -54167,7 +55724,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1599/1972"
+      ]
     },
     "BOE-A-1990-31086": {
       "idBoe": "BOE-A-1990-31086",
@@ -54300,7 +55861,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1637/1990"
+      ]
     },
     "BOE-A-2007-15984": {
       "idBoe": "BOE-A-2007-15984",
@@ -54481,7 +56046,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1065/2007"
+      ]
     },
     "BOE-A-2023-18911": {
       "idBoe": "BOE-A-2023-18911",
@@ -54662,7 +56231,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "729/2023"
+      ]
     },
     "BOE-A-2026-20265": {
       "idBoe": "BOE-A-2026-20265",
@@ -54843,7 +56416,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "25/2026"
+      ]
     },
     "BOE-A-1999-18663": {
       "idBoe": "BOE-A-1999-18663",
@@ -54970,7 +56547,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1434/1999"
+      ]
     },
     "BOE-A-2021-15771": {
       "idBoe": "BOE-A-2021-15771",
@@ -55151,7 +56732,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "818/2021"
+      ]
     },
     "BOE-A-2021-12613": {
       "idBoe": "BOE-A-2021-12613",
@@ -55296,7 +56881,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "640/2021"
+      ]
     },
     "BOE-A-1987-17800": {
       "idBoe": "BOE-A-1987-17800",
@@ -55447,7 +57036,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "5/1987"
+      ]
     },
     "BOE-A-2009-9841": {
       "idBoe": "BOE-A-2009-9841",
@@ -55628,7 +57221,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "975/2009"
+      ]
     },
     "BOE-A-2010-12621": {
       "idBoe": "BOE-A-2010-12621",
@@ -55779,7 +57376,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1002/2010"
+      ]
     },
     "BOE-A-1997-11145": {
       "idBoe": "BOE-A-1997-11145",
@@ -55882,7 +57483,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "665/1997"
+      ]
     },
     "BOE-A-2008-15464": {
       "idBoe": "BOE-A-2008-15464",
@@ -56021,7 +57626,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1509/2008"
+      ]
     },
     "BOE-A-2024-24840": {
       "idBoe": "BOE-A-2024-24840",
@@ -56202,7 +57811,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "8/2024",
+        "dana"
+      ]
     },
     "BOE-A-2007-13022": {
       "idBoe": "BOE-A-2007-13022",
@@ -56365,7 +57979,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "8/2007"
+      ]
     },
     "BOE-A-1862-4073": {
       "idBoe": "BOE-A-1862-4073",
@@ -56546,7 +58164,8 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3
     },
     "BOE-A-2004-15457": {
       "idBoe": "BOE-A-2004-15457",
@@ -56727,7 +58346,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1716/2004"
+      ]
     },
     "BOE-A-2023-11187": {
       "idBoe": "BOE-A-2023-11187",
@@ -56908,7 +58531,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "4/2023"
+      ]
     },
     "BOE-A-2026-3810": {
       "idBoe": "BOE-A-2026-3810",
@@ -57089,7 +58716,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "5/2026"
+      ]
     },
     "BOE-A-2021-16031": {
       "idBoe": "BOE-A-2021-16031",
@@ -57270,7 +58901,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "784/2021"
+      ]
     },
     "BOE-A-2014-4742": {
       "idBoe": "BOE-A-2014-4742",
@@ -57451,7 +59086,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "304/2014",
+        "10/2010"
+      ]
     },
     "BOE-A-2024-3796": {
       "idBoe": "BOE-A-2024-3796",
@@ -57566,7 +59206,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "210/2024"
+      ]
     },
     "BOE-A-2021-18142": {
       "idBoe": "BOE-A-2021-18142",
@@ -57717,7 +59361,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "901/2021"
+      ]
     },
     "BOE-A-2020-343": {
       "idBoe": "BOE-A-2020-343",
@@ -57898,7 +59546,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "701/2019"
+      ]
     },
     "BOE-A-2012-7707": {
       "idBoe": "BOE-A-2012-7707",
@@ -58055,7 +59707,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "912/2012"
+      ]
     },
     "BOE-A-2011-10780": {
       "idBoe": "BOE-A-2011-10780",
@@ -58230,7 +59886,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "705/2011"
+      ]
     },
     "BOE-A-2010-13565": {
       "idBoe": "BOE-A-2010-13565",
@@ -58411,7 +60071,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "936/2010"
+      ]
     },
     "BOE-A-2022-6047": {
       "idBoe": "BOE-A-2022-6047",
@@ -58592,7 +60256,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "269/2022"
+      ]
     },
     "BOE-A-2023-14427": {
       "idBoe": "BOE-A-2023-14427",
@@ -58773,7 +60441,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "427/2023"
+      ]
     },
     "BOE-A-2015-12738": {
       "idBoe": "BOE-A-2015-12738",
@@ -58954,7 +60626,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "980/2015",
+        "669/2013"
+      ]
     },
     "BOE-A-2011-10781": {
       "idBoe": "BOE-A-2011-10781",
@@ -59135,7 +60812,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "706/2011"
+      ]
     },
     "BOE-A-2010-13562": {
       "idBoe": "BOE-A-2010-13562",
@@ -59316,7 +60997,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "933/2010"
+      ]
     },
     "BOE-A-2010-2694": {
       "idBoe": "BOE-A-2010-2694",
@@ -59497,7 +61182,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "64/2010"
+      ]
     },
     "BOE-A-2023-23537": {
       "idBoe": "BOE-A-2023-23537",
@@ -59666,7 +61355,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "829/2023"
+      ]
     },
     "BOE-A-2026-20388": {
       "idBoe": "BOE-A-2026-20388",
@@ -59751,7 +61444,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "764/2026"
+      ]
     },
     "BOE-A-2026-20264": {
       "idBoe": "BOE-A-2026-20264",
@@ -59788,7 +61485,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "24/2026",
+        "dana"
+      ]
     },
     "BOE-A-2026-20270": {
       "idBoe": "BOE-A-2026-20270",
@@ -59855,7 +61557,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "682/2026"
+      ]
     },
     "BOE-A-1989-8508": {
       "idBoe": "BOE-A-1989-8508",
@@ -60036,7 +61742,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "8/1989"
+      ]
     },
     "BOE-A-2011-15039": {
       "idBoe": "BOE-A-2011-15039",
@@ -60217,7 +61927,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "29/2011"
+      ]
     },
     "BOE-A-1966-21116": {
       "idBoe": "BOE-A-1966-21116",
@@ -60398,7 +62112,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "3158/1966"
+      ]
     },
     "BOE-A-1989-3496": {
       "idBoe": "BOE-A-1989-3496",
@@ -60579,7 +62297,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "145/1989"
+      ]
     },
     "BOE-A-1997-23067": {
       "idBoe": "BOE-A-1997-23067",
@@ -60736,7 +62458,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1599/1997"
+      ]
     },
     "BOE-A-1990-188": {
       "idBoe": "BOE-A-1990-188",
@@ -60827,7 +62553,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1668/1989"
+      ]
     },
     "BOE-A-1989-28111": {
       "idBoe": "BOE-A-1989-28111",
@@ -60870,7 +62600,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1426/1989"
+      ]
     },
     "BOE-A-2007-22306": {
       "idBoe": "BOE-A-2007-22306",
@@ -61051,7 +62785,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1726/2007"
+      ]
     },
     "BOE-A-2013-8565": {
       "idBoe": "BOE-A-2013-8565",
@@ -61190,7 +62928,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "630/2013"
+      ]
     },
     "BOE-A-1985-26788": {
       "idBoe": "BOE-A-1985-26788",
@@ -61371,7 +63113,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "2377/1985"
+      ]
     },
     "BOE-A-2011-3582": {
       "idBoe": "BOE-A-2011-3582",
@@ -61492,7 +63238,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "139/2011"
+      ]
     },
     "BOE-A-1994-28968": {
       "idBoe": "BOE-A-1994-28968",
@@ -61673,7 +63423,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "42/1994"
+      ]
     },
     "BOE-A-2024-22929": {
       "idBoe": "BOE-A-2024-22929",
@@ -61854,7 +63608,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1118/2024"
+      ]
     },
     "BOE-A-2023-3511": {
       "idBoe": "BOE-A-2023-3511",
@@ -62035,7 +63793,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "35/2023"
+      ]
     },
     "BOE-A-1981-12421": {
       "idBoe": "BOE-A-1981-12421",
@@ -62216,7 +63978,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1011/1981"
+      ]
     },
     "BOE-A-2026-18509": {
       "idBoe": "BOE-A-2026-18509",
@@ -62379,7 +64145,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "707/2026"
+      ]
     },
     "BOE-A-1974-1358": {
       "idBoe": "BOE-A-1974-1358",
@@ -62560,7 +64330,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "2263/1974"
+      ]
     },
     "BOE-A-2021-20730": {
       "idBoe": "BOE-A-2021-20730",
@@ -62741,7 +64515,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1054/2021"
+      ]
     },
     "BOE-A-2020-9272": {
       "idBoe": "BOE-A-2020-9272",
@@ -62832,7 +64610,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "736/2020"
+      ]
     },
     "BOE-A-2018-1869": {
       "idBoe": "BOE-A-2018-1869",
@@ -62929,7 +64711,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "50/2018"
+      ]
     },
     "BOE-A-2018-17135": {
       "idBoe": "BOE-A-2018-17135",
@@ -62996,7 +64782,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1449/2018"
+      ]
     },
     "BOE-A-1997-1853": {
       "idBoe": "BOE-A-1997-1853",
@@ -63177,7 +64967,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "39/1997"
+      ]
     },
     "BOE-A-2008-18702": {
       "idBoe": "BOE-A-2008-18702",
@@ -63358,7 +65152,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1837/2008"
+      ]
     },
     "BOE-A-2013-9212": {
       "idBoe": "BOE-A-2013-9212",
@@ -63539,7 +65337,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "657/2013"
+      ]
     },
     "BOE-A-2017-5270": {
       "idBoe": "BOE-A-2017-5270",
@@ -63594,7 +65396,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "8/2017",
+        "2009/4052"
+      ]
     },
     "BOE-A-2017-2743": {
       "idBoe": "BOE-A-2017-2743",
@@ -63739,7 +65546,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "124/2017"
+      ]
     },
     "BOE-A-2017-2461": {
       "idBoe": "BOE-A-2017-2461",
@@ -63896,7 +65707,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "129/2017"
+      ]
     },
     "BOE-A-2015-4605": {
       "idBoe": "BOE-A-2015-4605",
@@ -63945,7 +65760,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "5/2015",
+        "6/1985"
+      ]
     },
     "BOE-A-2015-12894": {
       "idBoe": "BOE-A-2015-12894",
@@ -64036,7 +65856,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1058/2015",
+        "2/2006"
+      ]
     },
     "BOE-A-2013-3402": {
       "idBoe": "BOE-A-2013-3402",
@@ -64217,7 +66042,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "176/2013"
+      ]
     },
     "BOE-A-2023-21845": {
       "idBoe": "BOE-A-2023-21845",
@@ -64398,7 +66227,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "792/2023",
+        "11/2021"
+      ]
     },
     "BOE-A-2023-21844": {
       "idBoe": "BOE-A-2023-21844",
@@ -64447,7 +66281,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "779/2023"
+      ]
     },
     "BOE-A-1996-750": {
       "idBoe": "BOE-A-1996-750",
@@ -64628,7 +66466,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "1/1996"
+      ]
     },
     "BOE-A-2023-21476": {
       "idBoe": "BOE-A-2023-21476",
@@ -64695,7 +66537,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "785/2023"
+      ]
     },
     "BOE-A-2023-21477": {
       "idBoe": "BOE-A-2023-21477",
@@ -64732,7 +66578,14 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "786/2023",
+        "956/2017",
+        "418/2015",
+        "277/2016"
+      ]
     },
     "BOE-A-2023-20563": {
       "idBoe": "BOE-A-2023-20563",
@@ -64793,7 +66646,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "773/2023"
+      ]
     },
     "BOE-A-1990-15104": {
       "idBoe": "BOE-A-1990-15104",
@@ -64896,7 +66753,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "823/1990"
+      ]
     },
     "BOE-A-2009-2074": {
       "idBoe": "BOE-A-2009-2074",
@@ -65077,7 +66938,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "96/2009"
+      ]
     },
     "BOE-A-2014-12652": {
       "idBoe": "BOE-A-2014-12652",
@@ -65258,7 +67123,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "8/2014"
+      ]
     },
     "BOE-A-2013-13766": {
       "idBoe": "BOE-A-2013-13766",
@@ -65439,7 +67308,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1047/2013"
+      ]
     },
     "BOE-A-1999-21567": {
       "idBoe": "BOE-A-1999-21567",
@@ -65590,7 +67463,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "38/1999"
+      ]
     },
     "BOE-A-2010-17041": {
       "idBoe": "BOE-A-2010-17041",
@@ -65651,7 +67528,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1438/2010"
+      ]
     },
     "BOE-A-2015-10389": {
       "idBoe": "BOE-A-2015-10389",
@@ -65832,7 +67713,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "36/2015"
+      ]
     },
     "BOE-A-2007-9692": {
       "idBoe": "BOE-A-2007-9692",
@@ -65875,7 +67760,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "618/2007"
+      ]
     },
     "BOE-A-2007-19326": {
       "idBoe": "BOE-A-2007-19326",
@@ -66056,7 +67945,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1363/2007"
+      ]
     },
     "BOE-A-1997-25336": {
       "idBoe": "BOE-A-1997-25336",
@@ -66237,7 +68130,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "50/1997"
+      ]
     },
     "BOE-A-1964-2140": {
       "idBoe": "BOE-A-1964-2140",
@@ -66418,7 +68315,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "315/1964"
+      ]
     },
     "BOE-A-2015-11723": {
       "idBoe": "BOE-A-2015-11723",
@@ -66599,7 +68500,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "7/2015"
+      ]
     },
     "BOE-A-2003-8717": {
       "idBoe": "BOE-A-2003-8717",
@@ -66696,7 +68601,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "465/2003"
+      ]
     },
     "BOE-A-2003-19458": {
       "idBoe": "BOE-A-2003-19458",
@@ -66799,7 +68708,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1273/2003"
+      ]
     },
     "BOE-A-1999-8932": {
       "idBoe": "BOE-A-1999-8932",
@@ -66848,7 +68761,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "11/1999",
+        "7/1985"
+      ]
     },
     "BOE-A-2015-11162": {
       "idBoe": "BOE-A-2015-11162",
@@ -67029,7 +68947,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "925/2015"
+      ]
     },
     "BOE-A-1983-20906": {
       "idBoe": "BOE-A-1983-20906",
@@ -67210,7 +69132,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "2001/1983"
+      ]
     },
     "BOE-A-2015-7730": {
       "idBoe": "BOE-A-2015-7730",
@@ -67391,7 +69317,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "17/2015"
+      ]
     },
     "BOE-A-2023-14679": {
       "idBoe": "BOE-A-2023-14679",
@@ -67572,7 +69502,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "524/2023"
+      ]
     },
     "BOE-A-1982-28915": {
       "idBoe": "BOE-A-1982-28915",
@@ -67753,7 +69687,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "2816/1982"
+      ]
     },
     "BOE-A-1991-25971": {
       "idBoe": "BOE-A-1991-25971",
@@ -67826,7 +69764,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1520/1991"
+      ]
     },
     "BOE-A-2008-2595": {
       "idBoe": "BOE-A-2008-2595",
@@ -68007,7 +69949,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "184/2008"
+      ]
     },
     "BOE-A-2005-12178": {
       "idBoe": "BOE-A-2005-12178",
@@ -68128,7 +70074,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "799/2005"
+      ]
     },
     "BOE-A-1993-20613": {
       "idBoe": "BOE-A-1993-20613",
@@ -68309,7 +70259,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1027/1993"
+      ]
     },
     "BOE-A-2024-25790": {
       "idBoe": "BOE-A-2024-25790",
@@ -68490,7 +70444,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1247/2024"
+      ]
     },
     "BOE-A-1999-15848": {
       "idBoe": "BOE-A-1999-15848",
@@ -68587,7 +70545,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1203/1999"
+      ]
     },
     "BOE-A-1998-28994": {
       "idBoe": "BOE-A-1998-28994",
@@ -68690,7 +70652,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "44/1998"
+      ]
     },
     "BOE-A-1997-15810": {
       "idBoe": "BOE-A-1997-15810",
@@ -68799,7 +70765,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "24/1997"
+      ]
     },
     "BOE-A-1997-11411": {
       "idBoe": "BOE-A-1997-11411",
@@ -68980,7 +70950,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "706/1997"
+      ]
     },
     "BOE-A-1995-26896": {
       "idBoe": "BOE-A-1995-26896",
@@ -69161,7 +71135,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1907/1995"
+      ]
     },
     "BOE-A-2007-18305": {
       "idBoe": "BOE-A-2007-18305",
@@ -69342,7 +71320,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1362/2007",
+        "24/1988"
+      ]
     },
     "BOE-A-1980-8650": {
       "idBoe": "BOE-A-1980-8650",
@@ -69463,7 +71446,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "15/1980"
+      ]
     },
     "BOE-A-2021-14318": {
       "idBoe": "BOE-A-2021-14318",
@@ -69554,7 +71541,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "760/2021"
+      ]
     },
     "BOE-A-2024-25205": {
       "idBoe": "BOE-A-2024-25205",
@@ -69735,7 +71726,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1217/2024"
+      ]
     },
     "BOE-A-2015-3443": {
       "idBoe": "BOE-A-2015-3443",
@@ -69808,7 +71803,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "2/2015"
+      ]
     },
     "BOE-A-2023-22764": {
       "idBoe": "BOE-A-2023-22764",
@@ -69989,7 +71988,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "814/2023"
+      ]
     },
     "BOE-A-2015-12056": {
       "idBoe": "BOE-A-2015-12056",
@@ -70170,7 +72173,13 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "1012/2015",
+        "11/2015",
+        "2606/1996"
+      ]
     },
     "BOE-A-2015-1455": {
       "idBoe": "BOE-A-2015-1455",
@@ -70351,7 +72360,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "84/2015",
+        "10/2014"
+      ]
     },
     "BOE-A-2023-22763": {
       "idBoe": "BOE-A-2023-22763",
@@ -70532,7 +72546,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "813/2023"
+      ]
     },
     "BOE-A-1989-14441": {
       "idBoe": "BOE-A-1989-14441",
@@ -70617,7 +72635,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "725/1989"
+      ]
     },
     "BOE-A-2019-4906": {
       "idBoe": "BOE-A-2019-4906",
@@ -70690,7 +72712,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "164/2019"
+      ]
     },
     "BOE-A-2023-22765": {
       "idBoe": "BOE-A-2023-22765",
@@ -70871,7 +72897,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "815/2023",
+        "6/2023"
+      ]
     },
     "BOE-A-2018-16673": {
       "idBoe": "BOE-A-2018-16673",
@@ -71052,7 +73083,15 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 5,
+      "alias": [
+        "lopdgdd",
+        "lopd",
+        "proteccion datos",
+        "lo 3/2018",
+        "3/2018"
+      ]
     },
     "BOE-A-2015-8563": {
       "idBoe": "BOE-A-2015-8563",
@@ -71233,7 +73272,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "28/2015"
+      ]
     },
     "BOE-A-2021-794": {
       "idBoe": "BOE-A-2021-794",
@@ -71276,7 +73319,13 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "24/2021",
+        "319/2015",
+        "153/2016"
+      ]
     },
     "BOE-A-2018-9268": {
       "idBoe": "BOE-A-2018-9268",
@@ -71457,7 +73506,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "6/2018"
+      ]
     },
     "BOE-A-2022-10677": {
       "idBoe": "BOE-A-2022-10677",
@@ -71500,7 +73553,13 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "504/2022",
+        "84/1996",
+        "2064/1995"
+      ]
     },
     "BOE-A-2022-12482": {
       "idBoe": "BOE-A-2022-12482",
@@ -71567,7 +73626,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "13/2022"
+      ]
     },
     "BOE-A-2023-26452": {
       "idBoe": "BOE-A-2023-26452",
@@ -71748,7 +73811,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "8/2023"
+      ]
     },
     "BOE-A-1954-15448": {
       "idBoe": "BOE-A-1954-15448",
@@ -71929,7 +73996,8 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3
     },
     "BOE-A-2014-3189": {
       "idBoe": "BOE-A-2014-3189",
@@ -72050,7 +74118,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "177/2014"
+      ]
     },
     "BOE-A-2015-8343": {
       "idBoe": "BOE-A-2015-8343",
@@ -72231,7 +74303,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "1/2015"
+      ]
     },
     "BOE-A-2026-19846": {
       "idBoe": "BOE-A-2026-19846",
@@ -72316,7 +74392,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "737/2026"
+      ]
     },
     "BOE-A-2026-19849": {
       "idBoe": "BOE-A-2026-19849",
@@ -72389,7 +74469,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "739/2026"
+      ]
     },
     "BOE-A-2013-12632": {
       "idBoe": "BOE-A-2013-12632",
@@ -72570,7 +74654,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "1/2013"
+      ]
     },
     "BOE-A-2026-8283": {
       "idBoe": "BOE-A-2026-8283",
@@ -72625,7 +74713,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "9/2026"
+      ]
     },
     "BOE-A-2026-14112": {
       "idBoe": "BOE-A-2026-14112",
@@ -72806,7 +74898,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "18/2026"
+      ]
     },
     "BOE-A-2020-13495": {
       "idBoe": "BOE-A-2020-13495",
@@ -72987,7 +75083,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "958/2020"
+      ]
     },
     "BOE-A-2024-22438": {
       "idBoe": "BOE-A-2024-22438",
@@ -73048,7 +75148,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "3/2024"
+      ]
     },
     "BOE-A-2021-21007": {
       "idBoe": "BOE-A-2021-21007",
@@ -73229,7 +75333,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "19/2021"
+      ]
     },
     "BOE-A-2022-5140": {
       "idBoe": "BOE-A-2022-5140",
@@ -73266,7 +75374,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "6/2022",
+        "1/2013"
+      ]
     },
     "BOE-A-2007-18476": {
       "idBoe": "BOE-A-2007-18476",
@@ -73441,7 +75554,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "27/2007"
+      ]
     },
     "BOE-A-2003-10715": {
       "idBoe": "BOE-A-2003-10715",
@@ -73622,7 +75739,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "16/2003"
+      ]
     },
     "BOE-A-1980-22501": {
       "idBoe": "BOE-A-1980-22501",
@@ -73803,7 +75924,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "50/1980"
+      ]
     },
     "BOE-A-2011-13241": {
       "idBoe": "BOE-A-2011-13241",
@@ -73948,7 +76073,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "26/2011"
+      ]
     },
     "BOE-A-1960-10906": {
       "idBoe": "BOE-A-1960-10906",
@@ -74123,7 +76252,14 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 5,
+      "alias": [
+        "lph",
+        "propiedad horizontal",
+        "ley 49/1960",
+        "49/1960"
+      ]
     },
     "BOE-A-2026-7295": {
       "idBoe": "BOE-A-2026-7295",
@@ -74244,7 +76380,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "238/2026",
+        "1619/2012"
+      ]
     },
     "BOE-A-1995-1741": {
       "idBoe": "BOE-A-1995-1741",
@@ -74425,7 +76566,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "2487/1994"
+      ]
     },
     "BOE-A-2023-22499": {
       "idBoe": "BOE-A-2023-22499",
@@ -74606,7 +76751,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "787/2023"
+      ]
     },
     "BOE-A-2021-15095": {
       "idBoe": "BOE-A-2021-15095",
@@ -74787,7 +76936,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "739/2021"
+      ]
     },
     "BOE-A-2023-16725": {
       "idBoe": "BOE-A-2023-16725",
@@ -74968,7 +77121,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "663/2023"
+      ]
     },
     "BOE-A-2021-7689": {
       "idBoe": "BOE-A-2021-7689",
@@ -75149,7 +77306,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "285/2021",
+        "1311/2012"
+      ]
     },
     "BOE-A-2019-14553": {
       "idBoe": "BOE-A-2019-14553",
@@ -75258,7 +77420,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "554/2019"
+      ]
     },
     "BOE-A-2015-710": {
       "idBoe": "BOE-A-2015-710",
@@ -75343,7 +77509,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "9/2015"
+      ]
     },
     "BOE-A-2022-21135": {
       "idBoe": "BOE-A-2022-21135",
@@ -75524,7 +77694,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "989/2022"
+      ]
     },
     "BOE-A-2013-1275": {
       "idBoe": "BOE-A-2013-1275",
@@ -75651,7 +77825,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "21/2013"
+      ]
     },
     "BOE-A-2009-6070": {
       "idBoe": "BOE-A-2009-6070",
@@ -75784,7 +77962,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "360/2009"
+      ]
     },
     "BOE-A-2013-7540": {
       "idBoe": "BOE-A-2013-7540",
@@ -75965,7 +78147,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "506/2013"
+      ]
     },
     "BOE-A-2008-16090": {
       "idBoe": "BOE-A-2008-16090",
@@ -76146,7 +78332,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1614/2008"
+      ]
     },
     "BOE-A-2004-16934": {
       "idBoe": "BOE-A-2004-16934",
@@ -76243,7 +78433,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1940/2004"
+      ]
     },
     "BOE-A-2026-18203": {
       "idBoe": "BOE-A-2026-18203",
@@ -76280,7 +78474,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "705/2026",
+        "36/2015"
+      ]
     },
     "BOE-A-2000-23669": {
       "idBoe": "BOE-A-2000-23669",
@@ -76455,7 +78654,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "3454/2000"
+      ]
     },
     "BOE-A-1996-28539": {
       "idBoe": "BOE-A-1996-28539",
@@ -76636,7 +78839,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "2611/1996"
+      ]
     },
     "BOE-A-2014-10344": {
       "idBoe": "BOE-A-2014-10344",
@@ -76817,7 +79024,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "875/2014"
+      ]
     },
     "BOE-A-1999-1826": {
       "idBoe": "BOE-A-1999-1826",
@@ -76998,7 +79209,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "2822/1998"
+      ]
     },
     "BOE-A-2003-23514": {
       "idBoe": "BOE-A-2003-23514",
@@ -77179,7 +79394,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1428/2003",
+        "339/1990"
+      ]
     },
     "BOE-A-2015-11722": {
       "idBoe": "BOE-A-2015-11722",
@@ -77360,7 +79580,14 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 5,
+      "alias": [
+        "trebep",
+        "ebep",
+        "empleado publico",
+        "6/2015"
+      ]
     },
     "BOE-A-2003-4786": {
       "idBoe": "BOE-A-2003-4786",
@@ -77403,7 +79630,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "290/2003"
+      ]
     },
     "BOE-A-2019-3108": {
       "idBoe": "BOE-A-2019-3108",
@@ -77464,7 +79695,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "7/2019"
+      ]
     },
     "BOE-A-2010-11153": {
       "idBoe": "BOE-A-2010-11153",
@@ -77645,7 +79880,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "865/2010"
+      ]
     },
     "BOE-A-2011-11344": {
       "idBoe": "BOE-A-2011-11344",
@@ -77748,7 +79987,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "804/2011"
+      ]
     },
     "BOE-A-2011-19296": {
       "idBoe": "BOE-A-2011-19296",
@@ -77857,7 +80100,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1702/2011"
+      ]
     },
     "BOE-A-2012-15649": {
       "idBoe": "BOE-A-2012-15649",
@@ -78038,7 +80285,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "15/2012"
+      ]
     },
     "BOE-A-2026-16011": {
       "idBoe": "BOE-A-2026-16011",
@@ -78219,7 +80470,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "611/2026"
+      ]
     },
     "BOE-A-2002-22649": {
       "idBoe": "BOE-A-2002-22649",
@@ -78400,7 +80655,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "43/2002"
+      ]
     },
     "BOE-A-2025-13409": {
       "idBoe": "BOE-A-2025-13409",
@@ -78581,7 +80840,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "562/2025"
+      ]
     },
     "BOE-A-2006-9740": {
       "idBoe": "BOE-A-2006-9740",
@@ -78672,7 +80935,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "608/2006"
+      ]
     },
     "BOE-A-2019-2859": {
       "idBoe": "BOE-A-2019-2859",
@@ -78853,7 +81120,15 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "45/2019",
+        "558/2001",
+        "1316/1992",
+        "1438/1992",
+        "1625/2011"
+      ]
     },
     "BOE-A-2021-16231": {
       "idBoe": "BOE-A-2021-16231",
@@ -79034,7 +81309,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "20/2021"
+      ]
     },
     "BOE-A-2020-16834": {
       "idBoe": "BOE-A-2020-16834",
@@ -79155,7 +81434,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1155/2020"
+      ]
     },
     "BOE-A-2010-10313": {
       "idBoe": "BOE-A-2010-10313",
@@ -79276,7 +81559,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "11/2010"
+      ]
     },
     "BOE-A-2008-4209": {
       "idBoe": "BOE-A-2008-4209",
@@ -79361,7 +81648,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "227/2008"
+      ]
     },
     "BOE-A-2003-10463": {
       "idBoe": "BOE-A-2003-10463",
@@ -79398,7 +81689,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "13/2003"
+      ]
     },
     "BOE-A-2026-18149": {
       "idBoe": "BOE-A-2026-18149",
@@ -79489,7 +81784,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "681/2026"
+      ]
     },
     "BOE-A-2024-22928": {
       "idBoe": "BOE-A-2024-22928",
@@ -79670,7 +81969,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "6/2024",
+        "dana"
+      ]
     },
     "BOE-A-1995-25714": {
       "idBoe": "BOE-A-1995-25714",
@@ -79725,7 +82029,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "11/1995"
+      ]
     },
     "BOE-A-1992-28426": {
       "idBoe": "BOE-A-1992-28426",
@@ -79888,7 +82196,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "9/1992"
+      ]
     },
     "BOE-A-1989-6150": {
       "idBoe": "BOE-A-1989-6150",
@@ -79985,7 +82297,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "258/1989"
+      ]
     },
     "BOE-A-1986-8176": {
       "idBoe": "BOE-A-1986-8176",
@@ -80040,7 +82356,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "12/1986"
+      ]
     },
     "BOE-A-1991-18407": {
       "idBoe": "BOE-A-1991-18407",
@@ -80143,7 +82463,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1109/1991"
+      ]
     },
     "BOE-A-1991-18227": {
       "idBoe": "BOE-A-1991-18227",
@@ -80312,7 +82636,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1084/1991"
+      ]
     },
     "BOE-A-2005-20554": {
       "idBoe": "BOE-A-2005-20554",
@@ -80379,7 +82707,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1456/2005"
+      ]
     },
     "BOE-A-2021-21651": {
       "idBoe": "BOE-A-2021-21651",
@@ -80422,7 +82754,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "20/2021"
+      ]
     },
     "BOE-A-1992-28826": {
       "idBoe": "BOE-A-1992-28826",
@@ -80603,7 +82939,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "39/1992"
+      ]
     },
     "BOE-A-1999-345": {
       "idBoe": "BOE-A-1999-345",
@@ -80658,7 +82998,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "2665/1998",
+        "487/1998"
+      ]
     },
     "BOE-A-1998-8424": {
       "idBoe": "BOE-A-1998-8424",
@@ -80719,7 +83064,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "487/1998"
+      ]
     },
     "BOE-A-1992-24853": {
       "idBoe": "BOE-A-1992-24853",
@@ -80828,7 +83177,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "24/1992"
+      ]
     },
     "BOE-A-2012-7706": {
       "idBoe": "BOE-A-2012-7706",
@@ -81009,7 +83362,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "911/2012"
+      ]
     },
     "BOE-A-2020-344": {
       "idBoe": "BOE-A-2020-344",
@@ -81190,7 +83547,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "702/2019"
+      ]
     },
     "BOE-A-2003-21340": {
       "idBoe": "BOE-A-2003-21340",
@@ -81371,7 +83732,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "44/2003"
+      ]
     },
     "BOE-A-2024-3791": {
       "idBoe": "BOE-A-2024-3791",
@@ -81516,7 +83881,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "205/2024"
+      ]
     },
     "BOE-A-2007-19880": {
       "idBoe": "BOE-A-2007-19880",
@@ -81697,7 +84066,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "39/2007"
+      ]
     },
     "BOE-A-1995-18266": {
       "idBoe": "BOE-A-1995-18266",
@@ -81878,7 +84251,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1165/1995"
+      ]
     },
     "BOE-A-2024-3790": {
       "idBoe": "BOE-A-2024-3790",
@@ -82005,7 +84382,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "204/2024",
+        "1012/2022"
+      ]
     },
     "BOE-A-2011-13384": {
       "idBoe": "BOE-A-2011-13384",
@@ -82186,7 +84568,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1026/2011"
+      ]
     },
     "BOE-A-2024-3794": {
       "idBoe": "BOE-A-2024-3794",
@@ -82265,7 +84651,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "208/2024",
+        "1009/2023"
+      ]
     },
     "BOE-A-2025-20206": {
       "idBoe": "BOE-A-2025-20206",
@@ -82446,7 +84837,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "899/2025"
+      ]
     },
     "BOE-A-1994-25190": {
       "idBoe": "BOE-A-1994-25190",
@@ -82501,7 +84896,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1954/1994",
+        "1497/1987"
+      ]
     },
     "BOE-A-2010-8698": {
       "idBoe": "BOE-A-2010-8698",
@@ -82682,7 +85082,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "711/2010"
+      ]
     },
     "BOE-A-2011-12961": {
       "idBoe": "BOE-A-2011-12961",
@@ -82863,7 +85267,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "9/2011"
+      ]
     },
     "BOE-A-2024-22935": {
       "idBoe": "BOE-A-2024-22935",
@@ -82978,7 +85386,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1125/2024"
+      ]
     },
     "BOE-A-2024-15944": {
       "idBoe": "BOE-A-2024-15944",
@@ -83159,7 +85571,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "615/2024"
+      ]
     },
     "BOE-A-2015-3444": {
       "idBoe": "BOE-A-2015-3444",
@@ -83340,7 +85756,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "3/2015"
+      ]
     },
     "BOE-A-2018-15139": {
       "idBoe": "BOE-A-2018-15139",
@@ -83395,7 +85815,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "8/2018",
+        "19/1994"
+      ]
     },
     "BOE-A-2015-13057": {
       "idBoe": "BOE-A-2015-13057",
@@ -83576,7 +86001,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1060/2015"
+      ]
     },
     "BOE-A-2026-16661": {
       "idBoe": "BOE-A-2026-16661",
@@ -83727,7 +86156,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "640/2026"
+      ]
     },
     "BOE-A-2015-12739": {
       "idBoe": "BOE-A-2015-12739",
@@ -83908,7 +86341,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "981/2015"
+      ]
     },
     "BOE-A-2023-25886": {
       "idBoe": "BOE-A-2023-25886",
@@ -84089,7 +86526,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1138/2023"
+      ]
     },
     "BOE-A-2023-25758": {
       "idBoe": "BOE-A-2023-25758",
@@ -84270,7 +86711,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "6/2023"
+      ]
     },
     "BOE-A-2023-25766": {
       "idBoe": "BOE-A-2023-25766",
@@ -84451,7 +86896,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "1130/2023",
+        "1023/2015"
+      ]
     },
     "BOE-A-2023-24844": {
       "idBoe": "BOE-A-2023-24844",
@@ -84494,7 +86944,13 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "1011/2023",
+        "928/1998",
+        "138/2000"
+      ]
     },
     "BOE-A-2026-16172": {
       "idBoe": "BOE-A-2026-16172",
@@ -84675,7 +87131,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "606/2026"
+      ]
     },
     "BOE-A-2005-14549": {
       "idBoe": "BOE-A-2005-14549",
@@ -84790,7 +87250,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "891/2005"
+      ]
     },
     "BOE-A-2021-15773": {
       "idBoe": "BOE-A-2021-15773",
@@ -84911,7 +87375,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "819/2021"
+      ]
     },
     "BOE-A-2017-12663": {
       "idBoe": "BOE-A-2017-12663",
@@ -85092,7 +87560,13 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "956/2017",
+        "418/2015",
+        "277/2016"
+      ]
     },
     "BOE-A-2026-16654": {
       "idBoe": "BOE-A-2026-16654",
@@ -85141,7 +87615,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "3/2026"
+      ]
     },
     "BOE-A-2026-15460": {
       "idBoe": "BOE-A-2026-15460",
@@ -85310,7 +87788,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "592/2026"
+      ]
     },
     "BOE-A-2024-3792": {
       "idBoe": "BOE-A-2024-3792",
@@ -85485,7 +87967,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "206/2024"
+      ]
     },
     "BOE-A-2005-1843": {
       "idBoe": "BOE-A-2005-1843",
@@ -85600,7 +88086,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "117/2005"
+      ]
     },
     "BOE-A-1996-4997": {
       "idBoe": "BOE-A-1996-4997",
@@ -85775,7 +88265,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "208/1996"
+      ]
     },
     "BOE-A-2021-18141": {
       "idBoe": "BOE-A-2021-18141",
@@ -85956,7 +88450,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "900/2021"
+      ]
     },
     "BOE-A-2010-13561": {
       "idBoe": "BOE-A-2010-13561",
@@ -86137,7 +88635,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "932/2010"
+      ]
     },
     "BOE-A-2002-22192": {
       "idBoe": "BOE-A-2002-22192",
@@ -86216,7 +88718,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1164/2002"
+      ]
     },
     "BOE-A-2018-13186": {
       "idBoe": "BOE-A-2018-13186",
@@ -86343,7 +88849,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1208/2018",
+        "3/2015"
+      ]
     },
     "BOE-A-1992-17363": {
       "idBoe": "BOE-A-1992-17363",
@@ -86524,7 +89035,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "21/1992"
+      ]
     },
     "BOE-A-2003-19801": {
       "idBoe": "BOE-A-2003-19801",
@@ -86705,7 +89220,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1295/2003"
+      ]
     },
     "BOE-A-2008-745": {
       "idBoe": "BOE-A-2008-745",
@@ -86886,7 +89405,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "1758/2007",
+        "19/1994"
+      ]
     },
     "BOE-A-1987-9161": {
       "idBoe": "BOE-A-1987-9161",
@@ -87067,7 +89591,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "496/1987",
+        "23/1982"
+      ]
     },
     "BOE-A-1991-13211": {
       "idBoe": "BOE-A-1991-13211",
@@ -87158,7 +89687,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "821/1991"
+      ]
     },
     "BOE-A-2026-16550": {
       "idBoe": "BOE-A-2026-16550",
@@ -87339,7 +89872,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "634/2026"
+      ]
     },
     "BOE-A-2010-13563": {
       "idBoe": "BOE-A-2010-13563",
@@ -87520,7 +90057,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "934/2010"
+      ]
     },
     "BOE-A-2026-16173": {
       "idBoe": "BOE-A-2026-16173",
@@ -87653,7 +90194,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "607/2026"
+      ]
     },
     "BOE-A-1889-4763": {
       "idBoe": "BOE-A-1889-4763",
@@ -87834,7 +90379,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 5,
+      "alias": [
+        "cc",
+        "codigo civil"
+      ]
     },
     "BOE-A-1999-15353": {
       "idBoe": "BOE-A-1999-15353",
@@ -88015,7 +90565,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1199/1999",
+        "13/1998"
+      ]
     },
     "BOE-A-2011-5714": {
       "idBoe": "BOE-A-2011-5714",
@@ -88136,7 +90691,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "422/2011"
+      ]
     },
     "BOE-A-2026-18430": {
       "idBoe": "BOE-A-2026-18430",
@@ -88173,7 +90732,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "706/2026",
+        "681/2026"
+      ]
     },
     "BOE-A-2006-22080": {
       "idBoe": "BOE-A-2006-22080",
@@ -88216,7 +90780,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1414/2006",
+        "51/2003"
+      ]
     },
     "BOE-A-2007-21089": {
       "idBoe": "BOE-A-2007-21089",
@@ -88307,7 +90876,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1612/2007"
+      ]
     },
     "BOE-A-2026-18508": {
       "idBoe": "BOE-A-2026-18508",
@@ -88344,7 +90917,13 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "718/2026",
+        "705/2026",
+        "36/2015"
+      ]
     },
     "BOE-A-2007-6239": {
       "idBoe": "BOE-A-2007-6239",
@@ -88459,7 +91038,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "366/2007"
+      ]
     },
     "BOE-A-2014-12588": {
       "idBoe": "BOE-A-2014-12588",
@@ -88640,7 +91223,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "30/2014"
+      ]
     },
     "BOE-A-2007-13409": {
       "idBoe": "BOE-A-2007-13409",
@@ -88821,7 +91408,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "20/2007"
+      ]
     },
     "BOE-A-2022-14630": {
       "idBoe": "BOE-A-2022-14630",
@@ -89002,7 +91593,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "10/2022"
+      ]
     },
     "BOE-A-2006-16212": {
       "idBoe": "BOE-A-2006-16212",
@@ -89105,7 +91700,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1030/2006"
+      ]
     },
     "BOE-A-2013-3210": {
       "idBoe": "BOE-A-2013-3210",
@@ -89244,7 +91843,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "219/2013"
+      ]
     },
     "BOE-A-2011-14252": {
       "idBoe": "BOE-A-2011-14252",
@@ -89425,7 +92028,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1205/2011"
+      ]
     },
     "BOE-A-2023-11645": {
       "idBoe": "BOE-A-2023-11645",
@@ -89492,7 +92099,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "371/2023",
+        "8/2015"
+      ]
     },
     "BOE-A-2018-14803": {
       "idBoe": "BOE-A-2018-14803",
@@ -89673,7 +92285,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1338/2018"
+      ]
     },
     "BOE-A-2011-15936": {
       "idBoe": "BOE-A-2011-15936",
@@ -89854,7 +92470,14 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 5,
+      "alias": [
+        "lrjs",
+        "jurisdiccion social",
+        "ley 36/2011",
+        "36/2011"
+      ]
     },
     "BOE-A-2022-23046": {
       "idBoe": "BOE-A-2022-23046",
@@ -90035,7 +92658,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1046/2022"
+      ]
     },
     "BOE-A-1992-24855": {
       "idBoe": "BOE-A-1992-24855",
@@ -90156,7 +92783,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "26/1992"
+      ]
     },
     "BOE-A-2015-12778": {
       "idBoe": "BOE-A-2015-12778",
@@ -90337,7 +92968,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "983/2015"
+      ]
     },
     "BOE-A-2013-10218": {
       "idBoe": "BOE-A-2013-10218",
@@ -90488,7 +93123,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "668/2013"
+      ]
     },
     "BOE-A-2011-12721": {
       "idBoe": "BOE-A-2011-12721",
@@ -90657,7 +93296,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "879/2011"
+      ]
     },
     "BOE-A-2015-12777": {
       "idBoe": "BOE-A-2015-12777",
@@ -90808,7 +93451,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "982/2015"
+      ]
     },
     "BOE-A-2010-13564": {
       "idBoe": "BOE-A-2010-13564",
@@ -90989,7 +93636,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "935/2010"
+      ]
     },
     "BOE-A-2011-12632": {
       "idBoe": "BOE-A-2011-12632",
@@ -91170,7 +93821,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "878/2011"
+      ]
     },
     "BOE-A-2019-15228": {
       "idBoe": "BOE-A-2019-15228",
@@ -91351,7 +94006,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "552/2019"
+      ]
     },
     "BOE-A-2024-11776": {
       "idBoe": "BOE-A-2024-11776",
@@ -91478,7 +94137,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "1/2024"
+      ]
     },
     "BOE-A-2024-26931": {
       "idBoe": "BOE-A-2024-26931",
@@ -91581,7 +94244,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1312/2024"
+      ]
     },
     "BOE-A-2026-15030": {
       "idBoe": "BOE-A-2026-15030",
@@ -91762,7 +94429,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "563/2026"
+      ]
     },
     "BOE-A-2001-24965": {
       "idBoe": "BOE-A-2001-24965",
@@ -91943,7 +94614,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "24/2001"
+      ]
     },
     "BOE-A-2026-14113": {
       "idBoe": "BOE-A-2026-14113",
@@ -91980,7 +94655,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "19/2026"
+      ]
     },
     "BOE-A-2015-8328": {
       "idBoe": "BOE-A-2015-8328",
@@ -92161,7 +94840,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "24/2015"
+      ]
     },
     "BOE-A-1996-8930": {
       "idBoe": "BOE-A-1996-8930",
@@ -92342,7 +95025,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "1/1996"
+      ]
     },
     "BOE-A-2002-1754": {
       "idBoe": "BOE-A-2002-1754",
@@ -92403,7 +95090,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "55/2002",
+        "11/1986"
+      ]
     },
     "BOE-A-2019-2364": {
       "idBoe": "BOE-A-2019-2364",
@@ -92584,7 +95276,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "1/2019"
+      ]
     },
     "BOE-A-2023-10054": {
       "idBoe": "BOE-A-2023-10054",
@@ -92765,7 +95461,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "314/2023"
+      ]
     },
     "BOE-A-2020-17340": {
       "idBoe": "BOE-A-2020-17340",
@@ -92946,7 +95646,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "36/2020"
+      ]
     },
     "BOE-A-2025-6004": {
       "idBoe": "BOE-A-2025-6004",
@@ -93073,7 +95777,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "250/2025"
+      ]
     },
     "BOE-A-1996-4447": {
       "idBoe": "BOE-A-1996-4447",
@@ -93254,7 +95962,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "84/1996"
+      ]
     },
     "BOE-A-2004-11836": {
       "idBoe": "BOE-A-2004-11836",
@@ -93435,7 +96147,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1415/2004"
+      ]
     },
     "BOE-A-2009-20160": {
       "idBoe": "BOE-A-2009-20160",
@@ -93544,7 +96260,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1791/2009"
+      ]
     },
     "BOE-A-2009-20652": {
       "idBoe": "BOE-A-2009-20652",
@@ -93617,7 +96337,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1851/2009"
+      ]
     },
     "BOE-A-2018-17605": {
       "idBoe": "BOE-A-2018-17605",
@@ -93696,7 +96420,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1463/2018"
+      ]
     },
     "BOE-A-2015-10922": {
       "idBoe": "BOE-A-2015-10922",
@@ -93781,7 +96509,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "43/2015"
+      ]
     },
     "BOE-A-2014-13613": {
       "idBoe": "BOE-A-2014-13613",
@@ -93962,7 +96694,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "17/2014"
+      ]
     },
     "BOE-A-2009-20890": {
       "idBoe": "BOE-A-2009-20890",
@@ -94107,7 +96843,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1855/2009"
+      ]
     },
     "BOE-A-2007-17281": {
       "idBoe": "BOE-A-2007-17281",
@@ -94216,7 +96956,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1262/2007"
+      ]
     },
     "BOE-A-2006-625": {
       "idBoe": "BOE-A-2006-625",
@@ -94355,7 +97099,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "3/2006"
+      ]
     },
     "BOE-A-2022-11589": {
       "idBoe": "BOE-A-2022-11589",
@@ -94536,7 +97284,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "15/2022"
+      ]
     },
     "BOE-A-1985-17303": {
       "idBoe": "BOE-A-1985-17303",
@@ -94639,7 +97391,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1435/1985"
+      ]
     },
     "BOE-A-2022-4583": {
       "idBoe": "BOE-A-2022-4583",
@@ -94682,7 +97438,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "5/2022"
+      ]
     },
     "BOE-A-2022-16586": {
       "idBoe": "BOE-A-2022-16586",
@@ -94863,7 +97623,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "857/2022"
+      ]
     },
     "BOE-A-1979-30177": {
       "idBoe": "BOE-A-1979-30177",
@@ -95044,7 +97808,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "3/1979"
+      ]
     },
     "BOE-A-1980-23778": {
       "idBoe": "BOE-A-1980-23778",
@@ -95123,7 +97891,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "2339/1980"
+      ]
     },
     "BOE-A-2022-17476": {
       "idBoe": "BOE-A-2022-17476",
@@ -95280,7 +98052,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "906/2022"
+      ]
     },
     "BOE-A-2017-6015": {
       "idBoe": "BOE-A-2017-6015",
@@ -95461,7 +98237,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "532/2017"
+      ]
     },
     "BOE-A-2018-5890": {
       "idBoe": "BOE-A-2018-5890",
@@ -95528,7 +98308,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "235/2018",
+        "1597/2011"
+      ]
     },
     "BOE-A-2015-13208": {
       "idBoe": "BOE-A-2015-13208",
@@ -95577,7 +98362,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1085/2015"
+      ]
     },
     "BOE-A-2024-10237": {
       "idBoe": "BOE-A-2024-10237",
@@ -95674,7 +98463,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "501/2024",
+        "1009/2023"
+      ]
     },
     "BOE-A-2024-6087": {
       "idBoe": "BOE-A-2024-6087",
@@ -95753,7 +98547,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "323/2024",
+        "1009/2023"
+      ]
     },
     "BOE-A-2021-9176": {
       "idBoe": "BOE-A-2021-9176",
@@ -95934,7 +98733,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "390/2021"
+      ]
     },
     "BOE-A-2023-2628": {
       "idBoe": "BOE-A-2023-2628",
@@ -96115,7 +98918,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "51/2023"
+      ]
     },
     "BOE-A-1986-10638": {
       "idBoe": "BOE-A-1986-10638",
@@ -96296,7 +99103,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "849/1986",
+        "29/1985"
+      ]
     },
     "BOE-A-2017-2460": {
       "idBoe": "BOE-A-2017-2460",
@@ -96477,7 +99289,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "123/2017"
+      ]
     },
     "BOE-A-2018-10065": {
       "idBoe": "BOE-A-2018-10065",
@@ -96550,7 +99366,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "860/2018"
+      ]
     },
     "BOE-A-1982-15030": {
       "idBoe": "BOE-A-1982-15030",
@@ -96731,7 +99551,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "3/1982"
+      ]
     },
     "BOE-A-2006-9958": {
       "idBoe": "BOE-A-2006-9958",
@@ -96912,7 +99736,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "17/2006"
+      ]
     },
     "BOE-A-1991-7736": {
       "idBoe": "BOE-A-1991-7736",
@@ -96979,7 +99807,14 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "9/1991",
+        "25/1983",
+        "7/1985",
+        "24/1988"
+      ]
     },
     "BOE-A-1991-7354": {
       "idBoe": "BOE-A-1991-7354",
@@ -97082,7 +99917,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "7/1991"
+      ]
     },
     "BOE-A-1991-6824": {
       "idBoe": "BOE-A-1991-6824",
@@ -97119,7 +99958,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "8/1991"
+      ]
     },
     "BOE-A-2022-21739": {
       "idBoe": "BOE-A-2022-21739",
@@ -97300,7 +100143,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "28/2022"
+      ]
     },
     "BOE-A-2020-4554": {
       "idBoe": "BOE-A-2020-4554",
@@ -97481,7 +100328,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "15/2020"
+      ]
     },
     "BOE-A-2025-5409": {
       "idBoe": "BOE-A-2025-5409",
@@ -97602,7 +100453,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "205/2025"
+      ]
     },
     "BOE-A-1992-23429": {
       "idBoe": "BOE-A-1992-23429",
@@ -97651,7 +100506,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1219/1992"
+      ]
     },
     "BOE-A-2004-4513": {
       "idBoe": "BOE-A-2004-4513",
@@ -97694,7 +100553,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "250/2004"
+      ]
     },
     "BOE-A-1992-26093": {
       "idBoe": "BOE-A-1992-26093",
@@ -97755,7 +100618,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1308/1992"
+      ]
     },
     "BOE-A-2024-25789": {
       "idBoe": "BOE-A-2024-25789",
@@ -97936,7 +100803,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1246/2024"
+      ]
     },
     "BOE-A-2015-12301": {
       "idBoe": "BOE-A-2015-12301",
@@ -98117,7 +100988,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1023/2015"
+      ]
     },
     "BOE-A-2008-3868": {
       "idBoe": "BOE-A-2008-3868",
@@ -98232,7 +101107,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "221/2008"
+      ]
     },
     "BOE-A-2015-8147": {
       "idBoe": "BOE-A-2015-8147",
@@ -98413,7 +101292,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "22/2015"
+      ]
     },
     "BOE-A-2021-1351": {
       "idBoe": "BOE-A-2021-1351",
@@ -98594,7 +101477,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "2/2021",
+        "22/2015"
+      ]
     },
     "BOE-A-2010-16131": {
       "idBoe": "BOE-A-2010-16131",
@@ -98727,7 +101615,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "36/2010"
+      ]
     },
     "BOE-A-1991-5287": {
       "idBoe": "BOE-A-1991-5287",
@@ -98824,7 +101716,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "221/1991"
+      ]
     },
     "BOE-A-2026-12710": {
       "idBoe": "BOE-A-2026-12710",
@@ -98987,7 +101883,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "465/2026"
+      ]
     },
     "BOE-A-2026-12711": {
       "idBoe": "BOE-A-2026-12711",
@@ -99126,7 +102026,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "466/2026",
+        "40/2015"
+      ]
     },
     "BOE-A-2026-12712": {
       "idBoe": "BOE-A-2026-12712",
@@ -99193,7 +102098,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "467/2026"
+      ]
     },
     "BOE-A-2022-23048": {
       "idBoe": "BOE-A-2022-23048",
@@ -99374,7 +102283,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1048/2022"
+      ]
     },
     "BOE-A-2003-10524": {
       "idBoe": "BOE-A-2003-10524",
@@ -99489,7 +102402,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "15/2003"
+      ]
     },
     "BOE-A-2003-17448": {
       "idBoe": "BOE-A-2003-17448",
@@ -99580,7 +102497,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1130/2003"
+      ]
     },
     "BOE-A-2002-25412": {
       "idBoe": "BOE-A-2002-25412",
@@ -99761,7 +102682,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "53/2002"
+      ]
     },
     "BOE-A-2022-9380": {
       "idBoe": "BOE-A-2022-9380",
@@ -99894,7 +102819,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "429/2022"
+      ]
     },
     "BOE-A-2015-9734": {
       "idBoe": "BOE-A-2015-9734",
@@ -100075,7 +103004,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "30/2015"
+      ]
     },
     "BOE-A-2026-12516": {
       "idBoe": "BOE-A-2026-12516",
@@ -100142,7 +103075,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "14/2026"
+      ]
     },
     "BOE-A-2026-12036": {
       "idBoe": "BOE-A-2026-12036",
@@ -100323,7 +103260,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "451/2026"
+      ]
     },
     "BOE-A-2026-12035": {
       "idBoe": "BOE-A-2026-12035",
@@ -100402,7 +103343,13 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "450/2026",
+        "1428/2003",
+        "sit"
+      ]
     },
     "BOE-A-2017-7769": {
       "idBoe": "BOE-A-2017-7769",
@@ -100583,7 +103530,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "694/2017",
+        "30/2015"
+      ]
     },
     "BOE-A-2015-13485": {
       "idBoe": "BOE-A-2015-13485",
@@ -100764,7 +103716,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1111/2015"
+      ]
     },
     "BOE-A-2026-13863": {
       "idBoe": "BOE-A-2026-13863",
@@ -100788,7 +103744,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "530/2026"
+      ]
     },
     "BOE-A-2025-20695": {
       "idBoe": "BOE-A-2025-20695",
@@ -100885,7 +103845,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "918/2025"
+      ]
     },
     "BOE-A-2000-544": {
       "idBoe": "BOE-A-2000-544",
@@ -101066,7 +104030,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "4/2000"
+      ]
     },
     "BOE-A-2024-11858": {
       "idBoe": "BOE-A-2024-11858",
@@ -101247,7 +104215,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "534/2024"
+      ]
     },
     "BOE-A-2022-5521": {
       "idBoe": "BOE-A-2022-5521",
@@ -101428,7 +104400,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "243/2022"
+      ]
     },
     "BOE-A-2003-19572": {
       "idBoe": "BOE-A-2003-19572",
@@ -101501,7 +104477,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1277/2003"
+      ]
     },
     "BOE-A-2003-15695": {
       "idBoe": "BOE-A-2003-15695",
@@ -101586,7 +104566,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "948/2003"
+      ]
     },
     "BOE-A-1991-8272": {
       "idBoe": "BOE-A-1991-8272",
@@ -101635,7 +104619,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "419/1991"
+      ]
     },
     "BOE-A-2002-14722": {
       "idBoe": "BOE-A-2002-14722",
@@ -101774,7 +104762,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "708/2002"
+      ]
     },
     "BOE-A-2024-22298": {
       "idBoe": "BOE-A-2024-22298",
@@ -101955,7 +104947,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1101/2024"
+      ]
     },
     "BOE-A-2026-5060": {
       "idBoe": "BOE-A-2026-5060",
@@ -101992,7 +104988,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "6/2026",
+        "20/2022"
+      ]
     },
     "BOE-A-2022-22684": {
       "idBoe": "BOE-A-2022-22684",
@@ -102041,7 +105042,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "38/2022"
+      ]
     },
     "BOE-A-2006-20843": {
       "idBoe": "BOE-A-2006-20843",
@@ -102138,7 +105143,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "36/2006"
+      ]
     },
     "BOE-A-1980-1564": {
       "idBoe": "BOE-A-1980-1564",
@@ -102283,7 +105292,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "2/1980"
+      ]
     },
     "BOE-A-2007-21491": {
       "idBoe": "BOE-A-2007-21491",
@@ -102362,7 +105375,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "43/2007"
+      ]
     },
     "BOE-A-2010-11410": {
       "idBoe": "BOE-A-2010-11410",
@@ -102405,7 +105422,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "16/2010"
+      ]
     },
     "BOE-A-2014-12973": {
       "idBoe": "BOE-A-2014-12973",
@@ -102538,7 +105559,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1054/2014"
+      ]
     },
     "BOE-A-1957-7537": {
       "idBoe": "BOE-A-1957-7537",
@@ -102719,7 +105744,8 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3
     },
     "BOE-A-1999-23750": {
       "idBoe": "BOE-A-1999-23750",
@@ -102900,7 +105926,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "15/1999"
+      ]
     },
     "BOE-A-1981-6683": {
       "idBoe": "BOE-A-1981-6683",
@@ -102961,7 +105991,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "485/1981"
+      ]
     },
     "BOE-A-1983-19755": {
       "idBoe": "BOE-A-1983-19755",
@@ -103106,7 +106140,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1945/1983"
+      ]
     },
     "BOE-A-1966-20178": {
       "idBoe": "BOE-A-1966-20178",
@@ -103287,7 +106325,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "3059/1966"
+      ]
     },
     "BOE-A-1996-17533": {
       "idBoe": "BOE-A-1996-17533",
@@ -103468,7 +106510,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1784/1996"
+      ]
     },
     "BOE-A-1985-26831": {
       "idBoe": "BOE-A-1985-26831",
@@ -103649,7 +106695,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "46/1985"
+      ]
     },
     "BOE-A-1977-27160": {
       "idBoe": "BOE-A-1977-27160",
@@ -103830,7 +106880,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "2829/1977"
+      ]
     },
     "BOE-A-2003-23644": {
       "idBoe": "BOE-A-2003-23644",
@@ -103867,7 +106921,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "19/2003",
+        "6/1985"
+      ]
     },
     "BOE-A-1973-208": {
       "idBoe": "BOE-A-1973-208",
@@ -104048,7 +107107,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "3769/1972",
+        "81/1968"
+      ]
     },
     "BOE-A-1994-17681": {
       "idBoe": "BOE-A-1994-17681",
@@ -104229,7 +107293,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1416/1994"
+      ]
     },
     "BOE-A-1989-22056": {
       "idBoe": "BOE-A-1989-22056",
@@ -104302,7 +107370,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1095/1989"
+      ]
     },
     "BOE-A-2006-21409": {
       "idBoe": "BOE-A-2006-21409",
@@ -104423,7 +107495,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1513/2006"
+      ]
     },
     "BOE-A-1943-7181": {
       "idBoe": "BOE-A-1943-7181",
@@ -104604,7 +107680,8 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3
     },
     "BOE-A-1994-15794": {
       "idBoe": "BOE-A-1994-15794",
@@ -104785,7 +107862,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "19/1994"
+      ]
     },
     "BOE-A-1978-20828": {
       "idBoe": "BOE-A-1978-20828",
@@ -104918,7 +107999,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1882/1978"
+      ]
     },
     "BOE-A-1978-7584": {
       "idBoe": "BOE-A-1978-7584",
@@ -104991,7 +108076,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "500/1978"
+      ]
     },
     "BOE-A-1986-33382": {
       "idBoe": "BOE-A-1986-33382",
@@ -105172,7 +108261,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "21/1986"
+      ]
     },
     "BOE-A-1987-28404": {
       "idBoe": "BOE-A-1987-28404",
@@ -105353,7 +108446,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "33/1987"
+      ]
     },
     "BOE-A-1977-12792": {
       "idBoe": "BOE-A-1977-12792",
@@ -105432,7 +108529,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "26/1977"
+      ]
     },
     "BOE-A-2020-13969": {
       "idBoe": "BOE-A-2020-13969",
@@ -105475,7 +108576,13 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "970/2020",
+        "1428/2003",
+        "2822/1998"
+      ]
     },
     "BOE-A-2020-1651": {
       "idBoe": "BOE-A-2020-1651",
@@ -105656,7 +108763,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "3/2020"
+      ]
     },
     "BOE-A-2011-17836": {
       "idBoe": "BOE-A-2011-17836",
@@ -105837,7 +108948,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1614/2011",
+        "13/2011"
+      ]
     },
     "BOE-A-2025-17185": {
       "idBoe": "BOE-A-2025-17185",
@@ -105904,7 +109020,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "711/2025"
+      ]
     },
     "BOE-A-2008-979": {
       "idBoe": "BOE-A-2008-979",
@@ -106085,7 +109205,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1720/2007",
+        "15/1999"
+      ]
     },
     "BOE-A-2023-6735": {
       "idBoe": "BOE-A-2023-6735",
@@ -106266,7 +109391,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "176/2023"
+      ]
     },
     "BOE-A-2017-11505": {
       "idBoe": "BOE-A-2017-11505",
@@ -106429,7 +109558,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "897/2017"
+      ]
     },
     "BOE-A-2011-1010": {
       "idBoe": "BOE-A-2011-1010",
@@ -106610,7 +109743,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1797/2010"
+      ]
     },
     "BOE-A-2021-9175": {
       "idBoe": "BOE-A-2021-9175",
@@ -106791,7 +109928,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "389/2021"
+      ]
     },
     "BOE-A-2021-21788": {
       "idBoe": "BOE-A-2021-21788",
@@ -106852,7 +109993,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "32/2021"
+      ]
     },
     "BOE-A-2022-800": {
       "idBoe": "BOE-A-2022-800",
@@ -106907,7 +110052,14 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "1/2022",
+        "9/2012",
+        "11/2015",
+        "1559/2012"
+      ]
     },
     "BOE-A-2014-8926": {
       "idBoe": "BOE-A-2014-8926",
@@ -107088,7 +110240,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "679/2014"
+      ]
     },
     "BOE-A-2004-14532": {
       "idBoe": "BOE-A-2004-14532",
@@ -107269,7 +110425,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1776/2004"
+      ]
     },
     "BOE-A-2004-4527": {
       "idBoe": "BOE-A-2004-4527",
@@ -107450,7 +110610,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "5/2004"
+      ]
     },
     "BOE-A-2026-10324": {
       "idBoe": "BOE-A-2026-10324",
@@ -107487,7 +110651,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "11/2026"
+      ]
     },
     "BOE-A-1980-18458": {
       "idBoe": "BOE-A-1980-18458",
@@ -107614,7 +110782,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1666/1980"
+      ]
     },
     "BOE-A-2003-23103": {
       "idBoe": "BOE-A-2003-23103",
@@ -107663,7 +110835,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "57/2003"
+      ]
     },
     "BOE-A-2011-8282": {
       "idBoe": "BOE-A-2011-8282",
@@ -107784,7 +110960,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "504/2011"
+      ]
     },
     "BOE-A-1982-9070": {
       "idBoe": "BOE-A-1982-9070",
@@ -107893,7 +111073,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "726/1982"
+      ]
     },
     "BOE-A-1979-27761": {
       "idBoe": "BOE-A-1979-27761",
@@ -108050,7 +111234,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "2650/1979"
+      ]
     },
     "BOE-A-1997-1450": {
       "idBoe": "BOE-A-1997-1450",
@@ -108189,7 +111377,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "7/1997"
+      ]
     },
     "BOE-A-1997-9874": {
       "idBoe": "BOE-A-1997-9874",
@@ -108370,7 +111562,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "577/1997",
+        "muface"
+      ]
     },
     "BOE-A-2014-4580": {
       "idBoe": "BOE-A-2014-4580",
@@ -108497,7 +111694,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "227/2014"
+      ]
     },
     "BOE-A-2022-17477": {
       "idBoe": "BOE-A-2022-17477",
@@ -108678,7 +111879,13 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "908/2022",
+        "460/2015",
+        "375/2001"
+      ]
     },
     "BOE-A-2004-21841": {
       "idBoe": "BOE-A-2004-21841",
@@ -108859,7 +112066,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "2296/2004"
+      ]
     },
     "BOE-A-2007-19884": {
       "idBoe": "BOE-A-2007-19884",
@@ -108902,7 +112113,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1514/2007"
+      ]
     },
     "BOE-A-2001-1946": {
       "idBoe": "BOE-A-2001-1946",
@@ -109083,7 +112298,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "63/2001"
+      ]
     },
     "BOE-A-2007-18582": {
       "idBoe": "BOE-A-2007-18582",
@@ -109240,7 +112459,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1342/2007"
+      ]
     },
     "BOE-A-2011-6872": {
       "idBoe": "BOE-A-2011-6872",
@@ -109361,7 +112584,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "464/2011"
+      ]
     },
     "BOE-A-2022-14059": {
       "idBoe": "BOE-A-2022-14059",
@@ -109542,7 +112769,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "697/2022"
+      ]
     },
     "BOE-A-2024-3793": {
       "idBoe": "BOE-A-2024-3793",
@@ -109675,7 +112906,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "207/2024"
+      ]
     },
     "BOE-A-2009-17242": {
       "idBoe": "BOE-A-2009-17242",
@@ -109856,7 +113091,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "12/2009"
+      ]
     },
     "BOE-A-2023-23538": {
       "idBoe": "BOE-A-2023-23538",
@@ -109911,7 +113150,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "830/2023"
+      ]
     },
     "BOE-A-2014-13360": {
       "idBoe": "BOE-A-2014-13360",
@@ -110092,7 +113335,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1072/2014"
+      ]
     },
     "BOE-A-2026-5715": {
       "idBoe": "BOE-A-2026-5715",
@@ -110273,7 +113520,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "181/2026"
+      ]
     },
     "BOE-A-2025-4320": {
       "idBoe": "BOE-A-2025-4320",
@@ -110370,7 +113621,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "163/2025",
+        "1721/2007"
+      ]
     },
     "BOE-A-2013-10611": {
       "idBoe": "BOE-A-2013-10611",
@@ -110425,7 +113681,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "781/2013"
+      ]
     },
     "BOE-A-2003-15598": {
       "idBoe": "BOE-A-2003-15598",
@@ -110462,7 +113722,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1049/2003"
+      ]
     },
     "BOE-A-2003-15483": {
       "idBoe": "BOE-A-2003-15483",
@@ -110499,7 +113763,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1054/2003"
+      ]
     },
     "BOE-A-2003-13473": {
       "idBoe": "BOE-A-2003-13473",
@@ -110536,7 +113804,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "863/2003"
+      ]
     },
     "BOE-A-1997-16372": {
       "idBoe": "BOE-A-1997-16372",
@@ -110711,7 +113983,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1214/1997"
+      ]
     },
     "BOE-A-2016-11997": {
       "idBoe": "BOE-A-2016-11997",
@@ -110892,7 +114168,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "640/2016"
+      ]
     },
     "BOE-A-1990-24442": {
       "idBoe": "BOE-A-1990-24442",
@@ -111073,7 +114353,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1211/1990"
+      ]
     },
     "BOE-A-2017-15855": {
       "idBoe": "BOE-A-2017-15855",
@@ -111254,7 +114538,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1080/2017"
+      ]
     },
     "BOE-A-1979-23709": {
       "idBoe": "BOE-A-1979-23709",
@@ -111435,7 +114723,14 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 5,
+      "alias": [
+        "lotc",
+        "tribunal constitucional",
+        "lo 2/1979",
+        "2/1979"
+      ]
     },
     "BOE-A-2026-11584": {
       "idBoe": "BOE-A-2026-11584",
@@ -111520,7 +114815,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "414/2026",
+        "2/2006"
+      ]
     },
     "BOE-A-2026-11587": {
       "idBoe": "BOE-A-2026-11587",
@@ -111701,7 +115001,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "415/2026"
+      ]
     },
     "BOE-A-1967-5592": {
       "idBoe": "BOE-A-1967-5592",
@@ -111882,7 +115186,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "17/1967"
+      ]
     },
     "BOE-A-2007-19249": {
       "idBoe": "BOE-A-2007-19249",
@@ -112063,7 +115371,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1345/2007"
+      ]
     },
     "BOE-A-2004-21914": {
       "idBoe": "BOE-A-2004-21914",
@@ -112244,7 +115556,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "2396/2004"
+      ]
     },
     "BOE-A-2024-12944": {
       "idBoe": "BOE-A-2024-12944",
@@ -112425,7 +115741,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "4/2024"
+      ]
     },
     "BOE-A-2025-24838": {
       "idBoe": "BOE-A-2025-24838",
@@ -112498,7 +115818,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1082/2025"
+      ]
     },
     "BOE-A-1995-19848": {
       "idBoe": "BOE-A-1995-19848",
@@ -112571,7 +115895,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1300/1995",
+        "42/1994"
+      ]
     },
     "BOE-A-2023-6967": {
       "idBoe": "BOE-A-2023-6967",
@@ -112608,7 +115937,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "2/2023"
+      ]
     },
     "BOE-A-2013-13756": {
       "idBoe": "BOE-A-2013-13756",
@@ -112651,7 +115984,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "27/2013"
+      ]
     },
     "BOE-A-1990-23337": {
       "idBoe": "BOE-A-1990-23337",
@@ -112784,7 +116121,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1145/1990"
+      ]
     },
     "BOE-A-2008-3176": {
       "idBoe": "BOE-A-2008-3176",
@@ -112965,7 +116306,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "183/2008"
+      ]
     },
     "BOE-A-2021-11046": {
       "idBoe": "BOE-A-2021-11046",
@@ -113044,7 +116389,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "472/2021",
+        "ue"
+      ]
     },
     "BOE-A-2022-12015": {
       "idBoe": "BOE-A-2022-12015",
@@ -113225,7 +116575,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "589/2022"
+      ]
     },
     "BOE-A-1955-4699": {
       "idBoe": "BOE-A-1955-4699",
@@ -113406,7 +116760,8 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2
     },
     "BOE-A-1974-289": {
       "idBoe": "BOE-A-1974-289",
@@ -113527,7 +116882,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "2/1974"
+      ]
     },
     "BOE-A-2009-18731": {
       "idBoe": "BOE-A-2009-18731",
@@ -113708,7 +117067,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "17/2009"
+      ]
     },
     "BOE-A-2015-5854": {
       "idBoe": "BOE-A-2015-5854",
@@ -113781,7 +117144,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "381/2015"
+      ]
     },
     "BOE-A-2014-9467": {
       "idBoe": "BOE-A-2014-9467",
@@ -113962,7 +117329,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "15/2014"
+      ]
     },
     "BOE-A-2006-12687": {
       "idBoe": "BOE-A-2006-12687",
@@ -114143,7 +117514,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "806/2006",
+        "2/2006"
+      ]
     },
     "BOE-A-2007-1221": {
       "idBoe": "BOE-A-2007-1221",
@@ -114294,7 +117670,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1577/2006",
+        "2/2006"
+      ]
     },
     "BOE-A-2007-2956": {
       "idBoe": "BOE-A-2007-2956",
@@ -114445,7 +117826,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "85/2007",
+        "2/2006"
+      ]
     },
     "BOE-A-2007-4372": {
       "idBoe": "BOE-A-2007-4372",
@@ -114626,7 +118012,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "276/2007",
+        "2/2006"
+      ]
     },
     "BOE-A-2007-5441": {
       "idBoe": "BOE-A-2007-5441",
@@ -114717,7 +118108,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "275/2007"
+      ]
     },
     "BOE-A-2007-11450": {
       "idBoe": "BOE-A-2007-11450",
@@ -114790,7 +118185,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "696/2007",
+        "2/2006"
+      ]
     },
     "BOE-A-2009-17431": {
       "idBoe": "BOE-A-2009-17431",
@@ -114869,7 +118269,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1635/2009"
+      ]
     },
     "BOE-A-2016-7337": {
       "idBoe": "BOE-A-2016-7337",
@@ -115044,7 +118448,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "310/2016"
+      ]
     },
     "BOE-A-2017-15367": {
       "idBoe": "BOE-A-2017-15367",
@@ -115123,7 +118531,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1041/2017",
+        "2/2006"
+      ]
     },
     "BOE-A-2013-1337": {
       "idBoe": "BOE-A-2013-1337",
@@ -115304,7 +118717,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "53/2013"
+      ]
     },
     "BOE-A-2026-11474": {
       "idBoe": "BOE-A-2026-11474",
@@ -115395,7 +118812,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "416/2026"
+      ]
     },
     "BOE-A-2024-23422": {
       "idBoe": "BOE-A-2024-23422",
@@ -115576,7 +118997,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "7/2024",
+        "dana"
+      ]
     },
     "BOE-A-1999-645": {
       "idBoe": "BOE-A-1999-645",
@@ -115649,7 +119075,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "2725/1998"
+      ]
     },
     "BOE-A-1990-23930": {
       "idBoe": "BOE-A-1990-23930",
@@ -115686,7 +119116,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "1175/1990"
+      ]
     },
     "BOE-A-2026-10882": {
       "idBoe": "BOE-A-2026-10882",
@@ -115867,7 +119301,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "397/2026",
+        "1026/2011"
+      ]
     },
     "BOE-A-2026-10885": {
       "idBoe": "BOE-A-2026-10885",
@@ -115994,7 +119433,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "401/2026"
+      ]
     },
     "BOE-A-2025-15940": {
       "idBoe": "BOE-A-2025-15940",
@@ -116175,7 +119618,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "608/2025"
+      ]
     },
     "BOE-A-1981-12774": {
       "idBoe": "BOE-A-1981-12774",
@@ -116356,7 +119803,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "4/1981"
+      ]
     },
     "BOE-A-2007-22437": {
       "idBoe": "BOE-A-2007-22437",
@@ -116489,7 +119940,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "53/2007"
+      ]
     },
     "BOE-A-1999-15681": {
       "idBoe": "BOE-A-1999-15681",
@@ -116670,7 +120125,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "27/1999"
+      ]
     },
     "BOE-A-2002-3019": {
       "idBoe": "BOE-A-2002-3019",
@@ -116851,7 +120310,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "136/2002"
+      ]
     },
     "BOE-A-2011-16174": {
       "idBoe": "BOE-A-2011-16174",
@@ -117032,7 +120495,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1388/2011"
+      ]
     },
     "BOE-A-2002-4099": {
       "idBoe": "BOE-A-2002-4099",
@@ -117195,7 +120662,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "212/2002"
+      ]
     },
     "BOE-A-2015-9527": {
       "idBoe": "BOE-A-2015-9527",
@@ -117376,7 +120847,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "709/2015"
+      ]
     },
     "BOE-A-2016-4442": {
       "idBoe": "BOE-A-2016-4442",
@@ -117557,7 +121032,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "186/2016"
+      ]
     },
     "BOE-A-2016-2827": {
       "idBoe": "BOE-A-2016-2827",
@@ -117738,7 +121217,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "108/2016"
+      ]
     },
     "BOE-A-2016-3539": {
       "idBoe": "BOE-A-2016-3539",
@@ -117919,7 +121402,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "144/2016",
+        "455/2012"
+      ]
     },
     "BOE-A-2016-4443": {
       "idBoe": "BOE-A-2016-4443",
@@ -118100,7 +121588,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "187/2016"
+      ]
     },
     "BOE-A-2016-4953": {
       "idBoe": "BOE-A-2016-4953",
@@ -118281,7 +121773,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "203/2016"
+      ]
     },
     "BOE-A-2008-16387": {
       "idBoe": "BOE-A-2008-16387",
@@ -118462,7 +121958,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1644/2008"
+      ]
     },
     "BOE-A-2010-9994": {
       "idBoe": "BOE-A-2010-9994",
@@ -118571,7 +122071,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "750/2010"
+      ]
     },
     "BOE-A-2007-13023": {
       "idBoe": "BOE-A-2007-13023",
@@ -118620,7 +122124,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "16/2007"
+      ]
     },
     "BOE-A-1986-26182": {
       "idBoe": "BOE-A-1986-26182",
@@ -118699,7 +122207,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "2028/1986"
+      ]
     },
     "BOE-A-2015-7771": {
       "idBoe": "BOE-A-2015-7771",
@@ -118880,7 +122392,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "634/2015"
+      ]
     },
     "BOE-A-2013-3907": {
       "idBoe": "BOE-A-2013-3907",
@@ -119061,7 +122577,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "240/2013"
+      ]
     },
     "BOE-A-1980-18703": {
       "idBoe": "BOE-A-1980-18703",
@@ -119242,7 +122762,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1674/1980"
+      ]
     },
     "BOE-A-2004-21831": {
       "idBoe": "BOE-A-2004-21831",
@@ -119393,7 +122917,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "4/2004"
+      ]
     },
     "BOE-A-2021-6945": {
       "idBoe": "BOE-A-2021-6945",
@@ -119430,7 +122958,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "6/2021",
+        "20/2011"
+      ]
     },
     "BOE-A-2026-9286": {
       "idBoe": "BOE-A-2026-9286",
@@ -119491,7 +123024,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "10/2026"
+      ]
     },
     "BOE-A-2006-22689": {
       "idBoe": "BOE-A-2006-22689",
@@ -119534,7 +123071,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "41/2006"
+      ]
     },
     "BOE-A-2026-10886": {
       "idBoe": "BOE-A-2026-10886",
@@ -119715,7 +123256,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "402/2026"
+      ]
     },
     "BOE-A-2026-9959": {
       "idBoe": "BOE-A-2026-9959",
@@ -119818,7 +123363,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "369/2026"
+      ]
     },
     "BOE-A-1997-5634": {
       "idBoe": "BOE-A-1997-5634",
@@ -119885,7 +123434,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "367/1997"
+      ]
     },
     "BOE-A-2024-7035": {
       "idBoe": "BOE-A-2024-7035",
@@ -120066,7 +123619,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "251/2024"
+      ]
     },
     "BOE-A-2021-10964": {
       "idBoe": "BOE-A-2021-10964",
@@ -120235,7 +123792,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "425/2021"
+      ]
     },
     "BOE-A-2018-3764": {
       "idBoe": "BOE-A-2018-3764",
@@ -120416,7 +123977,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "131/2018"
+      ]
     },
     "BOE-A-2002-3138": {
       "idBoe": "BOE-A-2002-3138",
@@ -120597,7 +124162,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "164/2002"
+      ]
     },
     "BOE-A-2024-18182": {
       "idBoe": "BOE-A-2024-18182",
@@ -120676,7 +124245,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "893/2024"
+      ]
     },
     "BOE-A-2014-12408": {
       "idBoe": "BOE-A-2014-12408",
@@ -120857,7 +124430,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "29/2014"
+      ]
     },
     "BOE-A-2026-7966": {
       "idBoe": "BOE-A-2026-7966",
@@ -120900,7 +124477,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "1/2026",
+        "10/1995"
+      ]
     },
     "BOE-A-2026-7967": {
       "idBoe": "BOE-A-2026-7967",
@@ -120955,7 +124537,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "1/2026"
+      ]
     },
     "BOE-A-2026-7968": {
       "idBoe": "BOE-A-2026-7968",
@@ -121136,7 +124722,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "299/2026"
+      ]
     },
     "BOE-A-2023-2632": {
       "idBoe": "BOE-A-2023-2632",
@@ -121317,7 +124907,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "53/2023"
+      ]
     },
     "BOE-A-2020-17266": {
       "idBoe": "BOE-A-2020-17266",
@@ -121462,7 +125056,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "38/2020"
+      ]
     },
     "BOE-A-2020-9021": {
       "idBoe": "BOE-A-2020-9021",
@@ -121625,7 +125223,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "703/2020"
+      ]
     },
     "BOE-A-2020-4832": {
       "idBoe": "BOE-A-2020-4832",
@@ -121770,7 +125372,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "17/2020"
+      ]
     },
     "BOE-A-2020-16823": {
       "idBoe": "BOE-A-2020-16823",
@@ -121909,7 +125515,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "35/2020"
+      ]
     },
     "BOE-A-2020-13491": {
       "idBoe": "BOE-A-2020-13491",
@@ -121976,7 +125586,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "33/2020"
+      ]
     },
     "BOE-A-2020-11416": {
       "idBoe": "BOE-A-2020-11416",
@@ -122091,7 +125705,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "30/2020"
+      ]
     },
     "BOE-A-2020-11415": {
       "idBoe": "BOE-A-2020-11415",
@@ -122140,7 +125758,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "29/2020"
+      ]
     },
     "BOE-A-1979-870": {
       "idBoe": "BOE-A-1979-870",
@@ -122279,7 +125901,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "87/1978"
+      ]
     },
     "BOE-A-1978-28739": {
       "idBoe": "BOE-A-1978-28739",
@@ -122340,7 +125966,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "36/1978"
+      ]
     },
     "BOE-A-2024-21709": {
       "idBoe": "BOE-A-2024-21709",
@@ -122521,7 +126151,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1093/2024"
+      ]
     },
     "BOE-A-1968-444": {
       "idBoe": "BOE-A-1968-444",
@@ -122636,7 +126270,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "9/1968"
+      ]
     },
     "BOE-A-1964-21509": {
       "idBoe": "BOE-A-1964-21509",
@@ -122817,7 +126455,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "209/1964"
+      ]
     },
     "BOE-A-2024-3795": {
       "idBoe": "BOE-A-2024-3795",
@@ -122914,7 +126556,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "209/2024"
+      ]
     },
     "BOE-A-2025-24011": {
       "idBoe": "BOE-A-2025-24011",
@@ -123095,7 +126741,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1065/2025",
+        "2/2015"
+      ]
     },
     "BOE-A-1988-20883": {
       "idBoe": "BOE-A-1988-20883",
@@ -123276,7 +126927,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "927/1988"
+      ]
     },
     "BOE-A-2026-9880": {
       "idBoe": "BOE-A-2026-9880",
@@ -123421,7 +127076,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "371/2026"
+      ]
     },
     "BOE-A-2018-15406": {
       "idBoe": "BOE-A-2018-15406",
@@ -123602,7 +127261,15 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1180/2018",
+        "57/2002",
+        "862/2009",
+        "931/2010",
+        "601/2016"
+      ]
     },
     "BOE-A-1985-25787": {
       "idBoe": "BOE-A-1985-25787",
@@ -123783,7 +127450,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "2291/1985"
+      ]
     },
     "BOE-A-1957-11398": {
       "idBoe": "BOE-A-1957-11398",
@@ -123844,7 +127515,8 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2
     },
     "BOE-A-2021-6944": {
       "idBoe": "BOE-A-2021-6944",
@@ -123887,7 +127559,14 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "6/2021",
+        "20/2011",
+        "6/1985",
+        "10/1995"
+      ]
     },
     "BOE-A-2021-1350": {
       "idBoe": "BOE-A-2021-1350",
@@ -123942,7 +127621,15 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "1/2021",
+        "1514/2007",
+        "1515/2007",
+        "1159/2010",
+        "1491/2011"
+      ]
     },
     "BOE-A-2020-6472": {
       "idBoe": "BOE-A-2020-6472",
@@ -124045,7 +127732,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "542/2020"
+      ]
     },
     "BOE-A-2006-18375": {
       "idBoe": "BOE-A-2006-18375",
@@ -124148,7 +127839,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1207/2006"
+      ]
     },
     "BOE-A-2025-4821": {
       "idBoe": "BOE-A-2025-4821",
@@ -124329,7 +128024,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "188/2025"
+      ]
     },
     "BOE-A-1986-33252": {
       "idBoe": "BOE-A-1986-33252",
@@ -124510,7 +128209,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "2568/1986"
+      ]
     },
     "BOE-A-1968-1060": {
       "idBoe": "BOE-A-1968-1060",
@@ -124691,7 +128394,13 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "2114/1968",
+        "2131/1963",
+        "3964/1964"
+      ]
     },
     "BOE-A-1976-19786": {
       "idBoe": "BOE-A-1976-19786",
@@ -124872,7 +128581,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "2362/1976"
+      ]
     },
     "BOE-A-1975-8450": {
       "idBoe": "BOE-A-1975-8450",
@@ -125053,7 +128766,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "833/1975",
+        "38/1972"
+      ]
     },
     "BOE-A-2019-1789": {
       "idBoe": "BOE-A-2019-1789",
@@ -125198,7 +128916,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "46/2019"
+      ]
     },
     "BOE-A-1992-24743": {
       "idBoe": "BOE-A-1992-24743",
@@ -125379,7 +129101,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1221/1992"
+      ]
     },
     "BOE-A-2011-17174": {
       "idBoe": "BOE-A-2011-17174",
@@ -125560,7 +129286,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1363/2011"
+      ]
     },
     "BOE-A-2015-8468": {
       "idBoe": "BOE-A-2015-8468",
@@ -125741,7 +129471,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "9/2015"
+      ]
     },
     "BOE-A-2016-6167": {
       "idBoe": "BOE-A-2016-6167",
@@ -125862,7 +129596,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "256/2016"
+      ]
     },
     "BOE-A-2018-10397": {
       "idBoe": "BOE-A-2018-10397",
@@ -125935,7 +129673,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "900/2018",
+        "27/2011"
+      ]
     },
     "BOE-A-2008-18413": {
       "idBoe": "BOE-A-2008-18413",
@@ -126068,7 +129811,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1803/2008",
+        "52/2007"
+      ]
     },
     "BOE-A-2016-9690": {
       "idBoe": "BOE-A-2016-9690",
@@ -126111,7 +129859,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "389/2016"
+      ]
     },
     "BOE-A-2016-4444": {
       "idBoe": "BOE-A-2016-4444",
@@ -126292,7 +130044,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "188/2016"
+      ]
     },
     "BOE-A-2015-13437": {
       "idBoe": "BOE-A-2015-13437",
@@ -126389,7 +130145,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1088/2015"
+      ]
     },
     "BOE-A-2013-7708": {
       "idBoe": "BOE-A-2013-7708",
@@ -126468,7 +130228,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "476/2013"
+      ]
     },
     "BOE-A-2024-15936": {
       "idBoe": "BOE-A-2024-15936",
@@ -126607,7 +130371,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "2/2024"
+      ]
     },
     "BOE-A-2015-11072": {
       "idBoe": "BOE-A-2015-11072",
@@ -126782,7 +130550,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "45/2015"
+      ]
     },
     "BOE-A-2022-14580": {
       "idBoe": "BOE-A-2022-14580",
@@ -126819,7 +130591,15 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "16/2022",
+        "1/2020",
+        "2019/1023",
+        "2017/1132",
+        "ue"
+      ]
     },
     "BOE-A-2013-12323": {
       "idBoe": "BOE-A-2013-12323",
@@ -126868,7 +130648,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "842/2013"
+      ]
     },
     "BOE-A-2024-12861": {
       "idBoe": "BOE-A-2024-12861",
@@ -126971,7 +130755,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "587/2024"
+      ]
     },
     "BOE-A-2022-802": {
       "idBoe": "BOE-A-2022-802",
@@ -127152,7 +130940,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "42/2022"
+      ]
     },
     "BOE-A-2021-16233": {
       "idBoe": "BOE-A-2021-16233",
@@ -127333,7 +131125,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "853/2021"
+      ]
     },
     "BOE-A-2018-3358": {
       "idBoe": "BOE-A-2018-3358",
@@ -127514,7 +131310,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "106/2018"
+      ]
     },
     "BOE-A-2010-3904": {
       "idBoe": "BOE-A-2010-3904",
@@ -127695,7 +131495,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "203/2010"
+      ]
     },
     "BOE-A-2009-13929": {
       "idBoe": "BOE-A-2009-13929",
@@ -127792,7 +131596,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1383/2009"
+      ]
     },
     "BOE-A-2009-1110": {
       "idBoe": "BOE-A-2009-1110",
@@ -127865,7 +131673,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "30/2009"
+      ]
     },
     "BOE-A-2008-3": {
       "idBoe": "BOE-A-2008-3",
@@ -127950,7 +131762,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1574/2007"
+      ]
     },
     "BOE-A-2006-17436": {
       "idBoe": "BOE-A-2006-17436",
@@ -127987,7 +131803,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1113/2006"
+      ]
     },
     "BOE-A-2005-18668": {
       "idBoe": "BOE-A-2005-18668",
@@ -128072,7 +131892,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "20/2005"
+      ]
     },
     "BOE-A-2003-3398": {
       "idBoe": "BOE-A-2003-3398",
@@ -128157,7 +131981,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1424/2002"
+      ]
     },
     "BOE-A-2001-17027": {
       "idBoe": "BOE-A-2001-17027",
@@ -128338,7 +132166,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "949/2001"
+      ]
     },
     "BOE-A-1981-16216": {
       "idBoe": "BOE-A-1981-16216",
@@ -128381,7 +132213,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "30/1981"
+      ]
     },
     "BOE-A-2025-26698": {
       "idBoe": "BOE-A-2025-26698",
@@ -128550,7 +132386,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "10/2025"
+      ]
     },
     "BOE-A-1997-27817": {
       "idBoe": "BOE-A-1997-27817",
@@ -128731,7 +132571,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "2019/1997"
+      ]
     },
     "BOE-A-1997-12854": {
       "idBoe": "BOE-A-1997-12854",
@@ -128870,7 +132714,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "775/1997"
+      ]
     },
     "BOE-A-1996-3834": {
       "idBoe": "BOE-A-1996-3834",
@@ -129051,7 +132899,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "83/1996"
+      ]
     },
     "BOE-A-1995-4152": {
       "idBoe": "BOE-A-1995-4152",
@@ -129094,7 +132946,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "107/1995"
+      ]
     },
     "BOE-A-1995-24262": {
       "idBoe": "BOE-A-1995-24262",
@@ -129275,7 +133131,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "30/1995"
+      ]
     },
     "BOE-A-1992-9509": {
       "idBoe": "BOE-A-1992-9509",
@@ -129330,7 +133190,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "405/1992"
+      ]
     },
     "BOE-A-1988-12909": {
       "idBoe": "BOE-A-1988-12909",
@@ -129373,7 +133237,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "4/1988"
+      ]
     },
     "BOE-A-2015-12889": {
       "idBoe": "BOE-A-2015-12889",
@@ -129554,7 +133422,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1067/2015"
+      ]
     },
     "BOE-A-2022-17105": {
       "idBoe": "BOE-A-2022-17105",
@@ -129675,7 +133547,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "888/2022"
+      ]
     },
     "BOE-A-2006-7319": {
       "idBoe": "BOE-A-2006-7319",
@@ -129832,7 +133708,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "8/2006"
+      ]
     },
     "BOE-A-2021-7352": {
       "idBoe": "BOE-A-2021-7352",
@@ -129983,7 +133863,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "309/2021"
+      ]
     },
     "BOE-A-2019-1782": {
       "idBoe": "BOE-A-2019-1782",
@@ -130044,7 +133928,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "3/2019"
+      ]
     },
     "BOE-A-2019-16862": {
       "idBoe": "BOE-A-2019-16862",
@@ -130081,7 +133969,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "17/2019"
+      ]
     },
     "BOE-A-2019-6299": {
       "idBoe": "BOE-A-2019-6299",
@@ -130184,7 +134076,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "309/2019",
+        "5/2019"
+      ]
     },
     "BOE-A-1962-24365": {
       "idBoe": "BOE-A-1962-24365",
@@ -130365,7 +134262,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "60/1962"
+      ]
     },
     "BOE-A-2011-16749": {
       "idBoe": "BOE-A-2011-16749",
@@ -130408,7 +134309,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1359/2011"
+      ]
     },
     "BOE-A-2022-9837": {
       "idBoe": "BOE-A-2022-9837",
@@ -130481,7 +134386,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "9/2022"
+      ]
     },
     "BOE-A-2022-16582": {
       "idBoe": "BOE-A-2022-16582",
@@ -130662,7 +134571,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "853/2022"
+      ]
     },
     "BOE-A-2022-12926": {
       "idBoe": "BOE-A-2022-12926",
@@ -130705,7 +134618,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "15/2022"
+      ]
     },
     "BOE-A-2022-11392": {
       "idBoe": "BOE-A-2022-11392",
@@ -130742,7 +134659,13 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "14/2022",
+        "19/2013",
+        "pyme"
+      ]
     },
     "BOE-A-2021-6879": {
       "idBoe": "BOE-A-2021-6879",
@@ -130845,7 +134768,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "298/2021"
+      ]
     },
     "BOE-A-1980-11021": {
       "idBoe": "BOE-A-1980-11021",
@@ -130912,7 +134839,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1025/1980"
+      ]
     },
     "BOE-A-2015-1235": {
       "idBoe": "BOE-A-2015-1235",
@@ -131009,7 +134940,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "69/2015"
+      ]
     },
     "BOE-A-2015-11427": {
       "idBoe": "BOE-A-2015-11427",
@@ -131190,7 +135125,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "948/2015"
+      ]
     },
     "BOE-A-2026-7442": {
       "idBoe": "BOE-A-2026-7442",
@@ -131371,7 +135310,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "264/2026"
+      ]
     },
     "BOE-A-2014-13362": {
       "idBoe": "BOE-A-2014-13362",
@@ -131462,7 +135405,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1056/2014"
+      ]
     },
     "BOE-A-2013-11728": {
       "idBoe": "BOE-A-2013-11728",
@@ -131577,7 +135524,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "870/2013"
+      ]
     },
     "BOE-A-2011-4817": {
       "idBoe": "BOE-A-2011-4817",
@@ -131692,7 +135643,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "186/2011"
+      ]
     },
     "BOE-A-2011-4038": {
       "idBoe": "BOE-A-2011-4038",
@@ -131825,7 +135780,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "187/2011"
+      ]
     },
     "BOE-A-2020-17274": {
       "idBoe": "BOE-A-2020-17274",
@@ -131922,7 +135881,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1085/2020",
+        "1147/2011"
+      ]
     },
     "BOE-A-2020-8296": {
       "idBoe": "BOE-A-2020-8296",
@@ -132031,7 +135995,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "687/2020"
+      ]
     },
     "BOE-A-2001-7425": {
       "idBoe": "BOE-A-2001-7425",
@@ -132086,7 +136054,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "349/2001"
+      ]
     },
     "BOE-A-2009-18004": {
       "idBoe": "BOE-A-2009-18004",
@@ -132267,7 +136239,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "15/2009"
+      ]
     },
     "BOE-A-1990-15103": {
       "idBoe": "BOE-A-1990-15103",
@@ -132376,7 +136352,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "822/1990"
+      ]
     },
     "BOE-A-2013-13616": {
       "idBoe": "BOE-A-2013-13616",
@@ -132557,7 +136537,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "22/2013"
+      ]
     },
     "BOE-A-2020-5899": {
       "idBoe": "BOE-A-2020-5899",
@@ -132612,7 +136596,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "558/2020"
+      ]
     },
     "BOE-A-2020-15393": {
       "idBoe": "BOE-A-2020-15393",
@@ -132685,7 +136673,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1050/2020"
+      ]
     },
     "BOE-A-2020-11417": {
       "idBoe": "BOE-A-2020-11417",
@@ -132812,7 +136804,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "31/2020"
+      ]
     },
     "BOE-A-2020-2110": {
       "idBoe": "BOE-A-2020-2110",
@@ -132957,7 +136953,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "306/2020"
+      ]
     },
     "BOE-A-2020-4666": {
       "idBoe": "BOE-A-2020-4666",
@@ -133102,7 +137102,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "448/2020"
+      ]
     },
     "BOE-A-2011-20638": {
       "idBoe": "BOE-A-2011-20638",
@@ -133217,7 +137221,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "20/2011"
+      ]
     },
     "BOE-A-2009-20765": {
       "idBoe": "BOE-A-2009-20765",
@@ -133398,7 +137406,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "26/2009"
+      ]
     },
     "BOE-A-2008-591": {
       "idBoe": "BOE-A-2008-591",
@@ -133579,7 +137591,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1730/2007"
+      ]
     },
     "BOE-A-1999-10035": {
       "idBoe": "BOE-A-1999-10035",
@@ -133718,7 +137734,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "14/1999"
+      ]
     },
     "BOE-A-2010-17861": {
       "idBoe": "BOE-A-2010-17861",
@@ -133899,7 +137919,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1440/2010"
+      ]
     },
     "BOE-A-2026-5877": {
       "idBoe": "BOE-A-2026-5877",
@@ -134002,7 +138026,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "191/2026"
+      ]
     },
     "BOE-A-1997-5789": {
       "idBoe": "BOE-A-1997-5789",
@@ -134123,7 +138151,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "251/1997"
+      ]
     },
     "BOE-A-1964-7544": {
       "idBoe": "BOE-A-1964-7544",
@@ -134304,7 +138336,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "25/1964"
+      ]
     },
     "BOE-A-1995-25444": {
       "idBoe": "BOE-A-1995-25444",
@@ -134485,7 +138521,14 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 5,
+      "alias": [
+        "cp",
+        "codigo penal",
+        "lo 10/1995",
+        "10/1995"
+      ]
     },
     "BOE-A-1882-6036": {
       "idBoe": "BOE-A-1882-6036",
@@ -134666,7 +138709,13 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 5,
+      "alias": [
+        "lecrim",
+        "lcrim",
+        "enjuiciamiento criminal"
+      ]
     },
     "BOE-A-2007-21492": {
       "idBoe": "BOE-A-2007-21492",
@@ -134805,7 +138854,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "44/2007"
+      ]
     },
     "BOE-A-1990-30735": {
       "idBoe": "BOE-A-1990-30735",
@@ -134986,7 +139039,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "20/1990"
+      ]
     },
     "BOE-A-1994-10830": {
       "idBoe": "BOE-A-1994-10830",
@@ -135167,7 +139224,8 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2
     },
     "BOE-A-2025-7097": {
       "idBoe": "BOE-A-2025-7097",
@@ -135336,7 +139394,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "265/2025"
+      ]
     },
     "BOE-A-2026-5713": {
       "idBoe": "BOE-A-2026-5713",
@@ -135439,7 +139501,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "179/2026",
+        "1721/2007"
+      ]
     },
     "BOE-A-2026-5714": {
       "idBoe": "BOE-A-2026-5714",
@@ -135494,7 +139561,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "180/2026"
+      ]
     },
     "BOE-A-2023-17169": {
       "idBoe": "BOE-A-2023-17169",
@@ -135573,7 +139644,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "697/2023"
+      ]
     },
     "BOE-A-2001-16975": {
       "idBoe": "BOE-A-2001-16975",
@@ -135718,7 +139793,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "946/2001"
+      ]
     },
     "BOE-A-2023-16650": {
       "idBoe": "BOE-A-2023-16650",
@@ -135899,7 +139978,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "674/2023"
+      ]
     },
     "BOE-A-2007-19488": {
       "idBoe": "BOE-A-2007-19488",
@@ -136080,7 +140163,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1390/2007"
+      ]
     },
     "BOE-A-2010-14304": {
       "idBoe": "BOE-A-2010-14304",
@@ -136159,7 +140246,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1160/2010"
+      ]
     },
     "BOE-A-2024-13418": {
       "idBoe": "BOE-A-2024-13418",
@@ -136226,7 +140317,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "610/2024"
+      ]
     },
     "BOE-A-2008-4730": {
       "idBoe": "BOE-A-2008-4730",
@@ -136311,7 +140406,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "330/2008"
+      ]
     },
     "BOE-A-2008-20744": {
       "idBoe": "BOE-A-2008-20744",
@@ -136492,7 +140591,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "2/2008"
+      ]
     },
     "BOE-A-2006-13555": {
       "idBoe": "BOE-A-2006-13555",
@@ -136673,7 +140776,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "30/2006"
+      ]
     },
     "BOE-A-2024-519": {
       "idBoe": "BOE-A-2024-519",
@@ -136746,7 +140853,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1/2024"
+      ]
     },
     "BOE-A-2007-19321": {
       "idBoe": "BOE-A-2007-19321",
@@ -136927,7 +141038,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "32/2007"
+      ]
     },
     "BOE-A-2021-20371": {
       "idBoe": "BOE-A-2021-20371",
@@ -136976,7 +141091,13 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "986/2021",
+        "cites",
+        "ce"
+      ]
     },
     "BOE-A-2007-22440": {
       "idBoe": "BOE-A-2007-22440",
@@ -137067,7 +141188,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "56/2007"
+      ]
     },
     "BOE-A-2026-4518": {
       "idBoe": "BOE-A-2026-4518",
@@ -137248,7 +141373,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "141/2026"
+      ]
     },
     "BOE-A-2026-4520": {
       "idBoe": "BOE-A-2026-4520",
@@ -137315,7 +141444,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "143/2026"
+      ]
     },
     "BOE-A-2012-14696": {
       "idBoe": "BOE-A-2012-14696",
@@ -137496,7 +141629,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1619/2012"
+      ]
     },
     "BOE-A-2026-2548": {
       "idBoe": "BOE-A-2026-2548",
@@ -137545,7 +141682,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "3/2026"
+      ]
     },
     "BOE-A-2022-15818": {
       "idBoe": "BOE-A-2022-15818",
@@ -137678,7 +141819,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "18/2022"
+      ]
     },
     "BOE-A-1980-21166": {
       "idBoe": "BOE-A-1980-21166",
@@ -137859,7 +142004,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "8/1980"
+      ]
     },
     "BOE-A-2003-21616": {
       "idBoe": "BOE-A-2003-21616",
@@ -138040,7 +142189,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "49/2003"
+      ]
     },
     "BOE-A-1990-9664": {
       "idBoe": "BOE-A-1990-9664",
@@ -138221,7 +142374,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "500/1990",
+        "39/1988"
+      ]
     },
     "BOE-A-1991-14392": {
       "idBoe": "BOE-A-1991-14392",
@@ -138402,7 +142560,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "19/1991"
+      ]
     },
     "BOE-A-2022-15764": {
       "idBoe": "BOE-A-2022-15764",
@@ -138469,7 +142631,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "789/2022"
+      ]
     },
     "BOE-A-2020-6838": {
       "idBoe": "BOE-A-2020-6838",
@@ -138596,7 +142762,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "24/2020"
+      ]
     },
     "BOE-A-2018-13593": {
       "idBoe": "BOE-A-2018-13593",
@@ -138753,7 +142923,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "15/2018"
+      ]
     },
     "BOE-A-1991-7271": {
       "idBoe": "BOE-A-1991-7271",
@@ -138838,7 +143012,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "358/1991"
+      ]
     },
     "BOE-A-2025-1560": {
       "idBoe": "BOE-A-2025-1560",
@@ -139019,7 +143197,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1/2025"
+      ]
     },
     "BOE-A-2020-15394": {
       "idBoe": "BOE-A-2020-15394",
@@ -139200,7 +143382,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1051/2020"
+      ]
     },
     "BOE-A-2003-7527": {
       "idBoe": "BOE-A-2003-7527",
@@ -139381,7 +143567,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "375/2003"
+      ]
     },
     "BOE-A-2004-4163": {
       "idBoe": "BOE-A-2004-4163",
@@ -139562,7 +143752,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "1/2004"
+      ]
     },
     "BOE-A-2021-11473": {
       "idBoe": "BOE-A-2021-11473",
@@ -139707,7 +143901,13 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "11/2021",
+        "2016/1164",
+        "ue"
+      ]
     },
     "BOE-A-2015-14283": {
       "idBoe": "BOE-A-2015-14283",
@@ -139852,7 +144052,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1173/2015"
+      ]
     },
     "BOE-A-2026-3215": {
       "idBoe": "BOE-A-2026-3215",
@@ -140033,7 +144237,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "90/2026"
+      ]
     },
     "BOE-A-2015-3439": {
       "idBoe": "BOE-A-2015-3439",
@@ -140070,7 +144278,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "1/2015",
+        "10/1995"
+      ]
     },
     "BOE-A-2015-9735": {
       "idBoe": "BOE-A-2015-9735",
@@ -140137,7 +144350,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "31/2015"
+      ]
     },
     "BOE-A-2018-16903": {
       "idBoe": "BOE-A-2018-16903",
@@ -140258,7 +144475,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1398/2018",
+        "1/1996"
+      ]
     },
     "BOE-A-2019-11398": {
       "idBoe": "BOE-A-2019-11398",
@@ -140439,7 +144661,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "470/2019"
+      ]
     },
     "BOE-A-2019-5569": {
       "idBoe": "BOE-A-2019-5569",
@@ -140506,7 +144732,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "259/2019"
+      ]
     },
     "BOE-A-2019-2557": {
       "idBoe": "BOE-A-2019-2557",
@@ -140597,7 +144827,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "79/2019"
+      ]
     },
     "BOE-A-1978-14187": {
       "idBoe": "BOE-A-1978-14187",
@@ -140676,7 +144910,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1169/1978"
+      ]
     },
     "BOE-A-2002-1097": {
       "idBoe": "BOE-A-2002-1097",
@@ -140713,7 +144951,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "57/2002"
+      ]
     },
     "BOE-A-2014-1331": {
       "idBoe": "BOE-A-2014-1331",
@@ -140888,7 +145130,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "81/2014",
+        "1718/2010"
+      ]
     },
     "BOE-A-1997-11825": {
       "idBoe": "BOE-A-1997-11825",
@@ -141069,7 +145316,13 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "705/1997",
+        "38/1994",
+        "13/1996"
+      ]
     },
     "BOE-A-2019-2979": {
       "idBoe": "BOE-A-2019-2979",
@@ -141250,7 +145503,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "95/2019"
+      ]
     },
     "BOE-A-1994-28964": {
       "idBoe": "BOE-A-1994-28964",
@@ -141371,7 +145628,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "38/1994"
+      ]
     },
     "BOE-A-2015-1161": {
       "idBoe": "BOE-A-2015-1161",
@@ -141552,7 +145813,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "66/2015",
+        "12/2013"
+      ]
     },
     "BOE-A-2024-25207": {
       "idBoe": "BOE-A-2024-25207",
@@ -141721,7 +145987,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1219/2024"
+      ]
     },
     "BOE-A-2013-8554": {
       "idBoe": "BOE-A-2013-8554",
@@ -141902,7 +146172,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "12/2013"
+      ]
     },
     "BOE-A-2023-4513": {
       "idBoe": "BOE-A-2023-4513",
@@ -142083,7 +146357,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "2/2023"
+      ]
     },
     "BOE-A-2026-2725": {
       "idBoe": "BOE-A-2026-2725",
@@ -142138,7 +146416,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "66/2026"
+      ]
     },
     "BOE-A-2026-2726": {
       "idBoe": "BOE-A-2026-2726",
@@ -142319,7 +146601,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "67/2026"
+      ]
     },
     "BOE-A-2019-18425": {
       "idBoe": "BOE-A-2019-18425",
@@ -142500,7 +146786,14 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "736/2019",
+        "778/2012",
+        "84/2015",
+        "10/2014"
+      ]
     },
     "BOE-A-2019-16636": {
       "idBoe": "BOE-A-2019-16636",
@@ -142621,7 +146914,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "629/2019"
+      ]
     },
     "BOE-A-2019-15790": {
       "idBoe": "BOE-A-2019-15790",
@@ -142694,7 +146991,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "14/2019"
+      ]
     },
     "BOE-A-2019-6607": {
       "idBoe": "BOE-A-2019-6607",
@@ -142875,7 +147176,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "284/2019"
+      ]
     },
     "BOE-A-2008-821": {
       "idBoe": "BOE-A-2008-821",
@@ -143056,7 +147361,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1721/2007"
+      ]
     },
     "BOE-A-1998-27047": {
       "idBoe": "BOE-A-1998-27047",
@@ -143237,7 +147546,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "2486/1998"
+      ]
     },
     "BOE-A-1997-20259": {
       "idBoe": "BOE-A-1997-20259",
@@ -143418,7 +147731,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1424/1997"
+      ]
     },
     "BOE-A-2015-2670": {
       "idBoe": "BOE-A-2015-2670",
@@ -143539,7 +147856,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "123/2015"
+      ]
     },
     "BOE-A-2012-13647": {
       "idBoe": "BOE-A-2012-13647",
@@ -143636,7 +147957,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1506/2012"
+      ]
     },
     "BOE-A-2012-10477": {
       "idBoe": "BOE-A-2012-10477",
@@ -143721,7 +148046,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1192/2012"
+      ]
     },
     "BOE-A-2022-16402": {
       "idBoe": "BOE-A-2022-16402",
@@ -143806,7 +148135,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "765/2022",
+        "ulm"
+      ]
     },
     "BOE-A-1960-10905": {
       "idBoe": "BOE-A-1960-10905",
@@ -143987,7 +148321,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "48/1960"
+      ]
     },
     "BOE-A-2018-10752": {
       "idBoe": "BOE-A-2018-10752",
@@ -144030,7 +148368,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "7/2018"
+      ]
     },
     "BOE-A-1990-2613": {
       "idBoe": "BOE-A-1990-2613",
@@ -144163,7 +148505,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "110/1990"
+      ]
     },
     "BOE-A-1996-754": {
       "idBoe": "BOE-A-1996-754",
@@ -144290,7 +148636,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "5/1996"
+      ]
     },
     "BOE-A-1995-26716": {
       "idBoe": "BOE-A-1995-26716",
@@ -144471,7 +148821,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1993/1995"
+      ]
     },
     "BOE-A-1992-7937": {
       "idBoe": "BOE-A-1992-7937",
@@ -144622,7 +148976,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "332/1992"
+      ]
     },
     "BOE-A-1982-19295": {
       "idBoe": "BOE-A-1982-19295",
@@ -144743,7 +149101,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1707/1982"
+      ]
     },
     "BOE-A-1992-260": {
       "idBoe": "BOE-A-1992-260",
@@ -144804,7 +149166,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1928/1991",
+        "17/1989"
+      ]
     },
     "BOE-A-1983-6190": {
       "idBoe": "BOE-A-1983-6190",
@@ -144985,7 +149352,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "1/1983"
+      ]
     },
     "BOE-A-1991-30903": {
       "idBoe": "BOE-A-1991-30903",
@@ -145166,7 +149537,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "31/1991"
+      ]
     },
     "BOE-A-2000-641": {
       "idBoe": "BOE-A-2000-641",
@@ -145347,7 +149722,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "5/2000"
+      ]
     },
     "BOE-A-2015-7391": {
       "idBoe": "BOE-A-2015-7391",
@@ -145528,7 +149907,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "15/2015"
+      ]
     },
     "BOE-A-1998-16718": {
       "idBoe": "BOE-A-1998-16718",
@@ -145709,7 +150092,15 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 5,
+      "alias": [
+        "ljca",
+        "contencioso",
+        "contencioso administrativo",
+        "ley 29/1998",
+        "29/1998"
+      ]
     },
     "BOE-A-1991-30763": {
       "idBoe": "BOE-A-1991-30763",
@@ -145842,7 +150233,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1816/1991"
+      ]
     },
     "BOE-A-1991-28791": {
       "idBoe": "BOE-A-1991-28791",
@@ -145927,7 +150322,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1680/1991",
+        "16/1985"
+      ]
     },
     "BOE-A-2024-21127": {
       "idBoe": "BOE-A-2024-21127",
@@ -146000,7 +150400,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1061/2024"
+      ]
     },
     "BOE-A-1991-16269": {
       "idBoe": "BOE-A-1991-16269",
@@ -146181,7 +150585,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "986/1991"
+      ]
     },
     "BOE-A-2026-1483": {
       "idBoe": "BOE-A-2026-1483",
@@ -146230,7 +150638,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "38/2026"
+      ]
     },
     "BOE-A-2025-10488": {
       "idBoe": "BOE-A-2025-10488",
@@ -146393,7 +150805,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "402/2025"
+      ]
     },
     "BOE-A-1983-12484": {
       "idBoe": "BOE-A-1983-12484",
@@ -146514,7 +150930,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1064/1983"
+      ]
     },
     "BOE-A-2018-13179": {
       "idBoe": "BOE-A-2018-13179",
@@ -146551,7 +150971,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "13/2018",
+        "16/1987"
+      ]
     },
     "BOE-A-2019-4668": {
       "idBoe": "BOE-A-2019-4668",
@@ -146612,7 +151037,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "9/2019",
+        "14/1994"
+      ]
     },
     "BOE-A-1991-15126": {
       "idBoe": "BOE-A-1991-15126",
@@ -146697,7 +151127,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "896/1991"
+      ]
     },
     "BOE-A-2024-15212": {
       "idBoe": "BOE-A-2024-15212",
@@ -146806,7 +151240,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "717/2024"
+      ]
     },
     "BOE-A-2020-4208": {
       "idBoe": "BOE-A-2020-4208",
@@ -146987,7 +151425,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "11/2020"
+      ]
     },
     "BOE-A-2021-9560": {
       "idBoe": "BOE-A-2021-9560",
@@ -147036,7 +151478,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "401/2021",
+        "11/2020"
+      ]
     },
     "BOE-A-2020-16824": {
       "idBoe": "BOE-A-2020-16824",
@@ -147085,7 +151532,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "37/2020"
+      ]
     },
     "BOE-A-1996-4945": {
       "idBoe": "BOE-A-1996-4945",
@@ -147266,7 +151717,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "145/1996"
+      ]
     },
     "BOE-A-1998-6697": {
       "idBoe": "BOE-A-1998-6697",
@@ -147423,7 +151878,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "389/1998"
+      ]
     },
     "BOE-A-2011-10133": {
       "idBoe": "BOE-A-2011-10133",
@@ -147592,7 +152051,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "800/2011"
+      ]
     },
     "BOE-A-2014-7651": {
       "idBoe": "BOE-A-2014-7651",
@@ -147713,7 +152176,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "623/2014"
+      ]
     },
     "BOE-A-1982-13243": {
       "idBoe": "BOE-A-1982-13243",
@@ -147750,7 +152217,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1124/1982"
+      ]
     },
     "BOE-A-2019-6994": {
       "idBoe": "BOE-A-2019-6994",
@@ -147871,7 +152342,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "308/2019"
+      ]
     },
     "BOE-A-2010-12625": {
       "idBoe": "BOE-A-2010-12625",
@@ -147962,7 +152437,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1004/2010",
+        "8/2009"
+      ]
     },
     "BOE-A-2025-9738": {
       "idBoe": "BOE-A-2025-9738",
@@ -148041,7 +152521,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "351/2025"
+      ]
     },
     "BOE-A-2017-1749": {
       "idBoe": "BOE-A-2017-1749",
@@ -148162,7 +152646,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "72/2017"
+      ]
     },
     "BOE-A-2014-6435": {
       "idBoe": "BOE-A-2014-6435",
@@ -148343,7 +152831,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "474/2014"
+      ]
     },
     "BOE-A-1967-16485": {
       "idBoe": "BOE-A-1967-16485",
@@ -148386,7 +152878,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "2484/1967"
+      ]
     },
     "BOE-A-1988-25809": {
       "idBoe": "BOE-A-1988-25809",
@@ -148561,7 +153057,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1338/1988"
+      ]
     },
     "BOE-A-2012-5529": {
       "idBoe": "BOE-A-2012-5529",
@@ -148658,7 +153158,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "661/2012"
+      ]
     },
     "BOE-A-2016-11953": {
       "idBoe": "BOE-A-2016-11953",
@@ -148761,7 +153265,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "679/2016"
+      ]
     },
     "BOE-A-1988-11386": {
       "idBoe": "BOE-A-1988-11386",
@@ -148894,7 +153402,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "434/1988"
+      ]
     },
     "BOE-A-1998-29658": {
       "idBoe": "BOE-A-1998-29658",
@@ -149051,7 +153563,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "2668/1998"
+      ]
     },
     "BOE-A-2023-11022": {
       "idBoe": "BOE-A-2023-11022",
@@ -149232,7 +153748,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "11/2023",
+        "12/2011"
+      ]
     },
     "BOE-A-2024-15937": {
       "idBoe": "BOE-A-2024-15937",
@@ -149413,7 +153934,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "2/2024"
+      ]
     },
     "BOE-A-2011-8222": {
       "idBoe": "BOE-A-2011-8222",
@@ -149594,7 +154119,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "9/2011"
+      ]
     },
     "BOE-A-1990-31117": {
       "idBoe": "BOE-A-1990-31117",
@@ -149775,7 +154304,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "28/1990"
+      ]
     },
     "BOE-A-2023-6082": {
       "idBoe": "BOE-A-2023-6082",
@@ -149956,7 +154489,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "158/2023"
+      ]
     },
     "BOE-A-2025-15425": {
       "idBoe": "BOE-A-2025-15425",
@@ -150047,7 +154584,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "531/2025"
+      ]
     },
     "BOE-A-1990-30736": {
       "idBoe": "BOE-A-1990-30736",
@@ -150114,7 +154655,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "21/1990"
+      ]
     },
     "BOE-A-2020-14368": {
       "idBoe": "BOE-A-2020-14368",
@@ -150205,7 +154750,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "34/2020"
+      ]
     },
     "BOE-A-1988-25427": {
       "idBoe": "BOE-A-1988-25427",
@@ -150278,7 +154827,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1313/1988"
+      ]
     },
     "BOE-A-2004-18910": {
       "idBoe": "BOE-A-2004-18910",
@@ -150459,7 +155012,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "7/2004"
+      ]
     },
     "BOE-A-2007-13024": {
       "idBoe": "BOE-A-2007-13024",
@@ -150496,7 +155053,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "17/2007",
+        "54/1997"
+      ]
     },
     "BOE-A-2020-17264": {
       "idBoe": "BOE-A-2020-17264",
@@ -150533,7 +155095,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "3/2020",
+        "2/2006"
+      ]
     },
     "BOE-A-2020-6232": {
       "idBoe": "BOE-A-2020-6232",
@@ -150582,7 +155149,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "22/2020"
+      ]
     },
     "BOE-A-2011-12628": {
       "idBoe": "BOE-A-2011-12628",
@@ -150763,7 +155334,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "20/2011"
+      ]
     },
     "BOE-A-1984-17387": {
       "idBoe": "BOE-A-1984-17387",
@@ -150944,7 +155519,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "30/1984"
+      ]
     },
     "BOE-A-1992-18325": {
       "idBoe": "BOE-A-1992-18325",
@@ -151101,7 +155680,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "851/1992"
+      ]
     },
     "BOE-A-1997-25340": {
       "idBoe": "BOE-A-1997-25340",
@@ -151282,7 +155865,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "54/1997"
+      ]
     },
     "BOE-A-2010-20055": {
       "idBoe": "BOE-A-2010-20055",
@@ -151463,7 +156050,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1737/2010"
+      ]
     },
     "BOE-A-2020-15876": {
       "idBoe": "BOE-A-2020-15876",
@@ -151596,7 +156187,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1089/2020"
+      ]
     },
     "BOE-A-2014-4328": {
       "idBoe": "BOE-A-2014-4328",
@@ -151687,7 +156282,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "8/2014"
+      ]
     },
     "BOE-A-2005-4573": {
       "idBoe": "BOE-A-2005-4573",
@@ -151868,7 +156467,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "307/2005"
+      ]
     },
     "BOE-A-2004-18911": {
       "idBoe": "BOE-A-2004-18911",
@@ -152049,7 +156652,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "8/2004"
+      ]
     },
     "BOE-A-2011-6550": {
       "idBoe": "BOE-A-2011-6550",
@@ -152134,7 +156741,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "4/2011",
+        "icex"
+      ]
     },
     "BOE-A-2022-12925": {
       "idBoe": "BOE-A-2022-12925",
@@ -152315,7 +156927,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "14/2022"
+      ]
     },
     "BOE-A-2011-7630": {
       "idBoe": "BOE-A-2011-7630",
@@ -152454,7 +157070,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "8/2011"
+      ]
     },
     "BOE-A-2011-8849": {
       "idBoe": "BOE-A-2011-8849",
@@ -152635,7 +157255,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "704/2011"
+      ]
     },
     "BOE-A-2003-20257": {
       "idBoe": "BOE-A-2003-20257",
@@ -152678,7 +157302,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1348/2003"
+      ]
     },
     "BOE-A-2025-27007": {
       "idBoe": "BOE-A-2025-27007",
@@ -152841,7 +157469,13 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1186/2025",
+        "24/2015",
+        "316/2017"
+      ]
     },
     "BOE-A-2025-27011": {
       "idBoe": "BOE-A-2025-27011",
@@ -153022,7 +157656,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1190/2025"
+      ]
     },
     "BOE-A-2001-20850": {
       "idBoe": "BOE-A-2001-20850",
@@ -153119,7 +157757,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1164/2001"
+      ]
     },
     "BOE-A-1990-24962": {
       "idBoe": "BOE-A-1990-24962",
@@ -153228,7 +157870,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1234/1990"
+      ]
     },
     "BOE-A-2000-17213": {
       "idBoe": "BOE-A-2000-17213",
@@ -153301,7 +157947,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1643/2000"
+      ]
     },
     "BOE-A-1983-33957": {
       "idBoe": "BOE-A-1983-33957",
@@ -153350,7 +158000,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "29/1983"
+      ]
     },
     "BOE-A-2021-5650": {
       "idBoe": "BOE-A-2021-5650",
@@ -153459,7 +158113,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "158/2021"
+      ]
     },
     "BOE-A-1996-1578": {
       "idBoe": "BOE-A-1996-1578",
@@ -153640,7 +158298,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "2188/1995"
+      ]
     },
     "BOE-A-1996-1072": {
       "idBoe": "BOE-A-1996-1072",
@@ -153821,7 +158483,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "7/1996"
+      ]
     },
     "BOE-A-2014-2749": {
       "idBoe": "BOE-A-2014-2749",
@@ -154002,7 +158668,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "162/2014"
+      ]
     },
     "BOE-A-2024-3797": {
       "idBoe": "BOE-A-2024-3797",
@@ -154063,7 +158733,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "211/2024"
+      ]
     },
     "BOE-A-1989-23009": {
       "idBoe": "BOE-A-1989-23009",
@@ -154160,7 +158834,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1160/1989"
+      ]
     },
     "BOE-A-2023-6083": {
       "idBoe": "BOE-A-2023-6083",
@@ -154221,7 +158899,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "159/2023"
+      ]
     },
     "BOE-A-2000-4698": {
       "idBoe": "BOE-A-2000-4698",
@@ -154288,7 +158970,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "348/2000"
+      ]
     },
     "BOE-A-2020-3824": {
       "idBoe": "BOE-A-2020-3824",
@@ -154469,7 +159155,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "8/2020"
+      ]
     },
     "BOE-A-2005-3241": {
       "idBoe": "BOE-A-2005-3241",
@@ -154602,7 +159292,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "179/2005"
+      ]
     },
     "BOE-A-2020-17265": {
       "idBoe": "BOE-A-2020-17265",
@@ -154639,7 +159333,13 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "10/2020",
+        "58/2003",
+        "ue"
+      ]
     },
     "BOE-A-2026-2727": {
       "idBoe": "BOE-A-2026-2727",
@@ -154712,7 +159412,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "69/2026"
+      ]
     },
     "BOE-A-2007-18391": {
       "idBoe": "BOE-A-2007-18391",
@@ -154893,7 +159597,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "11/2007"
+      ]
     },
     "BOE-A-2012-15595": {
       "idBoe": "BOE-A-2012-15595",
@@ -155074,7 +159782,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "12/2012"
+      ]
     },
     "BOE-A-2019-6995": {
       "idBoe": "BOE-A-2019-6995",
@@ -155255,7 +159967,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "312/2019"
+      ]
     },
     "BOE-A-2021-21653": {
       "idBoe": "BOE-A-2021-21653",
@@ -155436,7 +160152,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "22/2021"
+      ]
     },
     "BOE-A-1994-28967": {
       "idBoe": "BOE-A-1994-28967",
@@ -155617,7 +160337,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "41/1994"
+      ]
     },
     "BOE-A-2024-27148": {
       "idBoe": "BOE-A-2024-27148",
@@ -155690,7 +160414,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1225/2024"
+      ]
     },
     "BOE-A-1993-31087": {
       "idBoe": "BOE-A-1993-31087",
@@ -155871,7 +160599,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "21/1993"
+      ]
     },
     "BOE-A-1988-29563": {
       "idBoe": "BOE-A-1988-29563",
@@ -156052,7 +160784,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "37/1988"
+      ]
     },
     "BOE-A-1989-17832": {
       "idBoe": "BOE-A-1989-17832",
@@ -156197,7 +160933,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "19/1989",
+        "cee"
+      ]
     },
     "BOE-A-2020-14205": {
       "idBoe": "BOE-A-2020-14205",
@@ -156378,7 +161119,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "7/2020"
+      ]
     },
     "BOE-A-1988-29621": {
       "idBoe": "BOE-A-1988-29621",
@@ -156451,7 +161196,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "7/1988"
+      ]
     },
     "BOE-A-2025-26699": {
       "idBoe": "BOE-A-2025-26699",
@@ -156518,7 +161267,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1187/2025"
+      ]
     },
     "BOE-A-2013-10074": {
       "idBoe": "BOE-A-2013-10074",
@@ -156699,7 +161452,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "14/2013"
+      ]
     },
     "BOE-A-2004-1437": {
       "idBoe": "BOE-A-2004-1437",
@@ -156766,7 +161523,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "112/2004"
+      ]
     },
     "BOE-A-2025-15424": {
       "idBoe": "BOE-A-2025-15424",
@@ -156809,7 +161570,13 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "5/2025",
+        "8/2004",
+        "20/2015"
+      ]
     },
     "BOE-A-2014-2219": {
       "idBoe": "BOE-A-2014-2219",
@@ -156906,7 +161673,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "1/2014"
+      ]
     },
     "BOE-A-1995-608": {
       "idBoe": "BOE-A-1995-608",
@@ -157087,7 +161858,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "2364/1994"
+      ]
     },
     "BOE-A-2014-3649": {
       "idBoe": "BOE-A-2014-3649",
@@ -157268,7 +162043,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "5/2014"
+      ]
     },
     "BOE-A-2025-15653": {
       "idBoe": "BOE-A-2025-15653",
@@ -157383,7 +162162,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "676/2025"
+      ]
     },
     "BOE-A-2018-12699": {
       "idBoe": "BOE-A-2018-12699",
@@ -157534,7 +162317,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1112/2018"
+      ]
     },
     "BOE-A-2020-5315": {
       "idBoe": "BOE-A-2020-5315",
@@ -157637,7 +162424,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "19/2020"
+      ]
     },
     "BOE-A-2006-20369": {
       "idBoe": "BOE-A-2006-20369",
@@ -157740,7 +162531,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1300/2006"
+      ]
     },
     "BOE-A-1988-11074": {
       "idBoe": "BOE-A-1988-11074",
@@ -157837,7 +162632,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "11/1988"
+      ]
     },
     "BOE-A-1989-23964": {
       "idBoe": "BOE-A-1989-23964",
@@ -157892,7 +162691,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1219/1989"
+      ]
     },
     "BOE-A-1974-1520": {
       "idBoe": "BOE-A-1974-1520",
@@ -157977,7 +162780,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "2615/1974"
+      ]
     },
     "BOE-A-2007-20635": {
       "idBoe": "BOE-A-2007-20635",
@@ -158158,7 +162965,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "14/2007"
+      ]
     },
     "BOE-A-1984-6194": {
       "idBoe": "BOE-A-1984-6194",
@@ -158339,7 +163150,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "494/1984"
+      ]
     },
     "BOE-A-1987-28141": {
       "idBoe": "BOE-A-1987-28141",
@@ -158520,7 +163335,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "29/1987"
+      ]
     },
     "BOE-A-1987-16791": {
       "idBoe": "BOE-A-1987-16791",
@@ -158701,7 +163520,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "4/1987"
+      ]
     },
     "BOE-A-2020-17339": {
       "idBoe": "BOE-A-2020-17339",
@@ -158882,7 +163705,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "11/2020"
+      ]
     },
     "BOE-A-2025-26026": {
       "idBoe": "BOE-A-2025-26026",
@@ -159039,7 +163866,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1151/2025"
+      ]
     },
     "BOE-A-2020-10194": {
       "idBoe": "BOE-A-2020-10194",
@@ -159220,7 +164051,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "776/2020"
+      ]
     },
     "BOE-A-2020-501": {
       "idBoe": "BOE-A-2020-501",
@@ -159263,7 +164098,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1/2020"
+      ]
     },
     "BOE-A-1987-14115": {
       "idBoe": "BOE-A-1987-14115",
@@ -159444,7 +164283,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "9/1987"
+      ]
     },
     "BOE-A-1989-18727": {
       "idBoe": "BOE-A-1989-18727",
@@ -159625,7 +164468,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "997/1989"
+      ]
     },
     "BOE-A-2013-12913": {
       "idBoe": "BOE-A-2013-12913",
@@ -159806,7 +164653,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "21/2013"
+      ]
     },
     "BOE-A-2007-15820": {
       "idBoe": "BOE-A-2007-15820",
@@ -159987,7 +164838,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1027/2007"
+      ]
     },
     "BOE-A-2020-7432": {
       "idBoe": "BOE-A-2020-7432",
@@ -160168,7 +165023,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "26/2020"
+      ]
     },
     "BOE-A-1946-2453": {
       "idBoe": "BOE-A-1946-2453",
@@ -160349,7 +165208,8 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2
     },
     "BOE-A-2003-22715": {
       "idBoe": "BOE-A-2003-22715",
@@ -160530,7 +165390,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "18/2003"
+      ]
     },
     "BOE-A-2006-6248": {
       "idBoe": "BOE-A-2006-6248",
@@ -160597,7 +165461,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "357/2006"
+      ]
     },
     "BOE-A-2024-2850": {
       "idBoe": "BOE-A-2024-2850",
@@ -160670,7 +165538,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "118/2024"
+      ]
     },
     "BOE-A-2020-6745": {
       "idBoe": "BOE-A-2020-6745",
@@ -160851,7 +165723,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "550/2020"
+      ]
     },
     "BOE-A-2007-21917": {
       "idBoe": "BOE-A-2007-21917",
@@ -161020,7 +165896,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1617/2007"
+      ]
     },
     "BOE-A-2007-20272": {
       "idBoe": "BOE-A-2007-20272",
@@ -161129,7 +166009,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1516/2007"
+      ]
     },
     "BOE-A-2002-4919": {
       "idBoe": "BOE-A-2002-4919",
@@ -161238,7 +166122,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "259/2002"
+      ]
     },
     "BOE-A-2013-12887": {
       "idBoe": "BOE-A-2013-12887",
@@ -161419,7 +166307,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "19/2013"
+      ]
     },
     "BOE-A-2017-3550": {
       "idBoe": "BOE-A-2017-3550",
@@ -161600,7 +166492,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "316/2017",
+        "24/2015"
+      ]
     },
     "BOE-A-2018-12836": {
       "idBoe": "BOE-A-2018-12836",
@@ -161781,7 +166678,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1179/2018"
+      ]
     },
     "BOE-A-2022-23052": {
       "idBoe": "BOE-A-2022-23052",
@@ -161962,7 +166863,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1051/2022"
+      ]
     },
     "BOE-A-1999-4527": {
       "idBoe": "BOE-A-1999-4527",
@@ -162089,7 +166994,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "258/1999"
+      ]
     },
     "BOE-A-2025-21210": {
       "idBoe": "BOE-A-2025-21210",
@@ -162186,7 +167095,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "931/2025"
+      ]
     },
     "BOE-A-1975-9248": {
       "idBoe": "BOE-A-1975-9248",
@@ -162289,7 +167202,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "17/1975"
+      ]
     },
     "BOE-A-1979-23945": {
       "idBoe": "BOE-A-1979-23945",
@@ -162470,7 +167387,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "2329/1979",
+        "87/1978"
+      ]
     },
     "BOE-A-1991-628": {
       "idBoe": "BOE-A-1991-628",
@@ -162651,7 +167573,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "3/1991"
+      ]
     },
     "BOE-A-2023-7417": {
       "idBoe": "BOE-A-2023-7417",
@@ -162832,7 +167758,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "193/2023"
+      ]
     },
     "BOE-A-2024-23271": {
       "idBoe": "BOE-A-2024-23271",
@@ -162947,7 +167877,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "4/2024"
+      ]
     },
     "BOE-A-2022-3198": {
       "idBoe": "BOE-A-2022-3198",
@@ -162990,7 +167924,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "4/2022"
+      ]
     },
     "BOE-A-1995-16257": {
       "idBoe": "BOE-A-1995-16257",
@@ -163171,7 +168109,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "19/1995"
+      ]
     },
     "BOE-A-2021-4239": {
       "idBoe": "BOE-A-2021-4239",
@@ -163244,7 +168186,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "148/2021"
+      ]
     },
     "BOE-A-2011-13239": {
       "idBoe": "BOE-A-2011-13239",
@@ -163425,7 +168371,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "24/2011"
+      ]
     },
     "BOE-A-2024-1771": {
       "idBoe": "BOE-A-2024-1771",
@@ -163504,7 +168454,13 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "117/2024",
+        "1065/2007",
+        "ue"
+      ]
     },
     "BOE-A-2024-814": {
       "idBoe": "BOE-A-2024-814",
@@ -163685,7 +168641,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "49/2024"
+      ]
     },
     "BOE-A-2024-391": {
       "idBoe": "BOE-A-2024-391",
@@ -163812,7 +168772,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1133/2023"
+      ]
     },
     "BOE-A-1985-8124": {
       "idBoe": "BOE-A-1985-8124",
@@ -163993,7 +168957,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "625/1985",
+        "31/1984"
+      ]
     },
     "BOE-A-1995-5917": {
       "idBoe": "BOE-A-1995-5917",
@@ -164174,7 +169143,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "243/1995"
+      ]
     },
     "BOE-A-2025-25393": {
       "idBoe": "BOE-A-2025-25393",
@@ -164289,7 +169262,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1133/2025"
+      ]
     },
     "BOE-A-2025-23372": {
       "idBoe": "BOE-A-2025-23372",
@@ -164470,7 +169447,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1027/2025"
+      ]
     },
     "BOE-A-2025-23422": {
       "idBoe": "BOE-A-2025-23422",
@@ -164549,7 +169530,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1040/2025"
+      ]
     },
     "BOE-A-2025-23423": {
       "idBoe": "BOE-A-2025-23423",
@@ -164622,7 +169607,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1046/2025"
+      ]
     },
     "BOE-A-2025-22950": {
       "idBoe": "BOE-A-2025-22950",
@@ -164803,7 +169792,13 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "1029/2025",
+        "765/2022",
+        "ulm"
+      ]
     },
     "BOE-A-2025-22434": {
       "idBoe": "BOE-A-2025-22434",
@@ -164882,7 +169877,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "997/2025"
+      ]
     },
     "BOE-A-2025-21729": {
       "idBoe": "BOE-A-2025-21729",
@@ -164931,7 +169930,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "969/2025",
+        "3/2024"
+      ]
     },
     "BOE-A-2025-20696": {
       "idBoe": "BOE-A-2025-20696",
@@ -164998,7 +170002,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "919/2025"
+      ]
     },
     "BOE-A-2025-21298": {
       "idBoe": "BOE-A-2025-21298",
@@ -165179,7 +170187,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "942/2025"
+      ]
     },
     "BOE-A-2025-20077": {
       "idBoe": "BOE-A-2025-20077",
@@ -165270,7 +170282,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "903/2025"
+      ]
     },
     "BOE-A-2025-20204": {
       "idBoe": "BOE-A-2025-20204",
@@ -165385,7 +170401,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "898/2025"
+      ]
     },
     "BOE-A-2025-17186": {
       "idBoe": "BOE-A-2025-17186",
@@ -165566,7 +170586,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "712/2025"
+      ]
     },
     "BOE-A-2025-17312": {
       "idBoe": "BOE-A-2025-17312",
@@ -165693,7 +170717,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "716/2025"
+      ]
     },
     "BOE-A-2025-15749": {
       "idBoe": "BOE-A-2025-15749",
@@ -165760,7 +170788,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "686/2025"
+      ]
     },
     "BOE-A-2025-14693": {
       "idBoe": "BOE-A-2025-14693",
@@ -165797,7 +170829,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "633/2025"
+      ]
     },
     "BOE-A-2025-15229": {
       "idBoe": "BOE-A-2025-15229",
@@ -165870,7 +170906,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "658/2025"
+      ]
     },
     "BOE-A-2025-15237": {
       "idBoe": "BOE-A-2025-15237",
@@ -165949,7 +170989,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "664/2025"
+      ]
     },
     "BOE-A-2025-12861": {
       "idBoe": "BOE-A-2025-12861",
@@ -166022,7 +171066,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "530/2025",
+        "1/2025"
+      ]
     },
     "BOE-A-2025-12862": {
       "idBoe": "BOE-A-2025-12862",
@@ -166203,7 +171252,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "536/2025"
+      ]
     },
     "BOE-A-2025-13413": {
       "idBoe": "BOE-A-2025-13413",
@@ -166264,7 +171317,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "486/2025"
+      ]
     },
     "BOE-A-2025-14087": {
       "idBoe": "BOE-A-2025-14087",
@@ -166373,7 +171430,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "611/2025",
+        "1/2024"
+      ]
     },
     "BOE-A-2025-11070": {
       "idBoe": "BOE-A-2025-11070",
@@ -166422,7 +171484,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "423/2025"
+      ]
     },
     "BOE-A-2025-10490": {
       "idBoe": "BOE-A-2025-10490",
@@ -166513,7 +171579,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "409/2025"
+      ]
     },
     "BOE-A-2025-10493": {
       "idBoe": "BOE-A-2025-10493",
@@ -166616,7 +171686,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "412/2025"
+      ]
     },
     "BOE-A-2025-9963": {
       "idBoe": "BOE-A-2025-9963",
@@ -166683,7 +171757,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "396/2025"
+      ]
     },
     "BOE-A-2025-9151": {
       "idBoe": "BOE-A-2025-9151",
@@ -166864,7 +171942,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "352/2025"
+      ]
     },
     "BOE-A-2025-9388": {
       "idBoe": "BOE-A-2025-9388",
@@ -167021,7 +172103,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "391/2025"
+      ]
     },
     "BOE-A-2025-8649": {
       "idBoe": "BOE-A-2025-8649",
@@ -167202,7 +172288,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "267/2025"
+      ]
     },
     "BOE-A-2025-7439": {
       "idBoe": "BOE-A-2025-7439",
@@ -167305,7 +172395,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "214/2025"
+      ]
     },
     "BOE-A-2025-8160": {
       "idBoe": "BOE-A-2025-8160",
@@ -167402,7 +172496,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "346/2025"
+      ]
     },
     "BOE-A-2025-7093": {
       "idBoe": "BOE-A-2025-7093",
@@ -167457,7 +172555,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "4/2025"
+      ]
     },
     "BOE-A-2025-7156": {
       "idBoe": "BOE-A-2025-7156",
@@ -167481,7 +172583,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "275/2025"
+      ]
     },
     "BOE-A-2025-7190": {
       "idBoe": "BOE-A-2025-7190",
@@ -167626,7 +172732,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "164/2025"
+      ]
     },
     "BOE-A-2025-6597": {
       "idBoe": "BOE-A-2025-6597",
@@ -167795,7 +172905,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "1/2025"
+      ]
     },
     "BOE-A-2025-6598": {
       "idBoe": "BOE-A-2025-6598",
@@ -167976,7 +173090,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "252/2025"
+      ]
     },
     "BOE-A-2025-6601": {
       "idBoe": "BOE-A-2025-6601",
@@ -168091,7 +173209,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "255/2025"
+      ]
     },
     "BOE-A-2025-4409": {
       "idBoe": "BOE-A-2025-4409",
@@ -168152,7 +173274,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "104/2025"
+      ]
     },
     "BOE-A-2025-3781": {
       "idBoe": "BOE-A-2025-3781",
@@ -168333,7 +173459,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "141/2025",
+        "ulm"
+      ]
     },
     "BOE-A-2025-3188": {
       "idBoe": "BOE-A-2025-3188",
@@ -168448,7 +173579,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "100/2025"
+      ]
     },
     "BOE-A-2025-3189": {
       "idBoe": "BOE-A-2025-3189",
@@ -168509,7 +173644,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "101/2025"
+      ]
     },
     "BOE-A-2025-3191": {
       "idBoe": "BOE-A-2025-3191",
@@ -168612,7 +173751,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "103/2025"
+      ]
     },
     "BOE-A-2025-3560": {
       "idBoe": "BOE-A-2025-3560",
@@ -168709,7 +173852,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "91/2025"
+      ]
     },
     "BOE-A-2025-587": {
       "idBoe": "BOE-A-2025-587",
@@ -168788,7 +173935,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "10/2025"
+      ]
     },
     "BOE-A-2024-24852": {
       "idBoe": "BOE-A-2024-24852",
@@ -168969,7 +174120,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1184/2024"
+      ]
     },
     "BOE-A-2024-25788": {
       "idBoe": "BOE-A-2024-25788",
@@ -169066,7 +174221,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1138/2024"
+      ]
     },
     "BOE-A-2024-24098": {
       "idBoe": "BOE-A-2024-24098",
@@ -169199,7 +174358,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1154/2024"
+      ]
     },
     "BOE-A-2024-24103": {
       "idBoe": "BOE-A-2024-24103",
@@ -169254,7 +174417,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1158/2024"
+      ]
     },
     "BOE-A-2024-23630": {
       "idBoe": "BOE-A-2024-23630",
@@ -169429,7 +174596,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "5/2024"
+      ]
     },
     "BOE-A-2024-23272": {
       "idBoe": "BOE-A-2024-23272",
@@ -169526,7 +174697,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "5/2024"
+      ]
     },
     "BOE-A-2024-23425": {
       "idBoe": "BOE-A-2024-23425",
@@ -169581,7 +174756,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1139/2024"
+      ]
     },
     "BOE-A-2024-22933": {
       "idBoe": "BOE-A-2024-22933",
@@ -169696,7 +174875,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1122/2024"
+      ]
     },
     "BOE-A-2024-21701": {
       "idBoe": "BOE-A-2024-21701",
@@ -169877,7 +175060,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1085/2024"
+      ]
     },
     "BOE-A-2024-21123": {
       "idBoe": "BOE-A-2024-21123",
@@ -170058,7 +175245,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1057/2024"
+      ]
     },
     "BOE-A-2024-19805": {
       "idBoe": "BOE-A-2024-19805",
@@ -170143,7 +175334,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "991/2024"
+      ]
     },
     "BOE-A-2024-20402": {
       "idBoe": "BOE-A-2024-20402",
@@ -170228,7 +175423,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1026/2024"
+      ]
     },
     "BOE-A-2024-20403": {
       "idBoe": "BOE-A-2024-20403",
@@ -170349,7 +175548,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1027/2024"
+      ]
     },
     "BOE-A-2024-18614": {
       "idBoe": "BOE-A-2024-18614",
@@ -170530,7 +175733,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "892/2024"
+      ]
     },
     "BOE-A-2024-19172": {
       "idBoe": "BOE-A-2024-19172",
@@ -170711,7 +175918,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "962/2024"
+      ]
     },
     "BOE-A-2024-15202": {
       "idBoe": "BOE-A-2024-15202",
@@ -170862,7 +176073,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "708/2024"
+      ]
     },
     "BOE-A-2024-15205": {
       "idBoe": "BOE-A-2024-15205",
@@ -171043,7 +176258,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "710/2024"
+      ]
     },
     "BOE-A-2024-15208": {
       "idBoe": "BOE-A-2024-15208",
@@ -171224,7 +176443,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "713/2024"
+      ]
     },
     "BOE-A-2024-11373": {
       "idBoe": "BOE-A-2024-11373",
@@ -171291,7 +176514,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "3/2024"
+      ]
     },
     "BOE-A-2024-12121": {
       "idBoe": "BOE-A-2024-12121",
@@ -171430,7 +176657,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "505/2024"
+      ]
     },
     "BOE-A-2024-12379": {
       "idBoe": "BOE-A-2024-12379",
@@ -171611,7 +176842,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "568/2024"
+      ]
     },
     "BOE-A-2024-12864": {
       "idBoe": "BOE-A-2024-12864",
@@ -171720,7 +176955,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "590/2024"
+      ]
     },
     "BOE-A-2024-13319": {
       "idBoe": "BOE-A-2024-13319",
@@ -171901,7 +177140,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "564/2024"
+      ]
     },
     "BOE-A-2024-11377": {
       "idBoe": "BOE-A-2024-11377",
@@ -172082,7 +177325,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "517/2024",
+        "uas"
+      ]
     },
     "BOE-A-2024-10238": {
       "idBoe": "BOE-A-2024-10238",
@@ -172173,7 +177421,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "502/2024",
+        "1052/2015"
+      ]
     },
     "BOE-A-2024-10010": {
       "idBoe": "BOE-A-2024-10010",
@@ -172354,7 +177607,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "437/2024",
+        "43/2010"
+      ]
     },
     "BOE-A-2024-10235": {
       "idBoe": "BOE-A-2024-10235",
@@ -172403,7 +177661,13 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "2/2024",
+        "2019/1158",
+        "ue"
+      ]
     },
     "BOE-A-2024-10236": {
       "idBoe": "BOE-A-2024-10236",
@@ -172494,7 +177758,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "496/2024"
+      ]
     },
     "BOE-A-2024-8715": {
       "idBoe": "BOE-A-2024-8715",
@@ -172675,7 +177943,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "443/2024"
+      ]
     },
     "BOE-A-2024-8716": {
       "idBoe": "BOE-A-2024-8716",
@@ -172730,7 +178002,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "444/2024",
+        "13/2022"
+      ]
     },
     "BOE-A-2024-8477": {
       "idBoe": "BOE-A-2024-8477",
@@ -172809,7 +178086,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "364/2024"
+      ]
     },
     "BOE-A-2024-8706": {
       "idBoe": "BOE-A-2024-8706",
@@ -172990,7 +178271,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "434/2024"
+      ]
     },
     "BOE-A-2024-8710": {
       "idBoe": "BOE-A-2024-8710",
@@ -173171,7 +178456,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "438/2024",
+        "3/2023"
+      ]
     },
     "BOE-A-2024-8712": {
       "idBoe": "BOE-A-2024-8712",
@@ -173226,7 +178516,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "440/2024"
+      ]
     },
     "BOE-A-2024-7594": {
       "idBoe": "BOE-A-2024-7594",
@@ -173407,7 +178701,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "381/2024"
+      ]
     },
     "BOE-A-2024-7258": {
       "idBoe": "BOE-A-2024-7258",
@@ -173528,7 +178826,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "355/2024"
+      ]
     },
     "BOE-A-2024-6217": {
       "idBoe": "BOE-A-2024-6217",
@@ -173643,7 +178945,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "202/2024"
+      ]
     },
     "BOE-A-2024-4862": {
       "idBoe": "BOE-A-2024-4862",
@@ -173722,7 +179028,13 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "249/2024",
+        "2021/1187",
+        "ue"
+      ]
     },
     "BOE-A-2024-5479": {
       "idBoe": "BOE-A-2024-5479",
@@ -173903,7 +179215,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "272/2024"
+      ]
     },
     "BOE-A-2024-3787": {
       "idBoe": "BOE-A-2024-3787",
@@ -174000,7 +179316,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "201/2024"
+      ]
     },
     "BOE-A-2024-3789": {
       "idBoe": "BOE-A-2024-3789",
@@ -174127,7 +179447,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "203/2024"
+      ]
     },
     "BOE-A-2024-2384": {
       "idBoe": "BOE-A-2024-2384",
@@ -174182,7 +179506,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "116/2024"
+      ]
     },
     "BOE-A-2024-526": {
       "idBoe": "BOE-A-2024-526",
@@ -174219,7 +179547,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "3/2024"
+      ]
     },
     "BOE-A-2023-25761": {
       "idBoe": "BOE-A-2023-25761",
@@ -174304,7 +179636,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1125/2023"
+      ]
     },
     "BOE-A-2023-18806": {
       "idBoe": "BOE-A-2023-18806",
@@ -174359,7 +179695,14 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "665/2023",
+        "849/1986",
+        "927/1988",
+        "9/2005"
+      ]
     },
     "BOE-A-2023-20995": {
       "idBoe": "BOE-A-2023-20995",
@@ -174402,7 +179745,13 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "780/2023",
+        "81/2015",
+        "82/2015"
+      ]
     },
     "BOE-A-2023-18599": {
       "idBoe": "BOE-A-2023-18599",
@@ -174439,7 +179788,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "728/2023",
+        "502/2022"
+      ]
     },
     "BOE-A-2023-16727": {
       "idBoe": "BOE-A-2023-16727",
@@ -174620,7 +179974,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "666/2023"
+      ]
     },
     "BOE-A-2023-16729": {
       "idBoe": "BOE-A-2023-16729",
@@ -174777,7 +180135,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "669/2023"
+      ]
     },
     "BOE-A-2023-16737": {
       "idBoe": "BOE-A-2023-16737",
@@ -174801,7 +180163,8 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2
     },
     "BOE-A-2023-16873": {
       "idBoe": "BOE-A-2023-16873",
@@ -174838,7 +180201,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "687/2023"
+      ]
     },
     "BOE-A-2023-16874": {
       "idBoe": "BOE-A-2023-16874",
@@ -174875,7 +180242,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "688/2023"
+      ]
     },
     "BOE-A-2023-16875": {
       "idBoe": "BOE-A-2023-16875",
@@ -174899,7 +180270,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "690/2023"
+      ]
     },
     "BOE-A-2023-16879": {
       "idBoe": "BOE-A-2023-16879",
@@ -174923,7 +180298,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "689/2023"
+      ]
     },
     "BOE-A-2023-16721": {
       "idBoe": "BOE-A-2023-16721",
@@ -174972,7 +180351,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "650/2023"
+      ]
     },
     "BOE-A-2023-16649": {
       "idBoe": "BOE-A-2023-16649",
@@ -175129,7 +180512,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "673/2023"
+      ]
     },
     "BOE-A-2023-16158": {
       "idBoe": "BOE-A-2023-16158",
@@ -175310,7 +180697,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "608/2023"
+      ]
     },
     "BOE-A-2023-16159": {
       "idBoe": "BOE-A-2023-16159",
@@ -175401,7 +180792,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "609/2023"
+      ]
     },
     "BOE-A-2023-16215": {
       "idBoe": "BOE-A-2023-16215",
@@ -175582,7 +180977,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "611/2023"
+      ]
     },
     "BOE-A-2023-15549": {
       "idBoe": "BOE-A-2023-15549",
@@ -175763,7 +181162,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "571/2023"
+      ]
     },
     "BOE-A-2023-15553": {
       "idBoe": "BOE-A-2023-15553",
@@ -175944,7 +181347,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "573/2023"
+      ]
     },
     "BOE-A-2023-14685": {
       "idBoe": "BOE-A-2023-14685",
@@ -176125,7 +181532,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "531/2023"
+      ]
     },
     "BOE-A-2023-14051": {
       "idBoe": "BOE-A-2023-14051",
@@ -176306,7 +181717,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "448/2023"
+      ]
     },
     "BOE-A-2023-13092": {
       "idBoe": "BOE-A-2023-13092",
@@ -176487,7 +181902,13 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "369/2023",
+        "2591/1998",
+        "13/1996"
+      ]
     },
     "BOE-A-2023-12204": {
       "idBoe": "BOE-A-2023-12204",
@@ -176524,7 +181945,13 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "13/2023",
+        "58/2003",
+        "ue"
+      ]
     },
     "BOE-A-2023-11641": {
       "idBoe": "BOE-A-2023-11641",
@@ -176705,7 +182132,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "366/2023"
+      ]
     },
     "BOE-A-2023-11073": {
       "idBoe": "BOE-A-2023-11073",
@@ -176886,7 +182317,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "342/2023"
+      ]
     },
     "BOE-A-2023-10213": {
       "idBoe": "BOE-A-2023-10213",
@@ -176923,7 +182358,13 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "4/2023",
+        "10/1995",
+        "5/2000"
+      ]
     },
     "BOE-A-2023-10051": {
       "idBoe": "BOE-A-2023-10051",
@@ -176984,7 +182425,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "312/2023"
+      ]
     },
     "BOE-A-2023-9045": {
       "idBoe": "BOE-A-2023-9045",
@@ -177117,7 +182562,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "278/2023",
+        "3/2022"
+      ]
     },
     "BOE-A-2023-9415": {
       "idBoe": "BOE-A-2023-9415",
@@ -177202,7 +182652,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "253/2023"
+      ]
     },
     "BOE-A-2023-8456": {
       "idBoe": "BOE-A-2023-8456",
@@ -177341,7 +182795,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "10/2023"
+      ]
     },
     "BOE-A-2023-8576": {
       "idBoe": "BOE-A-2023-8576",
@@ -177414,7 +182872,19 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "249/2023",
+        "58/2003",
+        "520/2005",
+        "939/2005",
+        "1065/2007",
+        "1629/1991",
+        "1624/1992",
+        "439/2007",
+        "634/2015"
+      ]
     },
     "BOE-A-2023-7937": {
       "idBoe": "BOE-A-2023-7937",
@@ -177451,7 +182921,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "3/2023",
+        "10/2022"
+      ]
     },
     "BOE-A-2023-7939": {
       "idBoe": "BOE-A-2023-7939",
@@ -177506,7 +182981,13 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "205/2023",
+        "3/2020",
+        "2/2006"
+      ]
     },
     "BOE-A-2023-7940": {
       "idBoe": "BOE-A-2023-7940",
@@ -177543,7 +183024,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "206/2023",
+        "347/2019"
+      ]
     },
     "BOE-A-2023-7941": {
       "idBoe": "BOE-A-2023-7941",
@@ -177610,7 +183096,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "209/2023",
+        "1/1996"
+      ]
     },
     "BOE-A-2023-7935": {
       "idBoe": "BOE-A-2023-7935",
@@ -177647,7 +183138,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "3/2023",
+        "10/1995"
+      ]
     },
     "BOE-A-2023-7412": {
       "idBoe": "BOE-A-2023-7412",
@@ -177696,7 +183192,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "188/2023"
+      ]
     },
     "BOE-A-2023-7416": {
       "idBoe": "BOE-A-2023-7416",
@@ -177877,7 +183377,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "192/2023"
+      ]
     },
     "BOE-A-2023-7476": {
       "idBoe": "BOE-A-2023-7476",
@@ -177914,7 +183418,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "197/2023"
+      ]
     },
     "BOE-A-2023-7477": {
       "idBoe": "BOE-A-2023-7477",
@@ -177951,7 +183459,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "198/2023"
+      ]
     },
     "BOE-A-2023-7056": {
       "idBoe": "BOE-A-2023-7056",
@@ -178030,7 +183542,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "145/2023"
+      ]
     },
     "BOE-A-2023-6081": {
       "idBoe": "BOE-A-2023-6081",
@@ -178145,7 +183661,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "157/2023"
+      ]
     },
     "BOE-A-2023-6084": {
       "idBoe": "BOE-A-2023-6084",
@@ -178326,7 +183846,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "160/2023",
+        "184/2008"
+      ]
     },
     "BOE-A-2023-6731": {
       "idBoe": "BOE-A-2023-6731",
@@ -178393,7 +183918,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "173/2023"
+      ]
     },
     "BOE-A-2023-6732": {
       "idBoe": "BOE-A-2023-6732",
@@ -178526,7 +184055,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "12/2023"
+      ]
     },
     "BOE-A-2023-5704": {
       "idBoe": "BOE-A-2023-5704",
@@ -178581,7 +184114,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "150/2023"
+      ]
     },
     "BOE-A-2023-5370": {
       "idBoe": "BOE-A-2023-5370",
@@ -178762,7 +184299,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "147/2023"
+      ]
     },
     "BOE-A-2023-5364": {
       "idBoe": "BOE-A-2023-5364",
@@ -178799,7 +184340,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "1/2023",
+        "2/2010"
+      ]
     },
     "BOE-A-2023-5366": {
       "idBoe": "BOE-A-2023-5366",
@@ -178980,7 +184526,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "4/2023"
+      ]
     },
     "BOE-A-2023-5368": {
       "idBoe": "BOE-A-2023-5368",
@@ -179161,7 +184711,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "144/2023"
+      ]
     },
     "BOE-A-2023-4650": {
       "idBoe": "BOE-A-2023-4650",
@@ -179294,7 +184848,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "115/2023"
+      ]
     },
     "BOE-A-2023-4652": {
       "idBoe": "BOE-A-2023-4652",
@@ -179391,7 +184949,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "117/2023",
+        "1721/2007"
+      ]
     },
     "BOE-A-2023-4653": {
       "idBoe": "BOE-A-2023-4653",
@@ -179530,7 +185093,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "118/2023"
+      ]
     },
     "BOE-A-2023-3607": {
       "idBoe": "BOE-A-2023-3607",
@@ -179554,7 +185121,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "48/2023"
+      ]
     },
     "BOE-A-2023-3608": {
       "idBoe": "BOE-A-2023-3608",
@@ -179578,7 +185149,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "49/2023"
+      ]
     },
     "BOE-A-2023-2025": {
       "idBoe": "BOE-A-2023-2025",
@@ -179615,7 +185190,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "33/2023"
+      ]
     },
     "BOE-A-2023-1380": {
       "idBoe": "BOE-A-2023-1380",
@@ -179658,7 +185237,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "26/2023"
+      ]
     },
     "BOE-A-2023-1381": {
       "idBoe": "BOE-A-2023-1381",
@@ -179695,7 +185278,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "27/2023"
+      ]
     },
     "BOE-A-2023-628": {
       "idBoe": "BOE-A-2023-628",
@@ -179876,7 +185463,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "3/2023"
+      ]
     },
     "BOE-A-2022-23054": {
       "idBoe": "BOE-A-2022-23054",
@@ -179967,7 +185558,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1054/2022"
+      ]
     },
     "BOE-A-2022-22677": {
       "idBoe": "BOE-A-2022-22677",
@@ -180004,7 +185599,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "15/2022",
+        "5/2007"
+      ]
     },
     "BOE-A-2022-22678": {
       "idBoe": "BOE-A-2022-22678",
@@ -180041,7 +185641,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "32/2022",
+        "18/2010"
+      ]
     },
     "BOE-A-2022-19621": {
       "idBoe": "BOE-A-2022-19621",
@@ -180078,7 +185683,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "24/2022"
+      ]
     },
     "BOE-A-2022-23053": {
       "idBoe": "BOE-A-2022-23053",
@@ -180223,7 +185832,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1053/2022"
+      ]
     },
     "BOE-A-2022-23750": {
       "idBoe": "BOE-A-2022-23750",
@@ -180278,7 +185891,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1056/2022"
+      ]
     },
     "BOE-A-2022-23751": {
       "idBoe": "BOE-A-2022-23751",
@@ -180315,7 +185932,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1057/2022",
+        "42/2007"
+      ]
     },
     "BOE-A-2022-23045": {
       "idBoe": "BOE-A-2022-23045",
@@ -180496,7 +186118,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1045/2022"
+      ]
     },
     "BOE-A-2022-22690": {
       "idBoe": "BOE-A-2022-22690",
@@ -180677,7 +186303,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1055/2022"
+      ]
     },
     "BOE-A-2022-22131": {
       "idBoe": "BOE-A-2022-22131",
@@ -180822,7 +186452,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1022/2022"
+      ]
     },
     "BOE-A-2022-22680": {
       "idBoe": "BOE-A-2022-22680",
@@ -180859,7 +186493,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "34/2022",
+        "16/2010"
+      ]
     },
     "BOE-A-2022-22681": {
       "idBoe": "BOE-A-2022-22681",
@@ -180896,7 +186535,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "35/2022",
+        "23/2010"
+      ]
     },
     "BOE-A-2022-22682": {
       "idBoe": "BOE-A-2022-22682",
@@ -180933,7 +186577,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "36/2022",
+        "17/2010"
+      ]
     },
     "BOE-A-2022-22683": {
       "idBoe": "BOE-A-2022-22683",
@@ -180970,7 +186619,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "37/2022",
+        "28/2010"
+      ]
     },
     "BOE-A-2022-22685": {
       "idBoe": "BOE-A-2022-22685",
@@ -181151,7 +186805,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "20/2022"
+      ]
     },
     "BOE-A-2022-21740": {
       "idBoe": "BOE-A-2022-21740",
@@ -181332,7 +186990,13 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "29/2022",
+        "2018/1727",
+        "ue"
+      ]
     },
     "BOE-A-2022-21574": {
       "idBoe": "BOE-A-2022-21574",
@@ -181387,7 +187051,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "26/2022",
+        "38/2015"
+      ]
     },
     "BOE-A-2022-21676": {
       "idBoe": "BOE-A-2022-21676",
@@ -181424,7 +187093,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "13/2022",
+        "10/1995"
+      ]
     },
     "BOE-A-2022-21680": {
       "idBoe": "BOE-A-2022-21680",
@@ -181551,7 +187225,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1028/2022"
+      ]
     },
     "BOE-A-2022-21681": {
       "idBoe": "BOE-A-2022-21681",
@@ -181714,7 +187392,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1021/2022"
+      ]
     },
     "BOE-A-2022-21682": {
       "idBoe": "BOE-A-2022-21682",
@@ -181895,7 +187577,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1029/2022"
+      ]
     },
     "BOE-A-2022-21136": {
       "idBoe": "BOE-A-2022-21136",
@@ -181962,7 +187648,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "992/2022"
+      ]
     },
     "BOE-A-2022-20184": {
       "idBoe": "BOE-A-2022-20184",
@@ -182143,7 +187833,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "25/2022"
+      ]
     },
     "BOE-A-2022-19912": {
       "idBoe": "BOE-A-2022-19912",
@@ -182318,7 +188012,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "990/2022"
+      ]
     },
     "BOE-A-2022-19914": {
       "idBoe": "BOE-A-2022-19914",
@@ -182415,7 +188113,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "993/2022"
+      ]
     },
     "BOE-A-2022-19918": {
       "idBoe": "BOE-A-2022-19918",
@@ -182542,7 +188244,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "984/2022"
+      ]
     },
     "BOE-A-2022-19403": {
       "idBoe": "BOE-A-2022-19403",
@@ -182663,7 +188369,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "19/2022",
+        "6/2012"
+      ]
     },
     "BOE-A-2022-18037": {
       "idBoe": "BOE-A-2022-18037",
@@ -182700,7 +188411,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "23/2022",
+        "13/2011"
+      ]
     },
     "BOE-A-2022-17101": {
       "idBoe": "BOE-A-2022-17101",
@@ -182737,7 +188453,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "22/2022",
+        "28/1990"
+      ]
     },
     "BOE-A-2022-16583": {
       "idBoe": "BOE-A-2022-16583",
@@ -182810,7 +188531,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "854/2022"
+      ]
     },
     "BOE-A-2022-16198": {
       "idBoe": "BOE-A-2022-16198",
@@ -182949,7 +188674,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "803/2022"
+      ]
     },
     "BOE-A-2022-16018": {
       "idBoe": "BOE-A-2022-16018",
@@ -182986,7 +188715,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "12/2022",
+        "5/1985"
+      ]
     },
     "BOE-A-2022-16019": {
       "idBoe": "BOE-A-2022-16019",
@@ -183059,7 +188793,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "19/2022"
+      ]
     },
     "BOE-A-2022-16194": {
       "idBoe": "BOE-A-2022-16194",
@@ -183162,7 +188900,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "800/2022"
+      ]
     },
     "BOE-A-2022-14965": {
       "idBoe": "BOE-A-2022-14965",
@@ -183199,7 +188941,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "11/2022"
+      ]
     },
     "BOE-A-2022-14274": {
       "idBoe": "BOE-A-2022-14274",
@@ -183290,7 +189036,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "712/2022"
+      ]
     },
     "BOE-A-2022-10852": {
       "idBoe": "BOE-A-2022-10852",
@@ -183327,7 +189077,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "12/2022",
+        "1/2002"
+      ]
     },
     "BOE-A-2022-21800": {
       "idBoe": "BOE-A-2022-21800",
@@ -183370,7 +189125,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "14/2022"
+      ]
     },
     "BOE-A-2022-15760": {
       "idBoe": "BOE-A-2022-15760",
@@ -183551,7 +189310,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "785/2022"
+      ]
     },
     "BOE-A-2022-15763": {
       "idBoe": "BOE-A-2022-15763",
@@ -183636,7 +189399,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "752/2022"
+      ]
     },
     "BOE-A-2022-15286": {
       "idBoe": "BOE-A-2022-15286",
@@ -183727,7 +189494,17 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "728/2022",
+        "660/2001",
+        "1516/2009",
+        "1952/2009",
+        "1133/2010",
+        "1238/2011",
+        "afis"
+      ]
     },
     "BOE-A-2022-15354": {
       "idBoe": "BOE-A-2022-15354",
@@ -183794,7 +189571,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "17/2022"
+      ]
     },
     "BOE-A-2022-14581": {
       "idBoe": "BOE-A-2022-14581",
@@ -183831,7 +189612,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "17/2022",
+        "14/2011"
+      ]
     },
     "BOE-A-2022-14680": {
       "idBoe": "BOE-A-2022-14680",
@@ -183898,7 +189684,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "16/2022"
+      ]
     },
     "BOE-A-2022-14057": {
       "idBoe": "BOE-A-2022-14057",
@@ -183989,7 +189779,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "695/2022"
+      ]
     },
     "BOE-A-2022-14058": {
       "idBoe": "BOE-A-2022-14058",
@@ -184122,7 +189916,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "696/2022"
+      ]
     },
     "BOE-A-2022-12927": {
       "idBoe": "BOE-A-2022-12927",
@@ -184303,7 +190101,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "663/2022"
+      ]
     },
     "BOE-A-2022-12930": {
       "idBoe": "BOE-A-2022-12930",
@@ -184484,7 +190286,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "666/2022"
+      ]
     },
     "BOE-A-2022-12644": {
       "idBoe": "BOE-A-2022-12644",
@@ -184599,7 +190405,13 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "9/2022",
+        "8/1980",
+        "10/1995"
+      ]
     },
     "BOE-A-2022-12508": {
       "idBoe": "BOE-A-2022-12508",
@@ -184690,7 +190502,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "635/2022"
+      ]
     },
     "BOE-A-2022-12509": {
       "idBoe": "BOE-A-2022-12509",
@@ -184817,7 +190633,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "636/2022"
+      ]
     },
     "BOE-A-2022-12578": {
       "idBoe": "BOE-A-2022-12578",
@@ -184854,7 +190674,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "7/2022",
+        "6/1985"
+      ]
     },
     "BOE-A-2022-12579": {
       "idBoe": "BOE-A-2022-12579",
@@ -184891,7 +190716,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "8/2022",
+        "6/1985"
+      ]
     },
     "BOE-A-2022-12492": {
       "idBoe": "BOE-A-2022-12492",
@@ -184928,7 +190758,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "617/2022",
+        "165/2008"
+      ]
     },
     "BOE-A-2022-11511": {
       "idBoe": "BOE-A-2022-11511",
@@ -185103,7 +190938,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "568/2022"
+      ]
     },
     "BOE-A-2022-11588": {
       "idBoe": "BOE-A-2022-11588",
@@ -185140,7 +190979,13 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "6/2022",
+        "15/2022",
+        "10/1995"
+      ]
     },
     "BOE-A-2022-12014": {
       "idBoe": "BOE-A-2022-12014",
@@ -185213,7 +191058,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "588/2022"
+      ]
     },
     "BOE-A-2022-11132": {
       "idBoe": "BOE-A-2022-11132",
@@ -185250,7 +191099,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "12/2022",
+        "55/2003"
+      ]
     },
     "BOE-A-2022-10756": {
       "idBoe": "BOE-A-2022-10756",
@@ -185287,7 +191141,13 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "5/2022",
+        "11/2022",
+        "6/1985"
+      ]
     },
     "BOE-A-2022-10758": {
       "idBoe": "BOE-A-2022-10758",
@@ -185342,7 +191202,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "427/2022"
+      ]
     },
     "BOE-A-2022-10787": {
       "idBoe": "BOE-A-2022-10787",
@@ -185379,7 +191243,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "524/2022"
+      ]
     },
     "BOE-A-2022-10557": {
       "idBoe": "BOE-A-2022-10557",
@@ -185560,7 +191428,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "11/2022"
+      ]
     },
     "BOE-A-2022-10297": {
       "idBoe": "BOE-A-2022-10297",
@@ -185711,7 +191583,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "487/2022"
+      ]
     },
     "BOE-A-2022-17100": {
       "idBoe": "BOE-A-2022-17100",
@@ -185796,7 +191672,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "21/2022"
+      ]
     },
     "BOE-A-2022-3675": {
       "idBoe": "BOE-A-2022-3675",
@@ -185977,7 +191857,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "183/2022"
+      ]
     },
     "BOE-A-2022-3290": {
       "idBoe": "BOE-A-2022-3290",
@@ -186068,7 +191952,13 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "3/2022",
+        "2020/1057",
+        "ue"
+      ]
     },
     "BOE-A-2022-9850": {
       "idBoe": "BOE-A-2022-9850",
@@ -186129,7 +192019,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "453/2022"
+      ]
     },
     "BOE-A-2022-9838": {
       "idBoe": "BOE-A-2022-9838",
@@ -186190,7 +192084,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "10/2022"
+      ]
     },
     "BOE-A-2022-9382": {
       "idBoe": "BOE-A-2022-9382",
@@ -186251,7 +192149,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "431/2022"
+      ]
     },
     "BOE-A-2022-7843": {
       "idBoe": "BOE-A-2022-7843",
@@ -186366,7 +192268,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "10/2022"
+      ]
     },
     "BOE-A-2022-7490": {
       "idBoe": "BOE-A-2022-7490",
@@ -186457,7 +192363,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "272/2022"
+      ]
     },
     "BOE-A-2022-7319": {
       "idBoe": "BOE-A-2022-7319",
@@ -186638,7 +192548,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "310/2022"
+      ]
     },
     "BOE-A-2022-7184": {
       "idBoe": "BOE-A-2022-7184",
@@ -186819,7 +192733,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "305/2022"
+      ]
     },
     "BOE-A-2022-7311": {
       "idBoe": "BOE-A-2022-7311",
@@ -186856,7 +192774,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "8/2022",
+        "23/2011"
+      ]
     },
     "BOE-A-2022-6763": {
       "idBoe": "BOE-A-2022-6763",
@@ -186899,7 +192822,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "9/2022"
+      ]
     },
     "BOE-A-2022-5516": {
       "idBoe": "BOE-A-2022-5516",
@@ -186942,7 +192869,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "8/2022"
+      ]
     },
     "BOE-A-2022-4978": {
       "idBoe": "BOE-A-2022-4978",
@@ -187123,7 +193054,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "220/2022"
+      ]
     },
     "BOE-A-2022-5142": {
       "idBoe": "BOE-A-2022-5142",
@@ -187226,7 +193161,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "208/2022"
+      ]
     },
     "BOE-A-2022-4973": {
       "idBoe": "BOE-A-2022-4973",
@@ -187407,7 +193346,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "7/2022"
+      ]
     },
     "BOE-A-2022-4975": {
       "idBoe": "BOE-A-2022-4975",
@@ -187588,7 +193531,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "217/2022"
+      ]
     },
     "BOE-A-2022-4630": {
       "idBoe": "BOE-A-2022-4630",
@@ -187667,7 +193614,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "209/2022"
+      ]
     },
     "BOE-A-2022-4516": {
       "idBoe": "BOE-A-2022-4516",
@@ -187734,7 +193685,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "2/2022"
+      ]
     },
     "BOE-A-2022-4360": {
       "idBoe": "BOE-A-2022-4360",
@@ -187843,7 +193798,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "153/2022"
+      ]
     },
     "BOE-A-2022-4361": {
       "idBoe": "BOE-A-2022-4361",
@@ -187946,7 +193905,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "184/2022"
+      ]
     },
     "BOE-A-2022-4136": {
       "idBoe": "BOE-A-2022-4136",
@@ -188115,7 +194078,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "4/2022"
+      ]
     },
     "BOE-A-2022-3712": {
       "idBoe": "BOE-A-2022-3712",
@@ -188158,7 +194125,13 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "5/2022",
+        "27/2014",
+        "5/2004"
+      ]
     },
     "BOE-A-2022-3717": {
       "idBoe": "BOE-A-2022-3717",
@@ -188255,7 +194228,13 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "159/2022",
+        "1424/2008",
+        "1269/2018"
+      ]
     },
     "BOE-A-2022-3476": {
       "idBoe": "BOE-A-2022-3476",
@@ -188388,7 +194367,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "175/2022"
+      ]
     },
     "BOE-A-2022-3477": {
       "idBoe": "BOE-A-2022-3477",
@@ -188569,7 +194552,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "176/2022"
+      ]
     },
     "BOE-A-2022-3296": {
       "idBoe": "BOE-A-2022-3296",
@@ -188750,7 +194737,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "157/2022"
+      ]
     },
     "BOE-A-2022-2849": {
       "idBoe": "BOE-A-2022-2849",
@@ -188793,7 +194784,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "2/2022"
+      ]
     },
     "BOE-A-2022-2850": {
       "idBoe": "BOE-A-2022-2850",
@@ -188974,7 +194969,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "147/2022"
+      ]
     },
     "BOE-A-2022-2852": {
       "idBoe": "BOE-A-2022-2852",
@@ -189071,7 +195070,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "154/2022",
+        "1721/2007"
+      ]
     },
     "BOE-A-2022-2977": {
       "idBoe": "BOE-A-2022-2977",
@@ -189114,7 +195118,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "2/2022"
+      ]
     },
     "BOE-A-2022-2978": {
       "idBoe": "BOE-A-2022-2978",
@@ -189277,7 +195285,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "3/2022"
+      ]
     },
     "BOE-A-2022-2465": {
       "idBoe": "BOE-A-2022-2465",
@@ -189458,7 +195470,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "128/2022"
+      ]
     },
     "BOE-A-2022-2223": {
       "idBoe": "BOE-A-2022-2223",
@@ -189639,7 +195655,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "93/2022"
+      ]
     },
     "BOE-A-2022-1654": {
       "idBoe": "BOE-A-2022-1654",
@@ -189754,7 +195774,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "95/2022"
+      ]
     },
     "BOE-A-2022-1189": {
       "idBoe": "BOE-A-2022-1189",
@@ -189935,7 +195959,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "65/2022"
+      ]
     },
     "BOE-A-2022-1274": {
       "idBoe": "BOE-A-2022-1274",
@@ -189996,7 +196024,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "62/2022"
+      ]
     },
     "BOE-A-2022-1275": {
       "idBoe": "BOE-A-2022-1275",
@@ -190087,7 +196119,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "64/2022"
+      ]
     },
     "BOE-A-2022-859": {
       "idBoe": "BOE-A-2022-859",
@@ -190226,7 +196262,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1154/2021"
+      ]
     },
     "BOE-A-2022-860": {
       "idBoe": "BOE-A-2022-860",
@@ -190317,7 +196357,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "47/2022"
+      ]
     },
     "BOE-A-2022-491": {
       "idBoe": "BOE-A-2022-491",
@@ -190396,7 +196440,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "41/2022"
+      ]
     },
     "BOE-A-2021-21660": {
       "idBoe": "BOE-A-2021-21660",
@@ -190577,7 +196625,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1155/2021"
+      ]
     },
     "BOE-A-2021-21662": {
       "idBoe": "BOE-A-2021-21662",
@@ -190758,7 +196810,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1157/2021"
+      ]
     },
     "BOE-A-2021-21884": {
       "idBoe": "BOE-A-2021-21884",
@@ -190795,7 +196851,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1150/2021"
+      ]
     },
     "BOE-A-2021-21650": {
       "idBoe": "BOE-A-2021-21650",
@@ -190976,7 +197036,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "11/2021"
+      ]
     },
     "BOE-A-2021-21652": {
       "idBoe": "BOE-A-2021-21652",
@@ -191019,7 +197083,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "21/2021"
+      ]
     },
     "BOE-A-2021-21311": {
       "idBoe": "BOE-A-2021-21311",
@@ -191092,7 +197160,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1077/2021"
+      ]
     },
     "BOE-A-2021-21307": {
       "idBoe": "BOE-A-2021-21307",
@@ -191141,7 +197213,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "30/2021"
+      ]
     },
     "BOE-A-2021-21106": {
       "idBoe": "BOE-A-2021-21106",
@@ -191322,7 +197398,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1124/2021"
+      ]
     },
     "BOE-A-2021-21006": {
       "idBoe": "BOE-A-2021-21006",
@@ -191359,7 +197439,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "18/2021",
+        "6/2015"
+      ]
     },
     "BOE-A-2021-21096": {
       "idBoe": "BOE-A-2021-21096",
@@ -191426,7 +197511,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "29/2021"
+      ]
     },
     "BOE-A-2021-20727": {
       "idBoe": "BOE-A-2021-20727",
@@ -191475,7 +197564,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "17/2021"
+      ]
     },
     "BOE-A-2021-20731": {
       "idBoe": "BOE-A-2021-20731",
@@ -191602,7 +197695,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1055/2021"
+      ]
     },
     "BOE-A-2021-20629": {
       "idBoe": "BOE-A-2021-20629",
@@ -191639,7 +197736,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "10/2021",
+        "6/1985"
+      ]
     },
     "BOE-A-2021-20630": {
       "idBoe": "BOE-A-2021-20630",
@@ -191676,7 +197778,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "16/2021",
+        "12/2013"
+      ]
     },
     "BOE-A-2021-20257": {
       "idBoe": "BOE-A-2021-20257",
@@ -191809,7 +197916,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1072/2021"
+      ]
     },
     "BOE-A-2021-19798": {
       "idBoe": "BOE-A-2021-19798",
@@ -191870,7 +197981,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1053/2021"
+      ]
     },
     "BOE-A-2021-19305": {
       "idBoe": "BOE-A-2021-19305",
@@ -191955,7 +198070,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "27/2021"
+      ]
     },
     "BOE-A-2021-19307": {
       "idBoe": "BOE-A-2021-19307",
@@ -191998,7 +198117,14 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "1041/2021",
+        "2606/1996",
+        "1012/2015",
+        "11/2015"
+      ]
     },
     "BOE-A-2021-18275": {
       "idBoe": "BOE-A-2021-18275",
@@ -192053,7 +198179,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "25/2021"
+      ]
     },
     "BOE-A-2021-18276": {
       "idBoe": "BOE-A-2021-18276",
@@ -192090,7 +198220,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "26/2021",
+        "2/2004"
+      ]
     },
     "BOE-A-2021-18282": {
       "idBoe": "BOE-A-2021-18282",
@@ -192223,7 +198358,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "967/2021"
+      ]
     },
     "BOE-A-2021-18286": {
       "idBoe": "BOE-A-2021-18286",
@@ -192272,7 +198411,15 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "970/2021",
+        "1644/1997",
+        "2660/1998",
+        "84/2015",
+        "10/2014"
+      ]
     },
     "BOE-A-2021-17456": {
       "idBoe": "BOE-A-2021-17456",
@@ -192327,7 +198474,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "21/2021"
+      ]
     },
     "BOE-A-2021-17458": {
       "idBoe": "BOE-A-2021-17458",
@@ -192388,7 +198539,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "23/2021"
+      ]
     },
     "BOE-A-2021-16029": {
       "idBoe": "BOE-A-2021-16029",
@@ -192425,7 +198580,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "13/2021",
+        "16/1987"
+      ]
     },
     "BOE-A-2021-14167": {
       "idBoe": "BOE-A-2021-14167",
@@ -192480,7 +198640,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "740/2021"
+      ]
     },
     "BOE-A-2021-17912": {
       "idBoe": "BOE-A-2021-17912",
@@ -192661,7 +198825,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "949/2021"
+      ]
     },
     "BOE-A-2021-17913": {
       "idBoe": "BOE-A-2021-17913",
@@ -192740,7 +198908,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "950/2021"
+      ]
     },
     "BOE-A-2021-17910": {
       "idBoe": "BOE-A-2021-17910",
@@ -192921,7 +199093,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "24/2021"
+      ]
     },
     "BOE-A-2021-17911": {
       "idBoe": "BOE-A-2021-17911",
@@ -193102,7 +199278,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "948/2021",
+        "iii"
+      ]
     },
     "BOE-A-2021-16407": {
       "idBoe": "BOE-A-2021-16407",
@@ -193283,7 +199464,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "809/2021"
+      ]
     },
     "BOE-A-2021-16479": {
       "idBoe": "BOE-A-2021-16479",
@@ -193362,7 +199547,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "880/2021"
+      ]
     },
     "BOE-A-2021-17049": {
       "idBoe": "BOE-A-2021-17049",
@@ -193543,7 +199732,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "904/2021"
+      ]
     },
     "BOE-A-2021-17276": {
       "idBoe": "BOE-A-2021-17276",
@@ -193592,7 +199785,15 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "15/2021",
+        "34/2006",
+        "2/2007",
+        "5/2010",
+        "9/2014"
+      ]
     },
     "BOE-A-2021-17461": {
       "idBoe": "BOE-A-2021-17461",
@@ -193671,7 +199872,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "933/2021"
+      ]
     },
     "BOE-A-2021-16032": {
       "idBoe": "BOE-A-2021-16032",
@@ -193714,7 +199919,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "785/2021"
+      ]
     },
     "BOE-A-2021-16234": {
       "idBoe": "BOE-A-2021-16234",
@@ -193877,7 +200086,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "854/2021",
+        "rem"
+      ]
     },
     "BOE-A-2021-15767": {
       "idBoe": "BOE-A-2021-15767",
@@ -193914,7 +200128,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "12/2021",
+        "2/2015"
+      ]
     },
     "BOE-A-2021-15768": {
       "idBoe": "BOE-A-2021-15768",
@@ -194017,7 +200236,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "18/2021"
+      ]
     },
     "BOE-A-2021-14977": {
       "idBoe": "BOE-A-2021-14977",
@@ -194186,7 +200409,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "794/2021"
+      ]
     },
     "BOE-A-2021-15312": {
       "idBoe": "BOE-A-2021-15312",
@@ -194313,7 +200540,13 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "807/2021",
+        "16/2018",
+        "95/2009"
+      ]
     },
     "BOE-A-2021-14974": {
       "idBoe": "BOE-A-2021-14974",
@@ -194404,7 +200637,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "17/2021"
+      ]
     },
     "BOE-A-2021-13263": {
       "idBoe": "BOE-A-2021-13263",
@@ -194585,7 +200822,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "685/2021"
+      ]
     },
     "BOE-A-2021-13264": {
       "idBoe": "BOE-A-2021-13264",
@@ -194664,7 +200905,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "686/2021"
+      ]
     },
     "BOE-A-2021-13266": {
       "idBoe": "BOE-A-2021-13266",
@@ -194725,7 +200970,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "689/2021"
+      ]
     },
     "BOE-A-2021-11677": {
       "idBoe": "BOE-A-2021-11677",
@@ -194774,7 +201023,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "15/2021"
+      ]
     },
     "BOE-A-2021-10584": {
       "idBoe": "BOE-A-2021-10584",
@@ -194817,7 +201070,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "12/2021"
+      ]
     },
     "BOE-A-2021-10823": {
       "idBoe": "BOE-A-2021-10823",
@@ -194914,7 +201171,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "471/2021",
+        "1721/2007"
+      ]
     },
     "BOE-A-2021-10824": {
       "idBoe": "BOE-A-2021-10824",
@@ -195065,7 +201327,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "477/2021"
+      ]
     },
     "BOE-A-2021-10026": {
       "idBoe": "BOE-A-2021-10026",
@@ -195114,7 +201380,14 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "424/2021",
+        "1624/1992",
+        "1619/2012",
+        "1065/2007"
+      ]
     },
     "BOE-A-2021-12609": {
       "idBoe": "BOE-A-2021-12609",
@@ -195271,7 +201544,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "637/2021"
+      ]
     },
     "BOE-A-2021-12611": {
       "idBoe": "BOE-A-2021-12611",
@@ -195344,7 +201621,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "639/2021"
+      ]
     },
     "BOE-A-2021-12614": {
       "idBoe": "BOE-A-2021-12614",
@@ -195459,7 +201740,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "641/2021"
+      ]
     },
     "BOE-A-2021-11472": {
       "idBoe": "BOE-A-2021-11472",
@@ -195622,7 +201907,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "10/2021"
+      ]
     },
     "BOE-A-2021-11233": {
       "idBoe": "BOE-A-2021-11233",
@@ -195665,7 +201954,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "14/2021"
+      ]
     },
     "BOE-A-2021-11237": {
       "idBoe": "BOE-A-2021-11237",
@@ -195708,7 +202001,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "493/2021",
+        "30/2014"
+      ]
     },
     "BOE-A-2021-10957": {
       "idBoe": "BOE-A-2021-10957",
@@ -195889,7 +202187,13 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "9/2021",
+        "2017/1939",
+        "ue"
+      ]
     },
     "BOE-A-2021-10958": {
       "idBoe": "BOE-A-2021-10958",
@@ -195998,7 +202302,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "9/2021"
+      ]
     },
     "BOE-A-2021-10588": {
       "idBoe": "BOE-A-2021-10588",
@@ -196179,7 +202487,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "387/2021",
+        "58/2005"
+      ]
     },
     "BOE-A-2021-9559": {
       "idBoe": "BOE-A-2021-9559",
@@ -196240,7 +202553,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "400/2021",
+        "1065/2007"
+      ]
     },
     "BOE-A-2021-9233": {
       "idBoe": "BOE-A-2021-9233",
@@ -196319,7 +202637,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "8/2021"
+      ]
     },
     "BOE-A-2021-9495": {
       "idBoe": "BOE-A-2021-9495",
@@ -196416,7 +202738,14 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "370/2021",
+        "183/2005",
+        "ue",
+        "ce"
+      ]
     },
     "BOE-A-2021-9174": {
       "idBoe": "BOE-A-2021-9174",
@@ -196561,7 +202890,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "388/2021",
+        "saeca"
+      ]
     },
     "BOE-A-2021-8877": {
       "idBoe": "BOE-A-2021-8877",
@@ -196646,7 +202980,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "11/2021"
+      ]
     },
     "BOE-A-2021-8452": {
       "idBoe": "BOE-A-2021-8452",
@@ -196821,7 +203159,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "310/2021"
+      ]
     },
     "BOE-A-2021-8747": {
       "idBoe": "BOE-A-2021-8747",
@@ -196912,7 +203254,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "366/2021"
+      ]
     },
     "BOE-A-2021-8749": {
       "idBoe": "BOE-A-2021-8749",
@@ -196979,7 +203325,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "368/2021"
+      ]
     },
     "BOE-A-2021-8806": {
       "idBoe": "BOE-A-2021-8806",
@@ -197160,7 +203510,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "7/2021"
+      ]
     },
     "BOE-A-2021-8268": {
       "idBoe": "BOE-A-2021-8268",
@@ -197341,7 +203695,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "339/2021"
+      ]
     },
     "BOE-A-2021-8270": {
       "idBoe": "BOE-A-2021-8270",
@@ -197456,7 +203814,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "341/2021"
+      ]
     },
     "BOE-A-2021-7842": {
       "idBoe": "BOE-A-2021-7842",
@@ -197493,7 +203855,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "326/2021"
+      ]
     },
     "BOE-A-2021-6391": {
       "idBoe": "BOE-A-2021-6391",
@@ -197602,7 +203968,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "289/2021"
+      ]
     },
     "BOE-A-2021-6872": {
       "idBoe": "BOE-A-2021-6872",
@@ -197729,7 +204099,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "7/2021"
+      ]
     },
     "BOE-A-2021-7351": {
       "idBoe": "BOE-A-2021-7351",
@@ -197850,7 +204224,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "8/2021",
+        "926/2020"
+      ]
     },
     "BOE-A-2021-6310": {
       "idBoe": "BOE-A-2021-6310",
@@ -197887,7 +204266,15 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "288/2021",
+        "1060/2015",
+        "2486/1998",
+        "87/1978",
+        "2329/1979"
+      ]
     },
     "BOE-A-2021-6462": {
       "idBoe": "BOE-A-2021-6462",
@@ -197924,7 +204311,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "5/2021"
+      ]
     },
     "BOE-A-2021-6305": {
       "idBoe": "BOE-A-2021-6305",
@@ -197961,7 +204352,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "6/2021"
+      ]
     },
     "BOE-A-2021-6309": {
       "idBoe": "BOE-A-2021-6309",
@@ -198130,7 +204525,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "287/2021"
+      ]
     },
     "BOE-A-2021-5867": {
       "idBoe": "BOE-A-2021-5867",
@@ -198221,7 +204620,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "264/2021"
+      ]
     },
     "BOE-A-2021-5868": {
       "idBoe": "BOE-A-2021-5868",
@@ -198324,7 +204727,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "265/2021",
+        "2822/1998"
+      ]
     },
     "BOE-A-2021-5771": {
       "idBoe": "BOE-A-2021-5771",
@@ -198385,7 +204793,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "3/2021"
+      ]
     },
     "BOE-A-2021-5773": {
       "idBoe": "BOE-A-2021-5773",
@@ -198452,7 +204864,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "5/2021",
+        "1/2010"
+      ]
     },
     "BOE-A-2021-5397": {
       "idBoe": "BOE-A-2021-5397",
@@ -198597,7 +205014,13 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "244/2021",
+        "448/2020",
+        "saeca"
+      ]
     },
     "BOE-A-2021-5031": {
       "idBoe": "BOE-A-2021-5031",
@@ -198682,7 +205105,13 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "202/2021",
+        "1730/2007",
+        "404/2020"
+      ]
     },
     "BOE-A-2021-4907": {
       "idBoe": "BOE-A-2021-4907",
@@ -198719,7 +205148,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "4/2021",
+        "6/1985"
+      ]
     },
     "BOE-A-2021-4908": {
       "idBoe": "BOE-A-2021-4908",
@@ -198900,7 +205334,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "2/2021"
+      ]
     },
     "BOE-A-2021-4570": {
       "idBoe": "BOE-A-2021-4570",
@@ -198949,7 +205387,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "137/2021"
+      ]
     },
     "BOE-A-2021-4629": {
       "idBoe": "BOE-A-2021-4629",
@@ -199034,7 +205476,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "1/2021"
+      ]
     },
     "BOE-A-2021-4568": {
       "idBoe": "BOE-A-2021-4568",
@@ -199215,7 +205661,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "135/2021"
+      ]
     },
     "BOE-A-2021-3702": {
       "idBoe": "BOE-A-2021-3702",
@@ -199372,7 +205822,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "149/2021"
+      ]
     },
     "BOE-A-2021-3946": {
       "idBoe": "BOE-A-2021-3946",
@@ -199505,7 +205959,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "5/2021"
+      ]
     },
     "BOE-A-2021-4194": {
       "idBoe": "BOE-A-2021-4194",
@@ -199602,7 +206060,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "159/2021"
+      ]
     },
     "BOE-A-2021-3308": {
       "idBoe": "BOE-A-2021-3308",
@@ -199783,7 +206245,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "136/2021"
+      ]
     },
     "BOE-A-2021-1529": {
       "idBoe": "BOE-A-2021-1529",
@@ -199868,7 +206334,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "3/2021"
+      ]
     },
     "BOE-A-2021-1133": {
       "idBoe": "BOE-A-2021-1133",
@@ -199935,7 +206405,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "44/2021"
+      ]
     },
     "BOE-A-2021-1135": {
       "idBoe": "BOE-A-2021-1135",
@@ -200116,7 +206590,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "46/2021"
+      ]
     },
     "BOE-A-2021-1192": {
       "idBoe": "BOE-A-2021-1192",
@@ -200237,7 +206715,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "43/2021",
+        "12/2018"
+      ]
     },
     "BOE-A-2021-1130": {
       "idBoe": "BOE-A-2021-1130",
@@ -200316,7 +206799,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "2/2021"
+      ]
     },
     "BOE-A-2020-17275": {
       "idBoe": "BOE-A-2020-17275",
@@ -200443,7 +206930,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1179/2020"
+      ]
     },
     "BOE-A-2020-16842": {
       "idBoe": "BOE-A-2020-16842",
@@ -200480,7 +206971,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1162/2020",
+        "1251/1999"
+      ]
     },
     "BOE-A-2020-16254": {
       "idBoe": "BOE-A-2020-16254",
@@ -200541,7 +207037,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1105/2020"
+      ]
     },
     "BOE-A-2020-16258": {
       "idBoe": "BOE-A-2020-16258",
@@ -200722,7 +207222,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1113/2020"
+      ]
     },
     "BOE-A-2020-16345": {
       "idBoe": "BOE-A-2020-16345",
@@ -200759,7 +207263,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "2/2020"
+      ]
     },
     "BOE-A-2020-16346": {
       "idBoe": "BOE-A-2020-16346",
@@ -200820,7 +207328,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "8/2020"
+      ]
     },
     "BOE-A-2020-16347": {
       "idBoe": "BOE-A-2020-16347",
@@ -200857,7 +207369,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "9/2020",
+        "1/2005"
+      ]
     },
     "BOE-A-2020-15874": {
       "idBoe": "BOE-A-2020-15874",
@@ -200912,7 +207429,14 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1088/2020",
+        "1036/2017",
+        "552/2014",
+        "57/2002"
+      ]
     },
     "BOE-A-2020-15870": {
       "idBoe": "BOE-A-2020-15870",
@@ -200955,7 +207479,14 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "1084/2020",
+        "106/2018",
+        "378/2020",
+        "11/2020"
+      ]
     },
     "BOE-A-2020-15872": {
       "idBoe": "BOE-A-2020-15872",
@@ -201136,7 +207667,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1086/2020"
+      ]
     },
     "BOE-A-2020-14962": {
       "idBoe": "BOE-A-2020-14962",
@@ -201317,7 +207852,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "937/2020"
+      ]
     },
     "BOE-A-2020-14960": {
       "idBoe": "BOE-A-2020-14960",
@@ -201462,7 +208001,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "957/2020"
+      ]
     },
     "BOE-A-2020-14370": {
       "idBoe": "BOE-A-2020-14370",
@@ -201535,7 +208078,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "1023/2020"
+      ]
     },
     "BOE-A-2020-13591": {
       "idBoe": "BOE-A-2020-13591",
@@ -201716,7 +208263,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "960/2020"
+      ]
     },
     "BOE-A-2020-13971": {
       "idBoe": "BOE-A-2020-13971",
@@ -201825,7 +208376,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "972/2020"
+      ]
     },
     "BOE-A-2020-13021": {
       "idBoe": "BOE-A-2020-13021",
@@ -201868,7 +208423,13 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "927/2020",
+        "877/2011",
+        "357/2015"
+      ]
     },
     "BOE-A-2020-13490": {
       "idBoe": "BOE-A-2020-13490",
@@ -201923,7 +208484,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "32/2020"
+      ]
     },
     "BOE-A-2020-12360": {
       "idBoe": "BOE-A-2020-12360",
@@ -202002,7 +208567,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "852/2020"
+      ]
     },
     "BOE-A-2020-11424": {
       "idBoe": "BOE-A-2020-11424",
@@ -202183,7 +208752,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "867/2020"
+      ]
     },
     "BOE-A-2020-10129": {
       "idBoe": "BOE-A-2020-10129",
@@ -202238,7 +208811,15 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "787/2020",
+        "577/1982",
+        "505/1985",
+        "1383/2008",
+        "192/2018"
+      ]
     },
     "BOE-A-2020-9271": {
       "idBoe": "BOE-A-2020-9271",
@@ -202383,7 +208964,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "724/2020"
+      ]
     },
     "BOE-A-2020-9273": {
       "idBoe": "BOE-A-2020-9273",
@@ -202540,7 +209125,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "737/2020"
+      ]
     },
     "BOE-A-2020-14046": {
       "idBoe": "BOE-A-2020-14046",
@@ -202697,7 +209286,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "6/2020"
+      ]
     },
     "BOE-A-2020-13025": {
       "idBoe": "BOE-A-2020-13025",
@@ -202794,7 +209387,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "935/2020"
+      ]
     },
     "BOE-A-2020-13026": {
       "idBoe": "BOE-A-2020-13026",
@@ -202861,7 +209458,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "938/2020"
+      ]
     },
     "BOE-A-2020-12214": {
       "idBoe": "BOE-A-2020-12214",
@@ -202964,7 +209565,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "901/2020",
+        "713/2010"
+      ]
     },
     "BOE-A-2020-12355": {
       "idBoe": "BOE-A-2020-12355",
@@ -203091,7 +209697,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "4/2020"
+      ]
     },
     "BOE-A-2020-12356": {
       "idBoe": "BOE-A-2020-12356",
@@ -203176,7 +209786,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "5/2020"
+      ]
     },
     "BOE-A-2020-12767": {
       "idBoe": "BOE-A-2020-12767",
@@ -203267,7 +209881,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "885/2020",
+        "2822/1998"
+      ]
     },
     "BOE-A-2020-10776": {
       "idBoe": "BOE-A-2020-10776",
@@ -203448,7 +210067,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "1/2020"
+      ]
     },
     "BOE-A-2020-10923": {
       "idBoe": "BOE-A-2020-10923",
@@ -203623,7 +210246,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "3/2020"
+      ]
     },
     "BOE-A-2020-11193": {
       "idBoe": "BOE-A-2020-11193",
@@ -203660,7 +210287,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "837/2020"
+      ]
     },
     "BOE-A-2020-10367": {
       "idBoe": "BOE-A-2020-10367",
@@ -203715,7 +210346,13 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "810/2020",
+        "146/2019",
+        "347/2019"
+      ]
     },
     "BOE-A-2020-9133": {
       "idBoe": "BOE-A-2020-9133",
@@ -203896,7 +210533,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "725/2020"
+      ]
     },
     "BOE-A-2020-9134": {
       "idBoe": "BOE-A-2020-9134",
@@ -203939,7 +210580,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "726/2020",
+        "137/1993"
+      ]
     },
     "BOE-A-2020-8633": {
       "idBoe": "BOE-A-2020-8633",
@@ -203976,7 +210622,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "2/2020"
+      ]
     },
     "BOE-A-2020-8682": {
       "idBoe": "BOE-A-2020-8682",
@@ -204043,7 +210693,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "704/2020"
+      ]
     },
     "BOE-A-2020-8683": {
       "idBoe": "BOE-A-2020-8683",
@@ -204086,7 +210740,14 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "705/2020",
+        "1403/2007",
+        "1460/2009",
+        "597/2015"
+      ]
     },
     "BOE-A-2020-8680": {
       "idBoe": "BOE-A-2020-8680",
@@ -204123,7 +210784,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "701/2020"
+      ]
     },
     "BOE-A-2020-8297": {
       "idBoe": "BOE-A-2020-8297",
@@ -204220,7 +210885,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "688/2020",
+        "1721/2007"
+      ]
     },
     "BOE-A-2020-7937": {
       "idBoe": "BOE-A-2020-7937",
@@ -204257,7 +210927,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "1/2020",
+        "2/2015"
+      ]
     },
     "BOE-A-2020-7277": {
       "idBoe": "BOE-A-2020-7277",
@@ -204354,7 +211029,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "570/2020"
+      ]
     },
     "BOE-A-2020-6422": {
       "idBoe": "BOE-A-2020-6422",
@@ -204439,7 +211118,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "553/2020"
+      ]
     },
     "BOE-A-2020-7311": {
       "idBoe": "BOE-A-2020-7311",
@@ -204620,7 +211303,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "25/2020"
+      ]
     },
     "BOE-A-2020-7438": {
       "idBoe": "BOE-A-2020-7438",
@@ -204765,7 +211452,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "646/2020"
+      ]
     },
     "BOE-A-2020-7044": {
       "idBoe": "BOE-A-2020-7044",
@@ -204844,7 +211535,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "618/2020"
+      ]
     },
     "BOE-A-2020-6622": {
       "idBoe": "BOE-A-2020-6622",
@@ -204959,7 +211654,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "586/2020"
+      ]
     },
     "BOE-A-2020-6925": {
       "idBoe": "BOE-A-2020-6925",
@@ -205050,7 +211749,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "613/2020"
+      ]
     },
     "BOE-A-2020-6233": {
       "idBoe": "BOE-A-2020-6233",
@@ -205129,7 +211832,17 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "568/2020",
+        "2019/1009",
+        "1069/2009",
+        "1107/2009",
+        "2003/2003",
+        "ue",
+        "ce"
+      ]
     },
     "BOE-A-2020-5898": {
       "idBoe": "BOE-A-2020-5898",
@@ -205310,7 +212023,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "557/2020"
+      ]
     },
     "BOE-A-2020-5190": {
       "idBoe": "BOE-A-2020-5190",
@@ -205467,7 +212184,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "521/2020"
+      ]
     },
     "BOE-A-2020-4961": {
       "idBoe": "BOE-A-2020-4961",
@@ -205600,7 +212321,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "515/2020"
+      ]
     },
     "BOE-A-2020-4913": {
       "idBoe": "BOE-A-2020-4913",
@@ -205691,7 +212416,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "401/2020"
+      ]
     },
     "BOE-A-2020-4915": {
       "idBoe": "BOE-A-2020-4915",
@@ -205872,7 +212601,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "429/2020"
+      ]
     },
     "BOE-A-2020-4959": {
       "idBoe": "BOE-A-2020-4959",
@@ -205933,7 +212666,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "18/2020"
+      ]
     },
     "BOE-A-2020-4667": {
       "idBoe": "BOE-A-2020-4667",
@@ -206090,7 +212827,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "451/2020"
+      ]
     },
     "BOE-A-2020-4263": {
       "idBoe": "BOE-A-2020-4263",
@@ -206175,7 +212916,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "427/2020"
+      ]
     },
     "BOE-A-2020-3580": {
       "idBoe": "BOE-A-2020-3580",
@@ -206308,7 +213053,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "7/2020"
+      ]
     },
     "BOE-A-2020-2613": {
       "idBoe": "BOE-A-2020-2613",
@@ -206489,7 +213238,14 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "309/2020",
+        "1784/1996",
+        "84/2015",
+        "10/2014"
+      ]
     },
     "BOE-A-2020-3434": {
       "idBoe": "BOE-A-2020-3434",
@@ -206550,7 +213306,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "6/2020"
+      ]
     },
     "BOE-A-2020-2837": {
       "idBoe": "BOE-A-2020-2837",
@@ -206731,7 +213491,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "371/2020"
+      ]
     },
     "BOE-A-2020-2738": {
       "idBoe": "BOE-A-2020-2738",
@@ -206852,7 +213616,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "402/2020"
+      ]
     },
     "BOE-A-2020-2109": {
       "idBoe": "BOE-A-2020-2109",
@@ -206961,7 +213729,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "138/2020"
+      ]
     },
     "BOE-A-2020-909": {
       "idBoe": "BOE-A-2020-909",
@@ -207130,7 +213902,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "2/2020"
+      ]
     },
     "BOE-A-2019-18611": {
       "idBoe": "BOE-A-2019-18611",
@@ -207203,7 +213979,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "18/2019"
+      ]
     },
     "BOE-A-2019-18614": {
       "idBoe": "BOE-A-2019-18614",
@@ -207366,7 +214146,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "749/2019"
+      ]
     },
     "BOE-A-2019-18361": {
       "idBoe": "BOE-A-2019-18361",
@@ -207463,7 +214247,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "733/2019",
+        "1737/2010"
+      ]
     },
     "BOE-A-2019-16637": {
       "idBoe": "BOE-A-2019-16637",
@@ -207578,7 +214367,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "638/2019"
+      ]
     },
     "BOE-A-2019-16635": {
       "idBoe": "BOE-A-2019-16635",
@@ -207663,7 +214456,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "598/2019"
+      ]
     },
     "BOE-A-2019-15604": {
       "idBoe": "BOE-A-2019-15604",
@@ -207808,7 +214605,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "601/2019"
+      ]
     },
     "BOE-A-2019-14482": {
       "idBoe": "BOE-A-2019-14482",
@@ -207911,7 +214712,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "561/2019",
+        "ue"
+      ]
     },
     "BOE-A-2019-13789": {
       "idBoe": "BOE-A-2019-13789",
@@ -207954,7 +214760,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "525/2019"
+      ]
     },
     "BOE-A-2019-14635": {
       "idBoe": "BOE-A-2019-14635",
@@ -208039,7 +214849,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "13/2019"
+      ]
     },
     "BOE-A-2019-15229": {
       "idBoe": "BOE-A-2019-15229",
@@ -208094,7 +214908,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "553/2019"
+      ]
     },
     "BOE-A-2019-13409": {
       "idBoe": "BOE-A-2019-13409",
@@ -208227,7 +215045,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "11/2019"
+      ]
     },
     "BOE-A-2019-9736": {
       "idBoe": "BOE-A-2019-9736",
@@ -208360,7 +215182,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "411/2019"
+      ]
     },
     "BOE-A-2019-9513": {
       "idBoe": "BOE-A-2019-9513",
@@ -208481,7 +215307,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "391/2019"
+      ]
     },
     "BOE-A-2019-10359": {
       "idBoe": "BOE-A-2019-10359",
@@ -208578,7 +215408,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "430/2019"
+      ]
     },
     "BOE-A-2019-7782": {
       "idBoe": "BOE-A-2019-7782",
@@ -208681,7 +215515,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "310/2019"
+      ]
     },
     "BOE-A-2019-7429": {
       "idBoe": "BOE-A-2019-7429",
@@ -208838,7 +215676,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "347/2019"
+      ]
     },
     "BOE-A-2019-7347": {
       "idBoe": "BOE-A-2019-7347",
@@ -208899,7 +215741,13 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "300/2019",
+        "1577/2006",
+        "2/2006"
+      ]
     },
     "BOE-A-2019-6351": {
       "idBoe": "BOE-A-2019-6351",
@@ -208984,7 +215832,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "317/2019"
+      ]
     },
     "BOE-A-2019-5816": {
       "idBoe": "BOE-A-2019-5816",
@@ -209093,7 +215945,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "239/2019"
+      ]
     },
     "BOE-A-2019-5332": {
       "idBoe": "BOE-A-2019-5332",
@@ -209130,7 +215986,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "163/2019"
+      ]
     },
     "BOE-A-2019-5243": {
       "idBoe": "BOE-A-2019-5243",
@@ -209239,7 +216099,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "242/2019"
+      ]
     },
     "BOE-A-2019-4151": {
       "idBoe": "BOE-A-2019-4151",
@@ -209300,7 +216164,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "92/2019"
+      ]
     },
     "BOE-A-2019-4671": {
       "idBoe": "BOE-A-2019-4671",
@@ -209397,7 +216265,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "130/2019"
+      ]
     },
     "BOE-A-2019-4674": {
       "idBoe": "BOE-A-2019-4674",
@@ -209530,7 +216402,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "207/2019"
+      ]
     },
     "BOE-A-2019-4675": {
       "idBoe": "BOE-A-2019-4675",
@@ -209633,7 +216509,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "216/2019",
+        "630/2013"
+      ]
     },
     "BOE-A-2019-4248": {
       "idBoe": "BOE-A-2019-4248",
@@ -209724,7 +216605,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "131/2019"
+      ]
     },
     "BOE-A-2019-4357": {
       "idBoe": "BOE-A-2019-4357",
@@ -209905,7 +216790,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "78/2019",
+        "49/1999"
+      ]
     },
     "BOE-A-2019-4359": {
       "idBoe": "BOE-A-2019-4359",
@@ -210086,7 +216976,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "80/2019"
+      ]
     },
     "BOE-A-2019-3816": {
       "idBoe": "BOE-A-2019-3816",
@@ -210249,7 +217143,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "146/2019"
+      ]
     },
     "BOE-A-2019-3908": {
       "idBoe": "BOE-A-2019-3908",
@@ -210322,7 +217220,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "91/2019"
+      ]
     },
     "BOE-A-2019-3481": {
       "idBoe": "BOE-A-2019-3481",
@@ -210419,7 +217321,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "8/2019"
+      ]
     },
     "BOE-A-2019-3307": {
       "idBoe": "BOE-A-2019-3307",
@@ -210456,7 +217362,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "4/2019"
+      ]
     },
     "BOE-A-2019-3244": {
       "idBoe": "BOE-A-2019-3244",
@@ -210529,7 +217439,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "6/2019"
+      ]
     },
     "BOE-A-2019-2980": {
       "idBoe": "BOE-A-2019-2980",
@@ -210680,7 +217594,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "102/2019"
+      ]
     },
     "BOE-A-2019-2363": {
       "idBoe": "BOE-A-2019-2363",
@@ -210717,7 +217635,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "1/2019",
+        "10/1995"
+      ]
     },
     "BOE-A-2019-2550": {
       "idBoe": "BOE-A-2019-2550",
@@ -210874,7 +217797,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "4/2019"
+      ]
     },
     "BOE-A-2019-2147": {
       "idBoe": "BOE-A-2019-2147",
@@ -210959,7 +217886,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "71/2019"
+      ]
     },
     "BOE-A-2019-1368": {
       "idBoe": "BOE-A-2019-1368",
@@ -211032,7 +217963,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1515/2018"
+      ]
     },
     "BOE-A-2019-964": {
       "idBoe": "BOE-A-2019-964",
@@ -211117,7 +218052,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "18/2019"
+      ]
     },
     "BOE-A-2019-317": {
       "idBoe": "BOE-A-2019-317",
@@ -211208,7 +218147,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1/2019"
+      ]
     },
     "BOE-A-2019-3700": {
       "idBoe": "BOE-A-2019-3700",
@@ -211317,7 +218260,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "103/2019"
+      ]
     },
     "BOE-A-2018-16672": {
       "idBoe": "BOE-A-2018-16672",
@@ -211354,7 +218301,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "2/2018",
+        "5/1985"
+      ]
     },
     "BOE-A-2018-17991": {
       "idBoe": "BOE-A-2018-17991",
@@ -211415,7 +218367,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "27/2018"
+      ]
     },
     "BOE-A-2018-17992": {
       "idBoe": "BOE-A-2018-17992",
@@ -211524,7 +218480,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "28/2018"
+      ]
     },
     "BOE-A-2018-17776": {
       "idBoe": "BOE-A-2018-17776",
@@ -211591,7 +218551,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1412/2018"
+      ]
     },
     "BOE-A-2018-17988": {
       "idBoe": "BOE-A-2018-17988",
@@ -211628,7 +218592,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "5/2018",
+        "6/1985"
+      ]
     },
     "BOE-A-2018-17990": {
       "idBoe": "BOE-A-2018-17990",
@@ -211683,7 +218652,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "26/2018"
+      ]
     },
     "BOE-A-2018-17599": {
       "idBoe": "BOE-A-2018-17599",
@@ -211738,7 +218711,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "25/2018"
+      ]
     },
     "BOE-A-2018-17769": {
       "idBoe": "BOE-A-2018-17769",
@@ -211793,7 +218770,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "23/2018"
+      ]
     },
     "BOE-A-2018-17294": {
       "idBoe": "BOE-A-2018-17294",
@@ -211854,7 +218835,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "22/2018"
+      ]
     },
     "BOE-A-2018-16791": {
       "idBoe": "BOE-A-2018-16791",
@@ -211921,7 +218906,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "20/2018"
+      ]
     },
     "BOE-A-2018-16674": {
       "idBoe": "BOE-A-2018-16674",
@@ -211958,7 +218947,15 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "9/2018",
+        "21/2013",
+        "21/2015",
+        "43/2003",
+        "1/2005"
+      ]
     },
     "BOE-A-2018-16432": {
       "idBoe": "BOE-A-2018-16432",
@@ -212037,7 +219034,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1413/2018",
+        "6/2018"
+      ]
     },
     "BOE-A-2018-16036": {
       "idBoe": "BOE-A-2018-16036",
@@ -212218,7 +219220,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "19/2018"
+      ]
     },
     "BOE-A-2018-16041": {
       "idBoe": "BOE-A-2018-16041",
@@ -212399,7 +219405,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1400/2018"
+      ]
     },
     "BOE-A-2018-14804": {
       "idBoe": "BOE-A-2018-14804",
@@ -212574,7 +219584,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1339/2018",
+        "16/2017"
+      ]
     },
     "BOE-A-2018-14806": {
       "idBoe": "BOE-A-2018-14806",
@@ -212617,7 +219632,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1341/2018"
+      ]
     },
     "BOE-A-2018-15237": {
       "idBoe": "BOE-A-2018-15237",
@@ -212684,7 +219703,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1269/2018"
+      ]
     },
     "BOE-A-2018-14747": {
       "idBoe": "BOE-A-2018-14747",
@@ -212721,7 +219744,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "16/2018"
+      ]
     },
     "BOE-A-2018-13185": {
       "idBoe": "BOE-A-2018-13185",
@@ -212782,7 +219809,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1162/2018"
+      ]
     },
     "BOE-A-2018-12257": {
       "idBoe": "BOE-A-2018-12257",
@@ -212963,7 +219994,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "12/2018"
+      ]
     },
     "BOE-A-2018-12131": {
       "idBoe": "BOE-A-2018-12131",
@@ -213030,7 +220065,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "11/2018",
+        "39/2015"
+      ]
     },
     "BOE-A-2018-11335": {
       "idBoe": "BOE-A-2018-11335",
@@ -213079,7 +220119,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "996/2018"
+      ]
     },
     "BOE-A-2018-11141": {
       "idBoe": "BOE-A-2018-11141",
@@ -213194,7 +220238,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "999/2018"
+      ]
     },
     "BOE-A-2018-11135": {
       "idBoe": "BOE-A-2018-11135",
@@ -213231,7 +220279,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "9/2018"
+      ]
     },
     "BOE-A-2018-10651": {
       "idBoe": "BOE-A-2018-10651",
@@ -213268,7 +220320,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "949/2018",
+        "6/2018"
+      ]
     },
     "BOE-A-2018-10654": {
       "idBoe": "BOE-A-2018-10654",
@@ -213329,7 +220386,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "958/2018"
+      ]
     },
     "BOE-A-2018-10757": {
       "idBoe": "BOE-A-2018-10757",
@@ -213366,7 +220427,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "956/2018"
+      ]
     },
     "BOE-A-2018-10941": {
       "idBoe": "BOE-A-2018-10941",
@@ -213463,7 +220528,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "951/2018",
+        "1721/2007"
+      ]
     },
     "BOE-A-2018-9466": {
       "idBoe": "BOE-A-2018-9466",
@@ -213572,7 +220642,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "818/2018"
+      ]
     },
     "BOE-A-2018-9462": {
       "idBoe": "BOE-A-2018-9462",
@@ -213675,7 +220749,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "814/2018"
+      ]
     },
     "BOE-A-2018-9463": {
       "idBoe": "BOE-A-2018-9463",
@@ -213856,7 +220934,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "815/2018"
+      ]
     },
     "BOE-A-2018-9030": {
       "idBoe": "BOE-A-2018-9030",
@@ -214037,7 +221119,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "696/2018"
+      ]
     },
     "BOE-A-2018-9034": {
       "idBoe": "BOE-A-2018-9034",
@@ -214080,7 +221166,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "699/2018"
+      ]
     },
     "BOE-A-2018-8577": {
       "idBoe": "BOE-A-2018-8577",
@@ -214117,7 +221207,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "4/2018"
+      ]
     },
     "BOE-A-2018-8503": {
       "idBoe": "BOE-A-2018-8503",
@@ -214196,7 +221290,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "337/2018"
+      ]
     },
     "BOE-A-2018-7834": {
       "idBoe": "BOE-A-2018-7834",
@@ -214269,7 +221367,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "336/2018"
+      ]
     },
     "BOE-A-2018-7512": {
       "idBoe": "BOE-A-2018-7512",
@@ -214450,7 +221552,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "292/2018"
+      ]
     },
     "BOE-A-2018-6651": {
       "idBoe": "BOE-A-2018-6651",
@@ -214541,7 +221647,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "293/2018"
+      ]
     },
     "BOE-A-2018-6895": {
       "idBoe": "BOE-A-2018-6895",
@@ -214638,7 +221748,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "274/2018"
+      ]
     },
     "BOE-A-2018-6998": {
       "idBoe": "BOE-A-2018-6998",
@@ -214687,7 +221801,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "335/2018"
+      ]
     },
     "BOE-A-2018-5616": {
       "idBoe": "BOE-A-2018-5616",
@@ -214868,7 +221986,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "132/2018"
+      ]
     },
     "BOE-A-2018-4753": {
       "idBoe": "BOE-A-2018-4753",
@@ -215049,7 +222171,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "192/2018"
+      ]
     },
     "BOE-A-2018-4957": {
       "idBoe": "BOE-A-2018-4957",
@@ -215230,7 +222356,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "129/2018"
+      ]
     },
     "BOE-A-2018-4748": {
       "idBoe": "BOE-A-2018-4748",
@@ -215351,7 +222481,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "189/2018"
+      ]
     },
     "BOE-A-2018-3760": {
       "idBoe": "BOE-A-2018-3760",
@@ -215532,7 +222666,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "128/2018"
+      ]
     },
     "BOE-A-2018-3171": {
       "idBoe": "BOE-A-2018-3171",
@@ -215629,7 +222767,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "1/2018",
+        "1/2001"
+      ]
     },
     "BOE-A-2018-2831": {
       "idBoe": "BOE-A-2018-2831",
@@ -215684,7 +222827,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "75/2018"
+      ]
     },
     "BOE-A-2018-2693": {
       "idBoe": "BOE-A-2018-2693",
@@ -215865,7 +223012,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "85/2018"
+      ]
     },
     "BOE-A-2018-1831": {
       "idBoe": "BOE-A-2018-1831",
@@ -215980,7 +223131,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "61/2018"
+      ]
     },
     "BOE-A-2018-985": {
       "idBoe": "BOE-A-2018-985",
@@ -216041,7 +223196,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "7/2018"
+      ]
     },
     "BOE-A-2018-750": {
       "idBoe": "BOE-A-2018-750",
@@ -216114,7 +223273,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "6/2018"
+      ]
     },
     "BOE-A-2018-431": {
       "idBoe": "BOE-A-2018-431",
@@ -216247,7 +223410,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "2/2018",
+        "5/2015"
+      ]
     },
     "BOE-A-2018-556": {
       "idBoe": "BOE-A-2018-556",
@@ -216428,7 +223596,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "4/2018",
+        "coitt"
+      ]
     },
     "BOE-A-2018-50": {
       "idBoe": "BOE-A-2018-50",
@@ -216507,7 +223680,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1081/2017"
+      ]
     },
     "BOE-A-2017-15836": {
       "idBoe": "BOE-A-2017-15836",
@@ -216556,7 +223733,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "20/2017"
+      ]
     },
     "BOE-A-2017-15368": {
       "idBoe": "BOE-A-2017-15368",
@@ -216659,7 +223840,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "1042/2017",
+        "34/2007"
+      ]
     },
     "BOE-A-2017-12724": {
       "idBoe": "BOE-A-2017-12724",
@@ -216780,7 +223966,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "873/2017"
+      ]
     },
     "BOE-A-2017-12725": {
       "idBoe": "BOE-A-2017-12725",
@@ -216913,7 +224103,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "874/2017"
+      ]
     },
     "BOE-A-2017-12982": {
       "idBoe": "BOE-A-2017-12982",
@@ -217094,7 +224288,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "900/2017"
+      ]
     },
     "BOE-A-2017-13643": {
       "idBoe": "BOE-A-2017-13643",
@@ -217143,7 +224341,13 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "18/2017",
+        "1/2010",
+        "22/2015"
+      ]
     },
     "BOE-A-2017-13644": {
       "idBoe": "BOE-A-2017-13644",
@@ -217306,7 +224510,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "19/2017"
+      ]
     },
     "BOE-A-2017-13065": {
       "idBoe": "BOE-A-2017-13065",
@@ -217355,7 +224563,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "931/2017"
+      ]
     },
     "BOE-A-2017-13066": {
       "idBoe": "BOE-A-2017-13066",
@@ -217422,7 +224634,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "932/2017"
+      ]
     },
     "BOE-A-2017-13276": {
       "idBoe": "BOE-A-2017-13276",
@@ -217603,7 +224819,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "16/2017"
+      ]
     },
     "BOE-A-2017-12659": {
       "idBoe": "BOE-A-2017-12659",
@@ -217784,7 +225004,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "7/2017"
+      ]
     },
     "BOE-A-2017-12841": {
       "idBoe": "BOE-A-2017-12841",
@@ -217965,7 +225189,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "920/2017"
+      ]
     },
     "BOE-A-2017-12207": {
       "idBoe": "BOE-A-2017-12207",
@@ -218080,7 +225308,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "6/2017"
+      ]
     },
     "BOE-A-2017-11091": {
       "idBoe": "BOE-A-2017-11091",
@@ -218117,7 +225349,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "5/2017",
+        "17/2006"
+      ]
     },
     "BOE-A-2017-10833": {
       "idBoe": "BOE-A-2017-10833",
@@ -218214,7 +225451,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "849/2017"
+      ]
     },
     "BOE-A-2017-10780": {
       "idBoe": "BOE-A-2017-10780",
@@ -218293,7 +225534,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "836/2017"
+      ]
     },
     "BOE-A-2017-9990": {
       "idBoe": "BOE-A-2017-9990",
@@ -218366,7 +225611,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "774/2017"
+      ]
     },
     "BOE-A-2017-8618": {
       "idBoe": "BOE-A-2017-8618",
@@ -218463,7 +225712,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "726/2017",
+        "1721/2007"
+      ]
     },
     "BOE-A-2017-7230": {
       "idBoe": "BOE-A-2017-7230",
@@ -218518,7 +225772,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "11/2017"
+      ]
     },
     "BOE-A-2017-10221": {
       "idBoe": "BOE-A-2017-10221",
@@ -218699,7 +225957,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "727/2017"
+      ]
     },
     "BOE-A-2017-8755": {
       "idBoe": "BOE-A-2017-8755",
@@ -218880,7 +226142,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "656/2017"
+      ]
     },
     "BOE-A-2017-9077": {
       "idBoe": "BOE-A-2017-9077",
@@ -218965,7 +226231,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "719/2017"
+      ]
     },
     "BOE-A-2017-9078": {
       "idBoe": "BOE-A-2017-9078",
@@ -219146,7 +226416,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "728/2017"
+      ]
     },
     "BOE-A-2017-9188": {
       "idBoe": "BOE-A-2017-9188",
@@ -219183,7 +226457,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "706/2017"
+      ]
     },
     "BOE-A-2017-7982": {
       "idBoe": "BOE-A-2017-7982",
@@ -219304,7 +226582,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "652/2017"
+      ]
     },
     "BOE-A-2017-7813": {
       "idBoe": "BOE-A-2017-7813",
@@ -219395,7 +226677,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "582/2017"
+      ]
     },
     "BOE-A-2017-7387": {
       "idBoe": "BOE-A-2017-7387",
@@ -219576,7 +226862,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "3/2017"
+      ]
     },
     "BOE-A-2017-7165": {
       "idBoe": "BOE-A-2017-7165",
@@ -219733,7 +227023,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "617/2017"
+      ]
     },
     "BOE-A-2017-6897": {
       "idBoe": "BOE-A-2017-6897",
@@ -219866,7 +227160,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "616/2017"
+      ]
     },
     "BOE-A-2017-6606": {
       "idBoe": "BOE-A-2017-6606",
@@ -220041,7 +227339,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "513/2017"
+      ]
     },
     "BOE-A-2017-6512": {
       "idBoe": "BOE-A-2017-6512",
@@ -220180,7 +227482,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "563/2017"
+      ]
     },
     "BOE-A-2017-5862": {
       "idBoe": "BOE-A-2017-5862",
@@ -220361,7 +227667,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "512/2017"
+      ]
     },
     "BOE-A-2017-5864": {
       "idBoe": "BOE-A-2017-5864",
@@ -220422,7 +227732,14 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "536/2017",
+        "1/2017",
+        "877/2015",
+        "26/2013"
+      ]
     },
     "BOE-A-2017-5776": {
       "idBoe": "BOE-A-2017-5776",
@@ -220561,7 +227878,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "511/2017"
+      ]
     },
     "BOE-A-2017-5855": {
       "idBoe": "BOE-A-2017-5855",
@@ -220634,7 +227955,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "9/2017"
+      ]
     },
     "BOE-A-2017-5192": {
       "idBoe": "BOE-A-2017-5192",
@@ -220815,7 +228140,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "424/2017"
+      ]
     },
     "BOE-A-2017-5271": {
       "idBoe": "BOE-A-2017-5271",
@@ -220918,7 +228247,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "485/2017"
+      ]
     },
     "BOE-A-2017-4241": {
       "idBoe": "BOE-A-2017-4241",
@@ -221069,7 +228402,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "264/2017",
+        "1432/2008"
+      ]
     },
     "BOE-A-2017-3950": {
       "idBoe": "BOE-A-2017-3950",
@@ -221184,7 +228522,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "363/2017"
+      ]
     },
     "BOE-A-2017-4258": {
       "idBoe": "BOE-A-2017-4258",
@@ -221299,7 +228641,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "1/2017"
+      ]
     },
     "BOE-A-2017-3415": {
       "idBoe": "BOE-A-2017-3415",
@@ -221384,7 +228730,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "286/2017"
+      ]
     },
     "BOE-A-2017-2625": {
       "idBoe": "BOE-A-2017-2625",
@@ -221469,7 +228819,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "230/2017",
+        "44/2003"
+      ]
     },
     "BOE-A-2017-2990": {
       "idBoe": "BOE-A-2017-2990",
@@ -221608,7 +228963,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "199/2017"
+      ]
     },
     "BOE-A-2017-3022": {
       "idBoe": "BOE-A-2017-3022",
@@ -221681,7 +229040,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "232/2017"
+      ]
     },
     "BOE-A-2017-3125": {
       "idBoe": "BOE-A-2017-3125",
@@ -221772,7 +229135,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "231/2017"
+      ]
     },
     "BOE-A-2017-2309": {
       "idBoe": "BOE-A-2017-2309",
@@ -221899,7 +229266,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "113/2017"
+      ]
     },
     "BOE-A-2017-2313": {
       "idBoe": "BOE-A-2017-2313",
@@ -222080,7 +229451,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "130/2017"
+      ]
     },
     "BOE-A-2017-1935": {
       "idBoe": "BOE-A-2017-1935",
@@ -222213,7 +229588,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "125/2017"
+      ]
     },
     "BOE-A-2017-2063": {
       "idBoe": "BOE-A-2017-2063",
@@ -222394,7 +229773,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "71/2017",
+        "coim"
+      ]
     },
     "BOE-A-2017-1674": {
       "idBoe": "BOE-A-2017-1674",
@@ -222431,7 +229815,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "3/2017",
+        "3/2013"
+      ]
     },
     "BOE-A-2017-1677": {
       "idBoe": "BOE-A-2017-1677",
@@ -222612,7 +230001,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "112/2017"
+      ]
     },
     "BOE-A-2017-1370": {
       "idBoe": "BOE-A-2017-1370",
@@ -222715,7 +230108,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "70/2017",
+        "1075/2014"
+      ]
     },
     "BOE-A-2017-1150": {
       "idBoe": "BOE-A-2017-1150",
@@ -222818,7 +230216,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "55/2017",
+        "2/2015"
+      ]
     },
     "BOE-A-2017-913": {
       "idBoe": "BOE-A-2017-913",
@@ -222957,7 +230360,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "38/2017"
+      ]
     },
     "BOE-A-2016-12605": {
       "idBoe": "BOE-A-2016-12605",
@@ -222994,7 +230401,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "746/2016"
+      ]
     },
     "BOE-A-2016-12267": {
       "idBoe": "BOE-A-2016-12267",
@@ -223037,7 +230448,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "7/2016"
+      ]
     },
     "BOE-A-2016-12273": {
       "idBoe": "BOE-A-2016-12273",
@@ -223218,7 +230633,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "701/2016"
+      ]
     },
     "BOE-A-2016-12433": {
       "idBoe": "BOE-A-2016-12433",
@@ -223279,7 +230698,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "598/2016"
+      ]
     },
     "BOE-A-2016-11738": {
       "idBoe": "BOE-A-2016-11738",
@@ -223358,7 +230781,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "639/2016"
+      ]
     },
     "BOE-A-2016-11951": {
       "idBoe": "BOE-A-2016-11951",
@@ -223419,7 +230846,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "677/2016"
+      ]
     },
     "BOE-A-2016-11952": {
       "idBoe": "BOE-A-2016-11952",
@@ -223510,7 +230941,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "678/2016"
+      ]
     },
     "BOE-A-2016-11954": {
       "idBoe": "BOE-A-2016-11954",
@@ -223565,7 +231000,15 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "602/2016",
+        "1514/2007",
+        "1515/2007",
+        "1159/2010",
+        "1491/2011"
+      ]
     },
     "BOE-A-2016-11481": {
       "idBoe": "BOE-A-2016-11481",
@@ -223602,7 +231045,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "601/2016"
+      ]
     },
     "BOE-A-2016-11132": {
       "idBoe": "BOE-A-2016-11132",
@@ -223699,7 +231146,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "541/2016"
+      ]
     },
     "BOE-A-2016-11475": {
       "idBoe": "BOE-A-2016-11475",
@@ -223790,7 +231241,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "3/2016"
+      ]
     },
     "BOE-A-2016-11480": {
       "idBoe": "BOE-A-2016-11480",
@@ -223845,7 +231300,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "600/2016"
+      ]
     },
     "BOE-A-2016-11094": {
       "idBoe": "BOE-A-2016-11094",
@@ -223882,7 +231341,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "469/2016",
+        "216/2014"
+      ]
     },
     "BOE-A-2016-10461": {
       "idBoe": "BOE-A-2016-10461",
@@ -224039,7 +231503,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "425/2016"
+      ]
     },
     "BOE-A-2016-8429": {
       "idBoe": "BOE-A-2016-8429",
@@ -224124,7 +231592,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "330/2016"
+      ]
     },
     "BOE-A-2016-8044": {
       "idBoe": "BOE-A-2016-8044",
@@ -224191,7 +231663,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "318/2016"
+      ]
     },
     "BOE-A-2016-7604": {
       "idBoe": "BOE-A-2016-7604",
@@ -224372,7 +231848,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "300/2016"
+      ]
     },
     "BOE-A-2016-6846": {
       "idBoe": "BOE-A-2016-6846",
@@ -224469,7 +231949,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "293/2016",
+        "1721/2007"
+      ]
     },
     "BOE-A-2016-7156": {
       "idBoe": "BOE-A-2016-7156",
@@ -224530,7 +232015,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "294/2016"
+      ]
     },
     "BOE-A-2016-7303": {
       "idBoe": "BOE-A-2016-7303",
@@ -224633,7 +232122,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "299/2016"
+      ]
     },
     "BOE-A-2016-6474": {
       "idBoe": "BOE-A-2016-6474",
@@ -224790,7 +232283,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "279/2016"
+      ]
     },
     "BOE-A-2016-6569": {
       "idBoe": "BOE-A-2016-6569",
@@ -224971,7 +232468,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "277/2016"
+      ]
     },
     "BOE-A-2016-6166": {
       "idBoe": "BOE-A-2016-6166",
@@ -225122,7 +232623,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "278/2016"
+      ]
     },
     "BOE-A-2016-5530": {
       "idBoe": "BOE-A-2016-5530",
@@ -225303,7 +232808,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "244/2016",
+        "32/2014"
+      ]
     },
     "BOE-A-2016-5717": {
       "idBoe": "BOE-A-2016-5717",
@@ -225376,7 +232886,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "224/2016"
+      ]
     },
     "BOE-A-2016-5339": {
       "idBoe": "BOE-A-2016-5339",
@@ -225431,7 +232945,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "195/2016"
+      ]
     },
     "BOE-A-2016-4777": {
       "idBoe": "BOE-A-2016-4777",
@@ -225528,7 +233046,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "191/2016"
+      ]
     },
     "BOE-A-2016-3652": {
       "idBoe": "BOE-A-2016-3652",
@@ -225595,7 +233117,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "153/2016"
+      ]
     },
     "BOE-A-2016-2578": {
       "idBoe": "BOE-A-2016-2578",
@@ -225776,7 +233302,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "98/2016"
+      ]
     },
     "BOE-A-2016-2177": {
       "idBoe": "BOE-A-2016-2177",
@@ -225855,7 +233385,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "73/2016"
+      ]
     },
     "BOE-A-2016-1460": {
       "idBoe": "BOE-A-2016-1460",
@@ -225970,7 +233504,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "56/2016"
+      ]
     },
     "BOE-A-2016-888": {
       "idBoe": "BOE-A-2016-888",
@@ -226055,7 +233593,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "27/2016"
+      ]
     },
     "BOE-A-2016-3": {
       "idBoe": "BOE-A-2016-3",
@@ -226158,7 +233700,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1113/2015"
+      ]
     },
     "BOE-A-2015-14263": {
       "idBoe": "BOE-A-2015-14263",
@@ -226339,7 +233885,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1109/2015",
+        "4/2015"
+      ]
     },
     "BOE-A-2015-14264": {
       "idBoe": "BOE-A-2015-14264",
@@ -226436,7 +233987,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1110/2015"
+      ]
     },
     "BOE-A-2015-14082": {
       "idBoe": "BOE-A-2015-14082",
@@ -226617,7 +234172,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1090/2015"
+      ]
     },
     "BOE-A-2015-14083": {
       "idBoe": "BOE-A-2015-14083",
@@ -226714,7 +234273,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1091/2015"
+      ]
     },
     "BOE-A-2015-14028": {
       "idBoe": "BOE-A-2015-14028",
@@ -226811,7 +234374,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "954/2015"
+      ]
     },
     "BOE-A-2015-13207": {
       "idBoe": "BOE-A-2015-13207",
@@ -226992,7 +234559,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1084/2015",
+        "55/2007"
+      ]
     },
     "BOE-A-2015-13872": {
       "idBoe": "BOE-A-2015-13872",
@@ -227119,7 +234691,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1148/2015"
+      ]
     },
     "BOE-A-2015-13436": {
       "idBoe": "BOE-A-2015-13436",
@@ -227246,7 +234822,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1087/2015"
+      ]
     },
     "BOE-A-2015-13250": {
       "idBoe": "BOE-A-2015-13250",
@@ -227367,7 +234947,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1024/2015"
+      ]
     },
     "BOE-A-2015-12893": {
       "idBoe": "BOE-A-2015-12893",
@@ -227548,7 +235132,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1070/2015",
+        "1189/2011"
+      ]
     },
     "BOE-A-2015-12999": {
       "idBoe": "BOE-A-2015-12999",
@@ -227729,7 +235318,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1065/2015"
+      ]
     },
     "BOE-A-2015-12571": {
       "idBoe": "BOE-A-2015-12571",
@@ -227766,7 +235359,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1054/2015"
+      ]
     },
     "BOE-A-2015-12568": {
       "idBoe": "BOE-A-2015-12568",
@@ -227893,7 +235490,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1052/2015"
+      ]
     },
     "BOE-A-2015-12570": {
       "idBoe": "BOE-A-2015-12570",
@@ -227930,7 +235531,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1053/2015"
+      ]
     },
     "BOE-A-2015-12055": {
       "idBoe": "BOE-A-2015-12055",
@@ -227979,7 +235584,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1011/2015"
+      ]
     },
     "BOE-A-2015-12399": {
       "idBoe": "BOE-A-2015-12399",
@@ -228040,7 +235649,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1021/2015"
+      ]
     },
     "BOE-A-2015-12054": {
       "idBoe": "BOE-A-2015-12054",
@@ -228221,7 +235834,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "989/2015"
+      ]
     },
     "BOE-A-2015-11729": {
       "idBoe": "BOE-A-2015-11729",
@@ -228264,7 +235881,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "979/2015",
+        "1511/1977"
+      ]
     },
     "BOE-A-2015-11983": {
       "idBoe": "BOE-A-2015-11983",
@@ -228427,7 +236049,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "950/2015"
+      ]
     },
     "BOE-A-2015-12047": {
       "idBoe": "BOE-A-2015-12047",
@@ -228548,7 +236174,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1004/2015"
+      ]
     },
     "BOE-A-2015-12051": {
       "idBoe": "BOE-A-2015-12051",
@@ -228681,7 +236311,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1009/2015"
+      ]
     },
     "BOE-A-2015-12052": {
       "idBoe": "BOE-A-2015-12052",
@@ -228856,7 +236490,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1010/2015"
+      ]
     },
     "BOE-A-2015-11725": {
       "idBoe": "BOE-A-2015-11725",
@@ -229037,7 +236675,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "984/2015"
+      ]
     },
     "BOE-A-2015-11122": {
       "idBoe": "BOE-A-2015-11122",
@@ -229122,7 +236764,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "867/2015"
+      ]
     },
     "BOE-A-2015-11644": {
       "idBoe": "BOE-A-2015-11644",
@@ -229303,7 +236949,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "48/2015"
+      ]
     },
     "BOE-A-2015-11431": {
       "idBoe": "BOE-A-2015-11431",
@@ -229484,7 +237134,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "3/2015"
+      ]
     },
     "BOE-A-2015-11545": {
       "idBoe": "BOE-A-2015-11545",
@@ -229665,7 +237319,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "16/2015"
+      ]
     },
     "BOE-A-2015-11426": {
       "idBoe": "BOE-A-2015-11426",
@@ -229846,7 +237504,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "866/2015"
+      ]
     },
     "BOE-A-2015-11429": {
       "idBoe": "BOE-A-2015-11429",
@@ -230027,7 +237689,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "949/2015"
+      ]
     },
     "BOE-A-2015-11164": {
       "idBoe": "BOE-A-2015-11164",
@@ -230082,7 +237748,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "927/2015"
+      ]
     },
     "BOE-A-2015-11172": {
       "idBoe": "BOE-A-2015-11172",
@@ -230125,7 +237795,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "869/2015"
+      ]
     },
     "BOE-A-2015-11268": {
       "idBoe": "BOE-A-2015-11268",
@@ -230306,7 +237980,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "840/2015"
+      ]
     },
     "BOE-A-2015-11070": {
       "idBoe": "BOE-A-2015-11070",
@@ -230487,7 +238165,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "14/2015"
+      ]
     },
     "BOE-A-2015-11071": {
       "idBoe": "BOE-A-2015-11071",
@@ -230638,7 +238320,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "44/2015"
+      ]
     },
     "BOE-A-2015-10927": {
       "idBoe": "BOE-A-2015-10927",
@@ -230819,7 +238505,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "900/2015"
+      ]
     },
     "BOE-A-2015-10725": {
       "idBoe": "BOE-A-2015-10725",
@@ -230856,7 +238546,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "13/2015"
+      ]
     },
     "BOE-A-2015-10726": {
       "idBoe": "BOE-A-2015-10726",
@@ -230893,7 +238587,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "41/2015"
+      ]
     },
     "BOE-A-2015-10727": {
       "idBoe": "BOE-A-2015-10727",
@@ -230930,7 +238628,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "42/2015",
+        "1/2000"
+      ]
     },
     "BOE-A-2015-10636": {
       "idBoe": "BOE-A-2015-10636",
@@ -230997,7 +238700,16 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "877/2015",
+        "26/2013",
+        "1517/2011",
+        "1/2011",
+        "1082/2012",
+        "35/2003"
+      ]
     },
     "BOE-A-2015-10491": {
       "idBoe": "BOE-A-2015-10491",
@@ -231178,7 +238890,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "845/2015"
+      ]
     },
     "BOE-A-2015-9607": {
       "idBoe": "BOE-A-2015-9607",
@@ -231215,7 +238931,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "773/2015",
+        "1098/2001"
+      ]
     },
     "BOE-A-2015-10143": {
       "idBoe": "BOE-A-2015-10143",
@@ -231252,7 +238973,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "34/2015",
+        "58/2003"
+      ]
     },
     "BOE-A-2015-10304": {
       "idBoe": "BOE-A-2015-10304",
@@ -231433,7 +239159,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "814/2015"
+      ]
     },
     "BOE-A-2015-10141": {
       "idBoe": "BOE-A-2015-10141",
@@ -231476,7 +239206,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "11/2015"
+      ]
     },
     "BOE-A-2015-10142": {
       "idBoe": "BOE-A-2015-10142",
@@ -231513,7 +239247,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "33/2015",
+        "42/2007"
+      ]
     },
     "BOE-A-2015-9801": {
       "idBoe": "BOE-A-2015-9801",
@@ -231616,7 +239355,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "10/2015"
+      ]
     },
     "BOE-A-2015-9806": {
       "idBoe": "BOE-A-2015-9806",
@@ -231797,7 +239540,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "817/2015"
+      ]
     },
     "BOE-A-2015-9768": {
       "idBoe": "BOE-A-2015-9768",
@@ -231834,7 +239581,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "10/2015"
+      ]
     },
     "BOE-A-2015-9462": {
       "idBoe": "BOE-A-2015-9462",
@@ -231877,7 +239628,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "774/2015"
+      ]
     },
     "BOE-A-2015-8146": {
       "idBoe": "BOE-A-2015-8146",
@@ -231914,7 +239669,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "21/2015",
+        "43/2003"
+      ]
     },
     "BOE-A-2015-8222": {
       "idBoe": "BOE-A-2015-8222",
@@ -231957,7 +239717,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "8/2015"
+      ]
     },
     "BOE-A-2015-8042": {
       "idBoe": "BOE-A-2015-8042",
@@ -232000,7 +239764,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "664/2015"
+      ]
     },
     "BOE-A-2015-7455": {
       "idBoe": "BOE-A-2015-7455",
@@ -232097,7 +239865,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "595/2015",
+        "1721/2007"
+      ]
     },
     "BOE-A-2015-8647": {
       "idBoe": "BOE-A-2015-8647",
@@ -232176,7 +239949,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "739/2015"
+      ]
     },
     "BOE-A-2015-8564": {
       "idBoe": "BOE-A-2015-8564",
@@ -232357,7 +240134,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "29/2015"
+      ]
     },
     "BOE-A-2015-8642": {
       "idBoe": "BOE-A-2015-8642",
@@ -232448,7 +240229,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "593/2015"
+      ]
     },
     "BOE-A-2015-8643": {
       "idBoe": "BOE-A-2015-8643",
@@ -232629,7 +240414,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "594/2015"
+      ]
     },
     "BOE-A-2015-8469": {
       "idBoe": "BOE-A-2015-8469",
@@ -232720,7 +240509,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "25/2015"
+      ]
     },
     "BOE-A-2015-8470": {
       "idBoe": "BOE-A-2015-8470",
@@ -232775,7 +240568,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "26/2015"
+      ]
     },
     "BOE-A-2015-8442": {
       "idBoe": "BOE-A-2015-8442",
@@ -232872,7 +240669,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "639/2015"
+      ]
     },
     "BOE-A-2015-8443": {
       "idBoe": "BOE-A-2015-8443",
@@ -232933,7 +240734,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "640/2015",
+        "308/1983"
+      ]
     },
     "BOE-A-2015-8338": {
       "idBoe": "BOE-A-2015-8338",
@@ -233030,7 +240836,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "635/2015"
+      ]
     },
     "BOE-A-2015-8168": {
       "idBoe": "BOE-A-2015-8168",
@@ -233211,7 +241021,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "23/2015"
+      ]
     },
     "BOE-A-2015-8167": {
       "idBoe": "BOE-A-2015-8167",
@@ -233248,7 +241062,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "7/2015",
+        "6/1985"
+      ]
     },
     "BOE-A-2015-7774": {
       "idBoe": "BOE-A-2015-7774",
@@ -233429,7 +241248,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "518/2015"
+      ]
     },
     "BOE-A-2015-7775": {
       "idBoe": "BOE-A-2015-7775",
@@ -233490,7 +241313,15 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "637/2015",
+        "595/2004",
+        "1788/2003",
+        "ue",
+        "ce"
+      ]
     },
     "BOE-A-2015-7851": {
       "idBoe": "BOE-A-2015-7851",
@@ -233533,7 +241364,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "19/2015"
+      ]
     },
     "BOE-A-2015-7853": {
       "idBoe": "BOE-A-2015-7853",
@@ -233714,7 +241549,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "537/2015"
+      ]
     },
     "BOE-A-2015-7731": {
       "idBoe": "BOE-A-2015-7731",
@@ -233751,7 +241590,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "18/2015",
+        "37/2007"
+      ]
     },
     "BOE-A-2015-7765": {
       "idBoe": "BOE-A-2015-7765",
@@ -233824,7 +241668,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "9/2015"
+      ]
     },
     "BOE-A-2015-7773": {
       "idBoe": "BOE-A-2015-7773",
@@ -234005,7 +241853,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "517/2015"
+      ]
     },
     "BOE-A-2015-7125": {
       "idBoe": "BOE-A-2015-7125",
@@ -234078,7 +241930,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "538/2015"
+      ]
     },
     "BOE-A-2015-6939": {
       "idBoe": "BOE-A-2015-6939",
@@ -234187,7 +242043,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "418/2015"
+      ]
     },
     "BOE-A-2015-7045": {
       "idBoe": "BOE-A-2015-7045",
@@ -234230,7 +242090,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "12/2015"
+      ]
     },
     "BOE-A-2015-7046": {
       "idBoe": "BOE-A-2015-7046",
@@ -234273,7 +242137,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "13/2015",
+        "1/2004"
+      ]
     },
     "BOE-A-2015-6837": {
       "idBoe": "BOE-A-2015-6837",
@@ -234442,7 +242311,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "416/2015"
+      ]
     },
     "BOE-A-2015-6838": {
       "idBoe": "BOE-A-2015-6838",
@@ -234587,7 +242460,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "417/2015"
+      ]
     },
     "BOE-A-2015-6789": {
       "idBoe": "BOE-A-2015-6789",
@@ -234768,7 +242645,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "11/2015"
+      ]
     },
     "BOE-A-2015-6646": {
       "idBoe": "BOE-A-2015-6646",
@@ -234835,7 +242716,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "462/2015"
+      ]
     },
     "BOE-A-2015-6708": {
       "idBoe": "BOE-A-2015-6708",
@@ -234962,7 +242847,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "420/2015"
+      ]
     },
     "BOE-A-2015-6520": {
       "idBoe": "BOE-A-2015-6520",
@@ -235047,7 +242936,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "421/2015"
+      ]
     },
     "BOE-A-2015-6104": {
       "idBoe": "BOE-A-2015-6104",
@@ -235228,7 +243121,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "378/2015"
+      ]
     },
     "BOE-A-2015-5952": {
       "idBoe": "BOE-A-2015-5952",
@@ -235349,7 +243246,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "413/2015"
+      ]
     },
     "BOE-A-2015-5853": {
       "idBoe": "BOE-A-2015-5853",
@@ -235530,7 +243431,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "377/2015"
+      ]
     },
     "BOE-A-2015-5633": {
       "idBoe": "BOE-A-2015-5633",
@@ -235693,7 +243598,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "8/2015",
+        "34/1998"
+      ]
     },
     "BOE-A-2015-5744": {
       "idBoe": "BOE-A-2015-5744",
@@ -235730,7 +243640,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "9/2015"
+      ]
     },
     "BOE-A-2015-5163": {
       "idBoe": "BOE-A-2015-5163",
@@ -235815,7 +243729,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "357/2015"
+      ]
     },
     "BOE-A-2015-4780": {
       "idBoe": "BOE-A-2015-4780",
@@ -235900,7 +243818,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "5/2015"
+      ]
     },
     "BOE-A-2015-4781": {
       "idBoe": "BOE-A-2015-4781",
@@ -236063,7 +243985,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "339/2015"
+      ]
     },
     "BOE-A-2015-4681": {
       "idBoe": "BOE-A-2015-4681",
@@ -236172,7 +244098,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "317/2015"
+      ]
     },
     "BOE-A-2015-4682": {
       "idBoe": "BOE-A-2015-4682",
@@ -236281,7 +244211,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "318/2015"
+      ]
     },
     "BOE-A-2015-3714": {
       "idBoe": "BOE-A-2015-3714",
@@ -236414,7 +244348,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "193/2015"
+      ]
     },
     "BOE-A-2015-3717": {
       "idBoe": "BOE-A-2015-3717",
@@ -236505,7 +244443,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "184/2015"
+      ]
     },
     "BOE-A-2015-4606": {
       "idBoe": "BOE-A-2015-4606",
@@ -236686,7 +244628,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "4/2015"
+      ]
     },
     "BOE-A-2015-4520": {
       "idBoe": "BOE-A-2015-4520",
@@ -236771,7 +244717,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "319/2015"
+      ]
     },
     "BOE-A-2015-2715": {
       "idBoe": "BOE-A-2015-2715",
@@ -236952,7 +244902,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "182/2015"
+      ]
     },
     "BOE-A-2015-2049": {
       "idBoe": "BOE-A-2015-2049",
@@ -237067,7 +245021,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "81/2015"
+      ]
     },
     "BOE-A-2015-2050": {
       "idBoe": "BOE-A-2015-2050",
@@ -237188,7 +245146,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "82/2015"
+      ]
     },
     "BOE-A-2015-1762": {
       "idBoe": "BOE-A-2015-1762",
@@ -237369,7 +245331,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "110/2015"
+      ]
     },
     "BOE-A-2015-1320": {
       "idBoe": "BOE-A-2015-1320",
@@ -237442,7 +245408,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "44/2015",
+        "due"
+      ]
     },
     "BOE-A-2015-246": {
       "idBoe": "BOE-A-2015-246",
@@ -237485,7 +245456,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1082/2014"
+      ]
     },
     "BOE-A-2015-3442": {
       "idBoe": "BOE-A-2015-3442",
@@ -237666,7 +245641,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "4/2015"
+      ]
     },
     "BOE-A-2015-3182": {
       "idBoe": "BOE-A-2015-3182",
@@ -237781,7 +245760,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "198/2015"
+      ]
     },
     "BOE-A-2015-3031": {
       "idBoe": "BOE-A-2015-3031",
@@ -237962,7 +245945,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "4/2015"
+      ]
     },
     "BOE-A-2015-2671": {
       "idBoe": "BOE-A-2015-2671",
@@ -238029,7 +246016,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "127/2015"
+      ]
     },
     "BOE-A-2015-2494": {
       "idBoe": "BOE-A-2015-2494",
@@ -238114,7 +246105,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "140/2015"
+      ]
     },
     "BOE-A-2015-2109": {
       "idBoe": "BOE-A-2015-2109",
@@ -238211,7 +246206,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1/2015"
+      ]
     },
     "BOE-A-2015-2115": {
       "idBoe": "BOE-A-2015-2115",
@@ -238356,7 +246355,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "122/2015"
+      ]
     },
     "BOE-A-2015-2293": {
       "idBoe": "BOE-A-2015-2293",
@@ -238465,7 +246468,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "126/2015"
+      ]
     },
     "BOE-A-2015-1158": {
       "idBoe": "BOE-A-2015-1158",
@@ -238532,7 +246539,13 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "22/2015",
+        "1393/2007",
+        "1027/2011"
+      ]
     },
     "BOE-A-2015-1159": {
       "idBoe": "BOE-A-2015-1159",
@@ -238677,7 +246690,14 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "64/2015",
+        "12/2013",
+        "38/1994",
+        "705/1997"
+      ]
     },
     "BOE-A-2015-850": {
       "idBoe": "BOE-A-2015-850",
@@ -238792,7 +246812,16 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "23/2015",
+        "1082/2006",
+        "1302/2013",
+        "ce",
+        "aect",
+        "ue"
+      ]
     },
     "BOE-A-2014-13517": {
       "idBoe": "BOE-A-2014-13517",
@@ -238841,7 +246870,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "34/2014"
+      ]
     },
     "BOE-A-2014-13681": {
       "idBoe": "BOE-A-2014-13681",
@@ -238878,7 +246911,13 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1053/2014",
+        "842/2002",
+        "itc"
+      ]
     },
     "BOE-A-2014-13620": {
       "idBoe": "BOE-A-2014-13620",
@@ -238921,7 +246960,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "992/2014"
+      ]
     },
     "BOE-A-2014-13621": {
       "idBoe": "BOE-A-2014-13621",
@@ -239066,7 +247109,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "993/2014"
+      ]
     },
     "BOE-A-2014-13612": {
       "idBoe": "BOE-A-2014-13612",
@@ -239247,7 +247294,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "36/2014"
+      ]
     },
     "BOE-A-2014-13261": {
       "idBoe": "BOE-A-2014-13261",
@@ -239350,7 +247401,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1080/2014"
+      ]
     },
     "BOE-A-2014-13302": {
       "idBoe": "BOE-A-2014-13302",
@@ -239531,7 +247586,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1006/2014",
+        "8/2014"
+      ]
     },
     "BOE-A-2014-13359": {
       "idBoe": "BOE-A-2014-13359",
@@ -239712,7 +247772,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "32/2014"
+      ]
     },
     "BOE-A-2014-13248": {
       "idBoe": "BOE-A-2014-13248",
@@ -239749,7 +247813,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "15/2014"
+      ]
     },
     "BOE-A-2014-13249": {
       "idBoe": "BOE-A-2014-13249",
@@ -239834,7 +247902,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "16/2014"
+      ]
     },
     "BOE-A-2014-13058": {
       "idBoe": "BOE-A-2014-13058",
@@ -239901,7 +247973,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "951/2014"
+      ]
     },
     "BOE-A-2014-12561": {
       "idBoe": "BOE-A-2014-12561",
@@ -240070,7 +248146,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "971/2014"
+      ]
     },
     "BOE-A-2014-12099": {
       "idBoe": "BOE-A-2014-12099",
@@ -240119,7 +248199,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "968/2014"
+      ]
     },
     "BOE-A-2014-12101": {
       "idBoe": "BOE-A-2014-12101",
@@ -240300,7 +248384,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "969/2014"
+      ]
     },
     "BOE-A-2014-12029": {
       "idBoe": "BOE-A-2014-12029",
@@ -240481,7 +248569,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "23/2014"
+      ]
     },
     "BOE-A-2014-12030": {
       "idBoe": "BOE-A-2014-12030",
@@ -240524,7 +248616,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "24/2014"
+      ]
     },
     "BOE-A-2014-11713": {
       "idBoe": "BOE-A-2014-11713",
@@ -240651,7 +248747,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "7/2014"
+      ]
     },
     "BOE-A-2014-10874": {
       "idBoe": "BOE-A-2014-10874",
@@ -240832,7 +248932,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "877/2014"
+      ]
     },
     "BOE-A-2014-9484": {
       "idBoe": "BOE-A-2014-9484",
@@ -240911,7 +249015,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "750/2014"
+      ]
     },
     "BOE-A-2014-9133": {
       "idBoe": "BOE-A-2014-9133",
@@ -240948,7 +249056,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "11/2014"
+      ]
     },
     "BOE-A-2014-8712": {
       "idBoe": "BOE-A-2014-8712",
@@ -241081,7 +249193,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "640/2014"
+      ]
     },
     "BOE-A-2014-10522": {
       "idBoe": "BOE-A-2014-10522",
@@ -241148,7 +249264,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "833/2014"
+      ]
     },
     "BOE-A-2014-10572": {
       "idBoe": "BOE-A-2014-10572",
@@ -241329,7 +249449,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "804/2014"
+      ]
     },
     "BOE-A-2014-10345": {
       "idBoe": "BOE-A-2014-10345",
@@ -241510,7 +249634,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "876/2014"
+      ]
     },
     "BOE-A-2014-10518": {
       "idBoe": "BOE-A-2014-10518",
@@ -241553,7 +249681,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "19/2014"
+      ]
     },
     "BOE-A-2014-10059": {
       "idBoe": "BOE-A-2014-10059",
@@ -241620,7 +249752,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "13/2014"
+      ]
     },
     "BOE-A-2014-9895": {
       "idBoe": "BOE-A-2014-9895",
@@ -241801,7 +249937,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "16/2014"
+      ]
     },
     "BOE-A-2014-9896": {
       "idBoe": "BOE-A-2014-9896",
@@ -241838,7 +249978,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "17/2014"
+      ]
     },
     "BOE-A-2014-9336": {
       "idBoe": "BOE-A-2014-9336",
@@ -241899,7 +250043,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "773/2014"
+      ]
     },
     "BOE-A-2014-9337": {
       "idBoe": "BOE-A-2014-9337",
@@ -241972,7 +250120,14 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "774/2014",
+        "1308/2013",
+        "2013/2014",
+        "ue"
+      ]
     },
     "BOE-A-2014-8887": {
       "idBoe": "BOE-A-2014-8887",
@@ -242033,7 +250188,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "680/2014"
+      ]
     },
     "BOE-A-2014-8494": {
       "idBoe": "BOE-A-2014-8494",
@@ -242178,7 +250337,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "675/2014"
+      ]
     },
     "BOE-A-2014-8495": {
       "idBoe": "BOE-A-2014-8495",
@@ -242353,7 +250516,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "676/2014"
+      ]
     },
     "BOE-A-2014-8275": {
       "idBoe": "BOE-A-2014-8275",
@@ -242432,7 +250599,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "624/2014"
+      ]
     },
     "BOE-A-2014-8276": {
       "idBoe": "BOE-A-2014-8276",
@@ -242595,7 +250766,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "628/2014"
+      ]
     },
     "BOE-A-2014-8061": {
       "idBoe": "BOE-A-2014-8061",
@@ -242692,7 +250867,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "577/2014"
+      ]
     },
     "BOE-A-2014-8132": {
       "idBoe": "BOE-A-2014-8132",
@@ -242789,7 +250968,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "635/2014",
+        "2/2012"
+      ]
     },
     "BOE-A-2014-8133": {
       "idBoe": "BOE-A-2014-8133",
@@ -242892,7 +251076,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "636/2014"
+      ]
     },
     "BOE-A-2014-8138": {
       "idBoe": "BOE-A-2014-8138",
@@ -243031,7 +251219,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "592/2014"
+      ]
     },
     "BOE-A-2014-7877": {
       "idBoe": "BOE-A-2014-7877",
@@ -243212,7 +251404,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "14/2014"
+      ]
     },
     "BOE-A-2014-7684": {
       "idBoe": "BOE-A-2014-7684",
@@ -243303,7 +251499,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "625/2014"
+      ]
     },
     "BOE-A-2014-7685": {
       "idBoe": "BOE-A-2014-7685",
@@ -243406,7 +251606,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "596/2014"
+      ]
     },
     "BOE-A-2014-7575": {
       "idBoe": "BOE-A-2014-7575",
@@ -243485,7 +251689,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "550/2014",
+        "13/2013"
+      ]
     },
     "BOE-A-2014-7290": {
       "idBoe": "BOE-A-2014-7290",
@@ -243552,7 +251761,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "415/2014"
+      ]
     },
     "BOE-A-2014-7533": {
       "idBoe": "BOE-A-2014-7533",
@@ -243691,7 +251904,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "579/2014",
+        "14/2013"
+      ]
     },
     "BOE-A-2014-7064": {
       "idBoe": "BOE-A-2014-7064",
@@ -243872,7 +252090,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "8/2014"
+      ]
     },
     "BOE-A-2014-7065": {
       "idBoe": "BOE-A-2014-7065",
@@ -244053,7 +252275,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "9/2014"
+      ]
     },
     "BOE-A-2014-7069": {
       "idBoe": "BOE-A-2014-7069",
@@ -244108,7 +252334,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "471/2014"
+      ]
     },
     "BOE-A-2014-6525": {
       "idBoe": "BOE-A-2014-6525",
@@ -244151,7 +252381,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "527/2014",
+        "1511/1977"
+      ]
     },
     "BOE-A-2014-6275": {
       "idBoe": "BOE-A-2014-6275",
@@ -244248,7 +252483,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "472/2014",
+        "1721/2007"
+      ]
     },
     "BOE-A-2014-6277": {
       "idBoe": "BOE-A-2014-6277",
@@ -244363,7 +252603,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "477/2014"
+      ]
     },
     "BOE-A-2014-6432": {
       "idBoe": "BOE-A-2014-6432",
@@ -244400,7 +252644,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "416/2014"
+      ]
     },
     "BOE-A-2014-6434": {
       "idBoe": "BOE-A-2014-6434",
@@ -244479,7 +252727,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "418/2014"
+      ]
     },
     "BOE-A-2014-6436": {
       "idBoe": "BOE-A-2014-6436",
@@ -244558,7 +252810,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "476/2014"
+      ]
     },
     "BOE-A-2014-6476": {
       "idBoe": "BOE-A-2014-6476",
@@ -244595,7 +252851,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "3/2014"
+      ]
     },
     "BOE-A-2014-6084": {
       "idBoe": "BOE-A-2014-6084",
@@ -244758,7 +253018,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "337/2014"
+      ]
     },
     "BOE-A-2014-6085": {
       "idBoe": "BOE-A-2014-6085",
@@ -244849,7 +253113,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "379/2014"
+      ]
     },
     "BOE-A-2014-5738": {
       "idBoe": "BOE-A-2014-5738",
@@ -244958,7 +253226,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "355/2014"
+      ]
     },
     "BOE-A-2014-6008": {
       "idBoe": "BOE-A-2014-6008",
@@ -245139,7 +253411,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "412/2014"
+      ]
     },
     "BOE-A-2014-5591": {
       "idBoe": "BOE-A-2014-5591",
@@ -245182,7 +253458,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "356/2014"
+      ]
     },
     "BOE-A-2014-5399": {
       "idBoe": "BOE-A-2014-5399",
@@ -245249,7 +253529,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "339/2014",
+        "2822/1998"
+      ]
     },
     "BOE-A-2014-5438": {
       "idBoe": "BOE-A-2014-5438",
@@ -245310,7 +253595,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "340/2014"
+      ]
     },
     "BOE-A-2014-4950": {
       "idBoe": "BOE-A-2014-4950",
@@ -245491,7 +253780,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "9/2014"
+      ]
     },
     "BOE-A-2014-4515": {
       "idBoe": "BOE-A-2014-4515",
@@ -245570,7 +253863,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "271/2014"
+      ]
     },
     "BOE-A-2014-3656": {
       "idBoe": "BOE-A-2014-3656",
@@ -245607,7 +253904,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "231/2014"
+      ]
     },
     "BOE-A-2014-3673": {
       "idBoe": "BOE-A-2014-3673",
@@ -245716,7 +254017,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "176/2014"
+      ]
     },
     "BOE-A-2014-3372": {
       "idBoe": "BOE-A-2014-3372",
@@ -245897,7 +254202,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "215/2014"
+      ]
     },
     "BOE-A-2014-3376": {
       "idBoe": "BOE-A-2014-3376",
@@ -246078,7 +254387,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "216/2014"
+      ]
     },
     "BOE-A-2014-3329": {
       "idBoe": "BOE-A-2014-3329",
@@ -246115,7 +254428,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "3/2014",
+        "1/2007"
+      ]
     },
     "BOE-A-2014-3251": {
       "idBoe": "BOE-A-2014-3251",
@@ -246212,7 +254530,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "164/2014"
+      ]
     },
     "BOE-A-2014-2599": {
       "idBoe": "BOE-A-2014-2599",
@@ -246393,7 +254715,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "101/2014"
+      ]
     },
     "BOE-A-2014-2485": {
       "idBoe": "BOE-A-2014-2485",
@@ -246430,7 +254756,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "4/2014"
+      ]
     },
     "BOE-A-2014-2489": {
       "idBoe": "BOE-A-2014-2489",
@@ -246551,7 +254881,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "102/2014"
+      ]
     },
     "BOE-A-2014-2220": {
       "idBoe": "BOE-A-2014-2220",
@@ -246588,7 +254922,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "3/2014"
+      ]
     },
     "BOE-A-2014-2360": {
       "idBoe": "BOE-A-2014-2360",
@@ -246757,7 +255095,13 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "127/2014",
+        "1850/2009",
+        "2/2006"
+      ]
     },
     "BOE-A-2014-1525": {
       "idBoe": "BOE-A-2014-1525",
@@ -246836,7 +255180,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "54/2014"
+      ]
     },
     "BOE-A-2014-1687": {
       "idBoe": "BOE-A-2014-1687",
@@ -247017,7 +255365,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "36/2014"
+      ]
     },
     "BOE-A-2014-1218": {
       "idBoe": "BOE-A-2014-1218",
@@ -247102,7 +255454,13 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "988/2013",
+        "1774/2011",
+        "1533/2011"
+      ]
     },
     "BOE-A-2014-1054": {
       "idBoe": "BOE-A-2014-1054",
@@ -247193,7 +255551,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "37/2014"
+      ]
     },
     "BOE-A-2014-1050": {
       "idBoe": "BOE-A-2014-1050",
@@ -247284,7 +255646,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "53/2014"
+      ]
     },
     "BOE-A-2014-876": {
       "idBoe": "BOE-A-2014-876",
@@ -247369,7 +255735,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "33/2014",
+        "12/2012"
+      ]
     },
     "BOE-A-2014-834": {
       "idBoe": "BOE-A-2014-834",
@@ -247526,7 +255897,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "18/2014",
+        "idae"
+      ]
     },
     "BOE-A-2014-747": {
       "idBoe": "BOE-A-2014-747",
@@ -247623,7 +255999,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1/2014"
+      ]
     },
     "BOE-A-2014-508": {
       "idBoe": "BOE-A-2014-508",
@@ -247786,7 +256166,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "20/2014"
+      ]
     },
     "BOE-A-2014-458": {
       "idBoe": "BOE-A-2014-458",
@@ -247907,7 +256291,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "962/2013"
+      ]
     },
     "BOE-A-2013-13809": {
       "idBoe": "BOE-A-2013-13809",
@@ -248088,7 +256476,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "995/2013"
+      ]
     },
     "BOE-A-2013-13810": {
       "idBoe": "BOE-A-2013-13810",
@@ -248155,7 +256547,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1050/2013",
+        "39/2006"
+      ]
     },
     "BOE-A-2013-13808": {
       "idBoe": "BOE-A-2013-13808",
@@ -248312,7 +256709,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "963/2013"
+      ]
     },
     "BOE-A-2013-13767": {
       "idBoe": "BOE-A-2013-13767",
@@ -248493,7 +256894,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1048/2013"
+      ]
     },
     "BOE-A-2013-13723": {
       "idBoe": "BOE-A-2013-13723",
@@ -248674,7 +257079,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "26/2013"
+      ]
     },
     "BOE-A-2013-13724": {
       "idBoe": "BOE-A-2013-13724",
@@ -248717,7 +257126,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "17/2013"
+      ]
     },
     "BOE-A-2013-13726": {
       "idBoe": "BOE-A-2013-13726",
@@ -248766,7 +257179,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1011/2013"
+      ]
     },
     "BOE-A-2013-13647": {
       "idBoe": "BOE-A-2013-13647",
@@ -248947,7 +257364,12 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "980/2013",
+        "5/2012"
+      ]
     },
     "BOE-A-2013-13722": {
       "idBoe": "BOE-A-2013-13722",
@@ -249056,7 +257478,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "25/2013"
+      ]
     },
     "BOE-A-2013-13727": {
       "idBoe": "BOE-A-2013-13727",
@@ -249237,7 +257663,11 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1044/2013"
+      ]
     },
     "BOE-A-2013-13617": {
       "idBoe": "BOE-A-2013-13617",
@@ -249310,7 +257740,5232 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "23/2013"
+      ]
+    },
+    "BOE-A-2013-13425": {
+      "idBoe": "BOE-A-2013-13425",
+      "titulo": "Ley Orgánica 9/2013, de 20 de diciembre, de control de la deuda comercial en el sector público.",
+      "rango": "Ley Orgánica",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20131220",
+      "fechaPublicacion": "20131221",
+      "fechaActualizacionBoe": "20251219T174533Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20131222",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/lo/2013/12/20/9",
+      "indiceScript": "leyes/BOE-A-2013-13425/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 2,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 2,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-primero-modificacion-de-la-ley-organica-2-2012-de-2",
+          "titulo": "Artículo primero. Modificación de la Ley Orgánica 2/2012, de 27 de abril, de Estabilidad Presupuestaria y Sostenibilidad Financiera.",
+          "nota": "Ref. BOE-A-2013-13425 (vigencia 2013-12-22)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-segundo-modificacion-de-la-ley-organica-8-1980-de-2",
+          "titulo": "Artículo segundo. Modificación de la Ley Orgánica 8/1980, de 22 de septiembre, de Financiación de las Comunidades Autónomas.",
+          "nota": "Ref. BOE-A-2013-13425 (vigencia 2013-12-22)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "9/2013"
+      ]
+    },
+    "BOE-A-2013-13426": {
+      "idBoe": "BOE-A-2013-13426",
+      "titulo": "Real Decreto-ley 16/2013, de 20 de diciembre, de medidas para favorecer la contratación estable y mejorar la empleabilidad de los trabajadores.",
+      "rango": "Real Decreto-ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20131220",
+      "fechaPublicacion": "20131221",
+      "fechaActualizacionBoe": "20251219T174533Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20131222",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rdl/2013/12/20/16",
+      "indiceScript": "leyes/BOE-A-2013-13426/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 5,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 5,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Fomento del trabajo a tiempo parcial y de la flexibilidad en el tiempo de trabajo.",
+          "nota": "Ref. BOE-A-2013-13426 (vigencia 2013-12-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Contrato de trabajo por tiempo indefinido de apoyo a los emprendedores a tiempo parcial.",
+          "nota": "Ref. BOE-A-2013-13426 (vigencia 2013-12-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Contratos de trabajo en prácticas por las empresas de trabajo temporal.",
+          "nota": "Ref. BOE-A-2013-13426 (vigencia 2013-12-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Concreción del requisito de procedencia de otro sector de actividad en los incentivos por la contratación a tiempo parcial con vinculación formativa.",
+          "nota": "Ref. BOE-A-2013-13426 (vigencia 2013-12-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Concepto de grupo de empresas a efectos de las aportaciones económicas por despidos que afecten a trabajadores de cincuenta o más años en empresas con beneficios.",
+          "nota": "Ref. BOE-A-2013-13426 (vigencia 2013-12-22)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "16/2013"
+      ]
+    },
+    "BOE-A-2013-13035": {
+      "idBoe": "BOE-A-2013-13035",
+      "titulo": "Real Decreto-ley 15/2013, de 13 de diciembre, sobre reestructuración de la entidad pública empresarial \"Administrador de Infraestructuras Ferroviarias\" (ADIF) y otras medidas urgentes en el orden económico.",
+      "rango": "Real Decreto-ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20131213",
+      "fechaPublicacion": "20131214",
+      "fechaActualizacionBoe": "20251219T174530Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20131215",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rdl/2013/12/13/15",
+      "indiceScript": "leyes/BOE-A-2013-13035/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 3,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 3,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Creación de la entidad ADIF-Alta Velocidad.",
+          "nota": "Ref. BOE-A-2013-13035 (vigencia 2013-12-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Asignación de los bienes que constituían la red de titularidad del Estado.",
+          "nota": "Ref. BOE-A-2013-13035 (vigencia 2013-12-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Inventario de terrenos de ADIF y de ADIF-Alta Velocidad.",
+          "nota": "Ref. BOE-A-2013-13035 (vigencia 2013-12-15)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "15/2013",
+        "adif"
+      ]
+    },
+    "BOE-A-2013-12823": {
+      "idBoe": "BOE-A-2013-12823",
+      "titulo": "Real Decreto 893/2013, de 15 de noviembre, por el que se aprueba la Directriz básica de planificación de protección civil de emergencia por incendios forestales.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20131115",
+      "fechaPublicacion": "20131207",
+      "fechaActualizacionBoe": "20251219T174529Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20131208",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2013/11/15/893",
+      "indiceScript": "leyes/BOE-A-2013-12823/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 1,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 1,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-aprobacion-de-la-directriz-basica-de-planific",
+          "titulo": "Artículo único. Aprobación de la Directriz básica de planificación de protección civil de emergencia por incendios forestales.",
+          "nota": "Ref. BOE-A-2013-12823 (vigencia 2013-12-08)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "893/2013"
+      ]
+    },
+    "BOE-A-2013-12321": {
+      "idBoe": "BOE-A-2013-12321",
+      "titulo": "Real Decreto 908/2013, de 22 de noviembre, por el que se establecen las normas especiales para la concesión de ayudas extraordinarias a trabajadores afectados por procesos de reestructuración de empresas.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20131122",
+      "fechaPublicacion": "20131123",
+      "fechaActualizacionBoe": "20251219T174525Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20131124",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2013/11/22/908",
+      "indiceScript": "leyes/BOE-A-2013-12321/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 12,
+      "totalBloques": 1,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 12,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2013-12321 (vigencia 2013-11-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definición del objeto de las ayudas extraordinarias, normativa y régimen de concesión de las mismas.",
+          "nota": "Ref. BOE-A-2013-12321 (vigencia 2013-11-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Beneficiarios.",
+          "nota": "Ref. BOE-A-2013-12321 (vigencia 2013-11-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Modalidades, contenido y cuantía de la ayuda.",
+          "nota": "Se modifica el párrafo primero del apartado 2 por la disposición final 2 del Real Decreto 368/2014, de 23 de mayo. Ref. BOE-A-2014-5948",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Solicitud de la ayuda.",
+          "nota": "Ref. BOE-A-2013-12321 (vigencia 2013-11-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Órgano resolutorio.",
+          "nota": "Ref. BOE-A-2013-12321 (vigencia 2013-11-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Procedimiento para la concesión de la ayuda.",
+          "nota": "Ref. BOE-A-2013-12321 (vigencia 2013-11-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Incompatibilidad de la ayuda.",
+          "nota": "Ref. BOE-A-2013-12321 (vigencia 2013-11-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Extinción y suspensión de la ayuda.",
+          "nota": "Ref. BOE-A-2013-12321 (vigencia 2013-11-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Pago de la ayuda y régimen de justificación y control.",
+          "nota": "Ref. BOE-A-2013-12321 (vigencia 2013-11-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Reintegro de la ayuda.",
+          "nota": "Ref. BOE-A-2013-12321 (vigencia 2013-11-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Responsabilidad y régimen sancionador.",
+          "nota": "Ref. BOE-A-2013-12321 (vigencia 2013-11-24)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "908/2013"
+      ]
+    },
+    "BOE-A-2013-11837": {
+      "idBoe": "BOE-A-2013-11837",
+      "titulo": "Ley 18/2013, de 12 de noviembre, para la regulación de la Tauromaquia como patrimonio cultural.",
+      "rango": "Ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20131112",
+      "fechaPublicacion": "20131113",
+      "fechaActualizacionBoe": "20251219T174523Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20131114",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/l/2013/11/12/18",
+      "indiceScript": "leyes/BOE-A-2013-11837/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 5,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 5,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Concepto de Tauromaquia.",
+          "nota": "Ref. BOE-A-2013-11837 (vigencia 2013-11-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Tauromaquia como patrimonio cultural español.",
+          "nota": "Ref. BOE-A-2013-11837 (vigencia 2013-11-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Deber de protección.",
+          "nota": "Ref. BOE-A-2013-11837 (vigencia 2013-11-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Participación y colaboración entre las Administraciones Públicas.",
+          "nota": "Ref. BOE-A-2013-11837 (vigencia 2013-11-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Medidas de fomento y protección en el ámbito de la Administración General del Estado.",
+          "nota": "Ref. BOE-A-2013-11837 (vigencia 2013-11-14)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "18/2013"
+      ]
+    },
+    "BOE-A-2013-11935": {
+      "idBoe": "BOE-A-2013-11935",
+      "titulo": "Ley Orgánica 6/2013, de 14 de noviembre, de creación de la Autoridad Independiente de Responsabilidad Fiscal.",
+      "rango": "Ley Orgánica",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20131114",
+      "fechaPublicacion": "20131115",
+      "fechaActualizacionBoe": "20251219T174523Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20131116",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/lo/2013/11/14/6",
+      "indiceScript": "leyes/BOE-A-2013-11935/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 27,
+      "totalBloques": 3,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 27,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Creación y naturaleza de la Autoridad Independiente de Responsabilidad Fiscal.",
+          "nota": "Ref. BOE-A-2013-11935 (vigencia 2013-11-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Fines.",
+          "nota": "Ref. BOE-A-2013-11935 (vigencia 2013-11-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito subjetivo.",
+          "nota": "Ref. BOE-A-2013-11935 (vigencia 2013-11-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Facultades.",
+          "nota": "Ref. BOE-A-2013-11935 (vigencia 2013-11-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Elaboración de informes, opiniones y estudios.",
+          "nota": "Ref. BOE-A-2013-11935 (vigencia 2013-11-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Relaciones institucionales.",
+          "nota": "Ref. BOE-A-2013-11935 (vigencia 2013-11-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Independencia funcional.",
+          "nota": "Ref. BOE-A-2013-11935 (vigencia 2013-11-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Régimen jurídico.",
+          "nota": "Ref. BOE-A-2013-11935 (vigencia 2013-11-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Régimen jurídico del personal.",
+          "nota": "Ref. BOE-A-2013-11935 (vigencia 2013-11-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Régimen de contratación.",
+          "nota": "Ref. BOE-A-2013-11935 (vigencia 2013-11-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Régimen económico-financiero y patrimonial.",
+          "nota": "Ref. BOE-A-2013-11935 (vigencia 2013-11-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Presupuesto, régimen de contabilidad y control económico y financiero.",
+          "nota": "Ref. BOE-A-2013-11935 (vigencia 2013-11-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Recursos contra las actuaciones de la Autoridad Independiente de Responsabilidad Fiscal.",
+          "nota": "Ref. BOE-A-2013-11935 (vigencia 2013-11-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Informe sobre las previsiones macroeconómicas.",
+          "nota": "Ref. BOE-A-2013-11935 (vigencia 2013-11-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Informe sobre la metodología para calcular las previsiones tendenciales de ingresos y gastos, y la tasa de referencia de crecimiento.",
+          "nota": "Ref. BOE-A-2013-11935 (vigencia 2013-11-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Informe sobre el proyecto de Programa de Estabilidad.",
+          "nota": "Ref. BOE-A-2013-11935 (vigencia 2013-11-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Informes sobre el análisis de la ejecución presupuestaria, deuda pública y de la regla de gasto.",
+          "nota": "Ref. BOE-A-2013-11935 (vigencia 2013-11-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Informe sobre el establecimiento de los objetivos individuales para las Comunidades Autónomas.",
+          "nota": "Ref. BOE-A-2013-11935 (vigencia 2013-11-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Informe sobre los planes económicos-financieros y planes de reequilibrio de la Administración Central y de las Comunidades Autónomas.",
+          "nota": "Ref. BOE-A-2013-11935 (vigencia 2013-11-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Informe de los proyectos y líneas fundamentales de presupuestos de las Administraciones Públicas.",
+          "nota": "Ref. BOE-A-2013-11935 (vigencia 2013-11-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Informe sobre la aplicación de los mecanismos de corrección previstos en la Ley Orgánica 2/2012, de 27 de abril, de Estabilidad Presupuestaria y Sostenibilidad Financiera.",
+          "nota": "Ref. BOE-A-2013-11935 (vigencia 2013-11-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Informe sobre la concurrencia de las circunstancias excepcionales a las que hace referencia el artículo 11.3 de la Ley Orgánica 2/2012, de 27 de abril, de Estabilidad Presupuestaria y Sostenibilidad Financiera.",
+          "nota": "Ref. BOE-A-2013-11935 (vigencia 2013-11-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Opiniones emitidas por la Autoridad Independiente de Responsabilidad Fiscal.",
+          "nota": "Ref. BOE-A-2013-11935 (vigencia 2013-11-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Presidente de la Autoridad Independiente de Responsabilidad Fiscal.",
+          "nota": "Ref. BOE-A-2013-11935 (vigencia 2013-11-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Funciones del Presidente.",
+          "nota": "Ref. BOE-A-2013-11935 (vigencia 2013-11-16)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "6/2013"
+      ]
+    },
+    "BOE-A-2013-11331": {
+      "idBoe": "BOE-A-2013-11331",
+      "titulo": "Ley 16/2013, de 29 de octubre, por la que se establecen determinadas medidas en materia de fiscalidad medioambiental y se adoptan otras medidas tributarias y financieras.",
+      "rango": "Ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20131029",
+      "fechaPublicacion": "20131030",
+      "fechaActualizacionBoe": "20251219T174518Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20131031",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/l/2013/10/29/16",
+      "indiceScript": "leyes/BOE-A-2013-11331/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 10,
+      "totalBloques": 1,
+      "articulosConHistorial": 2,
+      "modificadosUltimaPasada": 10,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Modificación del texto refundido de la Ley del Impuesto sobre Sociedades, aprobado por el Real Decreto Legislativo 4/2004, de 5 de marzo.",
+          "nota": "Ref. BOE-A-2013-11331 (vigencia 2013-10-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Medidas temporales aplicables en el Impuesto sobre Sociedades.",
+          "nota": "Se modifica el primer párrafo del punto Dos del apartado Tercero, con efectos para los periodos impositivos que se inicien a partir de 1 de enero de 2014, por la disposición final 8 de la Ley 27/2014, de 27 de noviembre. Ref. BOE-A-2014-12328#dfoctava.",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Modificación de la Ley 35/2006, de 28 de noviembre, del Impuesto sobre la Renta de las Personas Físicas y de modificación parcial de las leyes de los Impuestos sobre Sociedades, sobre la Renta de no Residentes y sobre el Patrimonio.",
+          "nota": "Ref. BOE-A-2013-11331 (vigencia 2013-10-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Modificación del texto refundido de la Ley del Impuesto sobre la Renta de no Residentes, aprobado por el Real Decreto Legislativo 5/2004, de 5 marzo.",
+          "nota": "Ref. BOE-A-2013-11331 (vigencia 2013-10-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Impuesto sobre los Gases Fluorados de Efecto Invernadero.",
+          "nota": "Se modifica por la disposición final 1 de la Ley 14/2022, de 8 de julio. Ref. BOE-A-2022-11392#df",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Modificación de la Ley 38/1992, de 28 de diciembre, de Impuestos Especiales.",
+          "nota": "Ref. BOE-A-2013-11331 (vigencia 2013-10-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Modificación del texto refundido de la Ley Reguladora de las Haciendas Locales, aprobado por el Real Decreto Legislativo 2/2004, de 5 de marzo.",
+          "nota": "Ref. BOE-A-2013-11331 (vigencia 2013-10-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Tipos de gravamen del Impuesto sobre Bienes Inmuebles.",
+          "nota": "Ref. BOE-A-2013-11331 (vigencia 2013-10-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Modificación del texto refundido de la Ley del Catastro Inmobiliario, aprobado por el Real Decreto Legislativo 1/2004, de 5 de marzo.",
+          "nota": "Ref. BOE-A-2013-11331 (vigencia 2013-10-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Modificación a la Ley 15/2012, de 27 de diciembre, de medidas fiscales para la sostenibilidad energética.",
+          "nota": "Ref. BOE-A-2013-11331 (vigencia 2013-10-31)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "16/2013"
+      ]
+    },
+    "BOE-A-2013-10369": {
+      "idBoe": "BOE-A-2013-10369",
+      "titulo": "Real Decreto 697/2013, de 20 de septiembre, por el que se regula la organización y funcionamiento de los Comités de Coordinación Aeroportuaria.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20130920",
+      "fechaPublicacion": "20131005",
+      "fechaActualizacionBoe": "20251219T174513Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20131006",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2013/09/20/697",
+      "indiceScript": "leyes/BOE-A-2013-10369/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 11,
+      "totalBloques": 4,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 11,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2013-10369 (vigencia 2013-10-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Composición y adscripción.",
+          "nota": "Ref. BOE-A-2013-10369 (vigencia 2013-10-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Presidente.",
+          "nota": "Ref. BOE-A-2013-10369 (vigencia 2013-10-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Vocales.",
+          "nota": "Ref. BOE-A-2013-10369 (vigencia 2013-10-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Secretario.",
+          "nota": "Ref. BOE-A-2013-10369 (vigencia 2013-10-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Sesiones.",
+          "nota": "Ref. BOE-A-2013-10369 (vigencia 2013-10-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Convocatorias.",
+          "nota": "Ref. BOE-A-2013-10369 (vigencia 2013-10-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Actas.",
+          "nota": "Ref. BOE-A-2013-10369 (vigencia 2013-10-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Otras normas de funcionamiento.",
+          "nota": "Ref. BOE-A-2013-10369 (vigencia 2013-10-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Constitución de Comisiones de Coordinación de aeropuerto.",
+          "nota": "Ref. BOE-A-2013-10369 (vigencia 2013-10-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Composición y funciones de las Comisiones de Coordinación de aeropuerto.",
+          "nota": "Ref. BOE-A-2013-10369 (vigencia 2013-10-06)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "697/2013"
+      ]
+    },
+    "BOE-A-2013-10494": {
+      "idBoe": "BOE-A-2013-10494",
+      "titulo": "Real Decreto 741/2013, de 27 de septiembre, por el que se regulan las retribuciones de los funcionarios en prácticas del Cuerpo Nacional de Policía.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20130927",
+      "fechaPublicacion": "20131009",
+      "fechaActualizacionBoe": "20251219T174513Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20131010",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2013/09/27/741",
+      "indiceScript": "leyes/BOE-A-2013-10494/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 5,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 5,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2013-10494 (vigencia 2013-10-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Retribuciones durante la realización del curso o cursos académicos en el centro docente correspondiente.",
+          "nota": "Ref. BOE-A-2013-10494 (vigencia 2013-10-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Retribuciones durante el módulo de formación práctica en el puesto de trabajo.",
+          "nota": "Ref. BOE-A-2013-10494 (vigencia 2013-10-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Retribuciones durante el plazo posesorio.",
+          "nota": "Ref. BOE-A-2013-10494 (vigencia 2013-10-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Cómputo a efectos de trienios del periodo de formación.",
+          "nota": "Ref. BOE-A-2013-10494 (vigencia 2013-10-10)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "741/2013"
+      ]
+    },
+    "BOE-A-2013-10949": {
+      "idBoe": "BOE-A-2013-10949",
+      "titulo": "Real Decreto 815/2013, de 18 de octubre, por el que se aprueba el Reglamento de emisiones industriales y de desarrollo de la Ley 16/2002, de 1 de julio, de prevención y control integrados de la contaminación.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20131018",
+      "fechaPublicacion": "20131019",
+      "fechaActualizacionBoe": "20251219T174507Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20131020",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2013/10/18/815",
+      "indiceScript": "leyes/BOE-A-2013-10949/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 62,
+      "totalBloques": 7,
+      "articulosConHistorial": 19,
+      "modificadosUltimaPasada": 62,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-aprobacion-del-reglamento",
+          "titulo": "Artículo único. Aprobación del Reglamento.",
+          "nota": "Ref. BOE-A-2013-10949 (vigencia 2013-10-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Se modifica por el art. 5.3 del Real Decreto 773/2017, de 28 de julio. Ref. BOE-A-2017-10054",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Se añade una nueva definición número 3, renumerándose las demás por el art. 5.4 del Real Decreto 773/2017, de 28 de julio. Ref. BOE-A-2017-10054",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Técnicas emergentes.",
+          "nota": "Ref. BOE-A-2013-10949 (vigencia 2013-10-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Tramitación electrónica.",
+          "nota": "Ref. BOE-A-2013-10949 (vigencia 2013-10-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Régimen sancionador.",
+          "nota": "Ref. BOE-A-2013-10949 (vigencia 2013-10-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Alcance de la autorización ambiental integrada.",
+          "nota": "Se modifican los apartados 1 y 3 por el art. 5.5 del Real Decreto 773/2017, de 28 de julio. Ref. BOE-A-2017-10054",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Informe urbanístico del Ayuntamiento.",
+          "nota": "Ref. BOE-A-2013-10949 (vigencia 2013-10-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Contenido de la solicitud de la autorización ambiental integrada.",
+          "nota": "Se modifica por el art. 5.6 del Real Decreto 773/2017, de 28 de julio. Ref. BOE-A-2017-10054",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Tramitación de la autorización ambiental integrada cuando el funcionamiento de la instalación implique la realización de vertidos a las aguas continentales de cuencas gestionadas por la Administración General del Estado.",
+          "nota": "Ref. BOE-A-2013-10949 (vigencia 2013-10-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Contenido de la autorización ambiental integrada.",
+          "nota": "Se modifica el apartado 1 por el art. 5.7 del Real Decreto 773/2017, de 28 de julio. Ref. BOE-A-2017-10054",
+          "derogado": false
+        },
+        {
+          "slug": "art-10-bis",
+          "titulo": "Artículo 10 bis. Publicidad de la autorización ambiental integrada.",
+          "nota": "Se añade por el art. 2.1 del Real Decreto 34/2023, de 24 de enero. Ref. BOE-A-2023-2026",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Comunicación de la autorización ambiental integrada al organismo de cuenca.",
+          "nota": "Ref. BOE-A-2013-10949 (vigencia 2013-10-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Inicio de la actividad.",
+          "nota": "Ref. BOE-A-2013-10949 (vigencia 2013-10-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Cese temporal de la actividad y cierre de la instalación.",
+          "nota": "Ref. BOE-A-2013-10949 (vigencia 2013-10-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Criterios de modificación sustancial.",
+          "nota": "Se modifica por el art. 5.8 del Real Decreto 773/2017, de 28 de julio. Ref. BOE-A-2017-10054",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Procedimiento simplificado de modificación sustancial de la autorización.",
+          "nota": "Se modifican los apartados 5 y 9 por la disposición final 8 del Real Decreto-ley 36/2020, de 30 de diciembre. Ref. BOE-A-2020-17340#df-8",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Procedimiento de revisión de la autorización ambiental integrada.",
+          "nota": "Se modifica el apartado 4 por el art. 2.2 del Real Decreto 34/2023, de 24 de enero. Ref. BOE-A-2023-2026",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Ámbito de aplicación del procedimiento de coordinación.",
+          "nota": "Se modifica por el art. 5.11 del Real Decreto 773/2017, de 28 de julio. Ref. BOE-A-2017-10054",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Presentación de solicitudes.",
+          "nota": "Se modifica por el art. 5.12 del Real Decreto 773/2017, de 28 de julio. Ref. BOE-A-2017-10054",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Trámite conjunto de información pública y consulta a las Administraciones Públicas.",
+          "nota": "Se modifica el apartado 3 por el art. 5.13 del Real Decreto 773/2017, de 28 de julio. Ref. BOE-A-2017-10054",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Formulación de la declaración de impacto ambiental.",
+          "nota": "Se modifica por el art. 5.14 del Real Decreto 773/2017, de 28 de julio. Ref. BOE-A-2017-10054",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Sistemas de inspección ambiental.",
+          "nota": "Se modifica por el art. 5.15 del Real Decreto 773/2017, de 28 de julio. Ref. BOE-A-2017-10054",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Labor de inspección ambiental.",
+          "nota": "Ref. BOE-A-2013-10949 (vigencia 2013-10-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Planificación de la inspección ambiental.",
+          "nota": "Ref. BOE-A-2013-10949 (vigencia 2013-10-20)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "815/2013",
+        "16/2002"
+      ]
+    },
+    "BOE-A-2013-10950": {
+      "idBoe": "BOE-A-2013-10950",
+      "titulo": "Real Decreto 782/2013, de 11 de octubre, sobre distribución de medicamentos de uso humano.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20131011",
+      "fechaPublicacion": "20131019",
+      "fechaActualizacionBoe": "20251219T174507Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20131020",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2013/10/11/782",
+      "indiceScript": "leyes/BOE-A-2013-10950/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 22,
+      "totalBloques": 7,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 22,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2013-10950 (vigencia 2013-10-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Principios generales.",
+          "nota": "Ref. BOE-A-2013-10950 (vigencia 2013-10-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Garantía de abastecimiento.",
+          "nota": "Ref. BOE-A-2013-10950 (vigencia 2013-10-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Locales y almacenes.",
+          "nota": "Ref. BOE-A-2013-10950 (vigencia 2013-10-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Director técnico farmacéutico y personal adicional.",
+          "nota": "Ref. BOE-A-2013-10950 (vigencia 2013-10-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Requisitos del director técnico farmacéutico.",
+          "nota": "Ref. BOE-A-2013-10950 (vigencia 2013-10-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Funciones del director técnico farmacéutico.",
+          "nota": "Ref. BOE-A-2013-10950 (vigencia 2013-10-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Obligaciones generales de los almacenes mayoristas.",
+          "nota": "Ref. BOE-A-2013-10950 (vigencia 2013-10-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Obligaciones de los almacenes por contrato.",
+          "nota": "Ref. BOE-A-2013-10950 (vigencia 2013-10-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Obligaciones de los almacenes de medicamentos bajo control o vigilancia aduanera.",
+          "nota": "Ref. BOE-A-2013-10950 (vigencia 2013-10-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Requisitos.",
+          "nota": "Ref. BOE-A-2013-10950 (vigencia 2013-10-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Registro de entidades de intermediación de medicamentos.",
+          "nota": "Ref. BOE-A-2013-10950 (vigencia 2013-10-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Autorización previa para la distribución de medicamentos.",
+          "nota": "Ref. BOE-A-2013-10950 (vigencia 2013-10-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Evaluación previa a la autorización.",
+          "nota": "Ref. BOE-A-2013-10950 (vigencia 2013-10-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Principios generales en relación con la concesión de las autorizaciones y sus modificaciones.",
+          "nota": "Ref. BOE-A-2013-10950 (vigencia 2013-10-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Autorización de los almacenes de medicamentos bajo control o vigilancia aduanera.",
+          "nota": "Ref. BOE-A-2013-10950 (vigencia 2013-10-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Inclusión de un tercero en la autorización de un almacén mayorista.",
+          "nota": "Ref. BOE-A-2013-10950 (vigencia 2013-10-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Notificaciones.",
+          "nota": "Ref. BOE-A-2013-10950 (vigencia 2013-10-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Catálogo de entidades de distribución.",
+          "nota": "Ref. BOE-A-2013-10950 (vigencia 2013-10-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Buenas prácticas de distribución.",
+          "nota": "Ref. BOE-A-2013-10950 (vigencia 2013-10-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Inspección.",
+          "nota": "Ref. BOE-A-2013-10950 (vigencia 2013-10-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Cooperación con las autoridades inspectoras de los Estados miembros de la Unión Europea.",
+          "nota": "Ref. BOE-A-2013-10950 (vigencia 2013-10-20)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "782/2013"
+      ]
+    },
+    "BOE-A-2013-9968": {
+      "idBoe": "BOE-A-2013-9968",
+      "titulo": "Real Decreto 701/2013, de 20 de septiembre, de racionalización del sector público.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20130920",
+      "fechaPublicacion": "20130926",
+      "fechaActualizacionBoe": "20251219T174504Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20130927",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2013/09/20/701",
+      "indiceScript": "leyes/BOE-A-2013-9968/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 5,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 5,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Extinción del Organismo Autónomo Cría Caballar de las Fuerzas Armadas.",
+          "nota": "Ref. BOE-A-2013-9968 (vigencia 2013-09-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Supresión de las unidades de apoyo ante desastres.",
+          "nota": "Ref. BOE-A-2013-9968 (vigencia 2013-09-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Disolución y liquidación de las entidades mancomunadas de Mutuas de Accidentes de Trabajo y Enfermedades Profesionales de la Seguridad Social.",
+          "nota": "Ref. BOE-A-2013-9968 (vigencia 2013-09-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Supresión de la Gerencia del Sector de la Construcción Naval.",
+          "nota": "Ref. BOE-A-2013-9968 (vigencia 2013-09-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Supresión del Comisionado del Gobierno para la Reconstrucción y Reactivación Económica de la Zona de Lorca.",
+          "nota": "Ref. BOE-A-2013-9968 (vigencia 2013-09-27)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "701/2013"
+      ]
+    },
+    "BOE-A-2013-9680": {
+      "idBoe": "BOE-A-2013-9680",
+      "titulo": "Real Decreto 671/2013, de 6 de septiembre, por el que se aprueba el Reglamento de la Ley 29/2011, de 22 de septiembre, de Reconocimiento y Protección Integral a las Víctimas del Terrorismo.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20130906",
+      "fechaPublicacion": "20130918",
+      "fechaActualizacionBoe": "20251219T174500Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20130919",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2013/09/06/671",
+      "indiceScript": "leyes/BOE-A-2013-9680/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 68,
+      "totalBloques": 8,
+      "articulosConHistorial": 5,
+      "modificadosUltimaPasada": 68,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-aprobacion-del-reglamento",
+          "titulo": "Artículo único. Aprobación del Reglamento.",
+          "nota": "Ref. BOE-A-2013-9680 (vigencia 2013-09-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2013-9680 (vigencia 2013-09-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2013-9680 (vigencia 2013-09-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Destinatarios.",
+          "nota": "Ref. BOE-A-2013-9680 (vigencia 2013-09-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Delimitación de las ayudas, resarcimientos, indemnizaciones y condecoraciones.",
+          "nota": "Ref. BOE-A-2013-9680 (vigencia 2013-09-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Régimen especial de ayudas a las personas amenazadas.",
+          "nota": "Ref. BOE-A-2013-9680 (vigencia 2013-09-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Titulares.",
+          "nota": "Ref. BOE-A-2013-9680 (vigencia 2013-09-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Cuantías.",
+          "nota": "Ref. BOE-A-2013-9680 (vigencia 2013-09-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Gastos de sepelio e inhumación.",
+          "nota": "Ref. BOE-A-2013-9680 (vigencia 2013-09-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Titulares.",
+          "nota": "Ref. BOE-A-2013-9680 (vigencia 2013-09-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Cuantías.",
+          "nota": "Ref. BOE-A-2013-9680 (vigencia 2013-09-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Calificación de las lesiones.",
+          "nota": "Ref. BOE-A-2013-9680 (vigencia 2013-09-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Pagos a cuenta.",
+          "nota": "Ref. BOE-A-2013-9680 (vigencia 2013-09-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Titulares.",
+          "nota": "Ref. BOE-A-2013-9680 (vigencia 2013-09-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Cuantía.",
+          "nota": "Ref. BOE-A-2013-9680 (vigencia 2013-09-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Titulares.",
+          "nota": "Ref. BOE-A-2013-9680 (vigencia 2013-09-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Cuantía.",
+          "nota": "Ref. BOE-A-2013-9680 (vigencia 2013-09-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Régimen jurídico.",
+          "nota": "Ref. BOE-A-2013-9680 (vigencia 2013-09-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Subrogación del Estado en las acciones de responsabilidad civil.",
+          "nota": "Ref. BOE-A-2013-9680 (vigencia 2013-09-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Comunicación con los órganos jurisdiccionales.",
+          "nota": "Ref. BOE-A-2013-9680 (vigencia 2013-09-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Titulares.",
+          "nota": "Ref. BOE-A-2013-9680 (vigencia 2013-09-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Cuantía.",
+          "nota": "Ref. BOE-A-2013-9680 (vigencia 2013-09-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Carácter subsidiario.",
+          "nota": "Ref. BOE-A-2013-9680 (vigencia 2013-09-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Daños resarcibles.",
+          "nota": "Ref. BOE-A-2013-9680 (vigencia 2013-09-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Daños en viviendas.",
+          "nota": "Ref. BOE-A-2013-9680 (vigencia 2013-09-19)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "671/2013",
+        "29/2011"
+      ]
+    },
+    "BOE-A-2013-9247": {
+      "idBoe": "BOE-A-2013-9247",
+      "titulo": "Real Decreto 634/2013, de 2 de agosto, por el que se aprueban las directrices generales de los planes de estudios de la enseñanza de formación para la incorporación a la Escala Superior de Oficiales del Cuerpo de la Guardia Civil.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20130802",
+      "fechaPublicacion": "20130902",
+      "fechaActualizacionBoe": "20251219T174459Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20130903",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2013/08/02/634",
+      "indiceScript": "leyes/BOE-A-2013-9247/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 1,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 1,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-aprobacion-de-las-directrices-generales-de-lo",
+          "titulo": "Artículo único. Aprobación de las directrices generales de los planes de estudios de la enseñanza de formación para la incorporación a la Escala Superior de Oficiales de la Guardia Civil.",
+          "nota": "Ref. BOE-A-2013-9247 (vigencia 2013-09-03)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "634/2013"
+      ]
+    },
+    "BOE-A-2013-9576": {
+      "idBoe": "BOE-A-2013-9576",
+      "titulo": "Real Decreto 622/2013, de 2 de agosto, por el que se establece un certificado de profesionalidad de la familia profesional Marítimo-Pesquera que se incluye en el Repertorio Nacional de certificados de profesionalidad y se actualizan los certificados de profesionalidad establecidos como anexos I, II y III del Real Decreto 1533/2011, de 31 de octubre, y como anexos I, III y IV del Real Decreto 1774/2011, de 2 de diciembre.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20130802",
+      "fechaPublicacion": "20130916",
+      "fechaActualizacionBoe": "20251219T174459Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20130917",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2013/08/02/622",
+      "indiceScript": "leyes/BOE-A-2013-9576/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 9,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 9,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2013-9576 (vigencia 2013-09-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Certificados de profesionalidad que se establecen.",
+          "nota": "Ref. BOE-A-2013-9576 (vigencia 2013-09-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Estructura y contenido.",
+          "nota": "Ref. BOE-A-2013-9576 (vigencia 2013-09-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Requisitos de acceso a la formación de los certificados de profesionalidad.",
+          "nota": "Ref. BOE-A-2013-9576 (vigencia 2013-09-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Formadores.",
+          "nota": "Ref. BOE-A-2013-9576 (vigencia 2013-09-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Contratos para la formación y el aprendizaje.",
+          "nota": "Ref. BOE-A-2013-9576 (vigencia 2013-09-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Formación mediante teleformación.",
+          "nota": "Ref. BOE-A-2013-9576 (vigencia 2013-09-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Centros autorizados para su impartición.",
+          "nota": "Ref. BOE-A-2013-9576 (vigencia 2013-09-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Correspondencia con los títulos de formación profesional.",
+          "nota": "Ref. BOE-A-2013-9576 (vigencia 2013-09-17)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "622/2013",
+        "1533/2011",
+        "1774/2011"
+      ]
+    },
+    "BOE-A-2013-8567": {
+      "idBoe": "BOE-A-2013-8567",
+      "titulo": "Real Decreto 632/2013, de 2 de agosto, de asistencia a las víctimas de accidentes de la aviación civil y sus familiares y por el que se modifica el Real Decreto 389/1998, de 13 de marzo, por el que se regula la investigación de los accidentes e incidentes de aviación civil.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20130802",
+      "fechaPublicacion": "20130803",
+      "fechaActualizacionBoe": "20251219T174451Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20130804",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2013/08/02/632",
+      "indiceScript": "leyes/BOE-A-2013-8567/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 21,
+      "totalBloques": 3,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 21,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2013-8567 (vigencia 2013-08-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2013-8567 (vigencia 2013-08-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Coordinación y cooperación en la aplicación de las medidas de asistencia a las víctimas de aviación civil y sus familiares.",
+          "nota": "Ref. BOE-A-2013-8567 (vigencia 2013-08-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Inclusión de los accidentes de aviación civil en el inventario de riesgos potenciales de los planes de protección civil.",
+          "nota": "Ref. BOE-A-2013-8567 (vigencia 2013-08-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Medidas de los planes de protección civil o sus protocolos de desarrollo para la asistencia a las víctimas y a sus familiares.",
+          "nota": "Ref. BOE-A-2013-8567 (vigencia 2013-08-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Otras medidas para la asistencia de las víctimas y sus familiares.",
+          "nota": "Ref. BOE-A-2013-8567 (vigencia 2013-08-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Persona de contacto con las víctimas y sus familiares.",
+          "nota": "Ref. BOE-A-2013-8567 (vigencia 2013-08-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Coordinación de las distintas administraciones, compañías aéreas y gestores aeroportuarios para la asistencia a las víctimas.",
+          "nota": "Ref. BOE-A-2013-8567 (vigencia 2013-08-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Folleto de orientación y planes de asistencia de las compañías aéreas con licencia comunitaria o de terceros países.",
+          "nota": "Ref. BOE-A-2013-8567 (vigencia 2013-08-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Obligaciones de las compañías aéreas.",
+          "nota": "Ref. BOE-A-2013-8567 (vigencia 2013-08-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Información a la persona de contacto sobre las personas a bordo y las medidas de asistencia a los pasajeros y sus familiares.",
+          "nota": "Ref. BOE-A-2013-8567 (vigencia 2013-08-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Atención de las consultas.",
+          "nota": "Ref. BOE-A-2013-8567 (vigencia 2013-08-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Suministro de instalaciones.",
+          "nota": "Ref. BOE-A-2013-8567 (vigencia 2013-08-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Transporte y alojamiento de los familiares y supervivientes.",
+          "nota": "Ref. BOE-A-2013-8567 (vigencia 2013-08-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Asistencia psicológica y financiera.",
+          "nota": "Ref. BOE-A-2013-8567 (vigencia 2013-08-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Efectos personales.",
+          "nota": "Ref. BOE-A-2013-8567 (vigencia 2013-08-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Otras medidas de asistencia a las víctimas de accidentes y a sus familiares.",
+          "nota": "Ref. BOE-A-2013-8567 (vigencia 2013-08-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Contenido mínimo del plan de asistencia a las víctimas de accidentes de la aviación civil y a sus familiares.",
+          "nota": "Ref. BOE-A-2013-8567 (vigencia 2013-08-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Formación del personal, actualización del plan y simulacros.",
+          "nota": "Ref. BOE-A-2013-8567 (vigencia 2013-08-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Auditoría de los planes de asistencia a las víctimas de accidentes de la aviación civil y a sus familiares.",
+          "nota": "Ref. BOE-A-2013-8567 (vigencia 2013-08-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Inspección y control.",
+          "nota": "Ref. BOE-A-2013-8567 (vigencia 2013-08-04)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "632/2013",
+        "389/1998"
+      ]
+    },
+    "BOE-A-2013-8563": {
+      "idBoe": "BOE-A-2013-8563",
+      "titulo": "Real Decreto 547/2013, de 19 de julio, por el que se establecen normas básicas en cuanto al establecimiento de circunscripciones económicas y la extensión de normas en el sector de frutas y hortalizas.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20130719",
+      "fechaPublicacion": "20130803",
+      "fechaActualizacionBoe": "20251219T174450Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20130804",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2013/07/19/547",
+      "indiceScript": "leyes/BOE-A-2013-8563/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 16,
+      "totalBloques": 5,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 16,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2013-8563 (vigencia 2013-08-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2013-8563 (vigencia 2013-08-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Órganos competentes.",
+          "nota": "Ref. BOE-A-2013-8563 (vigencia 2013-08-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Parámetros que definen las circunscripciones económicas.",
+          "nota": "Ref. BOE-A-2013-8563 (vigencia 2013-08-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Establecimiento de circunscripciones económicas.",
+          "nota": "Ref. BOE-A-2013-8563 (vigencia 2013-08-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Establecimiento de circunscripciones económicas que no superen el ámbito geográfico de una comunidad autónoma.",
+          "nota": "Ref. BOE-A-2013-8563 (vigencia 2013-08-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Establecimiento de circunscripciones económicas que superen el ámbito geográfico de una comunidad autónoma.",
+          "nota": "Ref. BOE-A-2013-8563 (vigencia 2013-08-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Modificación de las circunscripciones económicas establecidas.",
+          "nota": "Ref. BOE-A-2013-8563 (vigencia 2013-08-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Censo de productores de las circunscripción económica.",
+          "nota": "Ref. BOE-A-2013-8563 (vigencia 2013-08-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Representatividad de una organización de productores en el ámbito de una circunscripción económica a efectos de extensión de normas.",
+          "nota": "Ref. BOE-A-2013-8563 (vigencia 2013-08-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Extensión de normas en circunscripciones económicas que no superen el ámbito geográfico de una comunidad autónoma.",
+          "nota": "Ref. BOE-A-2013-8563 (vigencia 2013-08-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Extensión de normas en circunscripciones económicas que superen el ámbito geográfico de una comunidad autónoma.",
+          "nota": "Ref. BOE-A-2013-8563 (vigencia 2013-08-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Contribuciones financieras de los productores no asociados.",
+          "nota": "Ref. BOE-A-2013-8563 (vigencia 2013-08-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Anulación, control y seguimiento.",
+          "nota": "Ref. BOE-A-2013-8563 (vigencia 2013-08-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Coordinación en la extensión de normas entre las organizaciones de productores y las organizaciones interprofesionales.",
+          "nota": "Ref. BOE-A-2013-8563 (vigencia 2013-08-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Régimen aplicable, y órganos competentes.",
+          "nota": "Ref. BOE-A-2013-8563 (vigencia 2013-08-04)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "547/2013"
+      ]
+    },
+    "BOE-A-2013-8564": {
+      "idBoe": "BOE-A-2013-8564",
+      "titulo": "Real Decreto 629/2013, de 2 de agosto, por el que se regula la pesca del coral rojo, su primera venta y el procedimiento de autorización para la obtención de licencias para su pesca.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20130802",
+      "fechaPublicacion": "20130803",
+      "fechaActualizacionBoe": "20251219T174450Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20130804",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2013/08/02/629",
+      "indiceScript": "leyes/BOE-A-2013-8564/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 17,
+      "totalBloques": 1,
+      "articulosConHistorial": 2,
+      "modificadosUltimaPasada": 17,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2013-8564 (vigencia 2013-08-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones, peso y talla de las capturas.",
+          "nota": "Se modifica el apartado 2 por el art. único.1 de la Orden APA/1186/2018, de 14 de noviembre. Ref. BOE-A-2018-15612",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Normas técnicas.",
+          "nota": "Ref. BOE-A-2013-8564 (vigencia 2013-08-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Prohibiciones.",
+          "nota": "Se añaden las letras d) y e) por el art. único.2 de la Orden APA/1186/2018, de 14 de noviembre. Ref. BOE-A-2018-15612",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Autorizaciones y requisitos.",
+          "nota": "Ref. BOE-A-2013-8564 (vigencia 2013-08-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Solicitudes.",
+          "nota": "Ref. BOE-A-2013-8564 (vigencia 2013-08-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Documentación.",
+          "nota": "Ref. BOE-A-2013-8564 (vigencia 2013-08-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Criterios de valoración y alcance de la autorización.",
+          "nota": "Ref. BOE-A-2013-8564 (vigencia 2013-08-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Instrucción del procedimiento.",
+          "nota": "Ref. BOE-A-2013-8564 (vigencia 2013-08-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Terminación del procedimiento de concesión de autorizaciones.",
+          "nota": "Ref. BOE-A-2013-8564 (vigencia 2013-08-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Autorizaciones desiertas.",
+          "nota": "Ref. BOE-A-2013-8564 (vigencia 2013-08-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Permuta de licencias.",
+          "nota": "Ref. BOE-A-2013-8564 (vigencia 2013-08-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Libro de registro del coral rojo.",
+          "nota": "Ref. BOE-A-2013-8564 (vigencia 2013-08-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Primera venta.",
+          "nota": "Ref. BOE-A-2013-8564 (vigencia 2013-08-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Comisión de seguimiento.",
+          "nota": "Ref. BOE-A-2013-8564 (vigencia 2013-08-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Infracciones.",
+          "nota": "Ref. BOE-A-2013-8564 (vigencia 2013-08-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Comunicación de datos.",
+          "nota": "Ref. BOE-A-2013-8564 (vigencia 2013-08-04)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "629/2013"
+      ]
+    },
+    "BOE-A-2013-8555": {
+      "idBoe": "BOE-A-2013-8555",
+      "titulo": "Ley 13/2013, de 2 de agosto, de fomento de la integración de cooperativas y de otras entidades asociativas de carácter agroalimentario.",
+      "rango": "Ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20130802",
+      "fechaPublicacion": "20130803",
+      "fechaActualizacionBoe": "20251219T174449Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20130823",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/l/2013/08/02/13",
+      "indiceScript": "leyes/BOE-A-2013-8555/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 6,
+      "totalBloques": 5,
+      "articulosConHistorial": 3,
+      "modificadosUltimaPasada": 6,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Se modifica el apartado 3 por la disposición final 8.1 de la Ley 30/2022, de 23 de diciembre. Ref. BOE-A-2022-22127#df-8",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Fines.",
+          "nota": "Ref. BOE-A-2013-8555 (vigencia 2013-08-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Reconocimiento de las entidades asociativas prioritarias.",
+          "nota": "Se modifica por la disposición final 8.2 de la Ley 30/2022, de 23 de diciembre. Ref. BOE-A-2022-22127#df-8",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Situaciones de preferencia.",
+          "nota": "Ref. BOE-A-2013-8555 (vigencia 2013-08-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Creación y funcionamiento.",
+          "nota": "Se modifica el apartado 1 y se suprimen los apartados 3 a 5 por las disposiciones finales 10.4 y 10.5 de la Ley 25/2015, de 28 de julio. Ref. BOE-A-2015-8469#dfdecima.",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Financiación de las ayudas.",
+          "nota": "Ref. BOE-A-2013-8555 (vigencia 2013-08-23)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "13/2013"
+      ]
+    },
+    "BOE-A-2013-8556": {
+      "idBoe": "BOE-A-2013-8556",
+      "titulo": "Real Decreto-ley 11/2013, de 2 de agosto, para la protección de los trabajadores a tiempo parcial y otras medidas urgentes en el orden económico y social.",
+      "rango": "Real Decreto-ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20130802",
+      "fechaPublicacion": "20130803",
+      "fechaActualizacionBoe": "20251219T174449Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20130804",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rdl/2013/08/02/11",
+      "indiceScript": "leyes/BOE-A-2013-8556/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 11,
+      "totalBloques": 4,
+      "articulosConHistorial": 2,
+      "modificadosUltimaPasada": 11,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Modificación de la Ley 21/2003, de 7 de julio, de Seguridad Aérea.",
+          "nota": "Ref. BOE-A-2013-8556 (vigencia 2013-08-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Modificación de la Ley 39/2003, de 17 de noviembre, del Sector Ferroviario.",
+          "nota": "Ref. BOE-A-2013-8556 (vigencia 2013-08-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Modificación de la Ley 17/2012, de 27 de diciembre, de Presupuestos Generales del Estado para 2013.",
+          "nota": "Ref. BOE-A-2013-8556 (vigencia 2013-08-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Cobertura financiera subsidiaria para la atención inmediata de las personas afectadas por el accidente ferroviario ocurrido el día 24 de julio de 2013.",
+          "nota": "Ref. BOE-A-2013-8556 (vigencia 2013-08-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Modificación del texto refundido de la Ley General de la Seguridad Social, aprobado por el Real Decreto Legislativo 1/1994, de 20 de junio.",
+          "nota": "Téngase en cuenta que se decara la inconstitucionalidad y nulidad del inciso destacado del apartado 2.c), con los efectos previstos en el fj.12, por Sentencia del TC 91/2019, de 3 de julio. Ref. BOE-A-2019-11903",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Modificación del texto refundido de la Ley General de la Seguridad Social, aprobado por el Real Decreto Legislativo 1/1994, de 20 de junio.",
+          "nota": "Ref. BOE-A-2013-8556 (vigencia 2013-08-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Modificación de la Ley 56/2003, de 16 de diciembre, de Empleo.",
+          "nota": "Téngase en cuenta que se declara la inconstitucionalidad y nulidad del inciso destacado por Sentencia del TC 27/2015, de 19 de febrero. Ref. BOE-A-2015-2828",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Modificación del texto refundido de la Ley sobre Infracciones y Sanciones en el Orden Social, aprobado por el Real Decreto Legislativo 5/2000, de 4 de agosto.",
+          "nota": "Se declara la inconstitucionalidad y nulidad del apartado 5 por Sentencia del TC 27/2015, de 19 de febrero. Ref. BOE-A-2015-2828",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Modificación del texto refundido de la Ley del Estatuto de los Trabajadores, aprobado por Real Decreto Legislativo 1/1995, de 24 de marzo.",
+          "nota": "Ref. BOE-A-2013-8556 (vigencia 2013-08-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Modificación de la Ley 22/2003, de 9 de julio, Concursal.",
+          "nota": "Téngase en cuenta que este art. se deroga, con efectos de 1 de septiembre de 2020, por la disposición derogatoria única.2.i) del Real Decreto Legislativo 1/2020, de 5 de mayo. Ref. BOE-A-2020-4859#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Modificación de la Ley 36/2011, de 10 de octubre, reguladora de la jurisdicción social.",
+          "nota": "Ref. BOE-A-2013-8556 (vigencia 2013-08-04)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "11/2013"
+      ]
+    },
+    "BOE-A-2013-8187": {
+      "idBoe": "BOE-A-2013-8187",
+      "titulo": "Ley 11/2013, de 26 de julio, de medidas de apoyo al emprendedor y de estímulo del crecimiento y de la creación de empleo.",
+      "rango": "Ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20130726",
+      "fechaPublicacion": "20130727",
+      "fechaActualizacionBoe": "20251219T174447Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20130728",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/l/2013/07/26/11",
+      "indiceScript": "leyes/BOE-A-2013-8187/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 42,
+      "totalBloques": 5,
+      "articulosConHistorial": 8,
+      "modificadosUltimaPasada": 42,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Cotización a la Seguridad Social aplicable a los jóvenes trabajadores por cuenta propia.",
+          "nota": "Ref. BOE-A-2013-8187 (vigencia 2013-07-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Posibilidad de compatibilizar la percepción de la prestación por desempleo con el trabajo por cuenta propia cuando lo establezcan los programas de fomento al empleo.",
+          "nota": "Ref. BOE-A-2013-8187 (vigencia 2013-07-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Compatibilización por los menores de 30 años de la percepción de la prestación por desempleo con el inicio de una actividad por cuenta propia.",
+          "nota": "Se deroga por la disposición derogatoria única.6 de la Ley 31/2015, de 9 de septiembre. Ref. BOE-A-2015-9735#ddunica.",
+          "derogado": true
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Ampliación de las posibilidades de aplicación de la capitalización de la prestación por desempleo.",
+          "nota": "Ref. BOE-A-2013-8187 (vigencia 2013-07-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Suspensión y reanudación del cobro de la prestación por desempleo tras realizar una actividad por cuenta propia.",
+          "nota": "Ref. BOE-A-2013-8187 (vigencia 2013-07-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Régimen de cotización por contingencias profesionales y cese de actividad.",
+          "nota": "Ref. BOE-A-2013-8187 (vigencia 2013-07-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Incentivos para entidades de nueva creación.",
+          "nota": "Se modifica el apartado 1 por la disposición final 8 de la Ley 14/2013, de 27 de septiembre (Ref. BOE-A-2013-10074)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Incentivos en el ámbito del Impuesto sobre la Renta de las Personas Físicas.",
+          "nota": "Ref. BOE-A-2013-8187 (vigencia 2013-07-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Incentivos a la contratación a tiempo parcial con vinculación formativa.",
+          "nota": "Se deroga por la disposición derogatoria única 2.b) del Real Decreto-ley 28/2018, de 28 de diciembre. Ref. BOE-A-2018-17992#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Contratación indefinida de un joven por microempresas y empresarios autónomos.",
+          "nota": "Se deroga por la disposición derogatoria única 2.b) del Real Decreto-ley 28/2018, de 28 de diciembre. Ref. BOE-A-2018-17992#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Incentivos a la contratación en nuevos proyectos de emprendimiento joven.",
+          "nota": "Se deroga por la disposición derogatoria única 2.b) del Real Decreto-ley 28/2018, de 28 de diciembre. Ref. BOE-A-2018-17992#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Primer empleo joven.",
+          "nota": "Se deroga por la disposición derogatoria única 2.b) del Real Decreto-ley 28/2018, de 28 de diciembre. Ref. BOE-A-2018-17992#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Incentivos a los contratos en prácticas.",
+          "nota": "Se deroga por la disposición derogatoria única 2.b) del Real Decreto-ley 28/2018, de 28 de diciembre. Ref. BOE-A-2018-17992#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Incentivos a la incorporación de jóvenes a entidades de la economía social.",
+          "nota": "Se deroga por la disposición derogatoria única.6 de la Ley 31/2015, de 9 de septiembre. Ref. BOE-A-2015-9735#ddunica.",
+          "derogado": true
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Formalización conjunta de acuerdos marco para la contratación de servicios que faciliten la intermediación laboral.",
+          "nota": "Ref. BOE-A-2013-8187 (vigencia 2013-07-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Base de datos común de ofertas, demandas de empleo y oportunidades de formación.",
+          "nota": "Ref. BOE-A-2013-8187 (vigencia 2013-07-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Modificación del Reglamento de ordenación y supervisión de los seguros privados, aprobado por Real Decreto 2486/1998, de 20 de noviembre.",
+          "nota": "Ref. BOE-A-2013-8187 (vigencia 2013-07-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Modificación del Reglamento de planes y fondos de pensiones, aprobado por Real Decreto 304/2004, de 20 de febrero.",
+          "nota": "Ref. BOE-A-2013-8187 (vigencia 2013-07-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Modificación de la Ley 24/1988, de 28 de julio, del Mercado de Valores.",
+          "nota": "Ref. BOE-A-2013-8187 (vigencia 2013-07-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Objeto.",
+          "nota": "Ref. BOE-A-2013-8187 (vigencia 2013-07-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Ámbito subjetivo de aplicación.",
+          "nota": "Ref. BOE-A-2013-8187 (vigencia 2013-07-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Ámbito objetivo de aplicación.",
+          "nota": "Ref. BOE-A-2013-8187 (vigencia 2013-07-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Especialidades del procedimiento aplicable para el suministro de información por parte de las entidades locales y el pago de facturas.",
+          "nota": "Ref. BOE-A-2013-8187 (vigencia 2013-07-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Procedimiento disciplinario.",
+          "nota": "Ref. BOE-A-2013-8187 (vigencia 2013-07-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Especialidades del Plan de ajuste.",
+          "nota": "Ref. BOE-A-2013-8187 (vigencia 2013-07-28)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "11/2013"
+      ]
+    },
+    "BOE-A-2013-8190": {
+      "idBoe": "BOE-A-2013-8190",
+      "titulo": "Real Decreto 576/2013, de 26 de julio, por el que se establecen los requisitos básicos del convenio especial de prestación de asistencia sanitaria a personas que no tengan la condición de aseguradas ni de beneficiarias del Sistema Nacional de Salud y se modifica el Real Decreto 1192/2012, de 3 de agosto, por el que se regula la condición de asegurado y de beneficiario a efectos de la asistencia sanitaria en España, con cargo a fondos públicos, a través del Sistema Nacional de Salud.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20130726",
+      "fechaPublicacion": "20130727",
+      "fechaActualizacionBoe": "20251219T174447Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20130901",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2013/07/26/576",
+      "indiceScript": "leyes/BOE-A-2013-8190/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 7,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 7,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2013-8190 (vigencia 2013-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2013-8190 (vigencia 2013-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Requisitos para la suscripción y el mantenimiento del convenio especial de prestación de asistencia sanitaria.",
+          "nota": "Ref. BOE-A-2013-8190 (vigencia 2013-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Procedimiento para la suscripción del convenio especial de prestación de asistencia sanitaria.",
+          "nota": "Ref. BOE-A-2013-8190 (vigencia 2013-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Contenido mínimo del convenio especial de prestación de asistencia sanitaria.",
+          "nota": "Ref. BOE-A-2013-8190 (vigencia 2013-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Contraprestación económica a abonar por la suscripción del convenio especial de prestación de asistencia sanitaria.",
+          "nota": "Ref. BOE-A-2013-8190 (vigencia 2013-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Extinción del convenio especial de prestación de asistencia sanitaria.",
+          "nota": "Ref. BOE-A-2013-8190 (vigencia 2013-09-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "576/2013",
+        "1192/2012"
+      ]
+    },
+    "BOE-A-2013-8191": {
+      "idBoe": "BOE-A-2013-8191",
+      "titulo": "Real Decreto 577/2013, de 26 de julio, por el que se regula la farmacovigilancia de medicamentos de uso humano.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20130726",
+      "fechaPublicacion": "20130727",
+      "fechaActualizacionBoe": "20251219T174447Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20130728",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2013/07/26/577",
+      "indiceScript": "leyes/BOE-A-2013-8191/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 25,
+      "totalBloques": 6,
+      "articulosConHistorial": 3,
+      "modificadosUltimaPasada": 25,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2013-8191 (vigencia 2013-07-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Téngase en cuenta que la derogación de los apartados 16 y 18, establecida por la disposición derogatoria única.2.a) del Real Decreto 957/2020, de 3 de noviembre. Ref. BOE-A-2020-14960#dd, produce efectos desde el 2 de enero de 2021, según determina su disposición final sexta.",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Fuentes de información en farmacovigilancia.",
+          "nota": "Ref. BOE-A-2013-8191 (vigencia 2013-07-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Funciones de la Agencia Española de Medicamentos y Productos Sanitarios en materia de farmacovigilancia de medicamentos de uso humano.",
+          "nota": "Ref. BOE-A-2013-8191 (vigencia 2013-07-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Funciones de las comunidades autónomas.",
+          "nota": "Ref. BOE-A-2013-8191 (vigencia 2013-07-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Participación de los profesionales sanitarios.",
+          "nota": "Ref. BOE-A-2013-8191 (vigencia 2013-07-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Participación de los ciudadanos.",
+          "nota": "Ref. BOE-A-2013-8191 (vigencia 2013-07-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Sistema de farmacovigilancia del titular de la autorización de comercialización.",
+          "nota": "Ref. BOE-A-2013-8191 (vigencia 2013-07-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Obligaciones en relación con las sospechas de reacciones adversas.",
+          "nota": "Ref. BOE-A-2013-8191 (vigencia 2013-07-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Obligaciones en relación a los informes periódicos de seguridad.",
+          "nota": "Ref. BOE-A-2013-8191 (vigencia 2013-07-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Obligaciones en relación con los sistemas de gestión de riesgos y los estudios posautorización.",
+          "nota": "Ref. BOE-A-2013-8191 (vigencia 2013-07-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Obligaciones de evaluación continuada de la relación beneficio-riesgo y actualización de las condiciones de autorización.",
+          "nota": "Ref. BOE-A-2013-8191 (vigencia 2013-07-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Información suministrada por el titular de la autorización de comercialización por motivos de seguridad.",
+          "nota": "Ref. BOE-A-2013-8191 (vigencia 2013-07-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Persona de contacto de farmacovigilancia.",
+          "nota": "Ref. BOE-A-2013-8191 (vigencia 2013-07-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Órgano de asesoramiento y participación de expertos.",
+          "nota": "Ref. BOE-A-2013-8191 (vigencia 2013-07-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Modificación de la autorización por motivos de farmacovigilancia.",
+          "nota": "Ref. BOE-A-2013-8191 (vigencia 2013-07-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Modificaciones urgentes por razones de seguridad y procedimiento aplicable.",
+          "nota": "Ref. BOE-A-2013-8191 (vigencia 2013-07-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Suspensión o revocación de la autorización por motivos de farmacovigilancia.",
+          "nota": "Ref. BOE-A-2013-8191 (vigencia 2013-07-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Procedimiento de urgencia de la Unión Europea.",
+          "nota": "Ref. BOE-A-2013-8191 (vigencia 2013-07-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Medidas administrativas derivadas del procedimiento de urgencia de la Unión Europea.",
+          "nota": "Ref. BOE-A-2013-8191 (vigencia 2013-07-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Medidas cautelares.",
+          "nota": "Ref. BOE-A-2013-8191 (vigencia 2013-07-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Comunicaciones a las comunidades autónomas, profesionales sanitarios, ciudadanos y organismos internacionales.",
+          "nota": "Ref. BOE-A-2013-8191 (vigencia 2013-07-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Inspecciones de farmacovigilancia.",
+          "nota": "Ref. BOE-A-2013-8191 (vigencia 2013-07-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Ámbito de aplicación y aspectos generales.",
+          "nota": "Téngase en cuenta que la derogación de este artículo, establecida por la disposición derogatoria única.2.a) del Real Decreto 957/2020, de 3 de noviembre. Ref. BOE-A-2020-14960#dd, produce efectos desde el 2 de enero de 2021, según determina su disposición final sexta.",
+          "derogado": true
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Del procedimiento administrativo.",
+          "nota": "Téngase en cuenta que la derogación de este artículo, establecida por la disposición derogatoria única.2.a) del Real Decreto 957/2020, de 3 de noviembre. Ref. BOE-A-2020-14960#dd, produce efectos desde el 2 de enero de 2021, según determina su disposición final sexta.",
+          "derogado": true
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "577/2013"
+      ]
+    },
+    "BOE-A-2013-8048": {
+      "idBoe": "BOE-A-2013-8048",
+      "titulo": "Real Decreto 505/2013, de 28 de junio, por el que se regula el uso del logotipo \"raza autóctona\" en los productos de origen animal.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20130628",
+      "fechaPublicacion": "20130724",
+      "fechaActualizacionBoe": "20251219T174444Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20130725",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2013/06/28/505",
+      "indiceScript": "leyes/BOE-A-2013-8048/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 8,
+      "totalBloques": 1,
+      "articulosConHistorial": 7,
+      "modificadosUltimaPasada": 8,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Se modifica por el art. único.1 del Real Decreto 937/2025, de 21 de octubre. Ref. BOE-A-2025-22025",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Se modifica el apartado 1 y las letras a), b) y h) del apartado 2 por el art. único.2 del Real Decreto 937/2025, de 21 de octubre. Ref. BOE-A-2025-22025",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Uso del logotipo.",
+          "nota": "Se modifican los apartados 1, 3, 5 y 8 por el art. único.3 del Real Decreto 937/2025, de 21 de octubre. Ref. BOE-A-2025-22025",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Compatibilidad del logotipo raza autóctona con otros sistemas de etiquetado.",
+          "nota": "Se modifican los apartados 1, 5 y se suprimen el 3 y 6 por el art. único.4 del Real Decreto 937/2025, de 21 de octubre. Ref. BOE-A-2025-22025",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Control de la veracidad de los productos procedentes de animales de raza autóctona.",
+          "nota": "Se modifica el apartado 4 por el art. único.5 del Real Decreto 937/2025, de 21 de octubre. Ref. BOE-A-2025-22025",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Obligaciones de las asociaciones de criadores de animales de razas ganaderas autóctonas.",
+          "nota": "Se modifica la letra f) por el art. único.6 del Real Decreto 937/2025, de 21 de octubre. Ref. BOE-A-2025-22025",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Deber de información y publicidad por parte de las autoridades competentes.",
+          "nota": "Ref. BOE-A-2013-8048 (vigencia 2013-07-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Infracciones y sanciones.",
+          "nota": "Se modifica por el art. único.7 del Real Decreto 937/2025, de 21 de octubre. Ref. BOE-A-2025-22025",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "505/2013"
+      ]
+    },
+    "BOE-A-2013-7705": {
+      "idBoe": "BOE-A-2013-7705",
+      "titulo": "Real Decreto-ley 9/2013, de 12 de julio, por el que se adoptan medidas urgentes para garantizar la estabilidad financiera del sistema eléctrico.",
+      "rango": "Real Decreto-ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20130712",
+      "fechaPublicacion": "20130713",
+      "fechaActualizacionBoe": "20251219T174442Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20130714",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rdl/2013/07/12/9",
+      "indiceScript": "leyes/BOE-A-2013-7705/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 9,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 9,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Modificación de la Ley 54/1997, de 27 de noviembre, del Sector Eléctrico.",
+          "nota": "Ref. BOE-A-2013-7705 (vigencia 2013-07-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Modificación de la Ley 17/2012, de 27 de diciembre, de Presupuestos Generales del Estado para el año 2013.",
+          "nota": "Ref. BOE-A-2013-7705 (vigencia 2013-07-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Retribución de la actividad distribución y de transporte de energía eléctrica desde el 1 de enero de 2013 hasta la entrada en vigor del presente real decreto-ley.",
+          "nota": "Ref. BOE-A-2013-7705 (vigencia 2013-07-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Método de retribución de la actividad de distribución de energía eléctrica.",
+          "nota": "Ref. BOE-A-2013-7705 (vigencia 2013-07-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Método de retribución de la actividad de transporte de energía eléctrica.",
+          "nota": "Ref. BOE-A-2013-7705 (vigencia 2013-07-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Tasa de retribución durante la vigencia de los métodos retributivos de las actividades de red previstos en este real decreto-ley.",
+          "nota": "Ref. BOE-A-2013-7705 (vigencia 2013-07-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Incentivo a la inversión.",
+          "nota": "Ref. BOE-A-2013-7705 (vigencia 2013-07-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Reparto del coste del bono social.",
+          "nota": "Ref. BOE-A-2013-7705 (vigencia 2013-07-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Revisión de precios de los peajes de acceso de energía eléctrica.",
+          "nota": "Ref. BOE-A-2013-7705 (vigencia 2013-07-14)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "9/2013"
+      ]
+    },
+    "BOE-A-2013-7537": {
+      "idBoe": "BOE-A-2013-7537",
+      "titulo": "Real Decreto 397/2013, de 7 de junio, por el que se aprueban los Estatutos de la Real Academia de Ingeniería.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20130607",
+      "fechaPublicacion": "20130710",
+      "fechaActualizacionBoe": "20251219T174441Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20130711",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2013/06/07/397",
+      "indiceScript": "leyes/BOE-A-2013-7537/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 37,
+      "totalBloques": 8,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 37,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-aprobacion-de-los-estatutos-de-la-real-academ",
+          "titulo": "Artículo único. Aprobación de los Estatutos de la Real Academia de Ingeniería.",
+          "nota": "Ref. BOE-A-2013-7537 (vigencia 2013-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Naturaleza y régimen jurídico.",
+          "nota": "Ref. BOE-A-2013-7537 (vigencia 2013-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Capacidad de obrar y relación administrativa.",
+          "nota": "Ref. BOE-A-2013-7537 (vigencia 2013-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito material y territorial.",
+          "nota": "Ref. BOE-A-2013-7537 (vigencia 2013-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Fines de la Academia.",
+          "nota": "Ref. BOE-A-2013-7537 (vigencia 2013-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Actividades de la Academia.",
+          "nota": "Ref. BOE-A-2013-7537 (vigencia 2013-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Requisitos para la incorporación a la Academia.",
+          "nota": "Ref. BOE-A-2013-7537 (vigencia 2013-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Clases de Académicos y Académicas.",
+          "nota": "Ref. BOE-A-2013-7537 (vigencia 2013-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Requisitos de los Académicos y Académicas de Número.",
+          "nota": "Ref. BOE-A-2013-7537 (vigencia 2013-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Obligaciones de los Académicos y Académicas de Número.",
+          "nota": "Ref. BOE-A-2013-7537 (vigencia 2013-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Derechos de los Académicos y Académicas de Número.",
+          "nota": "Ref. BOE-A-2013-7537 (vigencia 2013-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Académicos y Académicas Supernumerarios.",
+          "nota": "Ref. BOE-A-2013-7537 (vigencia 2013-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Derechos y obligaciones de los Académicos y Académicas Supernumerarios.",
+          "nota": "Ref. BOE-A-2013-7537 (vigencia 2013-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Académicos y Académicas Correspondientes.",
+          "nota": "Ref. BOE-A-2013-7537 (vigencia 2013-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Derechos y obligaciones de los Académicos y Académicas Correspondientes.",
+          "nota": "Ref. BOE-A-2013-7537 (vigencia 2013-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Académicos y Académicas de Honor.",
+          "nota": "Ref. BOE-A-2013-7537 (vigencia 2013-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Derechos y obligaciones de los Académicos y Académicas de Honor.",
+          "nota": "Ref. BOE-A-2013-7537 (vigencia 2013-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Elección y nombramiento de los Académicos.",
+          "nota": "Ref. BOE-A-2013-7537 (vigencia 2013-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Pleno.",
+          "nota": "Ref. BOE-A-2013-7537 (vigencia 2013-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Competencias del Pleno.",
+          "nota": "Ref. BOE-A-2013-7537 (vigencia 2013-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Junta de Gobierno.",
+          "nota": "Ref. BOE-A-2013-7537 (vigencia 2013-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Comisiones y Secciones.",
+          "nota": "Ref. BOE-A-2013-7537 (vigencia 2013-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Composición y funciones de las Comisiones.",
+          "nota": "Ref. BOE-A-2013-7537 (vigencia 2013-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Incorporación de expertos a las Comisiones.",
+          "nota": "Ref. BOE-A-2013-7537 (vigencia 2013-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Secciones.",
+          "nota": "Ref. BOE-A-2013-7537 (vigencia 2013-07-11)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "397/2013"
+      ]
+    },
+    "BOE-A-2013-7385": {
+      "idBoe": "BOE-A-2013-7385",
+      "titulo": "Real Decreto 515/2013, de 5 de julio, por el que se regulan los criterios y el procedimiento para determinar y repercutir las responsabilidades por incumplimiento del Derecho de la Unión Europea.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20130705",
+      "fechaPublicacion": "20130706",
+      "fechaActualizacionBoe": "20251219T174440Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20130707",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2013/07/05/515",
+      "indiceScript": "leyes/BOE-A-2013-7385/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 18,
+      "totalBloques": 4,
+      "articulosConHistorial": 2,
+      "modificadosUltimaPasada": 18,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2013-7385 (vigencia 2013-07-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito subjetivo de aplicación.",
+          "nota": "Ref. BOE-A-2013-7385 (vigencia 2013-07-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito objetivo de aplicación.",
+          "nota": "Ref. BOE-A-2013-7385 (vigencia 2013-07-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Determinación de la responsabilidad por incumplimiento del Derecho de la Unión Europea.",
+          "nota": "Ref. BOE-A-2013-7385 (vigencia 2013-07-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Responsabilidad concurrente.",
+          "nota": "Ref. BOE-A-2013-7385 (vigencia 2013-07-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Reconocimiento de la responsabilidad antes del procedimiento y fraccionamiento del pago.",
+          "nota": "Se modifica por la disposición final 1.1 del Real Decreto 1046/2022, de 27 de diciembre. Ref. BOE-A-2022-23046#df",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Órganos competentes.",
+          "nota": "Ref. BOE-A-2013-7385 (vigencia 2013-07-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Forma de iniciación.",
+          "nota": "Ref. BOE-A-2013-7385 (vigencia 2013-07-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Contenido del Acuerdo de iniciación.",
+          "nota": "Ref. BOE-A-2013-7385 (vigencia 2013-07-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Medidas provisionales.",
+          "nota": "Ref. BOE-A-2013-7385 (vigencia 2013-07-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Actuaciones y alegaciones.",
+          "nota": "Ref. BOE-A-2013-7385 (vigencia 2013-07-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Informes.",
+          "nota": "Ref. BOE-A-2013-7385 (vigencia 2013-07-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Audiencia y propuesta de resolución.",
+          "nota": "Ref. BOE-A-2013-7385 (vigencia 2013-07-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Terminación.",
+          "nota": "Ref. BOE-A-2013-7385 (vigencia 2013-07-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Reconocimiento de la responsabilidad.",
+          "nota": "Ref. BOE-A-2013-7385 (vigencia 2013-07-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Pago de la deuda.",
+          "nota": "Se modifica por la disposición final 1.2 del Real Decreto 1046/2022, de 27 de diciembre. Ref. BOE-A-2022-23046#df",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Mecanismos de repercusión de las responsabilidades.",
+          "nota": "Ref. BOE-A-2013-7385 (vigencia 2013-07-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Plazo de prescripción.",
+          "nota": "Ref. BOE-A-2013-7385 (vigencia 2013-07-07)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "515/2013"
+      ]
+    },
+    "BOE-A-2013-7320": {
+      "idBoe": "BOE-A-2013-7320",
+      "titulo": "Ley 9/2013, de 4 de julio, por la que se modifica la Ley 16/1987, de 30 de julio, de Ordenación de los Transportes Terrestres y la Ley 21/2003, de 7 de julio, de Seguridad Aérea.",
+      "rango": "Ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20130704",
+      "fechaPublicacion": "20130705",
+      "fechaActualizacionBoe": "20251219T174439Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20130725",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/l/2013/07/04/9",
+      "indiceScript": "leyes/BOE-A-2013-7320/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 2,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 2,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
+          "titulo": "Artículo primero. Modificación de la Ley 16/1987, de 30 de julio, de Ordenación de los Transportes Terrestres.",
+          "nota": "Ref. BOE-A-2013-7320 (vigencia 2013-07-25)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-segundo-modificacion-de-la-ley-21-2003-de-7-de-juli",
+          "titulo": "Artículo segundo. Modificación de la Ley 21/2003, de 7 de julio, de Seguridad Aérea.",
+          "nota": "Redactado conforme a la corrección de errores publicada en BOE núm. 249, de 17 de octubre de 2013. Ref. BOE-A-2013-10859",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "9/2013",
+        "16/1987",
+        "21/2003"
+      ]
+    },
+    "BOE-A-2013-7170": {
+      "idBoe": "BOE-A-2013-7170",
+      "titulo": "Real Decreto 429/2013, de 14 de junio, por el que se establecen las bases reguladoras de las compensaciones económicas a los árbitros designados por la Comisión Consultiva Nacional de Convenios Colectivos en relación con la inaplicación de las condiciones de trabajo de los convenios colectivos.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20130614",
+      "fechaPublicacion": "20130702",
+      "fechaActualizacionBoe": "20251219T174438Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20130703",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2013/06/14/429",
+      "indiceScript": "leyes/BOE-A-2013-7170/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 8,
+      "totalBloques": 1,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 8,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto del real decreto.",
+          "nota": "Ref. BOE-A-2013-7170 (vigencia 2013-07-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definición del objeto de la subvención y régimen de concesión de las subvenciones.",
+          "nota": "Ref. BOE-A-2013-7170 (vigencia 2013-07-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Beneficiarios de las subvenciones.",
+          "nota": "Ref. BOE-A-2013-7170 (vigencia 2013-07-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Cuantía de las subvenciones.",
+          "nota": "Se añade el apartado 7 por la disposición final 1 del Real Decreto 368/2014, de 23 de mayo. Ref. BOE-A-2014-5948.",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Solicitud de las subvenciones.",
+          "nota": "Ref. BOE-A-2013-7170 (vigencia 2013-07-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Procedimiento de concesión y justificación de las subvenciones.",
+          "nota": "Ref. BOE-A-2013-7170 (vigencia 2013-07-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Responsabilidad y régimen sancionador.",
+          "nota": "Ref. BOE-A-2013-7170 (vigencia 2013-07-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Régimen jurídico aplicable.",
+          "nota": "Ref. BOE-A-2013-7170 (vigencia 2013-07-03)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "429/2013"
+      ]
+    },
+    "BOE-A-2013-7063": {
+      "idBoe": "BOE-A-2013-7063",
+      "titulo": "Real Decreto-ley 8/2013, de 28 de junio, de medidas urgentes contra la morosidad de las administraciones públicas y de apoyo a entidades locales con problemas financieros.",
+      "rango": "Real Decreto-ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20130628",
+      "fechaPublicacion": "20130629",
+      "fechaActualizacionBoe": "20251219T174436Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20130630",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rdl/2013/06/28/8",
+      "indiceScript": "leyes/BOE-A-2013-7063/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 34,
+      "totalBloques": 2,
+      "articulosConHistorial": 2,
+      "modificadosUltimaPasada": 34,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2013-7063 (vigencia 2013-06-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definición de proveedor.",
+          "nota": "Ref. BOE-A-2013-7063 (vigencia 2013-06-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito objetivo de aplicación.",
+          "nota": "Ref. BOE-A-2013-7063 (vigencia 2013-06-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Información a los acreedores de los proveedores incluidos en esta nueva fase del mecanismo.",
+          "nota": "Ref. BOE-A-2013-7063 (vigencia 2013-06-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Cancelación de obligaciones pendientes de pago con financiación afectada.",
+          "nota": "Redactado conforme a la corrección de errores publicada en BOE núm. 166, de 12 de julio de 2013. Ref. BOE-A-2013-7614.",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Efectos del abono de las obligaciones pendientes de pago.",
+          "nota": "Ref. BOE-A-2013-7063 (vigencia 2013-06-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Agente de pagos.",
+          "nota": "Ref. BOE-A-2013-7063 (vigencia 2013-06-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Ámbito de aplicación subjetivo.",
+          "nota": "Ref. BOE-A-2013-7063 (vigencia 2013-06-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Transferencias de las Comunidades Autónomas.",
+          "nota": "Se modifica por la disposición final 6.2 de la Ley 1/2014, de 28 de febrero. Ref. BOE-A-2014-2219.",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Universidades.",
+          "nota": "Ref. BOE-A-2013-7063 (vigencia 2013-06-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Contabilización de las obligaciones.",
+          "nota": "Ref. BOE-A-2013-7063 (vigencia 2013-06-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Especialidades del Procedimiento aplicable para el suministro de información por parte de las Comunidades Autónomas y el pago de facturas.",
+          "nota": "Ref. BOE-A-2013-7063 (vigencia 2013-06-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Revisión del Plan de ajuste.",
+          "nota": "Ref. BOE-A-2013-7063 (vigencia 2013-06-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Ámbito de aplicación subjetivo.",
+          "nota": "Se modifica el apartado 3 por la disposición final 6 d la Ley 1/2014, de 28 de febrero. Ref. BOE-A-2014-2219.",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Contabilización de las obligaciones.",
+          "nota": "Ref. BOE-A-2013-7063 (vigencia 2013-06-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Especialidades del Procedimiento aplicable para el suministro de información por parte de las Entidades Locales y el pago de facturas.",
+          "nota": "Ref. BOE-A-2013-7063 (vigencia 2013-06-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Especialidades del Procedimiento aplicable para el suministro de información por parte de las mancomunidades y consorcios íntegramente Locales y el pago de facturas.",
+          "nota": "Ref. BOE-A-2013-7063 (vigencia 2013-06-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Especialidades del Plan de ajuste.",
+          "nota": "Ref. BOE-A-2013-7063 (vigencia 2013-06-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Ordenación de pagos.",
+          "nota": "Ref. BOE-A-2013-7063 (vigencia 2013-06-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Objeto.",
+          "nota": "Ref. BOE-A-2013-7063 (vigencia 2013-06-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Ámbito subjetivo.",
+          "nota": "Ref. BOE-A-2013-7063 (vigencia 2013-06-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Medidas de apoyo en el ámbito de la participación en tributos del Estado.",
+          "nota": "Ref. BOE-A-2013-7063 (vigencia 2013-06-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Medidas de apoyo en relación con las deudas de los municipios con acreedores públicos.",
+          "nota": "Ref. BOE-A-2013-7063 (vigencia 2013-06-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Medidas de apoyo en relación con el régimen de endeudamiento.",
+          "nota": "Ref. BOE-A-2013-7063 (vigencia 2013-06-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Financiación del remanente negativo de tesorería para gastos generales.",
+          "nota": "Ref. BOE-A-2013-7063 (vigencia 2013-06-30)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "8/2013"
+      ]
+    },
+    "BOE-A-2013-6938": {
+      "idBoe": "BOE-A-2013-6938",
+      "titulo": "Ley 8/2013, de 26 de junio, de rehabilitación, regeneración y renovación urbanas.",
+      "rango": "Ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20130626",
+      "fechaPublicacion": "20130627",
+      "fechaActualizacionBoe": "20251219T174435Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20130628",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/l/2013/06/26/8",
+      "indiceScript": "leyes/BOE-A-2013-6938/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 19,
+      "totalBloques": 3,
+      "articulosConHistorial": 19,
+      "modificadosUltimaPasada": 19,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto de la Ley.",
+          "nota": "Se deroga por la disposición derogatoria única.b) del Real Decreto Legislativo 7/2015, de 30 de octubre. Ref. BOE-A-2015-11723#ddunica.",
+          "derogado": true
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Se deroga por la disposición derogatoria única.b) del Real Decreto Legislativo 7/2015, de 30 de octubre. Ref. BOE-A-2015-11723#ddunica.",
+          "derogado": true
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Fines comunes de las políticas públicas para un medio urbano más sostenible, eficiente y competitivo.",
+          "nota": "Se deroga por la disposición derogatoria única.b) del Real Decreto Legislativo 7/2015, de 30 de octubre. Ref. BOE-A-2015-11723#ddunica.",
+          "derogado": true
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. El Informe de Evaluación de los Edificios.",
+          "nota": "Se deroga por la disposición derogatoria única.b) del Real Decreto Legislativo 7/2015, de 30 de octubre. Ref. BOE-A-2015-11723#ddunica.",
+          "derogado": true
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Coordinación administrativa.",
+          "nota": "Se deroga por la disposición derogatoria única.b) del Real Decreto Legislativo 7/2015, de 30 de octubre. Ref. BOE-A-2015-11723#ddunica.",
+          "derogado": true
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Capacitación para el Informe de Evaluación de los Edificios.",
+          "nota": "Se deroga por la disposición derogatoria única.b) del Real Decreto Legislativo 7/2015, de 30 de octubre. Ref. BOE-A-2015-11723#ddunica.",
+          "derogado": true
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Objeto de las actuaciones.",
+          "nota": "Se deroga por la disposición derogatoria única.b) del Real Decreto Legislativo 7/2015, de 30 de octubre. Ref. BOE-A-2015-11723#ddunica.",
+          "derogado": true
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Sujetos obligados.",
+          "nota": "Se deroga por la disposición derogatoria única.b) del Real Decreto Legislativo 7/2015, de 30 de octubre. Ref. BOE-A-2015-11723#ddunica.",
+          "derogado": true
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. La iniciativa en la ordenación de las actuaciones.",
+          "nota": "Se deroga por la disposición derogatoria única.b) del Real Decreto Legislativo 7/2015, de 30 de octubre. Ref. BOE-A-2015-11723#ddunica.",
+          "derogado": true
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Reglas básicas para la ordenación y ejecución de las actuaciones.",
+          "nota": "Se deroga por la disposición derogatoria única.b) del Real Decreto Legislativo 7/2015, de 30 de octubre. Ref. BOE-A-2015-11723#ddunica.",
+          "derogado": true
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Memoria de viabilidad económica.",
+          "nota": "Se deroga por la disposición derogatoria única.b) del Real Decreto Legislativo 7/2015, de 30 de octubre. Ref. BOE-A-2015-11723#ddunica.",
+          "derogado": true
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Efectos de la delimitación de los ámbitos de gestión y ejecución de las actuaciones.",
+          "nota": "Se deroga por la disposición derogatoria única.b) del Real Decreto Legislativo 7/2015, de 30 de octubre. Ref. BOE-A-2015-11723#ddunica.",
+          "derogado": true
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Las formas de ejecución.",
+          "nota": "Se deroga por la disposición derogatoria única.b) del Real Decreto Legislativo 7/2015, de 30 de octubre. Ref. BOE-A-2015-11723#ddunica.",
+          "derogado": true
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Los derechos de realojamiento y de retorno.",
+          "nota": "Se deroga por la disposición derogatoria única.b) del Real Decreto Legislativo 7/2015, de 30 de octubre. Ref. BOE-A-2015-11723#ddunica.",
+          "derogado": true
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Facultades de los sujetos legitimados.",
+          "nota": "Se deroga por la disposición derogatoria única.b) del Real Decreto Legislativo 7/2015, de 30 de octubre. Ref. BOE-A-2015-11723#ddunica.",
+          "derogado": true
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Asociaciones administrativas.",
+          "nota": "Se deroga por la disposición derogatoria única.b) del Real Decreto Legislativo 7/2015, de 30 de octubre. Ref. BOE-A-2015-11723#ddunica.",
+          "derogado": true
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Convenios para la financiación de las actuaciones.",
+          "nota": "Se deroga por la disposición derogatoria única.b) del Real Decreto Legislativo 7/2015, de 30 de octubre. Ref. BOE-A-2015-11723#ddunica.",
+          "derogado": true
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Cooperación interadministrativa.",
+          "nota": "Se deroga por la disposición derogatoria única.b) del Real Decreto Legislativo 7/2015, de 30 de octubre. Ref. BOE-A-2015-11723#ddunica.",
+          "derogado": true
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Organización de la cooperación.",
+          "nota": "Se deroga por la disposición derogatoria única.b) del Real Decreto Legislativo 7/2015, de 30 de octubre. Ref. BOE-A-2015-11723#ddunica.",
+          "derogado": true
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "8/2013"
+      ]
+    },
+    "BOE-A-2013-7062": {
+      "idBoe": "BOE-A-2013-7062",
+      "titulo": "Real Decreto-ley 7/2013, de 28 de junio, de medidas urgentes de naturaleza tributaria, presupuestaria y de fomento de la investigación, el desarrollo y la innovación.",
+      "rango": "Real Decreto-ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20130628",
+      "fechaPublicacion": "20130629",
+      "fechaActualizacionBoe": "20251219T174435Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20130630",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rdl/2013/06/28/7",
+      "indiceScript": "leyes/BOE-A-2013-7062/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 8,
+      "totalBloques": 3,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 8,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Modificación de la Ley 38/1992, de 28 de diciembre, de Impuestos Especiales.",
+          "nota": "Ref. BOE-A-2013-7062 (vigencia 2013-06-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ejes de la asignación tributaria del Impuesto sobre la Renta de las Personas Físicas y actividades de interés general consideradas de interés social.",
+          "nota": "Se modifica por la disposición final 1 del Real Decreto-ley 33/2020, de 3 de noviembre. Ref. BOE-A-2020-13491#df",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Entidades del Tercer Sector colaboradoras con las Administraciones Públicas.",
+          "nota": "Ref. BOE-A-2013-7062 (vigencia 2013-06-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Régimen de colaboración entre las entidades del Tercer Sector y la Administración General del Estado.",
+          "nota": "Téngase en cuenta que la remisión que efectúa este artículo a la Ley 6/1996, de 15 de enero, del Voluntariado, deberá entenderse realizada a la Ley 45/2015, de 14 de octubre, del Voluntariado, según establece la disposición final 3 de la citada ley. Ref. BOE-A-2015-11072#dftercera.",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Concesión de suplementos de créditos en el presupuesto del Ministerio de Agricultura, Alimentación y Medio Ambiente.",
+          "nota": "Redactado el apartado 3 conforme a la corrección de errores publicada en el BOE núm. 166, de 12 de julio de 2013. Ref. BOE-A-2013-7613.",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Concesión de suplementos de crédito en el presupuesto del Ministerio de Economía y Competitividad.",
+          "nota": "Ref. BOE-A-2013-7062 (vigencia 2013-06-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Régimen de gestión de los suplementos de crédito.",
+          "nota": "Ref. BOE-A-2013-7062 (vigencia 2013-06-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Financiación de los suplementos de crédito.",
+          "nota": "Ref. BOE-A-2013-7062 (vigencia 2013-06-30)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "7/2013"
+      ]
+    },
+    "BOE-A-2013-6732": {
+      "idBoe": "BOE-A-2013-6732",
+      "titulo": "Ley Orgánica 3/2013, de 20 de junio, de protección de la salud del deportista y lucha contra el dopaje en la actividad deportiva.",
+      "rango": "Ley Orgánica",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20130620",
+      "fechaPublicacion": "20130621",
+      "fechaActualizacionBoe": "20251219T174433Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20130711",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/lo/2013/06/20/3",
+      "indiceScript": "leyes/BOE-A-2013-6732/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 63,
+      "totalBloques": 3,
+      "articulosConHistorial": 3,
+      "modificadosUltimaPasada": 63,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Ámbito de aplicación y objeto de la presente Ley.",
+          "nota": "Se deroga por la disposición derogatoria única de la Ley Orgánica 11/2021, de 28 de diciembre. Ref. BOE-A-2021-21650#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Actuación de los poderes públicos en materia de protección de la salud en la práctica deportiva general.",
+          "nota": "Ref. BOE-A-2013-6732 (vigencia 2013-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Protección de la salud en el deporte.",
+          "nota": "Ref. BOE-A-2013-6732 (vigencia 2013-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Definición del dopaje en el deporte con licencia deportiva. La lista de sustancias y métodos prohibidos.",
+          "nota": "Se deroga por la disposición derogatoria única de la Ley Orgánica 11/2021, de 28 de diciembre. Ref. BOE-A-2021-21650#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Dopaje en la práctica deportiva general.",
+          "nota": "Se deroga por la disposición derogatoria única de la Ley Orgánica 11/2021, de 28 de diciembre. Ref. BOE-A-2021-21650#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6.",
+          "nota": "Se derogan por la disposición derogatoria única de la Ley Orgánica 11/2021, de 28 de diciembre. Ref. BOE-A-2021-21650#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7.",
+          "nota": "Se derogan por la disposición derogatoria única de la Ley Orgánica 11/2021, de 28 de diciembre. Ref. BOE-A-2021-21650#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8.",
+          "nota": "Se derogan por la disposición derogatoria única de la Ley Orgánica 11/2021, de 28 de diciembre. Ref. BOE-A-2021-21650#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9.",
+          "nota": "Se derogan por la disposición derogatoria única de la Ley Orgánica 11/2021, de 28 de diciembre. Ref. BOE-A-2021-21650#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10.",
+          "nota": "Se derogan por la disposición derogatoria única de la Ley Orgánica 11/2021, de 28 de diciembre. Ref. BOE-A-2021-21650#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11.",
+          "nota": "Se derogan por la disposición derogatoria única de la Ley Orgánica 11/2021, de 28 de diciembre. Ref. BOE-A-2021-21650#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12.",
+          "nota": "Se derogan por la disposición derogatoria única de la Ley Orgánica 11/2021, de 28 de diciembre. Ref. BOE-A-2021-21650#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13.",
+          "nota": "Se derogan por la disposición derogatoria única de la Ley Orgánica 11/2021, de 28 de diciembre. Ref. BOE-A-2021-21650#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14.",
+          "nota": "Se derogan por la disposición derogatoria única de la Ley Orgánica 11/2021, de 28 de diciembre. Ref. BOE-A-2021-21650#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15.",
+          "nota": "Se derogan por la disposición derogatoria única de la Ley Orgánica 11/2021, de 28 de diciembre. Ref. BOE-A-2021-21650#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16.",
+          "nota": "Se derogan por la disposición derogatoria única de la Ley Orgánica 11/2021, de 28 de diciembre. Ref. BOE-A-2021-21650#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17.",
+          "nota": "Se derogan por la disposición derogatoria única de la Ley Orgánica 11/2021, de 28 de diciembre. Ref. BOE-A-2021-21650#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18.",
+          "nota": "Se derogan por la disposición derogatoria única de la Ley Orgánica 11/2021, de 28 de diciembre. Ref. BOE-A-2021-21650#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19.",
+          "nota": "Se derogan por la disposición derogatoria única de la Ley Orgánica 11/2021, de 28 de diciembre. Ref. BOE-A-2021-21650#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20.",
+          "nota": "Se derogan por la disposición derogatoria única de la Ley Orgánica 11/2021, de 28 de diciembre. Ref. BOE-A-2021-21650#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21.",
+          "nota": "Se derogan por la disposición derogatoria única de la Ley Orgánica 11/2021, de 28 de diciembre. Ref. BOE-A-2021-21650#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22.",
+          "nota": "Se derogan por la disposición derogatoria única de la Ley Orgánica 11/2021, de 28 de diciembre. Ref. BOE-A-2021-21650#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23.",
+          "nota": "Se derogan por la disposición derogatoria única de la Ley Orgánica 11/2021, de 28 de diciembre. Ref. BOE-A-2021-21650#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24.",
+          "nota": "Se derogan por la disposición derogatoria única de la Ley Orgánica 11/2021, de 28 de diciembre. Ref. BOE-A-2021-21650#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25.",
+          "nota": "Se derogan por la disposición derogatoria única de la Ley Orgánica 11/2021, de 28 de diciembre. Ref. BOE-A-2021-21650#dd",
+          "derogado": true
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "3/2013"
+      ]
+    },
+    "BOE-A-2013-6657": {
+      "idBoe": "BOE-A-2013-6657",
+      "titulo": "Real Decreto 396/2013, de 7 de junio, por el que se regula el Comité técnico estatal de la Administración judicial electrónica.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20130607",
+      "fechaPublicacion": "20130619",
+      "fechaActualizacionBoe": "20251219T174432Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20130620",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2013/06/07/396",
+      "indiceScript": "leyes/BOE-A-2013-6657/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 20,
+      "totalBloques": 3,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 20,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2013-6657 (vigencia 2013-06-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2013-6657 (vigencia 2013-06-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Naturaleza.",
+          "nota": "Ref. BOE-A-2013-6657 (vigencia 2013-06-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Principios.",
+          "nota": "Ref. BOE-A-2013-6657 (vigencia 2013-06-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Régimen jurídico.",
+          "nota": "Ref. BOE-A-2013-6657 (vigencia 2013-06-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Competencias.",
+          "nota": "Ref. BOE-A-2013-6657 (vigencia 2013-06-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Composición.",
+          "nota": "Ref. BOE-A-2013-6657 (vigencia 2013-06-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Función consultiva.",
+          "nota": "Ref. BOE-A-2013-6657 (vigencia 2013-06-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Estructura.",
+          "nota": "Ref. BOE-A-2013-6657 (vigencia 2013-06-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Régimen de funcionamiento.",
+          "nota": "Ref. BOE-A-2013-6657 (vigencia 2013-06-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Composición.",
+          "nota": "Ref. BOE-A-2013-6657 (vigencia 2013-06-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Competencias.",
+          "nota": "Ref. BOE-A-2013-6657 (vigencia 2013-06-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Funcionamiento.",
+          "nota": "Ref. BOE-A-2013-6657 (vigencia 2013-06-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Composición.",
+          "nota": "Ref. BOE-A-2013-6657 (vigencia 2013-06-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Competencias.",
+          "nota": "Ref. BOE-A-2013-6657 (vigencia 2013-06-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Presidente.",
+          "nota": "Ref. BOE-A-2013-6657 (vigencia 2013-06-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Funciones.",
+          "nota": "Ref. BOE-A-2013-6657 (vigencia 2013-06-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Secretaría General.",
+          "nota": "Ref. BOE-A-2013-6657 (vigencia 2013-06-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Estructura y organización.",
+          "nota": "Ref. BOE-A-2013-6657 (vigencia 2013-06-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Funciones.",
+          "nota": "Ref. BOE-A-2013-6657 (vigencia 2013-06-20)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "396/2013"
+      ]
+    },
+    "BOE-A-2013-6482": {
+      "idBoe": "BOE-A-2013-6482",
+      "titulo": "Real Decreto 425/2013, de 14 de junio, por el que se aprueba el Estatuto del Instituto de Turismo de España y se modifica parcialmente el Real Decreto 344/2012, de 10 de febrero, por el que se desarrolla la estructura orgánica básica del Ministerio de Industria, Energía y Turismo.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20130614",
+      "fechaPublicacion": "20130615",
+      "fechaActualizacionBoe": "20251219T174431Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20130616",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2013/06/14/425",
+      "indiceScript": "leyes/BOE-A-2013-6482/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 12,
+      "totalBloques": 1,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 12,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-aprobacion-del-estatuto-del-instituto-de-turi",
+          "titulo": "Artículo único. Aprobación del Estatuto del Instituto de Turismo de España (TURESPAÑA).",
+          "nota": "Ref. BOE-A-2013-6482 (vigencia 2013-06-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Naturaleza, régimen jurídico y denominación.",
+          "nota": "Se modifica por la disposición final 4 del Real Decreto 903/2017, de 13 de octubre. Ref. BOE-A-2017-11751#df-4",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Funciones.",
+          "nota": "Ref. BOE-A-2013-6482 (vigencia 2013-06-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Presidencia.",
+          "nota": "Ref. BOE-A-2013-6482 (vigencia 2013-06-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Consejo Asesor de TURESPAÑA.",
+          "nota": "Ref. BOE-A-2013-6482 (vigencia 2013-06-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Dirección General del Instituto de Turismo de España.",
+          "nota": "Ref. BOE-A-2013-6482 (vigencia 2013-06-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Consejerías de Turismo.",
+          "nota": "Ref. BOE-A-2013-6482 (vigencia 2013-06-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Régimen patrimonial del Instituto de Turismo de España (TURESPAÑA).",
+          "nota": "Ref. BOE-A-2013-6482 (vigencia 2013-06-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Recursos económicos.",
+          "nota": "Ref. BOE-A-2013-6482 (vigencia 2013-06-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Régimen económico y financiero.",
+          "nota": "Ref. BOE-A-2013-6482 (vigencia 2013-06-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Régimen de contratación.",
+          "nota": "Ref. BOE-A-2013-6482 (vigencia 2013-06-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Régimen de personal.",
+          "nota": "Ref. BOE-A-2013-6482 (vigencia 2013-06-16)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "425/2013",
+        "344/2012"
+      ]
+    },
+    "BOE-A-2013-6484": {
+      "idBoe": "BOE-A-2013-6484",
+      "titulo": "Real Decreto 427/2013, de 14 de junio, por el que se establecen las especialidades docentes del Cuerpo de Catedráticos de Música y Artes Escénicas vinculadas a las enseñanzas superiores de Música y de Danza.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20130614",
+      "fechaPublicacion": "20130615",
+      "fechaActualizacionBoe": "20251219T174431Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20130616",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2013/06/14/427",
+      "indiceScript": "leyes/BOE-A-2013-6484/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 6,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 6,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto de la norma.",
+          "nota": "Ref. BOE-A-2013-6484 (vigencia 2013-06-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Especialidades docentes del Cuerpo de Catedráticos de Música y Artes Escénicas.",
+          "nota": "Ref. BOE-A-2013-6484 (vigencia 2013-06-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Adscripción del profesorado actual.",
+          "nota": "Ref. BOE-A-2013-6484 (vigencia 2013-06-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Asignación de materias en los estudios superiores de Música y de Danza establecidos en el artículo 54 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación.",
+          "nota": "Ref. BOE-A-2013-6484 (vigencia 2013-06-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Atribución docente.",
+          "nota": "Ref. BOE-A-2013-6484 (vigencia 2013-06-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Impartición de determinadas materias de los estudios superiores de Música y de Danza establecidos en el artículo 54 de la Ley Orgánica 2/2006, de 3 de mayo, por el Cuerpo de Profesores de Música y Artes Escénicas.",
+          "nota": "Ref. BOE-A-2013-6484 (vigencia 2013-06-16)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "427/2013"
+      ]
+    },
+    "BOE-A-2013-6485": {
+      "idBoe": "BOE-A-2013-6485",
+      "titulo": "Real Decreto 428/2013, de 14 de junio, por el que se establecen las especialidades docentes del Cuerpo de Profesores de Música y Artes Escénicas vinculadas a las enseñanzas de Música y de Danza.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20130614",
+      "fechaPublicacion": "20130615",
+      "fechaActualizacionBoe": "20251219T174431Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20130616",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2013/06/14/428",
+      "indiceScript": "leyes/BOE-A-2013-6485/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 7,
+      "totalBloques": 1,
+      "articulosConHistorial": 2,
+      "modificadosUltimaPasada": 7,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto de la norma.",
+          "nota": "Se modifica por la disposición final 5.1 del Real Decreto 286/2023, de 18 de abril. Ref. BOE-A-2023-9553#df-5",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Especialidades docentes.",
+          "nota": "Ref. BOE-A-2013-6485 (vigencia 2013-06-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Asignación de asignaturas en las enseñanzas profesionales de Música.",
+          "nota": "Ref. BOE-A-2013-6485 (vigencia 2013-06-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Asignación de asignaturas en las enseñanzas profesionales de Danza.",
+          "nota": "Ref. BOE-A-2013-6485 (vigencia 2013-06-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Atribución docente del profesorado de enseñanzas profesionales de Música y de Danza.",
+          "nota": "Ref. BOE-A-2013-6485 (vigencia 2013-06-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Atribución docente del profesorado de enseñanzas elementales de Música y de Danza.",
+          "nota": "Ref. BOE-A-2013-6485 (vigencia 2013-06-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Docencia en el Bachillerato.",
+          "nota": "Se modifica por la disposición final 5.2 del Real Decreto 286/2023, de 18 de abril. Ref. BOE-A-2023-9553#df-5",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "428/2013"
+      ]
+    },
+    "BOE-A-2013-6270": {
+      "idBoe": "BOE-A-2013-6270",
+      "titulo": "Ley 5/2013, de 11 de junio, por la que se modifican la Ley 16/2002, de 1 de julio, de prevención y control integrados de la contaminación y la Ley 22/2011, de 28 de julio, de residuos y suelos contaminados.",
+      "rango": "Ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20130611",
+      "fechaPublicacion": "20130612",
+      "fechaActualizacionBoe": "20251219T174429Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20130613",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/l/2013/06/11/5",
+      "indiceScript": "leyes/BOE-A-2013-6270/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 2,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 2,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
+          "titulo": "Artículo primero. Modificación de la Ley 16/2002, de 1 de julio, de prevención y control integrados de la contaminación.",
+          "nota": "Ref. BOE-A-2013-6270 (vigencia 2013-06-13)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-segundo-modificacion-de-la-ley-22-2011-de-28-de-jul",
+          "titulo": "Artículo segundo. Modificación de la Ley 22/2011, de 28 de julio, de residuos y suelos contaminados.",
+          "nota": "Ref. BOE-A-2013-6270 (vigencia 2013-06-13)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "5/2013",
+        "16/2002",
+        "22/2011"
+      ]
+    },
+    "BOE-A-2013-5941": {
+      "idBoe": "BOE-A-2013-5941",
+      "titulo": "Ley 4/2013, de 4 de junio, de medidas de flexibilización y fomento del mercado del alquiler de viviendas.",
+      "rango": "Ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20130604",
+      "fechaPublicacion": "20130605",
+      "fechaActualizacionBoe": "20251219T174426Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20130606",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/l/2013/06/04/4",
+      "indiceScript": "leyes/BOE-A-2013-5941/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 3,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 3,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-primero-modificacion-de-la-ley-29-1994-de-24-de-nov",
+          "titulo": "Artículo primero. Modificación de la Ley 29/1994, de 24 de noviembre, de Arrendamientos Urbanos.",
+          "nota": "Ref. BOE-A-2013-5941 (vigencia 2013-06-06)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
+          "titulo": "Artículo segundo. Modificación de la Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.",
+          "nota": "Ref. BOE-A-2013-5941 (vigencia 2013-06-06)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-tercero-registro-de-sentencias-firmes-de-impagos-de",
+          "titulo": "Artículo tercero. Registro de sentencias firmes de impagos de rentas de alquiler.",
+          "nota": "Ref. BOE-A-2013-5941 (vigencia 2013-06-06)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "4/2013"
+      ]
+    },
+    "BOE-A-2013-5670": {
+      "idBoe": "BOE-A-2013-5670",
+      "titulo": "Ley 2/2013, de 29 de mayo, de protección y uso sostenible del litoral y de modificación de la Ley 22/1988, de 28 de julio, de Costas.",
+      "rango": "Ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20130529",
+      "fechaPublicacion": "20130530",
+      "fechaActualizacionBoe": "20251219T174425Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20130531",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/l/2013/05/29/2",
+      "indiceScript": "leyes/BOE-A-2013-5670/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 2,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 2,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
+          "titulo": "Artículo primero. Modificación de la Ley 22/1988, de 28 de julio, de Costas.",
+          "nota": "Téngase en cuenta que se declara inconstitucional y nulo el apartado 39, en cuanto introduce un nuevo apartado 5 en la disposición transitoria 1 de la Ley 22/1988, por Sentencia del TC 233/2015, de 5 de noviembre. Ref. BOE-A-2015-13480.",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-segundo-prorroga-de-las-concesiones-otorgadas-al-am",
+          "titulo": "Artículo segundo. Prórroga de las concesiones otorgadas al amparo de la normativa anterior.",
+          "nota": "Ref. BOE-A-2013-5670 (vigencia 2013-05-31)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "2/2013",
+        "22/1988"
+      ]
+    },
+    "BOE-A-2013-5073": {
+      "idBoe": "BOE-A-2013-5073",
+      "titulo": "Ley 1/2013, de 14 de mayo, de medidas para reforzar la protección a los deudores hipotecarios, reestructuración de deuda y alquiler social.",
+      "rango": "Ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20130514",
+      "fechaPublicacion": "20130515",
+      "fechaActualizacionBoe": "20251219T174421Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20130515",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/l/2013/05/14/1",
+      "indiceScript": "leyes/BOE-A-2013-5073/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 8,
+      "totalBloques": 4,
+      "articulosConHistorial": 2,
+      "modificadosUltimaPasada": 8,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Suspensión de los lanzamientos sobre viviendas habituales de colectivos especialmente vulnerables.",
+          "nota": "Se modifica el primer párrafo del apartado 1 por el art. único del el art. 1.1, por Real Decreto-ley 1/2024, de 14 de mayo. Ref. BOE-A-2024-9699",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Acreditación.",
+          "nota": "Ref. BOE-A-2013-5073 (vigencia 2013-05-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Modificación de la Ley Hipotecaria, Texto Refundido según Decreto de 8 de febrero de 1946.",
+          "nota": "Ref. BOE-A-2013-5073 (vigencia 2013-05-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Modificación de la Ley 2/1981, de 25 de marzo, de Regulación del Mercado Hipotecario.",
+          "nota": "Ref. BOE-A-2013-5073 (vigencia 2013-05-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Modificación de la Ley 41/2007, de 7 de diciembre, por la que se modifica la Ley 2/1981, de 25 de marzo, de regulación del Mercado Hipotecario y otras normas del sistema hipotecario y financiero, de regulación de las hipotecas inversas y el seguro de dependencia y por la que se establece determinada norma tributaria.",
+          "nota": "Ref. BOE-A-2013-5073 (vigencia 2013-05-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Fortalecimiento de la protección del deudor hipotecario en la comercialización de los préstamos hipotecarios.",
+          "nota": "Téngase en cuenta que esta derogación, establecida por la disposición derogatoria de la Ley 5/2019, de 15 de marzo. Ref. BOE-A-2019-3814#dd, entra en vigor el 16 de junio de 2019 según establece su disposición final 16. Véase respecto del régimen especial de ejecución la disposición transitoria 3 de la citada ley:",
+          "derogado": true
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Modificación de la Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.",
+          "nota": "Ref. BOE-A-2013-5073 (vigencia 2013-05-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Modificación del Real Decreto-ley 6/2012, de 9 de marzo, de medidas urgentes de protección de deudores hipotecarios sin recursos.",
+          "nota": "Redactado el apartado 3 conforme a la corrección de errores publicada en el BOE núm. 123, de 23 de mayo de 2013. Ref. BOE-A-2013-5391.",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "1/2013"
+      ]
+    },
+    "BOE-A-2013-4462": {
+      "idBoe": "BOE-A-2013-4462",
+      "titulo": "Real Decreto 295/2013, de 26 de abril, por el que se establece la composición, estructura y funcionamiento del Consejo del Agua de la Demarcación Hidrográfica de Ceuta.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20130426",
+      "fechaPublicacion": "20130427",
+      "fechaActualizacionBoe": "20251219T174416Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20130428",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2013/04/26/295",
+      "indiceScript": "leyes/BOE-A-2013-4462/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 9,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 9,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2013-4462 (vigencia 2013-04-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Funciones del Consejo.",
+          "nota": "Ref. BOE-A-2013-4462 (vigencia 2013-04-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Estructura.",
+          "nota": "Ref. BOE-A-2013-4462 (vigencia 2013-04-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Composición del Pleno.",
+          "nota": "Ref. BOE-A-2013-4462 (vigencia 2013-04-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Distribución de vocales.",
+          "nota": "Ref. BOE-A-2013-4462 (vigencia 2013-04-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Designación de los vocales.",
+          "nota": "Ref. BOE-A-2013-4462 (vigencia 2013-04-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Composición de la Comisión de Planificación Hidrológica y Participación Ciudadana.",
+          "nota": "Ref. BOE-A-2013-4462 (vigencia 2013-04-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Régimen de funcionamiento.",
+          "nota": "Ref. BOE-A-2013-4462 (vigencia 2013-04-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Órganos de apoyo.",
+          "nota": "Ref. BOE-A-2013-4462 (vigencia 2013-04-28)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "295/2013"
+      ]
+    },
+    "BOE-A-2013-4463": {
+      "idBoe": "BOE-A-2013-4463",
+      "titulo": "Real Decreto 296/2013, de 26 de abril, por el que se establece la composición, estructura y funcionamiento del Consejo del Agua de la Demarcación Hidrográfica de Melilla.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20130426",
+      "fechaPublicacion": "20130427",
+      "fechaActualizacionBoe": "20251219T174416Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20130428",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2013/04/26/296",
+      "indiceScript": "leyes/BOE-A-2013-4463/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 9,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 9,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2013-4463 (vigencia 2013-04-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Funciones del Consejo.",
+          "nota": "Ref. BOE-A-2013-4463 (vigencia 2013-04-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Estructura.",
+          "nota": "Ref. BOE-A-2013-4463 (vigencia 2013-04-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Composición del Pleno.",
+          "nota": "Ref. BOE-A-2013-4463 (vigencia 2013-04-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Distribución de vocales.",
+          "nota": "Ref. BOE-A-2013-4463 (vigencia 2013-04-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Designación de los vocales.",
+          "nota": "Ref. BOE-A-2013-4463 (vigencia 2013-04-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Composición de la Comisión de Planificación Hidrológica y Participación Ciudadana.",
+          "nota": "Ref. BOE-A-2013-4463 (vigencia 2013-04-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Régimen de funcionamiento.",
+          "nota": "Ref. BOE-A-2013-4463 (vigencia 2013-04-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Órganos de apoyo.",
+          "nota": "Ref. BOE-A-2013-4463 (vigencia 2013-04-28)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "296/2013"
+      ]
+    },
+    "BOE-A-2013-4826": {
+      "idBoe": "BOE-A-2013-4826",
+      "titulo": "Real Decreto 270/2013, de 19 de abril, sobre el certificado del seguro o la garantía financiera de la responsabilidad civil en el transporte de pasajeros por mar en caso de accidente.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20130419",
+      "fechaPublicacion": "20130509",
+      "fechaActualizacionBoe": "20251219T174416Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20130510",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2013/04/19/270",
+      "indiceScript": "leyes/BOE-A-2013-4826/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 8,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 8,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2013-4826 (vigencia 2013-05-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Obligación de cobertura de la responsabilidad civil del transportista de pasajeros por mar en caso de accidente.",
+          "nota": "Ref. BOE-A-2013-4826 (vigencia 2013-05-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Cobertura de la responsabilidad civil mediante la formalización de un seguro o mediante una garantía financiera distinta del seguro.",
+          "nota": "Ref. BOE-A-2013-4826 (vigencia 2013-05-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Forma y condiciones de pago en concepto de indemnización.",
+          "nota": "Ref. BOE-A-2013-4826 (vigencia 2013-05-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Duración de la cobertura.",
+          "nota": "Ref. BOE-A-2013-4826 (vigencia 2013-05-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Solicitud y emisión del certificado acreditativo de la existencia del seguro o de la garantía financiera.",
+          "nota": "Ref. BOE-A-2013-4826 (vigencia 2013-05-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Comunicación de las variaciones del seguro o de la garantía financiera durante su vigencia.",
+          "nota": "Ref. BOE-A-2013-4826 (vigencia 2013-05-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Medidas de control y régimen sancionador.",
+          "nota": "Ref. BOE-A-2013-4826 (vigencia 2013-05-10)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "270/2013"
+      ]
+    },
+    "BOE-A-2013-4290": {
+      "idBoe": "BOE-A-2013-4290",
+      "titulo": "Real Decreto 234/2013, de 5 de abril, por el que se establecen normas para la aplicación del Reglamento (CE) nº. 66/2010 del Parlamento Europeo y del Consejo, de 25 de noviembre de 2009, relativo a la etiqueta ecológica de la Unión Europea.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20130405",
+      "fechaPublicacion": "20130423",
+      "fechaActualizacionBoe": "20251219T174413Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20130424",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2013/04/05/234",
+      "indiceScript": "leyes/BOE-A-2013-4290/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 11,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 11,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2013-4290 (vigencia 2013-04-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Organismos competentes.",
+          "nota": "Ref. BOE-A-2013-4290 (vigencia 2013-04-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Promoción de la etiqueta ecológica de la Unión Europea.",
+          "nota": "Ref. BOE-A-2013-4290 (vigencia 2013-04-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Integración de la etiqueta ecológica en la normativa medioambiental y en los procedimientos de contratación pública.",
+          "nota": "Ref. BOE-A-2013-4290 (vigencia 2013-04-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Participación en el Comité de Etiquetado Ecológico de la Unión Europea.",
+          "nota": "Ref. BOE-A-2013-4290 (vigencia 2013-04-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Solicitud de la etiqueta ecológica de la Unión Europea.",
+          "nota": "Ref. BOE-A-2013-4290 (vigencia 2013-04-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Procedimientos de concesión de la etiqueta ecológica.",
+          "nota": "Ref. BOE-A-2013-4290 (vigencia 2013-04-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Canon por la tramitación de la solicitud de concesión de la etiqueta ecológica.",
+          "nota": "Ref. BOE-A-2013-4290 (vigencia 2013-04-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Comunicación de la concesión de la etiqueta ecológica y de la prohibición de su utilización.",
+          "nota": "Ref. BOE-A-2013-4290 (vigencia 2013-04-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Vigilancia y control de la utilización de la etiqueta ecológica de la Unión Europea.",
+          "nota": "Ref. BOE-A-2013-4290 (vigencia 2013-04-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Régimen sancionador.",
+          "nota": "Ref. BOE-A-2013-4290 (vigencia 2013-04-24)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "234/2013",
+        "66/2010",
+        "ce"
+      ]
+    },
+    "BOE-A-2013-3199": {
+      "idBoe": "BOE-A-2013-3199",
+      "titulo": "Real Decreto-ley 6/2013, de 22 de marzo, de protección a los titulares de determinados productos de ahorro e inversión y otras medidas de carácter financiero.",
+      "rango": "Real Decreto-ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20130322",
+      "fechaPublicacion": "20130323",
+      "fechaActualizacionBoe": "20251219T174407Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20130324",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rdl/2013/03/22/6",
+      "indiceScript": "leyes/BOE-A-2013-3199/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 2,
+      "totalBloques": 2,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 2,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Comisión de seguimiento de instrumentos híbridos de capital y deuda subordinada.",
+          "nota": "Redactado conforme a la corrección de errores publicada en BOE núm. 81, de 4 de abril de 2013. Ref. BOE-A-2013-3610.",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Modificación de la disposición adicional quinta del Real Decreto-ley 21/2012, de 13 de julio, de medidas de liquidez de las Administraciones públicas y en el ámbito financiero.",
+          "nota": "Ref. BOE-A-2013-3199 (vigencia 2013-03-24)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "6/2013"
+      ]
+    },
+    "BOE-A-2013-4049": {
+      "idBoe": "BOE-A-2013-4049",
+      "titulo": "Real Decreto 236/2013, de 5 de abril, por el que se establece la Zona Económica Exclusiva de España en el Mediterráneo noroccidental.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20130405",
+      "fechaPublicacion": "20130417",
+      "fechaActualizacionBoe": "20251219T174407Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20130417",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2013/04/05/236",
+      "indiceScript": "leyes/BOE-A-2013-4049/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 2,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 2,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Establecimiento de una zona económica exclusiva de España en el mar Mediterráneo noroccidental.",
+          "nota": "Ref. BOE-A-2013-4049 (vigencia 2013-04-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Modificación de la zona establecida en el artículo anterior.",
+          "nota": "Ref. BOE-A-2013-4049 (vigencia 2013-04-17)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "236/2013"
+      ]
+    },
+    "BOE-A-2013-3780": {
+      "idBoe": "BOE-A-2013-3780",
+      "titulo": "Real Decreto 233/2013, de 5 de abril, por el que se regula el Plan Estatal de fomento del alquiler de viviendas, la rehabilitación edificatoria, y la regeneración y renovación urbanas, 2013-2016.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20130405",
+      "fechaPublicacion": "20130410",
+      "fechaActualizacionBoe": "20251219T174406Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20130411",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2013/04/05/233",
+      "indiceScript": "leyes/BOE-A-2013-3780/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 46,
+      "totalBloques": 11,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 46,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y régimen jurídico.",
+          "nota": "Ref. BOE-A-2013-3780 (vigencia 2013-04-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Actuaciones y situaciones subvencionables. Programas del Plan.",
+          "nota": "Ref. BOE-A-2013-3780 (vigencia 2013-04-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Gestión de las ayudas del Plan. Convenios de colaboración del Ministerio de Fomento con las Comunidades Autónomas y con las Ciudades de Ceuta y Melilla.",
+          "nota": "Ref. BOE-A-2013-3780 (vigencia 2013-04-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Colaboración Público-Privada.",
+          "nota": "Ref. BOE-A-2013-3780 (vigencia 2013-04-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Financiación del Plan.",
+          "nota": "Ref. BOE-A-2013-3780 (vigencia 2013-04-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Beneficiarios.",
+          "nota": "Ref. BOE-A-2013-3780 (vigencia 2013-04-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Entidades colaboradoras.",
+          "nota": "Ref. BOE-A-2013-3780 (vigencia 2013-04-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Órganos competentes para el seguimiento del Plan.",
+          "nota": "Ref. BOE-A-2013-3780 (vigencia 2013-04-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Objeto del programa.",
+          "nota": "Ref. BOE-A-2013-3780 (vigencia 2013-04-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Objeto del programa.",
+          "nota": "Ref. BOE-A-2013-3780 (vigencia 2013-04-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Beneficiarios.",
+          "nota": "Ref. BOE-A-2013-3780 (vigencia 2013-04-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Gestión, cuantía, plazo y acceso a las ayudas.",
+          "nota": "Ref. BOE-A-2013-3780 (vigencia 2013-04-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Control del desarrollo del programa.",
+          "nota": "Ref. BOE-A-2013-3780 (vigencia 2013-04-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Objeto del programa.",
+          "nota": "Ref. BOE-A-2013-3780 (vigencia 2013-04-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Viviendas de alquiler en rotación y de alquiler protegido.",
+          "nota": "Ref. BOE-A-2013-3780 (vigencia 2013-04-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Beneficiarios de las ayudas. Régimen de prioridad.",
+          "nota": "Ref. BOE-A-2013-3780 (vigencia 2013-04-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Ayudas y procedimiento de concesión de la subvención.",
+          "nota": "Ref. BOE-A-2013-3780 (vigencia 2013-04-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Arrendatarios.",
+          "nota": "Ref. BOE-A-2013-3780 (vigencia 2013-04-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Objeto del programa.",
+          "nota": "Ref. BOE-A-2013-3780 (vigencia 2013-04-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Actuaciones subvencionables.",
+          "nota": "Ref. BOE-A-2013-3780 (vigencia 2013-04-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Condiciones particulares de las actuaciones objeto del Programa.",
+          "nota": "Ref. BOE-A-2013-3780 (vigencia 2013-04-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Beneficiarios.",
+          "nota": "Ref. BOE-A-2013-3780 (vigencia 2013-04-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Tipo y cuantía de las ayudas.",
+          "nota": "Ref. BOE-A-2013-3780 (vigencia 2013-04-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Gestión de las subvenciones.",
+          "nota": "Ref. BOE-A-2013-3780 (vigencia 2013-04-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Objeto del programa.",
+          "nota": "Ref. BOE-A-2013-3780 (vigencia 2013-04-11)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "233/2013"
+      ]
+    },
+    "BOE-A-2013-3901": {
+      "idBoe": "BOE-A-2013-3901",
+      "titulo": "Real Decreto 255/2013, de 12 de abril, por el que se establece la composición, estructura y funcionamiento del Consejo del Agua de la Demarcación Hidrográfica del Júcar y por el que se modifican diversas normas relativas al ámbito y constitución de dicha demarcación hidrográfica y de la Confederación Hidrográfica del Júcar.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20130412",
+      "fechaPublicacion": "20130413",
+      "fechaActualizacionBoe": "20251219T174406Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20130414",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2013/04/12/255",
+      "indiceScript": "leyes/BOE-A-2013-3901/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 9,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 9,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2013-3901 (vigencia 2013-04-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Funciones del Consejo.",
+          "nota": "Ref. BOE-A-2013-3901 (vigencia 2013-04-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Estructura.",
+          "nota": "Ref. BOE-A-2013-3901 (vigencia 2013-04-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Composición del Pleno.",
+          "nota": "Ref. BOE-A-2013-3901 (vigencia 2013-04-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Distribución de vocales.",
+          "nota": "Ref. BOE-A-2013-3901 (vigencia 2013-04-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Designación de los vocales.",
+          "nota": "Ref. BOE-A-2013-3901 (vigencia 2013-04-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Composición de la Comisión de Planificación Hidrológica y Participación Ciudadana.",
+          "nota": "Ref. BOE-A-2013-3901 (vigencia 2013-04-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Régimen de funcionamiento.",
+          "nota": "Ref. BOE-A-2013-3901 (vigencia 2013-04-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Órganos de apoyo.",
+          "nota": "Ref. BOE-A-2013-3901 (vigencia 2013-04-14)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "255/2013"
+      ]
     }
   }
 };
