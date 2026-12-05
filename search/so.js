@@ -12075,6 +12075,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title6",
       "art-74",
       "Artículo 74. Determinación del coste de las garantías p"
+    ],
+    [
+      "BOE-A-2003-13864",
+      "title3",
+      "art-41",
+      "Artículo 41. Responsabilidad por las infracciones."
     ]
   ],
   "solicitudes": [
@@ -32935,6 +32941,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "articulo-decimoquinto-acceso-de-las-personas-discapacitadas-",
       "Artículo decimoquinto. Acceso de las personas discapaci"
+    ],
+    [
+      "BOE-A-2003-13981",
+      "title4",
+      "art-25",
+      "Artículo 25. Selección de los proyectos."
     ]
   ],
   "soporta": [
@@ -36777,6 +36789,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-48",
       "Artículo 48. Planificación para la prevención y defensa"
+    ],
+    [
+      "BOE-A-2003-13981",
+      "title3",
+      "art-17",
+      "Artículo 17. Distribución territorial de las subvencion"
     ]
   ],
   "solidarias": [
@@ -44023,6 +44041,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-3",
       "Artículo 3. Número de ovocitos."
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title5",
+      "art-41",
+      "Artículo 41. Liquidación de bienes."
     ]
   ],
   "sola": [
@@ -47551,6 +47575,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-1",
       "Artículo segundo. Modificaciones del Reglamento del Imp"
+    ],
+    [
+      "BOE-A-2003-14326",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-14326",
+      "title1",
+      "art-5",
+      "Artículo 5. Instalación y puesta en servicio."
     ]
   ],
   "soportes": [
@@ -49345,6 +49381,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-13",
       "Artículo 13. Campañas no previstas en el plan anual."
+    ],
+    [
+      "BOE-A-2003-15797",
+      "title1",
+      "art-9",
+      "Artículo 9. Reparación de daños sobrevenidos durante la"
     ]
   ],
   "solidaridad": [
@@ -50585,6 +50627,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-27-bis",
       "Artículo 27 bis. Montes de socios."
+    ],
+    [
+      "BOE-A-2003-14405",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-24-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 24/1988, de 28"
     ]
   ],
   "sobreseimiento": [
@@ -53923,6 +53971,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-3",
       "Artículo 3. Medidas socioeconómicas y condiciones de es"
+    ],
+    [
+      "BOE-A-2003-13981",
+      "title2",
+      "art-5",
+      "Artículo 5. Distribución territorial de las subvencione"
     ]
   ],
   "sordera": [
@@ -57587,6 +57641,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación de la Ley 19/1991, de 6 de jun"
+    ],
+    [
+      "BOE-A-2003-14405",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-24-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 24/1988, de 28"
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-38",
+      "Artículo 38. Exacción por la Comunidad Foral de Navarra"
+    ],
+    [
+      "BOE-A-2003-13471",
+      "title1",
+      "art-7-bis",
+      "Artículo 7 bis. Suspensión del régimen de liberalizació"
     ]
   ],
   "societarias": [
@@ -58123,6 +58195,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-6",
       "Artículo 6. Tramitación del documento único electrónico"
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-38",
+      "Artículo 38. Exacción por la Comunidad Foral de Navarra"
     ]
   ],
   "soportaran": [
@@ -58849,6 +58927,30 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-15797",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-15797",
+      "title1",
+      "art-6",
+      "Artículo 6. Responsabilidades de los capitanes y de los"
+    ],
+    [
+      "BOE-A-2003-15797",
+      "title1",
+      "art-7",
+      "Artículo 7. Procedimientos entre graneleros y terminale"
+    ],
+    [
+      "BOE-A-2003-2515",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "socavar": [
@@ -60413,6 +60515,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-3",
       "Artículo 3. Pérdida de beneficios."
+    ],
+    [
+      "BOE-A-2003-8588",
+      "title4",
+      "art-34",
+      "Artículo 34. Infracciones."
     ]
   ],
   "sobrevaloracion": [
@@ -61951,6 +62059,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-5",
       "Artículo 5. Reparto competencial."
+    ],
+    [
+      "BOE-A-2003-2515",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "sobrepasara": [
@@ -62849,6 +62963,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-6",
       "Artículo 6. Zonas y períodos de navegación."
+    ],
+    [
+      "BOE-A-2003-4923",
+      "title1",
+      "articulo-quinto",
+      "Artículo quinto."
     ]
   ],
   "soportado": [
@@ -63625,6 +63745,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-1",
       "Artículo segundo. Modificaciones del Reglamento del Imp"
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-33",
+      "Artículo 33. Exacción del impuesto."
     ]
   ],
   "solicitarlo": [
@@ -64191,6 +64317,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-16",
       "Artículo 16. Permiso de residencia."
+    ],
+    [
+      "BOE-A-2003-7616",
+      "title1",
+      "art-7",
+      "Artículo 7. Nacimiento del derecho."
+    ],
+    [
+      "BOE-A-2003-4785",
+      "title4",
+      "art-12",
+      "Artículo 12. Registro de proveedores, sistema de contro"
     ]
   ],
   "societarios": [
@@ -64755,6 +64893,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-9",
       "Artículo 9. Asistencia Técnica a la Comisión Nacional d"
+    ],
+    [
+      "BOE-A-2003-4151",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Real Decreto 263/1996, de "
     ]
   ],
   "sociolaboral": [
@@ -66445,6 +66589,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-6",
       "Artículo 6. Garantías de fiabilidad y seguridad."
+    ],
+    [
+      "BOE-A-2003-12099",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "solicitase": [
@@ -66783,6 +66933,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-80",
       "Artículo 80. Medidas de intervención."
+    ],
+    [
+      "BOE-A-2003-15476",
+      "title2",
+      "art-6",
+      "Artículo 6. Iniciación del procedimiento."
     ]
   ],
   "solicitarla": [
@@ -71393,6 +71549,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-37",
       "Artículo 37. Competencias de la Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-28",
+      "Artículo 28. Derechos, honores y distinciones."
     ]
   ],
   "sometiendo": [
@@ -71563,6 +71725,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-94",
       "Artículo 94. Modificación de la Ley 55/1999, de 29 de d"
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title5",
+      "art-41",
+      "Artículo 41. Liquidación de bienes."
     ]
   ],
   "sostuvieren": [
@@ -71651,6 +71819,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title6",
       "art-16",
       "Artículo 16. Notificación del planteamiento del conflic"
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-51",
+      "Artículo 51. Junta Arbitral."
     ]
   ],
   "solicitaren": [
@@ -72717,6 +72891,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-1",
       "Artículo 1. Objeto de la ley y definiciones."
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-37",
+      "Artículo 37. Impuesto sobre las Primas de Seguros."
     ]
   ],
   "socializacion": [
@@ -73063,6 +73243,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-4",
       "Artículo 4. Sujetos de la relación laboral especial."
+    ],
+    [
+      "BOE-A-2003-1050",
+      "title5",
+      "art-39",
+      "Artículo 39. La junta directiva: composición y facultad"
     ]
   ],
   "soberana": [
@@ -73309,6 +73495,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-70",
       "Artículo 70. Modificación de la Ley 10/1970, de 4 de ju"
+    ],
+    [
+      "BOE-A-2003-4012",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de actuación de la función inspector"
     ]
   ],
   "soportan": [
@@ -73921,6 +74113,36 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-18",
       "Artículo 18. Medidas en casos de condiciones meteorológ"
+    ],
+    [
+      "BOE-A-2003-15797",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-15797",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-15797",
+      "title1",
+      "art-6",
+      "Artículo 6. Responsabilidades de los capitanes y de los"
+    ],
+    [
+      "BOE-A-2003-15797",
+      "title1",
+      "art-7",
+      "Artículo 7. Procedimientos entre graneleros y terminale"
+    ],
+    [
+      "BOE-A-2003-15797",
+      "title1",
+      "art-8",
+      "Artículo 8. Función de las autoridades competentes."
     ]
   ],
   "sod": [
@@ -74129,6 +74351,48 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-15797",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2003-15797",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-15797",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos relacionados con la aptitud oper"
+    ],
+    [
+      "BOE-A-2003-15797",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos relacionados con la aptitud de l"
+    ],
+    [
+      "BOE-A-2003-15797",
+      "title1",
+      "art-6",
+      "Artículo 6. Responsabilidades de los capitanes y de los"
+    ],
+    [
+      "BOE-A-2003-15797",
+      "title1",
+      "art-7",
+      "Artículo 7. Procedimientos entre graneleros y terminale"
+    ],
+    [
+      "BOE-A-2003-15797",
+      "title1",
+      "art-8",
+      "Artículo 8. Función de las autoridades competentes."
     ]
   ],
   "sobrepresiones": [
@@ -75039,6 +75303,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title6",
       "art-17",
       "Artículo 17. Tramitación."
+    ],
+    [
+      "BOE-A-2003-15476",
+      "title2",
+      "art-6",
+      "Artículo 6. Iniciación del procedimiento."
+    ],
+    [
+      "BOE-A-2003-4012",
+      "title1",
+      "art-9",
+      "Artículo 9. Deber de colaboración."
     ]
   ],
   "sobrepasarse": [
@@ -77067,6 +77343,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "articulo-decimocuarto-fomento-del-aprovechamiento-termico-o-",
       "Artículo decimocuarto. Fomento del aprovechamiento térm"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-29",
+      "Artículo 29. Condecoraciones de las Medallas del Ejérci"
     ]
   ],
   "solemnidades": [
@@ -78163,6 +78445,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
       "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2003-15237",
+      "title3",
+      "art-14",
+      "Artículo 14. Juntas de Expurgo."
     ]
   ],
   "sobrevenga": [
@@ -80119,6 +80407,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-14",
       "Artículo 14. Evaluación y defensa de la tesis doctoral."
+    ],
+    [
+      "BOE-A-2003-17643",
+      "title1",
+      "art-5",
+      "Artículo 5. Sistema de calificaciones."
     ]
   ],
   "solemnidad": [
@@ -84767,6 +85061,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title7",
       "art-122",
       "Artículo 122. Audiencia preliminar."
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "solventarla": [
@@ -86115,6 +86415,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-13",
       "Artículo 13. Cuantía de la prestación económica por ces"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-29",
+      "Artículo 29. Condecoraciones de las Medallas del Ejérci"
     ]
   ],
   "sospechoso": [
@@ -86497,6 +86803,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-18",
       "Artículo 18. Del destino de los bienes y productos rete"
+    ],
+    [
+      "BOE-A-2003-4012",
+      "title1",
+      "art-7",
+      "Artículo 7. Medidas provisionales."
     ]
   ],
   "solipedos": [
@@ -86989,6 +87301,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-6-2",
       "Artículo 6. Condiciones de almacenamiento."
+    ],
+    [
+      "BOE-A-2003-14326",
+      "title1",
+      "art-5",
+      "Artículo 5. Instalación y puesta en servicio."
     ]
   ],
   "sobreembalajes": [
@@ -87159,6 +87477,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-12",
       "Artículo 12. Acceso y oferta de plazas de formación en "
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title4",
+      "art-30",
+      "Artículo 30. Suspensión de la tramitación: desistimient"
     ]
   ],
   "sobreocupacion": [
@@ -87325,6 +87649,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-14326",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-14326",
+      "title1",
+      "art-5",
+      "Artículo 5. Instalación y puesta en servicio."
     ]
   ],
   "sobreelevacion": [
@@ -88083,6 +88419,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "articulo-octavo-modificacion-del-real-decreto-836-2003-de-27",
       "Artículo octavo. Modificación del Real Decreto 836/2003"
+    ],
+    [
+      "BOE-A-2003-14326",
+      "title1",
+      "art-5",
+      "Artículo 5. Instalación y puesta en servicio."
     ]
   ],
   "sopletes": [
@@ -89557,6 +89899,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title10",
       "art-124",
       "Artículo 124. Tipos de expedientes de autorización de o"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title3",
+      "art-7",
+      "Artículo 7. Medalla Militar."
     ]
   ],
   "sobreanchos": [
@@ -92055,6 +92403,36 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-123",
       "Artículo 123. Declaración de urgente ocupación de deter"
+    ]
+  ],
+  "sobresalientes": [
+    [
+      "BOE-A-2003-17107",
+      "title4",
+      "art-8",
+      "Artículo 8. Ámbito objetivo de la recompensa."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-19",
+      "Artículo 19. Ámbito objetivo de las recompensas."
+    ]
+  ],
+  "sobresaliendo": [
+    [
+      "BOE-A-2003-17107",
+      "title4",
+      "art-16",
+      "Artículo 16. Condecoración de la Cruz de Guerra."
+    ]
+  ],
+  "sobrestimar": [
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-6",
+      "Artículo 6. Evaluación de los peligros para la salud."
     ]
   ]
 };

@@ -1331,6 +1331,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-33",
       "Artículo 33. La zona de asistencia sanitaria, social y "
+    ],
+    [
+      "BOE-A-2003-15411",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
     ]
   ],
   "psiquiatricos": [
@@ -4087,6 +4093,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-5",
       "Artículo 5. Donantes y contratos de donación."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-41",
+      "Artículo 41. Acciones, hechos o servicios recompensable"
     ]
   ],
   "psicofisicas": [

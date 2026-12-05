@@ -9909,6 +9909,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-22",
       "Artículo 22. Ayudas para la creación de guiones y al de"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-28",
+      "Artículo 28. Derechos, honores y distinciones."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-30",
+      "Artículo 30. Condecoraciones de las Medallas del Ejérci"
     ]
   ],
   "guion": [
@@ -10247,6 +10259,24 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-12",
       "Artículo 12. Impuesto General Indirecto Canario y Arbit"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-24",
+      "Artículo 24. Publicación de la concesión e imposición d"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-28",
+      "Artículo 28. Derechos, honores y distinciones."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-30",
+      "Artículo 30. Condecoraciones de las Medallas del Ejérci"
     ]
   ],
   "guarderia": [
@@ -11109,6 +11139,48 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-19",
       "Artículo 19. Obligaciones."
+    ],
+    [
+      "BOE-A-2003-15237",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-15237",
+      "title2",
+      "art-5",
+      "Artículo 5. Archivos Judiciales de Gestión."
+    ],
+    [
+      "BOE-A-2003-15237",
+      "title3",
+      "art-14",
+      "Artículo 14. Juntas de Expurgo."
+    ],
+    [
+      "BOE-A-2003-15237",
+      "title3",
+      "art-17",
+      "Artículo 17. Régimen de funcionamiento."
+    ],
+    [
+      "BOE-A-2003-15237",
+      "title3",
+      "art-18",
+      "Artículo 18. Acuerdos."
+    ],
+    [
+      "BOE-A-2003-15237",
+      "title3",
+      "art-21",
+      "Artículo 21. Enajenación y destrucción."
+    ],
+    [
+      "BOE-A-2003-15237",
+      "title3",
+      "art-22",
+      "Artículo 22. Traslado de los documentos."
     ]
   ],
   "guardias": [
@@ -12939,6 +13011,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-50",
       "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
+    ],
+    [
+      "BOE-A-2003-4923",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
     ]
   ],
   "guinovart": [
@@ -14133,6 +14211,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definición de protocolo familiar y su publi"
+    ],
+    [
+      "BOE-A-2003-10289",
+      "title1",
+      "art-2",
+      "Artículo 2. Adopción de los acuerdos por la Comisión de"
     ]
   ],
   "guiarse": [

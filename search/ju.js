@@ -29095,6 +29095,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-5",
       "Artículo 5. Recaudación en período voluntario y en vía "
+    ],
+    [
+      "BOE-A-2003-13812",
+      "title1",
+      "articulo-primero-efectos-del-concurso-sobre-derechos-fundame",
+      "Artículo primero. Efectos del concurso sobre derechos f"
     ]
   ],
   "justificado": [
@@ -30455,6 +30461,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-12",
       "Artículo 12. Aplicación del régimen de mecenazgo priori"
+    ],
+    [
+      "BOE-A-2003-13981",
+      "title5",
+      "art-45",
+      "Artículo 45. Plazo para la justificación de la subvenci"
     ]
   ],
   "juntas": [
@@ -34699,6 +34711,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-1",
       "Artículo 1. Procedimiento de consulta del censo elector"
+    ],
+    [
+      "BOE-A-2003-6380",
+      "title1",
+      "art-6",
+      "Artículo 6. Solicitud de inclusión en el censo."
     ]
   ],
   "justificados": [
@@ -38549,6 +38567,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-16",
       "Artículo 16. Funcionamiento."
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title4",
+      "art-20",
+      "Artículo 20. Funcionamiento."
     ]
   ],
   "juvenil": [
@@ -43691,6 +43715,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-1",
       "Artículo segundo. Modificaciones del Reglamento del Imp"
+    ],
+    [
+      "BOE-A-2003-13981",
+      "title2",
+      "art-10",
+      "Artículo 10. Remisión al Ministerio de Administraciones"
     ]
   ],
   "justificandose": [
@@ -47395,6 +47425,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-10-1995-de-",
       "Artículo primero. Modificación de la Ley Orgánica 10/19"
+    ],
+    [
+      "BOE-A-2003-2515",
+      "title1",
+      "art-5",
+      "Artículo 5. Régimen especial de las instalaciones en la"
     ]
   ],
   "justificaciones": [
@@ -48129,6 +48165,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-7",
       "Artículo 7. Instrucción."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title4",
+      "art-39",
+      "Artículo 39. Restablecimiento de derechos."
     ]
   ],
   "justificase": [
@@ -48579,6 +48621,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-10",
       "Artículo 10. Naturaleza y Régimen Jurídico."
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza jurídica y relaciones con la Adm"
     ]
   ],
   "juveniles": [
@@ -53027,6 +53075,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title7",
       "art-43",
       "Artículo 43. Cosa juzgada y revisión de laudos."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title4",
+      "art-42",
+      "Artículo 42. Arbitraje."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title8",
+      "art-68",
+      "Artículo 68. Efectos de la declaración de nulidad."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title8",
+      "art-70",
+      "Artículo 70. Extensión de la cosa juzgada."
     ]
   ],
   "juzgador": [

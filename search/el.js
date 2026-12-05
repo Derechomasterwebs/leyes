@@ -6441,6 +6441,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title6",
       "art-36",
       "Artículo 36. Régimen electoral."
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title4",
+      "art-17",
+      "Artículo 17. Composición."
+    ],
+    [
+      "BOE-A-2003-4923",
+      "title1",
+      "articulo-quinto",
+      "Artículo quinto."
     ]
   ],
   "elaborando": [
@@ -25821,6 +25833,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-6",
       "Artículo 6. Acuerdos."
+    ],
+    [
+      "BOE-A-2003-15365",
+      "title1",
+      "art-4",
+      "Artículo 4. Medidas de atención educativa."
+    ],
+    [
+      "BOE-A-2003-13864",
+      "title3",
+      "art-33",
+      "Artículo 33. Obligaciones de los interesados."
     ]
   ],
   "elegir": [
@@ -33221,6 +33245,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-5",
       "Artículo 5. Copias del censo electoral."
+    ],
+    [
+      "BOE-A-2003-4923",
+      "title1",
+      "articulo-quinto",
+      "Artículo quinto."
+    ],
+    [
+      "BOE-A-2003-1050",
+      "title4",
+      "art-32",
+      "Artículo 32. Derechos y obligaciones de los mutualistas"
     ]
   ],
   "elige": [
@@ -34089,6 +34125,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title15",
       "art-62",
       "Artículo 62. Ejercicio de los cargos e incompatibilidad"
+    ],
+    [
+      "BOE-A-2003-4923",
+      "title1",
+      "articulo-cuarto",
+      "Artículo cuarto."
+    ],
+    [
+      "BOE-A-2003-4923",
+      "title1",
+      "articulo-quinto",
+      "Artículo quinto."
     ]
   ],
   "electronicamente": [
@@ -35317,6 +35365,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-5",
       "Artículo 5. Declaración general del Consejo de la Unión"
+    ],
+    [
+      "BOE-A-2003-3129",
+      "title3",
+      "art-7",
+      "Artículo 7. Aprobación de los programas de actividades "
     ]
   ],
   "eluda": [
@@ -37333,6 +37387,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-7",
       "Artículo 7. Composición."
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title4",
+      "art-17",
+      "Artículo 17. Composición."
     ]
   ],
   "els": [
@@ -39323,6 +39383,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-2",
       "Artículo 2. La Comisión para la coordinación del transp"
+    ],
+    [
+      "BOE-A-2003-12099",
+      "title2",
+      "art-8",
+      "Artículo 8. Documento de protección contra explosiones."
     ]
   ],
   "eleven": [
@@ -40089,6 +40155,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-9",
       "Artículo 9. Derechos."
+    ],
+    [
+      "BOE-A-2003-1050",
+      "title4",
+      "art-32",
+      "Artículo 32. Derechos y obligaciones de los mutualistas"
     ]
   ],
   "elevaran": [
@@ -40733,6 +40805,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-1",
       "Artículo segundo. Modificaciones del Reglamento del Imp"
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-19",
+      "Artículo 19. Exacción del impuesto."
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-33",
+      "Artículo 33. Exacción del impuesto."
+    ],
+    [
+      "BOE-A-2003-6688",
+      "title1",
+      "art-8",
+      "Artículo 8. Comisiones de Tráfico y Seguridad de la Cir"
     ]
   ],
   "elevado": [
@@ -46421,6 +46511,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title7",
       "art-30",
       "Artículo 30. Competencias de la Junta de Decanos."
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title5",
+      "art-31",
+      "Artículo 31. Competencias de la Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2003-6688",
+      "title1",
+      "art-7",
+      "Artículo 7. Funciones de la Comisión Permanente."
     ]
   ],
   "electas": [
@@ -49429,6 +49531,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-13",
       "Artículo 13. Exigencias básicas de salubridad (HS) «Hig"
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title6",
+      "art-53",
+      "Artículo 53. Acciones civiles que puede ejercitar el ti"
     ]
   ],
   "elegibilidad": [
@@ -50183,6 +50291,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-10",
       "Artículo 10. Disposiciones comunes a las operaciones in"
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-39",
+      "Artículo 39. Elusión fiscal mediante sociedades."
     ]
   ],
   "elevadas": [
@@ -50593,6 +50707,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-6",
       "Artículo 6. Funciones."
+    ],
+    [
+      "BOE-A-2003-15237",
+      "title3",
+      "art-17",
+      "Artículo 17. Régimen de funcionamiento."
+    ],
+    [
+      "BOE-A-2003-15237",
+      "title3",
+      "art-19",
+      "Artículo 19. Actas y certificaciones."
     ]
   ],
   "eliminarse": [
@@ -51027,6 +51153,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2003-13864",
+      "title3",
+      "art-39",
+      "Artículo 39. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-13864",
+      "title3",
+      "art-41",
+      "Artículo 41. Responsabilidad por las infracciones."
     ]
   ],
   "electroliticos": [
@@ -51609,6 +51747,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-83-quater",
       "Artículo 83 quater. Elaboración y aprobación de los pla"
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title5",
+      "art-67",
+      "Artículo 67. Comisión Coordinadora."
     ]
   ],
   "elevarlas": [
@@ -52839,6 +52983,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-11",
       "Artículo 11. Concepto y delimitación."
+    ],
+    [
+      "BOE-A-2003-8588",
+      "title2",
+      "art-5",
+      "Artículo 5. Concepto y delimitación."
     ]
   ],
   "electrodomesticos": [
@@ -53477,6 +53627,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2003-15599",
+      "title1",
+      "articulo-unico-aprobacion-de-la-reglamentacion-tecnico-sanit",
+      "Artículo único. Aprobación de la Reglamentación técnico"
     ]
   ],
   "elprimer": [
@@ -54525,6 +54681,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación del Plan General de Co"
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-27",
+      "Artículo 27. Régimen tributario de las agrupaciones, un"
     ]
   ],
   "elaboradoras": [
@@ -54635,6 +54797,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones de las industrias."
+    ],
+    [
+      "BOE-A-2003-13864",
+      "title3",
+      "art-39",
+      "Artículo 39. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-13864",
+      "title3",
+      "art-40",
+      "Artículo 40. Infracciones muy graves."
     ]
   ],
   "elevo": [
@@ -54769,6 +54943,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-5",
       "Artículo 5. Nacionalidad de las obras cinematográficas "
+    ],
+    [
+      "BOE-A-2003-4785",
+      "title2",
+      "art-7",
+      "Artículo 7. Registro nacional y Catálogo nacional de ma"
     ]
   ],
   "electa": [
@@ -55561,6 +55741,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title7",
       "art-3-3",
       "Artículo 3. Requisitos esenciales."
+    ],
+    [
+      "BOE-A-2003-12099",
+      "title2",
+      "art-4",
+      "Artículo 4. Evaluación de los riesgos de explosión."
     ]
   ],
   "electrostatica": [
@@ -55589,6 +55775,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title6",
       "art-17",
       "Artículo 17. Confidencialidad de ingredientes."
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-3",
+      "Artículo 3. Determinación de las propiedades peligrosas"
     ]
   ],
   "elixires": [

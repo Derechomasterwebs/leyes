@@ -9683,6 +9683,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2003-13812",
+      "title1",
+      "articulo-primero-efectos-del-concurso-sobre-derechos-fundame",
+      "Artículo primero. Efectos del concurso sobre derechos f"
     ]
   ],
   "niepi": [
@@ -10533,6 +10539,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title2",
       "art-14",
       "Artículo 14. Valoración de los resultados de las medici"
+    ],
+    [
+      "BOE-A-2003-2515",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "niif": [
@@ -10939,6 +10951,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title4",
       "art-14",
       "Artículo 14. Servidumbre de limitación de actividades."
+    ],
+    [
+      "BOE-A-2003-12099",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición."
     ]
   ],
   "nitritos": [

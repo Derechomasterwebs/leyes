@@ -821,6 +821,12 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title6",
       "art-62",
       "Artículo 62. Tasas."
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-40",
+      "Artículo 40. Exacción de los tributos y normativa aplic"
     ]
   ],
   "azucares": [
@@ -1141,6 +1147,12 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title1",
       "articulo-unico-aprobacion-de-la-reglamentacion-tecnico-sanit",
       "Artículo único. Aprobación de la Reglamentación técnico"
+    ],
+    [
+      "BOE-A-2003-13864",
+      "title1",
+      "art-10",
+      "Artículo 10. Aumento artificial de la graduación alcohó"
     ]
   ],
   "azul": [
@@ -1467,6 +1479,108 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title3",
       "art-12",
       "Artículo 12. Componentes sanguíneos."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title2",
+      "art-1",
+      "Artículo 1. Recompensas militares."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title4",
+      "art-16",
+      "Artículo 16. Condecoración de la Cruz de Guerra."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-29",
+      "Artículo 29. Condecoraciones de las Medallas del Ejérci"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-31",
+      "Artículo 31. Insignias de las Medallas del Ejército, Na"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-35",
+      "Artículo 35. Distintivos de estas recompensas."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-38",
+      "Artículo 38. Objeto de estas recompensas."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-39",
+      "Artículo 39. Acciones, hechos o servicios recompensable"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-41",
+      "Artículo 41. Acciones, hechos o servicios recompensable"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-44",
+      "Artículo 44. Iniciación e instrucción."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-46",
+      "Artículo 46. Publicación de las recompensas e imposició"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-49",
+      "Artículo 49. Derechos de las Cruces del Mérito Militar,"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-51",
+      "Artículo 51. Descripción común y uso de las condecoraci"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-52",
+      "Artículo 52. Descripción de las condecoraciones corresp"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-53",
+      "Artículo 53. Descripción de las condecoraciones corresp"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-54",
+      "Artículo 54. Descripción de las condecoraciones corresp"
+    ],
+    [
+      "BOE-A-2003-4785",
+      "title3",
+      "art-10",
+      "Artículo 10. Etiquetado."
+    ],
+    [
+      "BOE-A-2003-3835",
+      "title6",
+      "art-16",
+      "Artículo 16. Etiquetado."
     ]
   ],
   "azudes": [
@@ -2001,6 +2115,12 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title3",
       "art-18",
       "Artículo 18. Rendimiento de las nuevas plantas de recup"
+    ],
+    [
+      "BOE-A-2003-2515",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "azulejos": [
@@ -2157,6 +2277,24 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title4",
+      "art-16",
+      "Artículo 16. Condecoración de la Cruz de Guerra."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-29",
+      "Artículo 29. Condecoraciones de las Medallas del Ejérci"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-31",
+      "Artículo 31. Insignias de las Medallas del Ejército, Na"
     ]
   ],
   "azoteas": [
@@ -2555,6 +2693,32 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title3",
       "art-50",
       "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
+    ]
+  ],
+  "azules": [
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-52",
+      "Artículo 52. Descripción de las condecoraciones corresp"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-53",
+      "Artículo 53. Descripción de las condecoraciones corresp"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-54",
+      "Artículo 54. Descripción de las condecoraciones corresp"
+    ],
+    [
+      "BOE-A-2003-4012",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de actuación de la función inspector"
     ]
   ]
 };

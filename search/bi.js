@@ -6019,6 +6019,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-28",
       "Artículo 28. Estadística forestal española."
+    ],
+    [
+      "BOE-A-2003-8588",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "bilaterales": [
@@ -16839,6 +16845,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-15",
       "Artículo 15. Ámbitos de inversión."
+    ],
+    [
+      "BOE-A-2003-13471",
+      "title1",
+      "art-7-bis",
+      "Artículo 7 bis. Suspensión del régimen de liberalizació"
     ]
   ],
   "biodegradabilidad": [
@@ -17895,6 +17907,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-16",
+      "Artículo 16. Sistema de información sanitaria."
     ]
   ],
   "biomedica": [
@@ -20345,6 +20363,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
       "Artículo único. Modificación del texto articulado de la"
+    ],
+    [
+      "BOE-A-2003-6688",
+      "title1",
+      "art-3",
+      "Artículo 3. Pleno."
     ]
   ],
   "biosfera": [
@@ -23949,6 +23973,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-2515",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "bioiliquidos": [
@@ -24275,6 +24305,14 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-50",
       "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
+    ]
+  ],
+  "bidimensionales": [
+    [
+      "BOE-A-2003-13615",
+      "title4",
+      "art-22",
+      "Artículo 22. Solicitudes múltiples."
     ]
   ]
 };

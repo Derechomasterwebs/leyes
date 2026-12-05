@@ -26035,6 +26035,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-10",
       "Artículo 10. Mutuas y cooperativas a prima variable."
+    ],
+    [
+      "BOE-A-2003-17643",
+      "title1",
+      "art-5",
+      "Artículo 5. Sistema de calificaciones."
     ]
   ],
   "cultura": [
@@ -32703,6 +32709,36 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-5",
       "Artículo 5. Actos de subsanación y preparación del proc"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title4",
+      "art-10",
+      "Artículo 10. Iniciación e instrucción del procedimiento"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-22",
+      "Artículo 22. Instrucción."
+    ],
+    [
+      "BOE-A-2003-7744",
+      "title3",
+      "art-8",
+      "Artículo 8. Calificación de la solicitud."
+    ],
+    [
+      "BOE-A-2003-4923",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
+    ],
+    [
+      "BOE-A-2003-4785",
+      "title4",
+      "art-12",
+      "Artículo 12. Registro de proveedores, sistema de contro"
     ]
   ],
   "cumpliendo": [
@@ -45191,6 +45227,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-3",
       "Artículo 3. Relaciones orgánicas y funcionales."
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title4",
+      "art-20",
+      "Artículo 20. Funcionamiento."
     ]
   ],
   "cursados": [
@@ -45553,6 +45595,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
       "Artículo único. Modificación de la Ley Orgánica 6/2001,"
+    ],
+    [
+      "BOE-A-2003-17310",
+      "title1",
+      "art-3",
+      "Artículo 3. Definición."
     ]
   ],
   "curricular": [
@@ -48931,6 +48979,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-5",
       "Artículo 5. Períodos mínimos de cotización."
+    ],
+    [
+      "BOE-A-2003-4012",
+      "title1",
+      "art-4",
+      "Artículo 4. Facultades de los inspectores."
     ]
   ],
   "cursando": [
@@ -49523,6 +49577,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-100",
       "Artículo 100. Formalidades."
+    ],
+    [
+      "BOE-A-2003-15797",
+      "title1",
+      "art-7",
+      "Artículo 7. Procedimientos entre graneleros y terminale"
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-43",
+      "Artículo 43. Discrepancias y cambio de domicilio fiscal"
     ]
   ],
   "cumplimentacion": [
@@ -51749,6 +51815,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-15",
       "Artículo 15. Presentación y tramitación de las quejas y"
+    ],
+    [
+      "BOE-A-2003-7744",
+      "title3",
+      "art-8",
+      "Artículo 8. Calificación de la solicitud."
     ]
   ],
   "cumplimentados": [
@@ -61179,6 +61251,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-8",
       "Artículo 8. Constancia registral."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title5",
+      "art-44",
+      "Artículo 44. Renovación."
     ]
   ],
   "culpa": [
@@ -64703,6 +64781,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-21",
       "Artículo 21. Deslinde de montes de titularidad pública."
+    ],
+    [
+      "BOE-A-2003-4923",
+      "title1",
+      "articulo-quinto",
+      "Artículo quinto."
     ]
   ],
   "cuantias": [
@@ -66635,6 +66719,30 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-74",
       "Artículo 74. Modificación de la Ley 15/1980, de 22 de a"
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title4",
+      "art-23",
+      "Artículo 23. Del Secretario."
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title5",
+      "art-34",
+      "Artículo 34. Atribuciones del Secretario."
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title5",
+      "art-35",
+      "Artículo 35. Atribuciones del Tesorero-Contador."
+    ],
+    [
+      "BOE-A-2003-6380",
+      "title1",
+      "art-4",
+      "Artículo 4. Tramitación de las ayudas sociales."
     ]
   ],
   "cuadros": [
@@ -70613,6 +70721,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "articulo-tercero-regimen-fiscal-de-entidades-dedicadas-al-ar",
       "Artículo tercero. Régimen fiscal de entidades dedicadas"
+    ],
+    [
+      "BOE-A-2003-3835",
+      "title7",
+      "art-24",
+      "Artículo 24. Declaraciones y estadísticas."
     ]
   ],
   "custodiara": [
@@ -71595,6 +71709,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title7",
       "art-90",
       "Artículo 90. Información a suministrar por las corporac"
+    ],
+    [
+      "BOE-A-2003-1050",
+      "title3",
+      "art-19",
+      "Artículo 19. Ampliación de prestaciones."
     ]
   ],
   "culmina": [
@@ -73951,6 +74071,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-27",
       "Artículo 27. Funciones del Bibliotecario y de los Deleg"
+    ],
+    [
+      "BOE-A-2003-15237",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto, conceptos y finalidad."
+    ],
+    [
+      "BOE-A-2003-15237",
+      "title1",
+      "art-3",
+      "Artículo 3. Implantación de las nuevas tecnologías."
     ]
   ],
   "cuestionar": [
@@ -74255,6 +74387,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-28",
       "Artículo 28. Estadística forestal española."
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title4",
+      "art-20",
+      "Artículo 20. Funcionamiento."
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title4",
+      "art-24",
+      "Artículo 24. Del Tesorero."
     ]
   ],
   "cumplimentarse": [
@@ -75047,6 +75191,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-10-1995-de-",
       "Artículo primero. Modificación de la Ley Orgánica 10/19"
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title5",
+      "art-41",
+      "Artículo 41. Liquidación de bienes."
     ]
   ],
   "curador": [
@@ -76837,6 +76987,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-5",
       "Artículo 5. Extensión de la cobertura."
+    ],
+    [
+      "BOE-A-2003-3129",
+      "title3",
+      "art-7",
+      "Artículo 7. Aprobación de los programas de actividades "
     ]
   ],
   "cuantifique": [
@@ -79233,6 +79389,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-5",
       "Artículo 5. Resoluciones judiciales."
+    ],
+    [
+      "BOE-A-2003-15476",
+      "title2",
+      "art-7",
+      "Artículo 7. Calificación estimatoria del registrador su"
     ]
   ],
   "cuantitativas": [
@@ -80171,6 +80333,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-74",
       "Artículo 74. Sustituciones."
+    ],
+    [
+      "BOE-A-2003-13812",
+      "title1",
+      "articulo-segundo-modificaciones-de-la-ley-organica-del-poder",
+      "Artículo segundo. Modificaciones de la Ley Orgánica del"
     ]
   ],
   "cumpliria": [
@@ -80969,6 +81137,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-27",
       "Artículo 27. Funciones del Bibliotecario y de los Deleg"
+    ],
+    [
+      "BOE-A-2003-6688",
+      "title1",
+      "art-8",
+      "Artículo 8. Comisiones de Tráfico y Seguridad de la Cir"
     ]
   ],
   "cumpliendose": [
@@ -81827,6 +82001,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-56",
       "Artículo 56. Actividades en régimen de libre prestación"
+    ],
+    [
+      "BOE-A-2003-17643",
+      "title1",
+      "art-5",
+      "Artículo 5. Sistema de calificaciones."
     ]
   ],
   "cuidar": [
@@ -82845,6 +83025,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-5",
       "Artículo 5. Nombramiento, cese y retribución de los árb"
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title7",
+      "art-64",
+      "Artículo 64. Procedimiento de inscripción."
     ]
   ],
   "cuantificandolos": [
@@ -83973,6 +84159,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-129",
       "Artículo 129. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-33",
+      "Artículo 33. Exacción del impuesto."
     ]
   ],
   "cuerdas": [
@@ -84423,6 +84615,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-20",
       "Artículo 20. Cesión de la energía eléctrica generada en"
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title5",
+      "art-67",
+      "Artículo 67. Comisión Coordinadora."
     ]
   ],
   "cuadernos": [
@@ -84769,6 +84967,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-29",
       "Artículo 29. Procedimientos simplificado."
+    ],
+    [
+      "BOE-A-2003-1050",
+      "title3",
+      "art-16",
+      "Artículo 16. Previsión de riesgos sobre las cosas."
+    ],
+    [
+      "BOE-A-2003-3835",
+      "title2",
+      "art-1",
+      "Artículo 1. Ambito de aplicación."
     ]
   ],
   "cuarter": [
@@ -86181,6 +86391,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios generales."
+    ],
+    [
+      "BOE-A-2003-4923",
+      "title1",
+      "articulo-quinto",
+      "Artículo quinto."
     ]
   ],
   "cumplian": [
@@ -87115,6 +87331,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-1",
       "Artículo 1. Condiciones de la familia numerosa."
+    ],
+    [
+      "BOE-A-2003-17310",
+      "title1",
+      "art-6",
+      "Artículo 6. Estudios parciales."
+    ],
+    [
+      "BOE-A-2003-15365",
+      "title1",
+      "art-2",
+      "Artículo 2. Objeto."
     ]
   ],
   "cuidador": [
@@ -88547,6 +88775,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-6",
       "Artículo 6. Límites de cobertura."
+    ],
+    [
+      "BOE-A-2003-13812",
+      "title1",
+      "articulo-segundo-modificaciones-de-la-ley-organica-del-poder",
+      "Artículo segundo. Modificaciones de la Ley Orgánica del"
     ]
   ],
   "cubre": [
@@ -89061,6 +89295,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-23",
       "Artículo 23. La zona de conservación y de custodia de o"
+    ],
+    [
+      "BOE-A-2003-15237",
+      "title2",
+      "art-5",
+      "Artículo 5. Archivos Judiciales de Gestión."
     ]
   ],
   "curacion": [
@@ -89577,6 +89817,30 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-13",
       "Artículo 13. El Ejército de Tierra, la Armada y el Ejér"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title4",
+      "art-12",
+      "Artículo 12. Publicación de la concesión e imposición d"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-24",
+      "Artículo 24. Publicación de la concesión e imposición d"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-46",
+      "Artículo 46. Publicación de las recompensas e imposició"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title7",
+      "art-58",
+      "Artículo 58. Procedimiento para la concesión de la reco"
     ]
   ],
   "culminen": [
@@ -91149,6 +91413,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-8",
       "Artículo 8. Definiciones."
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-15",
+      "Artículo 15. Organismos encargados de recibir la inform"
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-16",
+      "Artículo 16. Sistema de información sanitaria."
     ]
   ],
   "curvas": [
@@ -93181,6 +93457,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-37",
       "Artículo 37. Contenido de la autorización."
+    ],
+    [
+      "BOE-A-2003-4785",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "cunetas": [
@@ -95921,6 +96203,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-30",
+      "Artículo 30. Condecoraciones de las Medallas del Ejérci"
     ]
   ],
   "cuantificable": [
@@ -96107,6 +96395,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title6",
       "art-79",
       "Artículo 79. Contrato de cultivo."
+    ],
+    [
+      "BOE-A-2003-15240",
+      "title1",
+      "art-2",
+      "Artículo 2. Etiquetado."
     ]
   ],
   "cuestionario": [
@@ -96819,6 +97113,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-61",
       "Artículo 61. Requisito de la convocatoria."
+    ],
+    [
+      "BOE-A-2003-17643",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title4",
+      "art-21",
+      "Artículo 21. Del Presidente."
     ]
   ],
   "cualificar": [
@@ -97377,6 +97683,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-7",
       "Artículo 7. Objetivos."
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-8",
+      "Artículo 8. Envasado."
     ]
   ],
   "cursan": [
@@ -97879,6 +98191,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-15",
       "Artículo 15. Ámbitos de inversión."
+    ],
+    [
+      "BOE-A-2003-13471",
+      "title1",
+      "art-7-bis",
+      "Artículo 7 bis. Suspensión del régimen de liberalizació"
     ]
   ],
   "cumbres": [
@@ -102327,6 +102645,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title44",
       "art-25-7",
       "Artículo 25. Productos tóxicos."
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "cuernos": [
@@ -103253,6 +103577,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-6",
       "Artículo 6. Control parlamentario."
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title4",
+      "art-24",
+      "Artículo 24. Del Tesorero."
     ]
   ],
   "cuero": [
@@ -103375,6 +103705,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-11",
       "Artículo 11. Concepto y delimitación."
+    ],
+    [
+      "BOE-A-2003-8588",
+      "title2",
+      "art-5",
+      "Artículo 5. Concepto y delimitación."
     ]
   ],
   "cubrirlos": [
@@ -104453,6 +104789,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title4",
+      "art-16",
+      "Artículo 16. Condecoración de la Cruz de Guerra."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-52",
+      "Artículo 52. Descripción de las condecoraciones corresp"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-54",
+      "Artículo 54. Descripción de las condecoraciones corresp"
     ]
   ],
   "cuartelada": [
@@ -105213,6 +105567,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-6",
       "Artículo 6. Funciones."
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title5",
+      "art-39",
+      "Artículo 39. Recursos económicos del colegio."
     ]
   ],
   "culminan": [
@@ -105473,6 +105833,14 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "cuadernillos": [
+    [
+      "BOE-A-2003-15797",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos relacionados con la aptitud de l"
     ]
   ]
 };

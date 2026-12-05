@@ -36125,6 +36125,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-28",
       "Artículo 28. Requisitos para optar a la ayuda."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title4",
+      "art-16",
+      "Artículo 16. Condecoración de la Cruz de Guerra."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-52",
+      "Artículo 52. Descripción de las condecoraciones corresp"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-54",
+      "Artículo 54. Descripción de las condecoraciones corresp"
     ]
   ],
   "fileteados": [
@@ -36801,6 +36819,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-106",
       "Artículo 106. Modificación del Código de Comercio, publ"
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-8",
+      "Artículo 8. Envasado."
+    ],
+    [
+      "BOE-A-2003-3835",
+      "title7",
+      "art-20",
+      "Artículo 20. Controles por los productores."
     ]
   ],
   "fijan": [
@@ -48861,6 +48891,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-21",
       "Artículo 21. De los colegios."
+    ],
+    [
+      "BOE-A-2003-14405",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-24-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 24/1988, de 28"
     ]
   ],
   "firmado": [
@@ -52043,6 +52079,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-34",
       "Artículo 34. Actas de las sesiones."
+    ],
+    [
+      "BOE-A-2003-15797",
+      "title1",
+      "art-7",
+      "Artículo 7. Procedimientos entre graneleros y terminale"
     ]
   ],
   "fijo": [
@@ -58133,6 +58175,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title6",
       "art-37",
       "Artículo 37. Plazo, forma, contenido y notificación del"
+    ],
+    [
+      "BOE-A-2003-13864",
+      "title3",
+      "art-41",
+      "Artículo 41. Responsabilidad por las infracciones."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title7",
+      "art-63",
+      "Artículo 63. Solicitud de inscripción."
     ]
   ],
   "finaliza": [
@@ -62745,6 +62799,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-87",
       "Artículo 87. Establecimiento de sucursales."
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title3",
+      "art-14",
+      "Artículo 14. Visado de trabajos profesionales."
     ]
   ],
   "fiscalizacion": [
@@ -65291,6 +65351,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-11",
       "Artículo 11. Justificación y documentación a remitir po"
+    ],
+    [
+      "BOE-A-2003-4923",
+      "title1",
+      "articulo-quinto",
+      "Artículo quinto."
     ]
   ],
   "filosoficas": [
@@ -67995,6 +68061,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-74",
       "Artículo 74. Expediente de revocación de la licencia."
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-38",
+      "Artículo 38. Exacción por la Comunidad Foral de Navarra"
     ]
   ],
   "firman": [
@@ -69799,6 +69871,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-18",
       "Artículo 18. Procedimiento de inscripción de la cartogr"
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-20",
+      "Artículo 20. Cláusula de libre de circulación."
     ]
   ],
   "finalizados": [
@@ -70203,6 +70287,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-14",
       "Artículo 14. Intercambio de datos con el administrador "
+    ],
+    [
+      "BOE-A-2003-4785",
+      "title2",
+      "art-3",
+      "Artículo 3. Autorización de los materiales de base."
     ]
   ],
   "fiabilidad": [
@@ -77833,6 +77923,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title8",
       "art-120",
       "Artículo 120. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title4",
+      "art-61",
+      "Artículo 61. Efectos por variación en las competencias "
     ]
   ],
   "fianza": [
@@ -81377,6 +81473,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-7",
       "Artículo 7. Coordinación."
+    ],
+    [
+      "BOE-A-2003-3835",
+      "title6",
+      "art-16",
+      "Artículo 16. Etiquetado."
     ]
   ],
   "fiscalmente": [
@@ -81979,6 +82081,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-12",
       "Artículo 12. Impuesto General Indirecto Canario y Arbit"
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-8",
+      "Artículo 8. Domicilio fiscal y residencia habitual."
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-12",
+      "Artículo 12. Retenciones e ingresos a cuenta por rendim"
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-46",
+      "Artículo 46. Obligaciones de información."
     ]
   ],
   "firmadas": [
@@ -82831,6 +82951,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-10",
+      "Artículo 10. Cumplimiento de las condiciones de etiquet"
     ]
   ],
   "filosofia": [
@@ -84843,6 +84969,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-10",
       "Artículo 10. Contenido."
+    ],
+    [
+      "BOE-A-2003-13812",
+      "title1",
+      "articulo-segundo-modificaciones-de-la-ley-organica-del-poder",
+      "Artículo segundo. Modificaciones de la Ley Orgánica del"
     ]
   ],
   "finalizadora": [
@@ -85909,6 +86041,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title8",
       "art-52",
       "Artículo 52. Infracciones."
+    ],
+    [
+      "BOE-A-2003-14405",
+      "title1",
+      "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo segundo. Modificación del texto refundido de l"
     ]
   ],
   "ficticios": [
@@ -87441,6 +87579,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-46",
       "Artículo 46. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2003-13981",
+      "title4",
+      "art-28",
+      "Artículo 28. Plazo para la adjudicación de los proyecto"
+    ],
+    [
+      "BOE-A-2003-13981",
+      "title5",
+      "art-41",
+      "Artículo 41. Plazo para la adjudicación de los proyecto"
     ]
   ],
   "figueres": [
@@ -87799,6 +87949,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-12",
       "Artículo 12. Requisitos de información para el transpor"
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-3",
+      "Artículo 3. Determinación de las propiedades peligrosas"
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-5",
+      "Artículo 5. Evaluación de los peligros que se derivan d"
     ]
   ],
   "fideicomiso": [
@@ -90309,6 +90471,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-8",
       "Artículo 8. Definiciones."
+    ],
+    [
+      "BOE-A-2003-4785",
+      "title5",
+      "art-13",
+      "Artículo 13. Prohibiciones a la comercialización."
     ]
   ],
   "fitogeneticos": [
@@ -90707,6 +90875,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title6",
       "art-31",
       "Artículo 31. Composición de la Comisión de Protección d"
+    ],
+    [
+      "BOE-A-2003-4785",
+      "title2",
+      "art-3",
+      "Artículo 3. Autorización de los materiales de base."
+    ],
+    [
+      "BOE-A-2003-4785",
+      "title4",
+      "art-12",
+      "Artículo 12. Registro de proveedores, sistema de contro"
     ]
   ],
   "fitopatologia": [
@@ -90769,6 +90949,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-97",
       "Artículo 97. Prerrogativas, tratamiento y distinciones."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title4",
+      "art-16",
+      "Artículo 16. Condecoración de la Cruz de Guerra."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-51",
+      "Artículo 51. Descripción común y uso de las condecoraci"
     ]
   ],
   "finalistas": [
@@ -93857,6 +94049,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-7",
       "Artículo 7. Administración General del Estado."
+    ],
+    [
+      "BOE-A-2003-4785",
+      "title6",
+      "art-17",
+      "Artículo 17. Condiciones fitosanitarias de los material"
+    ],
+    [
+      "BOE-A-2003-3835",
+      "title7",
+      "art-20",
+      "Artículo 20. Controles por los productores."
     ]
   ],
   "ficticia": [
@@ -95581,6 +95785,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-11",
       "Artículo 11. Concepto y delimitación."
+    ],
+    [
+      "BOE-A-2003-8588",
+      "title2",
+      "art-5",
+      "Artículo 5. Concepto y delimitación."
     ]
   ],
   "fiscalizada": [
@@ -95853,6 +96063,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-17",
       "Artículo 17. Funciones y formación mínima de la persona"
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-11",
+      "Artículo 11. Exenciones a los requisitos de etiquetado "
     ]
   ],
   "filtrada": [
@@ -97005,6 +97221,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-30",
       "Artículo 30. Variedades de uva de vinificación y portai"
+    ],
+    [
+      "BOE-A-2003-13864",
+      "title1",
+      "art-5",
+      "Artículo 5. Plantaciones y replantaciones de viñedo de "
     ]
   ],
   "fitr": [
@@ -97679,6 +97901,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title6",
       "art-67",
       "Artículo 67."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-29",
+      "Artículo 29. Condecoraciones de las Medallas del Ejérci"
     ]
   ],
   "fisiologicamente": [
@@ -97979,6 +98207,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title7",
       "art-31",
       "Artículo 31. Insignias."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title4",
+      "art-16",
+      "Artículo 16. Condecoración de la Cruz de Guerra."
     ]
   ],
   "fisuras": [

@@ -12267,6 +12267,18 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title7",
       "art-95",
       "Artículo 95. Transferencias a comunidades autónomas cor"
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-21",
+      "Artículo 21. Lugar de realización de las operaciones."
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-33",
+      "Artículo 33. Exacción del impuesto."
     ]
   ],
   "efectuara": [
@@ -25007,6 +25019,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title1",
       "art-15",
       "Artículo 15. Modificación de la Ley 39/1988, de 28 de d"
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-46",
+      "Artículo 46. Obligaciones de información."
     ]
   ],
   "efectuaron": [
@@ -26127,6 +26145,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title4",
       "art-25",
       "Artículo 25. Abono de la cuantía complementaria a las p"
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title5",
+      "art-67",
+      "Artículo 67. Comisión Coordinadora."
     ]
   ],
   "efimero": [

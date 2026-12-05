@@ -959,6 +959,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title3",
       "art-21",
       "Artículo 21. Información y actuaciones en caso de accid"
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-18",
+      "Artículo 18. Intercambio de información con las comunid"
     ]
   ],
   "epigrafes": [
@@ -2969,6 +2975,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title2",
       "art-4",
       "Artículo 4. Prospecciones."
+    ],
+    [
+      "BOE-A-2003-4012",
+      "title1",
+      "art-7",
+      "Artículo 7. Medidas provisionales."
     ]
   ],
   "epidemiologicas": [
@@ -3255,6 +3267,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title3",
       "art-58",
       "Artículo 58. Ensayos clínicos."
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-6",
+      "Artículo 6. Evaluación de los peligros para la salud."
     ]
   ],
   "epizootias": [
@@ -3733,6 +3751,18 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title1",
       "art-11",
       "Artículo 11. Dirección General de Salud Pública, Calida"
+    ],
+    [
+      "BOE-A-2003-6380",
+      "title1",
+      "art-4",
+      "Artículo 4. Tramitación de las ayudas sociales."
+    ],
+    [
+      "BOE-A-2003-6380",
+      "title1",
+      "art-7",
+      "Artículo 7. Comisión de Evaluación."
     ]
   ],
   "epidemiologico": [
@@ -4905,6 +4935,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2003-4928",
+      "title1",
+      "art-4",
+      "Artículo 4. Límite para la sustancia «NOGE»."
     ]
   ],
   "epizootiovigilancia": [
@@ -4949,6 +4985,14 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "epoxipropil": [
+    [
+      "BOE-A-2003-4928",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
     ]
   ]
 };

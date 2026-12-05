@@ -7561,6 +7561,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-6",
       "Artículo 6. Fines y funciones."
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title4",
+      "art-42",
+      "Artículo 42. Arbitraje."
     ]
   ],
   "laudos": [
@@ -13543,6 +13555,36 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title4",
+      "art-16",
+      "Artículo 16. Condecoración de la Cruz de Guerra."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title4",
+      "art-18",
+      "Artículo 18. Pasador de la Cruz de Guerra."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-32",
+      "Artículo 32. Pasadores de las Medallas del Ejército, Na"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-56",
+      "Artículo 56. Pasadores de las Cruces del Mérito Militar"
+    ],
+    [
+      "BOE-A-2003-15797",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "laicos": [
@@ -14151,6 +14193,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title6",
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title4",
+      "art-16",
+      "Artículo 16. Condecoración de la Cruz de Guerra."
     ]
   ],
   "laminados": [
@@ -15435,6 +15483,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-1",
       "Artículo 1. Naturaleza jurídica de la Organización Cole"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title4",
+      "art-16",
+      "Artículo 16. Condecoración de la Cruz de Guerra."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-29",
+      "Artículo 29. Condecoraciones de las Medallas del Ejérci"
     ]
   ],
   "latitud": [
@@ -15515,6 +15575,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-6",
       "Artículo 6. Corte de hojas y numeración de cartografía "
+    ],
+    [
+      "BOE-A-2003-4785",
+      "title2",
+      "art-7",
+      "Artículo 7. Registro nacional y Catálogo nacional de ma"
     ]
   ],
   "lazo": [
@@ -15559,6 +15625,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-4",
       "Artículo 4. Emblemas y distintivos."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-51",
+      "Artículo 51. Descripción común y uso de las condecoraci"
     ]
   ],
   "labrar": [
@@ -16351,6 +16423,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-11",
       "Artículo 11. Criterios geográficos de actuación."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-53",
+      "Artículo 53. Descripción de las condecoraciones corresp"
     ]
   ],
   "lacteo": [
@@ -16927,6 +17005,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificación del Reglamento del Dominio Púb"
+    ],
+    [
+      "BOE-A-2003-14326",
+      "title1",
+      "art-12",
+      "Artículo 12. Modificaciones esenciales en grúas instala"
     ]
   ],
   "largar": [
@@ -18047,6 +18131,36 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-32",
       "Artículo 32. Recompensas, cruces, medallas y pensiones "
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title2",
+      "art-1",
+      "Artículo 1. Recompensas militares."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title2",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación del reglamento."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title3",
+      "art-5",
+      "Artículo 5. Cruz Laureada de San Fernando y Medalla Mil"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title3",
+      "art-6",
+      "Artículo 6. Cruz Laureada de San Fernando."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-28",
+      "Artículo 28. Derechos, honores y distinciones."
     ]
   ],
   "lactacion": [
@@ -20609,6 +20723,14 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ]
+  ],
+  "lazada": [
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-30",
+      "Artículo 30. Condecoraciones de las Medallas del Ejérci"
     ]
   ]
 };

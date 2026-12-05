@@ -8297,6 +8297,12 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title3",
       "art-11",
       "Artículo 11. Concepto y delimitación."
+    ],
+    [
+      "BOE-A-2003-8588",
+      "title2",
+      "art-5",
+      "Artículo 5. Concepto y delimitación."
     ]
   ],
   "europeu": [

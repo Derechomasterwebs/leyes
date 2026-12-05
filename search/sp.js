@@ -139,6 +139,12 @@ window.BOE_SEARCH_SHARDS["sp"] = {
       "title4",
       "art-14",
       "Artículo 14. Control de la calidad del agua."
+    ],
+    [
+      "BOE-A-2003-4785",
+      "title3",
+      "art-10",
+      "Artículo 10. Etiquetado."
     ]
   ],
   "spas": [

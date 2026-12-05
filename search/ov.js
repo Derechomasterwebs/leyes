@@ -745,6 +745,18 @@ window.BOE_SEARCH_SHARDS["ov"] = {
       "title2",
       "art-2",
       "Artículo 2. Emblema."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-29",
+      "Artículo 29. Condecoraciones de las Medallas del Ejérci"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-31",
+      "Artículo 31. Insignias de las Medallas del Ejército, Na"
     ]
   ],
   "oveja": [
@@ -1351,6 +1363,42 @@ window.BOE_SEARCH_SHARDS["ov"] = {
       "title1",
       "art-3",
       "Artículo 3. Número de ovocitos."
+    ],
+    [
+      "BOE-A-2003-3130",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2003-3130",
+      "title1",
+      "art-2",
+      "Artículo 2. Centros sanitarios."
+    ],
+    [
+      "BOE-A-2003-3130",
+      "title1",
+      "art-3",
+      "Artículo 3. Procedimiento de autorización."
+    ],
+    [
+      "BOE-A-2003-3130",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos de los centros."
+    ],
+    [
+      "BOE-A-2003-3130",
+      "title1",
+      "art-6",
+      "Artículo 6. Información del desarrollo del proyecto."
+    ],
+    [
+      "BOE-A-2003-3130",
+      "title1",
+      "art-7",
+      "Artículo 7. Revocación de la autorización."
     ]
   ],
   "ovoproductos": [
@@ -1503,6 +1551,12 @@ window.BOE_SEARCH_SHARDS["ov"] = {
       "title6",
       "art-66",
       "Artículo 66."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-31",
+      "Artículo 31. Insignias de las Medallas del Ejército, Na"
     ]
   ],
   "over": [
@@ -1593,6 +1647,36 @@ window.BOE_SEARCH_SHARDS["ov"] = {
       "title3",
       "art-11",
       "Artículo 11. Crioconservación de gametos y preembriones"
+    ],
+    [
+      "BOE-A-2003-3130",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2003-3130",
+      "title1",
+      "art-2",
+      "Artículo 2. Centros sanitarios."
+    ],
+    [
+      "BOE-A-2003-3130",
+      "title1",
+      "art-3",
+      "Artículo 3. Procedimiento de autorización."
+    ],
+    [
+      "BOE-A-2003-3130",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos de los centros."
+    ],
+    [
+      "BOE-A-2003-3130",
+      "title1",
+      "art-7",
+      "Artículo 7. Revocación de la autorización."
     ]
   ],
   "ovarica": [
@@ -1607,6 +1691,14 @@ window.BOE_SEARCH_SHARDS["ov"] = {
       "title1",
       "art-3",
       "Artículo 3. Excepciones por tratamientos terapéuticos."
+    ]
+  ],
+  "ovaladas": [
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-29",
+      "Artículo 29. Condecoraciones de las Medallas del Ejérci"
     ]
   ]
 };

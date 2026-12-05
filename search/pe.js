@@ -5339,6 +5339,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-3",
       "Artículo 3. Modo de llevar a cabo la detención del meno"
+    ],
+    [
+      "BOE-A-2003-14405",
+      "title1",
+      "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo segundo. Modificación del texto refundido de l"
+    ],
+    [
+      "BOE-A-2003-1050",
+      "title4",
+      "art-32",
+      "Artículo 32. Derechos y obligaciones de los mutualistas"
     ]
   ],
   "perdida": [
@@ -12237,6 +12249,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-67",
       "Artículo 67. Graduación de las sanciones"
+    ],
+    [
+      "BOE-A-2003-13864",
+      "title3",
+      "art-40",
+      "Artículo 40. Infracciones muy graves."
     ]
   ],
   "persistir": [
@@ -12395,6 +12413,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-10-1995-de-",
       "Artículo primero. Modificación de la Ley Orgánica 10/19"
+    ],
+    [
+      "BOE-A-2003-13812",
+      "title1",
+      "articulo-primero-efectos-del-concurso-sobre-derechos-fundame",
+      "Artículo primero. Efectos del concurso sobre derechos f"
     ]
   ],
   "personalidad": [
@@ -20713,6 +20737,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-11",
       "Artículo 11. Medidas de protección de la maternidad."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title4",
+      "art-30",
+      "Artículo 30. Suspensión de la tramitación: desistimient"
     ]
   ],
   "perdure": [
@@ -30975,6 +31005,42 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-3",
+      "Artículo 3. Determinación de las propiedades peligrosas"
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales de clasificación y eti"
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-5",
+      "Artículo 5. Evaluación de los peligros que se derivan d"
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-6",
+      "Artículo 6. Evaluación de los peligros para la salud."
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-7",
+      "Artículo 7. Evaluación de los peligros para el medio am"
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-9",
+      "Artículo 9. Etiquetado."
     ]
   ],
   "perjudicar": [
@@ -35547,6 +35613,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-5",
       "Artículo 5. Valores límite de emisión y Plan nacional d"
+    ],
+    [
+      "BOE-A-2003-14326",
+      "title1",
+      "art-6",
+      "Artículo 6. Empresas instaladoras."
+    ],
+    [
+      "BOE-A-2003-1050",
+      "title3",
+      "art-10",
+      "Artículo 10. Estatutos."
     ]
   ],
   "pendencias": [
@@ -44371,6 +44449,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-4",
       "Artículo 4. Garantías de la información que debe facili"
+    ],
+    [
+      "BOE-A-2003-17310",
+      "title1",
+      "art-3",
+      "Artículo 3. Definición."
     ]
   ],
   "periferica": [
@@ -44781,6 +44865,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-4",
       "Artículo 4. Secretaría General de Comercio Exterior."
+    ],
+    [
+      "BOE-A-2003-15797",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "peculiaridades": [
@@ -50567,6 +50657,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-9",
       "Artículo 9. Obligaciones de los patrones de las embarca"
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "pesaje": [
@@ -56457,6 +56553,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-52",
       "Artículo 52. Autorización para conectar con la Red Ferr"
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title4",
+      "art-66",
+      "Artículo 66. Cuantificación y liquidación de los ajuste"
+    ],
+    [
+      "BOE-A-2003-13864",
+      "title3",
+      "art-33",
+      "Artículo 33. Obligaciones de los interesados."
     ]
   ],
   "permanezcan": [
@@ -58897,6 +59005,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-18",
       "Artículo 18. Efectos jurídicos de la inclusión de los m"
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title4",
+      "art-31",
+      "Artículo 31. Registro y publicación."
     ]
   ],
   "persigue": [
@@ -66009,6 +66123,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title5",
       "art-129",
       "Artículo 129. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2003-13864",
+      "title3",
+      "art-44",
+      "Artículo 44. Graduación de las sanciones."
     ]
   ],
   "percibido": [
@@ -68433,6 +68553,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-3",
       "Artículo 3. Evaluación de la seguridad de un producto."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title4",
+      "art-35",
+      "Artículo 35. Examen y resolución de la oposición."
     ]
   ],
   "perdiendose": [
@@ -76549,6 +76675,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-5",
       "Artículo 5. Establecimientos con régimen especial de ho"
+    ],
+    [
+      "BOE-A-2003-15411",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
+    ],
+    [
+      "BOE-A-2003-15237",
+      "title2",
+      "art-5",
+      "Artículo 5. Archivos Judiciales de Gestión."
     ]
   ],
   "persista": [
@@ -82531,6 +82669,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title5",
       "art-18",
       "Artículo 18. Acogida en territorio nacional."
+    ],
+    [
+      "BOE-A-2003-14326",
+      "title1",
+      "art-8",
+      "Artículo 8. Mantenimiento y revisiones."
     ]
   ],
   "persistente": [
@@ -87689,6 +87833,24 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title5",
       "art-32",
       "Artículo 32. Nombramiento de peritos por los árbitros."
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title3",
+      "art-5",
+      "Artículo 5. Colegiación."
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title3",
+      "art-12",
+      "Artículo 12. Funciones de la profesión."
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title3",
+      "art-13",
+      "Artículo 13. Modos del ejercicio de la profesión."
     ]
   ],
   "pecuniaria": [
@@ -91365,6 +91527,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title5",
       "art-29",
       "Artículo 29. Competencias."
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "percibe": [
@@ -98275,6 +98443,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-6",
       "Artículo 6. Zonas y períodos de navegación."
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-6",
+      "Artículo 6. Evaluación de los peligros para la salud."
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-7",
+      "Artículo 7. Evaluación de los peligros para el medio am"
     ]
   ],
   "pediatrica": [
@@ -100905,6 +101085,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-19",
       "Artículo 19. Condiciones de prescripción y dispensación"
+    ],
+    [
+      "BOE-A-2003-1412",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos que deben cumplir los contenedor"
     ]
   ],
   "percibiran": [
@@ -102439,6 +102625,24 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-9",
       "Artículo 9. Cláusulas y prácticas abusivas."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title7",
+      "art-61",
+      "Artículo 61. Legitimación del titular de la licencia."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title8",
+      "art-66",
+      "Artículo 66. Legitimación para el ejercicio de la acció"
+    ],
+    [
+      "BOE-A-2003-4923",
+      "title1",
+      "articulo-tercero",
+      "Artículo tercero."
     ]
   ],
   "pequena": [
@@ -109201,6 +109405,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-6-1985-de-1",
       "Artículo primero. Modificación de la Ley Orgánica 6/198"
+    ],
+    [
+      "BOE-A-2003-13812",
+      "title1",
+      "articulo-primero-efectos-del-concurso-sobre-derechos-fundame",
+      "Artículo primero. Efectos del concurso sobre derechos f"
     ]
   ],
   "perjudiquen": [
@@ -109851,6 +110061,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-40",
       "Artículo 40. Infracciones administrativas."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title6",
+      "art-48",
+      "Artículo 48. Excepciones a los derechos conferidos por "
     ]
   ],
   "persistieran": [
@@ -114329,6 +114545,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title5",
       "art-129",
       "Artículo 129. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2003-10289",
+      "title1",
+      "art-1",
+      "Artículo 1. Bloqueo de transacciones y movimientos de c"
+    ],
+    [
+      "BOE-A-2003-10289",
+      "title1",
+      "art-2",
+      "Artículo 2. Adopción de los acuerdos por la Comisión de"
     ]
   ],
   "perteneciente": [
@@ -117885,6 +118113,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-48",
       "Artículo 48. Confidencialidad."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title4",
+      "art-27",
+      "Artículo 27. Examen de admisibilidad y de forma."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title4",
+      "art-30",
+      "Artículo 30. Suspensión de la tramitación: desistimient"
     ]
   ],
   "perjudicara": [
@@ -120657,6 +120897,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-27",
       "Artículo 27. Agrupación de montes."
+    ],
+    [
+      "BOE-A-2003-1050",
+      "title3",
+      "art-16",
+      "Artículo 16. Previsión de riesgos sobre las cosas."
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-11",
+      "Artículo 11. Exenciones a los requisitos de etiquetado "
     ]
   ],
   "perfeccione": [
@@ -132085,6 +132337,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-9",
       "Artículo 9. Mutuas y cooperativas a prima fija."
+    ],
+    [
+      "BOE-A-2003-6688",
+      "title1",
+      "art-3",
+      "Artículo 3. Pleno."
     ]
   ],
   "perturbaren": [
@@ -136463,6 +136721,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-general-sobre-c",
       "Artículo primero. Modificación del Reglamento general s"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-21",
+      "Artículo 21. Iniciación."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title3",
+      "art-14",
+      "Artículo 14. Derecho al registro."
     ]
   ],
   "pedanias": [
@@ -138027,6 +138297,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-13",
       "Artículo 13. Exigencias básicas de salubridad (HS) «Hig"
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "periurbana": [
@@ -140081,6 +140357,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-23",
       "Artículo 23. Consideración urbanística de las zonas de "
+    ],
+    [
+      "BOE-A-2003-4923",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "pecuniario": [
@@ -141401,6 +141683,24 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-54",
       "Artículo 54. Vigilancia y seguridad."
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-9",
+      "Artículo 9. Etiquetado."
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-21",
+      "Artículo 21. Cláusula de salvaguardia."
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-22",
+      "Artículo 22. Infracciones."
     ]
   ],
   "peligrosa": [
@@ -141859,6 +142159,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-14",
       "Artículo 14. Intercambio electrónico de datos entre los"
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-3",
+      "Artículo 3. Determinación de las propiedades peligrosas"
     ]
   ],
   "perjudican": [
@@ -143597,6 +143909,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "articulo-vigesimo-segundo-creacion-del-mercado-iberico-de-la",
       "Artículo vigésimo segundo. Creación del Mercado Ibérico"
+    ],
+    [
+      "BOE-A-2003-4151",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación del Real Decreto 772/1999, de "
     ]
   ],
   "peninsular": [
@@ -147741,6 +148059,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-18",
       "Artículo 18. Extinción del contrato de trabajo."
+    ],
+    [
+      "BOE-A-2003-4923",
+      "title1",
+      "articulo-quinto",
+      "Artículo quinto."
     ]
   ],
   "perdiendo": [
@@ -148387,6 +148711,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title5",
       "art-135",
       "Artículo 135. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-8",
+      "Artículo 8. Domicilio fiscal y residencia habitual."
     ]
   ],
   "percebeiros": [
@@ -149427,6 +149757,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-14326",
+      "title1",
+      "art-5",
+      "Artículo 5. Instalación y puesta en servicio."
     ]
   ],
   "peajes": [
@@ -150959,6 +151295,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title7",
       "art-62",
       "Artículo 62. Descripción de las condecoraciones."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-30",
+      "Artículo 30. Condecoraciones de las Medallas del Ejérci"
     ]
   ],
   "penda": [
@@ -151163,6 +151505,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-21",
       "Artículo 21. Deslinde de montes de titularidad pública."
+    ],
+    [
+      "BOE-A-2003-3835",
+      "title4",
+      "art-9",
+      "Artículo 9. Conservación de las variedades comerciales."
     ]
   ],
   "pender": [
@@ -151247,6 +151595,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title5",
       "art-33",
       "Artículo 33. Artes menores de anzuelo."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-51",
+      "Artículo 51. Descripción común y uso de las condecoraci"
     ]
   ],
   "perentorios": [
@@ -154121,6 +154475,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-27",
       "Artículo 27. Inspección."
+    ],
+    [
+      "BOE-A-2003-8588",
+      "title4",
+      "art-32",
+      "Artículo 32. Obligación de colaboración."
     ]
   ],
   "peluquerias": [
@@ -155749,6 +156109,30 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title7",
       "art-62",
       "Artículo 62. Descripción de las condecoraciones."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-51",
+      "Artículo 51. Descripción común y uso de las condecoraci"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-52",
+      "Artículo 52. Descripción de las condecoraciones corresp"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-53",
+      "Artículo 53. Descripción de las condecoraciones corresp"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-54",
+      "Artículo 54. Descripción de las condecoraciones corresp"
     ]
   ],
   "permitieron": [
@@ -157423,6 +157807,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title7",
       "art-47",
       "Artículo 47. Recursos económicos."
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "pertenecian": [
@@ -159019,6 +159409,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-3",
       "Artículo 3. Requisitos para la adquisición y acreditaci"
+    ],
+    [
+      "BOE-A-2003-14405",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-24-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 24/1988, de 28"
     ]
   ],
   "perpetracion": [
@@ -159171,6 +159567,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title8",
       "art-102",
       "Artículo 102. Sanciones."
+    ],
+    [
+      "BOE-A-2003-10289",
+      "title1",
+      "art-1",
+      "Artículo 1. Bloqueo de transacciones y movimientos de c"
+    ],
+    [
+      "BOE-A-2003-10289",
+      "title1",
+      "art-2",
+      "Artículo 2. Adopción de los acuerdos por la Comisión de"
     ]
   ],
   "penetrar": [
@@ -163459,6 +163867,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-20",
       "Artículo 20. Derechos."
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "penedes": [
@@ -169175,6 +169589,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title6",
       "art-72",
       "Artículo 72. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-2003-2515",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "permutarse": [

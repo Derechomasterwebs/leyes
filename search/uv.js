@@ -91,6 +91,48 @@ window.BOE_SEARCH_SHARDS["uv"] = {
       "title1",
       "art-3",
       "Artículo 3. Establecimiento y requisitos de la norma de"
+    ],
+    [
+      "BOE-A-2003-13864",
+      "title1",
+      "art-10",
+      "Artículo 10. Aumento artificial de la graduación alcohó"
+    ],
+    [
+      "BOE-A-2003-13864",
+      "title3",
+      "art-38",
+      "Artículo 38. Infracciones leves."
+    ],
+    [
+      "BOE-A-2003-13864",
+      "title3",
+      "art-39",
+      "Artículo 39. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-4929",
+      "title1",
+      "art-1",
+      "Artículo 1. Toma de muestras para el control oficial."
+    ],
+    [
+      "BOE-A-2003-4929",
+      "title1",
+      "art-2",
+      "Artículo 2. Preparación de muestras y métodos de anális"
+    ],
+    [
+      "BOE-A-2003-3835",
+      "title3",
+      "art-2",
+      "Artículo 2. Definiciones generales."
+    ],
+    [
+      "BOE-A-2003-3835",
+      "title3",
+      "art-4",
+      "Artículo 4. Categorías de plantas de vivero."
     ]
   ],
   "uva": [
@@ -447,6 +489,48 @@ window.BOE_SEARCH_SHARDS["uv"] = {
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2003-13864",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-13864",
+      "title1",
+      "art-4",
+      "Artículo 4. Promoción."
+    ],
+    [
+      "BOE-A-2003-13864",
+      "title1",
+      "art-5",
+      "Artículo 5. Plantaciones y replantaciones de viñedo de "
+    ],
+    [
+      "BOE-A-2003-13864",
+      "title1",
+      "art-7",
+      "Artículo 7. Variedades."
+    ],
+    [
+      "BOE-A-2003-13864",
+      "title1",
+      "art-10",
+      "Artículo 10. Aumento artificial de la graduación alcohó"
+    ],
+    [
+      "BOE-A-2003-13864",
+      "title3",
+      "art-33",
+      "Artículo 33. Obligaciones de los interesados."
+    ],
+    [
+      "BOE-A-2003-13864",
+      "title3",
+      "art-39",
+      "Artículo 39. Infracciones graves."
     ]
   ],
   "uve": [

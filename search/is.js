@@ -1805,6 +1805,12 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-2003-15797",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos relacionados con la aptitud de l"
     ]
   ],
   "isla": [

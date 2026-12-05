@@ -15299,6 +15299,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-26",
       "Artículo 26. Ente autónomo de gestión tributaria."
+    ],
+    [
+      "BOE-A-2003-15411",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
     ]
   ],
   "agrupen": [
@@ -27181,6 +27187,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-25",
       "Artículo 25. Obligaciones del centinela."
+    ],
+    [
+      "BOE-A-2003-15411",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
     ]
   ],
   "agresiones": [
@@ -27393,6 +27405,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-10-1995-de-",
       "Artículo primero. Modificación de la Ley Orgánica 10/19"
+    ],
+    [
+      "BOE-A-2003-13864",
+      "title3",
+      "art-40",
+      "Artículo 40. Infracciones muy graves."
     ]
   ],
   "agotaren": [
@@ -28201,6 +28219,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-14",
       "Artículo 14. Supuestos en que la competencia correspond"
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title7",
+      "art-47",
+      "Artículo 47. Régimen jurídico de los actos colegiales."
     ]
   ],
   "agregarla": [
@@ -29561,6 +29585,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-14",
       "Artículo 14. Información a la Comisión Europea."
+    ],
+    [
+      "BOE-A-2003-4927",
+      "title1",
+      "art-6",
+      "Artículo 6. Contenido básico."
     ]
   ],
   "agotamiento": [
@@ -30379,6 +30409,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-75",
       "Artículo 75. Fase de instrucción del procedimiento de r"
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title6",
+      "art-49",
+      "Artículo 49. Agotamiento del derecho."
+    ],
+    [
+      "BOE-A-2003-7616",
+      "title1",
+      "art-10",
+      "Artículo 10. Tramitación."
     ]
   ],
   "agrarios": [
@@ -31583,6 +31625,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title9",
       "art-61",
       "Artículo 61. Recursos corporativos."
+    ],
+    [
+      "BOE-A-2003-10289",
+      "title1",
+      "art-3",
+      "Artículo 3. Control jurisdiccional."
     ]
   ],
   "agruparan": [
@@ -33345,6 +33393,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-65",
       "Artículo 65. Ámbito de cobertura y prestaciones."
+    ],
+    [
+      "BOE-A-2003-1050",
+      "title3",
+      "art-16",
+      "Artículo 16. Previsión de riesgos sobre las cosas."
     ]
   ],
   "agroturismo": [
@@ -35285,6 +35339,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-21",
       "Artículo 21. Reclamaciones y ejecución forzosa."
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title3",
+      "art-9",
+      "Artículo 9. Colegiación única y ejercicio en territorio"
     ]
   ],
   "agotasen": [
@@ -36097,6 +36157,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-7616",
+      "title1",
+      "art-9",
+      "Artículo 9. Incompatibilidad y compatibilidad."
     ]
   ],
   "agotando": [
@@ -37983,6 +38049,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title6",
       "art-85",
       "Artículo 85. Prescripción de medicamentos y productos s"
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-14",
+      "Artículo 14. Confidencialidad de los nombres químicos."
     ]
   ],
   "agotaron": [
@@ -39987,6 +40065,14 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ]
+  ],
+  "agostadas": [
+    [
+      "BOE-A-2003-3835",
+      "title3",
+      "art-3",
+      "Artículo 3. Definiciones de plantas de vivero."
     ]
   ]
 };

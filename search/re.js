@@ -19797,6 +19797,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-5",
       "Artículo 5. Medidas de seguridad."
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-21",
+      "Artículo 21. Lugar de realización de las operaciones."
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-33",
+      "Artículo 33. Exacción del impuesto."
     ]
   ],
   "realice": [
@@ -81589,6 +81601,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-1",
       "Artículo segundo. Modificaciones del Reglamento del Imp"
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title5",
+      "art-31",
+      "Artículo 31. Competencias de la Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title5",
+      "art-35",
+      "Artículo 35. Atribuciones del Tesorero-Contador."
     ]
   ],
   "recabar": [
@@ -85957,6 +85981,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-9",
       "Artículo 9. Forma y contenido del convenio arbitral."
+    ],
+    [
+      "BOE-A-2003-1050",
+      "title3",
+      "art-9",
+      "Artículo 9. Escritura de constitución."
     ]
   ],
   "representen": [
@@ -145227,6 +145257,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-19",
       "Artículo 19. Falta o imposibilidad de ejercicio de las "
+    ],
+    [
+      "BOE-A-2003-14405",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-24-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 24/1988, de 28"
     ]
   ],
   "reflotado": [
@@ -152275,6 +152311,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-100",
       "Artículo 100. Privilegio en caso de reducción de capita"
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title4",
+      "art-39",
+      "Artículo 39. Restablecimiento de derechos."
     ]
   ],
   "restablecer": [
@@ -153063,6 +153105,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-10",
       "Artículo 10. Medidas administrativas de reacción para g"
+    ],
+    [
+      "BOE-A-2003-4012",
+      "title1",
+      "art-4",
+      "Artículo 4. Facultades de los inspectores."
     ]
   ],
   "restringir": [
@@ -168815,6 +168863,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-51",
+      "Artículo 51. Descripción común y uso de las condecoraci"
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title2",
+      "art-3",
+      "Artículo 3. Competencias exclusivas del Estado."
     ]
   ],
   "resultante": [
@@ -173909,6 +173969,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "reciban": [
@@ -176635,6 +176701,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-21",
       "Artículo 21. Inspecciones."
+    ],
+    [
+      "BOE-A-2003-4923",
+      "title1",
+      "articulo-quinto",
+      "Artículo quinto."
     ]
   ],
   "revocacion": [
@@ -180239,6 +180311,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title7",
       "art-49",
       "Artículo 49. Examen y resolución de la solicitud."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title4",
+      "art-39",
+      "Artículo 39. Restablecimiento de derechos."
     ]
   ],
   "reduccion": [
@@ -189323,6 +189401,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-4",
       "Artículo 4. Deberes de los productores."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title2",
+      "art-12",
+      "Artículo 12. Prohibiciones de registro."
     ]
   ],
   "respetando": [
@@ -191417,6 +191501,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-6",
       "Artículo 6. Fines y funciones."
+    ],
+    [
+      "BOE-A-2003-13864",
+      "title1",
+      "art-4",
+      "Artículo 4. Promoción."
     ]
   ],
   "recibiran": [
@@ -198145,6 +198235,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-3",
       "Artículo 3. Relación con las Administraciones públicas."
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza jurídica y relaciones con la Adm"
     ]
   ],
   "referido": [
@@ -202591,6 +202687,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidades."
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-5",
+      "Artículo 5. Evaluación de los peligros que se derivan d"
     ]
   ],
   "requerir": [
@@ -206423,6 +206525,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-2003-13864",
+      "title3",
+      "art-38",
+      "Artículo 38. Infracciones leves."
+    ],
+    [
+      "BOE-A-2003-13864",
+      "title3",
+      "art-39",
+      "Artículo 39. Infracciones graves."
     ]
   ],
   "reponerlos": [
@@ -211411,6 +211525,24 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-112",
       "Artículo 112. Modificación de la Ley 3/2001, de 26 de m"
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title4",
+      "art-19",
+      "Artículo 19. Funciones del Consejo."
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title2",
+      "art-1",
+      "Artículo 1. Potestades de Navarra."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title7",
+      "art-61",
+      "Artículo 61. Legitimación del titular de la licencia."
     ]
   ],
   "reinstaure": [
@@ -216365,6 +216497,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "articulo-uno-casacion-de-ofertas-en-el-mercado-diario-e-intr",
       "Artículo uno. Casación de ofertas en el mercado diario "
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title2",
+      "art-11",
+      "Artículo 11. Diseños impuestos por su función técnica y"
     ]
   ],
   "reto": [
@@ -223837,6 +223975,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-10",
       "Artículo 10. Requisitos de la edición electrónica."
+    ],
+    [
+      "BOE-A-2003-15237",
+      "title2",
+      "art-13",
+      "Artículo 13. Forma de remisión de documentos judiciales"
     ]
   ],
   "remita": [
@@ -234721,6 +234865,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-5",
       "Artículo 5. Régimen de funcionamiento."
+    ],
+    [
+      "BOE-A-2003-1050",
+      "title5",
+      "art-43",
+      "Artículo 43. Comisión de control financiero."
+    ],
+    [
+      "BOE-A-2003-6688",
+      "title1",
+      "art-9",
+      "Artículo 9. Funciones de las Comisiones de Tráfico y Se"
     ]
   ],
   "reconstruir": [
@@ -238919,6 +239075,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-6",
       "Artículo 6. Acreditación de la situación legal de cese "
+    ],
+    [
+      "BOE-A-2003-4012",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de actuación de la función inspector"
     ]
   ],
   "requiriera": [
@@ -240175,6 +240337,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-4",
       "Artículo 4. Circunstancias determinantes de la califica"
+    ],
+    [
+      "BOE-A-2003-4785",
+      "title2",
+      "art-9",
+      "Artículo 9. Proceso productivo."
     ]
   ],
   "realizaron": [
@@ -240537,6 +240705,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-58",
       "Artículo 58. Coeficiente de corrección monetaria."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-22",
+      "Artículo 22. Instrucción."
     ]
   ],
   "recojan": [
@@ -252947,6 +253121,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-6",
       "Artículo 6. Cooperación entre autoridades competentes."
+    ],
+    [
+      "BOE-A-2003-15237",
+      "title3",
+      "art-21",
+      "Artículo 21. Enajenación y destrucción."
     ]
   ],
   "recoger": [
@@ -254061,6 +254241,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-31",
       "Artículo 31. Régimen aplicable."
+    ],
+    [
+      "BOE-A-2003-3129",
+      "title3",
+      "art-6",
+      "Artículo 6. Financiación comunitaria."
     ]
   ],
   "reforzar": [
@@ -261073,6 +261259,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-18",
       "Artículo 18. Admisión."
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title3",
+      "art-5",
+      "Artículo 5. Colegiación."
+    ],
+    [
+      "BOE-A-2003-15237",
+      "title3",
+      "art-16",
+      "Artículo 16. Devolución de los documentos aportados al "
     ]
   ],
   "renueve": [
@@ -261761,6 +261959,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-16",
       "Artículo 16. Permiso de residencia."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title7",
+      "art-60",
+      "Artículo 60. Licencias."
     ]
   ],
   "renovado": [
@@ -262273,6 +262477,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-5",
       "Artículo 5. El Real Patronato."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title8",
+      "art-71",
+      "Artículo 71. Causas de caducidad."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title8",
+      "art-73",
+      "Artículo 73. Caducidad por falta de renovación."
     ]
   ],
   "renovada": [
@@ -263497,6 +263713,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-19",
       "Artículo 19. La Junta de Gobierno del Colegio."
+    ],
+    [
+      "BOE-A-2003-8588",
+      "title2",
+      "art-16",
+      "Artículo 16. Régimen de autorización."
     ]
   ],
   "recaidas": [
@@ -264305,6 +264527,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title13",
       "art-57",
       "Artículo 57. Actos de los órganos colegiales."
+    ],
+    [
+      "BOE-A-2003-13812",
+      "title1",
+      "articulo-segundo-modificaciones-de-la-ley-organica-del-poder",
+      "Artículo segundo. Modificaciones de la Ley Orgánica del"
     ]
   ],
   "revisiones": [
@@ -266329,6 +266557,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-1-2",
       "Artículo 1. Zona de servicio."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title6",
+      "art-46",
+      "Artículo 46. Producción de efectos y protección provisi"
     ]
   ],
   "responder": [
@@ -275571,6 +275805,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-11",
       "Artículo 11. Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title5",
+      "art-30",
+      "Artículo 30. La Junta de Gobierno."
     ]
   ],
   "retributivo": [
@@ -281041,6 +281281,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-1",
       "Artículo segundo. Modificaciones del Reglamento del Imp"
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-46",
+      "Artículo 46. Obligaciones de información."
     ]
   ],
   "rechazar": [
@@ -286623,6 +286869,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-17",
       "Artículo 17. Creación del Fondo de recapitalización de "
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-29",
+      "Artículo 29. Rentas obtenidas en territorio navarro por"
     ]
   ],
   "renta": [
@@ -288957,6 +289209,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-17",
       "Artículo 17. Motivos de abstención y recusación."
+    ],
+    [
+      "BOE-A-2003-10289",
+      "title1",
+      "art-4",
+      "Artículo 4. Personas y entidades obligadas."
     ]
   ],
   "retrasare": [
@@ -290487,6 +290745,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-1",
       "Artículo segundo. Modificaciones del Reglamento del Imp"
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-38",
+      "Artículo 38. Exacción por la Comunidad Foral de Navarra"
     ]
   ],
   "reembolso": [
@@ -294255,6 +294519,24 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-39",
       "Artículo 39. Corrección, aclaración, complemento y extr"
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title4",
+      "art-18",
+      "Artículo 18. Elecciones de los miembros."
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-43",
+      "Artículo 43. Discrepancias y cambio de domicilio fiscal"
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title4",
+      "art-41",
+      "Artículo 41. Revisión de los actos en vía administrativ"
     ]
   ],
   "realizasen": [
@@ -294837,6 +295119,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-135",
       "Artículo 135. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title6",
+      "art-53",
+      "Artículo 53. Acciones civiles que puede ejercitar el ti"
     ]
   ],
   "regularmente": [
@@ -295541,6 +295829,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title7",
       "art-28",
       "Artículo 28. Competencias de la Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title4",
+      "art-24",
+      "Artículo 24. Derecho de Prioridad Unionista."
+    ],
+    [
+      "BOE-A-2003-3835",
+      "title7",
+      "art-22",
+      "Artículo 22. Control de los productores."
     ]
   ],
   "resultara": [
@@ -302589,6 +302889,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-9",
       "Artículo 9. Opción en favor del otro progenitor."
+    ],
+    [
+      "BOE-A-2003-7616",
+      "title1",
+      "art-6",
+      "Artículo 6. Acciones de inserción laboral."
     ]
   ],
   "rehabilitacion": [
@@ -306735,6 +307041,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-115",
       "Artículo 115. Modificación de la Ley 50/1998, de 30 de "
+    ],
+    [
+      "BOE-A-2003-13981",
+      "title4",
+      "art-24",
+      "Artículo 24. Documentación complementaria."
+    ],
+    [
+      "BOE-A-2003-13981",
+      "title5",
+      "art-37",
+      "Artículo 37. Documentación complementaria."
     ]
   ],
   "reunirse": [
@@ -307619,6 +307937,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-5",
       "Artículo 5. Régimen de funcionamiento."
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title4",
+      "art-20",
+      "Artículo 20. Funcionamiento."
+    ],
+    [
+      "BOE-A-2003-7616",
+      "title1",
+      "art-2",
+      "Artículo 2. Requisitos."
     ]
   ],
   "respondera": [
@@ -312453,6 +312783,24 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-44",
       "Artículo 44. Programa de fomento del empleo para el año"
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title3",
+      "art-8",
+      "Artículo 8. Reincorporación."
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title5",
+      "art-39",
+      "Artículo 39. Recursos económicos del colegio."
+    ],
+    [
+      "BOE-A-2003-7616",
+      "title1",
+      "art-6",
+      "Artículo 6. Acciones de inserción laboral."
     ]
   ],
   "registrado": [
@@ -323109,6 +323457,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-4",
       "Artículo 4. Determinación y evaluación de los riesgos."
+    ],
+    [
+      "BOE-A-2003-8588",
+      "title3",
+      "art-29",
+      "Artículo 29. Bonificaciones y exenciones."
     ]
   ],
   "repercuten": [
@@ -324757,6 +325111,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-4",
       "Artículo 4. Procedimiento de expedición."
+    ],
+    [
+      "BOE-A-2003-15797",
+      "title1",
+      "art-10",
+      "Artículo 10. Supervisión y presentación de informes."
     ]
   ],
   "reestructuraciones": [
@@ -326931,6 +327291,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-118",
       "Artículo 118. Modificación de la Ley 2/2000, de 7 de en"
+    ],
+    [
+      "BOE-A-2003-8588",
+      "title2",
+      "art-14",
+      "Artículo 14. Solicitudes."
     ]
   ],
   "revocaciones": [
@@ -328699,6 +329065,24 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-132",
       "Artículo 132. Modificación de la Ley 25/1990, de 20 de "
+    ],
+    [
+      "BOE-A-2003-13981",
+      "title2",
+      "art-14",
+      "Artículo 14. Plazo para la liquidación de los planes de"
+    ],
+    [
+      "BOE-A-2003-13981",
+      "title4",
+      "art-31",
+      "Artículo 31. Plazo para la ejecución de los proyectos."
+    ],
+    [
+      "BOE-A-2003-13981",
+      "title5",
+      "art-44",
+      "Artículo 44. Plazo para la ejecución de los proyectos."
     ]
   ],
   "relevados": [
@@ -331725,6 +332109,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "articulo-vigesimo-segundo-creacion-del-mercado-iberico-de-la",
       "Artículo vigésimo segundo. Creación del Mercado Ibérico"
+    ],
+    [
+      "BOE-A-2003-10289",
+      "title1",
+      "art-2",
+      "Artículo 2. Adopción de los acuerdos por la Comisión de"
     ]
   ],
   "recibira": [
@@ -337359,6 +337749,24 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-4",
       "Artículo 4. Acreditación a efectos de la exclusión de l"
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title4",
+      "art-21",
+      "Artículo 21. Requisitos de la solicitud."
+    ],
+    [
+      "BOE-A-2003-4923",
+      "title1",
+      "articulo-tercero",
+      "Artículo tercero."
+    ],
+    [
+      "BOE-A-2003-4923",
+      "title1",
+      "articulo-quinto",
+      "Artículo quinto."
     ]
   ],
   "receptora": [
@@ -338075,6 +338483,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title5",
+      "art-67",
+      "Artículo 67. Comisión Coordinadora."
     ]
   ],
   "revisar": [
@@ -342637,6 +343051,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-25",
       "Artículo 25. El Secretario."
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-51",
+      "Artículo 51. Junta Arbitral."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title4",
+      "art-37",
+      "Artículo 37. Retirada, limitación y modificación de la "
     ]
   ],
   "revestir": [
@@ -343621,6 +344047,30 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title7",
       "art-65",
       "Artículo 65. Resolución."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title4",
+      "art-35",
+      "Artículo 35. Examen y resolución de la oposición."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title8",
+      "art-68",
+      "Artículo 68. Efectos de la declaración de nulidad."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title8",
+      "art-72",
+      "Artículo 72. Efectos de la caducidad."
+    ],
+    [
+      "BOE-A-2003-7744",
+      "title3",
+      "art-13",
+      "Artículo 13. Resoluciones sobre aplicación provisional."
     ]
   ],
   "reiniciandose": [
@@ -346381,6 +346831,144 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-32",
       "Artículo 32. Recompensas, cruces, medallas y pensiones "
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title1",
+      "articulo-unico-aprobacion-del-reglamento-general-de-recompen",
+      "Artículo único. Aprobación del Reglamento general de re"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title2",
+      "art-1",
+      "Artículo 1. Recompensas militares."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title2",
+      "art-2",
+      "Artículo 2. Finalidad de las recompensas militares."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title2",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación del reglamento."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title3",
+      "art-5",
+      "Artículo 5. Cruz Laureada de San Fernando y Medalla Mil"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-19",
+      "Artículo 19. Ámbito objetivo de las recompensas."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-20",
+      "Artículo 20. Ámbito subjetivo y concesión de las recomp"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-22",
+      "Artículo 22. Instrucción."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-29",
+      "Artículo 29. Condecoraciones de las Medallas del Ejérci"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-30",
+      "Artículo 30. Condecoraciones de las Medallas del Ejérci"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-33",
+      "Artículo 33. Ámbito objetivo de las recompensas."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-34",
+      "Artículo 34. Ámbito subjetivo y concesión de las recomp"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-35",
+      "Artículo 35. Distintivos de estas recompensas."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-36",
+      "Artículo 36. Objeto y ámbito subjetivo de estas recompe"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-38",
+      "Artículo 38. Objeto de estas recompensas."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-40",
+      "Artículo 40. Objeto de estas recompensas."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-42",
+      "Artículo 42. Objeto de estas recompensas."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-44",
+      "Artículo 44. Iniciación e instrucción."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-46",
+      "Artículo 46. Publicación de las recompensas e imposició"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-48",
+      "Artículo 48. Derechos de las Cruces del Mérito Militar,"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-49",
+      "Artículo 49. Derechos de las Cruces del Mérito Militar,"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-50",
+      "Artículo 50. Derechos de las Cruces del Mérito Militar,"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title9",
+      "art-63",
+      "Artículo 63. Real y Militar Orden de San Hermenegildo y"
     ]
   ],
   "remitirlas": [
@@ -346673,6 +347261,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-34",
       "Artículo 34. Funciones de los centros de transfusión."
+    ],
+    [
+      "BOE-A-2003-14326",
+      "title1",
+      "art-5",
+      "Artículo 5. Instalación y puesta en servicio."
     ]
   ],
   "reconversion": [
@@ -348245,6 +348839,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-39",
       "Artículo 39. Limitación del señalamiento inicial de las"
+    ],
+    [
+      "BOE-A-2003-12099",
+      "title2",
+      "art-3",
+      "Artículo 3. Prevención de explosiones y protección cont"
     ]
   ],
   "resulta": [
@@ -355027,6 +355627,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-3",
       "Artículo 3. Procedimiento de declaración de utilidad pú"
+    ],
+    [
+      "BOE-A-2003-3131",
+      "title1",
+      "art-6",
+      "Artículo 6. Pago en período voluntario."
     ]
   ],
   "repite": [
@@ -360223,6 +360829,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-14",
       "Artículo 14. Valoración de los resultados de las medici"
+    ],
+    [
+      "BOE-A-2003-3835",
+      "title3",
+      "art-4",
+      "Artículo 4. Categorías de plantas de vivero."
     ]
   ],
   "reiteradas": [
@@ -368477,6 +369089,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-49",
       "Artículo 49. Información al público."
+    ],
+    [
+      "BOE-A-2003-8588",
+      "title2",
+      "art-20",
+      "Artículo 20. Confidencialidad e información al público."
+    ],
+    [
+      "BOE-A-2003-4151",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Real Decreto 263/1996, de "
     ]
   ],
   "revocara": [
@@ -370197,6 +370821,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-6",
       "Artículo 6. Devolución a origen de especímenes CITES vi"
+    ],
+    [
+      "BOE-A-2003-4785",
+      "title4",
+      "art-12",
+      "Artículo 12. Registro de proveedores, sistema de contro"
     ]
   ],
   "reunira": [
@@ -371531,6 +372161,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-30",
       "Artículo 30. La Asamblea General."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title4",
+      "art-41",
+      "Artículo 41. Revisión de los actos en vía administrativ"
     ]
   ],
   "rechazado": [
@@ -371887,6 +372523,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-14",
       "Artículo 14. Procedimiento a seguir para el inicio de l"
+    ],
+    [
+      "BOE-A-2003-4923",
+      "title1",
+      "articulo-cuarto",
+      "Artículo cuarto."
+    ],
+    [
+      "BOE-A-2003-4923",
+      "title1",
+      "articulo-quinto",
+      "Artículo quinto."
     ]
   ],
   "regadios": [
@@ -383121,6 +383769,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-43",
       "Artículo 43. Libre circulación y cláusula de salvaguard"
+    ],
+    [
+      "BOE-A-2003-8588",
+      "title2",
+      "art-17",
+      "Artículo 17. Libre circulación y cláusula de salvaguard"
+    ],
+    [
+      "BOE-A-2003-3129",
+      "title3",
+      "art-7",
+      "Artículo 7. Aprobación de los programas de actividades "
     ]
   ],
   "religioso": [
@@ -384495,6 +385155,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-126",
       "Artículo 126. Modificación de la Ley 4/1989, de 27 de m"
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title4",
+      "art-25",
+      "Artículo 25. Del Comité Ejecutivo."
     ]
   ],
   "regularse": [
@@ -395987,6 +396653,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title7",
       "art-77",
       "Artículo 77. Reparación del daño e indemnización."
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title3",
+      "art-5",
+      "Artículo 5. Colegiación."
     ]
   ],
   "remitirla": [
@@ -396339,6 +397011,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-27",
       "Artículo 27. Ámbito de aplicación de las disposiciones "
+    ],
+    [
+      "BOE-A-2003-15476",
+      "title2",
+      "art-10",
+      "Artículo 10. Comunicaciones entre registros."
+    ],
+    [
+      "BOE-A-2003-4151",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación del Real Decreto 772/1999, de "
     ]
   ],
   "referencias": [
@@ -397645,6 +398329,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-1",
       "Artículo segundo. Modificaciones del Reglamento del Imp"
+    ],
+    [
+      "BOE-A-2003-8588",
+      "title3",
+      "art-30",
+      "Artículo 30. Autoliquidación."
     ]
   ],
   "revisada": [
@@ -402375,6 +403065,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-4",
       "Artículo 4. Deber de cooperación."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title7",
+      "art-61",
+      "Artículo 61. Legitimación del titular de la licencia."
     ]
   ],
   "revelada": [
@@ -405651,6 +406347,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "articulo-vigesimo-segundo-creacion-del-mercado-iberico-de-la",
       "Artículo vigésimo segundo. Creación del Mercado Ibérico"
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title4",
+      "art-28",
+      "Artículo 28. Remisión de la solicitud."
     ]
   ],
   "recaen": [
@@ -405755,6 +406457,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "articulo-quinto-contenido-de-los-acuerdos-de-compensacion-co",
       "Artículo quinto. Contenido de los acuerdos de compensac"
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-40",
+      "Artículo 40. Exacción de los tributos y normativa aplic"
     ]
   ],
   "retrase": [
@@ -406741,6 +407449,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-15",
       "Artículo 15. Tolerancia de los resultados."
+    ],
+    [
+      "BOE-A-2003-4785",
+      "title3",
+      "art-10",
+      "Artículo 10. Etiquetado."
     ]
   ],
   "retirado": [
@@ -407601,6 +408315,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-6",
       "Artículo 6. Retirada del pasaporte."
+    ],
+    [
+      "BOE-A-2003-15476",
+      "title1",
+      "art-2",
+      "Artículo 2. Falta de calificación en plazo."
     ]
   ],
   "reaseguros": [
@@ -408721,6 +409441,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-13",
       "Artículo 13. Certificado de seguridad radioeléctrica."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title4",
+      "art-22",
+      "Artículo 22. Solicitudes múltiples."
     ]
   ],
   "retenciones": [
@@ -415879,6 +416605,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-106",
       "Artículo 106. Modificación del Código de Comercio, publ"
+    ],
+    [
+      "BOE-A-2003-1050",
+      "title4",
+      "art-32",
+      "Artículo 32. Derechos y obligaciones de los mutualistas"
     ]
   ],
   "revocada": [
@@ -420169,6 +420901,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-15",
       "Artículo 15. Lenguas para las comunicaciones."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title4",
+      "art-20",
+      "Artículo 20. Presentación de la solicitud."
     ]
   ],
   "reintegrable": [
@@ -423633,6 +424371,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-10",
       "Artículo 10. Modificación del Código Civil en materia d"
+    ],
+    [
+      "BOE-A-2003-4923",
+      "title1",
+      "articulo-quinto",
+      "Artículo quinto."
     ]
   ],
   "regularizacion": [
@@ -425301,6 +426045,24 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-7",
       "Artículo 7. Autonomía pedagógica de los centros."
+    ],
+    [
+      "BOE-A-2003-17643",
+      "title1",
+      "art-5",
+      "Artículo 5. Sistema de calificaciones."
+    ],
+    [
+      "BOE-A-2003-4927",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbito registral."
+    ],
+    [
+      "BOE-A-2003-4785",
+      "title4",
+      "art-12",
+      "Artículo 12. Registro de proveedores, sistema de contro"
     ]
   ],
   "residual": [
@@ -430083,6 +430845,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-8",
       "Artículo 8. Requisitos de los gastos, actividades u ope"
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-38",
+      "Artículo 38. Exacción por la Comunidad Foral de Navarra"
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-49",
+      "Artículo 49. Tributos locales."
     ]
   ],
   "referiran": [
@@ -430877,6 +431651,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title7",
       "art-73",
       "Artículo 73. Entregas a cuenta."
+    ],
+    [
+      "BOE-A-2003-13981",
+      "title5",
+      "art-35",
+      "Artículo 35. Aprobación de proyectos. Informes."
     ]
   ],
   "reponer": [
@@ -431257,6 +432037,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-64",
       "Artículo 64. Obligación de reponer, multas coercitivas "
+    ],
+    [
+      "BOE-A-2003-8588",
+      "title4",
+      "art-38",
+      "Artículo 38. Obligación de reponer, multas coercitivas "
     ]
   ],
   "residuales": [
@@ -433109,6 +433895,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-12",
       "Artículo 12. Junta General."
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title5",
+      "art-28",
+      "Artículo 28. La Junta General."
     ]
   ],
   "restituirse": [
@@ -437395,6 +438187,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-21",
       "Artículo 21. Deslinde de montes de titularidad pública."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title4",
+      "art-37",
+      "Artículo 37. Retirada, limitación y modificación de la "
     ]
   ],
   "reclamando": [
@@ -439229,6 +440027,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title7",
       "art-91",
       "Artículo 91. Revisión del precio."
+    ],
+    [
+      "BOE-A-2003-15237",
+      "title2",
+      "art-12",
+      "Artículo 12. Acceso a la documentación del Archivo Judi"
+    ],
+    [
+      "BOE-A-2003-6688",
+      "title1",
+      "art-3",
+      "Artículo 3. Pleno."
     ]
   ],
   "requerirle": [
@@ -443515,6 +444325,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-5",
       "Artículo 5. Comisión repetida de infracciones tributari"
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-9",
+      "Artículo 9. Etiquetado."
     ]
   ],
   "restrinjan": [
@@ -443739,6 +444555,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-11",
       "Artículo 11. Modificación de la Ley 24/1988, de 28 de j"
+    ],
+    [
+      "BOE-A-2003-14405",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-24-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 24/1988, de 28"
     ]
   ],
   "recurrirse": [
@@ -445929,6 +446751,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-2",
       "Artículo 2. Conductas excluidas del concepto de menor i"
+    ],
+    [
+      "BOE-A-2003-14405",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-24-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 24/1988, de 28"
     ]
   ],
   "recambios": [
@@ -446185,6 +447013,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-18",
       "Artículo 18. Información a las Administraciones pública"
+    ],
+    [
+      "BOE-A-2003-2515",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "reutilizados": [
@@ -449185,6 +450019,48 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-9",
       "Artículo 9. Sujetos obligados al pago."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title4",
+      "art-13",
+      "Artículo 13. Derechos y distinciones."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title4",
+      "art-16",
+      "Artículo 16. Condecoración de la Cruz de Guerra."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-25",
+      "Artículo 25. Derechos y distinciones."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-29",
+      "Artículo 29. Condecoraciones de las Medallas del Ejérci"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-47",
+      "Artículo 47. Derechos y distinciones comunes a todas la"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-51",
+      "Artículo 51. Descripción común y uso de las condecoraci"
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-9",
+      "Artículo 9. Etiquetado."
     ]
   ],
   "revelaran": [
@@ -449639,6 +450515,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-20",
       "Artículo 20. Sanciones."
+    ],
+    [
+      "BOE-A-2003-14326",
+      "title1",
+      "art-8",
+      "Artículo 8. Mantenimiento y revisiones."
     ]
   ],
   "revelara": [
@@ -451597,6 +452479,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-49",
       "Artículo 49. Convocatoria de concursos específicos para"
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-51",
+      "Artículo 51. Junta Arbitral."
     ]
   ],
   "realizase": [
@@ -455779,6 +456667,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-13",
       "Artículo 13. Zona de recepción de cadáveres y restos hu"
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-36",
+      "Artículo 36. Normativa aplicable y exacción del Impuest"
     ]
   ],
   "regulaciones": [
@@ -457999,6 +458893,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-12",
       "Artículo 12. Impuesto General Indirecto Canario y Arbit"
+    ],
+    [
+      "BOE-A-2003-4012",
+      "title1",
+      "art-6",
+      "Artículo 6. Actas de inspección."
     ]
   ],
   "recopilar": [
@@ -458621,6 +459521,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-4",
       "Artículo 4. Procedimiento de declaración de utilidad pú"
+    ],
+    [
+      "BOE-A-2003-4924",
+      "title1",
+      "art-2",
+      "Artículo 2. Relaciones con la Administración General de"
     ]
   ],
   "reclame": [
@@ -459483,6 +460389,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title8",
       "art-98",
       "Artículo 98. Cotización a las Mutualidades Generales de"
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title5",
+      "art-29",
+      "Artículo 29. Competencias de la Junta General."
+    ],
+    [
+      "BOE-A-2003-6688",
+      "title1",
+      "art-8",
+      "Artículo 8. Comisiones de Tráfico y Seguridad de la Cir"
     ]
   ],
   "requiriere": [
@@ -460085,6 +461003,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-14",
       "Artículo 14. Restablecimiento de la proporción."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title4",
+      "art-39",
+      "Artículo 39. Restablecimiento de derechos."
     ]
   ],
   "restablecerse": [
@@ -462589,6 +463513,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-3",
       "Artículo 3. Valores límite de exposición y valores de e"
+    ],
+    [
+      "BOE-A-2003-2515",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen general aplicable a las instalacion"
     ]
   ],
   "reputara": [
@@ -466899,6 +467829,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-1",
       "Artículo segundo. Modificaciones del Reglamento del Imp"
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title4",
+      "art-24",
+      "Artículo 24. Del Tesorero."
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title5",
+      "art-35",
+      "Artículo 35. Atribuciones del Tesorero-Contador."
     ]
   ],
   "reduciendo": [
@@ -467333,6 +468275,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-13",
       "Artículo 13. Montes catalogados de utilidad pública."
+    ],
+    [
+      "BOE-A-2003-15797",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "repostar": [
@@ -470273,6 +471221,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-5",
       "Artículo 5. Información que debe remitirse a la Adminis"
+    ],
+    [
+      "BOE-A-2003-4151",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación del Real Decreto 772/1999, de "
     ]
   ],
   "recipientes": [
@@ -472491,6 +473445,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-12",
       "Artículo 12. Alimentos y piensos exportados."
+    ],
+    [
+      "BOE-A-2003-4785",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
     ]
   ],
   "reducidos": [
@@ -476107,6 +477067,30 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-8",
       "Artículo 8. Comunidades autónomas."
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title2",
+      "art-1",
+      "Artículo 1. Potestades de Navarra."
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title2",
+      "art-2",
+      "Artículo 2. Potestad tributaria."
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-31",
+      "Artículo 31. Exacción del impuesto."
     ]
   ],
   "realizaba": [
@@ -478119,6 +479103,30 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-6",
       "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2003-4785",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-4785",
+      "title2",
+      "art-8",
+      "Artículo 8. Recolección, extracción de semillas y produ"
+    ],
+    [
+      "BOE-A-2003-4785",
+      "title4",
+      "art-12",
+      "Artículo 12. Registro de proveedores, sistema de contro"
+    ],
+    [
+      "BOE-A-2003-3835",
+      "title6",
+      "art-14",
+      "Artículo 14. Lotes."
     ]
   ],
   "refrescantes": [
@@ -478475,6 +479483,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
       "Artículo único. Modificación del texto refundido de la "
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title6",
+      "art-48",
+      "Artículo 48. Excepciones a los derechos conferidos por "
     ]
   ],
   "recreativo": [
@@ -480135,6 +481149,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-24",
       "Artículo 24. Transformación, fusión, escisión y agrupac"
+    ],
+    [
+      "BOE-A-2003-14405",
+      "title1",
+      "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo segundo. Modificación del texto refundido de l"
     ]
   ],
   "resultare": [
@@ -481019,6 +482039,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-15",
       "Artículo 15. Nombramiento de los árbitros."
+    ],
+    [
+      "BOE-A-2003-4923",
+      "title1",
+      "articulo-quinto",
+      "Artículo quinto."
     ]
   ],
   "regularizaran": [
@@ -481117,6 +482143,24 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-1",
       "Artículo segundo. Modificaciones del Reglamento del Imp"
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-23",
+      "Artículo 23. Inspección."
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-34",
+      "Artículo 34. Gestión e inspección del impuesto."
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title4",
+      "art-62",
+      "Artículo 62. Liquidación definitiva."
     ]
   ],
   "regularizadas": [
@@ -482333,6 +483377,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "articulo-sexto-modificacion-de-la-ley-20-1991-de-7-de-junio-",
       "Artículo sexto. Modificación de la Ley 20/1991, de 7 de"
+    ],
+    [
+      "BOE-A-2003-6380",
+      "title1",
+      "art-4",
+      "Artículo 4. Tramitación de las ayudas sociales."
+    ],
+    [
+      "BOE-A-2003-6380",
+      "title1",
+      "art-7",
+      "Artículo 7. Comisión de Evaluación."
     ]
   ],
   "representarlos": [
@@ -482895,6 +483951,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-12",
       "Artículo 12. Registro, depósito y publicación."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title2",
+      "art-5",
+      "Artículo 5. Diseños susceptibles de registro."
     ]
   ],
   "remota": [
@@ -483791,6 +484853,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-7",
       "Artículo 7. Procedimiento de reexpedición."
+    ],
+    [
+      "BOE-A-2003-13864",
+      "title3",
+      "art-35",
+      "Artículo 35. Medidas cautelares."
     ]
   ],
   "refrigerados": [
@@ -485565,6 +486633,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-8",
       "Artículo 8. Principios generales."
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title7",
+      "art-49",
+      "Artículo 49. Nulidad de los actos de los órganos colegi"
     ]
   ],
   "region": [
@@ -487523,6 +488597,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-20",
       "Artículo 20. Planes de emergencia."
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title4",
+      "art-18",
+      "Artículo 18. Elecciones de los miembros."
     ]
   ],
   "reciben": [
@@ -489247,6 +490327,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-15",
       "Artículo 15. Modificación de la Ley 40/1998, de 9 de di"
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-11",
+      "Artículo 11. Exenciones a los requisitos de etiquetado "
+    ],
+    [
+      "BOE-A-2003-3835",
+      "title6",
+      "art-19",
+      "Artículo 19. Exigencias reducidas."
     ]
   ],
   "revisandose": [
@@ -490713,6 +491805,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-15",
       "Artículo 15. Medidas por razones de orden público, segu"
+    ],
+    [
+      "BOE-A-2003-7616",
+      "title1",
+      "art-2",
+      "Artículo 2. Requisitos."
     ]
   ],
   "rechazable": [
@@ -492027,6 +493125,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title7",
       "art-85",
       "Artículo 85. Subvenciones a las Entidades locales por s"
+    ],
+    [
+      "BOE-A-2003-4923",
+      "title1",
+      "articulo-quinto",
+      "Artículo quinto."
     ]
   ],
   "reentrada": [
@@ -492681,6 +493785,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "articulo-tercero-modificacion-del-codigo-civil",
       "Artículo tercero. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-9",
+      "Artículo 9. Exacción por la Comunidad Foral de Navarra."
     ]
   ],
   "reagrupados": [
@@ -493467,6 +494577,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-10",
       "Artículo 10. Renovación."
+    ],
+    [
+      "BOE-A-2003-7744",
+      "title3",
+      "art-16",
+      "Artículo 16. Renovación de la autorización."
     ]
   ],
   "retorna": [
@@ -493905,6 +495021,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-39",
       "Artículo 39. Renovación de la autorización."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title5",
+      "art-43",
+      "Artículo 43. Duración de la protección."
     ]
   ],
   "retrotraera": [
@@ -494301,6 +495423,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-97",
       "Artículo 97. Obligaciones de los usuarios."
+    ],
+    [
+      "BOE-A-2003-4012",
+      "title1",
+      "art-6",
+      "Artículo 6. Actas de inspección."
     ]
   ],
   "reflexion": [
@@ -496253,6 +497381,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title11",
       "art-54",
       "Artículo 54. Resoluciones del Comité de Deontología."
+    ],
+    [
+      "BOE-A-2003-13812",
+      "title1",
+      "articulo-primero-efectos-del-concurso-sobre-derechos-fundame",
+      "Artículo primero. Efectos del concurso sobre derechos f"
     ]
   ],
   "relacionen": [
@@ -498267,6 +499401,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-28",
       "Artículo 28. Presentación de solicitudes."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title3",
+      "art-18",
+      "Artículo 18. Efectos de la sentencia sobre el registro."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title7",
+      "art-64",
+      "Artículo 64. Procedimiento de inscripción."
     ]
   ],
   "reuniera": [
@@ -499237,6 +500383,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-4923",
+      "title1",
+      "articulo-cuarto",
+      "Artículo cuarto."
+    ],
+    [
+      "BOE-A-2003-4923",
+      "title1",
+      "articulo-quinto",
+      "Artículo quinto."
     ]
   ],
   "regente": [
@@ -499897,6 +501055,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-30",
       "Artículo 30. Potestad sancionadora."
+    ],
+    [
+      "BOE-A-2003-4151",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Real Decreto 263/1996, de "
     ]
   ],
   "reina": [
@@ -500587,6 +501751,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-34",
       "Artículo 34. La Comisión Permanente."
+    ],
+    [
+      "BOE-A-2003-15476",
+      "title1",
+      "art-4",
+      "Artículo 4. Sistema de sustituciones."
     ]
   ],
   "repartiendo": [
@@ -500999,6 +502169,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-48",
       "Artículo 48. Confidencialidad."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title6",
+      "art-53",
+      "Artículo 53. Acciones civiles que puede ejercitar el ti"
     ]
   ],
   "restaren": [
@@ -501205,6 +502381,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-16",
       "Artículo 16. Funcionamiento."
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title5",
+      "art-30",
+      "Artículo 30. La Junta de Gobierno."
     ]
   ],
   "recaben": [
@@ -502227,6 +503409,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-2",
       "Artículo 2. Actuación de la Policía Judicial."
+    ],
+    [
+      "BOE-A-2003-15237",
+      "title3",
+      "art-16",
+      "Artículo 16. Devolución de los documentos aportados al "
     ]
   ],
   "reforzado": [
@@ -506457,6 +507645,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-28",
       "Artículo 28. Llamamiento y efectos de la renuncia al mi"
+    ],
+    [
+      "BOE-A-2003-4923",
+      "title1",
+      "articulo-tercero",
+      "Artículo tercero."
     ]
   ],
   "remuneraran": [
@@ -507155,6 +508349,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-4",
       "Artículo 4. Programas de actuación por objetivos y comi"
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-29",
+      "Artículo 29. Rentas obtenidas en territorio navarro por"
     ]
   ],
   "remunerados": [
@@ -507471,6 +508671,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-52",
       "Artículo 52. Reglas de funcionamiento de equipos e inst"
+    ],
+    [
+      "BOE-A-2003-3835",
+      "title3",
+      "art-2",
+      "Artículo 2. Definiciones generales."
     ]
   ],
   "reserven": [
@@ -508931,6 +510137,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-12",
       "Artículo 12. Retirada del distintivo público de confian"
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title6",
+      "art-43",
+      "Artículo 43. Faltas."
     ]
   ],
   "relacione": [
@@ -511369,6 +512581,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-12",
       "Artículo 12. Procedimiento."
+    ],
+    [
+      "BOE-A-2003-4923",
+      "title1",
+      "articulo-quinto",
+      "Artículo quinto."
     ]
   ],
   "reservistas": [
@@ -511959,6 +513177,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-61",
       "Artículo 61. Modificación de la Ley 17/1999, de 18 de m"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title2",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación del reglamento."
     ]
   ],
   "retroactividad": [
@@ -512183,6 +513407,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-43",
       "Artículo 43. Reconocimiento de complementos para mínimo"
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title7",
+      "art-49",
+      "Artículo 49. Nulidad de los actos de los órganos colegi"
     ]
   ],
   "revele": [
@@ -512635,6 +513865,24 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-8",
       "Artículo 8. Ley aplicable. Reglas especiales."
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza jurídica y relaciones con la Adm"
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title3",
+      "art-16",
+      "Artículo 16. Reivindicación de la titularidad del diseñ"
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title4",
+      "art-25",
+      "Artículo 25. Prioridad de exposición."
     ]
   ],
   "relevantemente": [
@@ -513467,6 +514715,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-7",
       "Artículo 7. Supervisión."
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title4",
+      "art-20",
+      "Artículo 20. Funcionamiento."
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title4",
+      "art-24",
+      "Artículo 24. Del Tesorero."
     ]
   ],
   "resolutiva": [
@@ -514067,6 +515327,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "articulo-ochenta-y-siete",
       "Artículo ochenta y siete."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-51",
+      "Artículo 51. Descripción común y uso de las condecoraci"
     ]
   ],
   "reunidas": [
@@ -515395,6 +516661,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-59",
       "Artículo 59. Prelación de créditos."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-29",
+      "Artículo 29. Condecoraciones de las Medallas del Ejérci"
     ]
   ],
   "reintegros": [
@@ -516113,6 +517385,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-1",
       "Artículo segundo. Modificaciones del Reglamento del Imp"
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-34",
+      "Artículo 34. Gestión e inspección del impuesto."
     ]
   ],
   "rebasara": [
@@ -516645,6 +517923,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title7",
       "art-71",
       "Artículo 71. Prescripción de las infracciones."
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title6",
+      "art-44",
+      "Artículo 44. Sanciones."
     ]
   ],
   "reembolsara": [
@@ -516983,6 +518267,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-53",
       "Artículo 53. Reembolsos del Estado al Instituto de Créd"
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title5",
+      "art-44",
+      "Artículo 44. Renovación."
     ]
   ],
   "reformulacion": [
@@ -517313,6 +518603,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-7-2010-de-31-de-marzo-",
       "Artículo único. Modificación de la Ley 7/2010, de 31 de"
+    ],
+    [
+      "BOE-A-2003-13864",
+      "title3",
+      "art-42",
+      "Artículo 42. Sanciones."
     ]
   ],
   "rebasado": [
@@ -517953,6 +519249,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-7",
       "Artículo 7. Tipos de áreas acústicas."
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title5",
+      "art-35",
+      "Artículo 35. Atribuciones del Tesorero-Contador."
     ]
   ],
   "reconociese": [
@@ -522097,6 +523399,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-41",
       "Artículo 41. Modificaciones del texto refundido de la L"
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "respecte": [
@@ -523425,6 +524733,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-69",
       "Artículo 69. Modificación de la Ley 26/1999, de 9 de ju"
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title7",
+      "art-58",
+      "Artículo 58. Régimen de cotitularidad."
     ]
   ],
   "recientes": [
@@ -523933,6 +525247,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-38",
       "Artículo 38."
+    ],
+    [
+      "BOE-A-2003-14405",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-24-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 24/1988, de 28"
+    ],
+    [
+      "BOE-A-2003-1050",
+      "title5",
+      "art-43",
+      "Artículo 43. Comisión de control financiero."
     ]
   ],
   "respiracion": [
@@ -527041,6 +528367,42 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title7",
       "art-50",
       "Artículo 50. Inscripciones en el Registro de diseños."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title3",
+      "art-16",
+      "Artículo 16. Reivindicación de la titularidad del diseñ"
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title4",
+      "art-21",
+      "Artículo 21. Requisitos de la solicitud."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title4",
+      "art-24",
+      "Artículo 24. Derecho de Prioridad Unionista."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title4",
+      "art-25",
+      "Artículo 25. Prioridad de exposición."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title4",
+      "art-30",
+      "Artículo 30. Suspensión de la tramitación: desistimient"
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title4",
+      "art-39",
+      "Artículo 39. Restablecimiento de derechos."
     ]
   ],
   "restituido": [
@@ -528241,6 +529603,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-59-bis",
       "Artículo 59 bis. Comunicación de operaciones a la Comis"
+    ],
+    [
+      "BOE-A-2003-15237",
+      "title2",
+      "art-12",
+      "Artículo 12. Acceso a la documentación del Archivo Judi"
     ]
   ],
   "remunerada": [
@@ -529079,6 +530447,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2003-13864",
+      "title3",
+      "art-40",
+      "Artículo 40. Infracciones muy graves."
     ]
   ],
   "restituidos": [
@@ -531471,6 +532845,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-115",
       "Artículo 115. Resguardos provisionales."
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-38",
+      "Artículo 38. Exacción por la Comunidad Foral de Navarra"
     ]
   ],
   "representantivos": [
@@ -531571,6 +532951,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-52",
       "Artículo 52. Asunción de deuda de Renfe-Operadora y ADI"
+    ],
+    [
+      "BOE-A-2003-3129",
+      "title3",
+      "art-10",
+      "Artículo 10. Anticipos y abono de la financiación."
     ]
   ],
   "rehabilitaciones": [
@@ -534397,6 +535783,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-31",
       "Artículo 31. Planes de ordenación de los recursos fores"
+    ],
+    [
+      "BOE-A-2003-19800",
+      "title2",
+      "art-4",
+      "Artículo 4. Programas."
     ]
   ],
   "retornados": [
@@ -535903,6 +537295,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-50-bis",
       "Artículo 50 bis. Trabajos de restauración forestal y me"
+    ],
+    [
+      "BOE-A-2003-4785",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "regenerar": [
@@ -540455,6 +541853,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-6",
       "Artículo 6. Retirada del pasaporte."
+    ],
+    [
+      "BOE-A-2003-3129",
+      "title3",
+      "art-6",
+      "Artículo 6. Financiación comunitaria."
     ]
   ],
   "recaudador": [
@@ -544599,6 +546003,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-275",
       "Artículo 275. Carencia de rentas y responsabilidades fa"
+    ],
+    [
+      "BOE-A-2003-7616",
+      "title1",
+      "art-10",
+      "Artículo 10. Tramitación."
     ]
   ],
   "reservista": [
@@ -546039,6 +547449,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-98",
       "Artículo 98. Almacenes auxiliares asociados a talleres."
+    ],
+    [
+      "BOE-A-2003-2515",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "rejas": [
@@ -548111,6 +549527,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title7",
       "art-36",
       "Artículo 36. Competencias de las Juntas Rectoras."
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title5",
+      "art-39",
+      "Artículo 39. Recursos económicos del colegio."
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title4",
+      "art-66",
+      "Artículo 66. Cuantificación y liquidación de los ajuste"
     ]
   ],
   "recurrencia": [
@@ -548403,6 +549831,24 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones y siglas."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-29",
+      "Artículo 29. Condecoraciones de las Medallas del Ejérci"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-31",
+      "Artículo 31. Insignias de las Medallas del Ejército, Na"
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "rentabilizar": [
@@ -548735,6 +550181,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-15",
       "Artículo 15. Motivos de denegación de registro."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title4",
+      "art-30",
+      "Artículo 30. Suspensión de la tramitación: desistimient"
     ]
   ],
   "recuentos": [
@@ -549159,6 +550611,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-43",
       "Artículo 43. Procedimiento de votación."
+    ],
+    [
+      "BOE-A-2003-13981",
+      "title2",
+      "art-12",
+      "Artículo 12. Libramiento de las subvenciones."
     ]
   ],
   "recepciones": [
@@ -549493,6 +550951,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-9",
       "Artículo 9. Modificación de la Ley 38/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2003-19800",
+      "title2",
+      "art-4",
+      "Artículo 4. Programas."
     ]
   ],
   "recuperadas": [
@@ -549891,6 +551355,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-15",
       "Artículo 15. Campañas de información y sensibilización."
+    ],
+    [
+      "BOE-A-2003-4785",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "reestructura": [
@@ -553717,6 +555187,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-28",
       "Artículo 28. Tramitación conjunta en el supuesto de act"
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title4",
+      "art-41",
+      "Artículo 41. Revisión de los actos en vía administrativ"
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title4",
+      "art-42",
+      "Artículo 42. Arbitraje."
     ]
   ],
   "rectificarse": [
@@ -553967,6 +555449,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-3",
       "Artículo 3. Registro general de explotaciones ganaderas"
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title6",
+      "art-53",
+      "Artículo 53. Acciones civiles que puede ejercitar el ti"
     ]
   ],
   "retrotraigan": [
@@ -554688,6 +556176,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
     ],
     [
       "BOE-A-1990-31117",
+      "title3",
+      "art-43",
+      "Artículo 43. Discrepancias y cambio de domicilio fiscal"
+    ],
+    [
+      "BOE-A-2003-14188",
       "title3",
       "art-43",
       "Artículo 43. Discrepancias y cambio de domicilio fiscal"
@@ -555455,6 +556949,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-6",
       "Artículo 6. Compensaciones."
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title4",
+      "art-56",
+      "Artículo 56. Compensaciones."
     ]
   ],
   "requiriendole": [
@@ -555681,6 +557181,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title7",
       "art-45",
       "Artículo 45. Corrección de errores."
+    ],
+    [
+      "BOE-A-2003-13864",
+      "title1",
+      "art-10",
+      "Artículo 10. Aumento artificial de la graduación alcohó"
     ]
   ],
   "rectificandola": [
@@ -556416,6 +557922,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
     ],
     [
       "BOE-A-2009-17606",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-8588",
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
@@ -557495,6 +559007,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-19",
       "Artículo 19. Vista ante el Consejo de la Comisión Nacio"
+    ],
+    [
+      "BOE-A-2003-4785",
+      "title2",
+      "art-3",
+      "Artículo 3. Autorización de los materiales de base."
     ]
   ],
   "refiriera": [
@@ -557865,6 +559383,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-336",
       "Artículo 336. Legitimación y acciones."
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-16",
+      "Artículo 16. Eficacia de los pagos a cuenta."
     ]
   ],
   "reclaman": [
@@ -560739,6 +562263,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title7",
       "art-40",
       "Artículo 40. Reivindicación del derecho de prioridad."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title4",
+      "art-24",
+      "Artículo 24. Derecho de Prioridad Unionista."
     ]
   ],
   "retirare": [
@@ -566309,6 +567839,168 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-10",
       "Artículo 10. Concesión del título de Académico Correspo"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title3",
+      "art-6",
+      "Artículo 6. Cruz Laureada de San Fernando."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title3",
+      "art-7",
+      "Artículo 7. Medalla Militar."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title4",
+      "art-8",
+      "Artículo 8. Ámbito objetivo de la recompensa."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title4",
+      "art-9",
+      "Artículo 9. Ámbito subjetivo y concesión de la recompen"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title4",
+      "art-10",
+      "Artículo 10. Iniciación e instrucción del procedimiento"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title4",
+      "art-11",
+      "Artículo 11. Finalización del procedimiento."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title4",
+      "art-12",
+      "Artículo 12. Publicación de la concesión e imposición d"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title4",
+      "art-13",
+      "Artículo 13. Derechos y distinciones."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title4",
+      "art-16",
+      "Artículo 16. Condecoración de la Cruz de Guerra."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-22",
+      "Artículo 22. Instrucción."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-23",
+      "Artículo 23. Finalización."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-24",
+      "Artículo 24. Publicación de la concesión e imposición d"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-25",
+      "Artículo 25. Derechos y distinciones."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-28",
+      "Artículo 28. Derechos, honores y distinciones."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-29",
+      "Artículo 29. Condecoraciones de las Medallas del Ejérci"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-31",
+      "Artículo 31. Insignias de las Medallas del Ejército, Na"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-43",
+      "Artículo 43. Acciones, hechos o servicios recompensable"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-44",
+      "Artículo 44. Iniciación e instrucción."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-45",
+      "Artículo 45. Finalización."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-47",
+      "Artículo 47. Derechos y distinciones comunes a todas la"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-51",
+      "Artículo 51. Descripción común y uso de las condecoraci"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title7",
+      "art-57",
+      "Artículo 57. Naturaleza, objeto y ámbito subjetivo de l"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title7",
+      "art-58",
+      "Artículo 58. Procedimiento para la concesión de la reco"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title7",
+      "art-59",
+      "Artículo 59. Derechos inherentes a la Citación como dis"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title8",
+      "art-60",
+      "Artículo 60. Naturaleza y objeto de la recompensa."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title8",
+      "art-61",
+      "Artículo 61. Procedimiento para la concesión de la reco"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title8",
+      "art-62",
+      "Artículo 62. Derechos inherentes a la Mención honorífic"
     ]
   ],
   "rectangular": [
@@ -566431,6 +568123,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-1",
       "Artículo 1. Naturaleza."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-30",
+      "Artículo 30. Condecoraciones de las Medallas del Ejérci"
     ]
   ],
   "receptaculo": [
@@ -567615,6 +569313,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-8",
       "Artículo 8. Objetivos ecológicos."
+    ],
+    [
+      "BOE-A-2003-2515",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "refrigerado": [
@@ -569629,6 +571333,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-4",
       "Artículo 4. Régimen administrativo de la reutilización."
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-8",
+      "Artículo 8. Envasado."
     ]
   ],
   "reparables": [
@@ -571083,6 +572793,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-47",
       "Artículo 47. Medidas para fomentar un uso eficiente y s"
+    ],
+    [
+      "BOE-A-2003-13981",
+      "title2",
+      "art-14",
+      "Artículo 14. Plazo para la liquidación de los planes de"
     ]
   ],
   "reps": [
@@ -572545,6 +574261,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-20",
       "Artículo 20. Sanciones."
+    ],
+    [
+      "BOE-A-2003-19800",
+      "title5",
+      "art-16",
+      "Artículo 16. Medidas por cierre."
     ]
   ],
   "recomendado": [
@@ -573455,6 +575177,42 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-7",
       "Artículo 7. Licencia de estación de barco (LEB)."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title4",
+      "art-16",
+      "Artículo 16. Condecoración de la Cruz de Guerra."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-29",
+      "Artículo 29. Condecoraciones de las Medallas del Ejérci"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-30",
+      "Artículo 30. Condecoraciones de las Medallas del Ejérci"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-31",
+      "Artículo 31. Insignias de las Medallas del Ejército, Na"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-52",
+      "Artículo 52. Descripción de las condecoraciones corresp"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-54",
+      "Artículo 54. Descripción de las condecoraciones corresp"
     ]
   ],
   "relacional": [
@@ -574687,6 +576445,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-42",
       "Artículo 42. Objeto de las pruebas de aptitud."
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "responsablemente": [
@@ -574945,6 +576709,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-37",
       "Artículo 37. Asistencia escolar y formativa."
+    ],
+    [
+      "BOE-A-2003-4927",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbito registral."
     ]
   ],
   "reservarle": [
@@ -575335,6 +577105,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2003-13864",
+      "title3",
+      "art-41",
+      "Artículo 41. Responsabilidad por las infracciones."
     ]
   ],
   "resarcidos": [
@@ -576665,6 +578441,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title8",
       "art-26",
       "Artículo 26. Infracciones."
+    ],
+    [
+      "BOE-A-2003-3130",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "reproductivo": [
@@ -578049,6 +579831,24 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-36",
       "Artículo 36. Validez de la autorización."
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-5",
+      "Artículo 5. Evaluación de los peligros que se derivan d"
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-6",
+      "Artículo 6. Evaluación de los peligros para la salud."
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-7",
+      "Artículo 7. Evaluación de los peligros para el medio am"
     ]
   ],
   "reevaluar": [
@@ -580645,6 +582445,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-12",
       "Artículo 12. Mantenimiento de la eficiencia energética "
+    ],
+    [
+      "BOE-A-2003-13864",
+      "title3",
+      "art-41",
+      "Artículo 41. Responsabilidad por las infracciones."
     ]
   ],
   "reconocerla": [
@@ -586091,6 +587897,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-9",
       "Artículo 9. Asignación de fecha de presentación."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title4",
+      "art-21",
+      "Artículo 21. Requisitos de la solicitud."
     ]
   ],
   "recobro": [
@@ -586945,6 +588757,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-25",
       "Artículo 25. Suspensión del acto impugnado."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title4",
+      "art-41",
+      "Artículo 41. Revisión de los actos en vía administrativ"
     ]
   ],
   "retales": [
@@ -587763,6 +589581,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-4928",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
     ]
   ],
   "renumerandose": [
@@ -588373,6 +590197,48 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title7",
       "art-41",
       "Artículo 41. Medalla Carlos Luis de Cuenca y González O"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-19",
+      "Artículo 19. Ámbito objetivo de las recompensas."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-21",
+      "Artículo 21. Iniciación."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-22",
+      "Artículo 22. Instrucción."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-33",
+      "Artículo 33. Ámbito objetivo de las recompensas."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-44",
+      "Artículo 44. Iniciación e instrucción."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title8",
+      "art-61",
+      "Artículo 61. Procedimiento para la concesión de la reco"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title9",
+      "art-63",
+      "Artículo 63. Real y Militar Orden de San Hermenegildo y"
     ]
   ],
   "recompensaran": [
@@ -588795,6 +590661,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-4",
       "Artículo 4. Código de identificación personal del Siste"
+    ],
+    [
+      "BOE-A-2003-19800",
+      "title2",
+      "art-4",
+      "Artículo 4. Programas."
     ]
   ],
   "recurran": [
@@ -591447,6 +593319,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title32",
       "art-749",
       "Artículo 749."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
     ]
   ],
   "residiere": [
@@ -595399,6 +597277,24 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title8",
       "art-1-4",
       "Artículo 1. Marcados de conformidad."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title4",
+      "art-16",
+      "Artículo 16. Condecoración de la Cruz de Guerra."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-29",
+      "Artículo 29. Condecoraciones de las Medallas del Ejérci"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-51",
+      "Artículo 51. Descripción común y uso de las condecoraci"
     ]
   ],
   "rectas": [
@@ -596037,6 +597933,36 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-45",
       "Artículo 45. Reducciones adicionales de la ayuda en la "
+    ],
+    [
+      "BOE-A-2003-13864",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-13864",
+      "title1",
+      "art-5",
+      "Artículo 5. Plantaciones y replantaciones de viñedo de "
+    ],
+    [
+      "BOE-A-2003-13864",
+      "title3",
+      "art-38",
+      "Artículo 38. Infracciones leves."
+    ],
+    [
+      "BOE-A-2003-13864",
+      "title3",
+      "art-39",
+      "Artículo 39. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-13864",
+      "title3",
+      "art-42",
+      "Artículo 42. Sanciones."
     ]
   ],
   "renunciaron": [
@@ -596997,6 +598923,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-8",
       "Artículo 8. La Secretaría Técnica."
+    ],
+    [
+      "BOE-A-2003-1050",
+      "title5",
+      "art-43",
+      "Artículo 43. Comisión de control financiero."
     ]
   ],
   "revende": [
@@ -601237,6 +603169,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-15",
       "Artículo 15. Información a los sujetos participantes en"
+    ],
+    [
+      "BOE-A-2003-15476",
+      "title2",
+      "art-6",
+      "Artículo 6. Iniciación del procedimiento."
     ]
   ],
   "recuperarlo": [
@@ -601809,6 +603747,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title7",
       "art-84",
       "Artículo 84. Información segmentada."
+    ],
+    [
+      "BOE-A-2003-8588",
+      "title2",
+      "art-18",
+      "Artículo 18. Trazabilidad."
     ]
   ],
   "recurrirlo": [
@@ -604513,6 +606457,30 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2003-4928",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-4928",
+      "title1",
+      "art-2",
+      "Artículo 2. Límite para la sustancia «BADGE»."
+    ],
+    [
+      "BOE-A-2003-4928",
+      "title1",
+      "art-3",
+      "Artículo 3. Límite para la sustancia «BFDGE»."
+    ],
+    [
+      "BOE-A-2003-4928",
+      "title1",
+      "art-4",
+      "Artículo 4. Límite para la sustancia «NOGE»."
     ]
   ],
   "reprotoxicos": [
@@ -605207,6 +607175,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title8",
       "art-273",
       "Artículo 273. Aplicación del resultado."
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "recova": [
@@ -605327,6 +607301,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-3",
       "Artículo 3. Derecho a la integridad de la persona."
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "reventas": [
@@ -605569,6 +607549,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-29-1994-de-24-de-nov",
       "Artículo primero. Modificación de la Ley 29/1994, de 24"
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title8",
+      "art-73",
+      "Artículo 73. Caducidad por falta de renovación."
     ]
   ],
   "reemplazarse": [
@@ -607129,6 +609115,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-27",
       "Artículo 27. Instalaciones radioeléctricas, equipos y a"
+    ],
+    [
+      "BOE-A-2003-3129",
+      "title3",
+      "art-7",
+      "Artículo 7. Aprobación de los programas de actividades "
     ]
   ],
   "redistributivas": [
@@ -608977,6 +610969,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-20",
       "Artículo 20. Suministro directo de productos primarios."
+    ],
+    [
+      "BOE-A-2003-4785",
+      "title2",
+      "art-8",
+      "Artículo 8. Recolección, extracción de semillas y produ"
     ]
   ],
   "recolectores": [
@@ -609321,6 +611319,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-77",
       "Artículo 77. Requisitos."
+    ],
+    [
+      "BOE-A-2003-4785",
+      "title2",
+      "art-8",
+      "Artículo 8. Recolección, extracción de semillas y produ"
     ]
   ],
   "respaldando": [
@@ -610058,6 +612062,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
     ],
     [
       "BOE-A-2006-3377",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-2515",
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
@@ -611757,6 +613767,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title7",
       "art-50",
       "Artículo 50. Inscripciones en el Registro de diseños."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title4",
+      "art-40",
+      "Artículo 40. Suspensión de procedimientos."
     ]
   ],
   "recuperadores": [
@@ -611979,6 +613995,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-6-5",
       "Artículo 6. Prescripciones de seguridad de la instalaci"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-51",
+      "Artículo 51. Descripción común y uso de las condecoraci"
     ]
   ],
   "reconducir": [
@@ -613443,6 +615465,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title8",
       "art-53",
       "Artículo 53. Sanciones."
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title6",
+      "art-44",
+      "Artículo 44. Sanciones."
     ]
   ],
   "reprobacion": [
@@ -615195,6 +617223,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-61",
       "Artículo 61. Garantías de asunción de responsabilidades"
+    ],
+    [
+      "BOE-A-2003-14326",
+      "title1",
+      "art-6",
+      "Artículo 6. Empresas instaladoras."
+    ],
+    [
+      "BOE-A-2003-14326",
+      "title1",
+      "art-9",
+      "Artículo 9. Empresas conservadoras."
     ]
   ],
   "recetar": [
@@ -617945,6 +619985,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-56",
       "Artículo 56. Modificación de la participación."
+    ],
+    [
+      "BOE-A-2003-3129",
+      "title3",
+      "art-6",
+      "Artículo 6. Financiación comunitaria."
     ]
   ],
   "referenciando": [
@@ -619261,6 +621307,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-17-2001-de-7-de-dici",
       "Artículo primero. Modificación de la Ley 17/2001, de 7 "
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title8",
+      "art-73",
+      "Artículo 73. Caducidad por falta de renovación."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title8",
+      "art-74",
+      "Artículo 74. Renuncia."
     ]
   ],
   "retrayente": [
@@ -619709,6 +621767,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-15",
       "Artículo 15. Lugar y plazo de presentación de solicitud"
+    ],
+    [
+      "BOE-A-2003-13864",
+      "title1",
+      "art-5",
+      "Artículo 5. Plantaciones y replantaciones de viñedo de "
+    ],
+    [
+      "BOE-A-2003-13864",
+      "title3",
+      "art-41",
+      "Artículo 41. Responsabilidad por las infracciones."
     ]
   ],
   "readmitir": [
@@ -620181,6 +622251,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-97",
       "Artículo 97. Tasas de la Propiedad Industrial: Diseño I"
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title4",
+      "art-26",
+      "Artículo 26. Efectos del derecho de prioridad."
     ]
   ],
   "reivindican": [
@@ -620333,6 +622409,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title4",
+      "art-36",
+      "Artículo 36. Publicación del diseño modificado."
     ]
   ],
   "reivindicando": [
@@ -620397,6 +622479,36 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-20",
       "Artículo 20. Inscripción y publicación del diseño regis"
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title2",
+      "art-6",
+      "Artículo 6. Novedad."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title2",
+      "art-7",
+      "Artículo 7. Carácter singular."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title2",
+      "art-9",
+      "Artículo 9. Accesibilidad al público."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title2",
+      "art-10",
+      "Artículo 10. Divulgaciones inocuas."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title4",
+      "art-32",
+      "Artículo 32. Aplazamiento de la publicación."
     ]
   ],
   "registrabilidad": [
@@ -620507,6 +622619,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-114",
       "Artículo 114. Título de la acción."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title2",
+      "art-11",
+      "Artículo 11. Diseños impuestos por su función técnica y"
     ]
   ],
   "reprodujese": [
@@ -621481,6 +623599,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2003-4785",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "redondear": [
@@ -621623,6 +623747,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-59-bis",
       "Artículo 59 bis. Víctimas de la trata de seres humanos."
+    ],
+    [
+      "BOE-A-2003-13981",
+      "title4",
+      "art-20",
+      "Artículo 20. Objetivos."
     ]
   ],
   "responderse": [
@@ -623031,6 +625161,60 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-29",
       "Artículo 29. Recompensas."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title4",
+      "art-12",
+      "Artículo 12. Publicación de la concesión e imposición d"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title4",
+      "art-13",
+      "Artículo 13. Derechos y distinciones."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-24",
+      "Artículo 24. Publicación de la concesión e imposición d"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-25",
+      "Artículo 25. Derechos y distinciones."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-28",
+      "Artículo 28. Derechos, honores y distinciones."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-46",
+      "Artículo 46. Publicación de las recompensas e imposició"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-47",
+      "Artículo 47. Derechos y distinciones comunes a todas la"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title7",
+      "art-59",
+      "Artículo 59. Derechos inherentes a la Citación como dis"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title8",
+      "art-62",
+      "Artículo 62. Derechos inherentes a la Mención honorífic"
     ]
   ],
   "renunciaren": [
@@ -625141,6 +627325,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-110",
       "Artículo 110."
+    ],
+    [
+      "BOE-A-2003-4923",
+      "title1",
+      "articulo-tercero",
+      "Artículo tercero."
     ]
   ],
   "reservase": [
@@ -625671,6 +627861,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-4785",
+      "title2",
+      "art-8",
+      "Artículo 8. Recolección, extracción de semillas y produ"
     ]
   ],
   "refinanciados": [
@@ -626333,11 +628529,23 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-12",
       "Artículo 12. Retenciones e ingresos a cuenta por rendim"
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-12",
+      "Artículo 12. Retenciones e ingresos a cuenta por rendim"
     ]
   ],
   "retrotraidas": [
     [
       "BOE-A-1990-31117",
+      "title3",
+      "art-51",
+      "Artículo 51. Junta Arbitral."
+    ],
+    [
+      "BOE-A-2003-14188",
       "title3",
       "art-51",
       "Artículo 51. Junta Arbitral."
@@ -626781,6 +628989,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title10",
       "art-191",
       "Artículo 191. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2003-15797",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "repeliendo": [
@@ -627585,6 +629799,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "articulo-decimoseptimo-determinacion-de-la-ley-aplicable",
       "Artículo decimoséptimo. Determinación de la ley aplicab"
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title3",
+      "art-16",
+      "Artículo 16. Reivindicación de la titularidad del diseñ"
     ]
   ],
   "reemplaza": [
@@ -627625,6 +629845,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-22",
       "Artículo 22. Radiobalizas de localización de siniestros"
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title9",
+      "art-76",
+      "Artículo 76. Denegación y concesión de la protección en"
     ]
   ],
   "renunciadas": [
@@ -629883,6 +632109,42 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-6",
       "Artículo 6. Descripción de la condecoración correspondi"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title4",
+      "art-13",
+      "Artículo 13. Derechos y distinciones."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title4",
+      "art-16",
+      "Artículo 16. Condecoración de la Cruz de Guerra."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-25",
+      "Artículo 25. Derechos y distinciones."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-29",
+      "Artículo 29. Condecoraciones de las Medallas del Ejérci"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-47",
+      "Artículo 47. Derechos y distinciones comunes a todas la"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-51",
+      "Artículo 51. Descripción común y uso de las condecoraci"
     ]
   ],
   "regresando": [
@@ -629911,6 +632173,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-5",
       "Artículo 5. Baja y reincorporación al programa y a la a"
+    ],
+    [
+      "BOE-A-2003-7616",
+      "title1",
+      "art-13",
+      "Artículo 13. Colaboración y coordinación entre las Admi"
     ]
   ],
   "repostajes": [
@@ -630343,6 +632611,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title7",
       "art-14-3",
       "Artículo 14. Otros procesamientos de datos para conclui"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-30",
+      "Artículo 30. Condecoraciones de las Medallas del Ejérci"
     ]
   ],
   "resortes": [
@@ -630555,6 +632829,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-8",
       "Artículo 8. Procedimientos de tramitación de quejas y m"
+    ],
+    [
+      "BOE-A-2003-15797",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "restituibles": [
@@ -632307,6 +634587,30 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-general-de-recomp",
       "Artículo único. Modificación del Reglamento general de "
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title4",
+      "art-13",
+      "Artículo 13. Derechos y distinciones."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-28",
+      "Artículo 28. Derechos, honores y distinciones."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-37",
+      "Artículo 37. Acciones, hechos o servicios recompensados"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-47",
+      "Artículo 47. Derechos y distinciones comunes a todas la"
     ]
   ],
   "reinsertivo": [
@@ -632937,6 +635241,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-11",
       "Artículo 11. Concepto y delimitación."
+    ],
+    [
+      "BOE-A-2003-8588",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-8588",
+      "title2",
+      "art-5",
+      "Artículo 5. Concepto y delimitación."
     ]
   ],
   "reproduciendose": [
@@ -632953,6 +635269,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-3",
       "Artículo 3. Técnicas que dan lugar a una modificación g"
+    ],
+    [
+      "BOE-A-2003-8588",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "recombinantes": [
@@ -633033,6 +635355,122 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "articulo-tercero-modificacion-del-codigo-civil",
       "Artículo tercero. Modificación del Código Civil."
+    ]
+  ],
+  "recompensan": [
+    [
+      "BOE-A-2003-17107",
+      "title2",
+      "art-2",
+      "Artículo 2. Finalidad de las recompensas militares."
+    ]
+  ],
+  "representais": [
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-24",
+      "Artículo 24. Publicación de la concesión e imposición d"
+    ]
+  ],
+  "repetibles": [
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-28",
+      "Artículo 28. Derechos, honores y distinciones."
+    ]
+  ],
+  "rematara": [
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-29",
+      "Artículo 29. Condecoraciones de las Medallas del Ejérci"
+    ]
+  ],
+  "rematada": [
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-31",
+      "Artículo 31. Insignias de las Medallas del Ejército, Na"
+    ]
+  ],
+  "recompensada": [
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-34",
+      "Artículo 34. Ámbito subjetivo y concesión de las recomp"
+    ]
+  ],
+  "recompensables": [
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-39",
+      "Artículo 39. Acciones, hechos o servicios recompensable"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-41",
+      "Artículo 41. Acciones, hechos o servicios recompensable"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-43",
+      "Artículo 43. Acciones, hechos o servicios recompensable"
+    ]
+  ],
+  "reunirlo": [
+    [
+      "BOE-A-2003-15968",
+      "title4",
+      "art-25",
+      "Artículo 25. Del Comité Ejecutivo."
+    ]
+  ],
+  "repicado": [
+    [
+      "BOE-A-2003-4785",
+      "title2",
+      "art-9",
+      "Artículo 9. Proceso productivo."
+    ]
+  ],
+  "reactada": [
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "reactante": [
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "reducirian": [
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-9",
+      "Artículo 9. Etiquetado."
+    ]
+  ],
+  "recomponerse": [
+    [
+      "BOE-A-2003-3835",
+      "title6",
+      "art-16",
+      "Artículo 16. Etiquetado."
     ]
   ]
 };

@@ -17179,6 +17179,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-14",
       "Artículo 14. Dirección General de Política de la Pequeñ"
+    ],
+    [
+      "BOE-A-2003-19800",
+      "title2",
+      "art-4",
+      "Artículo 4. Programas."
     ]
   ],
   "fondo": [
@@ -44973,6 +44979,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title5",
       "art-30",
       "Artículo 30. Los tribunales económico-administrativos r"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-24",
+      "Artículo 24. Publicación de la concesión e imposición d"
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title5",
+      "art-67",
+      "Artículo 67. Comisión Coordinadora."
     ]
   ],
   "formal": [
@@ -46351,6 +46369,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "articulo-primero-modificacion-del-real-decreto-2019-1997-de-",
       "Artículo primero. Modificación del Real Decreto 2019/19"
+    ],
+    [
+      "BOE-A-2003-3130",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos de los proyectos."
     ]
   ],
   "formularan": [
@@ -51161,6 +51185,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-4",
       "Artículo 4. Etiquetado obligatorio."
+    ],
+    [
+      "BOE-A-2003-12099",
+      "title2",
+      "art-5",
+      "Artículo 5. Obligaciones generales."
+    ],
+    [
+      "BOE-A-2003-12099",
+      "title2",
+      "art-7",
+      "Artículo 7. Áreas en las que pueden formarse atmósferas"
     ]
   ],
   "forense": [
@@ -56747,6 +56783,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title5",
       "art-52",
       "Artículo 52. Descripción del procedimiento."
+    ],
+    [
+      "BOE-A-2003-8588",
+      "title2",
+      "art-16",
+      "Artículo 16. Régimen de autorización."
     ]
   ],
   "fotografias": [
@@ -62095,6 +62137,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-3",
       "Artículo 3. Comisión de coordinación de políticas de ca"
+    ],
+    [
+      "BOE-A-2003-4923",
+      "title1",
+      "articulo-cuarto",
+      "Artículo cuarto."
+    ],
+    [
+      "BOE-A-2003-4923",
+      "title1",
+      "articulo-quinto",
+      "Artículo quinto."
     ]
   ],
   "forzado": [
@@ -69745,6 +69799,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-3",
       "Artículo 3. Obligaciones de los particulares y entes pú"
+    ],
+    [
+      "BOE-A-2003-12099",
+      "title2",
+      "art-4",
+      "Artículo 4. Evaluación de los riesgos de explosión."
     ]
   ],
   "foco": [
@@ -70229,6 +70289,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-23",
       "Artículo 23. Límites de las denominaciones."
+    ],
+    [
+      "BOE-A-2003-13864",
+      "title3",
+      "art-40",
+      "Artículo 40. Infracciones muy graves."
     ]
   ],
   "forzosamente": [
@@ -71554,6 +71620,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
     ],
     [
       "BOE-A-2006-3377",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-2515",
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
@@ -74857,6 +74929,14 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ]
+  ],
+  "foliares": [
+    [
+      "BOE-A-2003-4785",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

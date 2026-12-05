@@ -74,5 +74,13 @@ window.BOE_SEARCH_SHARDS["rn"] = {
       "art-8",
       "Artículo 8. Procedimiento de inscripción."
     ]
+  ],
+  "rna": [
+    [
+      "BOE-A-2003-6380",
+      "title1",
+      "art-6",
+      "Artículo 6. Solicitud de inclusión en el censo."
+    ]
   ]
 };

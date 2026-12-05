@@ -10323,6 +10323,24 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title6",
       "art-39",
       "Artículo 39. Contenido de la solicitud de inscripción d"
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title7",
+      "art-60",
+      "Artículo 60. Licencias."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title7",
+      "art-61",
+      "Artículo 61. Legitimación del titular de la licencia."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title7",
+      "art-62",
+      "Artículo 62. Responsabilidad del transmitente y del oto"
     ]
   ],
   "otorgandole": [
@@ -10873,6 +10891,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title5",
       "art-40",
       "Artículo 40. Solicitud de suspensión."
+    ],
+    [
+      "BOE-A-2003-1050",
+      "title3",
+      "art-9",
+      "Artículo 9. Escritura de constitución."
     ]
   ],
   "otorgaran": [

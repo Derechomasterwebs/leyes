@@ -895,6 +895,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-126",
       "Artículo 126. Modificación de la Ley 4/1989, de 27 de m"
+    ],
+    [
+      "BOE-A-2003-4012",
+      "title1",
+      "art-7",
+      "Artículo 7. Medidas provisionales."
     ]
   ],
   "carga": [
@@ -8197,6 +8203,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-14",
       "Artículo 14. Acceso por los ciudadanos a los servicios "
+    ],
+    [
+      "BOE-A-2003-14326",
+      "title1",
+      "art-12",
+      "Artículo 12. Modificaciones esenciales en grúas instala"
     ]
   ],
   "canon": [
@@ -9809,6 +9821,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-2",
       "Artículo 2. Clases de informes."
+    ],
+    [
+      "BOE-A-2003-15476",
+      "title2",
+      "art-6",
+      "Artículo 6. Iniciación del procedimiento."
+    ],
+    [
+      "BOE-A-2003-7744",
+      "title3",
+      "art-8",
+      "Artículo 8. Calificación de la solicitud."
     ]
   ],
   "casos": [
@@ -15495,6 +15519,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-3-1980-de-22-",
       "Artículo único. Modificación de la Ley Orgánica 3/1980,"
+    ],
+    [
+      "BOE-A-2003-6688",
+      "title1",
+      "art-8",
+      "Artículo 8. Comisiones de Tráfico y Seguridad de la Cir"
     ]
   ],
   "capitan": [
@@ -19097,6 +19127,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-129",
       "Artículo 129. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2003-15797",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "cargadores": [
@@ -26569,6 +26605,30 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-50",
       "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
+    ],
+    [
+      "BOE-A-2003-15797",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos relacionados con la aptitud de l"
+    ],
+    [
+      "BOE-A-2003-15797",
+      "title1",
+      "art-6",
+      "Artículo 6. Responsabilidades de los capitanes y de los"
+    ],
+    [
+      "BOE-A-2003-15797",
+      "title1",
+      "art-11",
+      "Artículo 11. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2003-4012",
+      "title1",
+      "art-4",
+      "Artículo 4. Facultades de los inspectores."
     ]
   ],
   "cautelar": [
@@ -29075,6 +29135,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-18",
       "Artículo 18. Medidas en casos de condiciones meteorológ"
+    ],
+    [
+      "BOE-A-2003-15797",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "canal": [
@@ -51161,6 +51227,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-10-1995-de-",
       "Artículo primero. Modificación de la Ley Orgánica 10/19"
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title4",
+      "art-22",
+      "Artículo 22. Solicitudes múltiples."
     ]
   ],
   "cancelaran": [
@@ -53683,6 +53755,30 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-46",
       "Artículo 46. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2003-13864",
+      "title3",
+      "art-35",
+      "Artículo 35. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2003-13864",
+      "title3",
+      "art-39",
+      "Artículo 39. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-13864",
+      "title3",
+      "art-40",
+      "Artículo 40. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2003-13864",
+      "title3",
+      "art-43",
+      "Artículo 43. Medidas complementarias."
     ]
   ],
   "cargan": [
@@ -54741,6 +54837,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-30",
+      "Artículo 30. Condecoraciones de las Medallas del Ejérci"
     ]
   ],
   "capitales": [
@@ -68603,6 +68705,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "catorce": [
@@ -72961,6 +73069,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-10",
       "Artículo 10. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2003-15476",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "causadas": [
@@ -74495,6 +74609,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-135",
       "Artículo 135. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2003-15476",
+      "title1",
+      "art-2",
+      "Artículo 2. Falta de calificación en plazo."
+    ],
+    [
+      "BOE-A-2003-15476",
+      "title1",
+      "art-4",
+      "Artículo 4. Sistema de sustituciones."
+    ],
+    [
+      "BOE-A-2003-7744",
+      "title3",
+      "art-9",
+      "Artículo 9. Admisión del expediente por el Tribunal."
     ]
   ],
   "caducara": [
@@ -75103,6 +75235,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-135",
       "Artículo 135. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title8",
+      "art-71",
+      "Artículo 71. Causas de caducidad."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title8",
+      "art-73",
+      "Artículo 73. Caducidad por falta de renovación."
     ]
   ],
   "catastrofes": [
@@ -87987,6 +88131,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "articulo-tercero-regimen-fiscal-de-entidades-dedicadas-al-ar",
       "Artículo tercero. Régimen fiscal de entidades dedicadas"
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-24",
+      "Artículo 24. Pago a cuenta del impuesto en los supuesto"
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-34",
+      "Artículo 34. Gestión e inspección del impuesto."
     ]
   ],
   "carta": [
@@ -95979,6 +96135,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-11",
       "Artículo 11. Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title5",
+      "art-30",
+      "Artículo 30. La Junta de Gobierno."
     ]
   ],
   "carmesi": [
@@ -103795,6 +103957,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-26",
       "Artículo 26. Normas particulares de la zona de protecci"
+    ],
+    [
+      "BOE-A-2003-6688",
+      "title1",
+      "art-11",
+      "Artículo 11. Funciones de la Comisión para el Estudio d"
     ]
   ],
   "capitalizacion": [
@@ -104975,6 +105143,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-118",
       "Artículo 118. Modificación de la Ley 2/2000, de 7 de en"
+    ],
+    [
+      "BOE-A-2003-13471",
+      "title1",
+      "art-7-bis",
+      "Artículo 7 bis. Suspensión del régimen de liberalizació"
     ]
   ],
   "cancelado": [
@@ -105301,6 +105475,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-71",
       "Artículo 71. Modificación del texto articulado de la Le"
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title2",
+      "art-13",
+      "Artículo 13. Causas de denegación."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title4",
+      "art-35",
+      "Artículo 35. Examen y resolución de la oposición."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title6",
+      "art-46",
+      "Artículo 46. Producción de efectos y protección provisi"
     ]
   ],
   "calculen": [
@@ -105799,6 +105991,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-2",
       "Artículo 2. Medidas relativas a la ordenación del perso"
+    ],
+    [
+      "BOE-A-2003-13981",
+      "title5",
+      "art-37",
+      "Artículo 37. Documentación complementaria."
     ]
   ],
   "canalice": [
@@ -108015,6 +108213,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-7",
       "Artículo 7. Comisión de Evaluación del Deporte de Alto "
+    ],
+    [
+      "BOE-A-2003-1050",
+      "title3",
+      "art-9",
+      "Artículo 9. Escritura de constitución."
     ]
   ],
   "campana": [
@@ -112321,6 +112525,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-126",
       "Artículo 126. Modificación de la Ley 4/1989, de 27 de m"
+    ],
+    [
+      "BOE-A-2003-17643",
+      "title1",
+      "art-5",
+      "Artículo 5. Sistema de calificaciones."
     ]
   ],
   "cautelares": [
@@ -116727,6 +116937,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-135",
       "Artículo 135. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title7",
+      "art-64",
+      "Artículo 64. Procedimiento de inscripción."
+    ],
+    [
+      "BOE-A-2003-7744",
+      "title3",
+      "art-8",
+      "Artículo 8. Calificación de la solicitud."
+    ],
+    [
+      "BOE-A-2003-2515",
+      "title1",
+      "art-10",
+      "Artículo 10. Régimen sancionador."
     ]
   ],
   "caracterizacion": [
@@ -118007,6 +118235,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-53",
       "Artículo 53. Integración del personal del Instituto de "
+    ],
+    [
+      "BOE-A-2003-15476",
+      "title2",
+      "art-6",
+      "Artículo 6. Iniciación del procedimiento."
     ]
   ],
   "cancelar": [
@@ -124235,6 +124469,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-2",
       "Artículo 2. Remisión de propuestas de adaptación de los"
+    ],
+    [
+      "BOE-A-2003-13864",
+      "title3",
+      "art-40",
+      "Artículo 40. Infracciones muy graves."
     ]
   ],
   "carbon": [
@@ -129525,6 +129765,30 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-20",
       "Artículo 20. Oferta de empleo público."
+    ],
+    [
+      "BOE-A-2003-3004",
+      "title1",
+      "art-3",
+      "Artículo 3. Documentación técnica."
+    ],
+    [
+      "BOE-A-2003-4785",
+      "title2",
+      "art-8",
+      "Artículo 8. Recolección, extracción de semillas y produ"
+    ],
+    [
+      "BOE-A-2003-4152",
+      "title1",
+      "art-3",
+      "Artículo 3. Documentación técnica."
+    ],
+    [
+      "BOE-A-2003-3835",
+      "title4",
+      "art-6",
+      "Artículo 6. Registro de variedades comerciales."
     ]
   ],
   "calendarios": [
@@ -130737,6 +131001,36 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-112",
       "Artículo 112. Modificación de la Ley 3/2001, de 26 de m"
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-21",
+      "Artículo 21. Lugar de realización de las operaciones."
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-33",
+      "Artículo 33. Exacción del impuesto."
+    ],
+    [
+      "BOE-A-2003-4012",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de actuación de la función inspector"
+    ],
+    [
+      "BOE-A-2003-4012",
+      "title1",
+      "art-4",
+      "Artículo 4. Facultades de los inspectores."
+    ],
+    [
+      "BOE-A-2003-4012",
+      "title1",
+      "art-7",
+      "Artículo 7. Medidas provisionales."
     ]
   ],
   "capturaron": [
@@ -131025,6 +131319,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-4",
       "Artículo 4. Materias primas."
+    ],
+    [
+      "BOE-A-2003-15599",
+      "title1",
+      "articulo-unico-aprobacion-de-la-reglamentacion-tecnico-sanit",
+      "Artículo único. Aprobación de la Reglamentación técnico"
     ]
   ],
   "caucho": [
@@ -131315,6 +131615,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-7",
       "Artículo 7. Accidente durante el transporte."
+    ],
+    [
+      "BOE-A-2003-15797",
+      "title1",
+      "art-7",
+      "Artículo 7. Procedimientos entre graneleros y terminale"
     ]
   ],
   "caduca": [
@@ -135309,6 +135615,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-13",
       "Artículo 13. Modificación de la Ley 19/1994, de 6 de ju"
+    ],
+    [
+      "BOE-A-2003-4151",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación del Real Decreto 772/1999, de "
     ]
   ],
   "castellana": [
@@ -135877,6 +136189,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-12",
       "Artículo 12. Tribunales."
+    ],
+    [
+      "BOE-A-2003-15476",
+      "title1",
+      "art-3",
+      "Artículo 3. Calificación negativa."
     ]
   ],
   "catedraticos": [
@@ -138731,6 +139049,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-37",
       "Artículo 37. Anticipo de gastos de liquidación y satisf"
+    ],
+    [
+      "BOE-A-2003-4012",
+      "title1",
+      "art-7",
+      "Artículo 7. Medidas provisionales."
     ]
   ],
   "califiquen": [
@@ -140647,6 +140971,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-30",
       "Artículo 30. Disolución."
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title3",
+      "art-6",
+      "Artículo 6. Denegaciones."
     ]
   ],
   "cardinal": [
@@ -144355,6 +144691,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-5",
       "Artículo 5. Medidas de seguridad."
+    ],
+    [
+      "BOE-A-2003-15797",
+      "title1",
+      "art-9",
+      "Artículo 9. Reparación de daños sobrevenidos durante la"
     ]
   ],
   "cartografico": [
@@ -145769,6 +146111,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-29",
+      "Artículo 29. Condecoraciones de las Medallas del Ejérci"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-31",
+      "Artículo 31. Insignias de las Medallas del Ejército, Na"
     ]
   ],
   "canalicen": [
@@ -148333,6 +148687,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación de la Ley 29/1987, de 18 de di"
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title4",
+      "art-24",
+      "Artículo 24. Derecho de Prioridad Unionista."
     ]
   ],
   "cambian": [
@@ -152339,6 +152699,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-10",
       "Artículo 10. Oferta por exclusión."
+    ],
+    [
+      "BOE-A-2003-14405",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-24-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 24/1988, de 28"
     ]
   ],
   "cantado": [
@@ -153303,6 +153669,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-7",
       "Artículo 7. Procedimiento de revocación de la declaraci"
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title8",
+      "art-72",
+      "Artículo 72. Efectos de la caducidad."
     ]
   ],
   "capitalizandolas": [
@@ -156149,6 +156521,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-1",
       "Artículo 1. Definición y funciones."
+    ],
+    [
+      "BOE-A-2003-14326",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "cante": [
@@ -160181,6 +160559,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-50",
       "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
+    ],
+    [
+      "BOE-A-2003-7616",
+      "title1",
+      "art-6",
+      "Artículo 6. Acciones de inserción laboral."
     ]
   ],
   "calas": [
@@ -162275,6 +162659,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-34",
       "Artículo 34. Efectos legales en España de las decisione"
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title7",
+      "art-62",
+      "Artículo 62. Responsabilidad del transmitente y del oto"
     ]
   ],
   "causaron": [
@@ -163019,6 +163409,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-9",
       "Artículo 9. Proveedores de servicios de instalación."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title7",
+      "art-62",
+      "Artículo 62. Responsabilidad del transmitente y del oto"
     ]
   ],
   "cancelando": [
@@ -164495,6 +164891,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-6",
       "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2003-13864",
+      "title3",
+      "art-40",
+      "Artículo 40. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "cajetilla": [
@@ -164663,6 +165071,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones y siglas."
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-10",
+      "Artículo 10. Cumplimiento de las condiciones de etiquet"
     ]
   ],
   "cajetillas": [
@@ -165045,6 +165459,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-15",
       "Artículo 15. Exigencias básicas de ahorro de energía (H"
+    ],
+    [
+      "BOE-A-2003-4152",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
     ]
   ],
   "cannabidiol": [
@@ -166199,6 +166619,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-41",
+      "Artículo 41. Acciones, hechos o servicios recompensable"
     ]
   ],
   "caramelos": [
@@ -166557,6 +166983,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title7",
       "art-37",
       "Artículo 37. Iniciación del procedimiento."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title2",
+      "art-10",
+      "Artículo 10. Divulgaciones inocuas."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title3",
+      "art-14",
+      "Artículo 14. Derecho al registro."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title5",
+      "art-44",
+      "Artículo 44. Renovación."
     ]
   ],
   "causahabiencia": [
@@ -169121,6 +169565,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-9",
       "Artículo 9. Conservación y acceso de las publicaciones "
+    ],
+    [
+      "BOE-A-2003-4012",
+      "title1",
+      "art-7",
+      "Artículo 7. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2003-2515",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "canalizados": [
@@ -169407,6 +169863,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-13",
       "Artículo 13. Participación y representación de los func"
+    ],
+    [
+      "BOE-A-2003-4927",
+      "title1",
+      "art-9",
+      "Artículo 9. Consultas."
     ]
   ],
   "cafeteria": [
@@ -173167,6 +173629,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-8",
       "Artículo 8. Adjudicación al Estado de la propiedad de l"
+    ],
+    [
+      "BOE-A-2003-19800",
+      "title2",
+      "art-3",
+      "Artículo 3. Medidas de bienestar animal, profilácticas "
+    ],
+    [
+      "BOE-A-2003-19800",
+      "title2",
+      "art-4",
+      "Artículo 4. Programas."
     ]
   ],
   "cartografias": [
@@ -174147,6 +174621,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title9",
       "art-46",
       "Artículo 46. Infracciones."
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-22",
+      "Artículo 22. Infracciones."
     ]
   ],
   "canalizan": [
@@ -176479,6 +176959,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-3",
       "Artículo 3. Elementos que integran la infraestructura f"
+    ],
+    [
+      "BOE-A-2003-14326",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "canalizarse": [
@@ -179581,6 +180067,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-9",
       "Artículo 9. Obligaciones de los patrones de las embarca"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title2",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación del reglamento."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title9",
+      "art-63",
+      "Artículo 63. Real y Militar Orden de San Hermenegildo y"
     ]
   ],
   "carro": [
@@ -179589,6 +180087,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-14",
       "Artículo 14. Sistemas diseñados para su empleo en fondo"
+    ],
+    [
+      "BOE-A-2003-14326",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "calibre": [
@@ -181473,6 +181977,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "casilla": [
@@ -185081,6 +185591,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title16",
       "art-327",
       "Artículo 327."
+    ],
+    [
+      "BOE-A-2003-15476",
+      "title1",
+      "art-4",
+      "Artículo 4. Sistema de sustituciones."
     ]
   ],
   "castillos": [
@@ -185095,6 +185611,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title15",
       "art-20-11",
       "Artículo 20. Sistema Turia."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-51",
+      "Artículo 51. Descripción común y uso de las condecoraci"
     ]
   ],
   "calificandose": [
@@ -186331,6 +186853,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-5",
       "Artículo 5. Condiciones para la concesión de una autori"
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-9",
+      "Artículo 9. Etiquetado."
     ]
   ],
   "carcinogena": [
@@ -187315,6 +187843,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-11",
       "Artículo 11. Información y formación de los trabajadore"
+    ],
+    [
+      "BOE-A-2003-2515",
+      "title1",
+      "art-5",
+      "Artículo 5. Régimen especial de las instalaciones en la"
     ]
   ],
   "carcinogeno": [
@@ -188513,6 +189047,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-15",
       "Artículo 15. Tolerancia de los resultados."
+    ],
+    [
+      "BOE-A-2003-4247",
+      "title1",
+      "art-1",
+      "Artículo 1. Toma de muestras para el control oficial."
+    ],
+    [
+      "BOE-A-2003-4247",
+      "title1",
+      "art-2",
+      "Artículo 2. Preparación de muestras y métodos de anális"
     ]
   ],
   "catas": [
@@ -192871,6 +193417,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title33",
       "art-505",
       "Artículo 505."
+    ],
+    [
+      "BOE-A-2003-4923",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "capacitarse": [
@@ -194523,6 +195075,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title32",
       "art-13-6",
       "Artículo 13. Distancias entre instalaciones."
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "caligrafos": [
@@ -194573,6 +195131,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title8",
       "art-9-4",
       "Artículo 9. Modelos y tipologías de los precintos."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-29",
+      "Artículo 29. Condecoraciones de las Medallas del Ejérci"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-31",
+      "Artículo 31. Insignias de las Medallas del Ejército, Na"
     ]
   ],
   "carnoso": [
@@ -194681,6 +195251,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-52",
+      "Artículo 52. Descripción de las condecoraciones corresp"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-53",
+      "Artículo 53. Descripción de las condecoraciones corresp"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-54",
+      "Artículo 54. Descripción de las condecoraciones corresp"
     ]
   ],
   "catalizan": [
@@ -195104,6 +195692,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
     ],
     [
       "BOE-A-2006-3377",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-2515",
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
@@ -196963,6 +197557,36 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-123",
       "Artículo 123. Declaración de urgente ocupación de deter"
+    ]
+  ],
+  "calificase": [
+    [
+      "BOE-A-2003-7744",
+      "title3",
+      "art-8",
+      "Artículo 8. Calificación de la solicitud."
+    ]
+  ],
+  "carcinogenicos": [
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-6",
+      "Artículo 6. Evaluación de los peligros para la salud."
+    ]
+  ],
+  "carcinogenica": [
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-3",
+      "Artículo 3. Determinación de las propiedades peligrosas"
     ]
   ]
 };

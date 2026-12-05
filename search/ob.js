@@ -17831,6 +17831,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-94",
       "Artículo 94. Modificación de la Ley 55/1999, de 29 de d"
+    ],
+    [
+      "BOE-A-2003-4923",
+      "title1",
+      "articulo-tercero",
+      "Artículo tercero."
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-20",
+      "Artículo 20. Cláusula de libre de circulación."
     ]
   ],
   "obligacion": [
@@ -30513,6 +30525,24 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-12",
       "Artículo 12. Modificación del Código Civil en materia d"
+    ],
+    [
+      "BOE-A-2003-3004",
+      "title1",
+      "art-2",
+      "Artículo 2. Información obligatoria."
+    ],
+    [
+      "BOE-A-2003-8588",
+      "title4",
+      "art-34",
+      "Artículo 34. Infracciones."
+    ],
+    [
+      "BOE-A-2003-4152",
+      "title1",
+      "art-2",
+      "Artículo 2. Información obligatoria."
     ]
   ],
   "observados": [
@@ -31001,6 +31031,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-17",
       "Artículo 17. Notificación de incidentes y accidentes en"
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title4",
+      "art-30",
+      "Artículo 30. Suspensión de la tramitación: desistimient"
     ]
   ],
   "obrantes": [
@@ -42889,6 +42925,24 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-12",
       "Artículo 12. Junta General."
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title5",
+      "art-28",
+      "Artículo 28. La Junta General."
+    ],
+    [
+      "BOE-A-2003-3004",
+      "title1",
+      "art-2",
+      "Artículo 2. Información obligatoria."
+    ],
+    [
+      "BOE-A-2003-4152",
+      "title1",
+      "art-2",
+      "Artículo 2. Información obligatoria."
     ]
   ],
   "observado": [
@@ -43335,6 +43389,24 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-2",
       "Artículo 2. Prohibiciones."
+    ],
+    [
+      "BOE-A-2003-15797",
+      "title1",
+      "art-6",
+      "Artículo 6. Responsabilidades de los capitanes y de los"
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title4",
+      "art-39",
+      "Artículo 39. Restablecimiento de derechos."
+    ],
+    [
+      "BOE-A-2003-3835",
+      "title3",
+      "art-4",
+      "Artículo 4. Categorías de plantas de vivero."
     ]
   ],
   "obren": [
@@ -44961,6 +45033,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-4",
       "Artículo 4. Las Cortes Generales."
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza jurídica y relaciones con la Adm"
     ]
   ],
   "objeciones": [
@@ -45677,6 +45755,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-41",
       "Artículo 41. Procedimiento de renovación de la autoriza"
+    ],
+    [
+      "BOE-A-2003-8588",
+      "title2",
+      "art-15",
+      "Artículo 15. Informe de evaluación."
+    ],
+    [
+      "BOE-A-2003-8588",
+      "title2",
+      "art-16",
+      "Artículo 16. Régimen de autorización."
     ]
   ],
   "observaciones": [
@@ -48177,6 +48267,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title6",
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2003-17643",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de crédito."
+    ],
+    [
+      "BOE-A-2003-1050",
+      "title3",
+      "art-19",
+      "Artículo 19. Ampliación de prestaciones."
     ]
   ],
   "observara": [
@@ -49721,6 +49823,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-134",
       "Artículo 134. Modificación de la Ley 7/1995, de 23 de m"
+    ],
+    [
+      "BOE-A-2003-1050",
+      "title3",
+      "art-9",
+      "Artículo 9. Escritura de constitución."
+    ],
+    [
+      "BOE-A-2003-6688",
+      "title1",
+      "art-4",
+      "Artículo 4. Procedimiento de incorporación de nuevos u "
     ]
   ],
   "observen": [
@@ -50125,6 +50239,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-16",
       "Artículo 16. Defectos específicos importantes de los co"
+    ],
+    [
+      "BOE-A-2003-4012",
+      "title1",
+      "art-6",
+      "Artículo 6. Actas de inspección."
     ]
   ],
   "obre": [
@@ -51577,6 +51697,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-34",
       "Artículo 34. Procedimiento de renovación."
+    ],
+    [
+      "BOE-A-2003-13981",
+      "title2",
+      "art-10",
+      "Artículo 10. Remisión al Ministerio de Administraciones"
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title7",
+      "art-64",
+      "Artículo 64. Procedimiento de inscripción."
     ]
   ],
   "objetivamente": [
@@ -56129,6 +56261,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title5",
+      "art-39",
+      "Artículo 39. Recursos económicos del colegio."
+    ],
+    [
+      "BOE-A-2003-13812",
+      "title1",
+      "articulo-segundo-modificaciones-de-la-ley-organica-del-poder",
+      "Artículo segundo. Modificaciones de la Ley Orgánica del"
     ]
   ],
   "obedece": [
@@ -57625,6 +57769,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title9",
       "art-73",
       "Artículo 73. Procedimiento de extinción."
+    ],
+    [
+      "BOE-A-2003-8588",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencias de la Administración General d"
     ]
   ],
   "obligaran": [
@@ -61489,6 +61639,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-11",
       "Artículo 11. Ejecución de varias medidas."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title2",
+      "art-13",
+      "Artículo 13. Causas de denegación."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title4",
+      "art-33",
+      "Artículo 33. Motivos de oposición y legitimación para o"
     ]
   ],
   "obligacionista": [
@@ -63665,6 +63827,20 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "oblonga": [
+    [
+      "BOE-A-2003-17107",
+      "title4",
+      "art-16",
+      "Artículo 16. Condecoración de la Cruz de Guerra."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-29",
+      "Artículo 29. Condecoraciones de las Medallas del Ejérci"
     ]
   ]
 };

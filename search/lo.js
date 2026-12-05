@@ -2937,6 +2937,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-4",
       "Artículo 4. Código de identificación personal del Siste"
+    ],
+    [
+      "BOE-A-2003-14326",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "localizacion": [
@@ -6097,6 +6103,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-9",
       "Artículo 9. Limitaciones de la publicidad, promoción y "
+    ],
+    [
+      "BOE-A-2003-17310",
+      "title1",
+      "art-7",
+      "Artículo 7. Expedición del Suplemento Europeo al Título"
     ]
   ],
   "lotes": [
@@ -7470,6 +7482,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
     ],
     [
       "BOE-A-1990-31117",
+      "title3",
+      "art-37",
+      "Artículo 37. Impuesto sobre las Primas de Seguros."
+    ],
+    [
+      "BOE-A-2003-14188",
       "title3",
       "art-37",
       "Artículo 37. Impuesto sobre las Primas de Seguros."
@@ -10599,6 +10617,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-2",
       "Artículo 2. Certificados de profesionalidad que se esta"
+    ],
+    [
+      "BOE-A-2003-4012",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de actuación de la función inspector"
     ]
   ],
   "localizados": [
@@ -11345,6 +11369,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title5",
       "art-129",
       "Artículo 129. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2003-6688",
+      "title1",
+      "art-3",
+      "Artículo 3. Pleno."
     ]
   ],
   "logisticas": [
@@ -12061,6 +12091,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-7",
       "Artículo 7. Diplomados sanitarios."
+    ],
+    [
+      "BOE-A-2003-4924",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación."
+    ],
+    [
+      "BOE-A-2003-4924",
+      "title1",
+      "art-2",
+      "Artículo 2. Relaciones con la Administración General de"
     ]
   ],
   "log": [
@@ -13647,6 +13689,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title5",
       "art-52",
       "Artículo 52. Reglas de funcionamiento de equipos e inst"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title4",
+      "art-16",
+      "Artículo 16. Condecoración de la Cruz de Guerra."
     ]
   ],
   "logros": [
@@ -16779,6 +16827,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title5",
       "art-112",
       "Artículo 112. Modificación de la Ley 3/2001, de 26 de m"
+    ],
+    [
+      "BOE-A-2003-4012",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de actuación de la función inspector"
+    ],
+    [
+      "BOE-A-2003-4012",
+      "title1",
+      "art-7",
+      "Artículo 7. Medidas provisionales."
     ]
   ],
   "logrono": [
@@ -17319,6 +17379,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-15",
       "Artículo 15. Presiones sobre las masas de agua superfic"
+    ],
+    [
+      "BOE-A-2003-15797",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "locucion": [
@@ -19245,6 +19311,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-3",
       "Artículo 3. Clasificación e indicación de los productos"
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title4",
+      "art-21",
+      "Artículo 21. Requisitos de la solicitud."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title4",
+      "art-22",
+      "Artículo 22. Solicitudes múltiples."
     ]
   ],
   "loja": [
@@ -19309,6 +19387,14 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ]
+  ],
+  "lode": [
+    [
+      "BOE-A-2003-4927",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza."
     ]
   ]
 };

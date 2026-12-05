@@ -10573,6 +10573,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-39",
       "Artículo 39. Medidas de control especial."
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title5",
+      "art-41",
+      "Artículo 41. Liquidación de bienes."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title6",
+      "art-53",
+      "Artículo 53. Acciones civiles que puede ejercitar el ti"
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title6",
+      "art-55",
+      "Artículo 55. Cálculo de los daños y perjuicios e indemn"
     ]
   ],
   "certificado": [
@@ -13159,6 +13177,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-1",
       "Artículo 1. Objeto de la ley y definiciones."
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-8",
+      "Artículo 8. Domicilio fiscal y residencia habitual."
     ]
   ],
   "cerdas": [
@@ -14843,6 +14867,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-9",
       "Artículo 9. Pequeños agricultores."
+    ],
+    [
+      "BOE-A-2003-4929",
+      "title1",
+      "art-1",
+      "Artículo 1. Toma de muestras para el control oficial."
+    ],
+    [
+      "BOE-A-2003-4929",
+      "title1",
+      "art-2",
+      "Artículo 2. Preparación de muestras y métodos de anális"
     ]
   ],
   "cebo": [
@@ -18573,6 +18609,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-11",
       "Artículo 11. Daños sufridos accidentalmente por los con"
+    ],
+    [
+      "BOE-A-2003-15797",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos relacionados con la aptitud de l"
     ]
   ],
   "certificar": [
@@ -28881,6 +28923,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-44",
       "Artículo 44. Programa de fomento del empleo para el año"
+    ],
+    [
+      "BOE-A-2003-15411",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
     ]
   ],
   "cesar": [
@@ -40367,6 +40415,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-124",
       "Artículo 124. Facultades de los servicios de inspección"
+    ],
+    [
+      "BOE-A-2003-4012",
+      "title1",
+      "art-4",
+      "Artículo 4. Facultades de los inspectores."
     ]
   ],
   "certificada": [
@@ -41579,6 +41633,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-72",
       "Artículo 72. Efectos de la cancelación."
+    ],
+    [
+      "BOE-A-2003-14326",
+      "title1",
+      "art-5",
+      "Artículo 5. Instalación y puesta en servicio."
     ]
   ],
   "centralizados": [
@@ -41719,6 +41779,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-18",
       "Artículo 18. Registro de Control Metrológico."
+    ],
+    [
+      "BOE-A-2003-6380",
+      "title1",
+      "art-4",
+      "Artículo 4. Tramitación de las ayudas sociales."
+    ],
+    [
+      "BOE-A-2003-6380",
+      "title1",
+      "art-7",
+      "Artículo 7. Comisión de Evaluación."
     ]
   ],
   "cederan": [
@@ -45421,6 +45493,36 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-3",
       "Artículo 3. Iniciativas subvencionables."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title4",
+      "art-13",
+      "Artículo 13. Derechos y distinciones."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-25",
+      "Artículo 25. Derechos y distinciones."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-47",
+      "Artículo 47. Derechos y distinciones comunes a todas la"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title7",
+      "art-59",
+      "Artículo 59. Derechos inherentes a la Citación como dis"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title8",
+      "art-62",
+      "Artículo 62. Derechos inherentes a la Mención honorífic"
     ]
   ],
   "cesen": [
@@ -46059,6 +46161,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-10",
       "Artículo 10. Decano."
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-43",
+      "Artículo 43. Discrepancias y cambio de domicilio fiscal"
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title6",
+      "art-54",
+      "Artículo 54. Presupuestos de la indemnización de daños "
     ]
   ],
   "cerramientos": [
@@ -47179,6 +47293,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-15",
       "Artículo 15. Modificación de la Ley 39/1988, de 28 de d"
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title4",
+      "art-65",
+      "Artículo 65. Ajustes por impuestos indirectos."
     ]
   ],
   "ceremonias": [
@@ -50411,6 +50531,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-12",
       "Artículo 12. Aplicación del régimen de mecenazgo priori"
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title4",
+      "art-60",
+      "Artículo 60. Índice de actualización."
+    ],
+    [
+      "BOE-A-2003-7616",
+      "title1",
+      "art-2",
+      "Artículo 2. Requisitos."
     ]
   ],
   "centesima": [
@@ -51381,6 +51513,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title14",
       "art-61",
       "Artículo 61. Períodos electorales."
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title4",
+      "art-18",
+      "Artículo 18. Elecciones de los miembros."
+    ],
+    [
+      "BOE-A-2003-1050",
+      "title5",
+      "art-38",
+      "Artículo 38. Régimen de funcionamiento."
     ]
   ],
   "censal": [
@@ -51941,6 +52085,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-6",
       "Artículo 6. Tramitación del documento único electrónico"
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-46",
+      "Artículo 46. Obligaciones de información."
+    ],
+    [
+      "BOE-A-2003-13981",
+      "title1",
+      "art-4",
+      "Artículo 4. Encuesta de Infraestructura y Equipamientos"
     ]
   ],
   "centrara": [
@@ -54375,6 +54531,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-6",
       "Artículo 6. Actuaciones de la autoridad competente."
+    ],
+    [
+      "BOE-A-2003-10289",
+      "title1",
+      "art-9",
+      "Artículo 9. Comisión de Vigilancia de Actividades de Fi"
     ]
   ],
   "censales": [
@@ -55185,6 +55347,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones de los proyectos."
+    ],
+    [
+      "BOE-A-2003-8588",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "cesce": [
@@ -58201,6 +58369,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-7",
       "Artículo 7. Comisión mixta."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title7",
+      "art-60",
+      "Artículo 60. Licencias."
     ]
   ],
   "centralizado": [
@@ -58759,6 +58933,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-7",
       "Artículo 7. De la colegiación."
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-8",
+      "Artículo 8. Envasado."
     ]
   ],
   "centrada": [
@@ -58815,6 +58995,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-7",
       "Artículo 7. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-53",
+      "Artículo 53. Descripción de las condecoraciones corresp"
     ]
   ],
   "cercanos": [
@@ -61343,6 +61529,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-14",
       "Artículo 14. Control según el artículo VI del Convenio "
+    ],
+    [
+      "BOE-A-2003-15797",
+      "title1",
+      "art-6",
+      "Artículo 6. Responsabilidades de los capitanes y de los"
     ]
   ],
   "cepas": [
@@ -61483,6 +61675,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title10",
       "art-111",
       "Artículo 111. Cuantía."
+    ],
+    [
+      "BOE-A-2003-13864",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-3835",
+      "title3",
+      "art-3",
+      "Artículo 3. Definiciones de plantas de vivero."
     ]
   ],
   "centra": [
@@ -63001,6 +63205,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-11",
       "Artículo 11. Concepto y delimitación."
+    ],
+    [
+      "BOE-A-2003-8588",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-8588",
+      "title2",
+      "art-5",
+      "Artículo 5. Concepto y delimitación."
     ]
   ],
   "ceguera": [
@@ -63203,6 +63419,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-11",
       "Artículo 11. Concepto y delimitación."
+    ],
+    [
+      "BOE-A-2003-8588",
+      "title2",
+      "art-5",
+      "Artículo 5. Concepto y delimitación."
     ]
   ],
   "certifican": [
@@ -63583,6 +63805,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-61",
       "Artículo 61. Normas relativas al desarrollo de la activ"
+    ],
+    [
+      "BOE-A-2003-3835",
+      "title6",
+      "art-15",
+      "Artículo 15. Precintado."
     ]
   ],
   "cestas": [
@@ -63775,6 +64003,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-4",
       "Artículo 4. Beneficiarios."
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title4",
+      "art-21",
+      "Artículo 21. Del Presidente."
     ]
   ],
   "cepilleria": [
@@ -66887,6 +67121,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-15",
       "Artículo 15. Declaraciones y estadísticas."
+    ],
+    [
+      "BOE-A-2003-3835",
+      "title3",
+      "art-2",
+      "Artículo 2. Definiciones generales."
     ]
   ],
   "cercioraran": [
@@ -67087,6 +67327,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title22",
       "art-471",
       "Art. 471."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title4",
+      "art-12",
+      "Artículo 12. Publicación de la concesión e imposición d"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-24",
+      "Artículo 24. Publicación de la concesión e imposición d"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-46",
+      "Artículo 46. Publicación de las recompensas e imposició"
     ]
   ],
   "ceseden": [

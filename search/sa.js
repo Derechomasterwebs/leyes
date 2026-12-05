@@ -13073,6 +13073,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-7",
       "Artículo 7. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2003-13864",
+      "title3",
+      "art-41",
+      "Artículo 41. Responsabilidad por las infracciones."
     ]
   ],
   "salido": [
@@ -29573,6 +29579,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-37",
       "Artículo 37. Régimen general de funcionamiento de los ó"
+    ],
+    [
+      "BOE-A-2003-13812",
+      "title1",
+      "articulo-segundo-modificaciones-de-la-ley-organica-del-poder",
+      "Artículo segundo. Modificaciones de la Ley Orgánica del"
     ]
   ],
   "salario": [
@@ -31715,6 +31727,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-30",
       "Artículo 30. Retribuciones del personal de la Seguridad"
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-12",
+      "Artículo 12. Retenciones e ingresos a cuenta por rendim"
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-38",
+      "Artículo 38. Exacción por la Comunidad Foral de Navarra"
     ]
   ],
   "satisfechas": [
@@ -33513,6 +33537,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-33",
       "Artículo 33. Beneficios de la liquidación."
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-28",
+      "Artículo 28. Normativa aplicable y exacción del Impuest"
     ]
   ],
   "satisfechos": [
@@ -36163,6 +36193,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-46",
       "Artículo 46. Principios generales."
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title6",
+      "art-43",
+      "Artículo 43. Faltas."
     ]
   ],
   "satisfactoria": [
@@ -38693,6 +38729,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
       "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2003-4785",
+      "title5",
+      "art-13",
+      "Artículo 13. Prohibiciones a la comercialización."
     ]
   ],
   "sanitario": [
@@ -45669,6 +45711,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-12",
       "Artículo 12. Impuesto General Indirecto Canario y Arbit"
+    ],
+    [
+      "BOE-A-2003-13864",
+      "title3",
+      "art-39",
+      "Artículo 39. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-10",
+      "Artículo 10. Cumplimiento de las condiciones de etiquet"
     ]
   ],
   "sake": [
@@ -46793,6 +46847,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title6",
+      "art-42",
+      "Artículo 42. Régimen disciplinario."
+    ],
+    [
+      "BOE-A-2003-2515",
+      "title1",
+      "art-10",
+      "Artículo 10. Régimen sancionador."
     ]
   ],
   "satisfara": [
@@ -47059,6 +47125,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "articulo-decimosexto-liquidacion-anticipada",
       "Artículo decimosexto. Liquidación anticipada."
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-38",
+      "Artículo 38. Exacción por la Comunidad Foral de Navarra"
     ]
   ],
   "sano": [
@@ -49361,6 +49433,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title7",
       "art-28",
       "Artículo 28. Competencias de la Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2003-10289",
+      "title1",
+      "art-6",
+      "Artículo 6. Supervisión y régimen sancionador."
     ]
   ],
   "sabados": [
@@ -50955,6 +51033,42 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-43",
       "Artículo 43. Libre circulación y cláusula de salvaguard"
+    ],
+    [
+      "BOE-A-2003-13471",
+      "title1",
+      "art-4",
+      "Artículo 4. Cláusulas de salvaguardia."
+    ],
+    [
+      "BOE-A-2003-13471",
+      "title1",
+      "art-6",
+      "Artículo 6. Autorizaciones sobre actos, negocios, trans"
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title6",
+      "art-52",
+      "Artículo 52. Posibilidad de ejercitar acciones civiles "
+    ],
+    [
+      "BOE-A-2003-8588",
+      "title2",
+      "art-13",
+      "Artículo 13. Concepto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-8588",
+      "title2",
+      "art-17",
+      "Artículo 17. Libre circulación y cláusula de salvaguard"
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-21",
+      "Artículo 21. Cláusula de salvaguardia."
     ]
   ],
   "salubridad": [
@@ -52789,6 +52903,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2003-4012",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de actuación de la función inspector"
+    ],
+    [
+      "BOE-A-2003-4012",
+      "title1",
+      "art-6",
+      "Artículo 6. Actas de inspección."
     ]
   ],
   "saludables": [
@@ -53195,6 +53321,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-31",
       "Artículo 31. Normas concursales."
+    ],
+    [
+      "BOE-A-2003-13864",
+      "title3",
+      "art-44",
+      "Artículo 44. Graduación de las sanciones."
     ]
   ],
   "sad": [
@@ -54557,6 +54689,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-63",
       "Artículo 63. Buques de servicios de puerto de la clase "
+    ],
+    [
+      "BOE-A-2003-13864",
+      "title3",
+      "art-40",
+      "Artículo 40. Infracciones muy graves."
     ]
   ],
   "sabor": [
@@ -55085,6 +55223,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-43",
       "Artículo 43. Permisos ordinarios y extraordinarios."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-28",
+      "Artículo 28. Derechos, honores y distinciones."
     ]
   ],
   "saben": [
@@ -55973,6 +56117,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-35",
       "Artículo 35. Informe de la Comisión de Garantías para l"
+    ],
+    [
+      "BOE-A-2003-19800",
+      "title2",
+      "art-4",
+      "Artículo 4. Programas."
     ]
   ],
   "sanas": [
@@ -56693,6 +56843,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-7",
       "Artículo 7. Condiciones en la ejecución de las obras."
+    ],
+    [
+      "BOE-A-2003-4785",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-4785",
+      "title2",
+      "art-3",
+      "Artículo 3. Autorización de los materiales de base."
+    ],
+    [
+      "BOE-A-2003-4785",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos de los materiales forestales de "
     ]
   ],
   "salvadas": [
@@ -61713,6 +61881,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-7",
       "Artículo 7. Indicaciones facultativas para la categoría"
+    ],
+    [
+      "BOE-A-2003-13864",
+      "title1",
+      "art-10",
+      "Artículo 10. Aumento artificial de la graduación alcohó"
     ]
   ],
   "saludo": [
@@ -63045,6 +63219,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-59-bis",
       "Artículo 59 bis. Víctimas de la trata de seres humanos."
+    ],
+    [
+      "BOE-A-2003-13981",
+      "title4",
+      "art-20",
+      "Artículo 20. Objetivos."
     ]
   ],
   "sacramental": [
@@ -65105,6 +65285,14 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ]
+  ],
+  "sarmientos": [
+    [
+      "BOE-A-2003-3835",
+      "title3",
+      "art-3",
+      "Artículo 3. Definiciones de plantas de vivero."
     ]
   ]
 };

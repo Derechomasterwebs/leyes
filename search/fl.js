@@ -1155,6 +1155,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-6",
       "Artículo 6. Tramitación del documento único electrónico"
+    ],
+    [
+      "BOE-A-2003-15797",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "fletes": [
@@ -2863,6 +2869,36 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-5",
       "Artículo 5. Actuaciones en relación con la Política Agr"
+    ],
+    [
+      "BOE-A-2003-15365",
+      "title1",
+      "art-2",
+      "Artículo 2. Objeto."
+    ],
+    [
+      "BOE-A-2003-15365",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos."
+    ],
+    [
+      "BOE-A-2003-15365",
+      "title2",
+      "art-7",
+      "Artículo 7. Criterios generales para flexibilizar la du"
+    ],
+    [
+      "BOE-A-2003-15365",
+      "title2",
+      "art-8",
+      "Artículo 8. Procedimiento general para flexibilizar la "
+    ],
+    [
+      "BOE-A-2003-15365",
+      "title3",
+      "art-9",
+      "Artículo 9. Criterios generales para flexibilizar la du"
     ]
   ],
   "flexibilidad": [
@@ -5023,6 +5059,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-6",
       "Artículo 6. Restricciones a las medidas obligatorias."
+    ],
+    [
+      "BOE-A-2003-13864",
+      "title3",
+      "art-40",
+      "Artículo 40. Infracciones muy graves."
     ]
   ],
   "flagrante": [
@@ -8485,6 +8527,30 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title5",
       "art-14",
       "Artículo 14. Personas sujetas a medidas de flexibilizac"
+    ],
+    [
+      "BOE-A-2003-15365",
+      "title1",
+      "art-6",
+      "Artículo 6. Registro de las medidas de flexibilización "
+    ],
+    [
+      "BOE-A-2003-15365",
+      "title2",
+      "art-7",
+      "Artículo 7. Criterios generales para flexibilizar la du"
+    ],
+    [
+      "BOE-A-2003-15365",
+      "title2",
+      "art-8",
+      "Artículo 8. Procedimiento general para flexibilizar la "
+    ],
+    [
+      "BOE-A-2003-15365",
+      "title3",
+      "art-9",
+      "Artículo 9. Criterios generales para flexibilizar la du"
     ]
   ],
   "flexibles": [
@@ -9791,6 +9857,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-9",
       "Artículo 9. Etiquetado y publicidad."
+    ],
+    [
+      "BOE-A-2003-2515",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "fluyentes": [
@@ -12001,6 +12073,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-30",
+      "Artículo 30. Condecoraciones de las Medallas del Ejérci"
     ]
   ],
   "florones": [
@@ -12293,6 +12371,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-6",
       "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2003-3835",
+      "title2",
+      "art-1",
+      "Artículo 1. Ambito de aplicación."
     ]
   ],
   "floricultor": [
@@ -12333,6 +12417,14 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ]
+  ],
+  "flecos": [
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-30",
+      "Artículo 30. Condecoraciones de las Medallas del Ejérci"
     ]
   ]
 };

@@ -16623,6 +16623,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-43",
       "Artículo 43. Cifrado en las redes y servicios de comuni"
+    ],
+    [
+      "BOE-A-2003-4151",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Real Decreto 263/1996, de "
     ]
   ],
   "ciclos": [
@@ -28945,6 +28951,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-57",
       "Artículo 57. Delegados provinciales, territoriales o in"
+    ],
+    [
+      "BOE-A-2003-4923",
+      "title1",
+      "articulo-cuarto",
+      "Artículo cuarto."
     ]
   ],
   "circunscripcion": [
@@ -32085,6 +32097,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2003-6380",
+      "title1",
+      "art-7",
+      "Artículo 7. Comisión de Evaluación."
     ]
   ],
   "circulares": [
@@ -34837,6 +34855,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "articulo-decimotercero-fomento-de-energias-renovables",
       "Artículo decimotercero. Fomento de energías renovables."
+    ],
+    [
+      "BOE-A-2003-13471",
+      "title1",
+      "art-7-bis",
+      "Artículo 7 bis. Suspensión del régimen de liberalizació"
+    ],
+    [
+      "BOE-A-2003-3004",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-4152",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
     ]
   ],
   "cinematograficas": [
@@ -39125,6 +39161,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "articulo-vigesimo-contratacion-a-plazo-de-energia-electrica",
       "Artículo vigésimo. Contratación a plazo de energía eléc"
+    ],
+    [
+      "BOE-A-2003-13864",
+      "title3",
+      "art-41",
+      "Artículo 41. Responsabilidad por las infracciones."
     ]
   ],
   "circos": [
@@ -39175,6 +39217,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-5",
       "Artículo 5. Excepciones a las garantías que deben prese"
+    ],
+    [
+      "BOE-A-2003-19800",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "ciclomotores": [
@@ -39795,6 +39843,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-71",
       "Artículo 71. Modificación del texto articulado de la Le"
+    ],
+    [
+      "BOE-A-2003-6688",
+      "title1",
+      "art-3",
+      "Artículo 3. Pleno."
     ]
   ],
   "cinegeticas": [
@@ -41967,6 +42021,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-30",
       "Artículo 30. Medidas de protección."
+    ],
+    [
+      "BOE-A-2003-12099",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "cifrada": [
@@ -42277,6 +42337,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-54",
+      "Artículo 54. Descripción de las condecoraciones corresp"
     ]
   ],
   "cinematografia": [
@@ -44927,6 +44993,36 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-1412",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-1412",
+      "title1",
+      "art-2",
+      "Artículo 2. Reconocimiento de normas técnicas equivalen"
+    ],
+    [
+      "BOE-A-2003-1412",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos que deben cumplir los vehículos "
+    ],
+    [
+      "BOE-A-2003-1412",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos que deben cumplir los contenedor"
+    ],
+    [
+      "BOE-A-2003-1412",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos que deben cumplir los vagones ci"
     ]
   ],
   "cisterna": [
@@ -45385,6 +45481,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-1412",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-1412",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos que deben cumplir los vehículos "
     ]
   ],
   "circularan": [
@@ -47029,6 +47137,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-11",
       "Artículo 11. Equipos de respuesta a incidentes de segur"
+    ],
+    [
+      "BOE-A-2003-13471",
+      "title1",
+      "art-7-bis",
+      "Artículo 7 bis. Suspensión del régimen de liberalizació"
     ]
   ],
   "circulada": [
@@ -47931,6 +48045,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-5",
       "Artículo 5. Medidas obligatorias."
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-6",
+      "Artículo 6. Evaluación de los peligros para la salud."
     ]
   ],
   "cin": [
@@ -48109,6 +48229,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-2",
       "Artículo 2. Bonificación en las facturas domésticas."
+    ],
+    [
+      "BOE-A-2003-15237",
+      "title2",
+      "art-10",
+      "Artículo 10. Archivo Judicial Central."
     ]
   ],
   "cic": [
@@ -48381,6 +48507,72 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title7",
       "art-62",
       "Artículo 62. Descripción de las condecoraciones."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title4",
+      "art-16",
+      "Artículo 16. Condecoración de la Cruz de Guerra."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title4",
+      "art-18",
+      "Artículo 18. Pasador de la Cruz de Guerra."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-28",
+      "Artículo 28. Derechos, honores y distinciones."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-29",
+      "Artículo 29. Condecoraciones de las Medallas del Ejérci"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-30",
+      "Artículo 30. Condecoraciones de las Medallas del Ejérci"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-32",
+      "Artículo 32. Pasadores de las Medallas del Ejército, Na"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-51",
+      "Artículo 51. Descripción común y uso de las condecoraci"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-52",
+      "Artículo 52. Descripción de las condecoraciones corresp"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-53",
+      "Artículo 53. Descripción de las condecoraciones corresp"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-54",
+      "Artículo 54. Descripción de las condecoraciones corresp"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-56",
+      "Artículo 56. Pasadores de las Cruces del Mérito Militar"
     ]
   ],
   "circundado": [
@@ -48699,6 +48891,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación del Real Decreto 823/2008, de "
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-8",
+      "Artículo 8. Envasado."
     ]
   ],
   "ciemat": [
@@ -48787,6 +48985,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-131",
       "Artículo 131. La Sección de candidatos distintos de las"
+    ],
+    [
+      "BOE-A-2003-19800",
+      "title2",
+      "art-6",
+      "Artículo 6. Registro de especies y ejemplares."
     ]
   ],
   "circunscrito": [
@@ -49633,6 +49837,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-71",
       "Artículo 71. Modificación del texto articulado de la Le"
+    ],
+    [
+      "BOE-A-2003-6688",
+      "title1",
+      "art-3",
+      "Artículo 3. Pleno."
     ]
   ],
   "circunstanciales": [
@@ -53315,6 +53525,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-25",
       "Artículo 25."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title2",
+      "art-9",
+      "Artículo 9. Accesibilidad al público."
     ]
   ],
   "circense": [
@@ -55015,6 +55231,28 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-1",
       "Artículo 1. Departamentos ministeriales competentes."
+    ]
+  ],
+  "cinabrio": [
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-29",
+      "Artículo 29. Condecoraciones de las Medallas del Ejérci"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-31",
+      "Artículo 31. Insignias de las Medallas del Ejército, Na"
+    ]
+  ],
+  "circundando": [
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-29",
+      "Artículo 29. Condecoraciones de las Medallas del Ejérci"
     ]
   ]
 };

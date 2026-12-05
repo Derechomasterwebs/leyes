@@ -781,6 +781,96 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title1",
       "art-4",
       "Artículo 4. Procedimiento de expedición."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title2",
+      "art-1",
+      "Artículo 1. Recompensas militares."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title4",
+      "art-16",
+      "Artículo 16. Condecoración de la Cruz de Guerra."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-35",
+      "Artículo 35. Distintivos de estas recompensas."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-42",
+      "Artículo 42. Objeto de estas recompensas."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-43",
+      "Artículo 43. Acciones, hechos o servicios recompensable"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-44",
+      "Artículo 44. Iniciación e instrucción."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-46",
+      "Artículo 46. Publicación de las recompensas e imposició"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-50",
+      "Artículo 50. Derechos de las Cruces del Mérito Militar,"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-51",
+      "Artículo 51. Descripción común y uso de las condecoraci"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-52",
+      "Artículo 52. Descripción de las condecoraciones corresp"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-53",
+      "Artículo 53. Descripción de las condecoraciones corresp"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-54",
+      "Artículo 54. Descripción de las condecoraciones corresp"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title8",
+      "art-62",
+      "Artículo 62. Derechos inherentes a la Mención honorífic"
+    ],
+    [
+      "BOE-A-2003-15240",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2003-15240",
+      "title1",
+      "art-2",
+      "Artículo 2. Etiquetado."
     ]
   ],
   "blanqueo": [
@@ -2311,6 +2401,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-10289",
+      "title1",
+      "art-4",
+      "Artículo 4. Personas y entidades obligadas."
     ]
   ],
   "blanca": [
@@ -2535,6 +2631,24 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-52",
+      "Artículo 52. Descripción de las condecoraciones corresp"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-54",
+      "Artículo 54. Descripción de las condecoraciones corresp"
+    ],
+    [
+      "BOE-A-2003-3835",
+      "title6",
+      "art-16",
+      "Artículo 16. Etiquetado."
     ]
   ],
   "bloqueo": [
@@ -3131,6 +3245,36 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title8",
       "art-99",
       "Artículo 99. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2003-10289",
+      "title1",
+      "art-1",
+      "Artículo 1. Bloqueo de transacciones y movimientos de c"
+    ],
+    [
+      "BOE-A-2003-10289",
+      "title1",
+      "art-2",
+      "Artículo 2. Adopción de los acuerdos por la Comisión de"
+    ],
+    [
+      "BOE-A-2003-10289",
+      "title1",
+      "art-3",
+      "Artículo 3. Control jurisdiccional."
+    ],
+    [
+      "BOE-A-2003-10289",
+      "title1",
+      "art-4",
+      "Artículo 4. Personas y entidades obligadas."
+    ],
+    [
+      "BOE-A-2003-10289",
+      "title1",
+      "art-9",
+      "Artículo 9. Comisión de Vigilancia de Actividades de Fi"
     ]
   ],
   "bloque": [
@@ -4383,6 +4527,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title1",
       "art-2",
       "Artículo 2. Delimitación del ámbito territorial de las "
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-54",
+      "Artículo 54. Descripción de las condecoraciones corresp"
     ]
   ],
   "blandas": [
@@ -4441,6 +4591,18 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title1",
       "art-2",
       "Artículo 2. Indicaciones facultativas para la categoría"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-54",
+      "Artículo 54. Descripción de las condecoraciones corresp"
+    ],
+    [
+      "BOE-A-2003-13864",
+      "title1",
+      "art-11",
+      "Artículo 11. Mezclas de tipos de vinos."
     ]
   ],
   "bloquearan": [
@@ -4561,6 +4723,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title2",
       "art-5",
       "Artículo 5. Período de conservación de los datos."
+    ],
+    [
+      "BOE-A-2003-10289",
+      "title1",
+      "art-4",
+      "Artículo 4. Personas y entidades obligadas."
     ]
   ],
   "blockchain": [
@@ -4723,6 +4891,30 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title1",
       "art-8",
       "Artículo 8. Gastos y actividades subvencionables."
+    ],
+    [
+      "BOE-A-2003-15797",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-15797",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos relacionados con la aptitud de l"
+    ],
+    [
+      "BOE-A-2003-15797",
+      "title1",
+      "art-6",
+      "Artículo 6. Responsabilidades de los capitanes y de los"
+    ],
+    [
+      "BOE-A-2003-15797",
+      "title1",
+      "art-7",
+      "Artículo 7. Procedimientos entre graneleros y terminale"
     ]
   ],
   "blow": [
@@ -4797,6 +4989,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title8",
       "art-186",
       "Artículo 186."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title2",
+      "art-13",
+      "Artículo 13. Causas de denegación."
     ]
   ],
   "blancura": [
@@ -5001,6 +5199,18 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title3",
       "art-18",
       "Artículo 18. Presentación de candidaturas para la elecc"
+    ],
+    [
+      "BOE-A-2003-10289",
+      "title1",
+      "art-1",
+      "Artículo 1. Bloqueo de transacciones y movimientos de c"
+    ],
+    [
+      "BOE-A-2003-10289",
+      "title1",
+      "art-4",
+      "Artículo 4. Personas y entidades obligadas."
     ]
   ],
   "bloqueables": [
@@ -5057,6 +5267,14 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "blecimiento": [
+    [
+      "BOE-A-2003-13615",
+      "title4",
+      "art-20",
+      "Artículo 20. Presentación de la solicitud."
     ]
   ]
 };

@@ -1357,6 +1357,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title1",
       "art-4",
       "Artículo 4. Materias primas."
+    ],
+    [
+      "BOE-A-2003-15599",
+      "title1",
+      "articulo-unico-aprobacion-de-la-reglamentacion-tecnico-sanit",
+      "Artículo único. Aprobación de la Reglamentación técnico"
     ]
   ],
   "chafarinas": [
@@ -1801,6 +1807,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title2",
       "art-9",
       "Artículo 9. Expulsión de gases residuales por chimenea."
+    ],
+    [
+      "BOE-A-2003-2515",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "chapoteo": [

@@ -247,6 +247,12 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title3",
       "art-23",
       "Artículo 23. Fines y contenido de los planes."
+    ],
+    [
+      "BOE-A-2003-12099",
+      "title2",
+      "art-4",
+      "Artículo 4. Evaluación de los riesgos de explosión."
     ]
   ],
   "globales": [
@@ -3273,6 +3279,30 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ]
+  ],
+  "gloriosa": [
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-24",
+      "Artículo 24. Publicación de la concesión e imposición d"
+    ]
+  ],
+  "glicidilicos": [
+    [
+      "BOE-A-2003-4928",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
+    ]
+  ],
+  "glh": [
+    [
+      "BOE-A-2003-2515",
+      "title1",
+      "art-5",
+      "Artículo 5. Régimen especial de las instalaciones en la"
     ]
   ]
 };

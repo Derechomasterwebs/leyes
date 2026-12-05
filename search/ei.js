@@ -577,6 +577,12 @@ window.BOE_SEARCH_SHARDS["ei"] = {
       "title6",
       "art-17",
       "Artículo 17. Confidencialidad de ingredientes."
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "eidas": [

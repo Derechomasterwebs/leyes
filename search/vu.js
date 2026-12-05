@@ -331,6 +331,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title4",
       "art-19",
       "Artículo 19. Condiciones."
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title7",
+      "art-49",
+      "Artículo 49. Nulidad de los actos de los órganos colegi"
     ]
   ],
   "vulnerar": [
@@ -531,6 +537,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title2",
       "art-11",
       "Artículo 11. Funciones de los Jefes de Distritos Maríti"
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title5",
+      "art-29",
+      "Artículo 29. Competencias de la Junta General."
     ]
   ],
   "vulnerado": [
@@ -1027,6 +1039,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title1",
       "art-10",
       "Artículo 10. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-43",
+      "Artículo 43. Discrepancias y cambio de domicilio fiscal"
     ]
   ],
   "vulnera": [
@@ -7915,6 +7933,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title22",
       "art-466",
       "Art. 466."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-24",
+      "Artículo 24. Publicación de la concesión e imposición d"
     ]
   ],
   "vuestros": [

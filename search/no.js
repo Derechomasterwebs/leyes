@@ -13165,6 +13165,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-129",
       "Artículo 129. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2003-17643",
+      "title1",
+      "art-5",
+      "Artículo 5. Sistema de calificaciones."
     ]
   ],
   "notorio": [
@@ -18527,6 +18533,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title6",
       "art-41",
       "Artículo 41. Procedimiento de inscripción."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title7",
+      "art-64",
+      "Artículo 64. Procedimiento de inscripción."
     ]
   ],
   "notificacion": [
@@ -24505,6 +24517,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-56",
       "Artículo 56. Informaciones."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-22",
+      "Artículo 22. Instrucción."
+    ],
+    [
+      "BOE-A-2003-10289",
+      "title1",
+      "art-3",
+      "Artículo 3. Control jurisdiccional."
     ]
   ],
   "notaria": [
@@ -36831,6 +36855,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "articulo-unico-nomenclatura-y-catalogo",
       "Artículo único. Nomenclatura y catálogo."
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-9",
+      "Artículo 9. Etiquetado."
     ]
   ],
   "normativos": [
@@ -38883,6 +38913,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "articulo-decimoctavo-aranceles-registrales-y-notariales",
       "Artículo decimoctavo. Aranceles registrales y notariale"
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-38",
+      "Artículo 38. Exacción por la Comunidad Foral de Navarra"
     ]
   ],
   "nombrarle": [
@@ -42789,6 +42825,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-14",
       "Artículo 14. Accidentes."
+    ],
+    [
+      "BOE-A-2003-15476",
+      "title2",
+      "art-6",
+      "Artículo 6. Iniciación del procedimiento."
     ]
   ],
   "normalizados": [
@@ -45287,6 +45329,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-37",
       "Artículo 37. Régimen general de funcionamiento de los ó"
+    ],
+    [
+      "BOE-A-2003-14326",
+      "title1",
+      "art-7",
+      "Artículo 7. Utilización."
     ]
   ],
   "notificados": [
@@ -48789,6 +48837,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "articulo-noveno-cotizacion-de-los-trabajadores-por-cuenta-pr",
       "Artículo noveno. Cotización de los trabajadores por cue"
+    ],
+    [
+      "BOE-A-2003-4923",
+      "title1",
+      "articulo-quinto",
+      "Artículo quinto."
     ]
   ],
   "nonies": [
@@ -52883,6 +52937,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-23",
       "Artículo 23. Modificaciones de la autorización por razo"
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title7",
+      "art-58",
+      "Artículo 58. Régimen de cotitularidad."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title7",
+      "art-64",
+      "Artículo 64. Procedimiento de inscripción."
     ]
   ],
   "nomenclator": [
@@ -53645,6 +53711,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-1",
       "Artículo 1. Régimen de autorización y registro de las e"
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title4",
+      "art-41",
+      "Artículo 41. Revisión de los actos en vía administrativ"
     ]
   ],
   "nocivos": [
@@ -54283,6 +54355,42 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-7",
       "Artículo 7. Coordinación."
+    ],
+    [
+      "BOE-A-2003-4785",
+      "title6",
+      "art-17",
+      "Artículo 17. Condiciones fitosanitarias de los material"
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-9",
+      "Artículo 9. Etiquetado."
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-11",
+      "Artículo 11. Exenciones a los requisitos de etiquetado "
+    ],
+    [
+      "BOE-A-2003-3835",
+      "title6",
+      "art-16",
+      "Artículo 16. Etiquetado."
+    ],
+    [
+      "BOE-A-2003-3835",
+      "title7",
+      "art-21",
+      "Artículo 21. Presencia de organismos nocivos."
     ]
   ],
   "notifica": [
@@ -55613,6 +55721,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title6",
       "art-78",
       "Artículo 78. Garantías en la publicidad de medicamentos"
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title6",
+      "art-55",
+      "Artículo 55. Cálculo de los daños y perjuicios e indemn"
     ]
   ],
   "nobiliarios": [
@@ -57209,6 +57323,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-48",
       "Artículo 48. Confidencialidad."
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-9",
+      "Artículo 9. Etiquetado."
     ]
   ],
   "nociva": [
@@ -57259,6 +57379,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-3",
+      "Artículo 3. Determinación de las propiedades peligrosas"
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-14",
+      "Artículo 14. Confidencialidad de los nombres químicos."
     ]
   ],
   "nocivas": [
@@ -57537,6 +57669,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-18",
       "Artículo 18. Intervención administrativa sobre los emis"
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-9",
+      "Artículo 9. Etiquetado."
     ]
   ],
   "novedad": [
@@ -57773,6 +57911,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "articulo-decimoquinto-acceso-de-las-personas-discapacitadas-",
       "Artículo decimoquinto. Acceso de las personas discapaci"
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title2",
+      "art-6",
+      "Artículo 6. Novedad."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title2",
+      "art-8",
+      "Artículo 8. Diseños de componentes de productos complej"
     ]
   ],
   "novedosas": [
@@ -58691,6 +58841,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-12",
       "Artículo 12. Evaluaciones extraordinarias para determin"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title3",
+      "art-7",
+      "Artículo 7. Medalla Militar."
     ]
   ],
   "notificarselos": [
@@ -58795,6 +58951,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-2003-13864",
+      "title3",
+      "art-41",
+      "Artículo 41. Responsabilidad por las infracciones."
     ]
   ],
   "novedosa": [
@@ -61193,6 +61355,28 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ]
+  ],
+  "noge": [
+    [
+      "BOE-A-2003-4928",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-4928",
+      "title1",
+      "art-4",
+      "Artículo 4. Límite para la sustancia «NOGE»."
+    ]
+  ],
+  "novolac": [
+    [
+      "BOE-A-2003-4928",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
     ]
   ]
 };

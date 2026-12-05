@@ -4325,6 +4325,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-6",
       "Artículo 6. Pérdida de la condición de Colegiado."
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title3",
+      "art-7",
+      "Artículo 7. Bajas."
+    ],
+    [
+      "BOE-A-2003-15237",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto, conceptos y finalidad."
     ]
   ],
   "pignoracion": [
@@ -6043,6 +6055,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title7",
       "art-47",
       "Artículo 47. Solicitud y procedimiento."
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title5",
+      "art-28",
+      "Artículo 28. La Junta General."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title4",
+      "art-30",
+      "Artículo 30. Suspensión de la tramitación: desistimient"
     ]
   ],
   "pidieren": [
@@ -8937,6 +8961,24 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-9",
       "Artículo 9. Características y descripción del pasaporte"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-29",
+      "Artículo 29. Condecoraciones de las Medallas del Ejérci"
+    ],
+    [
+      "BOE-A-2003-15476",
+      "title2",
+      "art-7",
+      "Artículo 7. Calificación estimatoria del registrador su"
+    ],
+    [
+      "BOE-A-2003-3835",
+      "title3",
+      "art-3",
+      "Artículo 3. Definiciones de plantas de vivero."
     ]
   ],
   "pilas": [
@@ -9553,6 +9595,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-16",
       "Artículo 16. Funcionamiento."
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title4",
+      "art-16",
+      "Artículo 16. Ámbito y domicilio."
     ]
   ],
   "pide": [
@@ -9759,6 +9807,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "articulo-tercero-modificacion-del-codigo-civil",
       "Artículo tercero. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title4",
+      "art-32",
+      "Artículo 32. Aplazamiento de la publicación."
     ]
   ],
   "pidiera": [
@@ -12625,6 +12679,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-3",
       "Artículo 3. Clasificación zootécnica de las explotacion"
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "picadas": [
@@ -14819,6 +14879,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-5",
       "Artículo 5. Medidas obligatorias."
+    ],
+    [
+      "BOE-A-2003-14326",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-14326",
+      "title1",
+      "art-5",
+      "Artículo 5. Instalación y puesta en servicio."
     ]
   ],
   "piezometrica": [
@@ -16633,6 +16705,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-48",
       "Artículo 48. Planificación para la prevención y defensa"
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-11",
+      "Artículo 11. Exenciones a los requisitos de etiquetado "
     ]
   ],
   "pilotaje": [
@@ -17109,6 +17187,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-4",
       "Artículo 4. Requisitos de temperatura de los productos "
+    ],
+    [
+      "BOE-A-2003-4785",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "pistola": [

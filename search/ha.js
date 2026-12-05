@@ -23101,6 +23101,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-39",
       "Artículo 39. Modificaciones de la Ley 45/1999, de 29 de"
+    ],
+    [
+      "BOE-A-2003-15237",
+      "title2",
+      "art-5",
+      "Artículo 5. Archivos Judiciales de Gestión."
+    ],
+    [
+      "BOE-A-2003-15237",
+      "title3",
+      "art-15",
+      "Artículo 15. Remisión de relaciones documentales."
     ]
   ],
   "haciendose": [
@@ -26283,6 +26295,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-129",
       "Artículo 129. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2003-19800",
+      "title2",
+      "art-3",
+      "Artículo 3. Medidas de bienestar animal, profilácticas "
+    ],
+    [
+      "BOE-A-2003-19800",
+      "title2",
+      "art-4",
+      "Artículo 4. Programas."
     ]
   ],
   "habitadas": [
@@ -26387,6 +26411,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-65",
       "Artículo 65. Ámbito de cobertura y prestaciones."
+    ],
+    [
+      "BOE-A-2003-1050",
+      "title3",
+      "art-16",
+      "Artículo 16. Previsión de riesgos sobre las cosas."
     ]
   ],
   "habilitantes": [
@@ -28005,6 +28035,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-28",
       "Artículo 28. Idioma del arbitraje."
+    ],
+    [
+      "BOE-A-2003-4012",
+      "title1",
+      "art-2",
+      "Artículo 2. Personal de los servicios de inspección de "
+    ],
+    [
+      "BOE-A-2003-4151",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Real Decreto 263/1996, de "
     ]
   ],
   "hardware": [
@@ -32017,6 +32059,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-66",
       "Artículo 66. Ampliación de prestaciones."
+    ],
+    [
+      "BOE-A-2003-15797",
+      "title1",
+      "art-9",
+      "Artículo 9. Reparación de daños sobrevenidos durante la"
     ]
   ],
   "habil": [
@@ -42829,6 +42877,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-71",
       "Artículo 71. Modificación del texto articulado de la Le"
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title3",
+      "art-5",
+      "Artículo 5. Colegiación."
+    ],
+    [
+      "BOE-A-2003-8588",
+      "title4",
+      "art-34",
+      "Artículo 34. Infracciones."
     ]
   ],
   "hallarse": [
@@ -49541,6 +49601,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-19",
       "Artículo 19. Prestaciones familiares de la Seguridad So"
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title7",
+      "art-58",
+      "Artículo 58. Régimen de cotitularidad."
     ]
   ],
   "habria": [
@@ -50377,6 +50443,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-72",
       "Artículo 72. Derecho al pleno resarcimiento."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title6",
+      "art-55",
+      "Artículo 55. Cálculo de los daños y perjuicios e indemn"
+    ],
+    [
+      "BOE-A-2003-2515",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen de intervención administrativa."
     ]
   ],
   "habitante": [
@@ -50911,6 +50989,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-5",
       "Artículo 5. Necesidad de autorización administrativa."
+    ],
+    [
+      "BOE-A-2003-4012",
+      "title1",
+      "art-4",
+      "Artículo 4. Facultades de los inspectores."
     ]
   ],
   "habla": [
@@ -52121,6 +52205,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-2",
       "Artículo 2. Declaración de equivalencia."
+    ],
+    [
+      "BOE-A-2003-4151",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Real Decreto 263/1996, de "
     ]
   ],
   "habilitaba": [
@@ -54777,6 +54867,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-11",
       "Artículo 11. Concepto y delimitación."
+    ],
+    [
+      "BOE-A-2003-8588",
+      "title2",
+      "art-5",
+      "Artículo 5. Concepto y delimitación."
     ]
   ],
   "habilito": [
@@ -57261,6 +57357,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-6",
       "Artículo 6. Restricciones a las medidas obligatorias."
+    ],
+    [
+      "BOE-A-2003-19800",
+      "title2",
+      "art-4",
+      "Artículo 4. Programas."
     ]
   ],
   "habitarlas": [
@@ -58295,6 +58397,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2003-2515",
+      "title1",
+      "art-5",
+      "Artículo 5. Régimen especial de las instalaciones en la"
     ]
   ],
   "hab": [
@@ -58555,6 +58663,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-37",
       "Artículo 37. Infracciones leves."
+    ],
+    [
+      "BOE-A-2003-3835",
+      "title6",
+      "art-14",
+      "Artículo 14. Lotes."
+    ],
+    [
+      "BOE-A-2003-3835",
+      "title6",
+      "art-15",
+      "Artículo 15. Precintado."
+    ],
+    [
+      "BOE-A-2003-3835",
+      "title6",
+      "art-16",
+      "Artículo 16. Etiquetado."
     ]
   ],
   "haluros": [
@@ -58971,6 +59097,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title20",
       "art-369",
       "Artículo 369."
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title4",
+      "art-18",
+      "Artículo 18. Elecciones de los miembros."
     ]
   ],
   "hablare": [
@@ -59075,6 +59207,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-5",
       "Artículo 5. Nombramiento, cese y retribución de los árb"
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-51",
+      "Artículo 51. Junta Arbitral."
     ]
   ],
   "habiendoseles": [
@@ -59231,6 +59369,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-2515",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "hagberg": [
@@ -59271,6 +59415,14 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ]
+  ],
+  "halogenado": [
+    [
+      "BOE-A-2003-2515",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

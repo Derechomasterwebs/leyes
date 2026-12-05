@@ -18561,6 +18561,48 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-8",
       "Artículo 8. Gastos de funcionamiento."
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title3",
+      "art-8",
+      "Artículo 8. Reincorporación."
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title4",
+      "art-24",
+      "Artículo 24. Del Tesorero."
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-38",
+      "Artículo 38. Exacción por la Comunidad Foral de Navarra"
+    ],
+    [
+      "BOE-A-2003-13981",
+      "title2",
+      "art-12",
+      "Artículo 12. Libramiento de las subvenciones."
+    ],
+    [
+      "BOE-A-2003-13981",
+      "title3",
+      "art-19",
+      "Artículo 19. Planes de inversión."
+    ],
+    [
+      "BOE-A-2003-13981",
+      "title4",
+      "art-29",
+      "Artículo 29. Libramiento de las subvenciones."
+    ],
+    [
+      "BOE-A-2003-13981",
+      "title5",
+      "art-42",
+      "Artículo 42. Libramiento de las subvenciones."
     ]
   ],
   "listado": [
@@ -20981,6 +21023,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-5",
       "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2003-13471",
+      "title1",
+      "art-7-bis",
+      "Artículo 7 bis. Suspensión del régimen de liberalizació"
     ]
   ],
   "ligados": [
@@ -28431,6 +28479,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title8",
       "art-97",
       "Artículo 97. Bases y tipos de cotización a la Seguridad"
+    ],
+    [
+      "BOE-A-2003-6380",
+      "title1",
+      "art-7",
+      "Artículo 7. Comisión de Evaluación."
     ]
   ],
   "limiten": [
@@ -31201,6 +31255,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-6",
       "Artículo 6. Fines y funciones."
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title2",
+      "art-3",
+      "Artículo 3. Fines."
     ]
   ],
   "limitara": [
@@ -45829,6 +45889,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-20",
       "Artículo 20. Derechos."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title4",
+      "art-42",
+      "Artículo 42. Arbitraje."
     ]
   ],
   "licitadoras": [
@@ -46545,6 +46611,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title7",
       "art-51",
       "Artículo 51. Publicidad."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title7",
+      "art-59",
+      "Artículo 59. Principios generales."
     ]
   ],
   "licitante": [
@@ -46971,6 +47043,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-24",
       "Artículo 24. Libramientos a las Comunidades Autónomas."
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title3",
+      "art-11",
+      "Artículo 11. Deberes."
     ]
   ],
   "livigno": [
@@ -47275,6 +47353,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-6",
       "Artículo 6. Tramitación del documento único electrónico"
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title5",
+      "art-41",
+      "Artículo 41. Liquidación de bienes."
+    ],
+    [
+      "BOE-A-2003-1050",
+      "title6",
+      "art-47",
+      "Artículo 47. Registro administrativo."
     ]
   ],
   "liberales": [
@@ -49405,6 +49495,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-48",
       "Artículo 48. Planificación para la prevención y defensa"
+    ],
+    [
+      "BOE-A-2003-14405",
+      "title1",
+      "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo segundo. Modificación del texto refundido de l"
     ]
   ],
   "lingotes": [
@@ -51111,6 +51207,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title8",
       "art-97",
       "Artículo 97. Bases y tipos de cotización a la Seguridad"
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-11",
+      "Artículo 11. Exenciones a los requisitos de etiquetado "
     ]
   ],
   "lienzos": [
@@ -52035,6 +52137,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "articulo-cuarto-bonificacion-en-el-impuesto-sobre-actividade",
       "Artículo cuarto. Bonificación en el Impuesto sobre Acti"
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title5",
+      "art-41",
+      "Artículo 41. Liquidación de bienes."
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-23",
+      "Artículo 23. Inspección."
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-34",
+      "Artículo 34. Gestión e inspección del impuesto."
     ]
   ],
   "literatura": [
@@ -53281,6 +53401,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-13471",
+      "title1",
+      "art-5",
+      "Artículo 5. Medidas excepcionales."
     ]
   ],
   "limitativas": [
@@ -53697,6 +53823,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-42",
       "Artículo 42. Limitación del importe de la revalorizació"
+    ],
+    [
+      "BOE-A-2003-1050",
+      "title3",
+      "art-28",
+      "Artículo 28. Pólizas, reglamentos de prestaciones, base"
     ]
   ],
   "liquidatorios": [
@@ -54393,6 +54525,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-144",
       "Artículo 144. Supuestos de libre adquisición."
+    ],
+    [
+      "BOE-A-2003-2515",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "libere": [
@@ -55617,6 +55755,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-7",
       "Artículo 7. Modificación de la Ley 1/2000, de 7 de ener"
+    ],
+    [
+      "BOE-A-2003-4928",
+      "title1",
+      "art-2",
+      "Artículo 2. Límite para la sustancia «BADGE»."
+    ],
+    [
+      "BOE-A-2003-4928",
+      "title1",
+      "art-3",
+      "Artículo 3. Límite para la sustancia «BFDGE»."
     ]
   ],
   "librara": [
@@ -55973,6 +56123,30 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title7",
       "art-80",
       "Artículo 80. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2003-13981",
+      "title2",
+      "art-12",
+      "Artículo 12. Libramiento de las subvenciones."
+    ],
+    [
+      "BOE-A-2003-13981",
+      "title4",
+      "art-29",
+      "Artículo 29. Libramiento de las subvenciones."
+    ],
+    [
+      "BOE-A-2003-13981",
+      "title5",
+      "art-42",
+      "Artículo 42. Libramiento de las subvenciones."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title8",
+      "art-69",
+      "Artículo 69. Anotaciones registrales y comunicación de "
     ]
   ],
   "liquidas": [
@@ -56611,6 +56785,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-5",
       "Artículo 5. Resoluciones judiciales."
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title4",
+      "art-59",
+      "Artículo 59. Periodicidad y actualización de la aportac"
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title4",
+      "art-62",
+      "Artículo 62. Liquidación definitiva."
     ]
   ],
   "liberado": [
@@ -57593,6 +57779,30 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-7",
       "Artículo 7. Distribución territorial de créditos."
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title4",
+      "art-21",
+      "Artículo 21. Del Presidente."
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title4",
+      "art-23",
+      "Artículo 23. Del Secretario."
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title4",
+      "art-24",
+      "Artículo 24. Del Tesorero."
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title5",
+      "art-32",
+      "Artículo 32. Atribuciones del Decano-Presidente."
     ]
   ],
   "librados": [
@@ -60871,6 +61081,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-6",
       "Artículo 6. Tramitación del documento único electrónico"
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-9",
+      "Artículo 9. Exacción por la Comunidad Foral de Navarra."
     ]
   ],
   "liquidaran": [
@@ -61365,6 +61581,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-66",
       "Artículo 66. Ejecución de las resoluciones administrati"
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title4",
+      "art-62",
+      "Artículo 62. Liquidación definitiva."
     ]
   ],
   "litigiosos": [
@@ -63293,6 +63515,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-44",
       "Artículo 44. Programa de fomento del empleo para el año"
+    ],
+    [
+      "BOE-A-2003-2515",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "limito": [
@@ -67159,6 +67387,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-57",
       "Artículo 57. Coeficientes de actualización del valor de"
+    ],
+    [
+      "BOE-A-2003-13471",
+      "title1",
+      "art-7",
+      "Artículo 7. Suspensión del régimen de liberalización."
+    ],
+    [
+      "BOE-A-2003-13471",
+      "title1",
+      "art-7-bis",
+      "Artículo 7 bis. Suspensión del régimen de liberalizació"
     ]
   ],
   "liberaliza": [
@@ -67667,6 +67907,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-2",
       "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title6",
+      "art-50",
+      "Artículo 50. Derechos derivados de la utilización anter"
     ]
   ],
   "lituania": [
@@ -70891,6 +71137,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-6",
       "Artículo 6. Ejercicio de la profesión."
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title3",
+      "art-13",
+      "Artículo 13. Modos del ejercicio de la profesión."
     ]
   ],
   "liquidando": [
@@ -71965,6 +72217,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-181",
       "Artículo 181. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2003-3835",
+      "title6",
+      "art-16",
+      "Artículo 16. Etiquetado."
     ]
   ],
   "lixiviado": [
@@ -72309,6 +72567,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-51",
       "Artículo 51. Obligación de información."
+    ],
+    [
+      "BOE-A-2003-8588",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencias de la Administración General d"
+    ],
+    [
+      "BOE-A-2003-8588",
+      "title2",
+      "art-14",
+      "Artículo 14. Solicitudes."
+    ],
+    [
+      "BOE-A-2003-8588",
+      "title2",
+      "art-20",
+      "Artículo 20. Confidencialidad e información al público."
     ]
   ],
   "librilla": [
@@ -72885,6 +73161,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-197",
       "Artículo 197."
+    ],
+    [
+      "BOE-A-2003-15797",
+      "title1",
+      "art-7",
+      "Artículo 7. Procedimientos entre graneleros y terminale"
     ]
   ],
   "limpiaparabrisas": [
@@ -73349,6 +73631,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-9",
       "Artículo 9. Clasificación de la cartuchería."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title4",
+      "art-16",
+      "Artículo 16. Condecoración de la Cruz de Guerra."
     ]
   ],
   "limon": [
@@ -74177,6 +74465,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "articulo-septimo-modificacion-de-la-ley-11-2015-de-18-de-jun",
       "Artículo séptimo. Modificación de la Ley 11/2015, de 18"
+    ],
+    [
+      "BOE-A-2003-17310",
+      "title1",
+      "art-7",
+      "Artículo 7. Expedición del Suplemento Europeo al Título"
     ]
   ],
   "limitadoras": [

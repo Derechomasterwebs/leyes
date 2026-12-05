@@ -10273,6 +10273,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-15",
       "Artículo 15. Exenciones."
+    ],
+    [
+      "BOE-A-2003-1050",
+      "title2",
+      "art-3",
+      "Artículo 3. Denominación social."
     ]
   ],
   "operador": [
@@ -11489,6 +11495,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-120",
       "Artículo 120. Normativa Básica sobre Regímenes de Ayuda"
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-28",
+      "Artículo 28. Normativa aplicable y exacción del Impuest"
     ]
   ],
   "operadores": [
@@ -18039,6 +18051,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-3",
       "Artículo 3. Datos básicos comunes y especificaciones té"
+    ],
+    [
+      "BOE-A-2003-13864",
+      "title3",
+      "art-35",
+      "Artículo 35. Medidas cautelares."
     ]
   ],
   "optar": [
@@ -26429,6 +26447,24 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title7",
       "art-50",
       "Artículo 50. Inscripciones en el Registro de diseños."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title4",
+      "art-35",
+      "Artículo 35. Examen y resolución de la oposición."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title4",
+      "art-39",
+      "Artículo 39. Restablecimiento de derechos."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title9",
+      "art-76",
+      "Artículo 76. Denegación y concesión de la protección en"
     ]
   ],
   "operaran": [
@@ -30747,6 +30783,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-86",
       "Artículo 86. Representante a efectos fiscales y en el s"
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-20",
+      "Artículo 20. Operaciones en uno u otro territorio."
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-33",
+      "Artículo 33. Exacción del impuesto."
     ]
   ],
   "operarse": [
@@ -34851,6 +34899,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title7",
       "art-238",
       "Artículo 238. Acción social de responsabilidad."
+    ],
+    [
+      "BOE-A-2003-14405",
+      "title1",
+      "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo segundo. Modificación del texto refundido de l"
     ]
   ],
   "optimizar": [
@@ -36253,6 +36307,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-10",
       "Articulo 10. Mantenimiento de la infraestructura ferrov"
+    ],
+    [
+      "BOE-A-2003-6688",
+      "title1",
+      "art-4",
+      "Artículo 4. Procedimiento de incorporación de nuevos u "
     ]
   ],
   "optimicen": [
@@ -37927,6 +37987,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-33",
       "Artículo 33. Beneficios de la liquidación."
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-9",
+      "Artículo 9. Exacción por la Comunidad Foral de Navarra."
     ]
   ],
   "oponibles": [
@@ -38521,6 +38587,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-5",
       "Artículo 5. Copias del censo electoral."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title7",
+      "art-59",
+      "Artículo 59. Principios generales."
+    ],
+    [
+      "BOE-A-2003-7744",
+      "title3",
+      "art-11",
+      "Artículo 11. Contenido de la resolución."
     ]
   ],
   "opuestas": [
@@ -40099,6 +40177,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-26",
       "Artículo 26. Inadmisión y desistimiento de la oposición"
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title4",
+      "art-40",
+      "Artículo 40. Suspensión de procedimientos."
     ]
   ],
   "operabilidad": [
@@ -40251,6 +40335,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title7",
       "art-224",
       "Artículo 224. Supuestos especiales de cese de administr"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title4",
+      "art-16",
+      "Artículo 16. Condecoración de la Cruz de Guerra."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-51",
+      "Artículo 51. Descripción común y uso de las condecoraci"
     ]
   ],
   "opi": [

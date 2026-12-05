@@ -4375,6 +4375,24 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title2",
       "art-5",
       "Artículo 5. Modo de llevar a cabo las soluciones extraj"
+    ],
+    [
+      "BOE-A-2003-7744",
+      "title3",
+      "art-7",
+      "Artículo 7. Admisión a trámite y audiencia de los inter"
+    ],
+    [
+      "BOE-A-2003-7744",
+      "title3",
+      "art-9",
+      "Artículo 9. Admisión del expediente por el Tribunal."
+    ],
+    [
+      "BOE-A-2003-7744",
+      "title3",
+      "art-14",
+      "Artículo 14. Revocación y modificación de autorizacione"
     ]
   ],
   "oiran": [

@@ -41,6 +41,12 @@ window.BOE_SEARCH_SHARDS["h3"] = {
       "title43",
       "art-19-8",
       "Artículo 19. Proceso de evaluación del almacenamiento c"
+    ],
+    [
+      "BOE-A-2003-2515",
+      "title1",
+      "art-5",
+      "Artículo 5. Régimen especial de las instalaciones en la"
     ]
   ],
   "h312": [
@@ -267,6 +273,12 @@ window.BOE_SEARCH_SHARDS["h3"] = {
       "title43",
       "art-19-8",
       "Artículo 19. Proceso de evaluación del almacenamiento c"
+    ],
+    [
+      "BOE-A-2003-2515",
+      "title1",
+      "art-5",
+      "Artículo 5. Régimen especial de las instalaciones en la"
     ]
   ],
   "h314": [
@@ -473,6 +485,12 @@ window.BOE_SEARCH_SHARDS["h3"] = {
       "title43",
       "art-19-8",
       "Artículo 19. Proceso de evaluación del almacenamiento c"
+    ],
+    [
+      "BOE-A-2003-2515",
+      "title1",
+      "art-5",
+      "Artículo 5. Régimen especial de las instalaciones en la"
     ]
   ],
   "h300": [
@@ -525,6 +543,12 @@ window.BOE_SEARCH_SHARDS["h3"] = {
       "title43",
       "art-19-8",
       "Artículo 19. Proceso de evaluación del almacenamiento c"
+    ],
+    [
+      "BOE-A-2003-2515",
+      "title1",
+      "art-5",
+      "Artículo 5. Régimen especial de las instalaciones en la"
     ]
   ],
   "h332": [
@@ -597,6 +621,12 @@ window.BOE_SEARCH_SHARDS["h3"] = {
       "title43",
       "art-19-8",
       "Artículo 19. Proceso de evaluación del almacenamiento c"
+    ],
+    [
+      "BOE-A-2003-2515",
+      "title1",
+      "art-5",
+      "Artículo 5. Régimen especial de las instalaciones en la"
     ]
   ],
   "h362": [
@@ -605,6 +635,22 @@ window.BOE_SEARCH_SHARDS["h3"] = {
       "title43",
       "art-19-8",
       "Artículo 19. Proceso de evaluación del almacenamiento c"
+    ]
+  ],
+  "h360d": [
+    [
+      "BOE-A-2003-2515",
+      "title1",
+      "art-5",
+      "Artículo 5. Régimen especial de las instalaciones en la"
+    ]
+  ],
+  "h360f": [
+    [
+      "BOE-A-2003-2515",
+      "title1",
+      "art-5",
+      "Artículo 5. Régimen especial de las instalaciones en la"
     ]
   ]
 };

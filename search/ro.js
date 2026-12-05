@@ -337,6 +337,30 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-52",
+      "Artículo 52. Descripción de las condecoraciones corresp"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-53",
+      "Artículo 53. Descripción de las condecoraciones corresp"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-54",
+      "Artículo 54. Descripción de las condecoraciones corresp"
+    ],
+    [
+      "BOE-A-2003-6688",
+      "title1",
+      "art-3",
+      "Artículo 3. Pleno."
     ]
   ],
   "rol": [
@@ -1001,6 +1025,90 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-9",
       "Artículo 9. Características y descripción del pasaporte"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title2",
+      "art-1",
+      "Artículo 1. Recompensas militares."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title2",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación del reglamento."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-35",
+      "Artículo 35. Distintivos de estas recompensas."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-36",
+      "Artículo 36. Objeto y ámbito subjetivo de estas recompe"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-37",
+      "Artículo 37. Acciones, hechos o servicios recompensados"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-41",
+      "Artículo 41. Acciones, hechos o servicios recompensable"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-44",
+      "Artículo 44. Iniciación e instrucción."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-45",
+      "Artículo 45. Finalización."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-46",
+      "Artículo 46. Publicación de las recompensas e imposició"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-48",
+      "Artículo 48. Derechos de las Cruces del Mérito Militar,"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-51",
+      "Artículo 51. Descripción común y uso de las condecoraci"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-52",
+      "Artículo 52. Descripción de las condecoraciones corresp"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-53",
+      "Artículo 53. Descripción de las condecoraciones corresp"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-54",
+      "Artículo 54. Descripción de las condecoraciones corresp"
     ]
   ],
   "rotacion": [
@@ -1489,6 +1597,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-15",
       "Artículo 15. Funciones."
+    ],
+    [
+      "BOE-A-2003-15476",
+      "title1",
+      "art-4",
+      "Artículo 4. Sistema de sustituciones."
     ]
   ],
   "roles": [
@@ -1753,6 +1867,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title8",
       "art-47",
       "Artículo 47. Emblema de los Agentes de la Propiedad Inm"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-54",
+      "Artículo 54. Descripción de las condecoraciones corresp"
     ]
   ],
   "rotatoria": [
@@ -1899,6 +2019,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-2",
       "Artículo 2. Composición y adscripción."
+    ],
+    [
+      "BOE-A-2003-15476",
+      "title1",
+      "art-4",
+      "Artículo 4. Sistema de sustituciones."
     ]
   ],
   "robos": [
@@ -3203,6 +3329,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-9",
       "Artículo 9. Prohibiciones generales en relación con el "
+    ],
+    [
+      "BOE-A-2003-13864",
+      "title3",
+      "art-39",
+      "Artículo 39. Infracciones graves."
     ]
   ],
   "roca": [
@@ -3965,6 +4097,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-15",
       "Artículo 15. Ámbitos de inversión."
+    ],
+    [
+      "BOE-A-2003-13471",
+      "title1",
+      "art-7-bis",
+      "Artículo 7 bis. Suspensión del régimen de liberalizació"
     ]
   ],
   "royalties": [
@@ -4311,6 +4449,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-22",
       "Artículo 22. Coeficiente corrector del módulo de coste "
+    ],
+    [
+      "BOE-A-2003-14326",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "rodante": [
@@ -5531,6 +5675,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-6688",
+      "title1",
+      "art-6",
+      "Artículo 6. Comisión Permanente."
     ]
   ],
   "rocas": [
@@ -6961,6 +7111,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-4",
       "Artículo 4. Criterios de sostenibilidad aplicables a la"
+    ],
+    [
+      "BOE-A-2003-4785",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "roturacion": [
@@ -7583,6 +7739,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title8",
       "art-9-4",
       "Artículo 9. Modelos y tipologías de los precintos."
+    ],
+    [
+      "BOE-A-2003-6688",
+      "title1",
+      "art-6",
+      "Artículo 6. Comisión Permanente."
     ]
   ],
   "romanas": [
@@ -7795,6 +7957,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-4",
       "Artículo 4. Requisitos generales."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-54",
+      "Artículo 54. Descripción de las condecoraciones corresp"
     ]
   ],
   "roth": [
@@ -8235,6 +8403,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-4",
       "Artículo 4. Tipos de aceitunas según el color."
+    ],
+    [
+      "BOE-A-2003-4785",
+      "title3",
+      "art-10",
+      "Artículo 10. Etiquetado."
     ]
   ],
   "rosado": [
@@ -8349,6 +8523,24 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-5",
       "Artículo 5. Aprobación de las unidades de conservación "
+    ],
+    [
+      "BOE-A-2003-4785",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-4785",
+      "title2",
+      "art-7",
+      "Artículo 7. Registro nacional y Catálogo nacional de ma"
+    ],
+    [
+      "BOE-A-2003-4785",
+      "title2",
+      "art-9",
+      "Artículo 9. Proceso productivo."
     ]
   ],
   "rodeados": [

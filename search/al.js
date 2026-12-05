@@ -14933,6 +14933,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-11",
       "Artículo 11. Donaciones."
+    ],
+    [
+      "BOE-A-2003-3004",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-4152",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
     ]
   ],
   "albaranes": [
@@ -15043,6 +15055,24 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-6",
       "Artículo 6. Origen."
+    ],
+    [
+      "BOE-A-2003-3835",
+      "title6",
+      "art-18",
+      "Artículo 18. Albarán."
+    ],
+    [
+      "BOE-A-2003-3835",
+      "title7",
+      "art-20",
+      "Artículo 20. Controles por los productores."
+    ],
+    [
+      "BOE-A-2003-3835",
+      "title7",
+      "art-25",
+      "Artículo 25. Postcontroles."
     ]
   ],
   "alimenticios": [
@@ -16055,6 +16085,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title9",
       "art-46",
       "Artículo 46. Infracciones."
+    ],
+    [
+      "BOE-A-2003-1050",
+      "title2",
+      "art-3",
+      "Artículo 3. Denominación social."
     ]
   ],
   "alimentaria": [
@@ -27223,6 +27259,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-3",
       "Artículo 3. Destinatarios y beneficiarios."
+    ],
+    [
+      "BOE-A-2003-4927",
+      "title1",
+      "art-7",
+      "Artículo 7. Procedimiento para la actualización del reg"
     ]
   ],
   "alegada": [
@@ -28367,6 +28409,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title6",
       "art-15",
       "Artículo 15. Delegados de prevención."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title8",
+      "art-67",
+      "Artículo 67. Nulidad parcial."
     ]
   ],
   "alegarse": [
@@ -28543,6 +28591,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title4",
+      "art-33",
+      "Artículo 33. Motivos de oposición y legitimación para o"
     ]
   ],
   "alegacion": [
@@ -31769,6 +31823,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-129",
       "Artículo 129. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2003-14326",
+      "title1",
+      "art-5",
+      "Artículo 5. Instalación y puesta en servicio."
     ]
   ],
   "alterara": [
@@ -44981,6 +45041,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-8",
       "Artículo 8. Mapas de peligrosidad por inundación."
+    ],
+    [
+      "BOE-A-2003-13981",
+      "title2",
+      "art-14",
+      "Artículo 14. Plazo para la liquidación de los planes de"
     ]
   ],
   "alineados": [
@@ -46749,6 +46815,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-31",
       "Artículo 31. Falta de comparecencia de las partes."
+    ],
+    [
+      "BOE-A-2003-7744",
+      "title3",
+      "art-10",
+      "Artículo 10. Carga de la prueba."
     ]
   ],
   "alusiones": [
@@ -49747,6 +49819,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-58-bis",
       "Artículo 58 bis. Cuestión prejudicial."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title4",
+      "art-39",
+      "Artículo 39. Restablecimiento de derechos."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title6",
+      "art-53",
+      "Artículo 53. Acciones civiles que puede ejercitar el ti"
     ]
   ],
   "alzara": [
@@ -51743,6 +51827,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-35",
       "Artículo 35. Características básicas y superficies."
+    ],
+    [
+      "BOE-A-2003-19800",
+      "title2",
+      "art-3",
+      "Artículo 3. Medidas de bienestar animal, profilácticas "
     ]
   ],
   "alojarse": [
@@ -54611,6 +54701,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-51",
       "Artículo 51. Inspección de las cogeneraciones."
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-14",
+      "Artículo 14. Retenciones e ingresos a cuenta por determ"
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-40",
+      "Artículo 40. Exacción de los tributos y normativa aplic"
     ]
   ],
   "alcohol": [
@@ -55931,6 +56033,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-19",
       "Artículo 19. Ordenación, vigilancia y control del tráfi"
+    ],
+    [
+      "BOE-A-2003-13864",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-13864",
+      "title1",
+      "art-10",
+      "Artículo 10. Aumento artificial de la graduación alcohó"
     ]
   ],
   "alcoholicas": [
@@ -56701,6 +56815,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-62",
       "Artículo 62. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2003-13864",
+      "title1",
+      "art-4",
+      "Artículo 4. Promoción."
     ]
   ],
   "albumina": [
@@ -59411,6 +59531,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2003-13864",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-13864",
+      "title1",
+      "art-4",
+      "Artículo 4. Promoción."
     ]
   ],
   "alhajas": [
@@ -60049,6 +60181,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-123",
       "Artículo 123. Declaración de urgente ocupación de deter"
+    ],
+    [
+      "BOE-A-2003-13812",
+      "title1",
+      "articulo-segundo-modificaciones-de-la-ley-organica-del-poder",
+      "Artículo segundo. Modificaciones de la Ley Orgánica del"
     ]
   ],
   "alcanzable": [
@@ -63307,6 +63445,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-57",
       "Artículo 57. Pliego de cargos."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title4",
+      "art-33",
+      "Artículo 33. Motivos de oposición y legitimación para o"
     ]
   ],
   "alcanzando": [
@@ -67557,6 +67701,24 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-3",
       "Artículo 3. Potencia de las instalaciones."
+    ],
+    [
+      "BOE-A-2003-4785",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-4785",
+      "title2",
+      "art-6",
+      "Artículo 6. Regiones de procedencia."
+    ],
+    [
+      "BOE-A-2003-4785",
+      "title2",
+      "art-7",
+      "Artículo 7. Registro nacional y Catálogo nacional de ma"
     ]
   ],
   "altimetricos": [
@@ -70119,6 +70281,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificación del Reglamento del Dominio Púb"
+    ],
+    [
+      "BOE-A-2003-3130",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos de los proyectos."
     ]
   ],
   "alegare": [
@@ -71441,6 +71609,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-33",
       "Artículo 33. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2003-13864",
+      "title3",
+      "art-35",
+      "Artículo 35. Medidas cautelares."
     ]
   ],
   "alzo": [
@@ -76599,6 +76773,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title6",
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2003-3129",
+      "title3",
+      "art-12",
+      "Artículo 12. Planes de control."
     ]
   ],
   "alineamiento": [
@@ -80643,6 +80823,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-15",
       "Artículo 15. Procedimiento de autorización."
+    ],
+    [
+      "BOE-A-2003-14326",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-14326",
+      "title1",
+      "art-12",
+      "Artículo 12. Modificaciones esenciales en grúas instala"
     ]
   ],
   "alienacion": [
@@ -80719,6 +80911,24 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title6",
       "art-45",
       "Artículo 45. Las comunicaciones orales, escritas o tele"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title4",
+      "art-12",
+      "Artículo 12. Publicación de la concesión e imposición d"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-24",
+      "Artículo 24. Publicación de la concesión e imposición d"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-46",
+      "Artículo 46. Publicación de las recompensas e imposició"
     ]
   ],
   "aleatoriamente": [
@@ -81983,6 +82193,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-22",
       "Artículo 22. Objeto y requisitos."
+    ],
+    [
+      "BOE-A-2003-3835",
+      "title6",
+      "art-18",
+      "Artículo 18. Albarán."
     ]
   ],
   "alianza": [
@@ -84329,6 +84545,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-24",
       "Artículo 24. Conceptos básicos."
+    ],
+    [
+      "BOE-A-2003-14326",
+      "title1",
+      "art-7",
+      "Artículo 7. Utilización."
     ]
   ],
   "ala": [
@@ -87219,6 +87441,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-37",
       "Artículo 37. Tiempos máximos de conducción por equipos."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-29",
+      "Artículo 29. Condecoraciones de las Medallas del Ejérci"
     ]
   ],
   "alfabetica": [
@@ -87627,6 +87855,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2003-3129",
+      "title2",
+      "art-2",
+      "Artículo 2. Requisitos y órganos competentes para la au"
     ]
   ],
   "alternarse": [
@@ -88579,6 +88813,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-11",
       "Artículo 11. Concepto y delimitación."
+    ],
+    [
+      "BOE-A-2003-8588",
+      "title2",
+      "art-5",
+      "Artículo 5. Concepto y delimitación."
     ]
   ],
   "alfalfa": [
@@ -90033,6 +90273,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-4",
       "Artículo 4. Principio de altruismo."
+    ],
+    [
+      "BOE-A-2003-3130",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos de los centros."
     ]
   ],
   "altruistas": [
@@ -93965,6 +94211,14 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-123",
       "Artículo 123. Declaración de urgente ocupación de deter"
+    ]
+  ],
+  "alguaciles": [
+    [
+      "BOE-A-2003-4923",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
     ]
   ]
 };

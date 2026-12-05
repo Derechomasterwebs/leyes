@@ -2027,6 +2027,24 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-14",
       "Artículo 14. Garantías de identificación."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title4",
+      "art-16",
+      "Artículo 16. Condecoración de la Cruz de Guerra."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-29",
+      "Artículo 29. Condecoraciones de las Medallas del Ejérci"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-51",
+      "Artículo 51. Descripción común y uso de las condecoraci"
     ]
   ],
   "uso": [
@@ -8255,6 +8273,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-10",
       "Artículo 10. Modificación del Código Civil en materia d"
+    ],
+    [
+      "BOE-A-2003-14405",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-24-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 24/1988, de 28"
     ]
   ],
   "usualmente": [
@@ -10865,6 +10889,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title7",
       "art-50",
       "Artículo 50."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-32",
+      "Artículo 32. Pasadores de las Medallas del Ejército, Na"
     ]
   ],
   "use": [
@@ -11345,6 +11375,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-3-1980-de-22-",
       "Artículo único. Modificación de la Ley Orgánica 3/1980,"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title4",
+      "art-18",
+      "Artículo 18. Pasador de la Cruz de Guerra."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-56",
+      "Artículo 56. Pasadores de las Cruces del Mérito Militar"
     ]
   ],
   "usurarios": [
@@ -11643,6 +11685,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title3",
       "art-8",
       "Artículo 8. Protección y promoción de la lengua de sign"
+    ],
+    [
+      "BOE-A-2003-14326",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "usateguia": [

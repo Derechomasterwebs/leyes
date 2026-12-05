@@ -9243,6 +9243,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-8",
       "Artículo 8. Supervisión del cumplimiento de los códigos"
+    ],
+    [
+      "BOE-A-2003-3130",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos de los proyectos."
     ]
   ],
   "gratuita": [
@@ -11061,6 +11067,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "articulo-decimoseptimo-modificacion-de-la-ley-2-1994-de-30-d",
       "Artículo decimoséptimo. Modificación de la Ley 2/1994, "
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-38",
+      "Artículo 38. Exacción por la Comunidad Foral de Navarra"
     ]
   ],
   "grafica": [
@@ -21387,6 +21399,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2003-3835",
+      "title4",
+      "art-9",
+      "Artículo 9. Conservación de las variedades comerciales."
     ]
   ],
   "granel": [
@@ -22199,6 +22217,66 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-1",
       "Artículo 1. Departamentos ministeriales competentes."
+    ],
+    [
+      "BOE-A-2003-15797",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2003-15797",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-15797",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-15797",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos relacionados con la aptitud oper"
+    ],
+    [
+      "BOE-A-2003-15797",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos relacionados con la aptitud de l"
+    ],
+    [
+      "BOE-A-2003-15797",
+      "title1",
+      "art-6",
+      "Artículo 6. Responsabilidades de los capitanes y de los"
+    ],
+    [
+      "BOE-A-2003-15797",
+      "title1",
+      "art-7",
+      "Artículo 7. Procedimientos entre graneleros y terminale"
+    ],
+    [
+      "BOE-A-2003-15797",
+      "title1",
+      "art-8",
+      "Artículo 8. Función de las autoridades competentes."
+    ],
+    [
+      "BOE-A-2003-13864",
+      "title3",
+      "art-38",
+      "Artículo 38. Infracciones leves."
+    ],
+    [
+      "BOE-A-2003-13864",
+      "title3",
+      "art-41",
+      "Artículo 41. Responsabilidad por las infracciones."
     ]
   ],
   "gracia": [
@@ -22683,6 +22761,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-1",
       "Artículo segundo. Modificaciones del Reglamento del Imp"
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-31",
+      "Artículo 31. Exacción del impuesto."
+    ],
+    [
+      "BOE-A-2003-8588",
+      "title3",
+      "art-23",
+      "Artículo 23. Concepto."
     ]
   ],
   "gratuitas": [
@@ -23395,6 +23485,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-64",
       "Artículo 64. Régimen jurídico de los convenios."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
     ]
   ],
   "gratuitos": [
@@ -26063,6 +26159,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-12",
       "Artículo 12. Impuesto General Indirecto Canario y Arbit"
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title4",
+      "art-22",
+      "Artículo 22. Solicitudes múltiples."
     ]
   ],
   "grasas": [
@@ -26563,6 +26665,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-20",
       "Artículo 20. Modificación de la Tasa por Inspecciones y"
+    ],
+    [
+      "BOE-A-2003-3129",
+      "title2",
+      "art-2",
+      "Artículo 2. Requisitos y órganos competentes para la au"
     ]
   ],
   "grano": [
@@ -26727,6 +26835,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-12",
       "Artículo 12. Impuesto General Indirecto Canario y Arbit"
+    ],
+    [
+      "BOE-A-2003-15797",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "gravadas": [
@@ -27287,6 +27401,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-12",
       "Artículo 12. Impuesto General Indirecto Canario y Arbit"
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-34",
+      "Artículo 34. Gestión e inspección del impuesto."
     ]
   ],
   "gravado": [
@@ -27517,6 +27637,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-51",
       "Artículo 51. Impuesto sobre el Incremento del Valor de "
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-28",
+      "Artículo 28. Normativa aplicable y exacción del Impuest"
     ]
   ],
   "graven": [
@@ -28035,6 +28161,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-10",
       "Artículo 10. Modificación del Código Civil en materia d"
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-28",
+      "Artículo 28. Normativa aplicable y exacción del Impuest"
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-38",
+      "Artículo 38. Exacción por la Comunidad Foral de Navarra"
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-49",
+      "Artículo 49. Tributos locales."
     ]
   ],
   "granalla": [
@@ -29617,6 +29761,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-27",
       "Artículo 27. Funciones del Bibliotecario y de los Deleg"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-30",
+      "Artículo 30. Condecoraciones de las Medallas del Ejérci"
     ]
   ],
   "graduandose": [
@@ -29927,6 +30077,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-10",
       "Artículo 10. Modificación del Código Civil en materia d"
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza jurídica y relaciones con la Adm"
     ]
   ],
   "gravimetrica": [
@@ -31077,6 +31233,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title9",
       "art-423",
       "Artículo 423. Declaración del riesgo."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title6",
+      "art-53",
+      "Artículo 53. Acciones civiles que puede ejercitar el ti"
     ]
   ],
   "graficas": [
@@ -32191,6 +32353,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title4",
+      "art-16",
+      "Artículo 16. Condecoración de la Cruz de Guerra."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-52",
+      "Artículo 52. Descripción de las condecoraciones corresp"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-54",
+      "Artículo 54. Descripción de las condecoraciones corresp"
     ]
   ],
   "graciable": [
@@ -32379,6 +32559,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-13",
       "Artículo 13. Publicidad del distintivo."
+    ],
+    [
+      "BOE-A-2003-14326",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "granallas": [
@@ -32565,6 +32751,84 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "articulo-noveno-modificacion-del-real-decreto-837-2003-de-27",
       "Artículo noveno. Modificación del Real Decreto 837/2003"
+    ],
+    [
+      "BOE-A-2003-14326",
+      "title1",
+      "articulo-unico-aprobacion-de-la-instruccion-tecnica-compleme",
+      "Artículo único. Aprobación de la Instrucción técnica co"
+    ],
+    [
+      "BOE-A-2003-14326",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2003-14326",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-14326",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-14326",
+      "title1",
+      "art-4",
+      "Artículo 4. Fabricación y comercialización."
+    ],
+    [
+      "BOE-A-2003-14326",
+      "title1",
+      "art-5",
+      "Artículo 5. Instalación y puesta en servicio."
+    ],
+    [
+      "BOE-A-2003-14326",
+      "title1",
+      "art-6",
+      "Artículo 6. Empresas instaladoras."
+    ],
+    [
+      "BOE-A-2003-14326",
+      "title1",
+      "art-7",
+      "Artículo 7. Utilización."
+    ],
+    [
+      "BOE-A-2003-14326",
+      "title1",
+      "art-8",
+      "Artículo 8. Mantenimiento y revisiones."
+    ],
+    [
+      "BOE-A-2003-14326",
+      "title1",
+      "art-9",
+      "Artículo 9. Empresas conservadoras."
+    ],
+    [
+      "BOE-A-2003-14326",
+      "title1",
+      "art-11",
+      "Artículo 11. Inspecciones extraordinarias."
+    ],
+    [
+      "BOE-A-2003-14326",
+      "title1",
+      "art-12",
+      "Artículo 12. Modificaciones esenciales en grúas instala"
+    ],
+    [
+      "BOE-A-2003-14327",
+      "title1",
+      "articulo-unico-aprobacion-de-la-instruccion-tecnica-compleme",
+      "Artículo único. Aprobación de la Instrucción técnica co"
     ]
   ],
   "grua": [
@@ -32627,6 +32891,54 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "articulo-noveno-modificacion-del-real-decreto-837-2003-de-27",
       "Artículo noveno. Modificación del Real Decreto 837/2003"
+    ],
+    [
+      "BOE-A-2003-14326",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-14326",
+      "title1",
+      "art-4",
+      "Artículo 4. Fabricación y comercialización."
+    ],
+    [
+      "BOE-A-2003-14326",
+      "title1",
+      "art-5",
+      "Artículo 5. Instalación y puesta en servicio."
+    ],
+    [
+      "BOE-A-2003-14326",
+      "title1",
+      "art-7",
+      "Artículo 7. Utilización."
+    ],
+    [
+      "BOE-A-2003-14326",
+      "title1",
+      "art-8",
+      "Artículo 8. Mantenimiento y revisiones."
+    ],
+    [
+      "BOE-A-2003-14326",
+      "title1",
+      "art-12",
+      "Artículo 12. Modificaciones esenciales en grúas instala"
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-21",
+      "Artículo 21. Lugar de realización de las operaciones."
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-33",
+      "Artículo 33. Exacción del impuesto."
     ]
   ],
   "grada": [
@@ -33815,6 +34127,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-51",
+      "Artículo 51. Junta Arbitral."
     ]
   ],
   "gradualidad": [
@@ -35063,6 +35381,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "articulo-octavo-modificacion-del-real-decreto-836-2003-de-27",
       "Artículo octavo. Modificación del Real Decreto 836/2003"
+    ],
+    [
+      "BOE-A-2003-14326",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-14326",
+      "title1",
+      "art-5",
+      "Artículo 5. Instalación y puesta en servicio."
+    ],
+    [
+      "BOE-A-2003-14326",
+      "title1",
+      "art-7",
+      "Artículo 7. Utilización."
     ]
   ],
   "granjeado": [
@@ -35165,6 +35501,54 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-14",
       "Artículo 14. Inspecciones ampliadas."
+    ],
+    [
+      "BOE-A-2003-15797",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2003-15797",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-15797",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-15797",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos relacionados con la aptitud oper"
+    ],
+    [
+      "BOE-A-2003-15797",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos relacionados con la aptitud de l"
+    ],
+    [
+      "BOE-A-2003-15797",
+      "title1",
+      "art-6",
+      "Artículo 6. Responsabilidades de los capitanes y de los"
+    ],
+    [
+      "BOE-A-2003-15797",
+      "title1",
+      "art-7",
+      "Artículo 7. Procedimientos entre graneleros y terminale"
+    ],
+    [
+      "BOE-A-2003-15797",
+      "title1",
+      "art-10",
+      "Artículo 10. Supervisión y presentación de informes."
     ]
   ],
   "granones": [
@@ -35813,6 +36197,40 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ]
+  ],
+  "granelero": [
+    [
+      "BOE-A-2003-15797",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-15797",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-15797",
+      "title1",
+      "art-6",
+      "Artículo 6. Responsabilidades de los capitanes y de los"
+    ],
+    [
+      "BOE-A-2003-15797",
+      "title1",
+      "art-7",
+      "Artículo 7. Procedimientos entre graneleros y terminale"
+    ]
+  ],
+  "gruistas": [
+    [
+      "BOE-A-2003-14326",
+      "title1",
+      "art-7",
+      "Artículo 7. Utilización."
     ]
   ]
 };

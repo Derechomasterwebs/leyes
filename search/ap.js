@@ -34661,6 +34661,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-37",
       "Artículo 37. Contenido de la autorización."
+    ],
+    [
+      "BOE-A-2003-15240",
+      "title1",
+      "art-2",
+      "Artículo 2. Etiquetado."
     ]
   ],
   "aptas": [
@@ -37677,6 +37683,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-70",
       "Artículo 70. Comercialización de juegos de titularidad "
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-40",
+      "Artículo 40. Exacción de los tributos y normativa aplic"
     ]
   ],
   "apuesta": [
@@ -44759,6 +44771,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title5",
       "art-33",
       "Artículo 33. Actuaciones en supuestos de otros delitos "
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-39",
+      "Artículo 39. Acciones, hechos o servicios recompensable"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-43",
+      "Artículo 43. Acciones, hechos o servicios recompensable"
     ]
   ],
   "aprendizajes": [
@@ -46397,6 +46421,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-48",
       "Artículo 48. Planificación para la prevención y defensa"
+    ],
+    [
+      "BOE-A-2003-4012",
+      "title1",
+      "art-7",
+      "Artículo 7. Medidas provisionales."
     ]
   ],
   "aprecien": [
@@ -51663,6 +51693,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2003-15797",
+      "title1",
+      "art-9",
+      "Artículo 9. Reparación de daños sobrevenidos durante la"
     ]
   ],
   "aportacion": [
@@ -53131,6 +53167,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-6",
       "Artículo 6. Presentación de la solicitud."
+    ],
+    [
+      "BOE-A-2003-14405",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-24-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 24/1988, de 28"
     ]
   ],
   "aplicativa": [
@@ -56695,6 +56737,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-5",
       "Artículo 5. Resoluciones judiciales."
+    ],
+    [
+      "BOE-A-2003-14326",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "aplicada": [
@@ -59425,6 +59473,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title6",
       "art-29",
       "Artículo 29. Aportación de otros recursos."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-29",
+      "Artículo 29. Condecoraciones de las Medallas del Ejérci"
     ]
   ],
   "apreciacion": [
@@ -64729,6 +64783,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-39",
       "Artículo 39. Medidas de control especial."
+    ],
+    [
+      "BOE-A-2003-14405",
+      "title1",
+      "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo segundo. Modificación del texto refundido de l"
     ]
   ],
   "apoderadas": [
@@ -68909,6 +68969,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title5",
       "art-26",
       "Artículo 26. Lugar del arbitraje."
+    ],
+    [
+      "BOE-A-2003-7616",
+      "title1",
+      "art-6",
+      "Artículo 6. Acciones de inserción laboral."
+    ],
+    [
+      "BOE-A-2003-3835",
+      "title7",
+      "art-22",
+      "Artículo 22. Control de los productores."
     ]
   ],
   "apta": [
@@ -69259,6 +69331,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-9",
       "Artículo 9. Asignación de fecha de presentación."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title4",
+      "art-21",
+      "Artículo 21. Requisitos de la solicitud."
     ]
   ],
   "apreciada": [
@@ -69819,6 +69897,30 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-11",
       "Artículo 11. Modificación del Código Civil en materia d"
+    ],
+    [
+      "BOE-A-2003-13981",
+      "title2",
+      "art-11",
+      "Artículo 11. Plazo para la adjudicación de las obras."
+    ],
+    [
+      "BOE-A-2003-13981",
+      "title2",
+      "art-14",
+      "Artículo 14. Plazo para la liquidación de los planes de"
+    ],
+    [
+      "BOE-A-2003-13981",
+      "title4",
+      "art-31",
+      "Artículo 31. Plazo para la ejecución de los proyectos."
+    ],
+    [
+      "BOE-A-2003-13981",
+      "title5",
+      "art-44",
+      "Artículo 44. Plazo para la ejecución de los proyectos."
     ]
   ],
   "aplazadas": [
@@ -70333,6 +70435,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-26",
       "Artículo 26. Garantías exigibles para la autorización d"
+    ],
+    [
+      "BOE-A-2003-4923",
+      "title1",
+      "articulo-cuarto",
+      "Artículo cuarto."
     ]
   ],
   "aportara": [
@@ -73005,6 +73113,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-8",
       "Artículo 8. Autorización y registro."
+    ],
+    [
+      "BOE-A-2003-15797",
+      "title1",
+      "art-7",
+      "Artículo 7. Procedimientos entre graneleros y terminale"
     ]
   ],
   "apoderamientos": [
@@ -73849,6 +73963,30 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-50",
       "Artículo 50. Mantenimiento y restauración del carácter "
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title4",
+      "art-41",
+      "Artículo 41. Revisión de los actos en vía administrativ"
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title6",
+      "art-53",
+      "Artículo 53. Acciones civiles que puede ejercitar el ti"
+    ],
+    [
+      "BOE-A-2003-4923",
+      "title1",
+      "articulo-cuarto",
+      "Artículo cuarto."
+    ],
+    [
+      "BOE-A-2003-4923",
+      "title1",
+      "articulo-quinto",
+      "Artículo quinto."
     ]
   ],
   "aprovisionamiento": [
@@ -78525,6 +78663,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-21",
       "Artículo 21. Aplazamiento de la publicación."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title2",
+      "art-11",
+      "Artículo 11. Diseños impuestos por su función técnica y"
     ]
   ],
   "aporten": [
@@ -83563,6 +83713,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-1",
       "Artículo segundo. Modificaciones del Reglamento del Imp"
+    ],
+    [
+      "BOE-A-2003-4923",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
     ]
   ],
   "apoyaran": [
@@ -84917,6 +85073,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title6",
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2003-7616",
+      "title1",
+      "art-8",
+      "Artículo 8. Suspensión, reanudación y extinción."
     ]
   ],
   "aproxime": [
@@ -85631,6 +85793,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-9",
       "Artículo 9. Retribución."
+    ],
+    [
+      "BOE-A-2003-3004",
+      "title1",
+      "art-3",
+      "Artículo 3. Documentación técnica."
+    ],
+    [
+      "BOE-A-2003-4152",
+      "title1",
+      "art-3",
+      "Artículo 3. Documentación técnica."
     ]
   ],
   "aplazarse": [
@@ -87787,6 +87961,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-17",
       "Artículo 17. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2003-4012",
+      "title1",
+      "art-7",
+      "Artículo 7. Medidas provisionales."
     ]
   ],
   "aprovechen": [
@@ -89667,6 +89847,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-9",
       "Artículo 9. Preparación de la muestra."
+    ],
+    [
+      "BOE-A-2003-1050",
+      "title3",
+      "art-9",
+      "Artículo 9. Escritura de constitución."
     ]
   ],
   "apelante": [
@@ -90011,6 +90197,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-26",
       "Artículo 26. Censor."
+    ],
+    [
+      "BOE-A-2003-4927",
+      "title1",
+      "art-7",
+      "Artículo 7. Procedimiento para la actualización del reg"
     ]
   ],
   "apostilla": [
@@ -90927,6 +91119,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-31",
       "Artículo 31. Incidencias posteriores a la concesión."
+    ],
+    [
+      "BOE-A-2003-3129",
+      "title3",
+      "art-9",
+      "Artículo 9. Modificación de los programas."
     ]
   ],
   "aprehendidos": [
@@ -94233,6 +94431,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-47",
       "Artículo 47. Ejecución de la sanción."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title4",
+      "art-21",
+      "Artículo 21. Requisitos de la solicitud."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title4",
+      "art-32",
+      "Artículo 32. Aplazamiento de la publicación."
     ]
   ],
   "aprobatoria": [
@@ -94655,6 +94865,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title5",
       "art-112",
       "Artículo 112. Modificación de la Ley 3/2001, de 26 de m"
+    ],
+    [
+      "BOE-A-2003-4012",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de actuación de la función inspector"
+    ],
+    [
+      "BOE-A-2003-4012",
+      "title1",
+      "art-7",
+      "Artículo 7. Medidas provisionales."
     ]
   ],
   "aproximar": [
@@ -97379,6 +97601,24 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title6",
       "art-197",
       "Artículo 197. Derecho de información en la sociedad anó"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-31",
+      "Artículo 31. Insignias de las Medallas del Ejército, Na"
+    ],
+    [
+      "BOE-A-2003-14405",
+      "title1",
+      "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo segundo. Modificación del texto refundido de l"
+    ],
+    [
+      "BOE-A-2003-1050",
+      "title4",
+      "art-32",
+      "Artículo 32. Derechos y obligaciones de los mutualistas"
     ]
   ],
   "apeos": [
@@ -98827,6 +99067,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title6",
       "art-34",
       "Artículo 34. Clases de reuniones."
+    ],
+    [
+      "BOE-A-2003-12099",
+      "title2",
+      "art-4",
+      "Artículo 4. Evaluación de los riesgos de explosión."
     ]
   ],
   "apm": [
@@ -98921,6 +99167,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "articulo-segundo-modificacion-del-codigo-civil",
       "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2003-15411",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
     ]
   ],
   "apilarse": [
@@ -100137,6 +100389,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-9",
       "Artículo 9. Cálculo de la renta de la explotación."
+    ],
+    [
+      "BOE-A-2003-7616",
+      "title1",
+      "art-9",
+      "Artículo 9. Incompatibilidad y compatibilidad."
     ]
   ],
   "aplazable": [
@@ -101715,6 +101973,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-5",
       "Artículo 5. Generadores aerosoles."
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-5",
+      "Artículo 5. Evaluación de los peligros que se derivan d"
     ]
   ],
   "apologetico": [
@@ -101833,6 +102097,14 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-96",
       "Artículo 96. Derechos de los usuarios."
+    ]
+  ],
+  "apareamiento": [
+    [
+      "BOE-A-2003-8588",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

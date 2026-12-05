@@ -850,5 +850,19 @@ window.BOE_SEARCH_SHARDS["za"] = {
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
     ]
+  ],
+  "zarpas": [
+    [
+      "BOE-A-2003-14326",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-14326",
+      "title1",
+      "art-5",
+      "Artículo 5. Instalación y puesta en servicio."
+    ]
   ]
 };

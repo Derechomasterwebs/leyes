@@ -4203,6 +4203,42 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title4",
       "art-75",
       "Artículo 75. Modificación de la Ley 50/1998, de 30 de d"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title4",
+      "art-16",
+      "Artículo 16. Condecoración de la Cruz de Guerra."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title4",
+      "art-18",
+      "Artículo 18. Pasador de la Cruz de Guerra."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-29",
+      "Artículo 29. Condecoraciones de las Medallas del Ejérci"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-32",
+      "Artículo 32. Pasadores de las Medallas del Ejército, Na"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-51",
+      "Artículo 51. Descripción común y uso de las condecoraci"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-56",
+      "Artículo 56. Pasadores de las Cruces del Mérito Militar"
     ]
   ],
   "ostentada": [
@@ -5955,6 +5991,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title7",
       "art-38",
       "Artículo 38. Los decanos de las demarcaciones."
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title6",
+      "art-43",
+      "Artículo 43. Faltas."
     ]
   ],
   "ostentando": [
@@ -6911,6 +6953,48 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "art-9",
       "Artículo 9. Características y descripción del pasaporte"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title4",
+      "art-16",
+      "Artículo 16. Condecoración de la Cruz de Guerra."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-29",
+      "Artículo 29. Condecoraciones de las Medallas del Ejérci"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-31",
+      "Artículo 31. Insignias de las Medallas del Ejército, Na"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-52",
+      "Artículo 52. Descripción de las condecoraciones corresp"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-53",
+      "Artículo 53. Descripción de las condecoraciones corresp"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-54",
+      "Artículo 54. Descripción de las condecoraciones corresp"
+    ],
+    [
+      "BOE-A-2003-3835",
+      "title6",
+      "art-16",
+      "Artículo 16. Etiquetado."
     ]
   ],
   "ostentarse": [
@@ -6967,6 +7051,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title5",
       "art-15",
       "Artículo 15. Prohibiciones y limitaciones generales sob"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-30",
+      "Artículo 30. Condecoraciones de las Medallas del Ejérci"
     ]
   ],
   "ostentaban": [
@@ -7252,6 +7342,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
     ],
     [
       "BOE-A-2007-18397",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-2515",
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
@@ -7649,6 +7745,36 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title2",
       "art-8",
       "Artículo 8. Faltas graves."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title4",
+      "art-13",
+      "Artículo 13. Derechos y distinciones."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-25",
+      "Artículo 25. Derechos y distinciones."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-28",
+      "Artículo 28. Derechos, honores y distinciones."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-30",
+      "Artículo 30. Condecoraciones de las Medallas del Ejérci"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-47",
+      "Artículo 47. Derechos y distinciones comunes a todas la"
     ]
   ],
   "osce": [
@@ -7737,6 +7863,24 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "art-4",
       "Artículo 4. Procedimiento de expedición."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-52",
+      "Artículo 52. Descripción de las condecoraciones corresp"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-53",
+      "Artículo 53. Descripción de las condecoraciones corresp"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-54",
+      "Artículo 54. Descripción de las condecoraciones corresp"
     ]
   ],
   "ostracismo": [

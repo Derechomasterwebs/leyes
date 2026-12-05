@@ -13271,6 +13271,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-3",
       "Artículo 3. Memoria económica."
+    ],
+    [
+      "BOE-A-2003-13864",
+      "title3",
+      "art-39",
+      "Artículo 39. Infracciones graves."
     ]
   ],
   "ampliaciones": [
@@ -14521,6 +14527,30 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-8",
       "Artículo 8. Comunidades autónomas."
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title2",
+      "art-1",
+      "Artículo 1. Potestades de Navarra."
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title2",
+      "art-2",
+      "Artículo 2. Potestad tributaria."
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-31",
+      "Artículo 31. Exacción del impuesto."
     ]
   ],
   "amplien": [
@@ -14831,6 +14861,90 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-23",
       "Artículo 23. Radioteléfonos bidireccionales portátiles "
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title2",
+      "art-1",
+      "Artículo 1. Recompensas militares."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-35",
+      "Artículo 35. Distintivos de estas recompensas."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-40",
+      "Artículo 40. Objeto de estas recompensas."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-41",
+      "Artículo 41. Acciones, hechos o servicios recompensable"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-44",
+      "Artículo 44. Iniciación e instrucción."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-46",
+      "Artículo 46. Publicación de las recompensas e imposició"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-49",
+      "Artículo 49. Derechos de las Cruces del Mérito Militar,"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-51",
+      "Artículo 51. Descripción común y uso de las condecoraci"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-52",
+      "Artículo 52. Descripción de las condecoraciones corresp"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-53",
+      "Artículo 53. Descripción de las condecoraciones corresp"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-54",
+      "Artículo 54. Descripción de las condecoraciones corresp"
+    ],
+    [
+      "BOE-A-2003-4785",
+      "title3",
+      "art-10",
+      "Artículo 10. Etiquetado."
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-9",
+      "Artículo 9. Etiquetado."
+    ],
+    [
+      "BOE-A-2003-3835",
+      "title6",
+      "art-16",
+      "Artículo 16. Etiquetado."
     ]
   ],
   "ampara": [
@@ -16041,6 +16155,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-9",
       "Artículo 9. Ampliación del ámbito de actuación."
+    ],
+    [
+      "BOE-A-2003-4927",
+      "title1",
+      "art-6",
+      "Artículo 6. Contenido básico."
     ]
   ],
   "amortizacion": [
@@ -20549,6 +20669,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-8",
       "Artículo 8. Faltas graves."
+    ],
+    [
+      "BOE-A-2003-4923",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "amplia": [
@@ -21415,6 +21541,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-24",
       "Artículo 24. Conceptos básicos."
+    ],
+    [
+      "BOE-A-2003-17310",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "amplie": [
@@ -21615,6 +21747,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-16",
       "Artículo 16. Participación del público en la elaboració"
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title4",
+      "art-37",
+      "Artículo 37. Retirada, limitación y modificación de la "
     ]
   ],
   "amortizada": [
@@ -24119,6 +24257,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-30",
       "Artículo 30. Seguimiento y evaluación de hábitat y espe"
+    ],
+    [
+      "BOE-A-2003-4785",
+      "title2",
+      "art-3",
+      "Artículo 3. Autorización de los materiales de base."
     ]
   ],
   "amojonamiento": [
@@ -24667,6 +24811,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-6",
       "Artículo 6. Condiciones de acceso al recinto."
+    ],
+    [
+      "BOE-A-2003-4923",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
     ]
   ],
   "amplian": [
@@ -25527,6 +25677,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-65",
       "Artículo 65. Sanciones disciplinarias."
+    ],
+    [
+      "BOE-A-2003-13471",
+      "title2",
+      "art-9",
+      "Artículo 9. Sanciones."
+    ],
+    [
+      "BOE-A-2003-1050",
+      "title6",
+      "art-47",
+      "Artículo 47. Registro administrativo."
     ]
   ],
   "amparada": [
@@ -26075,6 +26237,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-10-1995-de-",
       "Artículo primero. Modificación de la Ley Orgánica 10/19"
+    ],
+    [
+      "BOE-A-2003-3835",
+      "title6",
+      "art-18",
+      "Artículo 18. Albarán."
     ]
   ],
   "amortizadas": [
@@ -31633,6 +31801,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-23",
       "Artículo 23. Alimentos para animales de compañía y otro"
+    ],
+    [
+      "BOE-A-2003-13864",
+      "title1",
+      "art-5",
+      "Artículo 5. Plantaciones y replantaciones de viñedo de "
     ]
   ],
   "ambientalmente": [
@@ -32283,6 +32457,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-3",
       "Artículo 3. Finalidad de las enseñanzas artísticas de g"
+    ],
+    [
+      "BOE-A-2003-12099",
+      "title2",
+      "art-5",
+      "Artículo 5. Obligaciones generales."
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "ambientacion": [
@@ -32535,6 +32721,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-55",
       "Artículo 55. Otros requisitos para la realización de la"
+    ],
+    [
+      "BOE-A-2003-4923",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "amarilla": [
@@ -32597,6 +32789,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-6",
       "Artículo 6. Participación de los profesionales sanitari"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-53",
+      "Artículo 53. Descripción de las condecoraciones corresp"
     ]
   ],
   "amnistiables": [
@@ -34279,6 +34477,26 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "amarillos": [
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-52",
+      "Artículo 52. Descripción de las condecoraciones corresp"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-53",
+      "Artículo 53. Descripción de las condecoraciones corresp"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-54",
+      "Artículo 54. Descripción de las condecoraciones corresp"
     ]
   ]
 };

@@ -1719,6 +1719,12 @@ window.BOE_SEARCH_SHARDS["ah"] = {
       "title5",
       "art-101",
       "Artículo 101. Modificación de la Ley 31/1985, de 2 de a"
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-12",
+      "Artículo 12. Retenciones e ingresos a cuenta por rendim"
     ]
   ],
   "ahorradores": [

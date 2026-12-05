@@ -12113,6 +12113,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-14",
       "Artículo 14. Valoración de los resultados de las medici"
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-6",
+      "Artículo 6. Evaluación de los peligros para la salud."
     ]
   ],
   "vayan": [
@@ -19189,6 +19195,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-64",
       "Artículo 64. Modificación de la Ley 39/1988, de 28 de d"
+    ],
+    [
+      "BOE-A-2003-4923",
+      "title1",
+      "articulo-cuarto",
+      "Artículo cuarto."
+    ],
+    [
+      "BOE-A-2003-4923",
+      "title1",
+      "articulo-quinto",
+      "Artículo quinto."
     ]
   ],
   "variables": [
@@ -27165,6 +27183,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-1412",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-1412",
+      "title1",
+      "art-2",
+      "Artículo 2. Reconocimiento de normas técnicas equivalen"
+    ],
+    [
+      "BOE-A-2003-1412",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos que deben cumplir los vagones ci"
     ]
   ],
   "vascuence": [
@@ -31033,6 +31069,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title7",
       "art-41",
       "Artículo 41. Motivos."
+    ],
+    [
+      "BOE-A-2003-15411",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title4",
+      "art-41",
+      "Artículo 41. Revisión de los actos en vía administrativ"
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title4",
+      "art-42",
+      "Artículo 42. Arbitraje."
     ]
   ],
   "varien": [
@@ -32129,6 +32183,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-50",
       "Artículo 50. Exenciones."
+    ],
+    [
+      "BOE-A-2003-2515",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "variantes": [
@@ -32467,6 +32527,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-13",
       "Artículo 13. Régimen jurídico de la contratación en el "
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title4",
+      "art-22",
+      "Artículo 22. Solicitudes múltiples."
     ]
   ],
   "variaran": [
@@ -37759,6 +37825,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-14",
       "Artículo 14. Valoración de los resultados de las medici"
+    ],
+    [
+      "BOE-A-2003-4928",
+      "title1",
+      "art-4",
+      "Artículo 4. Límite para la sustancia «NOGE»."
     ]
   ],
   "variabilidad": [
@@ -38359,6 +38431,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-5",
       "Artículo 5. Vaciado sanitario."
+    ],
+    [
+      "BOE-A-2003-15797",
+      "title1",
+      "art-7",
+      "Artículo 7. Procedimientos entre graneleros y terminale"
     ]
   ],
   "varie": [
@@ -40621,6 +40699,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-4152",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-2515",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "variante": [
@@ -43583,6 +43673,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title9",
       "art-72",
       "Artículo 72. Procedimiento de comprobación."
+    ],
+    [
+      "BOE-A-2003-3835",
+      "title3",
+      "art-4",
+      "Artículo 4. Categorías de plantas de vivero."
     ]
   ],
   "varietal": [
@@ -46799,6 +46895,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-12099",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición."
     ]
   ],
   "valles": [
@@ -47971,6 +48073,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title7",
       "art-19",
       "Artículo 19. Medios y recursos para posibilitar el ejer"
+    ],
+    [
+      "BOE-A-2003-3131",
+      "title1",
+      "art-6",
+      "Artículo 6. Pago en período voluntario."
     ]
   ],
   "vabt": [
@@ -49327,6 +49435,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-13",
       "Artículo 13. Puntos de cruce y entradas y salidas de ve"
+    ],
+    [
+      "BOE-A-2003-12099",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "valla": [
@@ -50091,6 +50205,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-4",
       "Artículo 4. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2003-13981",
+      "title5",
+      "art-37",
+      "Artículo 37. Documentación complementaria."
     ]
   ],
   "valorem": [
@@ -51119,6 +51239,14 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ]
+  ],
+  "varetas": [
+    [
+      "BOE-A-2003-4785",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

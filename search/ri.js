@@ -3007,6 +3007,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title6",
       "art-60",
       "Artículo 60. Impuesto sobre Bienes Inmuebles."
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title3",
+      "art-13",
+      "Artículo 13. Modos del ejercicio de la profesión."
     ]
   ],
   "rinones": [
@@ -4593,6 +4599,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-9",
       "Artículo 9. Medidas para promover la formación y educac"
+    ],
+    [
+      "BOE-A-2003-14326",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "rigen": [
@@ -7011,6 +7023,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-7",
       "Artículo 7. Intervención judicial."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title4",
+      "art-41",
+      "Artículo 41. Revisión de los actos en vía administrativ"
     ]
   ],
   "riego": [
@@ -9913,6 +9931,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title5",
       "art-129",
       "Artículo 129. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2003-12099",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "riberas": [
@@ -12195,6 +12219,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title6",
       "art-40",
       "Artículo 40. Modificación del Texto Refundido de Tasas "
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-14",
+      "Artículo 14. Retenciones e ingresos a cuenta por determ"
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-40",
+      "Artículo 40. Exacción de los tributos y normativa aplic"
     ]
   ],
   "rinda": [

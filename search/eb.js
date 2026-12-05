@@ -379,6 +379,12 @@ window.BOE_SEARCH_SHARDS["eb"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "ebanisteria": [

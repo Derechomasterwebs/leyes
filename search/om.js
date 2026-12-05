@@ -2285,6 +2285,18 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title4",
       "art-21",
       "Artículo 21. Planes de acogida de buques necesitados de"
+    ],
+    [
+      "BOE-A-2003-15797",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-15797",
+      "title1",
+      "art-7",
+      "Artículo 7. Procedimientos entre graneleros y terminale"
     ]
   ],
   "omitidos": [
@@ -3853,6 +3865,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title4",
       "art-20",
       "Artículo 20. Contenido del Plan económico-financiero."
+    ],
+    [
+      "BOE-A-2003-15237",
+      "title3",
+      "art-16",
+      "Artículo 16. Devolución de los documentos aportados al "
     ]
   ],
   "omitiran": [

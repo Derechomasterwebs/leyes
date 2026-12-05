@@ -217,6 +217,12 @@ window.BOE_SEARCH_SHARDS["zu"] = {
       "title1",
       "art-8",
       "Artículo 8. Informaciones y comunicaciones."
+    ],
+    [
+      "BOE-A-2003-13864",
+      "title1",
+      "art-4",
+      "Artículo 4. Promoción."
     ]
   ],
   "zumo": [

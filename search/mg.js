@@ -20,5 +20,13 @@ window.BOE_SEARCH_SHARDS["mg"] = {
       "art-33",
       "Artículo 33. Ayudas a los servicios de transporte marít"
     ]
+  ],
+  "mginm3": [
+    [
+      "BOE-A-2003-2515",
+      "title1",
+      "art-5",
+      "Artículo 5. Régimen especial de las instalaciones en la"
+    ]
   ]
 };

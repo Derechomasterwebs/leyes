@@ -14901,6 +14901,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-21",
       "Artículo 21."
+    ],
+    [
+      "BOE-A-2003-4923",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "plenamente": [
@@ -20277,6 +20283,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-4",
       "Artículo 4. Ámbito y contenido de los códigos."
+    ],
+    [
+      "BOE-A-2003-6688",
+      "title1",
+      "art-9",
+      "Artículo 9. Funciones de las Comisiones de Tráfico y Se"
     ]
   ],
   "plantearse": [
@@ -21939,6 +21951,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-18",
       "Artículo 18. Procedimiento de recusación."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title4",
+      "art-41",
+      "Artículo 41. Revisión de los actos en vía administrativ"
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title4",
+      "art-42",
+      "Artículo 42. Arbitraje."
     ]
   ],
   "pluralidad": [
@@ -24125,6 +24149,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-58",
       "Artículo 58. Plazo para plantear cuestiones incidentale"
+    ],
+    [
+      "BOE-A-2003-15237",
+      "title3",
+      "art-16",
+      "Artículo 16. Devolución de los documentos aportados al "
     ]
   ],
   "plenitud": [
@@ -28923,6 +28953,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-7",
       "Artículo 7. Instrucción."
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title5",
+      "art-67",
+      "Artículo 67. Comisión Coordinadora."
     ]
   ],
   "planos": [
@@ -30001,6 +30037,30 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-55",
       "Artículo 55. Clases de recompensas."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title4",
+      "art-16",
+      "Artículo 16. Condecoración de la Cruz de Guerra."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-29",
+      "Artículo 29. Condecoraciones de las Medallas del Ejérci"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-30",
+      "Artículo 30. Condecoraciones de las Medallas del Ejérci"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-51",
+      "Artículo 51. Descripción común y uso de las condecoraci"
     ]
   ],
   "platino": [
@@ -30473,6 +30533,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-12",
       "Artículo 12. Impuesto General Indirecto Canario y Arbit"
+    ],
+    [
+      "BOE-A-2003-4247",
+      "title1",
+      "art-1",
+      "Artículo 1. Toma de muestras para el control oficial."
+    ],
+    [
+      "BOE-A-2003-4247",
+      "title1",
+      "art-2",
+      "Artículo 2. Preparación de muestras y métodos de anális"
     ]
   ],
   "plasticos": [
@@ -31567,6 +31639,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-12",
       "Artículo 12. Impuesto General Indirecto Canario y Arbit"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-51",
+      "Artículo 51. Descripción común y uso de las condecoraci"
     ]
   ],
   "plastico": [
@@ -32181,6 +32259,30 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-12",
       "Artículo 12. Impuesto General Indirecto Canario y Arbit"
+    ],
+    [
+      "BOE-A-2003-4928",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-4928",
+      "title1",
+      "art-2",
+      "Artículo 2. Límite para la sustancia «BADGE»."
+    ],
+    [
+      "BOE-A-2003-4928",
+      "title1",
+      "art-3",
+      "Artículo 3. Límite para la sustancia «BFDGE»."
+    ],
+    [
+      "BOE-A-2003-4928",
+      "title1",
+      "art-4",
+      "Artículo 4. Límite para la sustancia «NOGE»."
     ]
   ],
   "plaguicidas": [
@@ -32531,6 +32633,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-18",
       "Artículo 18. Normas relacionadas con el medio ambiente."
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-16",
+      "Artículo 16. Sistema de información sanitaria."
     ]
   ],
   "plantacion": [
@@ -33169,6 +33277,54 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-6",
       "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2003-13864",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-13864",
+      "title1",
+      "art-5",
+      "Artículo 5. Plantaciones y replantaciones de viñedo de "
+    ],
+    [
+      "BOE-A-2003-13864",
+      "title3",
+      "art-38",
+      "Artículo 38. Infracciones leves."
+    ],
+    [
+      "BOE-A-2003-13864",
+      "title3",
+      "art-39",
+      "Artículo 39. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-13864",
+      "title3",
+      "art-42",
+      "Artículo 42. Sanciones."
+    ],
+    [
+      "BOE-A-2003-4785",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-4785",
+      "title5",
+      "art-13",
+      "Artículo 13. Prohibiciones a la comercialización."
+    ],
+    [
+      "BOE-A-2003-3835",
+      "title3",
+      "art-3",
+      "Artículo 3. Definiciones de plantas de vivero."
     ]
   ],
   "plantaciones": [
@@ -36495,6 +36651,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "articulo-decimoquinto-acceso-de-las-personas-discapacitadas-",
       "Artículo decimoquinto. Acceso de las personas discapaci"
+    ],
+    [
+      "BOE-A-2003-4151",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación del Real Decreto 772/1999, de "
     ]
   ],
   "pluripatologias": [
@@ -40539,6 +40701,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-5",
       "Artículo 5. Medidas obligatorias."
+    ],
+    [
+      "BOE-A-2003-19800",
+      "title2",
+      "art-3",
+      "Artículo 3. Medidas de bienestar animal, profilácticas "
     ]
   ],
   "plasmara": [
@@ -43489,6 +43657,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-11",
       "Artículo 11. Beneficiarios."
+    ],
+    [
+      "BOE-A-2003-3835",
+      "title3",
+      "art-3",
+      "Artículo 3. Definiciones de plantas de vivero."
     ]
   ],
   "platipus": [
@@ -45315,6 +45489,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-6",
       "Artículo 6. Registros radioeléctricos."
+    ],
+    [
+      "BOE-A-2003-14326",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-14326",
+      "title1",
+      "art-7",
+      "Artículo 7. Utilización."
+    ],
+    [
+      "BOE-A-2003-14326",
+      "title1",
+      "art-12",
+      "Artículo 12. Modificaciones esenciales en grúas instala"
     ]
   ],
   "planifique": [
@@ -46907,6 +47099,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-2515",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "plimentara": [
@@ -47003,6 +47201,14 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ]
+  ],
+  "plegado": [
+    [
+      "BOE-A-2003-14326",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

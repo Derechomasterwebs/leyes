@@ -6273,6 +6273,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-44",
       "Artículo 44. Prevención de los incendios forestales."
+    ],
+    [
+      "BOE-A-2003-13864",
+      "title1",
+      "art-4",
+      "Artículo 4. Promoción."
     ]
   ],
   "favorables": [
@@ -8793,6 +8799,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-22",
       "Artículo 22. Potestad de los árbitros para decidir sobr"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-45",
+      "Artículo 45. Finalización."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title7",
+      "art-58",
+      "Artículo 58. Procedimiento para la concesión de la reco"
+    ],
+    [
+      "BOE-A-2003-4012",
+      "title1",
+      "art-4",
+      "Artículo 4. Facultades de los inspectores."
     ]
   ],
   "facultada": [
@@ -13733,6 +13757,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-46",
       "Artículo 46. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2003-8588",
+      "title4",
+      "art-34",
+      "Artículo 34. Infracciones."
     ]
   ],
   "facultado": [
@@ -32571,6 +32601,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-16",
       "Artículo 16. Recursos propios de la Mancomunidad de los"
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title3",
+      "art-11",
+      "Artículo 11. Deberes."
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title3",
+      "art-14",
+      "Artículo 14. Visado de trabajos profesionales."
+    ],
+    [
+      "BOE-A-2003-14326",
+      "title1",
+      "art-5",
+      "Artículo 5. Instalación y puesta en servicio."
     ]
   ],
   "facultadas": [
@@ -32945,6 +32993,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-14",
       "Artículo 14. Funciones de la persona o las personas enc"
+    ],
+    [
+      "BOE-A-2003-3835",
+      "title7",
+      "art-20",
+      "Artículo 20. Controles por los productores."
     ]
   ],
   "fabricacion": [
@@ -35117,6 +35171,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-8",
       "Artículo 8. Definiciones."
+    ],
+    [
+      "BOE-A-2003-13864",
+      "title3",
+      "art-39",
+      "Artículo 39. Infracciones graves."
     ]
   ],
   "falseados": [
@@ -43953,6 +44013,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-9",
       "Artículo 9. Forma y contenido del convenio arbitral."
+    ],
+    [
+      "BOE-A-2003-15476",
+      "title2",
+      "art-6",
+      "Artículo 6. Iniciación del procedimiento."
+    ],
+    [
+      "BOE-A-2003-15476",
+      "title2",
+      "art-10",
+      "Artículo 10. Comunicaciones entre registros."
     ]
   ],
   "favoritismo": [
@@ -48425,6 +48497,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title8",
       "art-101-ter",
       "Artículo 101 ter. Infracciones de productos cosméticos "
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title6",
+      "art-54",
+      "Artículo 54. Presupuestos de la indemnización de daños "
     ]
   ],
   "fabricado": [
@@ -48901,6 +48979,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones y siglas."
+    ],
+    [
+      "BOE-A-2003-14326",
+      "title1",
+      "art-5",
+      "Artículo 5. Instalación y puesta en servicio."
     ]
   ],
   "facturacion": [
@@ -53937,6 +54021,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title8",
       "art-101-ter",
       "Artículo 101 ter. Infracciones de productos cosméticos "
+    ],
+    [
+      "BOE-A-2003-13864",
+      "title3",
+      "art-40",
+      "Artículo 40. Infracciones muy graves."
     ]
   ],
   "favorezca": [
@@ -54667,6 +54757,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-6-1985-de-1",
       "Artículo primero. Modificación de la Ley Orgánica 6/198"
+    ],
+    [
+      "BOE-A-2003-19800",
+      "title5",
+      "art-13",
+      "Artículo 13. Infracciones."
+    ],
+    [
+      "BOE-A-2003-13864",
+      "title3",
+      "art-40",
+      "Artículo 40. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2003-13864",
+      "title3",
+      "art-41",
+      "Artículo 41. Responsabilidad por las infracciones."
     ]
   ],
   "factico": [
@@ -55719,6 +55827,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-8",
       "Artículo 8. Definiciones."
+    ],
+    [
+      "BOE-A-2003-13864",
+      "title3",
+      "art-41",
+      "Artículo 41. Responsabilidad por las infracciones."
     ]
   ],
   "falsas": [
@@ -57655,6 +57769,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title14",
       "art-60",
       "Artículo 60. Elecciones de los órganos colegiales."
+    ],
+    [
+      "BOE-A-2003-13864",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "facilitados": [
@@ -61529,6 +61649,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-137",
       "Artículo 137. Sección de centros de mantenimiento de ma"
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-49",
+      "Artículo 49. Tributos locales."
     ]
   ],
   "farmacologicos": [
@@ -62123,6 +62249,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-62",
       "Artículo 62. Informe del Comité de Ética de la Investig"
+    ],
+    [
+      "BOE-A-2003-6380",
+      "title1",
+      "art-1",
+      "Artículo 1. Titularidad del derecho."
     ]
   ],
   "fair": [
@@ -62223,6 +62355,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-5",
       "Artículo 5. Formatos disponibles para la reutilización."
+    ],
+    [
+      "BOE-A-2003-4785",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "fajas": [
@@ -63687,6 +63825,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-33",
       "Artículo 33. Exacción del impuesto."
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-21",
+      "Artículo 21. Lugar de realización de las operaciones."
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-33",
+      "Artículo 33. Exacción del impuesto."
     ]
   ],
   "facilitasen": [
@@ -63701,6 +63851,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-14",
       "Artículo 14. Acceso a la documentación de los Archivos "
+    ],
+    [
+      "BOE-A-2003-15237",
+      "title2",
+      "art-12",
+      "Artículo 12. Acceso a la documentación del Archivo Judi"
     ]
   ],
   "fabricar": [
@@ -64105,6 +64261,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title8",
       "art-101-ter",
       "Artículo 101 ter. Infracciones de productos cosméticos "
+    ],
+    [
+      "BOE-A-2003-14326",
+      "title1",
+      "art-5",
+      "Artículo 5. Instalación y puesta en servicio."
     ]
   ],
   "fabricarse": [
@@ -65305,6 +65467,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-14326",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "fallido": [
@@ -67921,6 +68089,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones mínimas que deben reunir las ex"
+    ],
+    [
+      "BOE-A-2003-2515",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen general aplicable a las instalacion"
     ]
   ],
   "fabrique": [
@@ -68157,6 +68331,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-63",
       "Artículo 63. Autorización del laboratorio farmacéutico."
+    ],
+    [
+      "BOE-A-2003-14326",
+      "title1",
+      "art-5",
+      "Artículo 5. Instalación y puesta en servicio."
     ]
   ],
   "farmaceutico": [
@@ -72355,6 +72535,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-3",
       "Artículo 3. Medidas socioeconómicas y condiciones de es"
+    ],
+    [
+      "BOE-A-2003-13864",
+      "title3",
+      "art-33",
+      "Artículo 33. Obligaciones de los interesados."
     ]
   ],
   "facto": [
@@ -72775,6 +72961,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-39",
       "Artículo 39. Condiciones para las nuevas modificaciones"
+    ],
+    [
+      "BOE-A-2003-2515",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen general aplicable a las instalacion"
     ]
   ],
   "fardos": [
@@ -72925,6 +73117,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-66",
       "Artículo 66. Pesca de altura y gran altura."
+    ],
+    [
+      "BOE-A-2003-7616",
+      "title1",
+      "art-2",
+      "Artículo 2. Requisitos."
     ]
   ],
   "facsimiles": [
@@ -73797,6 +73995,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-general-de-recomp",
       "Artículo único. Modificación del Reglamento general de "
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-36",
+      "Artículo 36. Objeto y ámbito subjetivo de estas recompe"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-40",
+      "Artículo 40. Objeto de estas recompensas."
     ]
   ],
   "fallida": [
@@ -74871,6 +75081,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-10",
       "Artículo 10. Modificación del Código Civil en materia d"
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-31",
+      "Artículo 31. Exacción del impuesto."
     ]
   ],
   "fabrico": [
@@ -75806,6 +76022,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
   "faltaba": [
     [
       "BOE-A-1990-31117",
+      "title3",
+      "art-51",
+      "Artículo 51. Junta Arbitral."
+    ],
+    [
+      "BOE-A-2003-14188",
       "title3",
       "art-51",
       "Artículo 51. Junta Arbitral."

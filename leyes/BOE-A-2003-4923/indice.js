@@ -1,0 +1,101 @@
+// Índice de artículos de BOE-A-2003-4923 agrupados por Título.
+window.BOE_INDICES = window.BOE_INDICES || {};
+window.BOE_INDICES["BOE-A-2003-4923"] = {
+  "idBoe": "BOE-A-2003-4923",
+  "titulo": "Ley Orgánica 1/2003, de 10 de marzo, para la garantía de la democracia en los Ayuntamientos y la seguridad de los Concejales.",
+  "rango": "Ley Orgánica",
+  "ambito": "Estatal",
+  "fechaDisposicion": "20030310",
+  "fechaPublicacion": "20030311",
+  "fechaVigencia": "20030312",
+  "fechaActualizacionBoe": "20251218T200322Z",
+  "estatusDerogacion": "",
+  "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
+  "vigenciaAgotada": "N",
+  "urlEli": "https://www.boe.es/eli/es/lo/2003/03/10/1",
+  "actualizadoLocal": "2026-12-05",
+  "proximaVigenciaBoe": "",
+  "totalBloques": 1,
+  "articulos": [
+    {
+      "id": "articulo-primero",
+      "titulo": "Artículo primero.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2003-4923/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "articulo-segundo",
+      "titulo": "Artículo segundo.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2003-4923/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "articulo-tercero",
+      "titulo": "Artículo tercero.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2003-4923/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "articulo-cuarto",
+      "titulo": "Artículo cuarto.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2003-4923/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "articulo-quinto",
+      "titulo": "Artículo quinto.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2003-4923/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "articulo-sexto",
+      "titulo": "Artículo sexto.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2003-4923/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    }
+  ]
+};

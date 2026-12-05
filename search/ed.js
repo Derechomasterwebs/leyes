@@ -2315,6 +2315,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title5",
       "art-51",
       "Artículo 51. Boletín de la Ciudad de Madrid y tablón de"
+    ],
+    [
+      "BOE-A-2003-13812",
+      "title1",
+      "articulo-segundo-modificaciones-de-la-ley-organica-del-poder",
+      "Artículo segundo. Modificaciones de la Ley Orgánica del"
     ]
   ],
   "edicto": [
@@ -2649,6 +2655,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title11",
       "art-127",
       "Artículo 127. Recompensas."
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "educacion": [

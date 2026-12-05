@@ -4981,6 +4981,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-11",
       "Artículo 11. Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2003-13864",
+      "title3",
+      "art-44",
+      "Artículo 44. Graduación de las sanciones."
     ]
   ],
   "ocasion": [
@@ -6557,6 +6563,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "articulo-segundo-actuaciones-del-observatorio-de-seguimiento",
       "Artículo segundo. Actuaciones del Observatorio de segui"
+    ],
+    [
+      "BOE-A-2003-19800",
+      "title5",
+      "art-13",
+      "Artículo 13. Infracciones."
     ]
   ],
   "ocupada": [
@@ -8141,6 +8153,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-46",
       "Artículo 46. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2003-7616",
+      "title1",
+      "art-6",
+      "Artículo 6. Acciones de inserción laboral."
+    ],
+    [
+      "BOE-A-2003-7616",
+      "title1",
+      "art-9",
+      "Artículo 9. Incompatibilidad y compatibilidad."
+    ],
+    [
+      "BOE-A-2003-7616",
+      "title1",
+      "art-16",
+      "Artículo 16. Entidades autorizadas a colaborar en la ge"
     ]
   ],
   "ocupacional": [
@@ -12775,6 +12805,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-11",
       "Artículo 11. Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title5",
+      "art-31",
+      "Artículo 31. Competencias de la Junta de Gobierno."
     ]
   ],
   "ocupe": [
@@ -14069,6 +14105,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-5",
       "Artículo 5. Requisitos para la importación y exportació"
+    ],
+    [
+      "BOE-A-2003-10289",
+      "title1",
+      "art-1",
+      "Artículo 1. Bloqueo de transacciones y movimientos de c"
+    ],
+    [
+      "BOE-A-2003-6688",
+      "title1",
+      "art-3",
+      "Artículo 3. Pleno."
     ]
   ],
   "ochenta": [
@@ -19191,6 +19239,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-38",
       "Artículo 38. Modificaciones de la Ley 13/1982, de 7 de "
+    ],
+    [
+      "BOE-A-2003-14405",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-24-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 24/1988, de 28"
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "ocurridas": [
@@ -19399,6 +19459,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-77",
       "Artículo 77. Efectos de las soluciones extrajudiciales "
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title6",
+      "art-55",
+      "Artículo 55. Cálculo de los daños y perjuicios e indemn"
     ]
   ],
   "ocasionaron": [
@@ -24955,6 +25021,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-7",
       "Artículo 7. Composición."
+    ],
+    [
+      "BOE-A-2003-6688",
+      "title1",
+      "art-12",
+      "Artículo 12. Grupos de trabajo."
     ]
   ],
   "ocuparen": [
@@ -28079,6 +28151,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title8",
       "art-29",
       "Artículo 29. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-2003-10289",
+      "title1",
+      "art-7",
+      "Artículo 7. Personas y entidades vinculadas a grupos u "
     ]
   ],
   "ocasionara": [
@@ -28445,6 +28523,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-54",
       "Artículo 54. Vigilancia y seguridad."
+    ],
+    [
+      "BOE-A-2003-3004",
+      "title1",
+      "art-3",
+      "Artículo 3. Documentación técnica."
+    ],
+    [
+      "BOE-A-2003-4152",
+      "title1",
+      "art-3",
+      "Artículo 3. Documentación técnica."
     ]
   ],
   "ocuparse": [
@@ -30865,6 +30955,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2003-8588",
+      "title4",
+      "art-34",
+      "Artículo 34. Infracciones."
     ]
   ],
   "ocasionase": [
@@ -31123,6 +31219,20 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-50",
       "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
+    ]
+  ],
+  "ocratoxina": [
+    [
+      "BOE-A-2003-4929",
+      "title1",
+      "art-1",
+      "Artículo 1. Toma de muestras para el control oficial."
+    ],
+    [
+      "BOE-A-2003-4929",
+      "title1",
+      "art-2",
+      "Artículo 2. Preparación de muestras y métodos de anális"
     ]
   ]
 };

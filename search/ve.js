@@ -15619,6 +15619,30 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-87",
       "Artículo 87. Establecimiento de sucursales."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-29",
+      "Artículo 29. Condecoraciones de las Medallas del Ejérci"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-31",
+      "Artículo 31. Insignias de las Medallas del Ejército, Na"
+    ],
+    [
+      "BOE-A-2003-4785",
+      "title3",
+      "art-10",
+      "Artículo 10. Etiquetado."
+    ],
+    [
+      "BOE-A-2003-3835",
+      "title5",
+      "art-12",
+      "Artículo 12. Producción por el método de «multiplicació"
     ]
   ],
   "verificado": [
@@ -43875,6 +43899,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-115",
       "Artículo 115. Modificación de la Ley 50/1998, de 30 de "
+    ],
+    [
+      "BOE-A-2003-10289",
+      "title1",
+      "art-7",
+      "Artículo 7. Personas y entidades vinculadas a grupos u "
     ]
   ],
   "vencimientos": [
@@ -45273,6 +45303,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-13",
       "Artículo 13. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2003-6380",
+      "title1",
+      "art-1",
+      "Artículo 1. Titularidad del derecho."
     ]
   ],
   "versen": [
@@ -45839,6 +45875,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-75",
       "Artículo 75. Deber de secreto profesional."
+    ],
+    [
+      "BOE-A-2003-13812",
+      "title1",
+      "articulo-segundo-modificaciones-de-la-ley-organica-del-poder",
+      "Artículo segundo. Modificaciones de la Ley Orgánica del"
     ]
   ],
   "vendedores": [
@@ -49119,6 +49161,30 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-1",
       "Artículo 1. Naturaleza."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-29",
+      "Artículo 29. Condecoraciones de las Medallas del Ejérci"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-30",
+      "Artículo 30. Condecoraciones de las Medallas del Ejérci"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-31",
+      "Artículo 31. Insignias de las Medallas del Ejército, Na"
+    ],
+    [
+      "BOE-A-2003-14326",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "verbalmente": [
@@ -49619,6 +49685,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-24",
       "Artículo 24. Procedimiento de actuación."
+    ],
+    [
+      "BOE-A-2003-14405",
+      "title1",
+      "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo segundo. Modificación del texto refundido de l"
     ]
   ],
   "vencida": [
@@ -52519,6 +52591,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-36",
       "Artículo 36. Elecciones."
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title4",
+      "art-23",
+      "Artículo 23. Del Secretario."
+    ],
+    [
+      "BOE-A-2003-4928",
+      "title1",
+      "art-4",
+      "Artículo 4. Límite para la sustancia «NOGE»."
     ]
   ],
   "ventajosas": [
@@ -54217,6 +54301,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos para la obtención de ayudas."
+    ],
+    [
+      "BOE-A-2003-7616",
+      "title1",
+      "art-11",
+      "Artículo 11. Devengo y pago."
     ]
   ],
   "vencidas": [
@@ -56401,6 +56491,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-4012",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de actuación de la función inspector"
     ]
   ],
   "vendidos": [
@@ -56991,6 +57087,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-3",
       "Artículo 3. Registro general de explotaciones ganaderas"
+    ],
+    [
+      "BOE-A-2003-4012",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de actuación de la función inspector"
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-8",
+      "Artículo 8. Envasado."
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-9",
+      "Artículo 9. Etiquetado."
     ]
   ],
   "veterinario": [
@@ -59467,6 +59581,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-26",
       "Artículo 26. Retribuciones del personal de las Fuerzas "
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title4",
+      "art-13",
+      "Artículo 13. Derechos y distinciones."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-25",
+      "Artículo 25. Derechos y distinciones."
     ]
   ],
   "verificarlos": [
@@ -68187,6 +68313,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-9",
       "Artículo 9. Cuantía de la prestación económica por cese"
+    ],
+    [
+      "BOE-A-2003-4012",
+      "title1",
+      "art-7",
+      "Artículo 7. Medidas provisionales."
     ]
   ],
   "vendido": [
@@ -70155,6 +70287,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-61",
       "Artículo 61. Normas relativas al desarrollo de la activ"
+    ],
+    [
+      "BOE-A-2003-2515",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "verdes": [
@@ -72057,6 +72195,48 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-4",
       "Artículo 4. Homogeneidad."
+    ],
+    [
+      "BOE-A-2003-13864",
+      "title1",
+      "art-7",
+      "Artículo 7. Variedades."
+    ],
+    [
+      "BOE-A-2003-4785",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-4785",
+      "title2",
+      "art-8",
+      "Artículo 8. Recolección, extracción de semillas y produ"
+    ],
+    [
+      "BOE-A-2003-4785",
+      "title2",
+      "art-9",
+      "Artículo 9. Proceso productivo."
+    ],
+    [
+      "BOE-A-2003-3835",
+      "title3",
+      "art-2",
+      "Artículo 2. Definiciones generales."
+    ],
+    [
+      "BOE-A-2003-3835",
+      "title3",
+      "art-4",
+      "Artículo 4. Categorías de plantas de vivero."
+    ],
+    [
+      "BOE-A-2003-3835",
+      "title6",
+      "art-17",
+      "Artículo 17. Conservación de las etiquetas."
     ]
   ],
   "vegetativos": [
@@ -72693,6 +72873,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-53",
+      "Artículo 53. Descripción de las condecoraciones corresp"
     ]
   ],
   "venideras": [
@@ -75269,6 +75455,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-14326",
+      "title1",
+      "art-12",
+      "Artículo 12. Modificaciones esenciales en grúas instala"
     ]
   ],
   "vease": [
@@ -79731,6 +79923,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-5",
       "Artículo 5. Categorías."
+    ],
+    [
+      "BOE-A-2003-4785",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos de los materiales forestales de "
     ]
   ],
   "veiga": [
@@ -79795,6 +79993,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-5",
       "Artículo 5. Concepto de monte."
+    ],
+    [
+      "BOE-A-2003-4785",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "vedras": [
@@ -79803,6 +80007,30 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-123",
       "Artículo 123. Declaración de urgente ocupación de deter"
+    ]
+  ],
+  "venera": [
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-51",
+      "Artículo 51. Descripción común y uso de las condecoraci"
+    ]
+  ],
+  "veleta": [
+    [
+      "BOE-A-2003-14326",
+      "title1",
+      "art-5",
+      "Artículo 5. Instalación y puesta en servicio."
+    ]
+  ],
+  "vegeta": [
+    [
+      "BOE-A-2003-4785",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

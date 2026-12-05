@@ -337,6 +337,30 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-32",
       "Artículo 32. Clasificación del estado de las aguas subt"
+    ],
+    [
+      "BOE-A-2003-13864",
+      "title1",
+      "art-7",
+      "Artículo 7. Variedades."
+    ],
+    [
+      "BOE-A-2003-12099",
+      "title2",
+      "art-7",
+      "Artículo 7. Áreas en las que pueden formarse atmósferas"
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-6",
+      "Artículo 6. Evaluación de los peligros para la salud."
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-7",
+      "Artículo 7. Evaluación de los peligros para el medio am"
     ]
   ],
   "clasificacion": [
@@ -16563,6 +16587,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title5",
       "art-55",
       "Artículo 55. Fondo de Ayuda al Desarrollo."
+    ],
+    [
+      "BOE-A-2003-6688",
+      "title1",
+      "art-3",
+      "Artículo 3. Pleno."
     ]
   ],
   "climatica": [
@@ -18123,6 +18153,24 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-8",
       "Artículo 8. Faltas graves."
+    ],
+    [
+      "BOE-A-2003-13471",
+      "title1",
+      "art-7-bis",
+      "Artículo 7 bis. Suspensión del régimen de liberalizació"
+    ],
+    [
+      "BOE-A-2003-4927",
+      "title1",
+      "art-10",
+      "Artículo 10. Instrumentos de colaboración y coordinació"
+    ],
+    [
+      "BOE-A-2003-4151",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Real Decreto 263/1996, de "
     ]
   ],
   "clave": [
@@ -22113,6 +22161,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-16",
       "Artículo 16. Clasificación de productos y posibilidad d"
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title4",
+      "art-29",
+      "Artículo 29. Examen de oficio."
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-6",
+      "Artículo 6. Evaluación de los peligros para la salud."
     ]
   ],
   "claros": [
@@ -22655,6 +22715,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-4",
       "Artículo 4. Ámbito y contenido de los códigos."
+    ],
+    [
+      "BOE-A-2003-15797",
+      "title1",
+      "art-8",
+      "Artículo 8. Función de las autoridades competentes."
     ]
   ],
   "claro": [
@@ -27177,6 +27243,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-23",
       "Artículo 23. Infracciones de otros sujetos."
+    ],
+    [
+      "BOE-A-2003-13864",
+      "title1",
+      "art-4",
+      "Artículo 4. Promoción."
     ]
   ],
   "clientela": [
@@ -29519,6 +29591,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-25",
       "Artículo 25. Retribuciones de los funcionarios del Esta"
+    ],
+    [
+      "BOE-A-2003-4785",
+      "title2",
+      "art-9",
+      "Artículo 9. Proceso productivo."
     ]
   ],
   "climaticos": [
@@ -30111,6 +30189,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2003-2515",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "clones": [
@@ -30131,6 +30215,36 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-3",
       "Artículo 3. Concepto de semillas, plantas de vivero y v"
+    ],
+    [
+      "BOE-A-2003-4785",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-4785",
+      "title2",
+      "art-7",
+      "Artículo 7. Registro nacional y Catálogo nacional de ma"
+    ],
+    [
+      "BOE-A-2003-4785",
+      "title4",
+      "art-12",
+      "Artículo 12. Registro de proveedores, sistema de contro"
+    ],
+    [
+      "BOE-A-2003-3835",
+      "title4",
+      "art-8",
+      "Artículo 8. Listas de clones admitidos a certificación."
+    ],
+    [
+      "BOE-A-2003-3835",
+      "title4",
+      "art-9",
+      "Artículo 9. Conservación de las variedades comerciales."
     ]
   ],
   "climatologicas": [
@@ -30805,6 +30919,54 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-13",
       "Artículo 13. Condiciones para la autorización de los pr"
+    ],
+    [
+      "BOE-A-2003-4785",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-4785",
+      "title2",
+      "art-7",
+      "Artículo 7. Registro nacional y Catálogo nacional de ma"
+    ],
+    [
+      "BOE-A-2003-3835",
+      "title3",
+      "art-2",
+      "Artículo 2. Definiciones generales."
+    ],
+    [
+      "BOE-A-2003-3835",
+      "title3",
+      "art-4",
+      "Artículo 4. Categorías de plantas de vivero."
+    ],
+    [
+      "BOE-A-2003-3835",
+      "title4",
+      "art-9",
+      "Artículo 9. Conservación de las variedades comerciales."
+    ],
+    [
+      "BOE-A-2003-3835",
+      "title6",
+      "art-14",
+      "Artículo 14. Lotes."
+    ],
+    [
+      "BOE-A-2003-3835",
+      "title7",
+      "art-24",
+      "Artículo 24. Declaraciones y estadísticas."
+    ],
+    [
+      "BOE-A-2003-3835",
+      "title8",
+      "art-27",
+      "Artículo 27. Documento informativo."
     ]
   ],
   "clusteres": [
@@ -32711,6 +32873,14 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-6",
       "Artículo 6. Subumbrales de pequeños cítricos."
+    ]
+  ],
+  "clorhidrina": [
+    [
+      "BOE-A-2003-4928",
+      "title1",
+      "art-4",
+      "Artículo 4. Límite para la sustancia «NOGE»."
     ]
   ]
 };

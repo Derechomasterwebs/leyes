@@ -12333,6 +12333,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-organica-4-2000-de-1",
       "Artículo segundo. Modificación de la Ley Orgánica 4/200"
+    ],
+    [
+      "BOE-A-2003-4012",
+      "title1",
+      "art-7",
+      "Artículo 7. Medidas provisionales."
     ]
   ],
   "tiempos": [
@@ -21313,6 +21319,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-6",
       "Artículo 6. Registros radioeléctricos."
+    ],
+    [
+      "BOE-A-2003-15240",
+      "title1",
+      "art-2",
+      "Artículo 2. Etiquetado."
+    ],
+    [
+      "BOE-A-2003-2515",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "tipificada": [
@@ -22131,6 +22149,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-112",
       "Artículo 112. Modificación de la Ley 3/2001, de 26 de m"
+    ],
+    [
+      "BOE-A-2003-19800",
+      "title5",
+      "art-15",
+      "Artículo 15. Otras sanciones"
     ]
   ],
   "tie": [
@@ -22673,6 +22697,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title3",
+      "art-12",
+      "Artículo 12. Funciones de la profesión."
+    ],
+    [
+      "BOE-A-2003-14326",
+      "title1",
+      "art-6",
+      "Artículo 6. Empresas instaladoras."
     ]
   ],
   "tintas": [
@@ -22823,6 +22859,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-10",
       "Artículo 10. Contenido."
+    ],
+    [
+      "BOE-A-2003-15240",
+      "title1",
+      "art-2",
+      "Artículo 2. Etiquetado."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
     ]
   ],
   "titulado": [
@@ -23479,6 +23527,30 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-3",
       "Artículo 3. Regla de la exclusividad."
+    ],
+    [
+      "BOE-A-2003-17310",
+      "title1",
+      "art-3",
+      "Artículo 3. Definición."
+    ],
+    [
+      "BOE-A-2003-15237",
+      "title3",
+      "art-14",
+      "Artículo 14. Juntas de Expurgo."
+    ],
+    [
+      "BOE-A-2003-14326",
+      "title1",
+      "art-5",
+      "Artículo 5. Instalación y puesta en servicio."
+    ],
+    [
+      "BOE-A-2003-4012",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de actuación de la función inspector"
     ]
   ],
   "ticket": [
@@ -23879,6 +23951,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title8",
       "art-51",
       "Artículo 51. Ejercicio de la función disciplinaria."
+    ],
+    [
+      "BOE-A-2003-19800",
+      "title5",
+      "art-13",
+      "Artículo 13. Infracciones."
     ]
   ],
   "titularidades": [
@@ -26301,6 +26379,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-16",
       "Artículo 16. Condiciones de la ayuda."
+    ],
+    [
+      "BOE-A-2003-13864",
+      "title1",
+      "art-11",
+      "Artículo 11. Mezclas de tipos de vinos."
     ]
   ],
   "timple": [
@@ -26531,6 +26615,14 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ]
+  ],
+  "timbrada": [
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-51",
+      "Artículo 51. Descripción común y uso de las condecoraci"
     ]
   ]
 };

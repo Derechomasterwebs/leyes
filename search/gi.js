@@ -459,6 +459,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title4",
       "art-67",
       "Artículo 67. Modificación de la Ley de Contratos de las"
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-38",
+      "Artículo 38. Exacción por la Comunidad Foral de Navarra"
     ]
   ],
   "girar": [
@@ -1735,6 +1741,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title2",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title9",
+      "art-76",
+      "Artículo 76. Denegación y concesión de la protección en"
     ]
   ],
   "ginecologicas": [
@@ -3013,6 +3025,14 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ]
+  ],
+  "giratorio": [
+    [
+      "BOE-A-2003-14326",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

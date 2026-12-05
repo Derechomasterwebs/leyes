@@ -355,6 +355,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-109",
       "Artículo 109. Modificación de la Ley 27/1992, de 24 de "
+    ],
+    [
+      "BOE-A-2003-14405",
+      "title1",
+      "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo segundo. Modificación del texto refundido de l"
     ]
   ],
   "lecho": [
@@ -3237,6 +3243,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-10",
       "Artículo 10. Medidas administrativas de reacción para g"
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title5",
+      "art-32",
+      "Artículo 32. Atribuciones del Decano-Presidente."
     ]
   ],
   "legales": [
@@ -12395,6 +12407,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-6",
       "Artículo 6. Certificación y declaración informativa de "
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-9",
+      "Artículo 9. Etiquetado."
     ]
   ],
   "legitimo": [
@@ -15863,6 +15881,30 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-92",
       "Artículo 92. Modificación de la Ley 34/1998, de 7 de oc"
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title3",
+      "art-16",
+      "Artículo 16. Reivindicación de la titularidad del diseñ"
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title4",
+      "art-33",
+      "Artículo 33. Motivos de oposición y legitimación para o"
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title7",
+      "art-63",
+      "Artículo 63. Solicitud de inscripción."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title8",
+      "art-66",
+      "Artículo 66. Legitimación para el ejercicio de la acció"
     ]
   ],
   "lesiona": [
@@ -22513,6 +22555,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-49",
       "Artículo 49. Clases de faltas."
+    ],
+    [
+      "BOE-A-2003-14405",
+      "title1",
+      "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo segundo. Modificación del texto refundido de l"
     ]
   ],
   "legislativas": [
@@ -31777,6 +31825,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-18",
       "Artículo 18. Efectos jurídicos de la inclusión de los m"
+    ],
+    [
+      "BOE-A-2003-19800",
+      "title5",
+      "art-12",
+      "Artículo 12. Cierre cautelar."
+    ],
+    [
+      "BOE-A-2003-13864",
+      "title3",
+      "art-35",
+      "Artículo 35. Medidas cautelares."
     ]
   ],
   "levantarse": [
@@ -32751,6 +32811,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-34",
       "Artículo 34. Procedimiento de liquidación."
+    ],
+    [
+      "BOE-A-2003-14405",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-24-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 24/1988, de 28"
+    ],
+    [
+      "BOE-A-2003-13812",
+      "title1",
+      "articulo-primero-efectos-del-concurso-sobre-derechos-fundame",
+      "Artículo primero. Efectos del concurso sobre derechos f"
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title4",
+      "art-27",
+      "Artículo 27. Examen de admisibilidad y de forma."
     ]
   ],
   "leyendas": [
@@ -34409,6 +34487,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-5",
       "Artículo 5. Recaudación en período voluntario y en vía "
+    ],
+    [
+      "BOE-A-2003-4012",
+      "title1",
+      "art-6",
+      "Artículo 6. Actas de inspección."
     ]
   ],
   "letrada": [
@@ -38351,6 +38435,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title9",
       "art-59",
       "Artículo 59. Actos nulos de pleno derecho y actos anula"
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title3",
+      "art-10",
+      "Artículo 10. Derechos."
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title7",
+      "art-49",
+      "Artículo 49. Nulidad de los actos de los órganos colegi"
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title6",
+      "art-52",
+      "Artículo 52. Posibilidad de ejercitar acciones civiles "
     ]
   ],
   "legitime": [
@@ -38949,6 +39051,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-10",
       "Artículo 10. Modificación del Código Civil en materia d"
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-31",
+      "Artículo 31. Exacción del impuesto."
     ]
   ],
   "lectivo": [
@@ -39345,6 +39453,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-18",
       "Artículo 18. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2003-13864",
+      "title3",
+      "art-35",
+      "Artículo 35. Medidas cautelares."
     ]
   ],
   "legalizada": [
@@ -39481,6 +39595,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-24-1988-de-28-de-jul",
       "Artículo primero. Modificación de la Ley 24/1988, de 28"
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-10",
+      "Artículo 10. Cumplimiento de las condiciones de etiquet"
     ]
   ],
   "leida": [
@@ -39889,6 +40009,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-23",
       "Artículo 23. Escrutinio general y actas de escrutinio y"
+    ],
+    [
+      "BOE-A-2003-4012",
+      "title1",
+      "art-6",
+      "Artículo 6. Actas de inspección."
     ]
   ],
   "legatarios": [
@@ -40843,6 +40969,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-13",
       "Artículo 13. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2003-17643",
+      "title1",
+      "art-4",
+      "Artículo 4. Asignación de créditos."
     ]
   ],
   "lechos": [
@@ -41443,6 +41575,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-78",
       "Artículo 78. Recursos económicos."
+    ],
+    [
+      "BOE-A-2003-13471",
+      "title1",
+      "art-7-bis",
+      "Artículo 7 bis. Suspensión del régimen de liberalizació"
     ]
   ],
   "leon": [
@@ -43599,6 +43737,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-12",
       "Artículo 12. Toma de posesión."
+    ],
+    [
+      "BOE-A-2003-2515",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-2515",
+      "title1",
+      "art-6",
+      "Artículo 6. Medidas de control."
     ]
   ],
   "leyenda": [
@@ -43841,6 +43991,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-13",
       "Artículo 13. Distinciones."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-24",
+      "Artículo 24. Publicación de la concesión e imposición d"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-29",
+      "Artículo 29. Condecoraciones de las Medallas del Ejérci"
+    ],
+    [
+      "BOE-A-2003-15240",
+      "title1",
+      "art-2",
+      "Artículo 2. Etiquetado."
     ]
   ],
   "ler": [
@@ -44655,6 +44823,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-8",
       "Artículo 8. Tramitación."
+    ],
+    [
+      "BOE-A-2003-14405",
+      "title1",
+      "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo segundo. Modificación del texto refundido de l"
     ]
   ],
   "lecciones": [
@@ -44809,6 +44983,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-8",
       "Artículo 8. Registro Electrónico."
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title5",
+      "art-32",
+      "Artículo 32. Atribuciones del Decano-Presidente."
     ]
   ],
   "legalizado": [
@@ -44913,6 +45093,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-6",
       "Artículo 6. Registros radioeléctricos."
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title3",
+      "art-5",
+      "Artículo 5. Colegiación."
     ]
   ],
   "lex": [
@@ -46537,6 +46723,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-5",
       "Artículo 5. El Comité Ejecutivo."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-29",
+      "Artículo 29. Condecoraciones de las Medallas del Ejérci"
     ]
   ],
   "letreros": [
@@ -47101,6 +47293,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-4",
       "Artículo 4. Presidencia."
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title5",
+      "art-32",
+      "Artículo 32. Atribuciones del Decano-Presidente."
     ]
   ],
   "legitimando": [
@@ -47513,6 +47711,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-10",
       "Artículo 10. Modificación del Código Civil en materia d"
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title6",
+      "art-53",
+      "Artículo 53. Acciones civiles que puede ejercitar el ti"
     ]
   ],
   "legitimaban": [
@@ -47975,6 +48179,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-3",
       "Artículo 3. Materias primas y características. Otros in"
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title6",
+      "art-48",
+      "Artículo 48. Excepciones a los derechos conferidos por "
     ]
   ],
   "leporidos": [
@@ -49275,6 +49485,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-5",
       "Artículo 5. La lengua castellana y el resto del patrimo"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-29",
+      "Artículo 29. Condecoraciones de las Medallas del Ejérci"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-31",
+      "Artículo 31. Insignias de las Medallas del Ejército, Na"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-51",
+      "Artículo 51. Descripción común y uso de las condecoraci"
     ]
   ],
   "leoneses": [
@@ -49407,6 +49635,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-10",
       "Artículo 10. Medidas de gestión."
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-9",
+      "Artículo 9. Etiquetado."
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-14",
+      "Artículo 14. Confidencialidad de los nombres químicos."
     ]
   ],
   "lexicos": [

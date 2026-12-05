@@ -10097,6 +10097,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-22-ter",
       "Artículo 22 ter. Evaluación de la adquisición de partic"
+    ],
+    [
+      "BOE-A-2003-3835",
+      "title7",
+      "art-20",
+      "Artículo 20. Controles por los productores."
     ]
   ],
   "dudar": [
@@ -10213,6 +10219,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-55",
       "Artículo 55. Establecimiento de sucursales."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title7",
+      "art-64",
+      "Artículo 64. Procedimiento de inscripción."
     ]
   ],
   "dulce": [
@@ -11937,6 +11949,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2003-3835",
+      "title7",
+      "art-20",
+      "Artículo 20. Controles por los productores."
     ]
   ],
   "durase": [

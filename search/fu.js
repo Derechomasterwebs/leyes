@@ -22943,6 +22943,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-38",
       "Artículo 38. Asistencia sanitaria."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title4",
+      "art-41",
+      "Artículo 41. Revisión de los actos en vía administrativ"
     ]
   ],
   "fundamentada": [
@@ -25409,6 +25415,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-29",
       "Artículo 29. Demanda y contestación."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title4",
+      "art-41",
+      "Artículo 41. Revisión de los actos en vía administrativ"
     ]
   ],
   "funcionalmente": [
@@ -33155,6 +33167,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "art-17",
       "Artículo 17. Tramitación."
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-51",
+      "Artículo 51. Junta Arbitral."
     ]
   ],
   "funcionara": [
@@ -33841,6 +33859,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-6",
       "Artículo 6. Competencias."
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title4",
+      "art-25",
+      "Artículo 25. Del Comité Ejecutivo."
+    ],
+    [
+      "BOE-A-2003-6688",
+      "title1",
+      "art-2",
+      "Artículo 2. Estructura orgánica."
     ]
   ],
   "fuesen": [
@@ -35709,6 +35739,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-11",
       "Artículo 11. Excepciones al precio fijo."
+    ],
+    [
+      "BOE-A-2003-1050",
+      "title3",
+      "art-9",
+      "Artículo 9. Escritura de constitución."
     ]
   ],
   "fundar": [
@@ -36011,6 +36047,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-30",
       "Artículo 30. Forma de las actuaciones arbitrales."
+    ],
+    [
+      "BOE-A-2003-1050",
+      "title3",
+      "art-9",
+      "Artículo 9. Escritura de constitución."
     ]
   ],
   "funcionaria": [
@@ -38089,6 +38131,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
       "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title4",
+      "art-30",
+      "Artículo 30. Suspensión de la tramitación: desistimient"
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title4",
+      "art-40",
+      "Artículo 40. Suspensión de procedimientos."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title8",
+      "art-66",
+      "Artículo 66. Legitimación para el ejercicio de la acció"
     ]
   ],
   "fundadamente": [
@@ -38777,6 +38837,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-25",
       "Artículo 25. Contenido del escrito de oposición."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title4",
+      "art-40",
+      "Artículo 40. Suspensión de procedimientos."
+    ],
+    [
+      "BOE-A-2003-10289",
+      "title1",
+      "art-2",
+      "Artículo 2. Adopción de los acuerdos por la Comisión de"
     ]
   ],
   "fundacionales": [
@@ -41013,6 +41085,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-5",
       "Artículo 5. Iniciación."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-37",
+      "Artículo 37. Acciones, hechos o servicios recompensados"
     ]
   ],
   "funerales": [
@@ -42677,6 +42755,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "articulo-primero-modificacion-del-real-decreto-1449-2000-de-",
       "Artículo primero. Modificación del Real Decreto 1449/20"
+    ],
+    [
+      "BOE-A-2003-6688",
+      "title1",
+      "art-12",
+      "Artículo 12. Grupos de trabajo."
     ]
   ],
   "fundamentaran": [
@@ -44185,6 +44269,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-2",
       "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title4",
+      "art-15",
+      "Artículo 15. Ventajas económicas."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-27",
+      "Artículo 27. Ventajas económicas."
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title2",
+      "art-3",
+      "Artículo 3. Fines."
     ]
   ],
   "fundarse": [
@@ -46357,6 +46459,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "articulo-tercero-regimen-fiscal-de-entidades-dedicadas-al-ar",
       "Artículo tercero. Régimen fiscal de entidades dedicadas"
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-47",
+      "Artículo 47. Fusiones y escisiones de empresas."
     ]
   ],
   "funcionariado": [
@@ -47505,6 +47613,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title7",
       "art-59",
       "Artículo 59. Oposiciones a la concesión del título de o"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-39",
+      "Artículo 39. Acciones, hechos o servicios recompensable"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-41",
+      "Artículo 41. Acciones, hechos o servicios recompensable"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-43",
+      "Artículo 43. Acciones, hechos o servicios recompensable"
     ]
   ],
   "funerarios": [
@@ -47785,6 +47911,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-20",
       "Artículo 20. Definición y objeto."
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-8",
+      "Artículo 8. Envasado."
     ]
   ],
   "fugas": [
@@ -51835,6 +51967,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-26",
       "Artículo 26. Fuentes de energía."
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "fumigenos": [

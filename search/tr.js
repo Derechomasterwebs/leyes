@@ -3789,6 +3789,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-1",
       "Artículo 1. Coeficientes reductores."
+    ],
+    [
+      "BOE-A-2003-4012",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de actuación de la función inspector"
     ]
   ],
   "trabajo": [
@@ -11477,6 +11483,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-46",
       "Artículo 46. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title4",
+      "art-61",
+      "Artículo 61. Efectos por variación en las competencias "
     ]
   ],
   "traslado": [
@@ -18267,6 +18279,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title7",
+      "art-62",
+      "Artículo 62. Responsabilidad del transmitente y del oto"
     ]
   ],
   "tripulacion": [
@@ -22321,6 +22339,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-organica-4-2000-de-1",
       "Artículo segundo. Modificación de la Ley Orgánica 4/200"
+    ],
+    [
+      "BOE-A-2003-6380",
+      "title1",
+      "art-7",
+      "Artículo 7. Comisión de Evaluación."
     ]
   ],
   "transitoria": [
@@ -37421,6 +37445,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-6",
       "Artículo 6. Competencia."
+    ],
+    [
+      "BOE-A-2003-15237",
+      "title3",
+      "art-14",
+      "Artículo 14. Juntas de Expurgo."
     ]
   ],
   "trasladar": [
@@ -44853,6 +44883,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-121",
       "Artículo 121. Fondo de apoyo a la acuicultura en Galici"
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title3",
+      "art-16",
+      "Artículo 16. Reivindicación de la titularidad del diseñ"
     ]
   ],
   "tratamiento": [
@@ -54777,6 +54813,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-10",
       "Artículo 10. Derecho de suscripción preferente."
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-38",
+      "Artículo 38. Exacción por la Comunidad Foral de Navarra"
     ]
   ],
   "trasladara": [
@@ -63625,6 +63667,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title6",
       "art-61",
       "Artículo 61. Transmisiones de datos."
+    ],
+    [
+      "BOE-A-2003-4151",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Real Decreto 263/1996, de "
     ]
   ],
   "trabajadora": [
@@ -67499,6 +67547,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-45",
       "Artículo 45."
+    ],
+    [
+      "BOE-A-2003-7616",
+      "title1",
+      "art-2",
+      "Artículo 2. Requisitos."
+    ],
+    [
+      "BOE-A-2003-7616",
+      "title1",
+      "art-10",
+      "Artículo 10. Tramitación."
+    ],
+    [
+      "BOE-A-2003-7616",
+      "title1",
+      "art-11",
+      "Artículo 11. Devengo y pago."
     ]
   ],
   "transferirse": [
@@ -68103,6 +68169,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-1",
       "Artículo segundo. Modificaciones del Reglamento del Imp"
+    ],
+    [
+      "BOE-A-2003-4785",
+      "title4",
+      "art-12",
+      "Artículo 12. Registro de proveedores, sistema de contro"
     ]
   ],
   "tradicion": [
@@ -71127,6 +71199,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-38",
       "Artículo 38. Modificaciones de la Ley 13/1982, de 7 de "
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-14",
+      "Artículo 14. Confidencialidad de los nombres químicos."
+    ],
+    [
+      "BOE-A-2003-2515",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen de intervención administrativa."
     ]
   ],
   "tramitado": [
@@ -72925,6 +73009,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-42",
       "Artículo 42. Limitación del importe de la revalorizació"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-22",
+      "Artículo 22. Instrucción."
     ]
   ],
   "transgresion": [
@@ -74963,6 +75053,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-9",
       "Artículo 9. Cuantificación de las ayudas."
+    ],
+    [
+      "BOE-A-2003-7616",
+      "title1",
+      "art-11",
+      "Artículo 11. Devengo y pago."
     ]
   ],
   "transcurrir": [
@@ -77333,6 +77429,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title7",
       "art-45",
       "Artículo 45. Corrección de errores."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title4",
+      "art-37",
+      "Artículo 37. Retirada, limitación y modificación de la "
     ]
   ],
   "transmitan": [
@@ -77845,6 +77947,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "articulo-cuarto-tipo-del-impuesto-sobre-el-valor-anadido-apl",
       "Artículo cuarto. Tipo del Impuesto sobre el Valor Añadi"
+    ],
+    [
+      "BOE-A-2003-4151",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación del Real Decreto 772/1999, de "
     ]
   ],
   "transmitidos": [
@@ -81623,6 +81731,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-44",
       "Artículo 44. Programa de fomento del empleo para el año"
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title4",
+      "art-30",
+      "Artículo 30. Suspensión de la tramitación: desistimient"
     ]
   ],
   "transformarse": [
@@ -82341,6 +82455,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-129",
       "Artículo 129. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2003-12099",
+      "title2",
+      "art-8",
+      "Artículo 8. Documento de protección contra explosiones."
     ]
   ],
   "transformada": [
@@ -88083,6 +88203,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-7",
       "Artículo 7. Subcomisiones y grupos de trabajo."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-37",
+      "Artículo 37. Acciones, hechos o servicios recompensados"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-39",
+      "Artículo 39. Acciones, hechos o servicios recompensable"
     ]
   ],
   "transfieran": [
@@ -91329,6 +91461,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-6",
       "Artículo 6. Previsible complejidad del concurso."
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title3",
+      "art-14",
+      "Artículo 14. Visado de trabajos profesionales."
+    ],
+    [
+      "BOE-A-2003-15411",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
     ]
   ],
   "trasvase": [
@@ -92377,6 +92527,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "articulo-primero-cuenta-ahorro-empresa",
       "Artículo primero. Cuenta ahorro-empresa."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title3",
+      "art-16",
+      "Artículo 16. Reivindicación de la titularidad del diseñ"
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title8",
+      "art-66",
+      "Artículo 66. Legitimación para el ejercicio de la acció"
     ]
   ],
   "traslada": [
@@ -94715,6 +94877,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title7",
       "art-95",
       "Artículo 95. Transferencias a comunidades autónomas cor"
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title4",
+      "art-61",
+      "Artículo 61. Efectos por variación en las competencias "
     ]
   ],
   "tramitarse": [
@@ -98327,6 +98495,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title7",
       "art-95",
       "Artículo 95. Transferencias a comunidades autónomas cor"
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title6",
+      "art-50",
+      "Artículo 50. Derechos derivados de la utilización anter"
     ]
   ],
   "transitorio": [
@@ -102371,6 +102545,48 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-1",
       "Artículo segundo. Modificaciones del Reglamento del Imp"
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-12",
+      "Artículo 12. Retenciones e ingresos a cuenta por rendim"
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-18",
+      "Artículo 18. Normativa aplicable."
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-26",
+      "Artículo 26. Entidades en régimen de imputación y atrib"
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-27",
+      "Artículo 27. Régimen tributario de las agrupaciones, un"
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-29",
+      "Artículo 29. Rentas obtenidas en territorio navarro por"
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-33",
+      "Artículo 33. Exacción del impuesto."
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-38",
+      "Artículo 38. Exacción por la Comunidad Foral de Navarra"
     ]
   ],
   "transferiran": [
@@ -103193,6 +103409,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-3",
       "Artículo 3. Información que deben remitir los servicios"
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title5",
+      "art-67",
+      "Artículo 67. Comisión Coordinadora."
     ]
   ],
   "trayectorias": [
@@ -104437,6 +104659,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title6",
       "art-58",
       "Artículo 58. Coeficiente de corrección monetaria."
+    ],
+    [
+      "BOE-A-2003-10289",
+      "title1",
+      "art-4",
+      "Artículo 4. Personas y entidades obligadas."
+    ],
+    [
+      "BOE-A-2003-4923",
+      "title1",
+      "articulo-quinto",
+      "Artículo quinto."
     ]
   ],
   "transparentes": [
@@ -108361,6 +108595,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-13",
       "Artículo 13. Modificación de la Ley 19/1994, de 6 de ju"
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title7",
+      "art-62",
+      "Artículo 62. Responsabilidad del transmitente y del oto"
     ]
   ],
   "transmitirse": [
@@ -108699,6 +108939,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-2",
       "Artículo 2. Composición."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title7",
+      "art-59",
+      "Artículo 59. Principios generales."
     ]
   ],
   "tributacion": [
@@ -110637,6 +110883,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-2",
       "Artículo 2. Prohibiciones."
+    ],
+    [
+      "BOE-A-2003-15237",
+      "title1",
+      "art-3",
+      "Artículo 3. Implantación de las nuevas tecnologías."
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-21",
+      "Artículo 21. Lugar de realización de las operaciones."
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-33",
+      "Artículo 33. Exacción del impuesto."
     ]
   ],
   "transportaron": [
@@ -117659,6 +117923,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2003-4012",
+      "title1",
+      "art-7",
+      "Artículo 7. Medidas provisionales."
     ]
   ],
   "transportistas": [
@@ -119245,6 +119515,30 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-12",
       "Artículo 12. Impuesto General Indirecto Canario y Arbit"
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-19",
+      "Artículo 19. Exacción del impuesto."
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-21",
+      "Artículo 21. Lugar de realización de las operaciones."
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-27",
+      "Artículo 27. Régimen tributario de las agrupaciones, un"
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-33",
+      "Artículo 33. Exacción del impuesto."
     ]
   ],
   "tradiciones": [
@@ -120645,6 +120939,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-21",
       "Artículo 21. Modificación de la resolución de otorgamie"
+    ],
+    [
+      "BOE-A-2003-4151",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Real Decreto 263/1996, de "
     ]
   ],
   "trabajando": [
@@ -122190,6 +122490,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
     ],
     [
       "BOE-A-1990-31117",
+      "title4",
+      "art-61",
+      "Artículo 61. Efectos por variación en las competencias "
+    ],
+    [
+      "BOE-A-2003-14188",
       "title4",
       "art-61",
       "Artículo 61. Efectos por variación en las competencias "
@@ -124951,6 +125257,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-22",
       "Artículo 22. Solicitud del estatuto de refugiado."
+    ],
+    [
+      "BOE-A-2003-10289",
+      "title1",
+      "art-3",
+      "Artículo 3. Control jurisdiccional."
     ]
   ],
   "trienio": [
@@ -125379,6 +125691,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-36",
       "Artículo 36. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-2003-1050",
+      "title5",
+      "art-42",
+      "Artículo 42. Gastos de administración."
     ]
   ],
   "transcurrida": [
@@ -126289,6 +126607,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-24",
       "Artículo 24. Sesiones."
+    ],
+    [
+      "BOE-A-2003-15237",
+      "title2",
+      "art-13",
+      "Artículo 13. Forma de remisión de documentos judiciales"
+    ],
+    [
+      "BOE-A-2003-15237",
+      "title3",
+      "art-14",
+      "Artículo 14. Juntas de Expurgo."
     ]
   ],
   "traigan": [
@@ -130241,6 +130571,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title6",
       "art-66",
       "Artículo 66. Ejecución de las resoluciones administrati"
+    ],
+    [
+      "BOE-A-2003-14405",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-24-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 24/1988, de 28"
     ]
   ],
   "traspasen": [
@@ -130413,6 +130749,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
       "Artículo único. Modificación del texto articulado de la"
+    ],
+    [
+      "BOE-A-2003-4151",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Real Decreto 263/1996, de "
     ]
   ],
   "transpuesto": [
@@ -130797,6 +131139,36 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-8",
       "Artículo 8. Requisitos de los gastos, actividades u ope"
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-17",
+      "Artículo 17. Exacción por la Comunidad Foral de Navarra"
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-22",
+      "Artículo 22. Gestión del impuesto en los supuestos de t"
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-23",
+      "Artículo 23. Inspección."
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-24",
+      "Artículo 24. Pago a cuenta del impuesto en los supuesto"
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-34",
+      "Artículo 34. Gestión e inspección del impuesto."
     ]
   ],
   "transmitentes": [
@@ -131295,6 +131667,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-9",
       "Artículo 9. Modificación de la Ley 38/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-27",
+      "Artículo 27. Régimen tributario de las agrupaciones, un"
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-38",
+      "Artículo 38. Exacción por la Comunidad Foral de Navarra"
     ]
   ],
   "transcurriesen": [
@@ -131625,6 +132009,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-1",
       "Artículo segundo. Modificaciones del Reglamento del Imp"
+    ],
+    [
+      "BOE-A-2003-14326",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "trabajaran": [
@@ -132433,6 +132823,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2003-4785",
+      "title2",
+      "art-9",
+      "Artículo 9. Proceso productivo."
     ]
   ],
   "tropa": [
@@ -136455,6 +136851,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-96",
       "Artículo 96. Derechos de los usuarios."
+    ],
+    [
+      "BOE-A-2003-13812",
+      "title1",
+      "articulo-primero-efectos-del-concurso-sobre-derechos-fundame",
+      "Artículo primero. Efectos del concurso sobre derechos f"
     ]
   ],
   "trabajase": [
@@ -142013,6 +142415,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-2",
       "Artículo 2. Del ámbito de actuación y funciones del Cen"
+    ],
+    [
+      "BOE-A-2003-14326",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "traductor": [
@@ -142981,6 +143389,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-87",
       "Artículo 87. El título de transporte."
+    ],
+    [
+      "BOE-A-2003-4012",
+      "title1",
+      "art-4",
+      "Artículo 4. Facultades de los inspectores."
     ]
   ],
   "transicional": [
@@ -143389,6 +143803,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-15",
       "Artículo 15. Segregación de Colegios territoriales."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title8",
+      "art-62",
+      "Artículo 62. Derechos inherentes a la Mención honorífic"
     ]
   ],
   "traerlos": [
@@ -143709,6 +144129,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-10",
+      "Artículo 10. Retenciones e ingresos a cuenta por rendim"
     ]
   ],
   "transgrediendo": [
@@ -145735,6 +146161,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title7",
       "art-70",
       "Artículo 70. Contrato de transporte con superposición d"
+    ],
+    [
+      "BOE-A-2003-4012",
+      "title1",
+      "art-7",
+      "Artículo 7. Medidas provisionales."
     ]
   ],
   "transbordado": [
@@ -148189,6 +148621,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title6",
       "art-64",
       "Artículo 64."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title4",
+      "art-16",
+      "Artículo 16. Condecoración de la Cruz de Guerra."
     ]
   ],
   "tribales": [
@@ -148903,6 +149341,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-135",
       "Artículo 135. Indemnización por traumatismos menores de"
+    ],
+    [
+      "BOE-A-2003-19800",
+      "title2",
+      "art-4",
+      "Artículo 4. Programas."
     ]
   ],
   "triturados": [
@@ -152549,6 +152993,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-8",
       "Artículo 8. Aprobación de contenedores existentes que n"
+    ],
+    [
+      "BOE-A-2003-15240",
+      "title1",
+      "art-2",
+      "Artículo 2. Etiquetado."
     ]
   ],
   "transmitirle": [
@@ -153861,6 +154311,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title15",
       "art-524-bis",
       "Artículo 524 bis. Disposiciones comunes a la transmisió"
+    ],
+    [
+      "BOE-A-2003-8588",
+      "title2",
+      "art-18",
+      "Artículo 18. Trazabilidad."
     ]
   ],
   "traslativos": [
@@ -155273,6 +155729,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title7",
       "art-27",
       "Artículo 27. Obligaciones de información de las COR."
+    ],
+    [
+      "BOE-A-2003-2515",
+      "title1",
+      "art-9",
+      "Artículo 9. Intercambio de información."
     ]
   ],
   "trianuales": [
@@ -156539,6 +157001,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-8588",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "traduct": [
@@ -156563,6 +157031,14 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-50",
       "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
+    ]
+  ],
+  "trepadora": [
+    [
+      "BOE-A-2003-14326",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

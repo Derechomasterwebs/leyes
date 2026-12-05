@@ -6091,6 +6091,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-12",
       "Artículo 12. Impuesto General Indirecto Canario y Arbit"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-28",
+      "Artículo 28. Derechos, honores y distinciones."
     ]
   ],
   "gestores": [
@@ -11481,6 +11487,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-9",
       "Artículo 9. Contenido del estudio informativo."
+    ],
+    [
+      "BOE-A-2003-13864",
+      "title3",
+      "art-40",
+      "Artículo 40. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2003-4785",
+      "title2",
+      "art-6",
+      "Artículo 6. Regiones de procedencia."
     ]
   ],
   "generar": [
@@ -16779,6 +16797,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-12",
       "Artículo 12. Responsabilidad por cotizaciones y otros r"
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-10",
+      "Artículo 10. Retenciones e ingresos a cuenta por rendim"
     ]
   ],
   "geografico": [
@@ -19003,6 +19027,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-11",
       "Artículo 11. Concepto y delimitación."
+    ],
+    [
+      "BOE-A-2003-8588",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-8588",
+      "title2",
+      "art-5",
+      "Artículo 5. Concepto y delimitación."
     ]
   ],
   "genetica": [
@@ -19833,6 +19869,48 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-54",
       "Artículo 54. Recursos genéticos forestales."
+    ],
+    [
+      "BOE-A-2003-8588",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-8588",
+      "title3",
+      "art-29",
+      "Artículo 29. Bonificaciones y exenciones."
+    ],
+    [
+      "BOE-A-2003-4785",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-4785",
+      "title2",
+      "art-3",
+      "Artículo 3. Autorización de los materiales de base."
+    ],
+    [
+      "BOE-A-2003-4785",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos de los materiales forestales de "
+    ],
+    [
+      "BOE-A-2003-4785",
+      "title5",
+      "art-13",
+      "Artículo 13. Prohibiciones a la comercialización."
+    ],
+    [
+      "BOE-A-2003-3835",
+      "title6",
+      "art-13",
+      "Artículo 13. Materiales que se pueden comercializar."
     ]
   ],
   "genealogico": [
@@ -22203,6 +22281,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-21",
       "Artículo 21. Funciones de la Dirección General de Fondo"
+    ],
+    [
+      "BOE-A-2003-6688",
+      "title1",
+      "art-3",
+      "Artículo 3. Pleno."
     ]
   ],
   "gestionado": [
@@ -29677,6 +29761,204 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-65",
       "Artículo 65. Normas de procedimiento y prescripción."
+    ],
+    [
+      "BOE-A-2003-8588",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-8588",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-8588",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencias de la Administración General d"
+    ],
+    [
+      "BOE-A-2003-8588",
+      "title1",
+      "art-4",
+      "Artículo 4. Competencias de las comunidades autónomas."
+    ],
+    [
+      "BOE-A-2003-8588",
+      "title2",
+      "art-5",
+      "Artículo 5. Concepto y delimitación."
+    ],
+    [
+      "BOE-A-2003-8588",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos para la realización de actividad"
+    ],
+    [
+      "BOE-A-2003-8588",
+      "title2",
+      "art-8",
+      "Artículo 8. Comunicación previa a la Administración."
+    ],
+    [
+      "BOE-A-2003-8588",
+      "title2",
+      "art-9",
+      "Artículo 9. Actividades sometidas a autorización."
+    ],
+    [
+      "BOE-A-2003-8588",
+      "title2",
+      "art-11",
+      "Artículo 11. Concepto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-8588",
+      "title2",
+      "art-12",
+      "Artículo 12. Régimen de autorización."
+    ],
+    [
+      "BOE-A-2003-8588",
+      "title2",
+      "art-13",
+      "Artículo 13. Concepto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-8588",
+      "title2",
+      "art-14",
+      "Artículo 14. Solicitudes."
+    ],
+    [
+      "BOE-A-2003-8588",
+      "title2",
+      "art-15",
+      "Artículo 15. Informe de evaluación."
+    ],
+    [
+      "BOE-A-2003-8588",
+      "title2",
+      "art-16",
+      "Artículo 16. Régimen de autorización."
+    ],
+    [
+      "BOE-A-2003-8588",
+      "title2",
+      "art-17",
+      "Artículo 17. Libre circulación y cláusula de salvaguard"
+    ],
+    [
+      "BOE-A-2003-8588",
+      "title2",
+      "art-18",
+      "Artículo 18. Trazabilidad."
+    ],
+    [
+      "BOE-A-2003-8588",
+      "title2",
+      "art-20",
+      "Artículo 20. Confidencialidad e información al público."
+    ],
+    [
+      "BOE-A-2003-8588",
+      "title2",
+      "art-22",
+      "Artículo 22. Etiquetado."
+    ],
+    [
+      "BOE-A-2003-8588",
+      "title3",
+      "art-23",
+      "Artículo 23. Concepto."
+    ],
+    [
+      "BOE-A-2003-8588",
+      "title3",
+      "art-24",
+      "Artículo 24. Hecho imponible."
+    ],
+    [
+      "BOE-A-2003-8588",
+      "title3",
+      "art-28",
+      "Artículo 28. Tarifas."
+    ],
+    [
+      "BOE-A-2003-8588",
+      "title3",
+      "art-29",
+      "Artículo 29. Bonificaciones y exenciones."
+    ],
+    [
+      "BOE-A-2003-8588",
+      "title4",
+      "art-34",
+      "Artículo 34. Infracciones."
+    ],
+    [
+      "BOE-A-2003-8588",
+      "title4",
+      "art-35",
+      "Artículo 35. Sanciones."
+    ],
+    [
+      "BOE-A-2003-8588",
+      "title4",
+      "art-36",
+      "Artículo 36. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2003-8588",
+      "title4",
+      "art-37",
+      "Artículo 37. Medidas de carácter provisional."
+    ],
+    [
+      "BOE-A-2003-4785",
+      "title2",
+      "art-4",
+      "Artículo 4. Organismos genéticamente modificados."
+    ],
+    [
+      "BOE-A-2003-4785",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos de los materiales forestales de "
+    ],
+    [
+      "BOE-A-2003-4785",
+      "title2",
+      "art-7",
+      "Artículo 7. Registro nacional y Catálogo nacional de ma"
+    ],
+    [
+      "BOE-A-2003-4785",
+      "title2",
+      "art-9",
+      "Artículo 9. Proceso productivo."
+    ],
+    [
+      "BOE-A-2003-4785",
+      "title3",
+      "art-10",
+      "Artículo 10. Etiquetado."
+    ],
+    [
+      "BOE-A-2003-3835",
+      "title6",
+      "art-13",
+      "Artículo 13. Materiales que se pueden comercializar."
+    ],
+    [
+      "BOE-A-2003-3835",
+      "title6",
+      "art-16",
+      "Artículo 16. Etiquetado."
     ]
   ],
   "gestoras": [
@@ -32743,6 +33025,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "articulo-primero-modificacion-del-real-decreto-1449-2000-de-",
       "Artículo primero. Modificación del Real Decreto 1449/20"
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title4",
+      "art-19",
+      "Artículo 19. Funciones del Consejo."
     ]
   ],
   "generica": [
@@ -36897,6 +37185,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "articulo-primero-modificacion-del-real-decreto-2019-1997-de-",
       "Artículo primero. Modificación del Real Decreto 2019/19"
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-21",
+      "Artículo 21. Lugar de realización de las operaciones."
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-33",
+      "Artículo 33. Exacción del impuesto."
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-5",
+      "Artículo 5. Evaluación de los peligros que se derivan d"
     ]
   ],
   "gerencia": [
@@ -39551,6 +39857,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-2",
       "Artículo 2. Centro de Información y Red de Creación de "
+    ],
+    [
+      "BOE-A-2003-3130",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos de los proyectos."
     ]
   ],
   "gestiona": [
@@ -40209,6 +40521,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-92",
       "Artículo 92. Declaración de situación excepcional por s"
+    ],
+    [
+      "BOE-A-2003-6688",
+      "title1",
+      "art-8",
+      "Artículo 8. Comisiones de Tráfico y Seguridad de la Cir"
     ]
   ],
   "genital": [
@@ -41033,6 +41351,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-20",
       "Artículo 20. Listas de admitidos y excluidos."
+    ],
+    [
+      "BOE-A-2003-15237",
+      "title3",
+      "art-14",
+      "Artículo 14. Juntas de Expurgo."
     ]
   ],
   "gestionaran": [
@@ -41437,6 +41761,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-34",
       "Artículo 34. Gestión de montes catalogados de utilidad "
+    ],
+    [
+      "BOE-A-2003-7616",
+      "title1",
+      "art-6",
+      "Artículo 6. Acciones de inserción laboral."
     ]
   ],
   "gestoria": [
@@ -42083,6 +42413,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-2",
       "Artículo 2. Centros docentes públicos y privados."
+    ],
+    [
+      "BOE-A-2003-1050",
+      "title5",
+      "art-38",
+      "Artículo 38. Régimen de funcionamiento."
     ]
   ],
   "geoportal": [
@@ -45405,6 +45741,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-74",
       "Artículo 74. Empleo de medios electrónicos, informático"
+    ],
+    [
+      "BOE-A-2003-4785",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "germenes": [
@@ -45955,6 +46297,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title7",
       "art-53",
       "Artículo 53. Material necesario para el examen técnico."
+    ],
+    [
+      "BOE-A-2003-4785",
+      "title3",
+      "art-10",
+      "Artículo 10. Etiquetado."
     ]
   ],
   "genealogicos": [
@@ -46505,6 +46853,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title9",
       "art-46",
       "Artículo 46. Infracciones."
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-22",
+      "Artículo 22. Infracciones."
+    ],
+    [
+      "BOE-A-2003-3130",
+      "title1",
+      "art-6",
+      "Artículo 6. Información del desarrollo del proyecto."
     ]
   ],
   "generalizaran": [
@@ -46915,6 +47275,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-32",
       "Artículo 32. Solicitud de autorización."
+    ],
+    [
+      "BOE-A-2003-19800",
+      "title2",
+      "art-3",
+      "Artículo 3. Medidas de bienestar animal, profilácticas "
+    ],
+    [
+      "BOE-A-2003-8588",
+      "title2",
+      "art-5",
+      "Artículo 5. Concepto y delimitación."
+    ],
+    [
+      "BOE-A-2003-4785",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-4785",
+      "title5",
+      "art-13",
+      "Artículo 13. Prohibiciones a la comercialización."
     ]
   ],
   "gerontologica": [
@@ -47823,6 +48207,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-54",
       "Artículo 54. Recursos genéticos forestales."
+    ],
+    [
+      "BOE-A-2003-4785",
+      "title5",
+      "art-13",
+      "Artículo 13. Prohibiciones a la comercialización."
+    ],
+    [
+      "BOE-A-2003-4785",
+      "title5",
+      "art-14",
+      "Artículo 14. Requisitos menos severos."
+    ],
+    [
+      "BOE-A-2003-4785",
+      "title5",
+      "art-15",
+      "Artículo 15. Importación de países terceros."
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "geoespaciales": [
@@ -50601,6 +51009,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-3835",
+      "title3",
+      "art-2",
+      "Artículo 2. Definiciones generales."
     ]
   ],
   "genotipado": [
@@ -50673,6 +51087,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-3835",
+      "title3",
+      "art-2",
+      "Artículo 2. Definiciones generales."
     ]
   ],
   "gelatina": [
@@ -51647,6 +52067,22 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ]
+  ],
+  "germinables": [
+    [
+      "BOE-A-2003-4785",
+      "title3",
+      "art-10",
+      "Artículo 10. Etiquetado."
+    ]
+  ],
+  "gelatinosos": [
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

@@ -8171,6 +8171,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title4",
       "art-13",
       "Artículo 13. Registro."
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "bebidas": [
@@ -10657,6 +10663,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-13",
       "Artículo 13. Modificación de la Ley 19/1994, de 6 de ju"
+    ],
+    [
+      "BOE-A-2003-8588",
+      "title4",
+      "art-35",
+      "Artículo 35. Sanciones."
     ]
   ],
   "beneficencia": [

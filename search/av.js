@@ -4473,6 +4473,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-64",
       "Artículo 64. Modificación de la Ley 39/1988, de 28 de d"
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title5",
+      "art-29",
+      "Artículo 29. Competencias de la Junta General."
     ]
   ],
   "avalados": [
@@ -9135,6 +9141,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "articulo-decimoquinto-acceso-de-las-personas-discapacitadas-",
       "Artículo decimoquinto. Acceso de las personas discapaci"
+    ],
+    [
+      "BOE-A-2003-19800",
+      "title2",
+      "art-4",
+      "Artículo 4. Programas."
     ]
   ],
   "avanzar": [
@@ -11147,6 +11159,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2003-13981",
+      "title4",
+      "art-24",
+      "Artículo 24. Documentación complementaria."
     ]
   ],
   "avanzados": [
@@ -11473,6 +11491,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-13471",
+      "title1",
+      "art-7-bis",
+      "Artículo 7 bis. Suspensión del régimen de liberalizació"
     ]
   ],
   "avisar": [
@@ -17593,6 +17617,14 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-5",
       "Artículo 5. Medidas obligatorias."
+    ]
+  ],
+  "avistado": [
+    [
+      "BOE-A-2003-4012",
+      "title1",
+      "art-4",
+      "Artículo 4. Facultades de los inspectores."
     ]
   ]
 };

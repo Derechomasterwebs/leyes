@@ -5333,6 +5333,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-135",
       "Artículo 135. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2003-15476",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2003-15476",
+      "title1",
+      "art-4",
+      "Artículo 4. Sistema de sustituciones."
     ]
   ],
   "necesario": [
@@ -11017,6 +11029,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-48",
       "Artículo 48. Planificación para la prevención y defensa"
+    ],
+    [
+      "BOE-A-2003-19800",
+      "title5",
+      "art-13",
+      "Artículo 13. Infracciones."
     ]
   ],
   "negarse": [
@@ -11619,6 +11637,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-46",
       "Artículo 46. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title3",
+      "art-9",
+      "Artículo 9. Colegiación única y ejercicio en territorio"
     ]
   ],
   "negra": [
@@ -11753,6 +11777,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-9",
       "Artículo 9. Clasificación de la cartuchería."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-31",
+      "Artículo 31. Insignias de las Medallas del Ejército, Na"
     ]
   ],
   "negro": [
@@ -11965,6 +11995,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-4",
       "Artículo 4. Representación gráfica del diseño."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-29",
+      "Artículo 29. Condecoraciones de las Medallas del Ejérci"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-30",
+      "Artículo 30. Condecoraciones de las Medallas del Ejérci"
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-9",
+      "Artículo 9. Etiquetado."
     ]
   ],
   "negociaciones": [
@@ -17709,6 +17757,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-10",
       "Artículo 10. Modificación del Código Civil en materia d"
+    ],
+    [
+      "BOE-A-2003-2515",
+      "title1",
+      "art-6",
+      "Artículo 6. Medidas de control."
     ]
   ],
   "negociar": [
@@ -23099,6 +23153,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-11",
       "Artículo 11. Motivos para no comunicar información o in"
+    ],
+    [
+      "BOE-A-2003-4012",
+      "title1",
+      "art-6",
+      "Artículo 6. Actas de inspección."
     ]
   ],
   "necesitados": [
@@ -25815,6 +25875,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-10",
       "Artículo 10. Modificación del Código Civil en materia d"
+    ],
+    [
+      "BOE-A-2003-6688",
+      "title1",
+      "art-7",
+      "Artículo 7. Funciones de la Comisión Permanente."
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-16",
+      "Artículo 16. Sistema de información sanitaria."
     ]
   ],
   "netos": [
@@ -28227,6 +28299,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-61",
       "Artículo 61. Garantías de asunción de responsabilidades"
+    ],
+    [
+      "BOE-A-2003-3130",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos de los proyectos."
     ]
   ],
   "negativas": [
@@ -29329,6 +29407,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-29",
       "Artículo 29. Juramento o promesa y toma de posesión."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title7",
+      "art-61",
+      "Artículo 61. Legitimación del titular de la licencia."
     ]
   ],
   "negocial": [
@@ -30845,6 +30929,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-3",
       "Artículo 3. Constitución."
+    ],
+    [
+      "BOE-A-2003-13864",
+      "title3",
+      "art-40",
+      "Artículo 40. Infracciones muy graves."
     ]
   ],
   "negrita": [
@@ -34047,6 +34137,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-17-2001-de-7-de-dici",
       "Artículo primero. Modificación de la Ley 17/2001, de 7 "
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title8",
+      "art-66",
+      "Artículo 66. Legitimación para el ejercicio de la acció"
     ]
   ],
   "nectar": [

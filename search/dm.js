@@ -49,6 +49,12 @@ window.BOE_SEARCH_SHARDS["dm"] = {
       "title1",
       "art-14",
       "Artículo 14. Cesiones máximas admisibles."
+    ],
+    [
+      "BOE-A-2003-4928",
+      "title1",
+      "art-4",
+      "Artículo 4. Límite para la sustancia «NOGE»."
     ]
   ]
 };

@@ -26045,6 +26045,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
       "Artículo único. Modificación de la Ley Orgánica 6/2001,"
+    ],
+    [
+      "BOE-A-2003-13812",
+      "title1",
+      "articulo-segundo-modificaciones-de-la-ley-organica-del-poder",
+      "Artículo segundo. Modificaciones de la Ley Orgánica del"
     ]
   ],
   "mixta": [
@@ -30355,6 +30361,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title8",
       "art-97",
       "Artículo 97. Bases y tipos de cotización a la Seguridad"
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-7",
+      "Artículo 7. Criterios generales de armonización."
     ]
   ],
   "minusvalia": [
@@ -36189,6 +36201,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-13",
       "Artículo 13. Modificación de la Ley 30/2007, de 30 octu"
+    ],
+    [
+      "BOE-A-2003-3835",
+      "title3",
+      "art-5",
+      "Artículo 5. Otras definiciones."
+    ],
+    [
+      "BOE-A-2003-2515",
+      "title1",
+      "art-9",
+      "Artículo 9. Intercambio de información."
     ]
   ],
   "ministras": [
@@ -40353,6 +40377,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación del Plan General de Contabilid"
+    ],
+    [
+      "BOE-A-2003-13864",
+      "title3",
+      "art-44",
+      "Artículo 44. Graduación de las sanciones."
     ]
   ],
   "mililitros": [
@@ -41685,6 +41715,72 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-9",
       "Artículo 9. Características y descripción del pasaporte"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title4",
+      "art-16",
+      "Artículo 16. Condecoración de la Cruz de Guerra."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title4",
+      "art-18",
+      "Artículo 18. Pasador de la Cruz de Guerra."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-29",
+      "Artículo 29. Condecoraciones de las Medallas del Ejérci"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-30",
+      "Artículo 30. Condecoraciones de las Medallas del Ejérci"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-31",
+      "Artículo 31. Insignias de las Medallas del Ejército, Na"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-32",
+      "Artículo 32. Pasadores de las Medallas del Ejército, Na"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-51",
+      "Artículo 51. Descripción común y uso de las condecoraci"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-52",
+      "Artículo 52. Descripción de las condecoraciones corresp"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-53",
+      "Artículo 53. Descripción de las condecoraciones corresp"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-54",
+      "Artículo 54. Descripción de las condecoraciones corresp"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-56",
+      "Artículo 56. Pasadores de las Cruces del Mérito Militar"
     ]
   ],
   "mililitro": [
@@ -42509,6 +42605,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 40/1998, de 9 de dic"
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title4",
+      "art-61",
+      "Artículo 61. Efectos por variación en las competencias "
     ]
   ],
   "miercoles": [
@@ -42615,6 +42717,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
       "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2003-15476",
+      "title2",
+      "art-7",
+      "Artículo 7. Calificación estimatoria del registrador su"
+    ],
+    [
+      "BOE-A-2003-15476",
+      "title2",
+      "art-9",
+      "Artículo 9. Aranceles."
     ]
   ],
   "minutas": [
@@ -43187,6 +43301,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title6",
       "art-41",
       "Artículo 41. Procedimiento de inscripción."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title4",
+      "art-20",
+      "Artículo 20. Presentación de la solicitud."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title4",
+      "art-23",
+      "Artículo 23. Fecha de presentación de la solicitud."
     ]
   ],
   "minimicen": [
@@ -44305,6 +44431,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-16",
       "Artículo 16. Funcionamiento."
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title4",
+      "art-17",
+      "Artículo 17. Composición."
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title5",
+      "art-30",
+      "Artículo 30. La Junta de Gobierno."
     ]
   ],
   "milimetro": [
@@ -44343,6 +44481,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-9",
       "Artículo 9. Preparación de la muestra."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title4",
+      "art-16",
+      "Artículo 16. Condecoración de la Cruz de Guerra."
     ]
   ],
   "migrantes": [
@@ -44871,6 +45015,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-16",
       "Artículo 16. Dirección General de Política Energética y"
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "mino": [
@@ -47087,6 +47237,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-84",
       "Artículo 84."
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title5",
+      "art-35",
+      "Artículo 35. Atribuciones del Tesorero-Contador."
     ]
   ],
   "mieles": [
@@ -47633,6 +47789,36 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-5",
       "Artículo 5. Generadores aerosoles."
+    ],
+    [
+      "BOE-A-2003-14326",
+      "title1",
+      "articulo-unico-aprobacion-de-la-instruccion-tecnica-compleme",
+      "Artículo único. Aprobación de la Instrucción técnica co"
+    ],
+    [
+      "BOE-A-2003-14326",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-14326",
+      "title1",
+      "art-10",
+      "Artículo 10. Empresa instaladora-conservadora."
+    ],
+    [
+      "BOE-A-2003-14327",
+      "title1",
+      "articulo-unico-aprobacion-de-la-instruccion-tecnica-compleme",
+      "Artículo único. Aprobación de la Instrucción técnica co"
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-5",
+      "Artículo 5. Evaluación de los peligros que se derivan d"
     ]
   ],
   "miel": [
@@ -48299,6 +48485,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-14",
       "Artículo 14. Autocontroles."
+    ],
+    [
+      "BOE-A-2003-8588",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "miera": [
@@ -48739,6 +48931,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-13",
       "Artículo 13. Requisitos para la realización de activida"
+    ],
+    [
+      "BOE-A-2003-8588",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos para la realización de actividad"
+    ],
+    [
+      "BOE-A-2003-8588",
+      "title4",
+      "art-34",
+      "Artículo 34. Infracciones."
     ]
   ],
   "microbiologicamente": [
@@ -49159,6 +49363,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-4",
       "Artículo 4. Restitución a la Generalidad de Cataluña."
+    ],
+    [
+      "BOE-A-2003-15237",
+      "title1",
+      "art-3",
+      "Artículo 3. Implantación de las nuevas tecnologías."
     ]
   ],
   "mii": [
@@ -49727,6 +49937,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-13",
       "Artículo 13. Distinciones."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title4",
+      "art-16",
+      "Artículo 16. Condecoración de la Cruz de Guerra."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-29",
+      "Artículo 29. Condecoraciones de las Medallas del Ejérci"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-51",
+      "Artículo 51. Descripción común y uso de las condecoraci"
     ]
   ],
   "microrred": [
@@ -49803,6 +50031,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-4",
       "Artículo 4. Producción de patata de siembra."
+    ],
+    [
+      "BOE-A-2003-4785",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "michiganensis": [
@@ -50303,6 +50537,14 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-3",
       "Artículo 3. Instrumentos de actuación."
+    ]
+  ],
+  "mineralero": [
+    [
+      "BOE-A-2003-15797",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ]
 };

@@ -5369,6 +5369,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-10",
       "Artículo 10. Sistemas registradores de datos de la trav"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-24",
+      "Artículo 24. Publicación de la concesión e imposición d"
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-9",
+      "Artículo 9. Etiquetado."
     ]
   ],
   "llevarse": [
@@ -8389,6 +8401,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "articulo-primero-modificacion-del-real-decreto-1449-2000-de-",
       "Artículo primero. Modificación del Real Decreto 1449/20"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-30",
+      "Artículo 30. Condecoraciones de las Medallas del Ejérci"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title7",
+      "art-57",
+      "Artículo 57. Naturaleza, objeto y ámbito subjetivo de l"
     ]
   ],
   "llevan": [
@@ -10777,6 +10801,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-22-bis",
       "Artículo 22 bis. Obligaciones relativas a las participa"
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title3",
+      "art-14",
+      "Artículo 14. Derecho al registro."
     ]
   ],
   "llevadas": [
@@ -15583,6 +15613,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-19",
       "Artículo 19. Prestaciones familiares de la Seguridad So"
+    ],
+    [
+      "BOE-A-2003-3129",
+      "title3",
+      "art-6",
+      "Artículo 6. Financiación comunitaria."
     ]
   ],
   "llegaren": [
@@ -19859,6 +19895,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title4",
+      "art-32",
+      "Artículo 32. Aplazamiento de la publicación."
     ]
   ],
   "llevandose": [
@@ -20955,6 +20997,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-36",
       "Artículo 36. Régimen de autorización."
+    ],
+    [
+      "BOE-A-2003-4923",
+      "title1",
+      "articulo-quinto",
+      "Artículo quinto."
+    ],
+    [
+      "BOE-A-2003-8588",
+      "title2",
+      "art-16",
+      "Artículo 16. Régimen de autorización."
     ]
   ],
   "llegarse": [

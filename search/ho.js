@@ -3003,6 +3003,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-118",
       "Artículo 118. Modificación de la Ley 2/2000, de 7 de en"
+    ],
+    [
+      "BOE-A-2003-14326",
+      "title1",
+      "art-5",
+      "Artículo 5. Instalación y puesta en servicio."
     ]
   ],
   "hospital": [
@@ -3413,6 +3419,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-8",
       "Artículo 8. Vocales."
+    ],
+    [
+      "BOE-A-2003-3130",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos de los proyectos."
     ]
   ],
   "hora": [
@@ -7781,6 +7793,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-6",
+      "Artículo 6. Evaluación de los peligros para la salud."
     ]
   ],
   "homologado": [
@@ -16397,6 +16415,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title6",
       "art-28",
       "Artículo 28. Definiciones."
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-16",
+      "Artículo 16. Sistema de información sanitaria."
     ]
   ],
   "hospitalizado": [
@@ -17821,6 +17845,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-69",
       "Artículo 69. Distribución de competencias."
+    ],
+    [
+      "BOE-A-2003-1050",
+      "title6",
+      "art-46",
+      "Artículo 46. Alto control económico-financiero del Esta"
     ]
   ],
   "hoteles": [
@@ -26615,6 +26645,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-13",
       "Artículo 13. Obligaciones."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title2",
+      "art-1",
+      "Artículo 1. Recompensas militares."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-28",
+      "Artículo 28. Derechos, honores y distinciones."
     ]
   ],
   "horarias": [
@@ -27163,6 +27205,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-25",
       "Artículo 25. Zonas de Protección Acústica Especial."
+    ],
+    [
+      "BOE-A-2003-2515",
+      "title1",
+      "art-7",
+      "Artículo 7. Cumplimiento de valores límite de emisión y"
     ]
   ],
   "honorifica": [
@@ -27273,6 +27321,30 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title6",
       "art-70",
       "Artículo 70. Clases de colegiados."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title2",
+      "art-1",
+      "Artículo 1. Recompensas militares."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title8",
+      "art-60",
+      "Artículo 60. Naturaleza y objeto de la recompensa."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title8",
+      "art-61",
+      "Artículo 61. Procedimiento para la concesión de la reco"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title8",
+      "art-62",
+      "Artículo 62. Derechos inherentes a la Mención honorífic"
     ]
   ],
   "honradez": [
@@ -27769,6 +27841,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-4",
       "Artículo 4. Secretaría General de Comercio Exterior."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-53",
+      "Artículo 53. Descripción de las condecoraciones corresp"
     ]
   ],
   "honorario": [
@@ -28055,6 +28133,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title6",
       "art-20",
       "Artículo 20. Objeto, composición y funciones."
+    ],
+    [
+      "BOE-A-2003-3130",
+      "title1",
+      "art-3",
+      "Artículo 3. Procedimiento de autorización."
     ]
   ],
   "hoc": [
@@ -29015,6 +29099,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-20",
       "Artículo 20. Edificaciones."
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-16",
+      "Artículo 16. Sistema de información sanitaria."
     ]
   ],
   "hospederia": [
@@ -29177,6 +29267,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-4152",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-4152",
+      "title1",
+      "art-3",
+      "Artículo 3. Documentación técnica."
     ]
   ],
   "horticultura": [
@@ -30089,6 +30191,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-34",
       "Artículo 34. La línea límite de edificación."
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-10",
+      "Artículo 10. Cumplimiento de las condiciones de etiquet"
     ]
   ],
   "hormigon": [
@@ -30485,6 +30593,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-5",
       "Artículo 5. El Real Patronato."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-43",
+      "Artículo 43. Acciones, hechos o servicios recompensable"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title8",
+      "art-62",
+      "Artículo 62. Derechos inherentes a la Mención honorífic"
     ]
   ],
   "honorifico": [
@@ -31087,6 +31207,30 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-general-de-recomp",
       "Artículo único. Modificación del Reglamento general de "
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-36",
+      "Artículo 36. Objeto y ámbito subjetivo de estas recompe"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-37",
+      "Artículo 37. Acciones, hechos o servicios recompensados"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-39",
+      "Artículo 39. Acciones, hechos o servicios recompensable"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-41",
+      "Artículo 41. Acciones, hechos o servicios recompensable"
     ]
   ],
   "hormonal": [
@@ -32095,6 +32239,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2003-4152",
+      "title1",
+      "art-3",
+      "Artículo 3. Documentación técnica."
     ]
   ],
   "hongo": [
@@ -32181,6 +32331,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-20",
       "Artículo 20. Condiciones para la recuperación y conserv"
+    ],
+    [
+      "BOE-A-2003-4785",
+      "title6",
+      "art-17",
+      "Artículo 17. Condiciones fitosanitarias de los material"
     ]
   ],
   "homenajes": [
@@ -32391,6 +32547,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-3",
       "Artículo 3. Reglas generales."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-24",
+      "Artículo 24. Publicación de la concesión e imposición d"
     ]
   ],
   "hoya": [
@@ -33583,6 +33745,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-11",
       "Artículo 11. Clasificación."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-51",
+      "Artículo 51. Descripción común y uso de las condecoraci"
     ]
   ],
   "holistica": [
@@ -33875,6 +34043,14 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-3",
       "Artículo 3. Técnicas que dan lugar a una modificación g"
+    ]
+  ],
+  "holguras": [
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-8",
+      "Artículo 8. Envasado."
     ]
   ]
 };

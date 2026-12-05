@@ -14277,6 +14277,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-5",
       "Artículo 5. Extensión de la cobertura."
+    ],
+    [
+      "BOE-A-2003-1050",
+      "title2",
+      "art-4",
+      "Artículo 4. Objeto social."
     ]
   ],
   "asimilables": [
@@ -28437,6 +28443,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-11",
       "Artículo 11. Criterios de asignación e imputación de lo"
+    ],
+    [
+      "BOE-A-2003-6380",
+      "title1",
+      "art-4",
+      "Artículo 4. Tramitación de las ayudas sociales."
     ]
   ],
   "aspecto": [
@@ -49621,6 +49633,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-12",
       "Artículo 12. Junta General."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-21",
+      "Artículo 21. Iniciación."
     ]
   ],
   "asunto": [
@@ -60291,6 +60309,42 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-20",
       "Artículo 20. Autoridad competente para la acogida de bu"
+    ],
+    [
+      "BOE-A-2003-3130",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2003-3130",
+      "title1",
+      "art-2",
+      "Artículo 2. Centros sanitarios."
+    ],
+    [
+      "BOE-A-2003-3130",
+      "title1",
+      "art-3",
+      "Artículo 3. Procedimiento de autorización."
+    ],
+    [
+      "BOE-A-2003-3130",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos de los proyectos."
+    ],
+    [
+      "BOE-A-2003-3130",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos de los centros."
+    ],
+    [
+      "BOE-A-2003-3130",
+      "title1",
+      "art-6",
+      "Artículo 6. Información del desarrollo del proyecto."
     ]
   ],
   "asimila": [
@@ -65675,6 +65729,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-40",
       "Artículo 40. Mesa de Asociaciones de Desarrollo Rural."
+    ],
+    [
+      "BOE-A-2003-3129",
+      "title2",
+      "art-2",
+      "Artículo 2. Requisitos y órganos competentes para la au"
     ]
   ],
   "asociativa": [
@@ -66217,6 +66277,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-64",
       "Artículo 64. Concepto y requisitos."
+    ],
+    [
+      "BOE-A-2003-3129",
+      "title2",
+      "art-2",
+      "Artículo 2. Requisitos y órganos competentes para la au"
     ]
   ],
   "asesora": [
@@ -74255,6 +74321,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-3",
       "Artículo 3. Registro general de explotaciones ganaderas"
+    ],
+    [
+      "BOE-A-2003-3129",
+      "title2",
+      "art-4",
+      "Artículo 4. Resolución de autorización."
     ]
   ],
   "aseguradores": [
@@ -75557,6 +75629,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-9",
       "Artículo 9. Derechos."
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title3",
+      "art-10",
+      "Artículo 10. Derechos."
     ]
   ],
   "asignable": [
@@ -78047,6 +78125,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title7",
       "art-84",
       "Artículo 84. Participación de las Ciudades de Ceuta y d"
+    ],
+    [
+      "BOE-A-2003-7616",
+      "title1",
+      "art-2",
+      "Artículo 2. Requisitos."
     ]
   ],
   "asilados": [
@@ -79597,6 +79681,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-43",
       "Artículo 43. Honores fúnebres al Heredero de la Corona."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-30",
+      "Artículo 30. Condecoraciones de las Medallas del Ejérci"
     ]
   ],
   "asumirlas": [
@@ -83273,6 +83363,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-7",
       "Artículo 7. Cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2003-13812",
+      "title1",
+      "articulo-segundo-modificaciones-de-la-ley-organica-del-poder",
+      "Artículo segundo. Modificaciones de la Ley Orgánica del"
+    ],
+    [
+      "BOE-A-2003-13471",
+      "title2",
+      "art-9",
+      "Artículo 9. Sanciones."
     ]
   ],
   "asciendan": [
@@ -84259,6 +84361,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-8",
       "Artículo 8. Adaptaciones y ajustes razonables."
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title4",
+      "art-18",
+      "Artículo 18. Elecciones de los miembros."
     ]
   ],
   "aspiren": [
@@ -84441,6 +84549,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-1",
       "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title4",
+      "art-18",
+      "Artículo 18. Elecciones de los miembros."
     ]
   ],
   "asignarle": [
@@ -87321,6 +87435,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
       "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title4",
+      "art-20",
+      "Artículo 20. Funcionamiento."
     ]
   ],
   "asistiese": [
@@ -87921,6 +88041,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-5",
       "Artículo 5. Definición."
+    ],
+    [
+      "BOE-A-2003-4785",
+      "title2",
+      "art-3",
+      "Artículo 3. Autorización de los materiales de base."
     ]
   ],
   "asumieran": [
@@ -88485,6 +88611,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-72",
       "Artículo 72. Instrucción y pliego de cargos."
+    ],
+    [
+      "BOE-A-2003-15797",
+      "title1",
+      "art-9",
+      "Artículo 9. Reparación de daños sobrevenidos durante la"
     ]
   ],
   "asesoro": [
@@ -89345,6 +89477,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-75",
       "Artículo 75. Participación activa."
+    ],
+    [
+      "BOE-A-2003-10289",
+      "title1",
+      "art-9",
+      "Artículo 9. Comisión de Vigilancia de Actividades de Fi"
     ]
   ],
   "asentarse": [
@@ -90695,6 +90833,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-5",
       "Artículo 5. Modificación de la retribución de la activi"
+    ],
+    [
+      "BOE-A-2003-3129",
+      "title3",
+      "art-13",
+      "Artículo 13. Infracciones y sanciones."
     ]
   ],
   "astilleros": [
@@ -90873,6 +91017,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-29",
+      "Artículo 29. Condecoraciones de las Medallas del Ejérci"
     ]
   ],
   "asumiria": [
@@ -92813,6 +92963,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-9",
       "Artículo 9. Personas expertas."
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title5",
+      "art-31",
+      "Artículo 31. Competencias de la Junta de Gobierno."
     ]
   ],
   "asilada": [
@@ -95247,6 +95403,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-9",
       "Artículo 9. Libro de registro de actividades de seguido"
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title3",
+      "art-13",
+      "Artículo 13. Modos del ejercicio de la profesión."
     ]
   ],
   "aspid": [

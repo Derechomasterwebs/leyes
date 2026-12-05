@@ -4901,6 +4901,24 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title20",
       "art-2-16",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-12099",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición."
+    ],
+    [
+      "BOE-A-2003-12099",
+      "title2",
+      "art-3",
+      "Artículo 3. Prevención de explosiones y protección cont"
+    ],
+    [
+      "BOE-A-2003-12099",
+      "title2",
+      "art-4",
+      "Artículo 4. Evaluación de los riesgos de explosión."
     ]
   ],
   "igualacion": [
@@ -5035,6 +5053,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title3",
       "art-105",
       "Artículo 105. Deber particular de información en el cas"
+    ],
+    [
+      "BOE-A-2003-2515",
+      "title1",
+      "art-5",
+      "Artículo 5. Régimen especial de las instalaciones en la"
     ]
   ],
   "ignorarlas": [

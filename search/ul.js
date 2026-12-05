@@ -6493,6 +6493,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title4",
       "art-80",
       "Artículo 80. Medidas de intervención."
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title6",
+      "art-45",
+      "Artículo 45. Procedimiento sancionador."
     ]
   ],
   "ultraperiferica": [

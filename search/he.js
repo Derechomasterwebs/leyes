@@ -751,6 +751,24 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
       "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2003-13864",
+      "title3",
+      "art-33",
+      "Artículo 33. Obligaciones de los interesados."
+    ],
+    [
+      "BOE-A-2003-13864",
+      "title3",
+      "art-42",
+      "Artículo 42. Sanciones."
+    ],
+    [
+      "BOE-A-2003-13864",
+      "title3",
+      "art-43",
+      "Artículo 43. Medidas complementarias."
     ]
   ],
   "hecha": [
@@ -5269,6 +5287,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title5",
       "art-17",
       "Artículo 17. Recursos económicos."
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title5",
+      "art-39",
+      "Artículo 39. Recursos económicos del colegio."
     ]
   ],
   "helipuertos": [
@@ -10269,6 +10293,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-10-1995-de-",
       "Artículo primero. Modificación de la Ley Orgánica 10/19"
+    ],
+    [
+      "BOE-A-2003-14405",
+      "title1",
+      "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo segundo. Modificación del texto refundido de l"
     ]
   ],
   "hepatitis": [
@@ -10295,6 +10325,30 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-10",
       "Artículo 10. Dirección General de Salud Pública, Calida"
+    ],
+    [
+      "BOE-A-2003-6380",
+      "title1",
+      "art-1",
+      "Artículo 1. Titularidad del derecho."
+    ],
+    [
+      "BOE-A-2003-6380",
+      "title1",
+      "art-2",
+      "Artículo 2. Ayudas sociales."
+    ],
+    [
+      "BOE-A-2003-6380",
+      "title1",
+      "art-4",
+      "Artículo 4. Tramitación de las ayudas sociales."
+    ],
+    [
+      "BOE-A-2003-6380",
+      "title1",
+      "art-6",
+      "Artículo 6. Solicitud de inclusión en el censo."
     ]
   ],
   "hemofilia": [
@@ -10315,6 +10369,24 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-10",
       "Artículo 10. Dirección General de Salud Pública, Calida"
+    ],
+    [
+      "BOE-A-2003-6380",
+      "title1",
+      "art-1",
+      "Artículo 1. Titularidad del derecho."
+    ],
+    [
+      "BOE-A-2003-6380",
+      "title1",
+      "art-4",
+      "Artículo 4. Tramitación de las ayudas sociales."
+    ],
+    [
+      "BOE-A-2003-6380",
+      "title1",
+      "art-6",
+      "Artículo 6. Solicitud de inclusión en el censo."
     ]
   ],
   "heredad": [
@@ -12805,6 +12877,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title7",
       "art-53",
       "Artículo 53. Material necesario para el examen técnico."
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "hermanas": [
@@ -14639,6 +14717,30 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title3",
       "art-32",
       "Artículo 32. Recompensas, cruces, medallas y pensiones "
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title2",
+      "art-1",
+      "Artículo 1. Recompensas militares."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title2",
+      "art-2",
+      "Artículo 2. Finalidad de las recompensas militares."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title2",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación del reglamento."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title9",
+      "art-63",
+      "Artículo 63. Real y Militar Orden de San Hermenegildo y"
     ]
   ],
   "henares": [
@@ -14819,6 +14921,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones mínimas de las explotaciones po"
+    ],
+    [
+      "BOE-A-2003-4785",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "hertzianas": [
@@ -16401,6 +16509,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-5",
       "Artículo 5. Concepto de monte."
+    ],
+    [
+      "BOE-A-2003-3835",
+      "title3",
+      "art-3",
+      "Artículo 3. Definiciones de plantas de vivero."
     ]
   ],
   "henificado": [
@@ -16515,6 +16629,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "hemeroteca": [
@@ -16941,6 +17061,24 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-6",
       "Artículo 6. Descripción de la condecoración correspondi"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title4",
+      "art-16",
+      "Artículo 16. Condecoración de la Cruz de Guerra."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-29",
+      "Artículo 29. Condecoraciones de las Medallas del Ejérci"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-51",
+      "Artículo 51. Descripción común y uso de las condecoraci"
     ]
   ],
   "herrumbres": [
@@ -17177,6 +17315,36 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title4",
       "art-48-bis",
       "Artículo 48 bis. Actuaciones estatales de apoyo a los s"
+    ]
+  ],
+  "heroico": [
+    [
+      "BOE-A-2003-17107",
+      "title3",
+      "art-6",
+      "Artículo 6. Cruz Laureada de San Fernando."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title3",
+      "art-7",
+      "Artículo 7. Medalla Militar."
+    ]
+  ],
+  "hemofilico": [
+    [
+      "BOE-A-2003-6380",
+      "title1",
+      "art-6",
+      "Artículo 6. Solicitud de inclusión en el censo."
+    ]
+  ],
+  "hemofilicas": [
+    [
+      "BOE-A-2003-6380",
+      "title1",
+      "art-7",
+      "Artículo 7. Comisión de Evaluación."
     ]
   ]
 };

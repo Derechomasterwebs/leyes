@@ -11535,6 +11535,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidad de la Ley."
+    ],
+    [
+      "BOE-A-2003-14326",
+      "title1",
+      "art-10",
+      "Artículo 10. Empresa instaladora-conservadora."
     ]
   ],
   "sindical": [
@@ -16377,6 +16383,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-8",
       "Artículo 8. Adjudicación al Estado de la propiedad de l"
+    ],
+    [
+      "BOE-A-2003-14326",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "significar": [
@@ -18933,6 +18945,30 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-7-2",
       "Artículo 7. Especificaciones técnicas de los transmisor"
+    ],
+    [
+      "BOE-A-2003-13864",
+      "title3",
+      "art-40",
+      "Artículo 40. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-9",
+      "Artículo 9. Etiquetado."
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-11",
+      "Artículo 11. Exenciones a los requisitos de etiquetado "
     ]
   ],
   "situarse": [
@@ -19445,6 +19481,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-30",
       "Artículo 30. Equipos de seguridad de la navegación."
+    ],
+    [
+      "BOE-A-2003-1050",
+      "title2",
+      "art-5",
+      "Artículo 5. Domicilio social."
     ]
   ],
   "sitio": [
@@ -21751,6 +21793,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-12",
       "Artículo 12. Impuesto General Indirecto Canario y Arbit"
+    ],
+    [
+      "BOE-A-2003-19800",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2003-19800",
+      "title2",
+      "art-4",
+      "Artículo 4. Programas."
     ]
   ],
   "silvestres": [
@@ -27669,6 +27723,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-5",
       "Artículo 5. Información que debe remitirse a la Adminis"
+    ],
+    [
+      "BOE-A-2003-4785",
+      "title4",
+      "art-12",
+      "Artículo 12. Registro de proveedores, sistema de contro"
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "sincronicas": [
@@ -33527,6 +33593,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-6",
       "Artículo 6. Datos de carácter personal."
+    ],
+    [
+      "BOE-A-2003-4012",
+      "title1",
+      "art-5",
+      "Artículo 5. Deberes de los inspectores."
     ]
   ],
   "simultanearse": [
@@ -38727,6 +38799,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-14326",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "simplicidad": [
@@ -40835,6 +40913,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-14",
       "Artículo 14. Dirección General de Política de la Pequeñ"
+    ],
+    [
+      "BOE-A-2003-13981",
+      "title4",
+      "art-20",
+      "Artículo 20. Objetivos."
     ]
   ],
   "singularidades": [
@@ -45437,6 +45521,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-19",
       "Artículo 19. Infracciones."
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-9",
+      "Artículo 9. Etiquetado."
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-10",
+      "Artículo 10. Cumplimiento de las condiciones de etiquet"
     ]
   ],
   "simple": [
@@ -46935,6 +47031,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-1",
       "Artículo segundo. Modificaciones del Reglamento del Imp"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title7",
+      "art-57",
+      "Artículo 57. Naturaleza, objeto y ámbito subjetivo de l"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title8",
+      "art-60",
+      "Artículo 60. Naturaleza y objeto de la recompensa."
     ]
   ],
   "simbolico": [
@@ -47115,6 +47223,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-34",
       "Artículo 34. Gestión de montes catalogados de utilidad "
+    ],
+    [
+      "BOE-A-2003-4785",
+      "title6",
+      "art-16",
+      "Artículo 16. Exención de especies."
     ]
   ],
   "sindic": [
@@ -54923,6 +55037,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-22",
       "Artículo 22. Tasas por servicios prestados por el Regis"
+    ],
+    [
+      "BOE-A-2003-8588",
+      "title4",
+      "art-34",
+      "Artículo 34. Infracciones."
     ]
   ],
   "sirvieron": [
@@ -56689,6 +56809,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-4",
       "Artículo 4. Prohibiciones."
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title4",
+      "art-24",
+      "Artículo 24. Del Tesorero."
     ]
   ],
   "sistemicos": [
@@ -56897,6 +57023,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2003-13981",
+      "title1",
+      "art-4",
+      "Artículo 4. Encuesta de Infraestructura y Equipamientos"
     ]
   ],
   "sintetizarse": [
@@ -57087,6 +57219,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-6",
       "Artículo 6. Usuarios de las técnicas."
+    ],
+    [
+      "BOE-A-2003-13864",
+      "title3",
+      "art-40",
+      "Artículo 40. Infracciones muy graves."
     ]
   ],
   "siembra": [
@@ -57551,6 +57689,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-6",
       "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2003-4785",
+      "title5",
+      "art-13",
+      "Artículo 13. Prohibiciones a la comercialización."
     ]
   ],
   "sillas": [
@@ -58913,6 +59057,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-64",
       "Artículo 64. Modificación de la Ley 39/1988, de 28 de d"
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title2",
+      "art-13",
+      "Artículo 13. Causas de denegación."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title4",
+      "art-33",
+      "Artículo 33. Motivos de oposición y legitimación para o"
     ]
   ],
   "signifique": [
@@ -59187,6 +59343,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title7",
       "art-92",
       "Artículo 92. Concurso."
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-38",
+      "Artículo 38. Exacción por la Comunidad Foral de Navarra"
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-49",
+      "Artículo 49. Tributos locales."
     ]
   ],
   "sirvieren": [
@@ -59779,6 +59947,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-20",
       "Artículo 20. Contabilidad y deber de consolidación."
+    ],
+    [
+      "BOE-A-2003-10289",
+      "title1",
+      "art-7",
+      "Artículo 7. Personas y entidades vinculadas a grupos u "
     ]
   ],
   "situen": [
@@ -65737,6 +65911,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones mínimas que deben reunir las ex"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-30",
+      "Artículo 30. Condecoraciones de las Medallas del Ejérci"
     ]
   ],
   "sincrona": [
@@ -66007,6 +66187,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-5",
       "Artículo 5. Clasificación de la cartografía oficial."
+    ],
+    [
+      "BOE-A-2003-4151",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Real Decreto 263/1996, de "
     ]
   ],
   "simulaciones": [
@@ -70293,6 +70479,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-22",
       "Artículo 22. Prevención y control toxicológico de bioci"
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-16",
+      "Artículo 16. Sistema de información sanitaria."
     ]
   ],
   "siloe": [
@@ -71233,6 +71425,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-2515",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "situandolas": [
@@ -71955,6 +72153,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-14",
       "Artículo 14. Calles de rodaje."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title4",
+      "art-16",
+      "Artículo 16. Condecoración de la Cruz de Guerra."
     ]
   ],
   "simetria": [
@@ -73827,6 +74031,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title7",
       "art-27",
       "Artículo 27. Escudo."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-29",
+      "Artículo 29. Condecoraciones de las Medallas del Ejérci"
     ]
   ],
   "sistematizaran": [
@@ -74217,6 +74427,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-general-de-recomp",
       "Artículo único. Modificación del Reglamento general de "
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-37",
+      "Artículo 37. Acciones, hechos o servicios recompensados"
     ]
   ],
   "siva": [

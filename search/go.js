@@ -2863,6 +2863,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title2",
       "art-21",
       "Artículo 21. Régimen Electoral de la Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2003-4923",
+      "title1",
+      "articulo-cuarto",
+      "Artículo cuarto."
     ]
   ],
   "gozar": [
@@ -6867,6 +6873,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title3",
       "art-59",
       "Artículo 59. Prelación de créditos."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title1",
+      "art-4",
+      "Artículo 4. Legitimación."
     ]
   ],
   "gob": [
@@ -10129,6 +10141,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title6",
+      "art-43",
+      "Artículo 43. Faltas."
     ]
   ],
   "gonadal": [

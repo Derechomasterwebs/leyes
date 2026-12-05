@@ -2173,6 +2173,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title2",
       "art-25",
       "Artículo 25. Derecho de adquisición preferente. Tanteo "
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-38",
+      "Artículo 38. Exacción por la Comunidad Foral de Navarra"
     ]
   ],
   "onzas": [
@@ -2477,6 +2483,18 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title2",
       "art-64",
       "Artículo 64. Condiciones de las actuaciones protegidas."
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-38",
+      "Artículo 38. Exacción por la Comunidad Foral de Navarra"
+    ],
+    [
+      "BOE-A-2003-13864",
+      "title3",
+      "art-44",
+      "Artículo 44. Graduación de las sanciones."
     ]
   ],
   "onomastica": [

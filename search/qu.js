@@ -9789,6 +9789,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-11",
       "Artículo 11. Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2003-14405",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-24-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 24/1988, de 28"
     ]
   ],
   "quejas": [
@@ -18505,6 +18511,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-12099",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "quimicos": [
@@ -20453,6 +20465,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-48",
       "Artículo 48. Obtención de copias certificadas."
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-11",
+      "Artículo 11. Exenciones a los requisitos de etiquetado "
+    ],
+    [
+      "BOE-A-2003-2515",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen general aplicable a las instalacion"
     ]
   ],
   "quaterdecies": [
@@ -21255,6 +21279,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-4",
       "Artículo 4. Destino de los recursos del fondo."
+    ],
+    [
+      "BOE-A-2003-4012",
+      "title1",
+      "art-4",
+      "Artículo 4. Facultades de los inspectores."
     ]
   ],
   "quisiera": [
@@ -24571,6 +24601,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-129",
       "Artículo 129. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2003-2515",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "quiebra": [
@@ -25257,6 +25293,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-132",
       "Artículo 132. Modificación de la Ley 25/1990, de 20 de "
+    ],
+    [
+      "BOE-A-2003-13864",
+      "title3",
+      "art-42",
+      "Artículo 42. Sanciones."
     ]
   ],
   "quincena": [
@@ -25615,6 +25657,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-3",
       "Artículo 3. Criterios de indicación y prioridad clínica"
+    ],
+    [
+      "BOE-A-2003-19800",
+      "title2",
+      "art-4",
+      "Artículo 4. Programas."
     ]
   ],
   "quirurgicas": [
@@ -27133,6 +27181,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-12",
       "Artículo 12. Impuesto General Indirecto Canario y Arbit"
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title6",
+      "art-46",
+      "Artículo 46. Producción de efectos y protección provisi"
     ]
   ],
   "quemar": [
@@ -27497,6 +27551,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-26",
       "Artículo 26. Aprobación del Documento de Regulación Aer"
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title8",
+      "art-71",
+      "Artículo 71. Causas de caducidad."
     ]
   ],
   "quinquenio": [
@@ -27967,6 +28027,36 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-12",
       "Artículo 12. Liquidación definitiva."
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title4",
+      "art-59",
+      "Artículo 59. Periodicidad y actualización de la aportac"
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title4",
+      "art-60",
+      "Artículo 60. Índice de actualización."
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title4",
+      "art-61",
+      "Artículo 61. Efectos por variación en las competencias "
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title5",
+      "art-67",
+      "Artículo 67. Comisión Coordinadora."
+    ],
+    [
+      "BOE-A-2003-13864",
+      "title3",
+      "art-42",
+      "Artículo 42. Sanciones."
     ]
   ],
   "quedasen": [
@@ -28065,6 +28155,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-19",
       "Artículo 19. Suspensión, limitación y revocación del ce"
+    ],
+    [
+      "BOE-A-2003-4923",
+      "title1",
+      "articulo-quinto",
+      "Artículo quinto."
     ]
   ],
   "queso": [
@@ -29145,6 +29241,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-50-bis",
       "Artículo 50 bis. Trabajos de restauración forestal y me"
+    ],
+    [
+      "BOE-A-2003-12099",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición."
     ]
   ],
   "quemas": [
@@ -29217,6 +29319,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title6",
       "art-263",
       "Artículo 263."
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "quemaderos": [

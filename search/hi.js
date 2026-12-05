@@ -553,6 +553,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-64",
       "Artículo 64. Modificación de la Ley 39/1988, de 28 de d"
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title5",
+      "art-39",
+      "Artículo 39. Recursos económicos del colegio."
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-38",
+      "Artículo 38. Exacción por la Comunidad Foral de Navarra"
     ]
   ],
   "historico": [
@@ -19025,6 +19037,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-33",
       "Artículo 33. Propuesta de resolución."
+    ],
+    [
+      "BOE-A-2003-14405",
+      "title1",
+      "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo segundo. Modificación del texto refundido de l"
     ]
   ],
   "hipotecaria": [
@@ -22009,6 +22027,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-34",
       "Artículo 34. Procedimiento de liquidación."
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-38",
+      "Artículo 38. Exacción por la Comunidad Foral de Navarra"
     ]
   ],
   "historial": [
@@ -25405,6 +25429,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "articulo-tercero-modificacion-del-codigo-civil",
       "Artículo tercero. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2003-13864",
+      "title3",
+      "art-41",
+      "Artículo 41. Responsabilidad por las infracciones."
+    ],
+    [
+      "BOE-A-2003-4923",
+      "title1",
+      "articulo-tercero",
+      "Artículo tercero."
     ]
   ],
   "hitos": [
@@ -26905,6 +26941,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-6",
       "Artículo 6. Subsanación."
+    ],
+    [
+      "BOE-A-2003-13981",
+      "title4",
+      "art-23",
+      "Artículo 23. Solicitudes de subvención. Lugar y plazo d"
+    ],
+    [
+      "BOE-A-2003-13981",
+      "title5",
+      "art-36",
+      "Artículo 36. Solicitudes de subvención. Lugar y plazo d"
     ]
   ],
   "hipocarbonicos": [
@@ -31609,6 +31657,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones mínimas que deben reunir las ex"
+    ],
+    [
+      "BOE-A-2003-4012",
+      "title1",
+      "art-7",
+      "Artículo 7. Medidas provisionales."
     ]
   ],
   "hibridada": [
@@ -32457,6 +32511,30 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-3",
       "Artículo 3. Clasificación zootécnica de las explotacion"
+    ],
+    [
+      "BOE-A-2003-4785",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-4785",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-4785",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos de los materiales forestales de "
+    ],
+    [
+      "BOE-A-2003-3835",
+      "title2",
+      "art-1",
+      "Artículo 1. Ambito de aplicación."
     ]
   ],
   "hibridaciones": [
@@ -33075,6 +33153,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-12",
       "Artículo 12. Impuesto General Indirecto Canario y Arbit"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-29",
+      "Artículo 29. Condecoraciones de las Medallas del Ejérci"
     ]
   ],
   "higienica": [
@@ -33463,6 +33547,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-2515",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "historias": [
@@ -38589,6 +38679,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-11",
       "Artículo 11. Concepto y delimitación."
+    ],
+    [
+      "BOE-A-2003-8588",
+      "title2",
+      "art-5",
+      "Artículo 5. Concepto y delimitación."
     ]
   ],
   "hidrodin": [
@@ -38637,6 +38733,22 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ]
+  ],
+  "hidroxifenil": [
+    [
+      "BOE-A-2003-4928",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
+    ]
+  ],
+  "hipersensibilizacion": [
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

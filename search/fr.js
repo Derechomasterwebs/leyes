@@ -217,6 +217,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-13864",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "frecuencias": [
@@ -2509,6 +2515,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-6",
       "Artículo 6. Zonas y períodos de navegación."
+    ],
+    [
+      "BOE-A-2003-4785",
+      "title2",
+      "art-7",
+      "Artículo 7. Registro nacional y Catálogo nacional de ma"
     ]
   ],
   "fresco": [
@@ -6255,6 +6267,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-3835",
+      "title3",
+      "art-3",
+      "Artículo 3. Definiciones de plantas de vivero."
     ]
   ],
   "fraccionada": [
@@ -7025,6 +7043,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-46",
       "Artículo 46. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2003-13864",
+      "title3",
+      "art-39",
+      "Artículo 39. Infracciones graves."
     ]
   ],
   "francas": [
@@ -9659,6 +9683,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-3",
       "Artículo 3. Criterios de indicación y prioridad clínica"
+    ],
+    [
+      "BOE-A-2003-14326",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-4785",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "francesa": [
@@ -13751,6 +13787,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-3835",
+      "title3",
+      "art-3",
+      "Artículo 3. Definiciones de plantas de vivero."
     ]
   ],
   "frances": [
@@ -16621,6 +16663,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title7",
       "art-74",
       "Artículo 74. Cesión de rendimientos recaudatorios del I"
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-15",
+      "Artículo 15. Pagos fraccionados."
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-30",
+      "Artículo 30. Pagos a cuenta."
     ]
   ],
   "frustrado": [
@@ -18945,6 +18999,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2003-2515",
+      "title1",
+      "art-6",
+      "Artículo 6. Medidas de control."
     ]
   ],
   "fraudulento": [
@@ -19779,6 +19839,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-32",
       "Artículo 32. Solicitud de autorización."
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-9",
+      "Artículo 9. Etiquetado."
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-14",
+      "Artículo 14. Confidencialidad de los nombres químicos."
     ]
   ],
   "frenar": [
@@ -20059,6 +20131,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-4",
       "Artículo 4. Venta y suministro a través de máquinas exp"
+    ],
+    [
+      "BOE-A-2003-3004",
+      "title1",
+      "art-3",
+      "Artículo 3. Documentación técnica."
     ]
   ],
   "fruto": [
@@ -20319,6 +20397,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-12",
       "Artículo 12. Impuesto General Indirecto Canario y Arbit"
+    ],
+    [
+      "BOE-A-2003-4785",
+      "title2",
+      "art-8",
+      "Artículo 8. Recolección, extracción de semillas y produ"
     ]
   ],
   "fracturacion": [
@@ -22059,6 +22143,24 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-109",
       "Artículo 109. Frases obligatorias."
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-9",
+      "Artículo 9. Etiquetado."
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-11",
+      "Artículo 11. Exenciones a los requisitos de etiquetado "
+    ],
+    [
+      "BOE-A-2003-2515",
+      "title1",
+      "art-5",
+      "Artículo 5. Régimen especial de las instalaciones en la"
     ]
   ],
   "freila": [
@@ -24355,6 +24457,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title7",
       "art-29",
       "Artículo 29. Condecoraciones."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title4",
+      "art-16",
+      "Artículo 16. Condecoración de la Cruz de Guerra."
     ]
   ],
   "fragmentadoras": [
@@ -24651,6 +24759,14 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "fratias": [
+    [
+      "BOE-A-2003-4785",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

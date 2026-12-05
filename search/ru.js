@@ -1883,6 +1883,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title6",
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-10",
+      "Artículo 10. Retenciones e ingresos a cuenta por rendim"
     ]
   ],
   "ruct": [
@@ -2915,6 +2921,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "articulo-tercero-modificacion-del-codigo-civil",
       "Artículo tercero. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2003-14405",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-24-1988-de-28-de-jul",
+      "Artículo primero. Modificación de la Ley 24/1988, de 28"
     ]
   ],
   "rurales": [
@@ -5883,6 +5895,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-12",
       "Artículo 12. Impuesto General Indirecto Canario y Arbit"
+    ],
+    [
+      "BOE-A-2003-14326",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "rubi": [
@@ -6875,6 +6893,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title4",
       "art-28",
       "Artículo 28. Infracciones."
+    ],
+    [
+      "BOE-A-2003-3004",
+      "title1",
+      "art-2",
+      "Artículo 2. Información obligatoria."
+    ],
+    [
+      "BOE-A-2003-4152",
+      "title1",
+      "art-2",
+      "Artículo 2. Información obligatoria."
     ]
   ],
   "rumores": [

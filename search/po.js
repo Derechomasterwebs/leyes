@@ -16109,6 +16109,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-1",
       "Artículo 1. Definición y funciones."
+    ],
+    [
+      "BOE-A-2003-13981",
+      "title5",
+      "art-33",
+      "Artículo 33. Objetivo y naturaleza de los proyectos obj"
     ]
   ],
   "porten": [
@@ -38473,6 +38479,24 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title6",
       "art-18",
       "Artículo 18. Resolución."
+    ],
+    [
+      "BOE-A-2003-7744",
+      "title3",
+      "art-9",
+      "Artículo 9. Admisión del expediente por el Tribunal."
+    ],
+    [
+      "BOE-A-2003-7744",
+      "title3",
+      "art-14",
+      "Artículo 14. Revocación y modificación de autorizacione"
+    ],
+    [
+      "BOE-A-2003-6688",
+      "title1",
+      "art-8",
+      "Artículo 8. Comisiones de Tráfico y Seguridad de la Cir"
     ]
   ],
   "posibilitan": [
@@ -47653,6 +47677,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-5",
       "Artículo 5. Resoluciones judiciales."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-28",
+      "Artículo 28. Derechos, honores y distinciones."
     ]
   ],
   "potenciara": [
@@ -51189,6 +51219,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-3",
       "Artículo 3. Destinatarios y beneficiarios."
+    ],
+    [
+      "BOE-A-2003-4012",
+      "title1",
+      "art-4",
+      "Artículo 4. Facultades de los inspectores."
     ]
   ],
   "pobreza": [
@@ -55353,6 +55389,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-10",
       "Artículo 10. Examen de forma y legitimación."
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title5",
+      "art-32",
+      "Artículo 32. Atribuciones del Decano-Presidente."
     ]
   ],
   "ponderara": [
@@ -60149,6 +60191,24 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-17",
       "Artículo 17. Motivos de abstención y recusación."
+    ],
+    [
+      "BOE-A-2003-14326",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title2",
+      "art-7",
+      "Artículo 7. Carácter singular."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title2",
+      "art-8",
+      "Artículo 8. Diseños de componentes de productos complej"
     ]
   ],
   "ponderado": [
@@ -60811,6 +60871,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title7",
       "art-72",
       "Artículo 72. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2003-13864",
+      "title3",
+      "art-42",
+      "Artículo 42. Sanciones."
     ]
   ],
   "poliza": [
@@ -62507,6 +62573,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-6",
       "Artículo 6. Otros deberes de productores y distribuidor"
+    ],
+    [
+      "BOE-A-2003-3835",
+      "title3",
+      "art-4",
+      "Artículo 4. Categorías de plantas de vivero."
+    ],
+    [
+      "BOE-A-2003-3129",
+      "title2",
+      "art-2",
+      "Artículo 2. Requisitos y órganos competentes para la au"
     ]
   ],
   "potable": [
@@ -63525,6 +63603,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2003-4785",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "podrian": [
@@ -64265,6 +64349,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-7",
       "Artículo 7. Principios técnicos de adecuación de capita"
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "postal": [
@@ -68661,6 +68751,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "articulo-tercero-regimen-fiscal-de-entidades-dedicadas-al-ar",
       "Artículo tercero. Régimen fiscal de entidades dedicadas"
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-24",
+      "Artículo 24. Pago a cuenta del impuesto en los supuesto"
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-34",
+      "Artículo 34. Gestión e inspección del impuesto."
     ]
   ],
   "positivamente": [
@@ -70249,6 +70351,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 6/1998, de 13 de abr"
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-18",
+      "Artículo 18. Intercambio de información con las comunid"
     ]
   ],
   "posponer": [
@@ -72523,6 +72631,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-17",
       "Artículo 17. Otros aspectos técnicos."
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-10",
+      "Artículo 10. Cumplimiento de las condiciones de etiquet"
+    ],
+    [
+      "BOE-A-2003-4152",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
     ]
   ],
   "portes": [
@@ -76803,6 +76923,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 6/1998, de 13 de abr"
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title4",
+      "art-21",
+      "Artículo 21. Del Presidente."
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title4",
+      "art-23",
+      "Artículo 23. Del Secretario."
     ]
   ],
   "potenciarse": [
@@ -81657,6 +81789,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-13",
       "Artículo 13. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-6",
+      "Artículo 6. Evaluación de los peligros para la salud."
     ]
   ],
   "potenciando": [
@@ -82311,6 +82449,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-3",
       "Artículo 3. Secretaría General de Turismo."
+    ],
+    [
+      "BOE-A-2003-4012",
+      "title1",
+      "art-6",
+      "Artículo 6. Actas de inspección."
     ]
   ],
   "potencien": [
@@ -83811,6 +83955,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-7",
       "Artículo 7. Procedimientos relativos al mal funcionamie"
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-5",
+      "Artículo 5. Evaluación de los peligros que se derivan d"
     ]
   ],
   "portamerica": [
@@ -85131,6 +85281,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-26",
       "Artículo 26. Fuentes de energía."
+    ],
+    [
+      "BOE-A-2003-3835",
+      "title4",
+      "art-9",
+      "Artículo 9. Conservación de las variedades comerciales."
     ]
   ],
   "ponerlos": [
@@ -85325,6 +85481,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-15411",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
     ]
   ],
   "pormenorizada": [
@@ -87901,6 +88063,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title12",
       "art-8-3",
       "Artículo 8. Construcción de recipientes, equipos y tube"
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "polietileno": [
@@ -89329,6 +89497,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-14",
       "Artículo 14. Inspecciones oficiales."
+    ],
+    [
+      "BOE-A-2003-14326",
+      "title1",
+      "art-6",
+      "Artículo 6. Empresas instaladoras."
+    ],
+    [
+      "BOE-A-2003-14326",
+      "title1",
+      "art-9",
+      "Artículo 9. Empresas conservadoras."
     ]
   ],
   "poderdantes": [
@@ -90457,6 +90637,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "articulo-sexto-modificacion-de-la-ley-4-1985-de-21-de-marzo-",
       "Artículo sexto. Modificación de la Ley 4/1985, de 21 de"
+    ],
+    [
+      "BOE-A-2003-8588",
+      "title2",
+      "art-10",
+      "Artículo 10. Comprobación por la Administración."
     ]
   ],
   "portada": [
@@ -90925,6 +91111,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-31",
       "Artículo 31. Garantías de información."
+    ],
+    [
+      "BOE-A-2003-15797",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos relacionados con la aptitud de l"
     ]
   ],
   "poca": [
@@ -91671,6 +91863,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-3-2009-de-3-de-abril",
       "Artículo segundo. Modificación de la Ley 3/2009, de 3 d"
+    ],
+    [
+      "BOE-A-2003-3835",
+      "title6",
+      "art-17",
+      "Artículo 17. Conservación de las etiquetas."
     ]
   ],
   "pollen": [
@@ -92709,6 +92907,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-30",
       "Artículo 30. Variedades de uva de vinificación y portai"
+    ],
+    [
+      "BOE-A-2003-13864",
+      "title1",
+      "art-5",
+      "Artículo 5. Plantaciones y replantaciones de viñedo de "
+    ],
+    [
+      "BOE-A-2003-3835",
+      "title3",
+      "art-3",
+      "Artículo 3. Definiciones de plantas de vivero."
     ]
   ],
   "portainjertos": [
@@ -92723,6 +92933,36 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-30",
       "Artículo 30. Variedades de uva de vinificación y portai"
+    ],
+    [
+      "BOE-A-2003-13864",
+      "title3",
+      "art-38",
+      "Artículo 38. Infracciones leves."
+    ],
+    [
+      "BOE-A-2003-13864",
+      "title3",
+      "art-39",
+      "Artículo 39. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-3835",
+      "title3",
+      "art-3",
+      "Artículo 3. Definiciones de plantas de vivero."
+    ],
+    [
+      "BOE-A-2003-3835",
+      "title6",
+      "art-13",
+      "Artículo 13. Materiales que se pueden comercializar."
+    ],
+    [
+      "BOE-A-2003-3835",
+      "title8",
+      "art-27",
+      "Artículo 27. Documento informativo."
     ]
   ],
   "povolny": [
@@ -94749,6 +94989,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-12",
       "Artículo 12. Impuesto General Indirecto Canario y Arbit"
+    ],
+    [
+      "BOE-A-2003-12099",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición."
     ]
   ],
   "pondera": [
@@ -95491,6 +95737,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2003-14326",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "postumo": [
@@ -95803,6 +96055,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-5",
       "Artículo 5. Ayudas directas al sector apícola."
+    ],
+    [
+      "BOE-A-2003-4785",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "polideportivos": [
@@ -95950,6 +96208,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "BOE-A-2016-5530",
       "title11",
       "art-2-7",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-2",
       "Artículo 2. Definiciones."
     ]
   ],
@@ -97393,6 +97657,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-44",
       "Artículo 44. Ecorrégimen de Agroecología: espacios de b"
+    ],
+    [
+      "BOE-A-2003-4785",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "polinizadores": [
@@ -97473,6 +97743,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-9",
       "Artículo 9. Derecho a la educación."
+    ],
+    [
+      "BOE-A-2003-15365",
+      "title2",
+      "art-7",
+      "Artículo 7. Criterios generales para flexibilizar la du"
     ]
   ],
   "posobligatoria": [
@@ -97963,6 +98239,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-28",
+      "Artículo 28. Derechos, honores y distinciones."
     ]
   ],
   "poderle": [
@@ -100219,6 +100501,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-8588",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "posdoctoral": [
@@ -100259,6 +100547,28 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-19",
       "Artículo 19. Obligaciones."
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title3",
+      "art-11",
+      "Artículo 11. Deberes."
+    ]
+  ],
+  "populus": [
+    [
+      "BOE-A-2003-4785",
+      "title3",
+      "art-10",
+      "Artículo 10. Etiquetado."
+    ]
+  ],
+  "postcontroles": [
+    [
+      "BOE-A-2003-3835",
+      "title7",
+      "art-25",
+      "Artículo 25. Postcontroles."
     ]
   ]
 };

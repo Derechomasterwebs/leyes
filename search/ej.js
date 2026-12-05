@@ -13611,6 +13611,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-29",
+      "Artículo 29. Condecoraciones de las Medallas del Ejérci"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-30",
+      "Artículo 30. Condecoraciones de las Medallas del Ejérci"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-31",
+      "Artículo 31. Insignias de las Medallas del Ejército, Na"
     ]
   ],
   "ejecutiva": [
@@ -17033,6 +17051,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-13",
       "Artículo 13. Modificación de la Ley 19/1994, de 6 de ju"
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-38",
+      "Artículo 38. Exacción por la Comunidad Foral de Navarra"
     ]
   ],
   "ejercido": [
@@ -21423,6 +21447,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "articulo-noveno-cotizacion-de-los-trabajadores-por-cuenta-pr",
       "Artículo noveno. Cotización de los trabajadores por cue"
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title8",
+      "art-66",
+      "Artículo 66. Legitimación para el ejercicio de la acció"
     ]
   ],
   "ejercitarse": [
@@ -23509,6 +23539,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-11",
       "Artículo 11. Ejecución de varias medidas."
+    ],
+    [
+      "BOE-A-2003-14326",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-8588",
+      "title2",
+      "art-8",
+      "Artículo 8. Comunicación previa a la Administración."
     ]
   ],
   "ejecutivos": [
@@ -26041,6 +26083,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-10",
       "Artículo 10. Modificación del Código Civil en materia d"
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-28",
+      "Artículo 28. Normativa aplicable y exacción del Impuest"
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title6",
+      "art-57",
+      "Artículo 57. Prescripción de acciones civiles."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title7",
+      "art-61",
+      "Artículo 61. Legitimación del titular de la licencia."
     ]
   ],
   "ejemplo": [
@@ -29407,6 +29467,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-12",
       "Artículo 12. Junta General."
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title3",
+      "art-13",
+      "Artículo 13. Modos del ejercicio de la profesión."
+    ],
+    [
+      "BOE-A-2003-15476",
+      "title2",
+      "art-5",
+      "Artículo 5. Información sobre el derecho a instar la ap"
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-17",
+      "Artículo 17. Exacción por la Comunidad Foral de Navarra"
     ]
   ],
   "ejecuten": [
@@ -33833,6 +33911,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-8",
       "Artículo 8. Competencia funcional."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title6",
+      "art-53",
+      "Artículo 53. Acciones civiles que puede ejercitar el ti"
     ]
   ],
   "ejecutarlas": [
@@ -33919,6 +34003,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
       "Artículo único. Modificación de la Ley Orgánica 3/2013,"
+    ],
+    [
+      "BOE-A-2003-19800",
+      "title5",
+      "art-16",
+      "Artículo 16. Medidas por cierre."
     ]
   ],
   "ejecute": [
@@ -35659,6 +35749,48 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-55",
       "Artículo 55. Investigación forestal."
+    ],
+    [
+      "BOE-A-2003-13981",
+      "title2",
+      "art-14",
+      "Artículo 14. Plazo para la liquidación de los planes de"
+    ],
+    [
+      "BOE-A-2003-13981",
+      "title4",
+      "art-31",
+      "Artículo 31. Plazo para la ejecución de los proyectos."
+    ],
+    [
+      "BOE-A-2003-13981",
+      "title5",
+      "art-44",
+      "Artículo 44. Plazo para la ejecución de los proyectos."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title8",
+      "art-68",
+      "Artículo 68. Efectos de la declaración de nulidad."
+    ],
+    [
+      "BOE-A-2003-7744",
+      "title3",
+      "art-11",
+      "Artículo 11. Contenido de la resolución."
+    ],
+    [
+      "BOE-A-2003-8588",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencias de la Administración General d"
+    ],
+    [
+      "BOE-A-2003-8588",
+      "title3",
+      "art-29",
+      "Artículo 29. Bonificaciones y exenciones."
     ]
   ],
   "ejercitadas": [
@@ -36487,6 +36619,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "articulo-decimosexto-liquidacion-anticipada",
       "Artículo decimosexto. Liquidación anticipada."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title8",
+      "art-66",
+      "Artículo 66. Legitimación para el ejercicio de la acció"
     ]
   ],
   "ejerciten": [
@@ -37089,6 +37227,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-15",
       "Artículo 15. Nombramiento de los árbitros."
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-29",
+      "Artículo 29. Rentas obtenidas en territorio navarro por"
+    ],
+    [
+      "BOE-A-2003-13812",
+      "title1",
+      "articulo-segundo-modificaciones-de-la-ley-organica-del-poder",
+      "Artículo segundo. Modificaciones de la Ley Orgánica del"
+    ],
+    [
+      "BOE-A-2003-4012",
+      "title1",
+      "art-2",
+      "Artículo 2. Personal de los servicios de inspección de "
     ]
   ],
   "ejercerlo": [
@@ -37689,6 +37845,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-5",
       "Artículo 5. Recaudación en período voluntario y en vía "
+    ],
+    [
+      "BOE-A-2003-4923",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
     ]
   ],
   "ejemplaridad": [
@@ -38353,6 +38515,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-21",
       "Artículo 21. Régimen Electoral de la Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title5",
+      "art-30",
+      "Artículo 30. La Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2003-3131",
+      "title1",
+      "art-2",
+      "Artículo 2. Hecho imponible."
+    ],
+    [
+      "BOE-A-2003-3131",
+      "title1",
+      "art-3",
+      "Artículo 3. Devengo."
     ]
   ],
   "ejerciente": [
@@ -38855,6 +39035,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-37",
       "Artículo 37. Obras y actividades ilegales."
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title3",
+      "art-17",
+      "Artículo 17. Efectos de la presentación de la demanda."
     ]
   ],
   "ejercitasen": [
@@ -39059,6 +39251,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-59",
       "Artículo 59. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title7",
+      "art-61",
+      "Artículo 61. Legitimación del titular de la licencia."
     ]
   ],
   "ejercitaran": [
@@ -40395,6 +40593,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-24",
       "Artículo 24. Resolución del procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title4",
+      "art-22",
+      "Artículo 22. Solicitudes múltiples."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title7",
+      "art-60",
+      "Artículo 60. Licencias."
     ]
   ],
   "ejercitandose": [
@@ -41053,6 +41263,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title7",
       "art-70",
       "Artículo 70. Responsables de las infracciones."
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title4",
+      "art-19",
+      "Artículo 19. Funciones del Consejo."
     ]
   ],
   "ejecutores": [
@@ -42379,6 +42595,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-10",
       "Artículo 10. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title4",
+      "art-10",
+      "Artículo 10. Iniciación e instrucción del procedimiento"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-21",
+      "Artículo 21. Iniciación."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-32",
+      "Artículo 32. Pasadores de las Medallas del Ejército, Na"
     ]
   ],
   "ejercieren": [

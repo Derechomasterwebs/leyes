@@ -134,5 +134,13 @@ window.BOE_SEARCH_SHARDS["vh"] = {
       "art-68",
       "Artículo 68. Equipamiento radioeléctrico prescrito."
     ]
+  ],
+  "vhc": [
+    [
+      "BOE-A-2003-6380",
+      "title1",
+      "art-6",
+      "Artículo 6. Solicitud de inclusión en el censo."
+    ]
   ]
 };

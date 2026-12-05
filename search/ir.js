@@ -199,6 +199,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-7",
       "Artículo 7. Competencias administrativas."
+    ],
+    [
+      "BOE-A-2003-8588",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencias de la Administración General d"
     ]
   ],
   "iran": [
@@ -4961,6 +4967,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title7",
       "art-49",
       "Artículo 49. Examen y resolución de la solicitud."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title4",
+      "art-27",
+      "Artículo 27. Examen de admisibilidad y de forma."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title4",
+      "art-30",
+      "Artículo 30. Suspensión de la tramitación: desistimient"
     ]
   ],
   "irrevocable": [
@@ -5503,6 +5521,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title4",
       "art-47",
       "Artículo 47. Recurso administrativo contra las resoluci"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title2",
+      "art-4",
+      "Artículo 4. Régimen general de recursos."
+    ],
+    [
+      "BOE-A-2003-7744",
+      "title5",
+      "art-23",
+      "Artículo 23. Recursos contra los actos del Servicio."
     ]
   ],
   "irrelevante": [
@@ -6577,6 +6607,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-9",
       "Artículo 9. Instrucción del procedimiento y confidencia"
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title2",
+      "art-6",
+      "Artículo 6. Novedad."
     ]
   ],
   "irrepetible": [
@@ -7441,6 +7477,24 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title4",
       "art-94",
       "Art. 94. Marcas."
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-3",
+      "Artículo 3. Determinación de las propiedades peligrosas"
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-9",
+      "Artículo 9. Etiquetado."
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-14",
+      "Artículo 14. Confidencialidad de los nombres químicos."
     ]
   ],
   "irritantes": [
@@ -7497,6 +7551,24 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-9",
+      "Artículo 9. Etiquetado."
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-11",
+      "Artículo 11. Exenciones a los requisitos de etiquetado "
     ]
   ],
   "irrita": [

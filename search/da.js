@@ -6835,6 +6835,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title4",
       "art-64",
       "Artículo 64. Obligación de reponer, multas coercitivas "
+    ],
+    [
+      "BOE-A-2003-15797",
+      "title1",
+      "art-9",
+      "Artículo 9. Reparación de daños sobrevenidos durante la"
+    ],
+    [
+      "BOE-A-2003-8588",
+      "title4",
+      "art-38",
+      "Artículo 38. Obligación de reponer, multas coercitivas "
     ]
   ],
   "dato": [
@@ -13239,6 +13251,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title4",
       "art-42",
       "Artículo 42. Derecho de defensa."
+    ],
+    [
+      "BOE-A-2003-15237",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto, conceptos y finalidad."
     ]
   ],
   "daninos": [
@@ -14235,6 +14253,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-72",
       "Artículo 72. Inspección de Seguros."
+    ],
+    [
+      "BOE-A-2003-4012",
+      "title1",
+      "art-7",
+      "Artículo 7. Medidas provisionales."
     ]
   ],
   "dacion": [
@@ -14467,6 +14491,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title5",
       "art-90",
       "Artículo 90. Clasificación de las faltas."
+    ],
+    [
+      "BOE-A-2003-4923",
+      "title1",
+      "articulo-quinto",
+      "Artículo quinto."
+    ],
+    [
+      "BOE-A-2003-4923",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
     ]
   ],
   "danosas": [
@@ -14505,6 +14541,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
       "Artículo único. Modificación de la Ley 58/2003, de 17 d"
+    ],
+    [
+      "BOE-A-2003-4923",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
     ]
   ],
   "dane": [
@@ -18017,6 +18059,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title7",
       "art-28",
       "Artículo 28. El Estandarte."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-30",
+      "Artículo 30. Condecoraciones de las Medallas del Ejérci"
     ]
   ],
   "dasocratico": [
@@ -18181,6 +18229,14 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "daltons": [
+    [
+      "BOE-A-2003-4928",
+      "title1",
+      "art-4",
+      "Artículo 4. Límite para la sustancia «NOGE»."
     ]
   ]
 };

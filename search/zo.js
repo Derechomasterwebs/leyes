@@ -2051,6 +2051,66 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-19800",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2003-19800",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-19800",
+      "title2",
+      "art-3",
+      "Artículo 3. Medidas de bienestar animal, profilácticas "
+    ],
+    [
+      "BOE-A-2003-19800",
+      "title2",
+      "art-4",
+      "Artículo 4. Programas."
+    ],
+    [
+      "BOE-A-2003-19800",
+      "title2",
+      "art-5",
+      "Artículo 5. Personal especializado y medios materiales."
+    ],
+    [
+      "BOE-A-2003-19800",
+      "title2",
+      "art-6",
+      "Artículo 6. Registro de especies y ejemplares."
+    ],
+    [
+      "BOE-A-2003-19800",
+      "title3",
+      "art-7",
+      "Artículo 7. Autorización."
+    ],
+    [
+      "BOE-A-2003-19800",
+      "title3",
+      "art-8",
+      "Artículo 8. Inspección."
+    ],
+    [
+      "BOE-A-2003-19800",
+      "title4",
+      "art-9",
+      "Artículo 9. Registro de los parques zoológicos."
+    ],
+    [
+      "BOE-A-2003-19800",
+      "title4",
+      "art-10",
+      "Artículo 10. Inventario nacional de parques zoológicos."
     ]
   ],
   "zoologia": [
@@ -3945,6 +4005,66 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title1",
       "art-5",
       "Artículo 5. Depósito de especímenes CITES en caso de ap"
+    ],
+    [
+      "BOE-A-2003-19800",
+      "title2",
+      "art-3",
+      "Artículo 3. Medidas de bienestar animal, profilácticas "
+    ],
+    [
+      "BOE-A-2003-19800",
+      "title2",
+      "art-4",
+      "Artículo 4. Programas."
+    ],
+    [
+      "BOE-A-2003-19800",
+      "title2",
+      "art-5",
+      "Artículo 5. Personal especializado y medios materiales."
+    ],
+    [
+      "BOE-A-2003-19800",
+      "title3",
+      "art-7",
+      "Artículo 7. Autorización."
+    ],
+    [
+      "BOE-A-2003-19800",
+      "title3",
+      "art-8",
+      "Artículo 8. Inspección."
+    ],
+    [
+      "BOE-A-2003-19800",
+      "title5",
+      "art-11",
+      "Artículo 11. Responsabilidad."
+    ],
+    [
+      "BOE-A-2003-19800",
+      "title5",
+      "art-12",
+      "Artículo 12. Cierre cautelar."
+    ],
+    [
+      "BOE-A-2003-19800",
+      "title5",
+      "art-13",
+      "Artículo 13. Infracciones."
+    ],
+    [
+      "BOE-A-2003-19800",
+      "title5",
+      "art-15",
+      "Artículo 15. Otras sanciones"
+    ],
+    [
+      "BOE-A-2003-19800",
+      "title5",
+      "art-16",
+      "Artículo 16. Medidas por cierre."
     ]
   ],
   "zoo": [

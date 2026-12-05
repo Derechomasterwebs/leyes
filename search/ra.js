@@ -10889,6 +10889,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-119",
       "Artículo 119. Modificación de la Ley 38/1994, de 30 de "
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title4",
+      "art-16",
+      "Artículo 16. Condecoración de la Cruz de Guerra."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-29",
+      "Artículo 29. Condecoraciones de las Medallas del Ejérci"
+    ],
+    [
+      "BOE-A-2003-3835",
+      "title3",
+      "art-3",
+      "Artículo 3. Definiciones de plantas de vivero."
     ]
   ],
   "razonable": [
@@ -12431,6 +12449,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-11",
       "Artículo 11. Designación y acreditación de los árbitros"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-21",
+      "Artículo 21. Iniciación."
     ]
   ],
   "racionalizacion": [
@@ -14753,6 +14777,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-17",
       "Artículo 17. Contenido de las convocatorias."
+    ],
+    [
+      "BOE-A-2003-17310",
+      "title1",
+      "art-7",
+      "Artículo 7. Expedición del Suplemento Europeo al Título"
     ]
   ],
   "ratificados": [
@@ -17587,6 +17617,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-36",
       "Artículo 36. Junta general de acreedores."
+    ],
+    [
+      "BOE-A-2003-14405",
+      "title1",
+      "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo segundo. Modificación del texto refundido de l"
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title1",
+      "art-4",
+      "Artículo 4. Legitimación."
     ]
   ],
   "ratificar": [
@@ -17967,6 +18009,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title7",
       "art-69",
       "Artículo 69. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2003-1050",
+      "title5",
+      "art-36",
+      "Artículo 36. Asamblea general: composición y facultades"
     ]
   ],
   "rastrojeras": [
@@ -20447,6 +20495,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-13",
       "Artículo 13. Modificación de la Ley 19/1994, de 6 de ju"
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-37",
+      "Artículo 37. Impuesto sobre las Primas de Seguros."
+    ],
+    [
+      "BOE-A-2003-3835",
+      "title6",
+      "art-13",
+      "Artículo 13. Materiales que se pueden comercializar."
     ]
   ],
   "racismo": [
@@ -23189,6 +23249,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title11",
       "art-205",
       "Artículo 205. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2003-15411",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
     ]
   ],
   "ratificase": [
@@ -25895,6 +25961,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-10",
       "Artículo 10. Sistemas registradores de datos de la trav"
+    ],
+    [
+      "BOE-A-2003-4785",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "racionalizar": [
@@ -26775,6 +26847,36 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-14",
       "Artículo 14. Información que debe facilitarse al Consor"
+    ],
+    [
+      "BOE-A-2003-1050",
+      "title3",
+      "art-10",
+      "Artículo 10. Estatutos."
+    ],
+    [
+      "BOE-A-2003-1050",
+      "title3",
+      "art-16",
+      "Artículo 16. Previsión de riesgos sobre las cosas."
+    ],
+    [
+      "BOE-A-2003-1050",
+      "title3",
+      "art-18",
+      "Artículo 18. Procedimiento de obtención de autorización"
+    ],
+    [
+      "BOE-A-2003-1050",
+      "title3",
+      "art-19",
+      "Artículo 19. Ampliación de prestaciones."
+    ],
+    [
+      "BOE-A-2003-1050",
+      "title6",
+      "art-47",
+      "Artículo 47. Registro administrativo."
     ]
   ],
   "radiologicas": [
@@ -29387,6 +29489,30 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-19",
       "Artículo 19. Red de alerta."
+    ],
+    [
+      "BOE-A-2003-15797",
+      "title1",
+      "art-7",
+      "Artículo 7. Procedimientos entre graneleros y terminale"
+    ],
+    [
+      "BOE-A-2003-14326",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-16",
+      "Artículo 16. Sistema de información sanitaria."
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-18",
+      "Artículo 18. Intercambio de información con las comunid"
     ]
   ],
   "racionales": [
@@ -30037,6 +30163,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-5",
       "Artículo 5. Recaudación en período voluntario y en vía "
+    ],
+    [
+      "BOE-A-2003-13812",
+      "title1",
+      "articulo-primero-efectos-del-concurso-sobre-derechos-fundame",
+      "Artículo primero. Efectos del concurso sobre derechos f"
     ]
   ],
   "razonar": [
@@ -31401,6 +31533,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-28",
       "Artículo 28. El Consejo General y sus funciones."
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title4",
+      "art-16",
+      "Artículo 16. Ámbito y domicilio."
     ]
   ],
   "radioelectrico": [
@@ -33639,6 +33777,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-14",
       "Artículo 14. Control según el artículo VI del Convenio "
+    ],
+    [
+      "BOE-A-2003-4785",
+      "title3",
+      "art-10",
+      "Artículo 10. Etiquetado."
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "racionalmente": [
@@ -35171,6 +35321,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificación del Reglamento del Dominio Púb"
+    ],
+    [
+      "BOE-A-2003-4785",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "radiactivos": [
@@ -38483,6 +38639,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title7",
       "art-62",
       "Artículo 62. Descripción de las condecoraciones."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-51",
+      "Artículo 51. Descripción común y uso de las condecoraci"
     ]
   ],
   "raya": [
@@ -38497,6 +38659,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-36",
       "Artículo 36. Redacción de asientos."
+    ],
+    [
+      "BOE-A-2003-3835",
+      "title6",
+      "art-16",
+      "Artículo 16. Etiquetado."
     ]
   ],
   "raras": [
@@ -44549,6 +44717,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-16",
+      "Artículo 16. Sistema de información sanitaria."
     ]
   ],
   "radiofonicas": [
@@ -48151,6 +48325,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title9",
       "art-63",
       "Artículo 63. Infracciones."
+    ],
+    [
+      "BOE-A-2003-2515",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "ratificaciones": [
@@ -48248,6 +48428,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
   "radicantes": [
     [
       "BOE-A-1990-31117",
+      "title3",
+      "art-39",
+      "Artículo 39. Elusión fiscal mediante sociedades."
+    ],
+    [
+      "BOE-A-2003-14188",
       "title3",
       "art-39",
       "Artículo 39. Elusión fiscal mediante sociedades."
@@ -50007,6 +50193,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-50",
       "Artículo 50. Etiquetado."
+    ],
+    [
+      "BOE-A-2003-3835",
+      "title6",
+      "art-15",
+      "Artículo 15. Precintado."
     ]
   ],
   "radiot": [
@@ -50031,6 +50223,28 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-123",
       "Artículo 123. Declaración de urgente ocupación de deter"
+    ]
+  ],
+  "rampantes": [
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-31",
+      "Artículo 31. Insignias de las Medallas del Ejército, Na"
+    ]
+  ],
+  "ramets": [
+    [
+      "BOE-A-2003-4785",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-4785",
+      "title2",
+      "art-7",
+      "Artículo 7. Registro nacional y Catálogo nacional de ma"
     ]
   ]
 };

@@ -7117,6 +7117,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-6",
       "Artículo 6. Mesa de coordinación de adjudicaciones."
+    ],
+    [
+      "BOE-A-2003-17643",
+      "title1",
+      "art-5",
+      "Artículo 5. Sistema de calificaciones."
     ]
   ],
   "nulo": [
@@ -7893,6 +7899,36 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-12",
       "Artículo 12. Clasificación."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title7",
+      "art-62",
+      "Artículo 62. Responsabilidad del transmitente y del oto"
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title8",
+      "art-65",
+      "Artículo 65. Causas de nulidad."
+    ],
+    [
+      "BOE-A-2003-8588",
+      "title2",
+      "art-6",
+      "Artículo 6. Clasificación de las actividades."
+    ],
+    [
+      "BOE-A-2003-8588",
+      "title2",
+      "art-8",
+      "Artículo 8. Comunicación previa a la Administración."
+    ],
+    [
+      "BOE-A-2003-8588",
+      "title3",
+      "art-28",
+      "Artículo 28. Tarifas."
     ]
   ],
   "nula": [
@@ -8591,6 +8627,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title14",
       "art-60",
       "Artículo 60. Elecciones de los órganos colegiales."
+    ],
+    [
+      "BOE-A-2003-13471",
+      "title1",
+      "art-7-bis",
+      "Artículo 7 bis. Suspensión del régimen de liberalizació"
     ]
   ],
   "nulas": [
@@ -9175,6 +9217,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-37",
       "Artículo 37. Modificaciones del texto refundido de la L"
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title7",
+      "art-50",
+      "Artículo 50. Suspensión de los actos de los órganos col"
     ]
   ],
   "nulos": [
@@ -13939,6 +13987,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-10-1995-de-",
       "Artículo primero. Modificación de la Ley Orgánica 10/19"
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-8",
+      "Artículo 8. Domicilio fiscal y residencia habitual."
     ]
   ],
   "numerados": [
@@ -15889,6 +15943,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-9",
       "Artículo 9. Características y descripción del pasaporte"
+    ],
+    [
+      "BOE-A-2003-13864",
+      "title3",
+      "art-39",
+      "Artículo 39. Infracciones graves."
     ]
   ],
   "numericas": [
@@ -16047,6 +16107,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-2",
       "Artículo 2. Datos disponibles para consulta."
+    ],
+    [
+      "BOE-A-2003-17643",
+      "title1",
+      "art-5",
+      "Artículo 5. Sistema de calificaciones."
     ]
   ],
   "nupcias": [
@@ -19685,6 +19751,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-27",
       "Artículo 27. Sustitución."
+    ],
+    [
+      "BOE-A-2003-17643",
+      "title1",
+      "art-5",
+      "Artículo 5. Sistema de calificaciones."
     ]
   ],
   "nuestra": [
@@ -21107,6 +21179,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title7",
+      "art-64",
+      "Artículo 64. Procedimiento de inscripción."
     ]
   ],
   "numerandolos": [
@@ -21323,6 +21401,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-3-1980-de-22-",
       "Artículo único. Modificación de la Ley Orgánica 3/1980,"
+    ],
+    [
+      "BOE-A-2003-3835",
+      "title6",
+      "art-18",
+      "Artículo 18. Albarán."
     ]
   ],
   "numeraran": [
@@ -21953,6 +22037,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-11",
       "Artículo 11. Concepto y delimitación."
+    ],
+    [
+      "BOE-A-2003-8588",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-8588",
+      "title2",
+      "art-5",
+      "Artículo 5. Concepto y delimitación."
     ]
   ],
   "nucal": [

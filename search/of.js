@@ -14619,6 +14619,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-24",
       "Artículo 24. Faltas. Su clasificación y prescripción."
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title6",
+      "art-43",
+      "Artículo 43. Faltas."
     ]
   ],
   "ofrezca": [
@@ -16171,6 +16177,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-46",
       "Artículo 46. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2003-14405",
+      "title1",
+      "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo segundo. Modificación del texto refundido de l"
     ]
   ],
   "ofrecen": [
@@ -16995,6 +17007,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-24-1988-de-28-de-jul",
       "Artículo primero. Modificación de la Ley 24/1988, de 28"
+    ],
+    [
+      "BOE-A-2003-4785",
+      "title5",
+      "art-15",
+      "Artículo 15. Importación de países terceros."
     ]
   ],
   "oferentes": [
@@ -18581,6 +18599,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "articulo-decimonoveno-instrumentos-de-cobertura-del-riesgo-d",
       "Artículo decimonoveno. Instrumentos de cobertura del ri"
+    ],
+    [
+      "BOE-A-2003-7616",
+      "title1",
+      "art-3",
+      "Artículo 3. El compromiso de actividad."
     ]
   ],
   "ofreciera": [
@@ -19301,6 +19325,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "articulo-tercero-regimen-fiscal-de-entidades-dedicadas-al-ar",
       "Artículo tercero. Régimen fiscal de entidades dedicadas"
+    ],
+    [
+      "BOE-A-2003-13864",
+      "title3",
+      "art-39",
+      "Artículo 39. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-7616",
+      "title1",
+      "art-10",
+      "Artículo 10. Tramitación."
     ]
   ],
   "oficinales": [
@@ -20787,6 +20823,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-50",
       "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
+    ],
+    [
+      "BOE-A-2003-7616",
+      "title1",
+      "art-6",
+      "Artículo 6. Acciones de inserción laboral."
     ]
   ],
   "ofimaticos": [
@@ -22487,6 +22529,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
       "Artículo único. Modificación de la Ley de Enjuiciamient"
+    ],
+    [
+      "BOE-A-2003-15411",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "offices": [
@@ -23503,6 +23551,14 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-50",
       "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
+    ]
+  ],
+  "ofrenda": [
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-29",
+      "Artículo 29. Condecoraciones de las Medallas del Ejérci"
     ]
   ]
 };

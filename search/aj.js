@@ -10851,6 +10851,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title1",
       "art-7",
       "Artículo 7. Protección individual."
+    ],
+    [
+      "BOE-A-2003-1050",
+      "title3",
+      "art-10",
+      "Artículo 10. Estatutos."
     ]
   ],
   "ajustandose": [
@@ -14129,6 +14135,18 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title1",
       "art-9",
       "Artículo 9. Efectos de los informes."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title7",
+      "art-63",
+      "Artículo 63. Solicitud de inscripción."
+    ],
+    [
+      "BOE-A-2003-3131",
+      "title1",
+      "art-6",
+      "Artículo 6. Pago en período voluntario."
     ]
   ],
   "ajeno": [
@@ -15541,6 +15559,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title3",
       "art-20",
       "Artículo 20. Resolución registral."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title4",
+      "art-30",
+      "Artículo 30. Suspensión de la tramitación: desistimient"
     ]
   ],
   "ajonjoli": [

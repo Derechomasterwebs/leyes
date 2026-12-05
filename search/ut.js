@@ -8511,6 +8511,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title7",
       "art-18",
       "Artículo 18. Forma de liquidación de la tasa por expedi"
+    ],
+    [
+      "BOE-A-2003-4151",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Real Decreto 263/1996, de "
     ]
   ],
   "utilizan": [
@@ -12345,6 +12351,18 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title1",
       "art-10",
       "Artículo 10. Cláusula de reserva de dominio."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title6",
+      "art-45",
+      "Artículo 45. Contenido del derecho sobre el diseño regi"
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title6",
+      "art-50",
+      "Artículo 50. Derechos derivados de la utilización anter"
     ]
   ],
   "utilizadas": [
@@ -15371,6 +15389,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title2",
       "art-5",
       "Artículo 5. Compromisos adicionales."
+    ],
+    [
+      "BOE-A-2003-14326",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "utensilios": [
@@ -17367,6 +17391,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title7",
       "art-67",
       "Artículo 67. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-2003-4923",
+      "title1",
+      "articulo-quinto",
+      "Artículo quinto."
     ]
   ],
   "utilizaciones": [
@@ -17693,6 +17723,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title6",
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2003-8588",
+      "title2",
+      "art-8",
+      "Artículo 8. Comunicación previa a la Administración."
     ]
   ],
   "uti": [

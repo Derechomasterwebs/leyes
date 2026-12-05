@@ -745,6 +745,30 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación de la disposi"
+    ],
+    [
+      "BOE-A-2003-15797",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-4785",
+      "title3",
+      "art-10",
+      "Artículo 10. Etiquetado."
+    ],
+    [
+      "BOE-A-2003-4785",
+      "title5",
+      "art-14",
+      "Artículo 14. Requisitos menos severos."
+    ],
+    [
+      "BOE-A-2003-4785",
+      "title5",
+      "art-15",
+      "Artículo 15. Importación de países terceros."
     ]
   ],
   "xiv": [
@@ -1197,6 +1221,12 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title4",
       "art-17",
       "Artículo 17. Infracciones."
+    ],
+    [
+      "BOE-A-2003-4785",
+      "title3",
+      "art-10",
+      "Artículo 10. Etiquetado."
     ]
   ],
   "xiii": [

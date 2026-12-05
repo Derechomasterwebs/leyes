@@ -633,6 +633,24 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-112",
       "Artículo 112. Modificación de la Ley 3/2001, de 26 de m"
+    ],
+    [
+      "BOE-A-2003-15797",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-15797",
+      "title1",
+      "art-9",
+      "Artículo 9. Reparación de daños sobrevenidos durante la"
+    ],
+    [
+      "BOE-A-2003-4012",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de actuación de la función inspector"
     ]
   ],
   "abril": [
@@ -6567,6 +6585,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-13",
       "Artículo 13. Notificación de mercancías peligrosas o co"
+    ],
+    [
+      "BOE-A-2003-15797",
+      "title1",
+      "art-9",
+      "Artículo 9. Reparación de daños sobrevenidos durante la"
     ]
   ],
   "abandonado": [
@@ -18425,6 +18449,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-41",
       "Artículo 41. Pensiones no revalorizables durante el año"
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title3",
+      "art-11",
+      "Artículo 11. Deberes."
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title3",
+      "art-14",
+      "Artículo 14. Visado de trabajos profesionales."
     ]
   ],
   "abandonar": [
@@ -20581,6 +20617,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-5-2",
       "Artículo 5. Definición de zona de cobertura."
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title5",
+      "art-37",
+      "Artículo 37. Delegaciones."
     ]
   ],
   "abstenerse": [
@@ -22809,6 +22851,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-33",
       "Artículo 33. Funcionamiento."
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-51",
+      "Artículo 51. Junta Arbitral."
     ]
   ],
   "abonada": [
@@ -24843,6 +24891,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title15",
       "art-535-bis",
       "Artículo 535 bis. Sociedad cotizada con propósito para "
+    ],
+    [
+      "BOE-A-2003-1050",
+      "title2",
+      "art-3",
+      "Artículo 3. Denominación social."
     ]
   ],
   "absorbido": [
@@ -29045,6 +29099,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-10",
       "Artículo 10. Modificación del Código Civil en materia d"
+    ],
+    [
+      "BOE-A-2003-13864",
+      "title3",
+      "art-43",
+      "Artículo 43. Medidas complementarias."
     ]
   ],
   "absoluto": [
@@ -30763,6 +30823,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-15",
       "Artículo 15. Procedimiento simplificado de modificación"
+    ],
+    [
+      "BOE-A-2003-1050",
+      "title3",
+      "art-18",
+      "Artículo 18. Procedimiento de obtención de autorización"
     ]
   ],
   "abarcara": [
@@ -32255,6 +32321,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-8",
       "Articulo 8. Puesta en funcionamiento de la infraestruct"
+    ],
+    [
+      "BOE-A-2003-3835",
+      "title6",
+      "art-15",
+      "Artículo 15. Precintado."
     ]
   ],
   "abonarsele": [
@@ -36041,6 +36113,24 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-32",
       "Artículo 32. Actuaciones en supuestos de los delitos pr"
+    ],
+    [
+      "BOE-A-2003-14405",
+      "title1",
+      "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo segundo. Modificación del texto refundido de l"
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-42",
+      "Artículo 42. Delito fiscal."
+    ],
+    [
+      "BOE-A-2003-8588",
+      "title2",
+      "art-20",
+      "Artículo 20. Confidencialidad e información al público."
     ]
   ],
   "absolutoria": [
@@ -39249,6 +39339,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title9",
       "art-59",
       "Artículo 59. Actos nulos de pleno derecho y actos anula"
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title7",
+      "art-49",
+      "Artículo 49. Nulidad de los actos de los órganos colegi"
     ]
   ],
   "abastezca": [
@@ -39727,6 +39823,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-14326",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "abonasen": [
@@ -41593,6 +41695,24 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-9",
       "Artículo 9. Pérdida de la condición de colegiado."
+    ],
+    [
+      "BOE-A-2003-3129",
+      "title3",
+      "art-6",
+      "Artículo 6. Financiación comunitaria."
+    ],
+    [
+      "BOE-A-2003-3129",
+      "title3",
+      "art-7",
+      "Artículo 7. Aprobación de los programas de actividades "
+    ],
+    [
+      "BOE-A-2003-3129",
+      "title3",
+      "art-10",
+      "Artículo 10. Anticipos y abono de la financiación."
     ]
   ],
   "abrazaderas": [
@@ -42575,6 +42695,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones y siglas."
+    ],
+    [
+      "BOE-A-2003-2515",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "abordando": [
@@ -44347,6 +44473,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title4",
+      "art-21",
+      "Artículo 21. Del Presidente."
     ]
   ],
   "abrirlo": [
@@ -48109,6 +48241,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title7",
       "art-29",
       "Artículo 29. Condecoraciones."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title4",
+      "art-16",
+      "Artículo 16. Condecoración de la Cruz de Guerra."
     ]
   ],
   "abonarselo": [
@@ -48371,6 +48509,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-12",
       "Artículo 12. Junta General."
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title5",
+      "art-28",
+      "Artículo 28. La Junta General."
     ]
   ],
   "abarcase": [
@@ -48379,6 +48523,22 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-32",
       "Artículo 32. Regulación del régimen jurídico de los act"
+    ]
+  ],
+  "abrillantada": [
+    [
+      "BOE-A-2003-17107",
+      "title6",
+      "art-51",
+      "Artículo 51. Descripción común y uso de las condecoraci"
+    ]
+  ],
+  "abundantes": [
+    [
+      "BOE-A-2003-4785",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

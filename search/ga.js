@@ -6315,6 +6315,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title5",
       "art-92",
       "Artículo 92. Modificación de la Ley 34/1998, de 7 de oc"
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-3",
+      "Artículo 3. Determinación de las propiedades peligrosas"
     ]
   ],
   "garantizan": [
@@ -7013,6 +7025,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-55",
       "Artículo 55. Agentes de la autoridad."
+    ],
+    [
+      "BOE-A-2003-14326",
+      "title1",
+      "art-5",
+      "Artículo 5. Instalación y puesta en servicio."
+    ],
+    [
+      "BOE-A-2003-1050",
+      "title3",
+      "art-28",
+      "Artículo 28. Pólizas, reglamentos de prestaciones, base"
     ]
   ],
   "garantizara": [
@@ -31225,6 +31249,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-65",
       "Artículo 65. Ámbito de cobertura y prestaciones."
+    ],
+    [
+      "BOE-A-2003-1050",
+      "title3",
+      "art-16",
+      "Artículo 16. Previsión de riesgos sobre las cosas."
     ]
   ],
   "garantizarlo": [
@@ -31541,6 +31571,36 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-1412",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-1412",
+      "title1",
+      "art-2",
+      "Artículo 2. Reconocimiento de normas técnicas equivalen"
+    ],
+    [
+      "BOE-A-2003-1412",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos que deben cumplir los vehículos "
+    ],
+    [
+      "BOE-A-2003-1412",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos que deben cumplir los contenedor"
+    ],
+    [
+      "BOE-A-2003-1412",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos que deben cumplir los vagones ci"
     ]
   ],
   "gasoleo": [
@@ -33687,6 +33747,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-2515",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "gasoducto": [
@@ -33889,6 +33955,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "articulo-segundo-modificacion-del-real-decreto-1434-2002-de-",
       "Artículo segundo. Modificación del Real Decreto 1434/20"
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title4",
+      "art-42",
+      "Artículo 42. Arbitraje."
     ]
   ],
   "ganadora": [
@@ -34081,6 +34153,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title8",
       "art-130",
       "Artículo 130. Definición y ámbito del servicio portuari"
+    ],
+    [
+      "BOE-A-2003-14326",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "gamba": [
@@ -34213,6 +34291,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-3130",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos de los centros."
     ]
   ],
   "garantizandoles": [
@@ -35523,6 +35607,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-15",
       "Artículo 15. Elementos identificativos de los buques y "
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-28",
+      "Artículo 28. Derechos, honores y distinciones."
     ]
   ],
   "gafi": [
@@ -37327,6 +37417,20 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ]
+  ],
+  "garras": [
+    [
+      "BOE-A-2003-14326",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-14326",
+      "title1",
+      "art-5",
+      "Artículo 5. Instalación y puesta en servicio."
     ]
   ]
 };

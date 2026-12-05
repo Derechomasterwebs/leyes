@@ -679,6 +679,36 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-34",
       "Artículo 34. Requisitos para la determinación o modific"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title4",
+      "art-10",
+      "Artículo 10. Iniciación e instrucción del procedimiento"
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-22",
+      "Artículo 22. Instrucción."
+    ],
+    [
+      "BOE-A-2003-13981",
+      "title2",
+      "art-9",
+      "Artículo 9. Informes."
+    ],
+    [
+      "BOE-A-2003-13981",
+      "title4",
+      "art-22",
+      "Artículo 22. Aprobación de proyectos. Informes."
+    ],
+    [
+      "BOE-A-2003-13981",
+      "title5",
+      "art-35",
+      "Artículo 35. Aprobación de proyectos. Informes."
     ]
   ],
   "evaluacion": [
@@ -7637,6 +7667,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-34",
       "Artículo 34. Gestión de montes catalogados de utilidad "
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title3",
+      "art-15",
+      "Artículo 15. Publicidad."
     ]
   ],
   "evaluara": [
@@ -12029,6 +12065,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-8",
       "Artículo 8. Principios generales."
+    ],
+    [
+      "BOE-A-2003-12099",
+      "title2",
+      "art-8",
+      "Artículo 8. Documento de protección contra explosiones."
     ]
   ],
   "evaluativo": [
@@ -14445,6 +14487,30 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-8",
       "Artículo 8. Evaluación."
+    ],
+    [
+      "BOE-A-2003-12099",
+      "title2",
+      "art-4",
+      "Artículo 4. Evaluación de los riesgos de explosión."
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-5",
+      "Artículo 5. Evaluación de los peligros que se derivan d"
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-6",
+      "Artículo 6. Evaluación de los peligros para la salud."
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-7",
+      "Artículo 7. Evaluación de los peligros para el medio am"
     ]
   ],
   "evaluaciones": [
@@ -16009,6 +16075,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-10289",
+      "title1",
+      "art-2",
+      "Artículo 2. Adopción de los acuerdos por la Comisión de"
     ]
   ],
   "evaluada": [
@@ -17003,6 +17075,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-4",
       "Artículo 4. Homogeneidad."
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-3",
+      "Artículo 3. Determinación de las propiedades peligrosas"
     ]
   ],
   "evacuar": [
@@ -17781,6 +17859,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-9",
       "Artículo 9. Cálculo de la tasa."
+    ],
+    [
+      "BOE-A-2003-13981",
+      "title2",
+      "art-5",
+      "Artículo 5. Distribución territorial de las subvencione"
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-6",
+      "Artículo 6. Evaluación de los peligros para la salud."
     ]
   ],
   "evaluables": [
@@ -20603,6 +20693,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "articulo-decimotercero-fomento-de-energias-renovables",
       "Artículo decimotercero. Fomento de energías renovables."
+    ],
+    [
+      "BOE-A-2003-19800",
+      "title5",
+      "art-15",
+      "Artículo 15. Otras sanciones"
     ]
   ],
   "evitarse": [
@@ -22303,6 +22399,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-5",
       "Artículo 5. Contaminación de las aguas subterráneas."
+    ],
+    [
+      "BOE-A-2003-14326",
+      "title1",
+      "art-6",
+      "Artículo 6. Empresas instaladoras."
+    ],
+    [
+      "BOE-A-2003-14326",
+      "title1",
+      "art-9",
+      "Artículo 9. Empresas conservadoras."
     ]
   ],
   "evolucionar": [
@@ -24133,6 +24241,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-9",
       "Artículo 9. Procedimiento de concesión."
+    ],
+    [
+      "BOE-A-2003-15365",
+      "title1",
+      "art-3",
+      "Artículo 3. Identificación y evaluación de las necesida"
     ]
   ],
   "evacue": [
@@ -26253,6 +26367,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "articulo-segundo-modificacion-del-codigo-civil",
       "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2003-15411",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
     ]
   ],
   "evaluan": [
@@ -27051,6 +27171,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-66",
       "Artículo 66. Aportación de empresa."
+    ],
+    [
+      "BOE-A-2003-13615",
+      "title7",
+      "art-62",
+      "Artículo 62. Responsabilidad del transmitente y del oto"
     ]
   ],
   "evidenciando": [

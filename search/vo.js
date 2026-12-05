@@ -12901,6 +12901,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-42",
       "Artículo 42. Responsabilidad de los que ejercen cargos "
+    ],
+    [
+      "BOE-A-2003-1050",
+      "title3",
+      "art-8",
+      "Artículo 8. Del acuerdo de fundación."
     ]
   ],
   "vote": [
@@ -15725,6 +15731,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title9",
       "art-46",
       "Artículo 46. Infracciones."
+    ],
+    [
+      "BOE-A-2003-1050",
+      "title2",
+      "art-6",
+      "Artículo 6. Voluntariedad de incorporación."
     ]
   ],
   "volado": [
@@ -15981,6 +15993,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title6",
       "art-65",
       "Artículo 65. Actualización de los tipos impositivos esp"
+    ],
+    [
+      "BOE-A-2003-4376",
+      "title1",
+      "art-3",
+      "Artículo 3. Determinación de las propiedades peligrosas"
     ]
   ],
   "volvera": [
@@ -19803,6 +19821,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title5",
       "art-52",
       "Artículo 52. Requisitos para la inversión en instrument"
+    ],
+    [
+      "BOE-A-2003-2515",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "vocaciones": [
@@ -20079,6 +20103,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-2515",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "vocalia": [
@@ -20953,6 +20983,30 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-2515",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-2515",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-2515",
+      "title1",
+      "art-5",
+      "Artículo 5. Régimen especial de las instalaciones en la"
+    ],
+    [
+      "BOE-A-2003-2515",
+      "title1",
+      "art-7",
+      "Artículo 7. Cumplimiento de valores límite de emisión y"
     ]
   ],
   "voltio": [
@@ -21766,6 +21820,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
     ],
     [
       "BOE-A-2006-3377",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-2515",
       "title1",
       "art-2",
       "Artículo 2. Definiciones."

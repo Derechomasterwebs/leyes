@@ -8127,6 +8127,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-2",
       "Artículo 2. Declaración de equivalencia."
+    ],
+    [
+      "BOE-A-2003-14188",
+      "title3",
+      "art-38",
+      "Artículo 38. Exacción por la Comunidad Foral de Navarra"
     ]
   ],
   "equivalentes": [
@@ -11173,6 +11179,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title5",
       "art-107",
       "Artículo 107. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2003-15365",
+      "title1",
+      "art-4",
+      "Artículo 4. Medidas de atención educativa."
     ]
   ],
   "equilibrio": [
@@ -14333,6 +14345,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-9",
       "Artículo 9. Cumplimiento de las prescripciones."
+    ],
+    [
+      "BOE-A-2003-17107",
+      "title5",
+      "art-19",
+      "Artículo 19. Ámbito objetivo de las recompensas."
     ]
   ],
   "equiparado": [
@@ -15857,6 +15875,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-20",
       "Artículo 20. Formaciones equiparadas."
+    ],
+    [
+      "BOE-A-2003-1050",
+      "title6",
+      "art-50",
+      "Artículo 50. Revocación, disolución y liquidación."
     ]
   ],
   "equiparen": [
@@ -17809,6 +17833,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-33",
       "Artículo 33. Requisitos relativos a las instalaciones d"
+    ],
+    [
+      "BOE-A-2003-15797",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "equiparando": [
@@ -18789,6 +18819,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-29",
       "Artículo 29. Tramitación de trabajos."
+    ],
+    [
+      "BOE-A-2003-15968",
+      "title4",
+      "art-19",
+      "Artículo 19. Funciones del Consejo."
     ]
   ],
   "equitacion": [

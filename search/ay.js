@@ -4911,6 +4911,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title4",
       "art-13",
       "Artículo 13. Registro."
+    ],
+    [
+      "BOE-A-2003-15365",
+      "title1",
+      "art-4",
+      "Artículo 4. Medidas de atención educativa."
     ]
   ],
   "ayude": [

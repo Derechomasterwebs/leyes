@@ -825,6 +825,30 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-3129",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2003-3129",
+      "title2",
+      "art-5",
+      "Artículo 5. Registro general de organizaciones de opera"
+    ],
+    [
+      "BOE-A-2003-3129",
+      "title3",
+      "art-6",
+      "Artículo 6. Financiación comunitaria."
+    ],
+    [
+      "BOE-A-2003-3129",
+      "title3",
+      "art-10",
+      "Artículo 10. Anticipos y abono de la financiación."
     ]
   ],
   "olimpicas": [
@@ -1937,6 +1961,60 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title3",
       "art-10",
       "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2003-3129",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2003-3129",
+      "title2",
+      "art-2",
+      "Artículo 2. Requisitos y órganos competentes para la au"
+    ],
+    [
+      "BOE-A-2003-3129",
+      "title2",
+      "art-3",
+      "Artículo 3. Solicitudes de autorización."
+    ],
+    [
+      "BOE-A-2003-3129",
+      "title2",
+      "art-5",
+      "Artículo 5. Registro general de organizaciones de opera"
+    ],
+    [
+      "BOE-A-2003-3129",
+      "title3",
+      "art-6",
+      "Artículo 6. Financiación comunitaria."
+    ],
+    [
+      "BOE-A-2003-3129",
+      "title3",
+      "art-7",
+      "Artículo 7. Aprobación de los programas de actividades "
+    ],
+    [
+      "BOE-A-2003-3129",
+      "title3",
+      "art-9",
+      "Artículo 9. Modificación de los programas."
+    ],
+    [
+      "BOE-A-2003-3129",
+      "title3",
+      "art-10",
+      "Artículo 10. Anticipos y abono de la financiación."
+    ],
+    [
+      "BOE-A-2003-3129",
+      "title3",
+      "art-11",
+      "Artículo 11. Suministro de información."
     ]
   ],
   "olivarera": [
