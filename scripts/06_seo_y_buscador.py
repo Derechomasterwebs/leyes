@@ -2,8 +2,8 @@
 """
 Paso 6: Generador de SEO estático (prerender HTTP 200 en /l/{idBoe}/titleN/,
 sitemap.xml, robots.txt), manifiesto para agentes IA (llms.txt), API REST
-estática JSON + OpenAPI (/openapi.json, /api/v1/*) e índice invertido
-fragmentado por prefijos en .js.
+estática JSON + OpenAPI (/openapi.json, /api/v1/*), motor de relevancia/alias
+jurídicos e índice invertido fragmentado por prefijos en .js.
 """
 
 from __future__ import annotations
@@ -49,6 +49,41 @@ def obtener_site_url() -> str:
 
 SITE_URL = obtener_site_url()
 
+# Siglas y alias troncales de consulta diaria en práctica y estudio jurídico
+ALIAS_TRONCALES: dict[str, list[str]] = {
+    "BOE-A-1978-31229": ["ce", "constitucion", "constitucion espanola"],
+    "BOE-A-1889-4763": ["cc", "codigo civil"],
+    "BOE-A-1995-25444": ["cp", "codigo penal", "lo 10/1995"],
+    "BOE-A-2000-323": ["lec", "enjuiciamiento civil", "ley 1/2000"],
+    "BOE-A-1882-6036": ["lecrim", "lcrim", "enjuiciamiento criminal"],
+    "BOE-A-1985-12666": ["lopj", "poder judicial", "lo 6/1985"],
+    "BOE-A-1998-16718": ["ljca", "contencioso", "contencioso administrativo", "ley 29/1998"],
+    "BOE-A-2011-15936": ["lrjs", "jurisdiccion social", "ley 36/2011"],
+    "BOE-A-2015-10565": ["lpacap", "lpac", "procedimiento administrativo", "ley 39/2015"],
+    "BOE-A-2015-10566": ["lrjsp", "regimen juridico sector publico", "ley 40/2015"],
+    "BOE-A-2015-11430": ["et", "estatuto trabajadores", "estatuto de los trabajadores"],
+    "BOE-A-2003-23186": ["lgt", "ley general tributaria", "ley 58/2003"],
+    "BOE-A-2017-12902": ["lcsp", "contratos sector publico", "ley 9/2017"],
+    "BOE-A-2018-16673": ["lopdgdd", "lopd", "proteccion datos", "lo 3/2018"],
+    "BOE-A-2020-4859": ["trlc", "ley concursal", "concursal"],
+    "BOE-A-1994-26003": ["lau", "arrendamientos urbanos", "ley 29/1994"],
+    "BOE-A-1960-10906": ["lph", "propiedad horizontal", "ley 49/1960"],
+    "BOE-A-2010-10544": ["lsc", "sociedades de capital"],
+    "BOE-A-2007-20555": ["trlgdcu", "lgdcu", "consumidores y usuarios"],
+    "BOE-A-2015-11724": ["trlgss", "lgss", "seguridad social"],
+    "BOE-A-2015-11722": ["trebep", "ebep", "empleado publico"],
+    "BOE-A-1979-23709": ["lotc", "tribunal constitucional", "lo 2/1979"],
+    "BOE-A-1985-11672": ["loreg", "regimen electoral", "lo 5/1985"],
+    "BOE-A-1979-23708": ["logp", "general penitenciaria", "lo 1/1979"],
+}
+
+RX_MODIFICADORA = re.compile(
+    r"(?:\bpor la que se modifica|\bpor el que se modifica|"
+    r"\bde modificaci[oó]n de|\bde reforma de|\bcorrecci[oó]n de errores|"
+    r"\bpor la que se actualiza|\bpor el que se actualiza)",
+    re.IGNORECASE,
+)
+
 STOPWORDS_ES = {
     "los", "las", "del", "por", "para", "con", "sin", "sobre", "entre", "hasta",
     "desde", "hacia", "segun", "ante", "bajo", "tras", "mediante", "durante",
@@ -82,6 +117,63 @@ def normalizar_token(texto: str) -> str:
         c for c in unicodedata.normalize("NFKD", texto) if not unicodedata.combining(c)
     )
     return re.sub(r"[^a-z0-9]", "", sin_tildes.lower())
+
+
+def calcular_relevancia_y_alias(id_boe: str, meta: dict) -> tuple[int, list[str]]:
+    titulo = str(meta.get("titulo") or "")
+    rango = str(meta.get("rango") or "").lower()
+    ambito = str(meta.get("ambito") or "").lower()
+    es_derogada = meta.get("estatusDerogacion") == "S" or meta.get("vigenciaAgotada") == "S"
+
+    # 1. Relevancia (1 = modificadora/secundaria ... 5 = código troncal)
+    if id_boe in ALIAS_TRONCALES:
+        relevancia = 5
+    elif RX_MODIFICADORA.search(titulo):
+        relevancia = 1
+    else:
+        es_estatal = "estatal" in ambito
+        if "constitución" in rango or titulo.lower().startswith(("código ", "estatuto ", "ley de enjuiciamiento")):
+            relevancia = 4 if es_estatal else 3
+        elif "ley orgánica" in rango or rango == "ley" or "real decreto legislativo" in rango:
+            relevancia = 3 if es_estatal else 2
+        else:
+            relevancia = 2
+
+        if es_derogada and relevancia > 1:
+            relevancia -= 1
+
+    # 2. Alias autónomos (manuales + número/año + siglas entre paréntesis)
+    alias_set: list[str] = []
+    vistos: set[str] = set()
+
+    def add_alias(val: str) -> None:
+        limpio = val.strip().lower()
+        if len(limpio) >= 2 and limpio not in vistos:
+            vistos.add(limpio)
+            alias_set.append(limpio)
+
+    for a in ALIAS_TRONCALES.get(id_boe, []):
+        add_alias(a)
+
+    # Extrae número/año oficial (ej. "39/2015", "1/2000")
+    for num_anio in re.findall(r"\b(\d{1,4}/\d{4})\b", titulo):
+        add_alias(num_anio)
+
+    # Extrae siglas oficiales entre paréntesis (ej. "(TRLGSS)", "(LPACAP)")
+    for sigla in re.findall(r"\(([A-ZÁÉÍÓÚÑ]{2,12})\)", titulo):
+        add_alias(normalizar_token(sigla))
+
+    return relevancia, alias_set
+
+
+def enriquecer_catalogo_relevancia(catalogo: dict[str, dict]) -> None:
+    for id_boe, meta in catalogo.items():
+        rel, aliases = calcular_relevancia_y_alias(id_boe, meta)
+        meta["relevancia"] = rel
+        if aliases:
+            meta["alias"] = aliases
+        else:
+            meta.pop("alias", None)
 
 
 def tokenizar_texto(texto: str) -> set[str]:
@@ -212,13 +304,11 @@ def generar_api_estatica(catalogo: dict[str, dict]) -> int:
     API_NORMAS_DIR.mkdir(parents=True, exist_ok=True)
     hoy_iso = core.ahora_utc().strftime("%Y-%m-%dT%H:%M:%SZ")
 
-    # 1. Limpieza en api/v1/normas/ de normas purgadas por Garbage Collector
     ids_validos = set(catalogo.keys())
     for item in API_NORMAS_DIR.glob("*.json"):
         if item.stem not in ids_validos:
             item.unlink(missing_ok=True)
 
-    # 2. Catálogo compacto en JSON puro (/api/v1/catalogo.json)
     normas_api: list[dict] = []
     normas_json_escritas = 0
 
@@ -231,6 +321,8 @@ def generar_api_estatica(catalogo: dict[str, dict]) -> int:
             "titulo": meta.get("titulo", id_boe),
             "rango": meta.get("rango", ""),
             "ambito": meta.get("ambito", ""),
+            "relevancia": meta.get("relevancia", 2),
+            "alias": meta.get("alias", []),
             "fechaPublicacion": meta.get("fechaPublicacion", ""),
             "fechaVigencia": meta.get("fechaVigencia", ""),
             "fechaActualizacionBoe": meta.get("fechaActualizacionBoe", ""),
@@ -242,7 +334,6 @@ def generar_api_estatica(catalogo: dict[str, dict]) -> int:
             "urlApiIndice": f"{SITE_URL}/api/v1/normas/{id_boe}.json",
         })
 
-        # 3. Índice por norma en JSON puro (/api/v1/normas/{idBoe}.json)
         destino_norma = API_NORMAS_DIR / f"{id_boe}.json"
         if meta.get("seoPendiente", True) or not destino_norma.exists():
             indice_path = core.LEYES_DIR / id_boe / "indice.js"
@@ -254,6 +345,8 @@ def generar_api_estatica(catalogo: dict[str, dict]) -> int:
                     "titulo": indice.get("titulo", meta.get("titulo", id_boe)),
                     "rango": indice.get("rango", ""),
                     "ambito": indice.get("ambito", ""),
+                    "relevancia": meta.get("relevancia", 2),
+                    "alias": meta.get("alias", []),
                     "fechaPublicacion": indice.get("fechaPublicacion", ""),
                     "fechaVigencia": indice.get("fechaVigencia", ""),
                     "fechaActualizacionBoe": indice.get("fechaActualizacionBoe", ""),
@@ -292,7 +385,6 @@ def generar_api_estatica(catalogo: dict[str, dict]) -> int:
         encoding="utf-8",
     )
 
-    # 4. Espejo JSON de novedades (/api/v1/novedades.json)
     novedades_js = core.LEYES_DIR / "novedades_30d.js"
     if novedades_js.exists():
         nov_data = core.leer_js_global(novedades_js, None)
@@ -302,7 +394,6 @@ def generar_api_estatica(catalogo: dict[str, dict]) -> int:
                 encoding="utf-8",
             )
 
-    # 5. Especificación OpenAPI 3.1.0 (/openapi.json)
     openapi_spec = {
         "openapi": "3.1.0",
         "info": {
@@ -318,7 +409,7 @@ def generar_api_estatica(catalogo: dict[str, dict]) -> int:
             "/api/v1/catalogo.json": {
                 "get": {
                     "operationId": "getCatalogo",
-                    "summary": "Lista todas las normas consolidadas indexadas y sus metadatos.",
+                    "summary": "Lista todas las normas consolidadas indexadas, su relevancia y alias.",
                     "responses": {
                         "200": {
                             "description": "Catálogo completo de normas.",
@@ -440,7 +531,6 @@ def generar_seo_estatico(catalogo: dict[str, dict]) -> int:
     paginas_prerender = 0
     ids_validos = set(catalogo.keys())
 
-    # Limpieza en l/ de normas purgadas por Garbage Collector
     for item in PRERENDER_DIR.iterdir():
         if item.is_dir() and item.name not in ids_validos:
             shutil.rmtree(item, ignore_errors=True)
@@ -460,7 +550,7 @@ def generar_seo_estatico(catalogo: dict[str, dict]) -> int:
             lastmod = core.ahora_utc().strftime("%Y-%m-%d")
 
         es_derogada = meta.get("estatusDerogacion") == "S" or meta.get("vigenciaAgotada") == "S"
-        prioridad = "0.4" if es_derogada else "0.7"
+        prioridad = "0.4" if es_derogada else ("0.9" if meta.get("relevancia", 2) >= 5 else "0.7")
 
         for bloque in bloques:
             ruta_rel = f"l/{id_boe}/{bloque['slug']}"
@@ -589,6 +679,7 @@ def main() -> int:
         print("SEO/Buscador/IA: catálogo vacío, robots.txt y llms.txt generados.")
         return 0
 
+    enriquecer_catalogo_relevancia(catalogo)
     api_escritas = generar_api_estatica(catalogo)
     prerendered = generar_seo_estatico(catalogo)
     indexadas_busq = actualizar_indice_busqueda(catalogo, lote_max=80)
