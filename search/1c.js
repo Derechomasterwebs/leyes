@@ -8,5 +8,13 @@ window.BOE_SEARCH_SHARDS["1c"] = {
       "art-80",
       "Art. 80. Definiciones."
     ]
+  ],
+  "1cona": [
+    [
+      "BOE-A-1973-208",
+      "title6",
+      "art-104",
+      "Artículo 104."
+    ]
   ]
 };

@@ -1,0 +1,101 @@
+// Índice de artículos de BOE-A-2026-12712 agrupados por Título.
+window.BOE_INDICES = window.BOE_INDICES || {};
+window.BOE_INDICES["BOE-A-2026-12712"] = {
+  "idBoe": "BOE-A-2026-12712",
+  "titulo": "Real Decreto 467/2026, de 10 de junio, por el que se regulan la devolución y destrucción de sustancias estupefacientes y psicotrópicas y de medicamentos estupefacientes por las oficinas y servicios de farmacia.",
+  "rango": "Real Decreto",
+  "ambito": "Estatal",
+  "fechaDisposicion": "20260610",
+  "fechaPublicacion": "20260612",
+  "fechaVigencia": "20260701",
+  "fechaActualizacionBoe": "20260708T185846Z",
+  "estatusDerogacion": "",
+  "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
+  "vigenciaAgotada": "N",
+  "urlEli": "https://www.boe.es/eli/es/rd/2026/06/10/467",
+  "actualizadoLocal": "2026-12-05",
+  "proximaVigenciaBoe": "",
+  "totalBloques": 1,
+  "articulos": [
+    {
+      "id": "art-1",
+      "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2026-12712/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-2",
+      "titulo": "Artículo 2. Definiciones.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2026-12712/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-3",
+      "titulo": "Artículo 3. Devolución y destrucción de sustancias estupefacientes y psicotrópicas, y medicamentos estupefacientes de uso humano o de uso veterinario en los que concurra alguna de las circunstancias previstas en el Real Decreto 726/1982, de 17 de marzo, por el que se regula la caducidad y devoluciones de las especialidades farmacéuticas a los laboratorios farmacéuticos.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2026-12712/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-4",
+      "titulo": "Artículo 4. Otros supuestos de destrucción de sustancias estupefacientes y psicotrópicas y medicamentos estupefacientes de uso humano o de uso veterinario caducados o deteriorados.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2026-12712/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-5",
+      "titulo": "Artículo 5. Residuos de medicamentos estupefacientes y fórmulas magistrales con sustancias estupefacientes y psicotrópicas que se generen en los domicilios.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2026-12712/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-6",
+      "titulo": "Artículo 6. Conservación de los registros.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2026-12712/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    }
+  ]
+};

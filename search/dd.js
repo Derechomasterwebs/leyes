@@ -15,6 +15,12 @@ window.BOE_SEARCH_SHARDS["dd"] = {
       "title2",
       "art-4",
       "Artículo 4. Fijación de los precios de referencia."
+    ],
+    [
+      "BOE-A-2022-9380",
+      "title3",
+      "art-9",
+      "Artículo 9. Requisitos adicionales en materia de trazab"
     ]
   ]
 };

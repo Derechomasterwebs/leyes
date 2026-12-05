@@ -195,6 +195,24 @@ window.BOE_SEARCH_SHARDS["eb"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-65",
+      "Artículo 65. Beneficiarios y requisitos."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-119",
+      "Artículo 119. Declaración de urgente ocupación de deter"
     ]
   ],
   "ebu": [
@@ -375,6 +393,14 @@ window.BOE_SEARCH_SHARDS["eb"] = {
       "title1",
       "art-8",
       "Artículo 8."
+    ]
+  ],
+  "ebre": [
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
     ]
   ]
 };

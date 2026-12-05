@@ -585,6 +585,36 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title4",
       "art-67",
       "Artículo 67. Sistema de control de calidad interno."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-23",
+      "Artículo 23. Condiciones comunes."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title6",
+      "art-391",
+      "Artículo 391. Datos comunes."
+    ],
+    [
+      "BOE-A-1973-208",
+      "title3",
+      "art-37",
+      "Artículo 37."
+    ],
+    [
+      "BOE-A-1943-7181",
+      "title4",
+      "articulo-veinticuatro",
+      "Artículo veinticuatro."
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios en materia de financiación."
     ]
   ],
   "ira": [
@@ -1427,6 +1457,24 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-29",
       "Artículo 29. Examen de aptitud."
+    ],
+    [
+      "BOE-A-2015-13485",
+      "title4",
+      "art-29",
+      "Artículo 29. Excedencia por cuidado de familiares."
+    ],
+    [
+      "BOE-A-2015-13485",
+      "title4",
+      "art-30",
+      "Artículo 30. Excedencia por razón de violencia de géner"
+    ],
+    [
+      "BOE-A-1943-7181",
+      "title6",
+      "articulo-cuarenta",
+      "Artículo cuarenta."
     ]
   ],
   "irregular": [
@@ -2083,6 +2131,36 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-8",
       "Artículo 8. Instrucción, justificación y resolución."
+    ],
+    [
+      "BOE-A-2000-544",
+      "title1",
+      "art-2-bis",
+      "Artículo 2 bis. La política inmigratoria."
+    ],
+    [
+      "BOE-A-2000-544",
+      "title3",
+      "art-31-bis",
+      "Artículo 31 bis. Residencia temporal y trabajo de mujer"
+    ],
+    [
+      "BOE-A-2000-544",
+      "title3",
+      "art-35",
+      "Artículo 35. Menores no acompañados."
+    ],
+    [
+      "BOE-A-2000-544",
+      "title4",
+      "art-53",
+      "Artículo 53. Infracciones graves."
+    ],
+    [
+      "BOE-A-2000-544",
+      "title4",
+      "art-59-bis",
+      "Artículo 59 bis. Víctimas de la trata de seres humanos."
     ]
   ],
   "irrecurrible": [
@@ -2951,6 +3029,36 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "articulo-unico",
       "Artículo único."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-75",
+      "Artículo 75. Desmotadoras autorizadas y período de entr"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title4",
+      "art-110",
+      "Artículo 110. Sistema de alertas y controles preliminar"
+    ],
+    [
+      "BOE-A-2017-7769",
+      "title2",
+      "art-18",
+      "Artículo 18. Aplicación y justificación de las bonifica"
+    ],
+    [
+      "BOE-A-2007-21491",
+      "title1",
+      "art-8",
+      "Artículo 8. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-1983-19755",
+      "title1",
+      "art-6",
+      "Artículo 6. Calificación de las infracciones. Infraccio"
     ]
   ],
   "irrevocables": [
@@ -3451,6 +3559,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-2014-12973",
+      "title3",
+      "art-10",
+      "Artículo 10. Titulares sucesivos."
     ]
   ],
   "irse": [
@@ -3459,6 +3573,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-19-bis",
       "Artículo 19 bis. Tratamiento del superávit y del défici"
+    ],
+    [
+      "BOE-A-1985-26831",
+      "title3",
+      "articulo-cuarenta-y-uno-autorizaciones-globales-y-supuestos-",
+      "Artículo cuarenta y uno. Autorizaciones globales y supu"
+    ],
+    [
+      "BOE-A-1986-33382",
+      "title4",
+      "art-39",
+      "Artículo 39. Autorizaciones globales y supuestos especi"
     ]
   ],
   "irrigacion": [
@@ -3517,6 +3643,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title33",
       "art-1694",
       "Artículo 1694."
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
     ]
   ],
   "irrelevante": [
@@ -3573,6 +3705,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title9",
       "art-48",
       "Artículo 48. Drenaje en las nuevas áreas a urbanizar y "
+    ],
+    [
+      "BOE-A-1994-17681",
+      "title3",
+      "art-17",
+      "Artículo 17. Incentivos."
     ]
   ],
   "irroguen": [
@@ -3715,6 +3853,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title26",
       "art-1154",
       "Artículo 1154."
+    ],
+    [
+      "BOE-A-2000-544",
+      "title4",
+      "art-53",
+      "Artículo 53. Infracciones graves."
+    ],
+    [
+      "BOE-A-2000-544",
+      "title4",
+      "art-59",
+      "Artículo 59. Colaboración contra redes organizadas."
     ]
   ],
   "irrecurribles": [
@@ -3735,6 +3885,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "articulo-decimoquinto-modificacion-de-la-ley-1-2000-de-7-de-",
       "Artículo decimoquinto. Modificación de la Ley 1/2000, d"
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
     ]
   ],
   "irrogado": [
@@ -3769,6 +3925,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title16",
       "art-418",
       "Artículo 418."
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
     ]
   ],
   "irreversible": [
@@ -4203,6 +4365,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-3",
       "Artículo único. Requisitos y procedimiento para el rein"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title2",
+      "art-5",
+      "Artículo 5. Definición de agricultor activo."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title4",
+      "art-68",
+      "Artículo 68. Modificación de la Ley 21/2001, de 27 de d"
     ]
   ],
   "irrogase": [
@@ -4297,6 +4471,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title4",
       "art-91",
       "Artículo 91."
+    ],
+    [
+      "BOE-A-1973-208",
+      "title6",
+      "art-92",
+      "Artículo 92."
     ]
   ],
   "irun": [
@@ -4653,6 +4833,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title4",
       "art-46",
       "Artículo 46. Moderación de la velocidad. Casos."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-115",
+      "Artículo 115. Modificación de la Ley 10/1990, de 15 de "
     ]
   ],
   "irredimible": [
@@ -4693,6 +4879,20 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title4",
       "art-13",
       "Artículo 13. Terminación del procedimiento."
+    ]
+  ],
+  "iregua": [
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-118",
+      "Artículo 118. Declaración de interés general de obras h"
     ]
   ]
 };

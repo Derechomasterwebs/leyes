@@ -9555,6 +9555,168 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-78-bis",
       "Artículo 78 bis. Declaración Responsable para actividad"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title2",
+      "art-5",
+      "Artículo 5. Definición de agricultor activo."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title2",
+      "art-6",
+      "Artículo 6. Actividades excluidas."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title2",
+      "art-8",
+      "Artículo 8. Consideraciones generales para el ejercicio"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-24",
+      "Artículo 24. Ecorregímenes, tipos de superficie y práct"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-25",
+      "Artículo 25. Dotación financiera y degresividad."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-33",
+      "Artículo 33. Ecorrégimen de Agricultura de carbono y ag"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-34",
+      "Artículo 34. Ecorrégimen de Agricultura de carbono y ag"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-35",
+      "Artículo 35. Ecorrégimen de Agricultura de carbono y ag"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-36",
+      "Artículo 36. Descripción de la práctica de rotación de "
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-37",
+      "Artículo 37. Descripción de la práctica de siembra dire"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-38",
+      "Artículo 38. Objeto y requisitos generales."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-39",
+      "Artículo 39. Ecorrégimen Agricultura de carbono: cubier"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-40",
+      "Artículo 40. Ecorrégimen Agricultura de carbono: cubier"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-41",
+      "Artículo 41. Ecorrégimen Agricultura de carbono: cubier"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-42",
+      "Artículo 42. Descripción de la práctica de cubiertas ve"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-43",
+      "Artículo 43. Descripción de la práctica de cubiertas in"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-44",
+      "Artículo 44. Ecorrégimen de Agroecología: espacios de b"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-45",
+      "Artículo 45. Agroecología: Ecorrégimen de espacios de b"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-48",
+      "Artículo 48. Objeto, ámbito de aplicación y dotación."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-49",
+      "Artículo 49. Beneficiarios y requisitos."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-64",
+      "Artículo 64. Objeto, ámbito de aplicación y dotación."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-102",
+      "Artículo 102. Beneficiarios y requisitos generales."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title4",
+      "art-117",
+      "Artículo 117. Publicación y cesión de datos."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title6",
+      "art-125",
+      "Artículo 125. Mecanismo de aprovechamiento de fondos."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-122",
+      "Artículo 122. Modificación de la Ley 4/1989, de 27 de m"
+    ],
+    [
+      "BOE-A-2002-14722",
+      "title3",
+      "art-7",
+      "Artículo 7. Comité Técnico Nacional de Coordinación de "
     ]
   ],
   "cumplimentadas": [
@@ -11217,6 +11379,60 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title2",
+      "art-9",
+      "Artículo 9. Consideraciones sobre la subvencionabilidad"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-24",
+      "Artículo 24. Ecorregímenes, tipos de superficie y práct"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-32",
+      "Artículo 32. Objeto y requisitos generales."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-42",
+      "Artículo 42. Descripción de la práctica de cubiertas ve"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-43",
+      "Artículo 43. Descripción de la práctica de cubiertas in"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-44",
+      "Artículo 44. Ecorrégimen de Agroecología: espacios de b"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-110",
+      "Artículo 110. Modificación del artículo 19 de la Ley 10"
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-98",
+      "Artículo 98. Lista de asistentes a las Juntas o Asamble"
+    ],
+    [
+      "BOE-A-1985-26831",
+      "title3",
+      "articulo-cuarenta-y-uno-autorizaciones-globales-y-supuestos-",
+      "Artículo cuarenta y uno. Autorizaciones globales y supu"
     ]
   ],
   "curso": [
@@ -15451,6 +15667,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-65",
       "Artículo 65. Garantía financiera."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-106",
+      "Artículo 106. Modificación de la Ley 24/1998, de 13 de "
+    ],
+    [
+      "BOE-A-2017-7769",
+      "title1",
+      "art-6",
+      "Artículo 6. Seguro de accidentes y responsabilidad civi"
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-147",
+      "Artículo 147. Dimisión y cese de administradores. Admin"
     ]
   ],
   "cuantia": [
@@ -19307,6 +19541,66 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-35",
       "Artículo 35. Efectos especiales de las altas y bajas de"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title4",
+      "art-76",
+      "Artículo 76. Modificación de la Ley de Expropiación For"
+    ],
+    [
+      "BOE-A-2015-13485",
+      "title4",
+      "art-18",
+      "Artículo 18. Situación de servicios especiales."
+    ],
+    [
+      "BOE-A-2015-13485",
+      "title4",
+      "art-26",
+      "Artículo 26. Excedencia por prestación de servicios en "
+    ],
+    [
+      "BOE-A-2015-13485",
+      "title4",
+      "art-27",
+      "Artículo 27. Excedencia voluntaria por interés particul"
+    ],
+    [
+      "BOE-A-2015-13485",
+      "title4",
+      "art-28",
+      "Artículo 28. Excedencia voluntaria por agrupación famil"
+    ],
+    [
+      "BOE-A-2015-13485",
+      "title4",
+      "art-29",
+      "Artículo 29. Excedencia por cuidado de familiares."
+    ],
+    [
+      "BOE-A-2015-13485",
+      "title4",
+      "art-30",
+      "Artículo 30. Excedencia por razón de violencia de géner"
+    ],
+    [
+      "BOE-A-2015-13485",
+      "title4",
+      "art-36",
+      "Artículo 36. Situación de servicio en la Administración"
+    ],
+    [
+      "BOE-A-1973-208",
+      "title5",
+      "art-85",
+      "Artículo 85."
+    ],
+    [
+      "BOE-A-1943-7181",
+      "title4",
+      "articulo-veinte",
+      "Artículo veinte."
     ]
   ],
   "cuadro": [
@@ -23103,6 +23397,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title8",
       "art-113",
       "Artículo 113. Sanciones."
+    ],
+    [
+      "BOE-A-2000-544",
+      "title4",
+      "art-55",
+      "Artículo 55. Sanciones."
     ]
   ],
   "cuantitativa": [
@@ -23429,6 +23729,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-46",
       "Artículo 46. Obsequios o favores."
+    ],
+    [
+      "BOE-A-1994-17681",
+      "title3",
+      "art-10",
+      "Artículo 10. Contenido mínimo."
     ]
   ],
   "cualitativa": [
@@ -23683,6 +23989,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title16",
       "art-136",
       "Artículo 136. Plazo de protección."
+    ],
+    [
+      "BOE-A-1994-17681",
+      "title3",
+      "art-10",
+      "Artículo 10. Contenido mínimo."
     ]
   ],
   "cultura": [
@@ -25645,6 +25957,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title39",
       "art-1854",
       "Artículo 1854."
+    ],
+    [
+      "BOE-A-2025-20695",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "cubierto": [
@@ -26127,6 +26445,30 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-12",
       "Artículo 12."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-37",
+      "Artículo 37. Descripción de la práctica de siembra dire"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title6",
+      "art-121",
+      "Artículo 121. Asignaciones financieras indicativas."
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-1973-208",
+      "title6",
+      "art-91",
+      "Artículo 91."
     ]
   ],
   "cumplen": [
@@ -28879,6 +29221,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-7",
       "Artículo 7. Condiciones de manejo para los animales que"
+    ],
+    [
+      "BOE-A-2022-9380",
+      "title3",
+      "art-7",
+      "Artículo 7. Requisitos zootécnicos, sanitarios y de tra"
     ]
   ],
   "cumplimentado": [
@@ -29181,6 +29529,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-14",
       "Artículo 14. Formalización del documento de asociación "
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-166",
+      "Artículo 166. Escritura de aumento del capital social."
     ]
   ],
   "cumpliendo": [
@@ -31359,6 +31713,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-26",
       "Artículo 26. Condiciones para ser concesionario."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-320",
+      "Artículo 320. Inscripción del concurso."
     ]
   ],
   "culpables": [
@@ -31445,6 +31805,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios rectores."
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
     ]
   ],
   "cuarta": [
@@ -34073,6 +34439,84 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title7",
       "art-25",
       "Artículo 25. Terminación convencional."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-24",
+      "Artículo 24. Ecorregímenes, tipos de superficie y práct"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-25",
+      "Artículo 25. Dotación financiera y degresividad."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-38",
+      "Artículo 38. Objeto y requisitos generales."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-39",
+      "Artículo 39. Ecorrégimen Agricultura de carbono: cubier"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-40",
+      "Artículo 40. Ecorrégimen Agricultura de carbono: cubier"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-41",
+      "Artículo 41. Ecorrégimen Agricultura de carbono: cubier"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-42",
+      "Artículo 42. Descripción de la práctica de cubiertas ve"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-43",
+      "Artículo 43. Descripción de la práctica de cubiertas in"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title4",
+      "art-105",
+      "Artículo 105. Requisitos comunes."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title6",
+      "art-124",
+      "Artículo 124. Mecanismo para el establecimiento de los "
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title6",
+      "art-125",
+      "Artículo 125. Mecanismo de aprovechamiento de fondos."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-8",
+      "Artículo 8. Impuesto General Indirecto Canario."
+    ],
+    [
+      "BOE-A-2015-9734",
+      "title3",
+      "art-10",
+      "Artículo 10. Oferta formativa para trabajadores ocupado"
     ]
   ],
   "cursos": [
@@ -35691,6 +36135,54 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-9",
       "Artículo 9. Autorización e inscripción en el Registro O"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title2",
+      "art-40",
+      "Artículo 40. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2015-13485",
+      "title3",
+      "art-5",
+      "Artículo 5. Pérdida de la condición de militar de carre"
+    ],
+    [
+      "BOE-A-2015-13485",
+      "title4",
+      "art-26",
+      "Artículo 26. Excedencia por prestación de servicios en "
+    ],
+    [
+      "BOE-A-2015-13485",
+      "title4",
+      "art-27",
+      "Artículo 27. Excedencia voluntaria por interés particul"
+    ],
+    [
+      "BOE-A-2015-13485",
+      "title4",
+      "art-36",
+      "Artículo 36. Situación de servicio en la Administración"
+    ],
+    [
+      "BOE-A-2015-13485",
+      "title4",
+      "art-38",
+      "Artículo 38. Pase a la situación de reserva con carácte"
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-226",
+      "Artículo 226. Depósito del proyecto de fusión."
+    ],
+    [
+      "BOE-A-1943-7181",
+      "title6",
+      "articulo-cuarenta-y-nueve",
+      "Artículo cuarenta y nueve."
     ]
   ],
   "cumplira": [
@@ -36275,6 +36767,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-177",
       "Artículo 177. Autorización para investigación de aguas "
+    ],
+    [
+      "BOE-A-2022-5521",
+      "title1",
+      "art-34",
+      "Artículo 34. Autenticidad, seguridad y confidencialidad"
     ]
   ],
   "custodia": [
@@ -38345,6 +38843,30 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title7",
       "art-28",
       "Artículo 28. Condiciones de los centros para impartir f"
+    ],
+    [
+      "BOE-A-2026-12036",
+      "title4",
+      "art-23",
+      "Artículo 23. Funciones y organización de la CNEAT."
+    ],
+    [
+      "BOE-A-2024-11858",
+      "title3",
+      "art-13",
+      "Artículo 13. Características básicas de los ejercicios "
+    ],
+    [
+      "BOE-A-2024-11858",
+      "title3",
+      "art-16",
+      "Artículo 16. Convocatorias."
+    ],
+    [
+      "BOE-A-2006-21409",
+      "title1",
+      "art-13",
+      "Artículo 13. Atención a la diversidad."
     ]
   ],
   "curse": [
@@ -38467,6 +38989,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title7",
       "art-329",
       "Artículo 329. Denuncias y actuaciones previas a un expe"
+    ],
+    [
+      "BOE-A-2022-5521",
+      "title1",
+      "art-15",
+      "Artículo 15. Organización del Bachillerato en tres años"
     ]
   ],
   "cuentan": [
@@ -38679,6 +39207,36 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-27",
       "Artículo 27. Oficinas de la Cooperación Española en el "
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-52",
+      "Artículo 52. Objeto, ámbito de aplicación y dotación."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-67",
+      "Artículo 67. Objeto, ámbito de aplicación y dotación."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-84",
+      "Artículo 84. Beneficiarios y requisitos generales."
+    ],
+    [
+      "BOE-A-2003-19572",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "cursadas": [
@@ -38807,6 +39365,42 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-36",
       "Artículo 36. Estadísticas y estudios."
+    ],
+    [
+      "BOE-A-2000-544",
+      "title4",
+      "art-57",
+      "Artículo 57. Expulsión del territorio."
+    ],
+    [
+      "BOE-A-2024-11858",
+      "title3",
+      "art-10",
+      "Artículo 10. Participación en la prueba."
+    ],
+    [
+      "BOE-A-2024-11858",
+      "title4",
+      "art-23",
+      "Artículo 23. Procedimientos de admisión del alumnado al"
+    ],
+    [
+      "BOE-A-2022-5521",
+      "title1",
+      "art-21",
+      "Artículo 21. Promoción."
+    ],
+    [
+      "BOE-A-2022-5521",
+      "title1",
+      "art-22",
+      "Artículo 22. Título de Bachiller."
+    ],
+    [
+      "BOE-A-2022-5521",
+      "title1",
+      "art-32",
+      "Artículo 32. Historial académico."
     ]
   ],
   "cursados": [
@@ -38941,6 +39535,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-4-bis",
       "Artículo 4 bis. Requisitos para el ejercicio de la acti"
+    ],
+    [
+      "BOE-A-2024-11858",
+      "title6",
+      "art-45",
+      "Artículo 45. Admisión de estudiantes con estudios unive"
     ]
   ],
   "curricular": [
@@ -39183,6 +39783,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title12",
       "art-114",
       "Artículo 114. Sistemas y procesos de selección."
+    ],
+    [
+      "BOE-A-2006-21409",
+      "title1",
+      "art-13",
+      "Artículo 13. Atención a la diversidad."
     ]
   ],
   "cultural": [
@@ -40285,6 +40891,30 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title7",
       "art-43",
       "Artículo 43. Previsión de necesidades de recursos human"
+    ],
+    [
+      "BOE-A-2024-11858",
+      "title6",
+      "art-38",
+      "Artículo 38. Porcentajes de reserva de plazas."
+    ],
+    [
+      "BOE-A-2024-11858",
+      "title6",
+      "art-41",
+      "Artículo 41. Plazas reservadas a estudiantes con discap"
+    ],
+    [
+      "BOE-A-2024-11858",
+      "title6",
+      "art-42",
+      "Artículo 42. Plazas reservadas a deportistas de alto ni"
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
     ]
   ],
   "cursar": [
@@ -40917,6 +41547,78 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "articulo-unico",
       "Artículo único."
+    ],
+    [
+      "BOE-A-2000-544",
+      "title3",
+      "art-33",
+      "Artículo 33. Régimen de admisión a efectos de estudios,"
+    ],
+    [
+      "BOE-A-2000-544",
+      "title4",
+      "art-65",
+      "Artículo 65. Carácter recurrible de las resoluciones so"
+    ],
+    [
+      "BOE-A-2024-11858",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-11858",
+      "title5",
+      "art-28",
+      "Artículo 28. Prueba de acceso a la universidad para per"
+    ],
+    [
+      "BOE-A-2024-11858",
+      "title5",
+      "art-34",
+      "Artículo 34. Convocatoria de la prueba de acceso para p"
+    ],
+    [
+      "BOE-A-2022-5521",
+      "title1",
+      "art-8",
+      "Artículo 8. Organización general."
+    ],
+    [
+      "BOE-A-2022-5521",
+      "title1",
+      "art-21",
+      "Artículo 21. Promoción."
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-1973-208",
+      "title3",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-1943-7181",
+      "title4",
+      "articulo-dieciocho",
+      "Artículo dieciocho."
+    ],
+    [
+      "BOE-A-1943-7181",
+      "title5",
+      "articulo-treinta-y-seis",
+      "Artículo treinta y seis."
+    ],
+    [
+      "BOE-A-1943-7181",
+      "title6",
+      "articulo-cuarenta-y-seis",
+      "Artículo cuarenta y seis."
     ]
   ],
   "cupos": [
@@ -41057,6 +41759,30 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-51",
       "Artículo 51. Usos comunes especiales."
+    ],
+    [
+      "BOE-A-2015-13485",
+      "title4",
+      "art-38",
+      "Artículo 38. Pase a la situación de reserva con carácte"
+    ],
+    [
+      "BOE-A-2024-11858",
+      "title6",
+      "art-37",
+      "Artículo 37. Establecimiento por las universidades públ"
+    ],
+    [
+      "BOE-A-2024-11858",
+      "title6",
+      "art-38",
+      "Artículo 38. Porcentajes de reserva de plazas."
+    ],
+    [
+      "BOE-A-2024-11858",
+      "title6",
+      "art-42",
+      "Artículo 42. Plazas reservadas a deportistas de alto ni"
     ]
   ],
   "culminara": [
@@ -41265,6 +41991,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-48",
       "Artículo 48. Profesores de formación vial en prácticas."
+    ],
+    [
+      "BOE-A-2022-5521",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios generales."
     ]
   ],
   "cumplimentaran": [
@@ -41707,6 +42439,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title6",
       "art-25",
       "Artículo 25. Lucha contra el fraude y conflicto de inte"
+    ],
+    [
+      "BOE-A-2017-7769",
+      "title5",
+      "art-29",
+      "Artículo 29. Permisos individuales de formación."
+    ],
+    [
+      "BOE-A-2003-15695",
+      "title2",
+      "art-6",
+      "Artículo 6. Procedimiento general para el lavado interi"
     ]
   ],
   "cumplimentar": [
@@ -42201,6 +42945,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-89",
       "Artículo 89. Rendición de información."
+    ],
+    [
+      "BOE-A-2000-544",
+      "title4",
+      "art-53",
+      "Artículo 53. Infracciones graves."
+    ],
+    [
+      "BOE-A-2024-22298",
+      "title3",
+      "art-18",
+      "Artículo 18. Renovación de la Comisión Consultiva de Pr"
+    ],
+    [
+      "BOE-A-2022-22684",
+      "title1",
+      "art-3",
+      "Artículo 3. Impuesto Temporal de Solidaridad de las Gra"
     ]
   ],
   "cumplimentara": [
@@ -42621,6 +43383,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-40",
       "Artículo 40. Identificación y evaluación de amenazas."
+    ],
+    [
+      "BOE-A-2015-9734",
+      "title5",
+      "art-21",
+      "Artículo 21. Evaluación de la formación: Impacto y efic"
     ]
   ],
   "curriculo": [
@@ -43783,6 +44551,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-37",
       "Artículo 37. Principio general de independencia."
+    ],
+    [
+      "BOE-A-2017-7769",
+      "title6",
+      "art-36",
+      "Artículo 36. Funciones y estructura de la Fundación Est"
     ]
   ],
   "cumpliran": [
@@ -44613,6 +45387,54 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title6",
       "art-137",
       "Artículo 137. Normas especiales."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-44",
+      "Artículo 44. Ecorrégimen de Agroecología: espacios de b"
+    ],
+    [
+      "BOE-A-1985-26831",
+      "title5",
+      "articulo-sesenta-transferencias-a-comunidades-autonomas-por-",
+      "Artículo sesenta. Transferencias a Comunidades Autónoma"
+    ],
+    [
+      "BOE-A-1977-27160",
+      "title1",
+      "articulo-undecimo",
+      "Artículo undécimo."
+    ],
+    [
+      "BOE-A-1977-27160",
+      "title1",
+      "articulo-decimosexto",
+      "Artículo decimosexto."
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-1943-7181",
+      "title4",
+      "articulo-veintisiete",
+      "Artículo veintisiete."
+    ],
+    [
+      "BOE-A-1943-7181",
+      "title5",
+      "articulo-treinta-y-uno",
+      "Artículo treinta y uno."
+    ],
+    [
+      "BOE-A-1986-33382",
+      "title6",
+      "art-63",
+      "Artículo 63. Transferencias a Comunidades Autónomas cor"
     ]
   ],
   "cursada": [
@@ -44753,6 +45575,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-7",
       "Artículo 7. Solicitudes de ayuda."
+    ],
+    [
+      "BOE-A-2024-11858",
+      "title3",
+      "art-12",
+      "Artículo 12. Estructura de la prueba."
+    ],
+    [
+      "BOE-A-2022-5521",
+      "title1",
+      "art-22",
+      "Artículo 22. Título de Bachiller."
+    ],
+    [
+      "BOE-A-1943-7181",
+      "title4",
+      "articulo-dieciocho",
+      "Artículo dieciocho."
     ]
   ],
   "cuidado": [
@@ -46467,6 +47307,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title29",
       "art-1484",
       "Artículo 1484."
+    ],
+    [
+      "BOE-A-2000-544",
+      "title2",
+      "art-14",
+      "Artículo 14. Derecho a la Seguridad Social y a los serv"
     ]
   ],
   "cuotas": [
@@ -47877,6 +48723,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-11",
       "Artículo 11. Organismos de certificación."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title4",
+      "art-111",
+      "Artículo 111. Sistema de comunicación con los beneficia"
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
     ]
   ],
   "cualificados": [
@@ -48479,6 +49337,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title7",
       "art-24",
       "Artículo 24. Conocimiento y difusión del ecosistema esp"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación de la Ley 19/1994, de 6 de ju"
+    ],
+    [
+      "BOE-A-2000-544",
+      "title3",
+      "art-40",
+      "Artículo 40. Supuestos específicos de exención de la si"
     ]
   ],
   "cuarto": [
@@ -49551,6 +50421,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title20",
       "art-159",
       "Artículo 159. Estatutos."
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-1943-7181",
+      "title9",
+      "articulo-sesenta-y-ocho",
+      "Artículo sesenta y ocho."
+    ],
+    [
+      "BOE-A-1978-7584",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
     ]
   ],
   "culpa": [
@@ -51163,6 +52051,60 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-23",
       "Artículo 23. Normas sobre disponibilidad excepcional de"
+    ],
+    [
+      "BOE-A-2003-10524",
+      "title1",
+      "art-9",
+      "Artículo 9. Cuantificación de la retribución variable."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-14",
+      "Artículo 14. Modificación de las tasas del Boletín Ofic"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-23",
+      "Artículo 23. Canon por utilización de las infraestructu"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-24",
+      "Artículo 24. Canon por utilización de los andenes y ter"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-115",
+      "Artículo 115. Modificación de la Ley 10/1990, de 15 de "
+    ],
+    [
+      "BOE-A-2017-7769",
+      "title1",
+      "art-8",
+      "Artículo 8. Financiación de las acciones formativas."
+    ],
+    [
+      "BOE-A-2000-544",
+      "title3",
+      "art-48",
+      "Artículo 48. Cuantía de las tasas."
+    ],
+    [
+      "BOE-A-2006-20843",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title6",
+      "art-50",
+      "Artículo 50. Tasas aplicables a las entidades de la Zon"
     ]
   ],
   "cualificado": [
@@ -51723,6 +52665,48 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-9",
       "Artículo 9. Requisitos de identificación de inversores "
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-93",
+      "Artículo 93. Modificación de la Ley 34/1998, de 7 de oc"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-122",
+      "Artículo 122. Modificación de la Ley 4/1989, de 27 de m"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-125",
+      "Artículo 125. Modificaciones de la Ley 25/1990, de 20 d"
+    ],
+    [
+      "BOE-A-2015-9734",
+      "title3",
+      "art-10",
+      "Artículo 10. Oferta formativa para trabajadores ocupado"
+    ],
+    [
+      "BOE-A-2015-9734",
+      "title6",
+      "art-26",
+      "Artículo 26. Estructuras paritarias sectoriales."
+    ],
+    [
+      "BOE-A-2017-7769",
+      "title3",
+      "art-19",
+      "Artículo 19. Objeto y características."
+    ],
+    [
+      "BOE-A-1957-7537",
+      "title3",
+      "articulo-veinte",
+      "Artículo veinte."
     ]
   ],
   "cualificada": [
@@ -52109,6 +53093,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-10",
       "Artículo 10. Composición."
+    ],
+    [
+      "BOE-A-2015-9734",
+      "title2",
+      "art-4",
+      "Artículo 4. Prospección y detección de necesidades form"
     ]
   ],
   "cuantias": [
@@ -53273,6 +54263,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-10",
       "Artículo 10. Secretario."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-31",
+      "Artículo 31. Beneficiarios y descripción de la práctica"
+    ],
+    [
+      "BOE-A-2026-12036",
+      "title4",
+      "art-19",
+      "Artículo 19. Organización administrativa de ANECA, O.A."
     ]
   ],
   "cuadros": [
@@ -53515,6 +54517,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-43",
       "Artículo 43. Documentación adicional."
+    ],
+    [
+      "BOE-A-1985-26831",
+      "title3",
+      "articulo-cuarenta-limite-y-clase-de-la-autorizacion",
+      "Artículo cuarenta. Límite y clase de la autorización."
+    ],
+    [
+      "BOE-A-1994-17681",
+      "title3",
+      "art-14",
+      "Artículo 14. Contenido mínimo."
     ]
   ],
   "cuantitativos": [
@@ -54045,6 +55059,30 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-11",
       "Artículo 11. El Consejo Rector."
+    ],
+    [
+      "BOE-A-2017-7769",
+      "title4",
+      "art-28",
+      "Artículo 28. Programas formativos que incluyan compromi"
+    ],
+    [
+      "BOE-A-2003-19572",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-22684",
+      "title1",
+      "art-3",
+      "Artículo 3. Impuesto Temporal de Solidaridad de las Gra"
+    ],
+    [
+      "BOE-A-1985-26831",
+      "title2",
+      "articulo-once-aumento-de-retribuciones-del-personal-al-servi",
+      "Artículo once. Aumento de retribuciones del personal al"
     ]
   ],
   "cultivo": [
@@ -54755,6 +55793,198 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title7",
       "art-326-bis",
       "Artículo 326 bis. Valoración de daños al dominio públic"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title2",
+      "art-8",
+      "Artículo 8. Consideraciones generales para el ejercicio"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title2",
+      "art-9",
+      "Artículo 9. Consideraciones sobre la subvencionabilidad"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-24",
+      "Artículo 24. Ecorregímenes, tipos de superficie y práct"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-25",
+      "Artículo 25. Dotación financiera y degresividad."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-32",
+      "Artículo 32. Objeto y requisitos generales."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-33",
+      "Artículo 33. Ecorrégimen de Agricultura de carbono y ag"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-34",
+      "Artículo 34. Ecorrégimen de Agricultura de carbono y ag"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-35",
+      "Artículo 35. Ecorrégimen de Agricultura de carbono y ag"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-36",
+      "Artículo 36. Descripción de la práctica de rotación de "
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-37",
+      "Artículo 37. Descripción de la práctica de siembra dire"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-38",
+      "Artículo 38. Objeto y requisitos generales."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-42",
+      "Artículo 42. Descripción de la práctica de cubiertas ve"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-43",
+      "Artículo 43. Descripción de la práctica de cubiertas in"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-44",
+      "Artículo 44. Ecorrégimen de Agroecología: espacios de b"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-45",
+      "Artículo 45. Agroecología: Ecorrégimen de espacios de b"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-48",
+      "Artículo 48. Objeto, ámbito de aplicación y dotación."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-49",
+      "Artículo 49. Beneficiarios y requisitos."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-50",
+      "Artículo 50. Aplicación del Memorándum de acuerdo sobre"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-52",
+      "Artículo 52. Objeto, ámbito de aplicación y dotación."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-53",
+      "Artículo 53. Beneficiarios y requisitos."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-55",
+      "Artículo 55. Objeto, ámbito de aplicación y dotación."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-56",
+      "Artículo 56. Beneficiarios y requisitos."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-58",
+      "Artículo 58. Objeto, ámbito de aplicación y dotación."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-65",
+      "Artículo 65. Beneficiarios y requisitos."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-67",
+      "Artículo 67. Objeto, ámbito de aplicación y dotación."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-68",
+      "Artículo 68. Beneficiarios y requisitos."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-74",
+      "Artículo 74. Beneficiarios y requisitos."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-79",
+      "Artículo 79. Beneficiarios y requisitos."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-102",
+      "Artículo 102. Beneficiarios y requisitos generales."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title4",
+      "art-105",
+      "Artículo 105. Requisitos comunes."
     ]
   ],
   "cuadruplo": [
@@ -55539,6 +56769,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title7",
       "art-47",
       "Artículo 47. Personal directivo."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-96",
+      "Artículo 96. Sistemas de indemnización de los inversore"
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-1973-208",
+      "title3",
+      "art-24",
+      "Artículo 24."
     ]
   ],
   "cuadrados": [
@@ -56265,6 +57513,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-11",
       "Artículo 11. El Consejo Rector."
+    ],
+    [
+      "BOE-A-2003-19572",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "culmina": [
@@ -56803,6 +58057,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title6",
       "art-293",
       "Artículo 293. Recaudación."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title2",
+      "art-10",
+      "Artículo 10. Regadíos ilegales."
     ]
   ],
   "cumple": [
@@ -58055,6 +59315,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title6",
       "art-30",
       "Artículo 30. Anticipos de la ayuda anual de la Unión."
+    ],
+    [
+      "BOE-A-2000-544",
+      "title3",
+      "art-35-ter",
+      "Artículo 35 ter. Modelo de gestión de contingencias mig"
+    ],
+    [
+      "BOE-A-1943-7181",
+      "title8",
+      "articulo-cincuenta-y-nueve",
+      "Artículo cincuenta y nueve."
     ]
   ],
   "cumplimentarse": [
@@ -58215,6 +59487,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-32",
       "Artículo 32."
+    ],
+    [
+      "BOE-A-1943-7181",
+      "title10",
+      "articulo-setenta-y-cuatro",
+      "Artículo setenta y cuatro."
     ]
   ],
   "cuartas": [
@@ -58331,6 +59609,42 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-214",
       "Artículo 214."
+    ],
+    [
+      "BOE-A-1980-1564",
+      "title2",
+      "articulo-octavo",
+      "Artículo octavo."
+    ],
+    [
+      "BOE-A-1985-26831",
+      "title5",
+      "articulo-cincuenta-y-cinco-participacion-de-los-municipios-e",
+      "Artículo cincuenta y cinco. Participación de los Munici"
+    ],
+    [
+      "BOE-A-1985-26831",
+      "title5",
+      "articulo-cincuenta-y-seis-participacion-de-las-diputaciones-",
+      "Artículo cincuenta y seis. Participación de las Diputac"
+    ],
+    [
+      "BOE-A-1985-26831",
+      "title5",
+      "articulo-cincuenta-y-nueve-participacion-de-las-comunidades-",
+      "Artículo cincuenta y nueve. Participación de las Comuni"
+    ],
+    [
+      "BOE-A-1985-26831",
+      "title5",
+      "articulo-sesenta-transferencias-a-comunidades-autonomas-por-",
+      "Artículo sesenta. Transferencias a Comunidades Autónoma"
+    ],
+    [
+      "BOE-A-1986-33382",
+      "title6",
+      "art-62",
+      "Artículo 62. Participación de las Comunidades Autónomas"
     ]
   ],
   "curador": [
@@ -59185,6 +60499,30 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-16",
       "Artículo 16. Comunicaciones de los organismos pagadores"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-125",
+      "Artículo 125. Modificaciones de la Ley 25/1990, de 20 d"
+    ],
+    [
+      "BOE-A-1980-1564",
+      "title4",
+      "articulo-catorce",
+      "Artículo catorce."
+    ],
+    [
+      "BOE-A-1985-26831",
+      "title2",
+      "articulo-veintitres-catalogos-de-puestos-de-trabajo",
+      "Artículo veintitrés. Catálogos de puestos de trabajo."
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
     ]
   ],
   "cuantifique": [
@@ -59241,6 +60579,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-23",
       "Artículo 23. Normas sobre disponibilidad excepcional de"
+    ],
+    [
+      "BOE-A-1985-26831",
+      "title2",
+      "articulo-veintiuno-requisitos-para-la-modificacion-de-retrib",
+      "Artículo veintiuno. Requisitos para la modificación de "
+    ],
+    [
+      "BOE-A-1986-33382",
+      "title2",
+      "art-24",
+      "Artículo 24. Requisitos para la modificación de retribu"
     ]
   ],
   "cumplimento": [
@@ -59405,6 +60755,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-87",
       "Artículo 87. Estructura organizativa."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 38/1992, de 28 de di"
     ]
   ],
   "cumplirlos": [
@@ -59467,6 +60829,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-20",
       "Artículo 20. Registro nacional de organizaciones de pro"
+    ],
+    [
+      "BOE-A-1943-7181",
+      "title4",
+      "articulo-dieciocho",
+      "Artículo dieciocho."
     ]
   ],
   "cumplida": [
@@ -60093,6 +61461,48 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-201",
       "Artículo 201. Constitución de la Comunidad de usuarios."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title2",
+      "art-5",
+      "Artículo 5. Definición de agricultor activo."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title4",
+      "art-74",
+      "Artículo 74. Modificación del texto articulado de la Le"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-103",
+      "Artículo 103. Modificación del Real Decreto-ley 15/1999"
+    ],
+    [
+      "BOE-A-2000-544",
+      "title4",
+      "art-57",
+      "Artículo 57. Expulsión del territorio."
+    ],
+    [
+      "BOE-A-1999-23750",
+      "title2",
+      "art-12",
+      "Artículo 12. Acceso a los datos por cuenta de terceros."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title5",
+      "art-370",
+      "Artículo 370. Publicación del depósito."
+    ],
+    [
+      "BOE-A-1985-26831",
+      "title8",
+      "articulo-setenta-y-cinco-seguimiento-presupuestario",
+      "Artículo setenta y cinco. Seguimiento presupuestario."
     ]
   ],
   "cubriendo": [
@@ -60393,6 +61803,72 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-23",
       "Artículo 23. Transferencia bancaria."
+    ],
+    [
+      "BOE-A-2015-13485",
+      "title4",
+      "art-19",
+      "Artículo 19. Declaración de la situación de servicios e"
+    ],
+    [
+      "BOE-A-2015-13485",
+      "title4",
+      "art-20",
+      "Artículo 20. Misiones internacionales."
+    ],
+    [
+      "BOE-A-2015-13485",
+      "title4",
+      "art-22",
+      "Artículo 22. Programas específicos de interés para la d"
+    ],
+    [
+      "BOE-A-2015-13485",
+      "title4",
+      "art-25",
+      "Artículo 25. Declaración de la situación de excedencia."
+    ],
+    [
+      "BOE-A-2022-5521",
+      "title1",
+      "art-10",
+      "Artículo 10. Materias específicas de la modalidad de Ar"
+    ],
+    [
+      "BOE-A-2022-5521",
+      "title1",
+      "art-11",
+      "Artículo 11. Materias específicas de la modalidad de Ci"
+    ],
+    [
+      "BOE-A-2022-5521",
+      "title1",
+      "art-12",
+      "Artículo 12. Materias específicas de la modalidad Gener"
+    ],
+    [
+      "BOE-A-2022-5521",
+      "title1",
+      "art-13",
+      "Artículo 13. Materias específicas de la modalidad de Hu"
+    ],
+    [
+      "BOE-A-1973-208",
+      "title6",
+      "art-110",
+      "Artículo 110."
+    ],
+    [
+      "BOE-A-1973-208",
+      "title6",
+      "art-113",
+      "Artículo 113."
+    ],
+    [
+      "BOE-A-1973-208",
+      "title6",
+      "art-116",
+      "Artículo 116."
     ]
   ],
   "cuantitativas": [
@@ -60551,6 +62027,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-66",
       "Artículo 66. Organización interna de los auditores de c"
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title1",
+      "art-2",
+      "Artículo 2. Principio de libertad comercial."
     ]
   ],
   "cualitativas": [
@@ -60857,6 +62339,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title25",
       "art-820",
       "Artículo 820."
+    ],
+    [
+      "BOE-A-1991-5287",
+      "title1",
+      "art-8",
+      "Art. 8.º"
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
     ]
   ],
   "cumpliria": [
@@ -61059,6 +62553,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-127",
       "Artículo 127. Normas especiales."
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
     ]
   ],
   "cuidara": [
@@ -61289,6 +62789,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-152",
       "Artículo 152."
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-1973-208",
+      "title4",
+      "art-66",
+      "Artículo 66."
     ]
   ],
   "cumpliendose": [
@@ -61661,6 +63173,30 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-9",
       "Artículo 9. Autorización e inscripción en el Registro O"
+    ],
+    [
+      "BOE-A-2024-11858",
+      "title2",
+      "art-7",
+      "Artículo 7. Alumnado con estudios universitarios."
+    ],
+    [
+      "BOE-A-2024-11858",
+      "title3",
+      "art-21",
+      "Artículo 21. Medidas de accesibilidad para alumnado con"
+    ],
+    [
+      "BOE-A-2022-5521",
+      "title1",
+      "art-21",
+      "Artículo 21. Promoción."
+    ],
+    [
+      "BOE-A-1943-7181",
+      "title4",
+      "articulo-dieciocho",
+      "Artículo dieciocho."
     ]
   ],
   "cuidar": [
@@ -62067,6 +63603,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-110",
       "Artículo 110. Valoración de bienes."
+    ],
+    [
+      "BOE-A-1999-23750",
+      "title6",
+      "art-42",
+      "Artículo 42. Ficheros de las Comunidades Autónomas en m"
     ]
   ],
   "cuantificandolos": [
@@ -62257,6 +63799,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-10",
       "Artículo 10. Modificación de las Leyes 20/1991, de 7 de"
+    ],
+    [
+      "BOE-A-2000-544",
+      "title4",
+      "art-57",
+      "Artículo 57. Expulsión del territorio."
     ]
   ],
   "cuantitativo": [
@@ -62805,6 +64353,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-272-quater",
       "Artículo 272 quater. Descontaminación voluntaria."
+    ],
+    [
+      "BOE-A-2000-544",
+      "title3",
+      "art-48",
+      "Artículo 48. Cuantía de las tasas."
     ]
   ],
   "cuerdas": [
@@ -62845,6 +64399,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-8",
+      "Artículo 8. Impuesto General Indirecto Canario."
     ]
   ],
   "cuantificar": [
@@ -62955,6 +64521,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-3",
       "Artículo 3. Dirección General de Ordenación de la Segur"
+    ],
+    [
+      "BOE-A-2006-20843",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-37-1992-de-28-de-dic",
+      "Artículo tercero. Modificación de la Ley 37/1992, de 28"
     ]
   ],
   "cuadernos": [
@@ -63017,6 +64589,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-10",
       "Artículo 10. Modificación de las Leyes 20/1991, de 7 de"
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title3",
+      "art-23",
+      "Artículo 23. Libros."
     ]
   ],
   "cultivadas": [
@@ -63061,6 +64639,36 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-52",
+      "Artículo 52. Objeto, ámbito de aplicación y dotación."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-65",
+      "Artículo 65. Beneficiarios y requisitos."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-68",
+      "Artículo 68. Beneficiarios y requisitos."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-79",
+      "Artículo 79. Beneficiarios y requisitos."
+    ],
+    [
+      "BOE-A-2002-14722",
+      "title3",
+      "art-6",
+      "Artículo 6. Unidades mínimas de cultivo agroambiental."
     ]
   ],
   "cuarter": [
@@ -63629,6 +65237,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-17",
       "Artículo 17. Determinación del currículo."
+    ],
+    [
+      "BOE-A-2024-11858",
+      "title3",
+      "art-13",
+      "Artículo 13. Características básicas de los ejercicios "
+    ],
+    [
+      "BOE-A-2022-5521",
+      "title1",
+      "art-16",
+      "Artículo 16. Competencias clave."
+    ],
+    [
+      "BOE-A-2006-21409",
+      "title1",
+      "art-6",
+      "Artículo 6. Competencias básicas."
     ]
   ],
   "cuatrimestrales": [
@@ -63661,6 +65287,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-105",
       "Artículo 105. Desarrollo e impartición del currículo."
+    ],
+    [
+      "BOE-A-1943-7181",
+      "title4",
+      "articulo-dieciocho",
+      "Artículo dieciocho."
+    ],
+    [
+      "BOE-A-1943-7181",
+      "title4",
+      "articulo-diecinueve",
+      "Artículo diecinueve."
     ]
   ],
   "cursaran": [
@@ -63949,6 +65587,42 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title7",
       "art-329",
       "Artículo 329. Denuncias y actuaciones previas a un expe"
+    ],
+    [
+      "BOE-A-2000-544",
+      "title3",
+      "art-33",
+      "Artículo 33. Régimen de admisión a efectos de estudios,"
+    ],
+    [
+      "BOE-A-2022-5521",
+      "title1",
+      "art-8",
+      "Artículo 8. Organización general."
+    ],
+    [
+      "BOE-A-2022-5521",
+      "title1",
+      "art-15",
+      "Artículo 15. Organización del Bachillerato en tres años"
+    ],
+    [
+      "BOE-A-1973-208",
+      "title4",
+      "art-59",
+      "Artículo 59."
+    ],
+    [
+      "BOE-A-1973-208",
+      "title6",
+      "art-109",
+      "Artículo 109."
+    ],
+    [
+      "BOE-A-1973-208",
+      "title6",
+      "art-122",
+      "Artículo 122."
     ]
   ],
   "cuidador": [
@@ -64411,6 +66085,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title12",
       "art-119",
       "Artículo 119. Plazos en litigios en materia de patentes"
+    ],
+    [
+      "BOE-A-1957-7537",
+      "title5",
+      "articulo-cuarenta-y-nueve",
+      "Artículo cuarenta y nueve."
+    ],
+    [
+      "BOE-A-1977-27160",
+      "title1",
+      "articulo-decimoquinto",
+      "Artículo decimoquinto."
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
     ]
   ],
   "curriculum": [
@@ -64473,6 +66165,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-4",
       "Artículo 4. Nombramiento de altos cargos."
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
     ]
   ],
   "cubriran": [
@@ -64649,6 +66347,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-5",
       "Art. 5.º Nombramiento por el sistema proporcional."
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
     ]
   ],
   "cubre": [
@@ -64807,6 +66511,36 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-18",
       "Artículo 18. Obligaciones de los titulares de las insta"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 38/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-217",
+      "Artículo 217. Transformación de sociedad colectiva o co"
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-218",
+      "Artículo 218. Transformación de sociedad civil o cooper"
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-220",
+      "Artículo 220. Transformación de sociedad anónima en soc"
+    ],
+    [
+      "BOE-A-1973-208",
+      "title6",
+      "art-128",
+      "Artículo 128."
     ]
   ],
   "custodiaran": [
@@ -64857,6 +66591,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-30",
       "Artículo 30. Deber de conservación y custodia."
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
     ]
   ],
   "curacion": [
@@ -65063,6 +66803,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-5",
       "Artículo 5. Criterios y requisitos."
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-1973-208",
+      "title6",
+      "art-98",
+      "Artículo 98."
+    ],
+    [
+      "BOE-A-1994-17681",
+      "title2",
+      "art-6",
+      "Artículo 6. Prohibiciones."
     ]
   ],
   "cultiven": [
@@ -65097,6 +66855,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title25",
       "art-718",
       "Artículo 718."
+    ],
+    [
+      "BOE-A-1957-7537",
+      "title3",
+      "articulo-diecinueve",
+      "Artículo diecinueve."
     ]
   ],
   "culminen": [
@@ -66107,6 +67871,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "articulo-tres-modificacion-del-real-decreto-ley-15-2014-de-1",
       "Artículo tres. Modificación del Real Decreto-ley 15/201"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-115",
+      "Artículo 115. Modificación de la Ley 10/1990, de 15 de "
     ]
   ],
   "cuaderno": [
@@ -66181,6 +67951,48 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-28",
       "Artículo 28. Registro vitícola."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-30",
+      "Artículo 30. Beneficiarios y descripción de la práctica"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-31",
+      "Artículo 31. Beneficiarios y descripción de la práctica"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-35",
+      "Artículo 35. Ecorrégimen de Agricultura de carbono y ag"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-42",
+      "Artículo 42. Descripción de la práctica de cubiertas ve"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-43",
+      "Artículo 43. Descripción de la práctica de cubiertas in"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-45",
+      "Artículo 45. Agroecología: Ecorrégimen de espacios de b"
     ]
   ],
   "curativas": [
@@ -66403,6 +68215,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-3",
       "Artículo 3. Encomienda del servicio público de radio y "
+    ],
+    [
+      "BOE-A-2000-544",
+      "title1",
+      "art-2-ter",
+      "Artículo 2 ter. Integración de los inmigrantes."
+    ],
+    [
+      "BOE-A-2006-21409",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos de la Educación primaria."
     ]
   ],
   "cuidando": [
@@ -66781,6 +68605,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title7",
       "art-326-ter",
       "Artículo 326 ter. Valoración de daños al dominio públic"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-8",
+      "Artículo 8. Impuesto General Indirecto Canario."
     ]
   ],
   "cubico": [
@@ -67045,6 +68875,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-9",
       "Artículo 9. Autorización e inscripción en el Registro O"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title2",
+      "art-7",
+      "Artículo 7. Excepciones a las obligaciones de agriculto"
     ]
   ],
   "cumplirla": [
@@ -67201,6 +69037,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "cunetas": [
@@ -67233,6 +69075,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title8",
       "art-84",
       "Artículo 84. Arista exterior de la explanación."
+    ],
+    [
+      "BOE-A-1973-208",
+      "title3",
+      "art-21",
+      "Artículo 21."
+    ],
+    [
+      "BOE-A-1973-208",
+      "title3",
+      "art-26",
+      "Artículo 26."
+    ],
+    [
+      "BOE-A-1973-208",
+      "title7",
+      "art-136",
+      "Artículo 136."
     ]
   ],
   "cubas": [
@@ -67787,6 +69647,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
       "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title2",
+      "art-6",
+      "Artículo 6. Tráficos regulares de personas."
     ]
   ],
   "culpas": [
@@ -68263,6 +70129,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-4",
       "Artículo 4. Autorizaciones de colaboración en la gestió"
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-111",
+      "Artículo 111. Certificación expedida por persona no ins"
     ]
   ],
   "curativos": [
@@ -68465,6 +70337,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-14",
       "Artículo 14. Modificación del artículo 73 de la Ley 11/"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-44",
+      "Artículo 44. Ecorrégimen de Agroecología: espacios de b"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-17",
+      "Artículo 17. Modificación de la tasa por redacción de p"
+    ],
+    [
+      "BOE-A-1985-26831",
+      "title4",
+      "articulo-cincuenta-y-uno-otros-impuestos-locales",
+      "Artículo cincuenta y uno. Otros impuestos locales"
     ]
   ],
   "cuantificable": [
@@ -68685,6 +70575,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-30-bis",
       "Artículo 30 bis. Modalidades de clasificación de varied"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-46",
+      "Artículo 46. Objeto y Requisitos generales."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-49",
+      "Artículo 49. Beneficiarios y requisitos."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-65",
+      "Artículo 65. Beneficiarios y requisitos."
     ]
   ],
   "cuestionarios": [
@@ -68717,6 +70625,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-13",
       "Artículo 13. Secretaría General Técnica."
+    ],
+    [
+      "BOE-A-2015-9734",
+      "title4",
+      "art-17",
+      "Artículo 17. Seguimiento y control."
+    ],
+    [
+      "BOE-A-2017-7769",
+      "title2",
+      "art-12",
+      "Artículo 12. Empresas beneficiarias y obligaciones."
+    ],
+    [
+      "BOE-A-1999-23750",
+      "title2",
+      "art-5",
+      "Artículo 5. Derecho de información en la recogida de da"
     ]
   ],
   "cunicultura": [
@@ -68899,6 +70825,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title6",
       "art-30",
       "Artículo 30. Anticipos de la ayuda anual de la Unión."
+    ],
+    [
+      "BOE-A-1943-7181",
+      "title4",
+      "articulo-dieciocho",
+      "Artículo dieciocho."
+    ],
+    [
+      "BOE-A-1943-7181",
+      "title8",
+      "articulo-cincuenta-y-nueve",
+      "Artículo cincuenta y nueve."
     ]
   ],
   "culturalmente": [
@@ -69003,6 +70941,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title7",
       "art-9",
       "Artículo 9. Envasado."
+    ],
+    [
+      "BOE-A-2006-21409",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos de la Educación primaria."
     ]
   ],
   "cursan": [
@@ -69131,6 +71075,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-92",
       "Artículo 92. Declaración de urgente ocupación de determ"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
     ]
   ],
   "cuantificara": [
@@ -69199,6 +71149,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-76",
       "Artículo 76. Reintegro de préstamos de carácter social."
+    ],
+    [
+      "BOE-A-2003-10524",
+      "title1",
+      "art-5",
+      "Artículo 5. Complemento de destino."
     ]
   ],
   "cuidarla": [
@@ -69571,6 +71527,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title25",
       "art-753",
       "Artículo 753."
+    ],
+    [
+      "BOE-A-2017-7769",
+      "title1",
+      "art-5",
+      "Artículo 5. Destinatarios de las iniciativas de formaci"
     ]
   ],
   "cundo": [
@@ -69635,6 +71597,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title6",
       "art-67",
       "Artículo 67. Gravamen especial sobre los premios de det"
+    ],
+    [
+      "BOE-A-1994-17681",
+      "title3",
+      "art-16",
+      "Artículo 16. Distribución de muestras gratuitas."
     ]
   ],
   "cumplia": [
@@ -69965,6 +71933,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-66",
       "Artículo 66. Costes del sistema gasista reconocidos par"
+    ],
+    [
+      "BOE-A-2003-17448",
+      "title1",
+      "art-5",
+      "Artículo 5. Complemento de destino."
     ]
   ],
   "cuadriculas": [
@@ -70469,6 +72443,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-96",
       "Art. 96. Emergencias."
+    ],
+    [
+      "BOE-A-1973-208",
+      "title3",
+      "art-20",
+      "Artículo 20."
     ]
   ],
   "cuento": [
@@ -70869,6 +72849,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-17",
       "Artículo 17. Personalización del título."
+    ],
+    [
+      "BOE-A-2000-544",
+      "title3",
+      "art-25",
+      "Artículo 25. Requisitos para la entrada en territorio e"
     ]
   ],
   "cubrieran": [
@@ -70929,6 +72915,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-1973-208",
+      "title6",
+      "art-98",
+      "Artículo 98."
     ]
   ],
   "cuarentenas": [
@@ -71079,6 +73071,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-2",
       "Artículo 2. Líneas de actuación y operaciones financiab"
+    ],
+    [
+      "BOE-A-2015-9734",
+      "title6",
+      "art-26",
+      "Artículo 26. Estructuras paritarias sectoriales."
     ]
   ],
   "cuadruplicado": [
@@ -71119,6 +73117,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-3",
       "Artículo 3. Reglas de determinación de la opción mixta "
+    ],
+    [
+      "BOE-A-1957-7537",
+      "title5",
+      "articulo-setenta-y-dos",
+      "Artículo setenta y dos."
     ]
   ],
   "culinario": [
@@ -71251,6 +73255,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title15",
       "art-21-11",
       "Artículo 21. Sistema Júcar."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
     ]
   ],
   "custodio": [
@@ -71631,6 +73641,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-10",
       "Art. 10."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-17",
+      "Artículo 17. Modificación de la tasa por redacción de p"
     ]
   ],
   "cumpiimiento": [
@@ -71743,6 +73759,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-36",
+      "Artículo 36. Descripción de la práctica de rotación de "
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-53",
+      "Artículo 53. Beneficiarios y requisitos."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-68",
+      "Artículo 68. Beneficiarios y requisitos."
     ]
   ],
   "cultivan": [
@@ -71913,6 +73947,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title20",
       "art-581",
       "Artículo 581."
+    ],
+    [
+      "BOE-A-1991-5287",
+      "title1",
+      "art-7",
+      "Art. 7.º"
     ]
   ],
   "cupieren": [
@@ -71989,6 +74029,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-120",
       "Artículo 120. Celebración de subasta y adjudicación de "
+    ],
+    [
+      "BOE-A-1973-208",
+      "title6",
+      "art-129",
+      "Artículo 129."
     ]
   ],
   "cubiletes": [
@@ -72037,6 +74083,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-9",
+      "Artículo 9. Arbitrio sobre Importaciones y Entregas de "
     ]
   ],
   "cucuruchos": [
@@ -72045,6 +74097,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-9",
+      "Artículo 9. Arbitrio sobre Importaciones y Entregas de "
     ]
   ],
   "cubia": [
@@ -72113,6 +74171,102 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-2",
       "Artículo 2. Creación y adscripción."
+    ]
+  ],
+  "cultivandose": [
+    [
+      "BOE-A-2022-23048",
+      "title2",
+      "art-9",
+      "Artículo 9. Consideraciones sobre la subvencionabilidad"
+    ]
+  ],
+  "culinaris": [
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-48",
+      "Artículo 48. Objeto, ámbito de aplicación y dotación."
+    ]
+  ],
+  "curar": [
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 37/1992, de 28 de di"
+    ]
+  ],
+  "cuzcurrita": [
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
+    ]
+  ],
+  "culiema": [
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
+    ]
+  ],
+  "cubillos": [
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
+    ]
+  ],
+  "cunicola": [
+    [
+      "BOE-A-2022-9380",
+      "title3",
+      "art-7",
+      "Artículo 7. Requisitos zootécnicos, sanitarios y de tra"
+    ]
+  ],
+  "cuadruple": [
+    [
+      "BOE-A-2002-14722",
+      "title3",
+      "art-8",
+      "Artículo 8. Cálculo y cuantía de las ayudas."
+    ]
+  ],
+  "cumplliesen": [
+    [
+      "BOE-A-1980-1564",
+      "title2",
+      "articulo-noveno",
+      "Artículo noveno."
+    ]
+  ],
+  "cuadrillas": [
+    [
+      "BOE-A-1973-208",
+      "title3",
+      "art-20",
+      "Artículo 20."
+    ]
+  ],
+  "cuentia": [
+    [
+      "BOE-A-1986-33382",
+      "title2",
+      "art-26",
+      "Artículo 26. Relaciones de puestos de trabajo."
+    ]
+  ],
+  "cubras": [
+    [
+      "BOE-A-1986-33382",
+      "title2",
+      "art-26",
+      "Artículo 26. Relaciones de puestos de trabajo."
     ]
   ]
 };

@@ -3571,6 +3571,24 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title4",
       "art-173",
       "Artículo 173. Perímetros de protección para limitación "
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-104",
+      "Artículo 104. Modificación de la Ley 6/1998, de 13 de a"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-120",
+      "Artículo 120. Modificación de la Ley 22/1988, de 28 de "
+    ],
+    [
+      "BOE-A-2006-20843",
+      "title2",
+      "articulo-decimo-modificacion-del-texto-refundido-de-la-ley-d",
+      "Artículo décimo. Modificación del Texto Refundido de la"
     ]
   ],
   "urgente": [
@@ -9865,6 +9883,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación y definiciones."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-120",
+      "Artículo 120. Modificación de la Ley 22/1988, de 28 de "
     ]
   ],
   "urbana": [
@@ -11981,6 +12005,24 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title7",
       "art-326-ter",
       "Artículo 326 ter. Valoración de daños al dominio públic"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-8",
+      "Artículo 8. Impuesto General Indirecto Canario."
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title5",
+      "art-25",
+      "Artículo 25. Incentivos a la inversión."
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title5",
+      "art-27",
+      "Artículo 27. Reserva para inversiones en Canarias."
     ]
   ],
   "urna": [
@@ -12043,6 +12085,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title1",
       "articulo-unico",
       "Artículo único."
+    ],
+    [
+      "BOE-A-1980-1564",
+      "title5",
+      "articulo-dieciseis",
+      "Artículo dieciséis."
     ]
   ],
   "urgencias": [
@@ -12323,6 +12371,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title3",
       "art-14-bis",
       "Artículo 14 bis. Limitaciones a los usos del suelo en l"
+    ],
+    [
+      "BOE-A-2006-20843",
+      "title2",
+      "articulo-decimo-modificacion-del-texto-refundido-de-la-ley-d",
+      "Artículo décimo. Modificación del Texto Refundido de la"
     ]
   ],
   "urbanizables": [
@@ -12349,6 +12403,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title9",
       "art-38",
       "Artículo 38. Clasificación urbanística del suelo a efec"
+    ],
+    [
+      "BOE-A-2006-20843",
+      "title2",
+      "articulo-decimo-modificacion-del-texto-refundido-de-la-ley-d",
+      "Artículo décimo. Modificación del Texto Refundido de la"
     ]
   ],
   "urbanisticamente": [

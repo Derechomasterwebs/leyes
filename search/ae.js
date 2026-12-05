@@ -1979,6 +1979,36 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-27",
       "Artículo 27. Modificación de la tarifa H de la tasa por"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title4",
+      "art-82",
+      "Artículo 82. Modificación de la Ley 4/1990, de 29 de ju"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-100",
+      "Artículo 100. Modificación de la Ley 48/1960, de 21 de "
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-101",
+      "Artículo 101. Modificación de la Ley 13/1996, de 30 de "
+    ],
+    [
+      "BOE-A-2000-544",
+      "title3",
+      "art-48",
+      "Artículo 48. Cuantía de las tasas."
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title2",
+      "art-5",
+      "Artículo 5. Liberalización de servicios."
     ]
   ],
   "aereas": [
@@ -2305,6 +2335,36 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title4",
       "art-67",
       "Artículo 67. Régimen Jurídico de la Sociedad Estatal pa"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-19",
+      "Artículo 19. Tasa de aterrizaje."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title4",
+      "art-82",
+      "Artículo 82. Modificación de la Ley 4/1990, de 29 de ju"
+    ],
+    [
+      "BOE-A-1973-208",
+      "title4",
+      "art-74",
+      "Artículo 74."
+    ],
+    [
+      "BOE-A-1973-208",
+      "title6",
+      "art-96",
+      "Artículo 96."
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title2",
+      "art-5",
+      "Artículo 5. Liberalización de servicios."
     ]
   ],
   "aeronaves": [
@@ -3629,6 +3689,36 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-28",
       "Artículo 28. Tasa de seguridad aeroportuaria."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-101",
+      "Artículo 101. Modificación de la Ley 13/1996, de 30 de "
+    ],
+    [
+      "BOE-A-2000-544",
+      "title3",
+      "art-25-bis",
+      "Artículo 25 bis. Tipos de visado."
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title2",
+      "art-4",
+      "Artículo 4. Principios de continuidad territorial y lib"
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title2",
+      "art-5",
+      "Artículo 5. Liberalización de servicios."
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title2",
+      "art-6",
+      "Artículo 6. Tráficos regulares de personas."
     ]
   ],
   "aeroportuarios": [
@@ -3847,6 +3937,24 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-27",
       "Artículo 27. Modificación de la tarifa H de la tasa por"
+    ],
+    [
+      "BOE-A-1985-26831",
+      "title4",
+      "articulo-cincuenta-y-cuatro-tasas-y-tributos-parafiscales",
+      "Artículo cincuenta y cuatro. Tasas y Tributos Parafisca"
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title2",
+      "art-7",
+      "Artículo 7. Transporte marítimo y aéreo de mercancías."
+    ],
+    [
+      "BOE-A-1986-33382",
+      "title5",
+      "art-57",
+      "Artículo 57. Tasas y tributos parafiscales."
     ]
   ],
   "aeroportuarias": [
@@ -4161,6 +4269,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title4",
       "art-67",
       "Artículo 67. Régimen Jurídico de la Sociedad Estatal pa"
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title2",
+      "art-4",
+      "Artículo 4. Principios de continuidad territorial y lib"
     ]
   ],
   "aespj": [
@@ -5023,6 +5137,72 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title2",
       "art-6",
       "Artículo 6. Combustibles y energía suministrados en el "
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-8",
+      "Artículo 8. Impuesto General Indirecto Canario."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-9",
+      "Artículo 9. Arbitrio sobre Importaciones y Entregas de "
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title4",
+      "art-82",
+      "Artículo 82. Modificación de la Ley 4/1990, de 29 de ju"
+    ],
+    [
+      "BOE-A-2000-544",
+      "title4",
+      "art-66",
+      "Artículo 66. Obligaciones de los transportistas."
+    ],
+    [
+      "BOE-A-1957-7537",
+      "title3",
+      "articulo-diecinueve",
+      "Artículo diecinueve."
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title2",
+      "art-4",
+      "Artículo 4. Principios de continuidad territorial y lib"
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title2",
+      "art-5",
+      "Artículo 5. Liberalización de servicios."
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title2",
+      "art-6",
+      "Artículo 6. Tráficos regulares de personas."
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title2",
+      "art-7",
+      "Artículo 7. Transporte marítimo y aéreo de mercancías."
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title5",
+      "art-27",
+      "Artículo 27. Reserva para inversiones en Canarias."
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title6",
+      "art-44",
+      "Artículo 44. Impuesto sobre Sociedades. Determinación d"
     ]
   ],
   "aeroportuaria": [
@@ -5561,6 +5741,24 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-27",
       "Artículo 27. Modificación de la tarifa H de la tasa por"
+    ],
+    [
+      "BOE-A-2015-13485",
+      "title4",
+      "art-42",
+      "Artículo 42. Situaciones administrativas en la condició"
+    ],
+    [
+      "BOE-A-2006-20843",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-38-1992-de-28-de-dici",
+      "Artículo cuarto. Modificación de la Ley 38/1992, de 28 "
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title6",
+      "art-44",
+      "Artículo 44. Impuesto sobre Sociedades. Determinación d"
     ]
   ],
   "aereos": [
@@ -5881,6 +6079,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title4",
       "art-78-bis",
       "Artículo 78 bis. Declaración Responsable para actividad"
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title2",
+      "art-5",
+      "Artículo 5. Liberalización de servicios."
     ]
   ],
   "aeronautica": [
@@ -6307,6 +6511,18 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title3",
       "art-9",
       "Artículo 9. Competencias."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title4",
+      "art-82",
+      "Artículo 82. Modificación de la Ley 4/1990, de 29 de ju"
+    ],
+    [
+      "BOE-A-1973-208",
+      "title4",
+      "art-74",
+      "Artículo 74."
     ]
   ],
   "aesa": [
@@ -6485,6 +6701,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title10",
       "art-106",
       "Artículo 106. Limitaciones y servidumbres para la prote"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title4",
+      "art-82",
+      "Artículo 82. Modificación de la Ley 4/1990, de 29 de ju"
     ]
   ],
   "aeroespaciales": [
@@ -6635,6 +6857,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title10",
       "art-124",
       "Artículo 124. Tipos de expedientes de autorización de o"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title2",
+      "art-9",
+      "Artículo 9. Consideraciones sobre la subvencionabilidad"
     ]
   ],
   "aeroespacial": [
@@ -6709,6 +6937,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-1",
       "Artículo 1. Laboratorios asociados y depositarios de pa"
+    ],
+    [
+      "BOE-A-2026-12711",
+      "title1",
+      "articulo-decimo-modificacion-del-real-decreto-925-2015-de-16",
+      "Artículo décimo. Modificación del Real Decreto 925/2015"
     ]
   ],
   "aerotermica": [
@@ -7357,6 +7591,18 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title2",
       "art-55",
       "Artículo 55. Modificación de la Ley 3/2013, de 4 de jun"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title4",
+      "art-82",
+      "Artículo 82. Modificación de la Ley 4/1990, de 29 de ju"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-101",
+      "Artículo 101. Modificación de la Ley 13/1996, de 30 de "
     ]
   ],
   "aede": [
@@ -8815,6 +9061,22 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-1",
       "Artículo 1. Ámbito de aplicación."
+    ]
+  ],
+  "aeccti": [
+    [
+      "BOE-A-2025-20695",
+      "title1",
+      "art-10",
+      "Artículo 10. La Subcomisión Sectorial para la Calidad d"
+    ]
+  ],
+  "aeie": [
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-268",
+      "Artículo 268. Agrupaciones europeas de interés económic"
     ]
   ]
 };

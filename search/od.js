@@ -359,6 +359,12 @@ window.BOE_SEARCH_SHARDS["od"] = {
       "title4",
       "art-39",
       "Artículo 39. Cuerpo Militar de Sanidad."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-125",
+      "Artículo 125. Modificaciones de la Ley 25/1990, de 20 d"
     ]
   ],
   "odontologia": [
@@ -411,6 +417,12 @@ window.BOE_SEARCH_SHARDS["od"] = {
       "title2",
       "art-4",
       "Artículo 4. Principios rectores de los planes de estudi"
+    ],
+    [
+      "BOE-A-2022-9380",
+      "title5",
+      "art-14",
+      "Artículo 14. Información a recoger en el Registro Gener"
     ]
   ],
   "odorizacion": [

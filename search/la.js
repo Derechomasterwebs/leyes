@@ -2575,6 +2575,96 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title5",
       "art-20",
       "Artículo 20. Dirección de Alianzas para el Desarrollo S"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-13485",
+      "title3",
+      "art-8",
+      "Artículo 8. Resolución del compromiso."
+    ],
+    [
+      "BOE-A-2015-13485",
+      "title3",
+      "art-10",
+      "Artículo 10. Finalización y resolución del compromiso d"
+    ],
+    [
+      "BOE-A-2015-13485",
+      "title4",
+      "art-18",
+      "Artículo 18. Situación de servicios especiales."
+    ],
+    [
+      "BOE-A-2015-13485",
+      "title4",
+      "art-27",
+      "Artículo 27. Excedencia voluntaria por interés particul"
+    ],
+    [
+      "BOE-A-2000-544",
+      "title2",
+      "art-9",
+      "Artículo 9. Derecho a la educación."
+    ],
+    [
+      "BOE-A-2000-544",
+      "title2",
+      "art-13",
+      "Artículo 13. Derechos en materia de vivienda."
+    ],
+    [
+      "BOE-A-2000-544",
+      "title2",
+      "art-17",
+      "Artículo 17. Familiares reagrupables."
+    ],
+    [
+      "BOE-A-2000-544",
+      "title2",
+      "art-18",
+      "Artículo 18. Requisitos para la reagrupación familiar."
+    ],
+    [
+      "BOE-A-2000-544",
+      "title2",
+      "art-18-bis",
+      "Artículo 18 bis. Procedimiento para la reagrupación fam"
+    ],
+    [
+      "BOE-A-2000-544",
+      "title3",
+      "art-30-bis",
+      "Artículo 30 bis. Situación de residencia."
+    ],
+    [
+      "BOE-A-2000-544",
+      "title3",
+      "art-32",
+      "Artículo 32. Residencia de larga duración."
+    ],
+    [
+      "BOE-A-2000-544",
+      "title4",
+      "art-57",
+      "Artículo 57. Expulsión del territorio."
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title2",
+      "art-6",
+      "Artículo 6. Tráficos regulares de personas."
     ]
   ],
   "laborales": [
@@ -4927,6 +5017,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title4",
       "art-61",
       "Artículo 61. Prohibiciones posteriores a la finalizació"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-31",
+      "Artículo 31. Beneficiarios y descripción de la práctica"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-75",
+      "Artículo 75. Desmotadoras autorizadas y período de entr"
     ]
   ],
   "lavado": [
@@ -5109,6 +5211,42 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-2003-15695",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-15695",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-15695",
+      "title2",
+      "art-3",
+      "Artículo 3. Supuestos obligatorios de lavado, desgasifi"
+    ],
+    [
+      "BOE-A-2003-15695",
+      "title2",
+      "art-4",
+      "Artículo 4. Requisitos que han de cumplir las instalaci"
+    ],
+    [
+      "BOE-A-2003-15695",
+      "title2",
+      "art-5",
+      "Artículo 5. Declaración del titular de las instalacione"
+    ],
+    [
+      "BOE-A-2003-15695",
+      "title2",
+      "art-6",
+      "Artículo 6. Procedimiento general para el lavado interi"
     ]
   ],
   "laboratorios": [
@@ -6887,6 +7025,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-4",
       "Artículo 4. Cómputo del tiempo trabajado."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title3",
+      "art-58",
+      "Artículo 58. Modificación del artículo 30 de la Ley 30/"
     ]
   ],
   "lactante": [
@@ -7089,6 +7233,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-47",
       "Artículo 47. Cierres temporales de expendedurías."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-308-bis",
+      "Artículo 308 bis. Creación en línea de sucursales de un"
     ]
   ],
   "laborable": [
@@ -8085,6 +8235,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title4",
       "art-126-bis",
       "Artículo 126 bis. Condiciones para garantizar la contin"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-120",
+      "Artículo 120. Modificación de la Ley 22/1988, de 28 de "
     ]
   ],
   "lacustre": [
@@ -8681,6 +8837,24 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title6",
       "art-284",
       "Artículo 284. Canon de utilización del dominio público "
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-44",
+      "Artículo 44. Ecorrégimen de Agroecología: espacios de b"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-119",
+      "Artículo 119. Declaración de urgente ocupación de deter"
+    ],
+    [
+      "BOE-A-2015-9734",
+      "title3",
+      "art-13",
+      "Artículo 13. Programación y gestión de las ofertas form"
     ]
   ],
   "laboratorio": [
@@ -9759,6 +9933,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title5",
       "art-273-quater",
       "Artículo 273 quater. Recarga artificial de acuíferos."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-8",
+      "Artículo 8. Impuesto General Indirecto Canario."
     ]
   ],
   "lactantes": [
@@ -9873,6 +10053,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title19",
       "art-526",
       "Artículo 526."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-29",
+      "Artículo 29. Tasa por inspecciones y controles veterina"
     ]
   ],
   "laminas": [
@@ -10047,6 +10233,30 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-22",
       "Artículo 22. Tasa de aproximación."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-19",
+      "Artículo 19. Tasa de aterrizaje."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title3",
+      "art-16",
+      "Artículo 16. Capitalidad y circunscripción de los Regis"
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title6",
+      "art-31",
+      "Artículo 31. Ámbito subjetivo de aplicación de la Zona "
     ]
   ],
   "lanzamientos": [
@@ -10097,6 +10307,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title4",
       "art-9",
       "Artículo 9. Estructura del ciclo de grado superior de a"
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
     ]
   ],
   "laterales": [
@@ -10333,6 +10549,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title6",
       "art-285",
       "Artículo 285. Ocupación y utilización de los bienes del"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-24",
+      "Artículo 24. Ecorregímenes, tipos de superficie y práct"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-45",
+      "Artículo 45. Agroecología: Ecorrégimen de espacios de b"
     ]
   ],
   "lateral": [
@@ -10527,6 +10755,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title4",
       "art-126-bis",
       "Artículo 126 bis. Condiciones para garantizar la contin"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-8",
+      "Artículo 8. Impuesto General Indirecto Canario."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title3",
+      "art-26",
+      "Artículo 26. Libros de inscripciones."
     ]
   ],
   "laminados": [
@@ -10759,6 +10999,42 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title4",
       "art-43",
       "Artículo 43. Documentación adicional."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-115",
+      "Artículo 115. Modificación de la Ley 10/1990, de 15 de "
+    ],
+    [
+      "BOE-A-1985-26831",
+      "title4",
+      "articulo-cuarenta-y-seis-deducciones-por-inversiones",
+      "Artículo cuarenta y seis. Deducciones por inversiones"
+    ],
+    [
+      "BOE-A-1973-208",
+      "title3",
+      "art-20",
+      "Artículo 20."
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title5",
+      "art-27-bis",
+      "Artículo 27 bis. Deducción por inversiones en territori"
+    ],
+    [
+      "BOE-A-1986-33382",
+      "title5",
+      "art-46",
+      "Artículo 46. Deducciones por inversiones."
     ]
   ],
   "largas": [
@@ -10779,6 +11055,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title4",
       "art-138",
       "Artículo 138. Obligaciones de información de los gestor"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-8",
+      "Artículo 8. Impuesto General Indirecto Canario."
     ]
   ],
   "lados": [
@@ -11017,6 +11299,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-17",
       "Artículo 17. Indemnización por sacrificio."
+    ],
+    [
+      "BOE-A-2022-9380",
+      "title3",
+      "art-6",
+      "Artículo 6. Requisitos zootécnicos, sanitarios y de tra"
     ]
   ],
   "laurel": [
@@ -11141,6 +11429,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title19",
       "art-477",
       "Artículo 477."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-32",
+      "Artículo 32. Objeto y requisitos generales."
     ]
   ],
   "lacteos": [
@@ -11311,6 +11605,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-10",
       "Artículo 10. Modificación de las Leyes 20/1991, de 7 de"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-29",
+      "Artículo 29. Tasa por inspecciones y controles veterina"
     ]
   ],
   "largos": [
@@ -11407,6 +11707,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title5",
       "art-18",
       "Artículo 18. Dirección de Cooperación con América Latin"
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title5",
+      "art-24",
+      "Artículo 24. Medidas en favor del sector primario."
     ]
   ],
   "lacteo": [
@@ -11567,6 +11873,24 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-36",
       "Artículo 36. Situaciones asimiladas a la de alta."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-84",
+      "Artículo 84. Beneficiarios y requisitos generales."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-93",
+      "Artículo 93. Beneficiarios y requisitos generales."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-96",
+      "Artículo 96. Beneficiarios y requisitos generales."
     ]
   ],
   "lastre": [
@@ -12021,6 +12345,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title4",
       "art-321",
       "Artículo 321."
+    ],
+    [
+      "BOE-A-1957-7537",
+      "title3",
+      "articulo-diecinueve",
+      "Artículo diecinueve."
     ]
   ],
   "lapiz": [
@@ -12137,6 +12467,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title4",
       "art-280",
       "Artículo 280."
+    ],
+    [
+      "BOE-A-2024-11858",
+      "title3",
+      "art-12",
+      "Artículo 12. Estructura de la prueba."
+    ],
+    [
+      "BOE-A-2022-5521",
+      "title1",
+      "art-13",
+      "Artículo 13. Materias específicas de la modalidad de Hu"
     ]
   ],
   "labradas": [
@@ -12145,6 +12487,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title4",
       "art-281",
       "Artículo 281."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "lacradas": [
@@ -12179,6 +12527,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-34",
       "Artículo 34. Recompensas, cruces y medallas."
+    ],
+    [
+      "BOE-A-1985-26831",
+      "title2",
+      "articulo-quince-retribuciones-del-personal-de-las-fuerzas-ar",
+      "Artículo quince. Retribuciones del personal de las Fuer"
+    ],
+    [
+      "BOE-A-1986-33382",
+      "title2",
+      "art-17",
+      "Artículo 17. Retribuciones del personal de las Fuerzas "
     ]
   ],
   "lactacion": [
@@ -12549,6 +12909,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title4",
       "art-193",
       "Artículo 193. Características del aprovechamiento y det"
+    ],
+    [
+      "BOE-A-1943-7181",
+      "title3",
+      "articulo-once",
+      "Artículo once."
+    ],
+    [
+      "BOE-A-1943-7181",
+      "title3",
+      "articulo-doce",
+      "Artículo doce."
     ]
   ],
   "lanos": [
@@ -12963,6 +13335,98 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title5",
       "art-26",
       "Artículo 26. Creación de la Fundación España Deporte Gl"
+    ]
+  ],
+  "lathyrus": [
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-48",
+      "Artículo 48. Objeto, ámbito de aplicación y dotación."
+    ]
+  ],
+  "laneo": [
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
+    ]
+  ],
+  "lanaja": [
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
+    ]
+  ],
+  "lalueza": [
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
+    ]
+  ],
+  "laxina": [
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-121",
+      "Artículo 121. Modificación de la Ley 15/2002, de 1 de j"
+    ]
+  ],
+  "laboralmente": [
+    [
+      "BOE-A-2000-544",
+      "title3",
+      "art-25-bis",
+      "Artículo 25 bis. Tipos de visado."
+    ]
+  ],
+  "lavadero": [
+    [
+      "BOE-A-2003-15695",
+      "title2",
+      "art-6",
+      "Artículo 6. Procedimiento general para el lavado interi"
+    ]
+  ],
+  "lacrados": [
+    [
+      "BOE-A-1983-19755",
+      "title1",
+      "art-15",
+      "Art. 15. Toma de muestras."
+    ]
+  ],
+  "lanzarse": [
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-310",
+      "Artículo 310. Circunstancias de la inscripción de la em"
+    ]
+  ],
+  "labradores": [
+    [
+      "BOE-A-1973-208",
+      "title3",
+      "art-28",
+      "Artículo 28."
+    ],
+    [
+      "BOE-A-1973-208",
+      "title4",
+      "art-76",
+      "Artículo 76."
+    ],
+    [
+      "BOE-A-1973-208",
+      "title7",
+      "art-131",
+      "Artículo 131."
     ]
   ]
 };

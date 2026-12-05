@@ -5159,6 +5159,36 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title1",
       "articulo-unico",
       "Artículo único."
+    ],
+    [
+      "BOE-A-2003-15695",
+      "title2",
+      "art-5",
+      "Artículo 5. Declaración del titular de las instalacione"
+    ],
+    [
+      "BOE-A-2003-15695",
+      "title3",
+      "art-8",
+      "Artículo 8. Declaración del titular de las instalacione"
+    ],
+    [
+      "BOE-A-2022-22684",
+      "title1",
+      "art-2",
+      "Artículo 2. Gravamen temporal de entidades de crédito y"
+    ],
+    [
+      "BOE-A-1999-23750",
+      "title2",
+      "art-11",
+      "Artículo 11. Comunicación de datos."
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title5",
+      "art-27",
+      "Artículo 27. Reserva para inversiones en Canarias."
     ]
   ],
   "eficiente": [
@@ -11679,6 +11709,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title5",
       "art-96",
       "Artículo 96. Documentación de las actuaciones de contro"
+    ],
+    [
+      "BOE-A-1986-33382",
+      "title6",
+      "art-63",
+      "Artículo 63. Transferencias a Comunidades Autónomas cor"
     ]
   ],
   "efectuara": [
@@ -15167,6 +15203,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title2",
       "art-28",
       "Artículo 28. Organización interna."
+    ],
+    [
+      "BOE-A-2025-20695",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "efectuada": [
@@ -17081,6 +17123,24 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title1",
       "art-10",
       "Artículo 10. Modificación de las Leyes 20/1991, de 7 de"
+    ],
+    [
+      "BOE-A-2000-544",
+      "title4",
+      "art-63",
+      "Artículo 63. Procedimiento preferente."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title3",
+      "art-19",
+      "Artículo 19. Cambio de domicilio a provincia distinta."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title3",
+      "art-20",
+      "Artículo 20. Cambio de domicilio al extranjero."
     ]
   ],
   "efectue": [
@@ -22077,6 +22137,18 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title2",
       "art-9",
       "Artículo 9. Cese de los vocales del Consejo."
+    ],
+    [
+      "BOE-A-2003-15695",
+      "title2",
+      "art-3",
+      "Artículo 3. Supuestos obligatorios de lavado, desgasifi"
+    ],
+    [
+      "BOE-A-1966-20178",
+      "title3",
+      "art-29",
+      "Artículo 29. Devengo."
     ]
   ],
   "eficazmente": [
@@ -22627,6 +22699,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title1",
       "art-10",
       "Artículo 10. Subsecretaría de Inclusión, Seguridad Soci"
+    ],
+    [
+      "BOE-A-2025-20695",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "efectuando": [
@@ -22833,6 +22911,18 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title10",
       "art-109",
       "Artículo 109. Protección activa del dominio público rad"
+    ],
+    [
+      "BOE-A-2006-20843",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-1973-208",
+      "title3",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "efectuarlas": [
@@ -22871,6 +22961,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title3",
       "art-16",
       "Artículo 16. Operaciones de carga y descarga."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-134",
+      "Artículo 134. Desembolsos pendientes."
     ]
   ],
   "efectuaron": [
@@ -22897,6 +22993,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title3",
       "art-53",
       "Artículo 53. Obligación de informar acerca de las aport"
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title5",
+      "art-27",
+      "Artículo 27. Reserva para inversiones en Canarias."
     ]
   ],
   "efectuo": [
@@ -23043,6 +23145,24 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title2",
       "art-9",
       "Artículo 9. Estructura, medios técnicos y humanos, y ac"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2006-20843",
+      "title2",
+      "articulo-sexto-modificacion-de-la-ley-de-28-de-mayo-de-1862-",
+      "Artículo sexto. Modificación de la Ley de 28 de mayo de"
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title6",
+      "art-392",
+      "Artículo 392. Datos relativos a circunstancias no inscr"
     ]
   ],
   "efluente": [
@@ -23575,6 +23695,20 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title4",
       "art-8",
       "Artículo 8. Requisitos."
+    ]
+  ],
+  "efec": [
+    [
+      "BOE-A-1966-20178",
+      "title2",
+      "art-4",
+      "Artículo 4. Pago y recaudación."
+    ],
+    [
+      "BOE-A-1966-20178",
+      "title3",
+      "art-41",
+      "Artículo 41. Pago."
     ]
   ]
 };

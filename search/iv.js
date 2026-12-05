@@ -337,6 +337,12 @@ window.BOE_SEARCH_SHARDS["iv"] = {
       "title2",
       "art-10",
       "Artículo 10. Admisibilidad del impuesto sobre el valor "
+    ],
+    [
+      "BOE-A-1985-26831",
+      "title5",
+      "articulo-cincuenta-y-nueve-participacion-de-las-comunidades-",
+      "Artículo cincuenta y nueve. Participación de las Comuni"
     ]
   ],
   "ive": [

@@ -711,6 +711,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title10",
       "art-109",
       "Artículo 109. Protección activa del dominio público rad"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-109",
+      "Artículo 109. Modificación de la Ley 41/1995, de 22 de "
     ]
   ],
   "frente": [
@@ -1941,6 +1947,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-1978-20828",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
     ]
   ],
   "frondosas": [
@@ -2629,6 +2641,60 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-29",
       "Artículo 29. Tasa de seguridad del transporte ferroviar"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-15",
+      "Artículo 15. Activación de los derechos de ayuda."
+    ],
+    [
+      "BOE-A-2003-10524",
+      "title1",
+      "art-4",
+      "Artículo 4. Retribuciones básicas."
+    ],
+    [
+      "BOE-A-2003-17448",
+      "title1",
+      "art-4",
+      "Artículo 4. Retribuciones básicas."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-26",
+      "Artículo 26. Modificación del artículo 29 de la Ley 24/"
+    ],
+    [
+      "BOE-A-1985-26831",
+      "title4",
+      "articulo-cincuenta-y-cuatro-tasas-y-tributos-parafiscales",
+      "Artículo cincuenta y cuatro. Tasas y Tributos Parafisca"
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-1943-7181",
+      "title4",
+      "articulo-diecinueve",
+      "Artículo diecinueve."
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title6",
+      "art-44",
+      "Artículo 44. Impuesto sobre Sociedades. Determinación d"
+    ],
+    [
+      "BOE-A-1986-33382",
+      "title5",
+      "art-57",
+      "Artículo 57. Tasas y tributos parafiscales."
     ]
   ],
   "frescos": [
@@ -3407,6 +3473,42 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-11",
       "Artículo 11. Medida."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-29",
+      "Artículo 29. Tasa por inspecciones y controles veterina"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2000-544",
+      "title3",
+      "art-48",
+      "Artículo 48. Cuantía de las tasas."
+    ],
+    [
+      "BOE-A-2000-544",
+      "title4",
+      "art-54",
+      "Artículo 54. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2000-544",
+      "title4",
+      "art-60",
+      "Artículo 60. Efectos de la denegación de entrada."
+    ],
+    [
+      "BOE-A-2000-544",
+      "title4",
+      "art-66",
+      "Artículo 66. Obligaciones de los transportistas."
     ]
   ],
   "fraude": [
@@ -4527,6 +4629,24 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-11",
       "Artículo 11. Intereses."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-9",
+      "Artículo 9. Arbitrio sobre Importaciones y Entregas de "
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title3",
+      "art-58",
+      "Artículo 58. Modificación del artículo 30 de la Ley 30/"
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-264",
+      "Artículo 264. Contenido de la hoja."
     ]
   ],
   "fraccionada": [
@@ -5045,6 +5165,24 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title8",
       "art-96",
       "Artículo 96. Prevención del fraude y de otras conductas"
+    ],
+    [
+      "BOE-A-1999-23750",
+      "title2",
+      "art-4",
+      "Artículo 4. Calidad de los datos."
+    ],
+    [
+      "BOE-A-1983-19755",
+      "title1",
+      "art-3",
+      "Artículo 3. Infracciones en materia de protección al co"
+    ],
+    [
+      "BOE-A-1983-19755",
+      "title1",
+      "art-4",
+      "Artículo 4. Infracciones en materia de defensa de la ca"
     ]
   ],
   "francas": [
@@ -5251,6 +5389,24 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title7",
       "art-46",
       "Artículo 46. Procedimientos de información y colaboraci"
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title1",
+      "art-3-bis",
+      "Artículo 3 bis. Principios derivados de la consideració"
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title6",
+      "art-63",
+      "Artículo 63. Entidades de la Zona Especial Canaria que "
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title7",
+      "art-72",
+      "Artículo 72. Régimen jurídico aplicable a las Zonas Fra"
     ]
   ],
   "fronterizos": [
@@ -5495,6 +5651,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title27",
       "art-1297",
       "Artículo 1297."
+    ],
+    [
+      "BOE-A-2015-9734",
+      "title4",
+      "art-18",
+      "Artículo 18. Refuerzo del control y la capacidad sancio"
     ]
   ],
   "fraudes": [
@@ -7003,6 +7165,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-5-12",
       "Artículo 5. Identificación de las masas de agua superfi"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-8",
+      "Artículo 8. Impuesto General Indirecto Canario."
     ]
   ],
   "francia": [
@@ -7339,6 +7507,30 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-6",
       "Artículo 6. Excepciones a la aplicación de la franquici"
+    ],
+    [
+      "BOE-A-2017-7769",
+      "title2",
+      "art-14",
+      "Artículo 14. Organización y ejecución de la formación."
+    ],
+    [
+      "BOE-A-1980-1564",
+      "title4",
+      "articulo-catorce",
+      "Artículo catorce."
+    ],
+    [
+      "BOE-A-1973-208",
+      "title6",
+      "art-94",
+      "Artículo 94."
+    ],
+    [
+      "BOE-A-1973-208",
+      "title6",
+      "art-128",
+      "Artículo 128."
     ]
   ],
   "frio": [
@@ -7515,6 +7707,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-9",
       "Artículo 9. Profesionales habilitados."
+    ],
+    [
+      "BOE-A-1973-208",
+      "title3",
+      "art-25",
+      "Artículo 25."
     ]
   ],
   "fronteriza": [
@@ -7685,6 +7883,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-6",
       "Artículo 6. Competencias de la Autoridad Funcional."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-29",
+      "Artículo 29. Tasa por inspecciones y controles veterina"
+    ],
+    [
+      "BOE-A-2000-544",
+      "title3",
+      "art-35-ter",
+      "Artículo 35 ter. Modelo de gestión de contingencias mig"
     ]
   ],
   "franca": [
@@ -8879,6 +9089,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-8",
       "Artículo 8. Principios."
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title4",
+      "art-14",
+      "Artículo 14. Gestión, valorización, reciclaje y descont"
     ]
   ],
   "frutas": [
@@ -9343,6 +9559,30 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-23",
       "Artículo 23. Sistema de Organizaciones de Productores d"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title6",
+      "art-122",
+      "Artículo 122. Importes unitarios planificados."
+    ],
+    [
+      "BOE-A-1983-19755",
+      "title1",
+      "art-16",
+      "Artículo 16. Análisis."
+    ],
+    [
+      "BOE-A-1978-20828",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
     ]
   ],
   "franqueados": [
@@ -9697,6 +9937,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-7",
       "Artículo 7. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2024-11858",
+      "title3",
+      "art-12",
+      "Artículo 12. Estructura de la prueba."
+    ],
+    [
+      "BOE-A-2024-11858",
+      "title5",
+      "art-28",
+      "Artículo 28. Prueba de acceso a la universidad para per"
     ]
   ],
   "fronteras": [
@@ -10119,6 +10371,36 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-12",
       "Artículo 12. Condiciones de pago."
+    ],
+    [
+      "BOE-A-2026-12035",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios para la implantación de los sist"
+    ],
+    [
+      "BOE-A-2000-544",
+      "title2",
+      "art-5",
+      "Artículo 5. Derecho a la libertad de circulación."
+    ],
+    [
+      "BOE-A-2000-544",
+      "title4",
+      "art-53",
+      "Artículo 53. Infracciones graves."
+    ],
+    [
+      "BOE-A-2000-544",
+      "title4",
+      "art-62",
+      "Artículo 62. Ingreso en centros de internamiento."
+    ],
+    [
+      "BOE-A-2000-544",
+      "title4",
+      "art-66",
+      "Artículo 66. Obligaciones de los transportistas."
     ]
   ],
   "fronterizo": [
@@ -10259,6 +10541,30 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-30",
       "Artículo 30. Otras actividades oficiales."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-29",
+      "Artículo 29. Tasa por inspecciones y controles veterina"
+    ],
+    [
+      "BOE-A-2000-544",
+      "title3",
+      "art-26",
+      "Artículo 26. Prohibición de entrada en España."
+    ],
+    [
+      "BOE-A-2000-544",
+      "title3",
+      "art-27",
+      "Artículo 27. Expedición del visado."
+    ],
+    [
+      "BOE-A-2000-544",
+      "title4",
+      "art-66",
+      "Artículo 66. Obligaciones de los transportistas."
     ]
   ],
   "fraudulentamente": [
@@ -10769,6 +11075,24 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title8",
       "art-147",
       "Artículo 147. Impugnación de prestaciones por desempleo"
+    ],
+    [
+      "BOE-A-2000-544",
+      "title3",
+      "art-32",
+      "Artículo 32. Residencia de larga duración."
+    ],
+    [
+      "BOE-A-2006-20843",
+      "title1",
+      "articulo-quinto-modificacion-de-la-ley-58-2003-de-17-de-dici",
+      "Artículo quinto. Modificación de la Ley 58/2003, de 17 "
+    ],
+    [
+      "BOE-A-1983-19755",
+      "title1",
+      "art-10",
+      "Artículo 10. Sanciones."
     ]
   ],
   "fraccionados": [
@@ -11539,6 +11863,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-44",
+      "Artículo 44. Ecorrégimen de Agroecología: espacios de b"
     ]
   ],
   "frustrar": [
@@ -12101,6 +12431,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-6",
       "Artículo 6. Subvenciones de la E.P.E. Instituto para la"
+    ],
+    [
+      "BOE-A-2006-20843",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-38-1992-de-28-de-dici",
+      "Artículo cuarto. Modificación de la Ley 38/1992, de 28 "
+    ],
+    [
+      "BOE-A-2006-20843",
+      "title1",
+      "articulo-quinto-modificacion-de-la-ley-58-2003-de-17-de-dici",
+      "Artículo quinto. Modificación de la Ley 58/2003, de 17 "
     ]
   ],
   "francisco": [
@@ -12943,6 +13285,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-26",
       "Artículo 26. Medidas específicas que deben cumplir los "
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "fructificaciones": [
@@ -13077,6 +13425,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-15",
       "Artículo 15. Invenciones pertenecientes al empresario."
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title4",
+      "art-14-bis",
+      "Artículo 14 bis. Precio del agua."
     ]
   ],
   "fracturacion": [
@@ -13133,6 +13487,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-96",
       "Artículo 96. Aplicación íntegra de los ingresos y gasto"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-84",
+      "Artículo 84. Beneficiarios y requisitos generales."
     ]
   ],
   "fragmentarse": [
@@ -13141,6 +13501,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-99",
       "Artículo 99. Emisiones de valores."
+    ],
+    [
+      "BOE-A-1986-33382",
+      "title4",
+      "art-38",
+      "Artículo 38. Límite y clase de la autorización."
     ]
   ],
   "frob": [
@@ -13607,6 +13973,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-9",
+      "Artículo 9. Arbitrio sobre Importaciones y Entregas de "
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-29",
+      "Artículo 29. Tasa por inspecciones y controles veterina"
     ]
   ],
   "frustracion": [
@@ -14287,6 +14665,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title11",
       "art-123",
       "Artículo 123. Distribución."
+    ],
+    [
+      "BOE-A-1986-33382",
+      "title4",
+      "art-38",
+      "Artículo 38. Límite y clase de la autorización."
     ]
   ],
   "friccion": [
@@ -14687,6 +15071,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
       "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title5",
+      "art-23",
+      "Artículo 23. Formación profesional."
     ]
   ],
   "frrin": [
@@ -14869,6 +15259,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-24",
       "Artículo 24. Tasas fiscales."
+    ],
+    [
+      "BOE-A-1966-20178",
+      "title3",
+      "art-38",
+      "Artículo 38. Bases y tipos."
     ]
   ],
   "francobordo": [
@@ -14906,6 +15302,30 @@ window.BOE_SEARCH_SHARDS["fr"] = {
   "francoli": [
     [
       "BOE-A-2001-24965",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
+    ]
+  ],
+  "frijol": [
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-48",
+      "Artículo 48. Objeto, ámbito de aplicación y dotación."
+    ]
+  ],
+  "fraella": [
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
+    ]
+  ],
+  "fraga": [
+    [
+      "BOE-A-2002-25412",
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"

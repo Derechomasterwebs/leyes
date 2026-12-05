@@ -25,6 +25,18 @@ window.BOE_SEARCH_SHARDS["uj"] = {
       "title4",
       "art-38",
       "Artículo 38. Determinación inicial de pensiones de Clas"
+    ],
+    [
+      "BOE-A-1985-26831",
+      "title2",
+      "articulo-veinticuatro-determinacion-inicial-de-haberes-de-cl",
+      "Artículo veinticuatro. Determinación inicial de haberes"
+    ],
+    [
+      "BOE-A-1986-33382",
+      "title3",
+      "art-28",
+      "Artículo 28. Determinación inicial de pensiones de Clas"
     ]
   ]
 };

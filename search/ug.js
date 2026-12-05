@@ -15,6 +15,30 @@ window.BOE_SEARCH_SHARDS["ug"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title2",
+      "art-12",
+      "Artículo 12. Situaciones de riesgo de incumplimiento de"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-23",
+      "Artículo 23. Condiciones comunes."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-30",
+      "Artículo 30. Beneficiarios y descripción de la práctica"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-102",
+      "Artículo 102. Beneficiarios y requisitos generales."
     ]
   ]
 };

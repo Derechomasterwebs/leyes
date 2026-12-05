@@ -145,6 +145,126 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title6",
       "art-83",
       "Artículo 83. Expediente de aptitud psicofísica."
+    ],
+    [
+      "BOE-A-2026-12712",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2026-12712",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2026-12712",
+      "title1",
+      "art-3",
+      "Artículo 3. Devolución y destrucción de sustancias estu"
+    ],
+    [
+      "BOE-A-2026-12712",
+      "title1",
+      "art-4",
+      "Artículo 4. Otros supuestos de destrucción de sustancia"
+    ],
+    [
+      "BOE-A-2026-12712",
+      "title1",
+      "art-5",
+      "Artículo 5. Residuos de medicamentos estupefacientes y "
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-115",
+      "Artículo 115. Modificación de la Ley 10/1990, de 15 de "
+    ],
+    [
+      "BOE-A-1977-27160",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ],
+    [
+      "BOE-A-1977-27160",
+      "title1",
+      "articulo-quinto",
+      "Artículo quinto."
+    ],
+    [
+      "BOE-A-1977-27160",
+      "title1",
+      "articulo-octavo",
+      "Artículo octavo."
+    ],
+    [
+      "BOE-A-1977-27160",
+      "title1",
+      "articulo-decimo",
+      "Artículo décimo."
+    ],
+    [
+      "BOE-A-1977-27160",
+      "title1",
+      "articulo-duodecimo",
+      "Artículo duodécimo."
+    ],
+    [
+      "BOE-A-1977-27160",
+      "title1",
+      "articulo-decimotercero",
+      "Artículo decimotercero."
+    ],
+    [
+      "BOE-A-1977-27160",
+      "title1",
+      "articulo-decimoquinto",
+      "Artículo decimoquinto."
+    ],
+    [
+      "BOE-A-1977-27160",
+      "title1",
+      "articulo-decimosexto",
+      "Artículo decimosexto."
+    ],
+    [
+      "BOE-A-1977-27160",
+      "title1",
+      "articulo-decimoseptimo",
+      "Artículo decimoséptimo."
+    ],
+    [
+      "BOE-A-1977-27160",
+      "title1",
+      "articulo-decimonoveno",
+      "Artículo decimonoveno."
+    ],
+    [
+      "BOE-A-1977-27160",
+      "title1",
+      "articulo-vigesimo",
+      "Artículo vigésimo."
+    ],
+    [
+      "BOE-A-1977-27160",
+      "title1",
+      "articulo-vigesimo-segundo",
+      "Artículo vigésimo segundo."
+    ],
+    [
+      "BOE-A-1994-17681",
+      "title2",
+      "art-7",
+      "Artículo 7. Medicamentos excluidos de la publicidad."
+    ],
+    [
+      "BOE-A-1994-17681",
+      "title3",
+      "art-16",
+      "Artículo 16. Distribución de muestras gratuitas."
     ]
   ],
   "psicologicos": [
@@ -1095,6 +1215,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación de la Ley 30/1979, de 27 de oc"
+    ],
+    [
+      "BOE-A-2000-544",
+      "title2",
+      "art-14",
+      "Artículo 14. Derecho a la Seguridad Social y a los serv"
     ]
   ],
   "psiquicamente": [
@@ -1323,6 +1449,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-7",
       "Artículo 7. Diplomados sanitarios."
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
     ]
   ],
   "psiquicos": [
@@ -1457,6 +1589,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-67",
       "Art. 67."
+    ],
+    [
+      "BOE-A-1986-33382",
+      "title5",
+      "art-44",
+      "Artículo 44. Deducciones de la cuota."
     ]
   ],
   "psicotecnicas": [
@@ -1541,6 +1679,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-45",
       "Artículo 45. Acceso de los funcionarios del Cuerpo de M"
+    ],
+    [
+      "BOE-A-2022-5521",
+      "title1",
+      "art-24",
+      "Artículo 24. Tutoría y orientación."
     ]
   ],
   "psicofisica": [
@@ -1657,6 +1801,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title5",
       "art-94",
       "Artículo 94. Incapacidad permanente."
+    ],
+    [
+      "BOE-A-2015-13485",
+      "title2",
+      "art-3",
+      "Artículo 3. Tiempo de servicio y tiempo de servicios ef"
     ]
   ],
   "psicofisicas": [
@@ -2095,6 +2245,36 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-28",
       "Artículo 28. Pruebas para la detección de sustancias es"
+    ],
+    [
+      "BOE-A-2026-12712",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1977-27160",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
+    ],
+    [
+      "BOE-A-1977-27160",
+      "title1",
+      "articulo-noveno",
+      "Artículo noveno."
+    ],
+    [
+      "BOE-A-1977-27160",
+      "title1",
+      "articulo-decimocuarto",
+      "Artículo decimocuarto."
+    ],
+    [
+      "BOE-A-1977-27160",
+      "title1",
+      "articulo-decimonoveno",
+      "Artículo decimonoveno."
     ]
   ],
   "psicologicas": [
@@ -2419,6 +2599,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title5",
       "art-80",
       "Artículo 80. Talonarios de recetas."
+    ],
+    [
+      "BOE-A-2026-12712",
+      "title1",
+      "art-3",
+      "Artículo 3. Devolución y destrucción de sustancias estu"
     ]
   ],
   "psitacidas": [
@@ -2475,6 +2661,20 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title12",
       "art-114",
       "Artículo 114. Sistemas y procesos de selección."
+    ]
+  ],
+  "psicotropica": [
+    [
+      "BOE-A-1977-27160",
+      "title1",
+      "articulo-octavo",
+      "Artículo octavo."
+    ],
+    [
+      "BOE-A-1977-27160",
+      "title1",
+      "articulo-noveno",
+      "Artículo noveno."
     ]
   ]
 };

@@ -145,6 +145,24 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-5",
       "Artículo 5. Dirección General de Patrimonio Cultural y "
+    ],
+    [
+      "BOE-A-2000-544",
+      "title4",
+      "art-66",
+      "Artículo 66. Obligaciones de los transportistas."
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title2",
+      "art-5",
+      "Artículo 5. Liberalización de servicios."
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title2",
+      "art-7",
+      "Artículo 7. Transporte marítimo y aéreo de mercancías."
     ]
   ],
   "rural": [
@@ -1829,6 +1847,24 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-9",
       "Artículo 9. Modulaciones en vehículos ligeros."
+    ],
+    [
+      "BOE-A-2026-12711",
+      "title1",
+      "articulo-quinto-modificacion-del-real-decreto-63-2001-de-26-",
+      "Artículo quinto. Modificación del Real Decreto 63/2001,"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title2",
+      "art-40",
+      "Artículo 40. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-1985-26831",
+      "title5",
+      "articulo-cincuenta-y-nueve-participacion-de-las-comunidades-",
+      "Artículo cincuenta y nueve. Participación de las Comuni"
     ]
   ],
   "rurales": [
@@ -2461,6 +2497,30 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title6",
       "art-17",
       "Artículo 17. Colaboración público-privada."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title4",
+      "art-117",
+      "Artículo 117. Publicación y cesión de datos."
+    ],
+    [
+      "BOE-A-2026-12035",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios para la implantación de los sist"
+    ],
+    [
+      "BOE-A-1985-26831",
+      "title4",
+      "articulo-cuarenta-y-cinco-tipos-de-gravamen-en-el-impuesto-s",
+      "Artículo cuarenta y cinco. Tipos de gravamen en el Impu"
+    ],
+    [
+      "BOE-A-1986-33382",
+      "title5",
+      "art-45",
+      "Artículo 45. Tipos de gravamen en el Impuesto sobre Soc"
     ]
   ],
   "rustico": [
@@ -2517,6 +2577,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title31",
       "art-1577",
       "Artículo 1577."
+    ],
+    [
+      "BOE-A-2006-20843",
+      "title2",
+      "articulo-decimo-modificacion-del-texto-refundido-de-la-ley-d",
+      "Artículo décimo. Modificación del Texto Refundido de la"
     ]
   ],
   "ruina": [
@@ -2933,6 +2999,36 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-21",
       "Artículo 21. Tasas por Inscripción y de Acreditación Ca"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title2",
+      "art-6",
+      "Artículo 6. Actividades excluidas."
+    ],
+    [
+      "BOE-A-2006-20843",
+      "title2",
+      "articulo-decimo-modificacion-del-texto-refundido-de-la-ley-d",
+      "Artículo décimo. Modificación del Texto Refundido de la"
+    ],
+    [
+      "BOE-A-1985-26831",
+      "title5",
+      "articulo-cincuenta-y-ocho-opcion-para-asumir-los-ayuntamient",
+      "Artículo cincuenta y ocho. Opción para asumir los Ayunt"
+    ],
+    [
+      "BOE-A-1973-208",
+      "title6",
+      "art-94",
+      "Artículo 94."
+    ],
+    [
+      "BOE-A-1986-33382",
+      "title6",
+      "art-61",
+      "Artículo 61. Opción para asumir los Ayuntamientos la re"
     ]
   ],
   "rusticos": [
@@ -3157,6 +3253,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title20",
       "art-572",
       "Artículo 572."
+    ],
+    [
+      "BOE-A-2006-20843",
+      "title2",
+      "articulo-decimo-modificacion-del-texto-refundido-de-la-ley-d",
+      "Artículo décimo. Modificación del Texto Refundido de la"
+    ],
+    [
+      "BOE-A-2006-20843",
+      "title2",
+      "articulo-undecimo-modificacion-del-texto-refundido-de-la-ley",
+      "Artículo undécimo. Modificación del Texto Refundido de "
     ]
   ],
   "ruedas": [
@@ -3447,6 +3555,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-8",
+      "Artículo 8. Impuesto General Indirecto Canario."
     ]
   ],
   "rubi": [
@@ -3529,6 +3643,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title25",
       "art-707",
       "Artículo 707."
+    ],
+    [
+      "BOE-A-1957-7537",
+      "title4",
+      "articulo-treinta-y-seis",
+      "Artículo treinta y seis."
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
     ]
   ],
   "rubricado": [
@@ -4187,6 +4313,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title2",
       "art-11",
       "Artículo 11. Cumplimiento de la normativa de ayudas de "
+    ],
+    [
+      "BOE-A-2022-22684",
+      "title1",
+      "art-2",
+      "Artículo 2. Gravamen temporal de entidades de crédito y"
     ]
   ],
   "rubricara": [
@@ -4307,6 +4439,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 43/1995, de 27 de di"
     ]
   ],
   "rutinarios": [
@@ -4463,6 +4601,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-13",
       "Artículo 13. Programa de formación y divulgación."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-96",
+      "Artículo 96. Beneficiarios y requisitos generales."
     ]
   ],
   "ruleta": [
@@ -4541,6 +4685,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title18",
       "art-48-4",
       "Artículo 48. Principales determinaciones de los program"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-119",
+      "Artículo 119. Declaración de urgente ocupación de deter"
     ]
   ],
   "rubielos": [
@@ -4609,6 +4759,30 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-47",
       "Artículo 47. Creación de Escalas de técnicos especialis"
+    ]
+  ],
+  "ruices": [
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
+    ]
+  ],
+  "ruf": [
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
+    ]
+  ],
+  "ruidera": [
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-119",
+      "Artículo 119. Declaración de urgente ocupación de deter"
     ]
   ]
 };

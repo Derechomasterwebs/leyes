@@ -79,6 +79,12 @@ window.BOE_SEARCH_SHARDS["xe"] = {
       "title1",
       "art-5",
       "Artículo 5. Secretaría de Estado de Migraciones."
+    ],
+    [
+      "BOE-A-2000-544",
+      "title5",
+      "art-71",
+      "Artículo 71. Observatorio Español del Racismo y la Xeno"
     ]
   ],
   "xenofobos": [
@@ -87,6 +93,12 @@ window.BOE_SEARCH_SHARDS["xe"] = {
       "title2",
       "art-4",
       "Artículo 4. Dignidad humana."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-115",
+      "Artículo 115. Modificación de la Ley 10/1990, de 15 de "
     ]
   ],
   "xenofobo": [
@@ -103,6 +115,12 @@ window.BOE_SEARCH_SHARDS["xe"] = {
       "title2",
       "art-37",
       "Artículo 37. Principios rectores."
+    ],
+    [
+      "BOE-A-2000-544",
+      "title5",
+      "art-67",
+      "Artículo 67. Coordinación de los órganos de la Administ"
     ]
   ],
   "xerostomia": [
@@ -127,6 +145,14 @@ window.BOE_SEARCH_SHARDS["xe"] = {
       "title4",
       "art-47",
       "Artículo 47. Medicamentos de terapia avanzada."
+    ]
+  ],
+  "xenofoba": [
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-115",
+      "Artículo 115. Modificación de la Ley 10/1990, de 15 de "
     ]
   ]
 };

@@ -1791,6 +1791,18 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title2",
       "art-10",
       "Artículo 10. Criterios de prioridad."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "jornadas": [
@@ -2357,6 +2369,12 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title4",
       "art-35",
       "Artículo 35. Actividades de formación continuada."
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
     ]
   ],
   "joven": [
@@ -2503,6 +2521,48 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title2",
       "art-6",
       "Artículo 6. Criterios objetivos de otorgamiento de la s"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-81",
+      "Artículo 81. Objeto y Requisitos generales."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-84",
+      "Artículo 84. Beneficiarios y requisitos generales."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-93",
+      "Artículo 93. Beneficiarios y requisitos generales."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-96",
+      "Artículo 96. Beneficiarios y requisitos generales."
+    ],
+    [
+      "BOE-A-2002-14722",
+      "title2",
+      "art-2",
+      "Artículo 2. Criterios de prioridad."
+    ],
+    [
+      "BOE-A-2002-14722",
+      "title4",
+      "art-11",
+      "Artículo 11. Criterios de prioridad."
     ]
   ],
   "joyas": [
@@ -2541,6 +2601,12 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title25",
       "art-1044",
       "Artículo 1044."
+    ],
+    [
+      "BOE-A-2007-21491",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
     ]
   ],
   "joyeria": [
@@ -2749,6 +2815,12 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-9",
+      "Artículo 9. Arbitrio sobre Importaciones y Entregas de "
     ]
   ],
   "jorge": [

@@ -91,6 +91,18 @@ window.BOE_SEARCH_SHARDS["sc"] = {
       "title9",
       "art-208",
       "Artículo 208. Cuota íntegra."
+    ],
+    [
+      "BOE-A-2000-544",
+      "title3",
+      "art-27",
+      "Artículo 27. Expedición del visado."
+    ],
+    [
+      "BOE-A-2000-544",
+      "title4",
+      "art-66",
+      "Artículo 66. Obligaciones de los transportistas."
     ]
   ],
   "scheme": [
@@ -427,6 +439,22 @@ window.BOE_SEARCH_SHARDS["sc"] = {
       "title2",
       "art-7",
       "Artículo 7. Órgano de coordinación del Sistema de Conoc"
+    ]
+  ],
+  "scop": [
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-48",
+      "Artículo 48. Objeto, ámbito de aplicación y dotación."
+    ]
+  ],
+  "sculenta": [
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-48",
+      "Artículo 48. Objeto, ámbito de aplicación y dotación."
     ]
   ]
 };

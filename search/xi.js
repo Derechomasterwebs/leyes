@@ -277,6 +277,24 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title5",
       "art-20",
       "Artículo 20. Petición y régimen de las medidas cautelar"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-25",
+      "Artículo 25. Dotación financiera y degresividad."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title6",
+      "art-123",
+      "Artículo 123. Límites a respetar para el movimiento de "
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
     ]
   ],
   "xiv": [
@@ -495,6 +513,18 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title14",
       "art-167",
       "Artículo 167. Actuación de la Oficina Española de Paten"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-44",
+      "Artículo 44. Ecorrégimen de Agroecología: espacios de b"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
     ]
   ],
   "xiii": [
@@ -707,6 +737,24 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title14",
       "art-167",
       "Artículo 167. Actuación de la Oficina Española de Paten"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-27",
+      "Artículo 27. Objeto y requisitos generales."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-34",
+      "Artículo 34. Ecorrégimen de Agricultura de carbono y ag"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
     ]
   ],
   "xiphias": [
@@ -747,6 +795,66 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-47",
+      "Artículo 47. Asignación Financiera Indicativa."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-48",
+      "Artículo 48. Objeto, ámbito de aplicación y dotación."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-52",
+      "Artículo 52. Objeto, ámbito de aplicación y dotación."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-55",
+      "Artículo 55. Objeto, ámbito de aplicación y dotación."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-58",
+      "Artículo 58. Objeto, ámbito de aplicación y dotación."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-64",
+      "Artículo 64. Objeto, ámbito de aplicación y dotación."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-67",
+      "Artículo 67. Objeto, ámbito de aplicación y dotación."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-73",
+      "Artículo 73. Objeto, ámbito de aplicación y dotación."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-78",
+      "Artículo 78. Objeto, ámbito de aplicación y dotación.."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title6",
+      "art-123",
+      "Artículo 123. Límites a respetar para el movimiento de "
     ]
   ],
   "xinzo": [

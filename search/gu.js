@@ -805,6 +805,54 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-57",
       "Artículo 57. Modificación de la Ley 42/1999, de 25 de n"
+    ],
+    [
+      "BOE-A-2003-10524",
+      "title1",
+      "art-12",
+      "Artículo 12. Retribuciones especiales."
+    ],
+    [
+      "BOE-A-2003-17448",
+      "title1",
+      "art-8",
+      "Artículo 8. Retribuciones especiales."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-13",
+      "Artículo 13. Modificación de la Ley 16/1979, de 2 de oc"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title3",
+      "art-64",
+      "Artículo 64. Modificación de la Ley 42/1999, de 25 de n"
+    ],
+    [
+      "BOE-A-2024-11858",
+      "title4",
+      "art-25",
+      "Artículo 25. Establecimiento de procedimientos de admis"
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-1973-208",
+      "title3",
+      "art-24",
+      "Artículo 24."
+    ],
+    [
+      "BOE-A-1973-208",
+      "title4",
+      "art-76",
+      "Artículo 76."
     ]
   ],
   "gubernativa": [
@@ -1029,6 +1077,78 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title9",
       "art-96",
       "Artículo 96. Facultades del personal de inspección del "
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-115",
+      "Artículo 115. Modificación de la Ley 10/1990, de 15 de "
+    ],
+    [
+      "BOE-A-2000-544",
+      "title4",
+      "art-55",
+      "Artículo 55. Sanciones."
+    ],
+    [
+      "BOE-A-2000-544",
+      "title4",
+      "art-57",
+      "Artículo 57. Expulsión del territorio."
+    ],
+    [
+      "BOE-A-2000-544",
+      "title4",
+      "art-58",
+      "Artículo 58. Efectos de la expulsión y devolución."
+    ],
+    [
+      "BOE-A-2000-544",
+      "title4",
+      "art-59",
+      "Artículo 59. Colaboración contra redes organizadas."
+    ],
+    [
+      "BOE-A-2000-544",
+      "title4",
+      "art-60",
+      "Artículo 60. Efectos de la denegación de entrada."
+    ],
+    [
+      "BOE-A-2000-544",
+      "title4",
+      "art-61",
+      "Artículo 61. Medidas cautelares."
+    ],
+    [
+      "BOE-A-1957-7537",
+      "title4",
+      "articulo-veintinueve",
+      "Artículo veintinueve."
+    ],
+    [
+      "BOE-A-1957-7537",
+      "title5",
+      "articulo-ochenta-y-cuatro",
+      "Artículo ochenta y cuatro."
+    ],
+    [
+      "BOE-A-1973-208",
+      "title4",
+      "art-63",
+      "Artículo 63."
+    ],
+    [
+      "BOE-A-1973-208",
+      "title7",
+      "art-131",
+      "Artículo 131."
+    ],
+    [
+      "BOE-A-1973-208",
+      "title7",
+      "art-144",
+      "Artículo 144."
     ]
   ],
   "guias": [
@@ -1901,6 +2021,24 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title4",
       "art-188-bis",
       "Artículo 188 bis. Sellado de captaciones de agua subter"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title2",
+      "art-8",
+      "Artículo 8. Consideraciones generales para el ejercicio"
+    ],
+    [
+      "BOE-A-2024-11858",
+      "title3",
+      "art-19",
+      "Artículo 19. Tribunales calificadores."
+    ],
+    [
+      "BOE-A-1999-23750",
+      "title4",
+      "art-28",
+      "Artículo 28. Datos incluidos en las fuentes de acceso p"
     ]
   ],
   "guia": [
@@ -3775,6 +3913,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title4",
       "art-206",
       "Artículo 206. Constitución de una Comunidad General."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-125",
+      "Artículo 125. Modificaciones de la Ley 25/1990, de 20 d"
     ]
   ],
   "guardadoras": [
@@ -4105,6 +4249,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title12",
       "art-276",
       "Artículo 276."
+    ],
+    [
+      "BOE-A-1957-7537",
+      "title4",
+      "articulo-treinta-y-ocho",
+      "Artículo treinta y ocho."
     ]
   ],
   "guardadora": [
@@ -5113,6 +5263,54 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title4",
       "art-41",
       "Artículo 41. Aplicación de medidas de salvaguarda."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-96",
+      "Artículo 96. Sistemas de indemnización de los inversore"
+    ],
+    [
+      "BOE-A-2022-9380",
+      "title3",
+      "art-9",
+      "Artículo 9. Requisitos adicionales en materia de trazab"
+    ],
+    [
+      "BOE-A-2015-9734",
+      "title3",
+      "art-9",
+      "Artículo 9. Formación programada por las empresas."
+    ],
+    [
+      "BOE-A-2017-7769",
+      "title2",
+      "art-9",
+      "Artículo 9. Objeto y características."
+    ],
+    [
+      "BOE-A-2003-15695",
+      "title2",
+      "art-6",
+      "Artículo 6. Procedimiento general para el lavado interi"
+    ],
+    [
+      "BOE-A-2024-22298",
+      "title4",
+      "art-28",
+      "Artículo 28. Deber de secreto profesional."
+    ],
+    [
+      "BOE-A-1999-23750",
+      "title6",
+      "art-35",
+      "Artículo 35. Naturaleza y régimen jurídico."
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
     ]
   ],
   "guarden": [
@@ -5577,6 +5775,36 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title7",
       "art-23",
       "Artículo 23. Instrucción del procedimiento."
+    ],
+    [
+      "BOE-A-2006-20843",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-37-1992-de-28-de-dic",
+      "Artículo tercero. Modificación de la Ley 37/1992, de 28"
+    ],
+    [
+      "BOE-A-1985-26831",
+      "title2",
+      "articulo-treinta-y-siete-concurrencia-de-pensiones",
+      "Artículo treinta y siete. Concurrencia de pensiones."
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-1973-208",
+      "title7",
+      "art-137",
+      "Artículo 137."
+    ],
+    [
+      "BOE-A-1986-33382",
+      "title3",
+      "art-34",
+      "Articulo 34. Limitación del importe de la revalorizació"
     ]
   ],
   "gubernativas": [
@@ -5657,6 +5885,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title4",
       "art-102",
       "Artículo 102. Embargo de los restantes bienes muebles y"
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-1973-208",
+      "title4",
+      "art-71",
+      "Artículo 71."
     ]
   ],
   "guarde": [
@@ -5845,6 +6085,36 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title5",
       "art-14",
       "Artículo 14. La solicitud de arbitraje."
+    ],
+    [
+      "BOE-A-1985-26831",
+      "title2",
+      "articulo-doce-las-retribuciones-de-los-altos-cargos",
+      "Artículo doce. Las retribuciones de los Altos Cargos."
+    ],
+    [
+      "BOE-A-1985-26831",
+      "title2",
+      "articulo-treinta-y-siete-concurrencia-de-pensiones",
+      "Artículo treinta y siete. Concurrencia de pensiones."
+    ],
+    [
+      "BOE-A-1973-208",
+      "title6",
+      "art-94",
+      "Artículo 94."
+    ],
+    [
+      "BOE-A-1986-33382",
+      "title2",
+      "art-14",
+      "Artículo 14. Las retribuciones de los altos cargos."
+    ],
+    [
+      "BOE-A-1986-33382",
+      "title3",
+      "art-34",
+      "Articulo 34. Limitación del importe de la revalorizació"
     ]
   ],
   "guie": [
@@ -6227,6 +6497,36 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title5",
       "art-20",
       "Artículo 20. Dirección de Alianzas para el Desarrollo S"
+    ],
+    [
+      "BOE-A-2000-544",
+      "title3",
+      "art-35",
+      "Artículo 35. Menores no acompañados."
+    ],
+    [
+      "BOE-A-2000-544",
+      "title4",
+      "art-59",
+      "Artículo 59. Colaboración contra redes organizadas."
+    ],
+    [
+      "BOE-A-2000-544",
+      "title4",
+      "art-59-bis",
+      "Artículo 59 bis. Víctimas de la trata de seres humanos."
+    ],
+    [
+      "BOE-A-2000-544",
+      "title4",
+      "art-62-bis",
+      "Artículo 62 bis. Derechos de los extranjeros internados"
+    ],
+    [
+      "BOE-A-2000-544",
+      "title5",
+      "art-69",
+      "Artículo 69. Apoyo al movimiento asociativo de los inmi"
     ]
   ],
   "guerra": [
@@ -7185,6 +7485,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title5",
       "art-72",
       "Artículo 72. Modificación de la Ley 46/1998, de 17 de d"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title6",
+      "art-408",
+      "Artículo 408. Concepto de identidad."
     ]
   ],
   "guion": [
@@ -7387,6 +7699,24 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title7",
       "art-328",
       "Artículo 328. Inicio del procedimiento sancionador."
+    ],
+    [
+      "BOE-A-1973-208",
+      "title4",
+      "art-60",
+      "Artículo 60."
+    ],
+    [
+      "BOE-A-1973-208",
+      "title4",
+      "art-79",
+      "Artículo 79."
+    ],
+    [
+      "BOE-A-1973-208",
+      "title7",
+      "art-136",
+      "Artículo 136."
     ]
   ],
   "gubernamental": [
@@ -7481,6 +7811,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-17",
       "Artículo 17."
+    ],
+    [
+      "BOE-A-1943-7181",
+      "title3",
+      "articulo-doce",
+      "Artículo doce."
     ]
   ],
   "gubernativo": [
@@ -7555,6 +7891,126 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title5",
       "art-102",
       "Artículo 102. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2000-544",
+      "title5",
+      "art-68",
+      "Artículo 68. Coordinación de las Administraciones Públi"
+    ],
+    [
+      "BOE-A-1957-7537",
+      "title4",
+      "articulo-treinta-y-ocho",
+      "Artículo treinta y ocho."
+    ],
+    [
+      "BOE-A-1957-7537",
+      "title5",
+      "articulo-cuarenta-y-nueve",
+      "Artículo cuarenta y nueve."
+    ],
+    [
+      "BOE-A-1957-7537",
+      "title5",
+      "articulo-sesenta-y-uno",
+      "Artículo sesenta y uno."
+    ],
+    [
+      "BOE-A-1957-7537",
+      "title5",
+      "articulo-ochenta-y-seis",
+      "Artículo ochenta y seis."
+    ],
+    [
+      "BOE-A-1957-7537",
+      "title6",
+      "articulo-noventa-y-tres",
+      "Artículo noventa y tres."
+    ],
+    [
+      "BOE-A-1957-7537",
+      "title6",
+      "articulo-noventa-y-cuatro",
+      "Artículo noventa y cuatro."
+    ],
+    [
+      "BOE-A-1957-7537",
+      "title6",
+      "articulo-noventa-y-cinco",
+      "Artículo noventa y cinco."
+    ],
+    [
+      "BOE-A-1957-7537",
+      "title6",
+      "articulo-noventa-y-seis",
+      "Artículo noventa y seis."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title3",
+      "art-39",
+      "Artículo 39. Plazo para la práctica de los asientos."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title3",
+      "art-59",
+      "Artículo 59. Naturaleza y caracteres de la calificación"
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title3",
+      "art-65",
+      "Artículo 65. Cancelación del asiento de presentación."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title3",
+      "art-66",
+      "Artículo 66. De los recursos contra la calificación."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title3",
+      "art-67",
+      "Artículo 67. Legitimación."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title3",
+      "art-75",
+      "Artículo 75. Desistimiento del recurso gubernativo."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title3",
+      "art-76",
+      "Artículo 76. Recurso a efectos doctrinales."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title5",
+      "art-378",
+      "Artículo 378. Cierre del Registro por falta de depósito"
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title6",
+      "art-411",
+      "Artículo 411. Calificación y recursos."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title6",
+      "art-412",
+      "Artículo 412. Reserva temporal de denominación."
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
     ]
   ],
   "gubernativos": [
@@ -7575,6 +8031,24 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-7",
       "Artículo 7. Dirección General de Seguridad Jurídica y F"
+    ],
+    [
+      "BOE-A-1957-7537",
+      "title3",
+      "articulo-diecisiete",
+      "Artículo diecisiete."
+    ],
+    [
+      "BOE-A-1957-7537",
+      "title6",
+      "articulo-noventa-y-siete",
+      "Artículo noventa y siete."
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
     ]
   ],
   "guardias": [
@@ -7867,6 +8341,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-84",
       "Artículo 84. Normas de calidad estadística de los model"
+    ],
+    [
+      "BOE-A-2000-544",
+      "title4",
+      "art-66",
+      "Artículo 66. Obligaciones de los transportistas."
+    ],
+    [
+      "BOE-A-1973-208",
+      "title6",
+      "art-94",
+      "Artículo 94."
     ]
   ],
   "guiara": [
@@ -8169,6 +8655,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-45",
       "Artículo 45. En el Régimen Especial Agrario."
+    ],
+    [
+      "BOE-A-1973-208",
+      "title3",
+      "art-30",
+      "Artículo 30."
     ]
   ],
   "guinovart": [
@@ -8309,6 +8801,30 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title4",
       "art-192",
       "Artículo 192. Contenido del Registro y código de identi"
+    ],
+    [
+      "BOE-A-1957-7537",
+      "title4",
+      "articulo-treinta-y-cuatro",
+      "Artículo treinta y cuatro."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title3",
+      "art-34",
+      "Artículo 34. Expresión de cantidades."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title3",
+      "art-35",
+      "Artículo 35. Ordenación de los asientos."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title6",
+      "art-399",
+      "Artículo 399. Signos de la denominación."
     ]
   ],
   "guardarse": [
@@ -8549,6 +9065,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-119",
+      "Artículo 119. Declaración de urgente ocupación de deter"
     ]
   ],
   "guadalquivir": [
@@ -8887,6 +9409,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title5",
       "art-92",
       "Artículo 92. Declaración de urgente ocupación de determ"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-119",
+      "Artículo 119. Declaración de urgente ocupación de deter"
     ]
   ],
   "guardan": [
@@ -9021,6 +9549,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title4",
       "art-191",
       "Artículo 191. Características de la aplicación informát"
+    ],
+    [
+      "BOE-A-2026-12712",
+      "title1",
+      "art-4",
+      "Artículo 4. Otros supuestos de destrucción de sustancia"
     ]
   ],
   "guardacostas": [
@@ -9061,6 +9595,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-24",
       "Artículo 24."
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title5",
+      "art-27-bis",
+      "Artículo 27 bis. Deducción por inversiones en territori"
     ]
   ],
   "gula": [
@@ -9363,6 +9903,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title12",
       "art-114",
       "Artículo 114. Sistemas y procesos de selección."
+    ],
+    [
+      "BOE-A-2015-9734",
+      "title5",
+      "art-22",
+      "Artículo 22. Calidad de la formación."
     ]
   ],
   "guardados": [
@@ -9541,6 +10087,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-2-7",
       "Artículo 2. Definición de los sistemas de explotación d"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-65",
+      "Artículo 65. Beneficiarios y requisitos."
     ]
   ],
   "guardal": [
@@ -9581,6 +10133,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title5",
       "art-92",
       "Artículo 92. Declaración de urgente ocupación de determ"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-65",
+      "Artículo 65. Beneficiarios y requisitos."
     ]
   ],
   "guiraos": [
@@ -9751,6 +10309,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-9",
+      "Artículo 9. Arbitrio sobre Importaciones y Entregas de "
     ]
   ],
   "guayaba": [
@@ -9767,6 +10331,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-9",
+      "Artículo 9. Arbitrio sobre Importaciones y Entregas de "
     ]
   ],
   "guarnecidos": [
@@ -9775,6 +10345,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-9",
+      "Artículo 9. Arbitrio sobre Importaciones y Entregas de "
     ]
   ],
   "guinamets": [
@@ -9815,6 +10391,54 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title6",
       "art-39",
       "Artículo 39. Gestión del conocimiento e innovación."
+    ]
+  ],
+  "guisante": [
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-48",
+      "Artículo 48. Objeto, ámbito de aplicación y dotación."
+    ]
+  ],
+  "guadalmellato": [
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
+    ]
+  ],
+  "guils": [
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
+    ]
+  ],
+  "guadalete": [
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
+    ]
+  ],
+  "guardarlos": [
+    [
+      "BOE-A-1999-23750",
+      "title2",
+      "art-10",
+      "Artículo 10. Deber de secreto."
+    ]
+  ],
+  "guadaiajara": [
+    [
+      "BOE-A-1943-7181",
+      "title3",
+      "articulo-doce",
+      "Artículo doce."
     ]
   ]
 };

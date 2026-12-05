@@ -205,6 +205,216 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title7",
       "art-326-bis",
       "Artículo 326 bis. Valoración de daños al dominio públic"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title2",
+      "art-9",
+      "Artículo 9. Consideraciones sobre la subvencionabilidad"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title2",
+      "art-11",
+      "Artículo 11. Parcelas agrícolas a disposición del agric"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title2",
+      "art-12",
+      "Artículo 12. Situaciones de riesgo de incumplimiento de"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-14",
+      "Artículo 14. Beneficiarios y requisitos."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-15",
+      "Artículo 15. Activación de los derechos de ayuda."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-19",
+      "Artículo 19. Cálculo de la ayuda."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-22",
+      "Artículo 22. Cálculo y duración del pago."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-23",
+      "Artículo 23. Condiciones comunes."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-25",
+      "Artículo 25. Dotación financiera y degresividad."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-27",
+      "Artículo 27. Objeto y requisitos generales."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-29",
+      "Artículo 29. Ecorrégimen de Agricultura de carbono y ag"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-30",
+      "Artículo 30. Beneficiarios y descripción de la práctica"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-32",
+      "Artículo 32. Objeto y requisitos generales."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-33",
+      "Artículo 33. Ecorrégimen de Agricultura de carbono y ag"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-34",
+      "Artículo 34. Ecorrégimen de Agricultura de carbono y ag"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-35",
+      "Artículo 35. Ecorrégimen de Agricultura de carbono y ag"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-37",
+      "Artículo 37. Descripción de la práctica de siembra dire"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-38",
+      "Artículo 38. Objeto y requisitos generales."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-39",
+      "Artículo 39. Ecorrégimen Agricultura de carbono: cubier"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-40",
+      "Artículo 40. Ecorrégimen Agricultura de carbono: cubier"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-41",
+      "Artículo 41. Ecorrégimen Agricultura de carbono: cubier"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-42",
+      "Artículo 42. Descripción de la práctica de cubiertas ve"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-46",
+      "Artículo 46. Objeto y Requisitos generales."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-48",
+      "Artículo 48. Objeto, ámbito de aplicación y dotación."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-56",
+      "Artículo 56. Beneficiarios y requisitos."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-59",
+      "Artículo 59. Beneficiarios y requisitos."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-65",
+      "Artículo 65. Beneficiarios y requisitos."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-76",
+      "Artículo 76. Organizaciones interprofesionales autoriza"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-77",
+      "Artículo 77. Importe de la ayuda."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-79",
+      "Artículo 79. Beneficiarios y requisitos."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-80",
+      "Artículo 80. Importe de la ayuda."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-102",
+      "Artículo 102. Beneficiarios y requisitos generales."
+    ],
+    [
+      "BOE-A-2002-14722",
+      "title3",
+      "art-8",
+      "Artículo 8. Cálculo y cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-1966-20178",
+      "title3",
+      "art-10",
+      "Artículo 10. Bases y tipos."
     ]
   ],
   "hecha": [
@@ -3003,6 +3213,54 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title4",
       "art-42",
       "Artículo 42. Movimiento y reposición."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-87",
+      "Artículo 87. Beneficiarios y requisitos generales."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-93",
+      "Artículo 93. Beneficiarios y requisitos generales."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-96",
+      "Artículo 96. Beneficiarios y requisitos generales."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-97",
+      "Artículo 97. Importe de la ayuda."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-100",
+      "Artículo 100. Importe de la ayuda."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-102",
+      "Artículo 102. Beneficiarios y requisitos generales."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-103",
+      "Artículo 103. Importe de la ayuda."
+    ],
+    [
+      "BOE-A-2022-9380",
+      "title3",
+      "art-9",
+      "Artículo 9. Requisitos adicionales en materia de trazab"
     ]
   ],
   "herramientas": [
@@ -4177,6 +4435,36 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title9",
       "art-55",
       "Artículo 55. Recursos económicos."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title2",
+      "art-5",
+      "Artículo 5. Definición de agricultor activo."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title2",
+      "art-7",
+      "Artículo 7. Excepciones a las obligaciones de agriculto"
+    ],
+    [
+      "BOE-A-2026-12036",
+      "title5",
+      "art-25",
+      "Artículo 25. Recursos económicos."
+    ],
+    [
+      "BOE-A-1973-208",
+      "title6",
+      "art-101",
+      "Artículo 101."
     ]
   ],
   "helipuertos": [
@@ -4365,6 +4653,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-8",
       "Artículo 8."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title4",
+      "art-82",
+      "Artículo 82. Modificación de la Ley 4/1990, de 29 de ju"
     ]
   ],
   "hemerotecas": [
@@ -5391,6 +5685,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title4",
       "art-73",
       "Artículo 73. Observatorio Estatal de la Discapacidad."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-31",
+      "Artículo 31. Beneficiarios y descripción de la práctica"
     ]
   ],
   "hechas": [
@@ -6065,6 +6365,36 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-3",
       "Artículo 3. Empleo de términos y definiciones."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-1966-20178",
+      "title3",
+      "art-38",
+      "Artículo 38. Bases y tipos."
+    ],
+    [
+      "BOE-A-1985-26831",
+      "title2",
+      "articulo-veinte-normas-especiales",
+      "Artículo veinte. Normas especiales."
+    ],
+    [
+      "BOE-A-1986-33382",
+      "title2",
+      "art-22",
+      "Artículo 22. Normas especiales."
+    ],
+    [
+      "BOE-A-1986-33382",
+      "title6",
+      "art-62",
+      "Artículo 62. Participación de las Comunidades Autónomas"
     ]
   ],
   "herramienta": [
@@ -6319,6 +6649,30 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title5",
       "art-16",
       "Artículo 16. Entornos controlados de pruebas."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-35",
+      "Artículo 35. Ecorrégimen de Agricultura de carbono y ag"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-45",
+      "Artículo 45. Agroecología: Ecorrégimen de espacios de b"
+    ],
+    [
+      "BOE-A-2003-10524",
+      "title3",
+      "art-14",
+      "Artículo 14. Plan de transparencia judicial."
+    ],
+    [
+      "BOE-A-2015-9734",
+      "title2",
+      "art-4",
+      "Artículo 4. Prospección y detección de necesidades form"
     ]
   ],
   "herencia": [
@@ -7229,6 +7583,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-3",
       "Artículo 3. Territorialidad."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-8",
+      "Artículo 8. Impuesto General Indirecto Canario."
     ]
   ],
   "helgoland": [
@@ -7237,6 +7597,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-3",
       "Artículo 3. Territorialidad."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-8",
+      "Artículo 8. Impuesto General Indirecto Canario."
     ]
   ],
   "heridos": [
@@ -7391,6 +7757,24 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title4",
       "art-74-bis",
       "Artículo 74 bis. Siembras de cultivos agrarios no leños"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-31",
+      "Artículo 31. Beneficiarios y descripción de la práctica"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-42",
+      "Artículo 42. Descripción de la práctica de cubiertas ve"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-45",
+      "Artículo 45. Agroecología: Ecorrégimen de espacios de b"
     ]
   ],
   "heraldica": [
@@ -7713,6 +8097,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title25",
       "art-954",
       "Artículo 954."
+    ],
+    [
+      "BOE-A-1957-7537",
+      "title5",
+      "articulo-cincuenta-y-cuatro",
+      "Artículo cincuenta y cuatro."
     ]
   ],
   "hepatitis": [
@@ -7833,6 +8223,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title4",
       "art-40",
       "Artículo 40."
+    ],
+    [
+      "BOE-A-1973-208",
+      "title7",
+      "art-137",
+      "Artículo 137."
     ]
   ],
   "hermano": [
@@ -7983,6 +8379,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-61",
       "Artículo 61. Porcentajes de pérdidas."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 38/1992, de 28 de di"
     ]
   ],
   "hectolitro": [
@@ -8915,6 +9317,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title25",
       "art-1084",
       "Artículo 1084."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 29/1987, de 18 de di"
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-188",
+      "Artículo 188. Cláusulas estatutarias sobre transmisión "
     ]
   ],
   "hereditario": [
@@ -9365,6 +9779,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-6",
       "Artículo 6. Valoración de las aportaciones a la dotació"
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title5",
+      "art-340",
+      "Artículo 340. Nombramiento de expertos independientes."
     ]
   ],
   "hectareas": [
@@ -9535,6 +9955,264 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title7",
       "art-326-bis",
       "Artículo 326 bis. Valoración de daños al dominio públic"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title2",
+      "art-9",
+      "Artículo 9. Consideraciones sobre la subvencionabilidad"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title2",
+      "art-10",
+      "Artículo 10. Regadíos ilegales."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title2",
+      "art-11",
+      "Artículo 11. Parcelas agrícolas a disposición del agric"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-15",
+      "Artículo 15. Activación de los derechos de ayuda."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-19",
+      "Artículo 19. Cálculo de la ayuda."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-22",
+      "Artículo 22. Cálculo y duración del pago."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-23",
+      "Artículo 23. Condiciones comunes."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-25",
+      "Artículo 25. Dotación financiera y degresividad."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-27",
+      "Artículo 27. Objeto y requisitos generales."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-28",
+      "Artículo 28. Ecorrégimen de Agricultura de carbono y ag"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-29",
+      "Artículo 29. Ecorrégimen de Agricultura de carbono y ag"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-30",
+      "Artículo 30. Beneficiarios y descripción de la práctica"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-33",
+      "Artículo 33. Ecorrégimen de Agricultura de carbono y ag"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-34",
+      "Artículo 34. Ecorrégimen de Agricultura de carbono y ag"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-35",
+      "Artículo 35. Ecorrégimen de Agricultura de carbono y ag"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-36",
+      "Artículo 36. Descripción de la práctica de rotación de "
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-39",
+      "Artículo 39. Ecorrégimen Agricultura de carbono: cubier"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-40",
+      "Artículo 40. Ecorrégimen Agricultura de carbono: cubier"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-41",
+      "Artículo 41. Ecorrégimen Agricultura de carbono: cubier"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-46",
+      "Artículo 46. Objeto y Requisitos generales."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-51",
+      "Artículo 51. Importe de la ayuda."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-54",
+      "Artículo 54. Importe de la ayuda."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-57",
+      "Artículo 57. Importe de la ayuda."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-63",
+      "Artículo 63. Importe de la ayuda."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-65",
+      "Artículo 65. Beneficiarios y requisitos."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-66",
+      "Artículo 66. Importe de la ayuda."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-68",
+      "Artículo 68. Beneficiarios y requisitos."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-72",
+      "Artículo 72. Importe de la ayuda."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-76",
+      "Artículo 76. Organizaciones interprofesionales autoriza"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-77",
+      "Artículo 77. Importe de la ayuda."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-79",
+      "Artículo 79. Beneficiarios y requisitos."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-80",
+      "Artículo 80. Importe de la ayuda."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-102",
+      "Artículo 102. Beneficiarios y requisitos generales."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title4",
+      "art-106",
+      "Artículo 106. Declaración gráfica de superficies."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title4",
+      "art-111",
+      "Artículo 111. Sistema de comunicación con los beneficia"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title6",
+      "art-122",
+      "Artículo 122. Importes unitarios planificados."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title6",
+      "art-124",
+      "Artículo 124. Mecanismo para el establecimiento de los "
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title6",
+      "art-126",
+      "Artículo 126. Mecanismo complementario de distribución "
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-121",
+      "Artículo 121. Modificación de la Ley 15/2002, de 1 de j"
+    ],
+    [
+      "BOE-A-2002-14722",
+      "title3",
+      "art-6",
+      "Artículo 6. Unidades mínimas de cultivo agroambiental."
+    ],
+    [
+      "BOE-A-2002-14722",
+      "title3",
+      "art-8",
+      "Artículo 8. Cálculo y cuantía de las ayudas."
     ]
   ],
   "hermosura": [
@@ -9595,6 +10273,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
       "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title2",
+      "art-6",
+      "Artículo 6. Tráficos regulares de personas."
     ]
   ],
   "helicopteros": [
@@ -9687,6 +10371,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-42",
       "Artículo 42. Procedimientos específicos de la intervenc"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-89",
+      "Artículo 89. Modificación de la Ley 87/1978, de 28 de d"
     ]
   ],
   "hectogrado": [
@@ -9851,6 +10541,24 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title4",
       "art-25",
       "Artículo 25. Sacrificio."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-96",
+      "Artículo 96. Beneficiarios y requisitos generales."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-99",
+      "Artículo 99. Beneficiarios y requisitos generales."
     ]
   ],
   "hertzianas": [
@@ -10229,6 +10937,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-9",
       "Artículo 9. Normas específicas relativas a las interven"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "hemicelulosa": [
@@ -10331,6 +11045,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title19",
       "art-59-3",
       "Artículo 59. Organización y procedimiento para hacer ef"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-65",
+      "Artículo 65. Beneficiarios y requisitos."
     ]
   ],
   "herrerias": [
@@ -10353,6 +11073,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title24",
       "art-17-4",
       "Artículo 17. Zonas de protección de hábitats y especies"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-42",
+      "Artículo 42. Descripción de la práctica de cubiertas ve"
     ]
   ],
   "heterogeneo": [
@@ -10431,6 +11157,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title5",
       "art-60",
       "Artículo 60. Garantías de respeto a los postulados étic"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-125",
+      "Artículo 125. Modificaciones de la Ley 25/1990, de 20 d"
     ]
   ],
   "hemoderivado": [
@@ -10463,6 +11195,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
       "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
     ]
   ],
   "heredamientos": [
@@ -10701,6 +11439,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title39",
       "art-1848",
       "Artículo 1848."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 29/1987, de 18 de di"
     ]
   ],
   "hermanamiento": [
@@ -10763,6 +11507,82 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title9",
       "art-358",
       "Artículo 358. Clasificación de las presas y embalses."
+    ]
+  ],
+  "herbaceo": [
+    [
+      "BOE-A-2022-23048",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ]
+  ],
+  "herbaceas": [
+    [
+      "BOE-A-2022-23048",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ]
+  ],
+  "henificado": [
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-31",
+      "Artículo 31. Beneficiarios y descripción de la práctica"
+    ]
+  ],
+  "hedysarum": [
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-48",
+      "Artículo 48. Objeto, ámbito de aplicación y dotación."
+    ]
+  ],
+  "hervas": [
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-119",
+      "Artículo 119. Declaración de urgente ocupación de deter"
+    ]
+  ],
+  "hemorragica": [
+    [
+      "BOE-A-2022-9380",
+      "title3",
+      "art-7",
+      "Artículo 7. Requisitos zootécnicos, sanitarios y de tra"
+    ]
+  ],
+  "hermandades": [
+    [
+      "BOE-A-1973-208",
+      "title3",
+      "art-28",
+      "Artículo 28."
+    ],
+    [
+      "BOE-A-1973-208",
+      "title7",
+      "art-131",
+      "Artículo 131."
+    ]
+  ],
+  "hermandad": [
+    [
+      "BOE-A-1973-208",
+      "title3",
+      "art-30",
+      "Artículo 30."
+    ],
+    [
+      "BOE-A-1973-208",
+      "title4",
+      "art-76",
+      "Artículo 76."
     ]
   ]
 };

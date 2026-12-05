@@ -94,5 +94,19 @@ window.BOE_SEARCH_SHARDS["ss"] = {
       "art-14",
       "Artículo 14. Estructura de los ciclos inicial y final d"
     ]
+  ],
+  "ssce": [
+    [
+      "BOE-A-2025-20695",
+      "title1",
+      "art-4",
+      "Artículo 4. Organización."
+    ],
+    [
+      "BOE-A-2025-20695",
+      "title1",
+      "art-10",
+      "Artículo 10. La Subcomisión Sectorial para la Calidad d"
+    ]
   ]
 };

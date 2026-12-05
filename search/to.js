@@ -163,6 +163,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-5",
       "Artículo 5. Método de cálculo de los peajes."
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title8",
+      "art-73-bis",
+      "Artículo 73 bis. Requisitos y límites."
     ]
   ],
   "totalidad": [
@@ -2197,6 +2203,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-45",
       "Artículo 45. Competencia y plazo de resolución."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title2",
+      "art-40",
+      "Artículo 40. Modificación del texto refundido de la Ley"
     ]
   ],
   "toxicas": [
@@ -4899,6 +4911,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-39",
       "Artículo 39. Diálogo con las organizaciones no gubernam"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-120",
+      "Artículo 120. Modificación de la Ley 22/1988, de 28 de "
+    ],
+    [
+      "BOE-A-2000-544",
+      "title1",
+      "art-2-ter",
+      "Artículo 2 ter. Integración de los inmigrantes."
     ]
   ],
   "totalizara": [
@@ -5985,6 +6009,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-27",
       "Artículo 27. Decisión por parte del órgano competente s"
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title3",
+      "art-71",
+      "Artículo 71. Alzada ante la Dirección General de los Re"
     ]
   ],
   "tomo": [
@@ -6089,6 +6119,48 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-193",
       "Artículo 193. Características del aprovechamiento y det"
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title3",
+      "art-26",
+      "Artículo 26. Libros de inscripciones."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title3",
+      "art-30",
+      "Artículo 30. Índice."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title3",
+      "art-37",
+      "Artículo 37. Circunstancias generales de los asientos."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title3",
+      "art-42",
+      "Artículo 42. Contenido del asiento."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title3",
+      "art-53",
+      "Artículo 53. Recibo del título presentado."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title3",
+      "art-57",
+      "Artículo 57. Nota de inscripción."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-233",
+      "Artículo 233. Cancelación de asientos."
     ]
   ],
   "toxicomania": [
@@ -8299,6 +8371,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-29",
       "Artículo 29. Resumen."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title3",
+      "art-52",
+      "Artículo 52. Convocatoria extraordinaria para la integr"
+    ],
+    [
+      "BOE-A-1986-33382",
+      "title3",
+      "art-32",
+      "Artículo 32. Revalorización y modificación de los valor"
     ]
   ],
   "tomaran": [
@@ -9701,6 +9785,24 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-69",
       "Artículo 69. Archivo de auditoría y documentación del t"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title4",
+      "art-72",
+      "Artículo 72. Modificación de la Ley 26/1999, de 9 de ju"
+    ],
+    [
+      "BOE-A-2024-22298",
+      "title3",
+      "art-19",
+      "Artículo 19. Funcionamiento de la Comisión Consultiva d"
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-103",
+      "Artículo 103. Cierre del acta notarial."
     ]
   ],
   "toxinas": [
@@ -9993,6 +10095,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-62",
       "Artículo 62. Puntos de acceso seguros y lugares seguros"
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
     ]
   ],
   "toponimos": [
@@ -10321,6 +10429,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-5",
       "Articulo 5. Obligaciones de los fabricantes."
+    ],
+    [
+      "BOE-A-2000-544",
+      "title4",
+      "art-57",
+      "Artículo 57. Expulsión del territorio."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-266",
+      "Artículo 266. Admisión, separación y exclusión de socio"
     ]
   ],
   "toman": [
@@ -11699,6 +11819,48 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-10",
       "Artículo 10. Autocartera en las empresas emergentes que"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title4",
+      "art-115",
+      "Artículo 115. Subsanación y modificación de datos y omi"
+    ],
+    [
+      "BOE-A-2015-13485",
+      "title4",
+      "art-36",
+      "Artículo 36. Situación de servicio en la Administración"
+    ],
+    [
+      "BOE-A-2006-20843",
+      "title1",
+      "articulo-quinto-modificacion-de-la-ley-58-2003-de-17-de-dici",
+      "Artículo quinto. Modificación de la Ley 58/2003, de 17 "
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title3",
+      "art-31",
+      "Artículo 31. Inventario."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-108",
+      "Artículo 108. Personas facultadas para la elevación a i"
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title5",
+      "art-373",
+      "Artículo 373. Notificación a los Registros de las filia"
+    ],
+    [
+      "BOE-A-1973-208",
+      "title6",
+      "art-128",
+      "Artículo 128."
     ]
   ],
   "tomen": [
@@ -11953,6 +12115,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title7",
       "art-326-bis",
       "Artículo 326 bis. Valoración de daños al dominio públic"
+    ],
+    [
+      "BOE-A-1973-208",
+      "title3",
+      "art-21",
+      "Artículo 21."
     ]
   ],
   "toxicomanos": [
@@ -12403,6 +12571,42 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-23",
+      "Artículo 23. Canon por utilización de las infraestructu"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-29",
+      "Artículo 29. Tasa por inspecciones y controles veterina"
+    ],
+    [
+      "BOE-A-2006-20843",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-38-1992-de-28-de-dici",
+      "Artículo cuarto. Modificación de la Ley 38/1992, de 28 "
+    ],
+    [
+      "BOE-A-1985-26831",
+      "title4",
+      "articulo-cincuenta-y-cuatro-tasas-y-tributos-parafiscales",
+      "Artículo cincuenta y cuatro. Tasas y Tributos Parafisca"
+    ],
+    [
+      "BOE-A-1978-20828",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
+    ],
+    [
+      "BOE-A-1986-33382",
+      "title5",
+      "art-57",
+      "Artículo 57. Tasas y tributos parafiscales."
     ]
   ],
   "torturas": [
@@ -12679,6 +12883,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
     ]
   ],
   "toxico": [
@@ -12985,6 +13195,30 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title7",
       "art-326-ter",
       "Artículo 326 ter. Valoración de daños al dominio públic"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 38/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-29",
+      "Artículo 29. Tasa por inspecciones y controles veterina"
+    ],
+    [
+      "BOE-A-1985-26831",
+      "title4",
+      "articulo-cincuenta-y-cuatro-tasas-y-tributos-parafiscales",
+      "Artículo cincuenta y cuatro. Tasas y Tributos Parafisca"
+    ],
+    [
+      "BOE-A-1986-33382",
+      "title5",
+      "art-57",
+      "Artículo 57. Tasas y tributos parafiscales."
     ]
   ],
   "toponimia": [
@@ -13241,6 +13475,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-16",
       "Artículo 16. Incumplimiento de la buena fe procesal."
+    ],
+    [
+      "BOE-A-2024-11858",
+      "title4",
+      "art-22",
+      "Artículo 22. Procedimientos de admisión de quienes haya"
+    ],
+    [
+      "BOE-A-2006-21409",
+      "title1",
+      "art-10",
+      "Artículo 10. Promoción."
     ]
   ],
   "toxicos": [
@@ -13487,6 +13733,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-50-bis",
       "Artículo 50 bis. Resolución provisional de pensiones re"
+    ],
+    [
+      "BOE-A-1985-26831",
+      "title5",
+      "articulo-cincuenta-y-nueve-participacion-de-las-comunidades-",
+      "Artículo cincuenta y nueve. Participación de las Comuni"
+    ],
+    [
+      "BOE-A-1986-33382",
+      "title6",
+      "art-62",
+      "Artículo 62. Participación de las Comunidades Autónomas"
     ]
   ],
   "topes": [
@@ -14175,6 +14433,24 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title7",
       "art-326-ter",
       "Artículo 326 ter. Valoración de daños al dominio públic"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-1966-20178",
+      "title3",
+      "art-29",
+      "Artículo 29. Devengo."
+    ],
+    [
+      "BOE-A-1943-7181",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
     ]
   ],
   "tolerancias": [
@@ -14277,6 +14553,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-60",
       "Artículo 60. Garantías de respeto a los postulados étic"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-125",
+      "Artículo 125. Modificaciones de la Ley 25/1990, de 20 d"
     ]
   ],
   "topografia": [
@@ -14485,6 +14767,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-5",
       "Artículo 5. Criterios en materia de producción sostenib"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "toneles": [
@@ -14681,6 +14969,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-26",
       "Artículo 26. Dirección de los campus del Instituto Naci"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-19",
+      "Artículo 19. Tasa de aterrizaje."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-119",
+      "Artículo 119. Declaración de urgente ocupación de deter"
     ]
   ],
   "tonelaje": [
@@ -14791,6 +15091,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title8",
+      "art-73-bis",
+      "Artículo 73 bis. Requisitos y límites."
+    ],
+    [
+      "BOE-A-1978-20828",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
     ]
   ],
   "toleren": [
@@ -14837,6 +15149,24 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-58",
+      "Artículo 58. Objeto, ámbito de aplicación y dotación."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-59",
+      "Artículo 59. Beneficiarios y requisitos."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-60",
+      "Artículo 60. Forma, contenido y fecha de celebración de"
     ]
   ],
   "toxicomanias": [
@@ -14955,6 +15285,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-3",
       "Artículo 3. Dirección General de Ordenación de la Segur"
+    ],
+    [
+      "BOE-A-1943-7181",
+      "title3",
+      "articulo-doce",
+      "Artículo doce."
     ]
   ],
   "tortugas": [
@@ -15003,6 +15339,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-37",
       "Artículo 37."
+    ],
+    [
+      "BOE-A-2006-20843",
+      "title2",
+      "articulo-sexto-modificacion-de-la-ley-de-28-de-mayo-de-1862-",
+      "Artículo sexto. Modificación de la Ley de 28 de mayo de"
     ]
   ],
   "toreros": [
@@ -15527,6 +15869,42 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-24",
       "Artículo 24. Tasas fiscales."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-12",
+      "Artículo 12. Tasa por la autorización, celebración u or"
+    ],
+    [
+      "BOE-A-1966-20178",
+      "title3",
+      "art-36",
+      "Artículo 36. Hecho imponible."
+    ],
+    [
+      "BOE-A-1966-20178",
+      "title3",
+      "art-37",
+      "Artículo 37. Sujetos pasivos y responsables."
+    ],
+    [
+      "BOE-A-1966-20178",
+      "title3",
+      "art-38",
+      "Artículo 38. Bases y tipos."
+    ],
+    [
+      "BOE-A-1966-20178",
+      "title3",
+      "art-39",
+      "Artículo 39. Exenciones."
+    ],
+    [
+      "BOE-A-1966-20178",
+      "title3",
+      "art-40",
+      "Artículo 40. Devengo y pago."
     ]
   ],
   "torremolinos": [
@@ -15731,6 +16109,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-55",
       "Artículo 55. Infracciones graves."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-125",
+      "Artículo 125. Modificaciones de la Ley 25/1990, de 20 d"
     ]
   ],
   "toxicovigilancia": [
@@ -15789,6 +16173,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title6",
       "art-307",
       "Artículo 307."
+    ],
+    [
+      "BOE-A-1966-20178",
+      "title3",
+      "art-41",
+      "Artículo 41. Pago."
     ]
   ],
   "torrent": [
@@ -15803,6 +16193,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title15",
       "art-21-11",
       "Artículo 21. Sistema Júcar."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
     ]
   ],
   "torrenciales": [
@@ -16001,6 +16397,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-58",
+      "Artículo 58. Objeto, ámbito de aplicación y dotación."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-62",
+      "Artículo 62. Contenido mínimo de los contratos o, en el"
     ]
   ],
   "tolerados": [
@@ -16189,6 +16597,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-119",
+      "Artículo 119. Declaración de urgente ocupación de deter"
     ]
   ],
   "tordomar": [
@@ -16221,6 +16635,70 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-193",
       "Artículo 193. Características del aprovechamiento y det"
+    ]
+  ],
+  "torrasa": [
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
+    ]
+  ],
+  "torreserona": [
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
+    ]
+  ],
+  "tortosa": [
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
+    ]
+  ],
+  "torremocha": [
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
+    ]
+  ],
+  "touro": [
+    [
+      "BOE-A-1996-17533",
+      "title3",
+      "art-16",
+      "Artículo 16. Capitalidad y circunscripción de los Regis"
+    ]
+  ],
+  "toques": [
+    [
+      "BOE-A-1996-17533",
+      "title3",
+      "art-16",
+      "Artículo 16. Capitalidad y circunscripción de los Regis"
+    ]
+  ],
+  "tornara": [
+    [
+      "BOE-A-1985-26831",
+      "title2",
+      "articulo-veintiseis-determinacion-de-pensiones-especiales-de",
+      "Artículo veintiséis. Determinación de pensiones especia"
+    ]
+  ],
+  "tornar": [
+    [
+      "BOE-A-1973-208",
+      "title3",
+      "art-27",
+      "Artículo 27."
     ]
   ]
 };

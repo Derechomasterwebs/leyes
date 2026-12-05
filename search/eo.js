@@ -89,6 +89,12 @@ window.BOE_SEARCH_SHARDS["eo"] = {
       "title3",
       "art-9",
       "Artículo 9. Aspectos generales relativos a la notificac"
+    ],
+    [
+      "BOE-A-2014-12973",
+      "title3",
+      "art-9",
+      "Artículo 9. Titulares iniciales."
     ]
   ],
   "eolicos": [

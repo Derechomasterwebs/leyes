@@ -3765,6 +3765,42 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-37",
       "Artículo 37. Responsabilidad."
+    ],
+    [
+      "BOE-A-2024-11858",
+      "title5",
+      "art-29",
+      "Artículo 29. Convocatoria de la prueba de acceso para p"
+    ],
+    [
+      "BOE-A-2024-11858",
+      "title5",
+      "art-33",
+      "Artículo 33. Acceso para personas mayores de 45 años."
+    ],
+    [
+      "BOE-A-2024-11858",
+      "title6",
+      "art-38",
+      "Artículo 38. Porcentajes de reserva de plazas."
+    ],
+    [
+      "BOE-A-2022-5521",
+      "title1",
+      "art-8",
+      "Artículo 8. Organización general."
+    ],
+    [
+      "BOE-A-2022-5521",
+      "title1",
+      "art-12",
+      "Artículo 12. Materias específicas de la modalidad Gener"
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
     ]
   ],
   "ofrecer": [
@@ -4711,6 +4747,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title17",
       "art-306",
       "Artículo 306. Infracciones leves."
+    ],
+    [
+      "BOE-A-1943-7181",
+      "title5",
+      "articulo-treinta-y-cinco",
+      "Artículo treinta y cinco."
     ]
   ],
   "oficinas": [
@@ -5813,6 +5855,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-116",
       "Artículo 116. Resolución de la concesión."
+    ],
+    [
+      "BOE-A-2007-21491",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-21491",
+      "title1",
+      "art-2",
+      "Artículo 2. Comunicaciones comerciales."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-316",
+      "Artículo 316. Cancelación mediante convenio."
     ]
   ],
   "oficiales": [
@@ -8947,6 +9007,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones y ámbito."
+    ],
+    [
+      "BOE-A-1999-23750",
+      "title5",
+      "art-33",
+      "Artículo 33. Norma general."
     ]
   ],
   "ofertados": [
@@ -9141,6 +9207,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title7",
       "art-45",
       "Artículo 45. Memoria descriptiva de actividades."
+    ],
+    [
+      "BOE-A-2007-21491",
+      "title1",
+      "art-3",
+      "Artículo 3. Información precontractual."
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-1986-33382",
+      "title4",
+      "art-38",
+      "Artículo 38. Límite y clase de la autorización."
     ]
   ],
   "oficina": [
@@ -10477,6 +10561,36 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title21",
       "art-195",
       "Artículo 195. Función de salvaguarda de los derechos en"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-12",
+      "Artículo 12. Tasa por la autorización, celebración u or"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-103",
+      "Artículo 103. Modificación del Real Decreto-ley 15/1999"
+    ],
+    [
+      "BOE-A-2000-544",
+      "title2",
+      "art-23",
+      "Artículo 23. Actos discriminatorios."
+    ],
+    [
+      "BOE-A-1983-19755",
+      "title1",
+      "art-8",
+      "Artículo 8. Calificación de las infracciones. Infraccio"
+    ],
+    [
+      "BOE-A-1966-20178",
+      "title3",
+      "art-38",
+      "Artículo 38. Bases y tipos."
     ]
   ],
   "ofertan": [
@@ -10497,6 +10611,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
     ]
   ],
   "ofrecerse": [
@@ -10619,6 +10739,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-5",
       "Artículo 5. Derechos a la información y al asesoramient"
+    ],
+    [
+      "BOE-A-2024-11858",
+      "title3",
+      "art-13",
+      "Artículo 13. Características básicas de los ejercicios "
     ]
   ],
   "ofertadas": [
@@ -10903,6 +11029,48 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-120",
       "Artículo 120. Celebración de subasta y adjudicación de "
+    ],
+    [
+      "BOE-A-1991-5287",
+      "title1",
+      "art-8",
+      "Art. 8.º"
+    ],
+    [
+      "BOE-A-2024-11858",
+      "title4",
+      "art-25",
+      "Artículo 25. Establecimiento de procedimientos de admis"
+    ],
+    [
+      "BOE-A-2024-11858",
+      "title5",
+      "art-32",
+      "Artículo 32. Acceso para personas mayores de 40 años."
+    ],
+    [
+      "BOE-A-2024-11858",
+      "title5",
+      "art-34",
+      "Artículo 34. Convocatoria de la prueba de acceso para p"
+    ],
+    [
+      "BOE-A-2024-11858",
+      "title6",
+      "art-38",
+      "Artículo 38. Porcentajes de reserva de plazas."
+    ],
+    [
+      "BOE-A-2024-11858",
+      "title6",
+      "art-41",
+      "Artículo 41. Plazas reservadas a estudiantes con discap"
+    ],
+    [
+      "BOE-A-2024-11858",
+      "title6",
+      "art-42",
+      "Artículo 42. Plazas reservadas a deportistas de alto ni"
     ]
   ],
   "ofertada": [
@@ -10977,6 +11145,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-4",
       "Artículo 4. Modificación de la Ley 24/2013, de 26 de di"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-23",
+      "Artículo 23. Canon por utilización de las infraestructu"
+    ],
+    [
+      "BOE-A-2022-5521",
+      "title1",
+      "art-8",
+      "Artículo 8. Organización general."
     ]
   ],
   "ofertar": [
@@ -11177,6 +11357,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title6",
       "art-113",
       "Artículo 113. Situación de reserva."
+    ],
+    [
+      "BOE-A-2015-13485",
+      "title4",
+      "art-38",
+      "Artículo 38. Pase a la situación de reserva con carácte"
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
     ]
   ],
   "ofrecido": [
@@ -11611,6 +11803,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-135",
       "Artículo 135."
+    ],
+    [
+      "BOE-A-2000-544",
+      "title3",
+      "art-38",
+      "Artículo 38. Autorización de residencia y trabajo por c"
+    ],
+    [
+      "BOE-A-2007-21491",
+      "title1",
+      "art-3",
+      "Artículo 3. Información precontractual."
+    ],
+    [
+      "BOE-A-2007-21491",
+      "title1",
+      "art-5",
+      "Artículo 5. Garantías."
     ]
   ],
   "ofensas": [
@@ -11643,6 +11853,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-80",
       "Art. 80."
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
     ]
   ],
   "ofrezca": [
@@ -12281,6 +12497,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-10",
       "Artículo 10. Otras modulaciones."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-96",
+      "Artículo 96. Sistemas de indemnización de los inversore"
+    ],
+    [
+      "BOE-A-1999-23750",
+      "title3",
+      "art-13",
+      "Artículo 13. Impugnación de valoraciones."
     ]
   ],
   "ofrecida": [
@@ -12571,6 +12799,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-120",
       "Artículo 120. Celebración de subasta y adjudicación de "
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title4",
+      "art-72",
+      "Artículo 72. Modificación de la Ley 26/1999, de 9 de ju"
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-171",
+      "Artículo 171. Modalidades especiales de reducción del c"
+    ],
+    [
+      "BOE-A-1994-17681",
+      "title3",
+      "art-18",
+      "Artículo 18. Patrocinio de reuniones científicas."
     ]
   ],
   "ofrecen": [
@@ -12975,6 +13221,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-5",
       "Artículo 5. Informe de auditoría de cuentas anuales."
+    ],
+    [
+      "BOE-A-2024-11858",
+      "title4",
+      "art-25",
+      "Artículo 25. Establecimiento de procedimientos de admis"
     ]
   ],
   "oferentes": [
@@ -13479,6 +13731,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-32",
       "Artículo 32. Citas y reseñas e ilustración con fines ed"
+    ],
+    [
+      "BOE-A-2026-12516",
+      "title1",
+      "art-3",
+      "Artículo 3. Reducción del precio del billete para jóven"
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
     ]
   ],
   "ofreceran": [
@@ -13691,6 +13955,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title20",
       "art-179",
       "Artículo 179. Recaudación y facturación."
+    ],
+    [
+      "BOE-A-2022-5521",
+      "title1",
+      "art-8",
+      "Artículo 8. Organización general."
     ]
   ],
   "ofreciera": [
@@ -14051,6 +14321,36 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title21",
       "art-195",
       "Artículo 195. Función de salvaguarda de los derechos en"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title4",
+      "art-72",
+      "Artículo 72. Modificación de la Ley 26/1999, de 9 de ju"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-106",
+      "Artículo 106. Modificación de la Ley 24/1998, de 13 de "
+    ],
+    [
+      "BOE-A-2024-11858",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-21491",
+      "title1",
+      "art-3",
+      "Artículo 3. Información precontractual."
+    ],
+    [
+      "BOE-A-1983-19755",
+      "title1",
+      "art-4",
+      "Artículo 4. Infracciones en materia de defensa de la ca"
     ]
   ],
   "oficinales": [
@@ -14281,6 +14581,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-18",
       "Artículo 18. Provisión de plazas de las Fuerzas Armadas"
+    ],
+    [
+      "BOE-A-2017-7769",
+      "title4",
+      "art-24",
+      "Artículo 24. Objeto y características."
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
     ]
   ],
   "ofendido": [
@@ -14351,6 +14663,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-11",
       "Artículo 11. Competencias profesionales, personales y s"
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
     ]
   ],
   "ofertarse": [
@@ -14419,6 +14737,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-28",
       "Artículo 28. Requisitos para optar a la ayuda."
+    ],
+    [
+      "BOE-A-2017-7769",
+      "title1",
+      "art-3",
+      "Artículo 3. Acciones formativas y áreas prioritarias."
     ]
   ],
   "oficios": [
@@ -14601,6 +14925,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-5",
       "Artículo 5. Dirección General de Patrimonio Cultural y "
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
     ]
   ],
   "ofimaticos": [
@@ -14609,6 +14939,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title22",
       "art-477",
       "Artículo 477."
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
     ]
   ],
   "oficialia": [
@@ -14877,6 +15213,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-21",
       "Artículo 21. Procedimiento del almacenamiento público."
+    ],
+    [
+      "BOE-A-2015-13485",
+      "title4",
+      "art-27",
+      "Artículo 27. Excedencia voluntaria por interés particul"
     ]
   ],
   "ofreciese": [
@@ -15057,6 +15399,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title12",
       "art-210",
       "Artículo 210. Interposición del recurso."
+    ],
+    [
+      "BOE-A-1994-17681",
+      "title2",
+      "art-6",
+      "Artículo 6. Prohibiciones."
     ]
   ],
   "ofrecerla": [
@@ -15177,6 +15525,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-85",
       "Artículo 85. Planes de ahorro y eficiencia energética."
+    ],
+    [
+      "BOE-A-2015-9734",
+      "title3",
+      "art-10",
+      "Artículo 10. Oferta formativa para trabajadores ocupado"
+    ],
+    [
+      "BOE-A-2015-9734",
+      "title3",
+      "art-11",
+      "Artículo 11. Oferta formativa para trabajadores desempl"
     ]
   ],
   "ofenda": [
@@ -15397,6 +15757,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title7",
       "art-63",
       "Artículo 63. Incoación."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-305",
+      "Artículo 305. Publicidad formal de los datos de la soci"
     ]
   ],
   "ofrecimientos": [
@@ -15569,6 +15935,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title32",
       "art-1619",
       "Artículo 1619."
+    ],
+    [
+      "BOE-A-1983-19755",
+      "title1",
+      "art-16",
+      "Artículo 16. Análisis."
     ]
   ],
   "oficioso": [
@@ -15577,6 +15949,14 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title41",
       "art-1889",
       "Artículo 1889."
+    ]
+  ],
+  "ofrecieren": [
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-123",
+      "Artículo 123. Restricciones a la libre transmisibilidad"
     ]
   ]
 };

@@ -43,6 +43,12 @@ window.BOE_SEARCH_SHARDS["sp"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-9",
+      "Artículo 9. Arbitrio sobre Importaciones y Entregas de "
     ]
   ],
   "spas": [
@@ -99,6 +105,14 @@ window.BOE_SEARCH_SHARDS["sp"] = {
       "title6",
       "art-18",
       "Artículo 18. Universidades, entidades y empresas basada"
+    ]
+  ],
+  "sparus": [
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-9",
+      "Artículo 9. Arbitrio sobre Importaciones y Entregas de "
     ]
   ]
 };

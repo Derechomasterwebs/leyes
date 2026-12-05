@@ -811,6 +811,96 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title4",
       "art-66",
       "Artículo 66. Organización interna de los auditores de c"
+    ],
+    [
+      "BOE-A-2003-17448",
+      "title1",
+      "art-7",
+      "Artículo 7. Contenido de las retribuciones variables."
+    ],
+    [
+      "BOE-A-2026-12036",
+      "title4",
+      "art-12",
+      "Artículo 12. Composición del Consejo Rector."
+    ],
+    [
+      "BOE-A-2026-12036",
+      "title4",
+      "art-22",
+      "Artículo 22. Funciones y organización de la CNEAI."
+    ],
+    [
+      "BOE-A-2026-12036",
+      "title4",
+      "art-23",
+      "Artículo 23. Funciones y organización de la CNEAT."
+    ],
+    [
+      "BOE-A-2000-544",
+      "title3",
+      "art-35",
+      "Artículo 35. Menores no acompañados."
+    ],
+    [
+      "BOE-A-1980-1564",
+      "title2",
+      "articulo-octavo",
+      "Artículo octavo."
+    ],
+    [
+      "BOE-A-1957-7537",
+      "title6",
+      "articulo-noventa-y-siete",
+      "Artículo noventa y siete."
+    ],
+    [
+      "BOE-A-1966-20178",
+      "title2",
+      "art-6",
+      "Artículo 6. Gestión."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title6",
+      "art-424",
+      "Artículo 424. Periodicidad."
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-1943-7181",
+      "title4",
+      "articulo-dieciocho",
+      "Artículo dieciocho."
+    ],
+    [
+      "BOE-A-1943-7181",
+      "title8",
+      "articulo-sesenta-y-tres",
+      "Artículo sesenta y tres."
+    ],
+    [
+      "BOE-A-1943-7181",
+      "title10",
+      "articulo-setenta-y-ocho",
+      "Artículo setenta y ocho."
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title2",
+      "art-6",
+      "Artículo 6. Tráficos regulares de personas."
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title5",
+      "art-20",
+      "Artículo 20. Incentivos económicos regionales."
     ]
   ],
   "oida": [
@@ -1215,6 +1305,66 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title1",
       "art-8",
       "Artículo 8. Presidente."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-115",
+      "Artículo 115. Modificación de la Ley 10/1990, de 15 de "
+    ],
+    [
+      "BOE-A-2026-12036",
+      "title4",
+      "art-12",
+      "Artículo 12. Composición del Consejo Rector."
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-1973-208",
+      "title3",
+      "art-34",
+      "Artículo 34."
+    ],
+    [
+      "BOE-A-1943-7181",
+      "title4",
+      "articulo-dieciocho",
+      "Artículo dieciocho."
+    ],
+    [
+      "BOE-A-1943-7181",
+      "title6",
+      "articulo-cuarenta-y-uno",
+      "Artículo cuarenta y uno."
+    ],
+    [
+      "BOE-A-1943-7181",
+      "title8",
+      "articulo-sesenta",
+      "Artículo sesenta."
+    ],
+    [
+      "BOE-A-1943-7181",
+      "title8",
+      "articulo-sesenta-y-cuatro",
+      "Artículo sesenta y cuatro."
+    ],
+    [
+      "BOE-A-1943-7181",
+      "title10",
+      "articulo-setenta-y-cuatro",
+      "Artículo setenta y cuatro."
+    ],
+    [
+      "BOE-A-1943-7181",
+      "title11",
+      "articulo-ochenta",
+      "Artículo ochenta."
     ]
   ],
   "oidos": [
@@ -1601,6 +1751,36 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title6",
       "art-308",
       "Artículo 308."
+    ],
+    [
+      "BOE-A-2026-12036",
+      "title4",
+      "art-18",
+      "Artículo 18. Funciones de la Dirección."
+    ],
+    [
+      "BOE-A-2000-544",
+      "title2",
+      "art-6",
+      "Artículo 6. Participación pública."
+    ],
+    [
+      "BOE-A-1957-7537",
+      "title1",
+      "articulo-cuarto",
+      "Artículo cuarto."
+    ],
+    [
+      "BOE-A-1999-23750",
+      "title6",
+      "art-36",
+      "Artículo 36. El Director."
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
     ]
   ],
   "oidas": [
@@ -2071,6 +2251,48 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title3",
       "art-13",
       "Artículo 13. Elaboración y aprobación."
+    ],
+    [
+      "BOE-A-2000-544",
+      "title3",
+      "art-35-quater",
+      "Artículo 35 quáter. Plan de respuesta solidaria ante la"
+    ],
+    [
+      "BOE-A-2024-11858",
+      "title3",
+      "art-18",
+      "Artículo 18. Comisiones organizadoras."
+    ],
+    [
+      "BOE-A-2024-11858",
+      "title5",
+      "art-30",
+      "Artículo 30. Calificación de la prueba de acceso para p"
+    ],
+    [
+      "BOE-A-1985-26831",
+      "title5",
+      "articulo-sesenta-y-dos-normas-para-el-seguimiento-y-control-",
+      "Artículo sesenta y dos. Normas para el seguimiento y co"
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-1986-33382",
+      "title6",
+      "art-65",
+      "Artículo 65. Normas para el pago y el control de la ges"
+    ],
+    [
+      "BOE-A-1986-33382",
+      "title7",
+      "art-74",
+      "Artículo 74. Módulo económico de distribución de fondos"
     ]
   ],
   "oicvm": [
@@ -2415,6 +2637,12 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title2",
       "art-51",
       "Artículo 51"
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
     ]
   ],
   "oiga": [

@@ -1019,6 +1019,36 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "articulo-unico",
       "Artículo único."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-25",
+      "Artículo 25. Precios privados por servicios y actividad"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title4",
+      "art-66",
+      "Artículo 66. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2000-544",
+      "title4",
+      "art-61",
+      "Artículo 61. Medidas cautelares."
+    ],
+    [
+      "BOE-A-1985-26831",
+      "title3",
+      "articulo-treinta-y-nueve-cuantia-y-destino-de-los-mismos",
+      "Artículo treinta y nueve. Cuantía y destino de los mism"
+    ],
+    [
+      "BOE-A-1986-33382",
+      "title4",
+      "art-37",
+      "Artículo 37. Cuantía y destino de los mismos."
     ]
   ],
   "aval": [
@@ -1879,6 +1909,48 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-65",
       "Artículo 65. Garantía financiera."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title4",
+      "art-74",
+      "Artículo 74. Modificación del texto articulado de la Le"
+    ],
+    [
+      "BOE-A-2006-20843",
+      "title1",
+      "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo segundo. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2006-20843",
+      "title1",
+      "articulo-quinto-modificacion-de-la-ley-58-2003-de-17-de-dici",
+      "Artículo quinto. Modificación de la Ley 58/2003, de 17 "
+    ],
+    [
+      "BOE-A-2007-21491",
+      "title1",
+      "art-4",
+      "Artículo 4. Contrato."
+    ],
+    [
+      "BOE-A-2007-21491",
+      "title1",
+      "art-5",
+      "Artículo 5. Garantías."
+    ],
+    [
+      "BOE-A-1985-26831",
+      "title3",
+      "articulo-treinta-y-nueve-cuantia-y-destino-de-los-mismos",
+      "Artículo treinta y nueve. Cuantía y destino de los mism"
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title6",
+      "art-41",
+      "Artículo 41. Procedimiento de inscripción de las entida"
     ]
   ],
   "avanzada": [
@@ -2963,6 +3035,30 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-11",
       "Artículo 11. Periodo mínimo de adhesión."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title4",
+      "art-113",
+      "Artículo 113. Retirada total o parcial de solicitudes d"
+    ],
+    [
+      "BOE-A-1957-7537",
+      "title5",
+      "articulo-setenta-y-uno",
+      "Artículo setenta y uno."
+    ],
+    [
+      "BOE-A-1957-7537",
+      "title5",
+      "articulo-setenta-y-dos",
+      "Artículo setenta y dos."
+    ],
+    [
+      "BOE-A-1973-208",
+      "title3",
+      "art-44",
+      "Artículo 44."
     ]
   ],
   "avalen": [
@@ -3673,6 +3769,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-2003-10524",
+      "title3",
+      "art-14",
+      "Artículo 14. Plan de transparencia judicial."
     ]
   ],
   "avalista": [
@@ -4151,6 +4253,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-22",
       "Artículo 22. Rendición de cuentas ante las Cortes Gener"
+    ],
+    [
+      "BOE-A-2025-20695",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2002-14722",
+      "title6",
+      "art-18",
+      "Artículo 18. Comité de seguimiento de las medidas de ac"
     ]
   ],
   "averias": [
@@ -5257,6 +5371,36 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title6",
       "art-61",
       "Artículo 61. Límites generales y agotamiento del derech"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title4",
+      "art-82",
+      "Artículo 82. Modificación de la Ley 4/1990, de 29 de ju"
+    ],
+    [
+      "BOE-A-2003-15695",
+      "title2",
+      "art-3",
+      "Artículo 3. Supuestos obligatorios de lavado, desgasifi"
+    ],
+    [
+      "BOE-A-1985-26831",
+      "title4",
+      "articulo-cincuenta-y-cuatro-tasas-y-tributos-parafiscales",
+      "Artículo cincuenta y cuatro. Tasas y Tributos Parafisca"
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title2",
+      "art-4",
+      "Artículo 4. Principios de continuidad territorial y lib"
+    ],
+    [
+      "BOE-A-1986-33382",
+      "title5",
+      "art-57",
+      "Artículo 57. Tasas y tributos parafiscales."
     ]
   ],
   "avanzado": [
@@ -5463,6 +5607,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 43/1995, de 27 de di"
     ]
   ],
   "avanzar": [
@@ -5821,6 +5971,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-127",
       "Artículo 127. Costas del procedimiento."
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
     ]
   ],
   "avenidas": [
@@ -6461,6 +6617,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-34",
       "Artículo 34. Presupuestos."
+    ],
+    [
+      "BOE-A-2017-7769",
+      "title1",
+      "art-3",
+      "Artículo 3. Acciones formativas y áreas prioritarias."
     ]
   ],
   "avanzados": [
@@ -6673,6 +6835,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title6",
       "art-37",
       "Artículo 37. Transformación digital, agilidad y trabajo"
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title5",
+      "art-23",
+      "Artículo 23. Formación profesional."
     ]
   ],
   "avisar": [
@@ -7003,6 +7171,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-148",
       "Artículo 148."
+    ],
+    [
+      "BOE-A-1999-23750",
+      "title4",
+      "art-22",
+      "Artículo 22. Ficheros de las Fuerzas y Cuerpos de Segur"
     ]
   ],
   "averiguar": [
@@ -7095,6 +7269,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title5",
       "art-96",
       "Artículo 96. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-1973-208",
+      "title7",
+      "art-134",
+      "Artículo 134."
     ]
   ],
   "avalistas": [
@@ -7299,6 +7479,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title19",
       "art-482",
       "Artículo 482."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-209",
+      "Artículo 209. Circunstancias de la primera inscripción "
     ]
   ],
   "avaluos": [
@@ -7537,6 +7723,42 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-10",
       "Artículo 10. Gestión de los episodios de avenidas e inu"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title4",
+      "art-104",
+      "Artículo 104. Alcance de la solicitud única y sujetos q"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-14",
+      "Artículo 14. Modificación de las tasas del Boletín Ofic"
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title6",
+      "art-420",
+      "Artículo 420. Secciones del boletín."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title6",
+      "art-422",
+      "Artículo 422. Sección 2.ª: Anuncios."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title6",
+      "art-426",
+      "Artículo 426. Régimen económico."
+    ],
+    [
+      "BOE-A-1973-208",
+      "title4",
+      "art-59",
+      "Artículo 59."
     ]
   ],
   "avisado": [
@@ -7569,6 +7791,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title5",
       "art-129",
       "Artículo 129. Obligación de auxilio."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title4",
+      "art-113",
+      "Artículo 113. Retirada total o parcial de solicitudes d"
     ]
   ],
   "averia": [
@@ -8217,6 +8445,78 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title2",
+      "art-9",
+      "Artículo 9. Consideraciones sobre la subvencionabilidad"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-31",
+      "Artículo 31. Beneficiarios y descripción de la práctica"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-45",
+      "Artículo 45. Agroecología: Ecorrégimen de espacios de b"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-122",
+      "Artículo 122. Modificación de la Ley 4/1989, de 27 de m"
+    ],
+    [
+      "BOE-A-2022-9380",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2022-9380",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-9380",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-9380",
+      "title3",
+      "art-7",
+      "Artículo 7. Requisitos zootécnicos, sanitarios y de tra"
+    ],
+    [
+      "BOE-A-2022-9380",
+      "title3",
+      "art-8",
+      "Artículo 8. Registro de establecimientos de productos r"
+    ],
+    [
+      "BOE-A-2022-9380",
+      "title3",
+      "art-9",
+      "Artículo 9. Requisitos adicionales en materia de trazab"
+    ],
+    [
+      "BOE-A-2022-9380",
+      "title4",
+      "art-11",
+      "Artículo 11. Registro de distribuidores."
+    ],
+    [
+      "BOE-A-1978-20828",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
     ]
   ],
   "avocarlas": [
@@ -8309,6 +8609,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-29",
       "Artículo 29. Aval genérico."
+    ],
+    [
+      "BOE-A-1985-26831",
+      "title3",
+      "articulo-treinta-y-nueve-cuantia-y-destino-de-los-mismos",
+      "Artículo treinta y nueve. Cuantía y destino de los mism"
+    ],
+    [
+      "BOE-A-1986-33382",
+      "title4",
+      "art-37",
+      "Artículo 37. Cuantía y destino de los mismos."
     ]
   ],
   "avise": [
@@ -8461,6 +8773,24 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-118",
+      "Artículo 118. Declaración de interés general de obras h"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-119",
+      "Artículo 119. Declaración de urgente ocupación de deter"
+    ],
+    [
+      "BOE-A-1943-7181",
+      "title3",
+      "articulo-doce",
+      "Artículo doce."
     ]
   ],
   "averiguando": [
@@ -8931,6 +9261,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-126-quinquies",
       "Artículo 126 quinquies. Conservación, mantenimiento e i"
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title6",
+      "art-31",
+      "Artículo 31. Ámbito subjetivo de aplicación de la Zona "
     ]
   ],
   "avd": [
@@ -9003,6 +9339,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-2",
       "Artículo 2. Medidas de apoyo a través del seguro agrari"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-64",
+      "Artículo 64. Objeto, ámbito de aplicación y dotación."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-65",
+      "Artículo 65. Beneficiarios y requisitos."
     ]
   ],
   "avicolas": [
@@ -9025,6 +9373,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title5",
       "art-73",
       "Artículo 73. Reducción del precio de abonos y títulos m"
+    ],
+    [
+      "BOE-A-2026-12516",
+      "title1",
+      "art-2",
+      "Artículo 2. Reducción del precio del billete para jóven"
     ]
   ],
   "avalanchas": [
@@ -9161,6 +9515,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-20",
       "Artículo 20. Sistema de formación de especialistas."
+    ],
+    [
+      "BOE-A-2017-7769",
+      "title3",
+      "art-22",
+      "Artículo 22. Programas de cualificación y reconocimient"
     ]
   ],
   "avisador": [
@@ -9185,6 +9545,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-8",
       "Artículo 8. Aprobación de los Programas de Cría."
+    ],
+    [
+      "BOE-A-2022-9380",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "avituallados": [
@@ -9229,6 +9595,14 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-20",
       "Artículo 20."
+    ]
+  ],
+  "avifauna": [
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-44",
+      "Artículo 44. Ecorrégimen de Agroecología: espacios de b"
     ]
   ]
 };

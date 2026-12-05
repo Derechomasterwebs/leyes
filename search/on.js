@@ -691,6 +691,198 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title2",
       "art-12",
       "Artículo 12. Mandato."
+    ],
+    [
+      "BOE-A-2026-12711",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-2650-1979-de-",
+      "Artículo primero. Modificación del Real Decreto 2650/19"
+    ],
+    [
+      "BOE-A-2026-12711",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-7-1997-de-10-",
+      "Artículo segundo. Modificación del Real Decreto 7/1997,"
+    ],
+    [
+      "BOE-A-2026-12711",
+      "title1",
+      "articulo-tercero-modificacion-del-real-decreto-577-1997-de-1",
+      "Artículo tercero. Modificación del Real Decreto 577/199"
+    ],
+    [
+      "BOE-A-2026-12711",
+      "title1",
+      "articulo-septimo-modificacion-del-reglamento-general-de-la-s",
+      "Artículo séptimo. Modificación del Reglamento General d"
+    ],
+    [
+      "BOE-A-2026-12711",
+      "title1",
+      "articulo-octavo-modificacion-del-real-decreto-464-2011-de-1-",
+      "Artículo octavo. Modificación del Real Decreto 464/2011"
+    ],
+    [
+      "BOE-A-2026-12711",
+      "title1",
+      "articulo-decimocuarto-modificacion-del-real-decreto-697-2022",
+      "Artículo decimocuarto. Modificación del Real Decreto 69"
+    ],
+    [
+      "BOE-A-2026-12711",
+      "title2",
+      "articulo-decimoquinto-modificacion-del-real-decreto-184-2008",
+      "Artículo decimoquinto. Modificación del Real Decreto 18"
+    ],
+    [
+      "BOE-A-2026-12711",
+      "title2",
+      "articulo-decimosexto-modificacion-del-real-decreto-1072-2014",
+      "Artículo decimosexto. Modificación del Real Decreto 107"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-8",
+      "Artículo 8. Impuesto General Indirecto Canario."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-29",
+      "Artículo 29. Tasa por inspecciones y controles veterina"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title4",
+      "art-66",
+      "Artículo 66. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-106",
+      "Artículo 106. Modificación de la Ley 24/1998, de 13 de "
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-115",
+      "Artículo 115. Modificación de la Ley 10/1990, de 15 de "
+    ],
+    [
+      "BOE-A-2022-22684",
+      "title1",
+      "art-3",
+      "Artículo 3. Impuesto Temporal de Solidaridad de las Gra"
+    ],
+    [
+      "BOE-A-2006-20843",
+      "title1",
+      "articulo-quinto-modificacion-de-la-ley-58-2003-de-17-de-dici",
+      "Artículo quinto. Modificación de la Ley 58/2003, de 17 "
+    ],
+    [
+      "BOE-A-1980-1564",
+      "title3",
+      "articulo-once",
+      "Artículo once."
+    ],
+    [
+      "BOE-A-1980-1564",
+      "title3",
+      "articulo-doce",
+      "Artículo doce."
+    ],
+    [
+      "BOE-A-1980-1564",
+      "title6",
+      "articulo-diecinueve",
+      "Artículo diecinueve."
+    ],
+    [
+      "BOE-A-1957-7537",
+      "title2",
+      "articulo-once",
+      "Artículo once."
+    ],
+    [
+      "BOE-A-1966-20178",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
+    ],
+    [
+      "BOE-A-1985-26831",
+      "title1",
+      "articulo-uno-de-los-creditos-iniciales-del-sector-publico-es",
+      "Artículo uno. De los créditos iniciales del Sector Públ"
+    ],
+    [
+      "BOE-A-1985-26831",
+      "title2",
+      "articulo-once-aumento-de-retribuciones-del-personal-al-servi",
+      "Artículo once. Aumento de retribuciones del personal al"
+    ],
+    [
+      "BOE-A-1985-26831",
+      "title2",
+      "articulo-veintiuno-requisitos-para-la-modificacion-de-retrib",
+      "Artículo veintiuno. Requisitos para la modificación de "
+    ],
+    [
+      "BOE-A-1977-27160",
+      "title1",
+      "articulo-decimosexto",
+      "Artículo decimosexto."
+    ],
+    [
+      "BOE-A-1977-27160",
+      "title1",
+      "articulo-decimoseptimo",
+      "Artículo decimoséptimo."
+    ],
+    [
+      "BOE-A-1977-27160",
+      "title1",
+      "articulo-decimonoveno",
+      "Artículo decimonoveno."
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-1943-7181",
+      "title3",
+      "articulo-once",
+      "Artículo once."
+    ],
+    [
+      "BOE-A-1978-20828",
+      "title2",
+      "articulo-once",
+      "Artículo once."
+    ],
+    [
+      "BOE-A-1986-33382",
+      "title2",
+      "art-26",
+      "Artículo 26. Relaciones de puestos de trabajo."
+    ],
+    [
+      "BOE-A-1986-33382",
+      "title4",
+      "art-38",
+      "Artículo 38. Límite y clase de la autorización."
     ]
   ],
   "onerosos": [
@@ -1397,6 +1589,24 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title3",
       "art-7",
       "Artículo 7. Transmisión o licencia sin titularidad o fa"
+    ],
+    [
+      "BOE-A-2022-9380",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-20843",
+      "title2",
+      "articulo-sexto-modificacion-de-la-ley-de-28-de-mayo-de-1862-",
+      "Artículo sexto. Modificación de la Ley de 28 de mayo de"
+    ],
+    [
+      "BOE-A-2006-20843",
+      "title2",
+      "articulo-septimo-modificacion-de-la-ley-hipotecaria-de-8-de-",
+      "Artículo séptimo. Modificación de la Ley Hipotecaria, d"
     ]
   ],
   "onerosas": [
@@ -1573,6 +1783,30 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title3",
       "art-13",
       "Artículo 13. Recursos del FONPRODE."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2006-20843",
+      "title2",
+      "articulo-octavo-modificacion-de-la-ley-24-1988-de-28-de-juli",
+      "Artículo octavo. Modificación de la Ley 24/1988, de 28 "
+    ],
+    [
+      "BOE-A-1943-7181",
+      "title1",
+      "articulo-quinto",
+      "Artículo quinto."
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title5",
+      "art-25",
+      "Artículo 25. Incentivos a la inversión."
     ]
   ],
   "onzas": [
@@ -1757,6 +1991,18 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-2006-20843",
+      "title2",
+      "articulo-octavo-modificacion-de-la-ley-24-1988-de-28-de-juli",
+      "Artículo octavo. Modificación de la Ley 24/1988, de 28 "
     ]
   ],
   "onomastica": [
@@ -2179,6 +2425,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title5",
       "art-59",
       "Artículo 59. Autorización para la puesta en servicio."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-109",
+      "Artículo 109. Modificación de la Ley 41/1995, de 22 de "
     ]
   ],
   "ondeara": [
@@ -2241,6 +2493,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title1",
       "art-6",
       "Artículo 6. Determinación de agrupación de partidos jud"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
     ]
   ],
   "ongd": [
@@ -2407,6 +2665,38 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "onobrychis": [
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-48",
+      "Artículo 48. Objeto, ámbito de aplicación y dotación."
+    ]
+  ],
+  "ons": [
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-121",
+      "Artículo 121. Modificación de la Ley 15/2002, de 1 de j"
+    ]
+  ],
+  "onza": [
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-121",
+      "Artículo 121. Modificación de la Ley 15/2002, de 1 de j"
+    ]
+  ],
+  "onomastico": [
+    [
+      "BOE-A-1957-7537",
+      "title5",
+      "articulo-cincuenta-y-cuatro",
+      "Artículo cincuenta y cuatro."
     ]
   ]
 };

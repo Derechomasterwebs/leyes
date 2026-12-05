@@ -105,6 +105,30 @@ window.BOE_SEARCH_SHARDS["44"] = {
       "title4",
       "art-29",
       "Artículo 29. Suplementos de crédito en el Ministerio de"
+    ],
+    [
+      "BOE-A-2026-12516",
+      "title1",
+      "art-2",
+      "Artículo 2. Reducción del precio del billete para jóven"
+    ],
+    [
+      "BOE-A-2026-12516",
+      "title1",
+      "art-3",
+      "Artículo 3. Reducción del precio del billete para jóven"
+    ],
+    [
+      "BOE-A-2026-12516",
+      "title1",
+      "art-4",
+      "Artículo 4. Reducción del precio del billete para jóven"
+    ],
+    [
+      "BOE-A-2026-12516",
+      "title2",
+      "art-6",
+      "Artículo 6. Reducción del precio del Pase Interrail par"
     ]
   ]
 };

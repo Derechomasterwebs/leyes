@@ -4041,6 +4041,30 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-200",
       "Artículo 200. Estatutos u ordenanza de las Comunidades "
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-17",
+      "Artículo 17. Objeto y asignación financiera."
+    ],
+    [
+      "BOE-A-2015-9734",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios del sistema."
+    ],
+    [
+      "BOE-A-2017-7769",
+      "title1",
+      "art-8",
+      "Artículo 8. Financiación de las acciones formativas."
+    ],
+    [
+      "BOE-A-2022-5521",
+      "title1",
+      "art-7",
+      "Artículo 7. Objetivos."
     ]
   ],
   "equivalencia": [
@@ -5149,6 +5173,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-10",
       "Artículo 10. Auditores de cuentas autorizados en otros "
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 29/1987, de 18 de di"
+    ],
+    [
+      "BOE-A-2006-20843",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del Texto Refundido de l"
     ]
   ],
   "equidad": [
@@ -6021,6 +6057,24 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title8",
       "art-30",
       "Artículo 30. Remisión de información a la Comisión Naci"
+    ],
+    [
+      "BOE-A-2022-5521",
+      "title1",
+      "art-25",
+      "Artículo 25. Atención a las diferencias individuales."
+    ],
+    [
+      "BOE-A-2002-14722",
+      "title3",
+      "art-7",
+      "Artículo 7. Comité Técnico Nacional de Coordinación de "
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
     ]
   ],
   "equivaldran": [
@@ -7281,6 +7335,36 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-19",
       "Artículo 19. Infraestructura de la calidad."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2024-11858",
+      "title3",
+      "art-11",
+      "Artículo 11. Características generales de la prueba."
+    ],
+    [
+      "BOE-A-1985-26831",
+      "title2",
+      "articulo-diecisiete-retribuciones-del-personal-de-la-segurid",
+      "Artículo diecisiete. Retribuciones del personal de la S"
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title5",
+      "art-25-bis",
+      "Artículo 25 bis. Fomento de la cultura."
+    ],
+    [
+      "BOE-A-1986-33382",
+      "title2",
+      "art-19",
+      "Artículo 19. Retribuciones del personal de la Seguridad"
     ]
   ],
   "equivalentes": [
@@ -8607,6 +8691,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-29",
       "Artículo 29. Tasa de seguridad del transporte ferroviar"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-26",
+      "Artículo 26. Modificación del artículo 29 de la Ley 24/"
     ]
   ],
   "equipamiento": [
@@ -9485,6 +9575,30 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-7",
       "Artículo 7. Material militar, policial y de doble uso."
+    ],
+    [
+      "BOE-A-2026-12711",
+      "title1",
+      "articulo-decimosegundo-modificacion-del-estatuto-del-organis",
+      "Artículo decimosegundo. Modificación del Estatuto del o"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-8",
+      "Artículo 8. Impuesto General Indirecto Canario."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title4",
+      "art-72",
+      "Artículo 72. Modificación de la Ley 26/1999, de 9 de ju"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
     ]
   ],
   "equilibrado": [
@@ -10753,6 +10867,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-46",
       "Artículo 46. Limitaciones para el reconocimiento de los"
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-1986-33382",
+      "title3",
+      "art-36",
+      "Artículo 36. Limitaciones para el reconocimiento de com"
     ]
   ],
   "equitativo": [
@@ -11079,6 +11205,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-6",
       "Artículo 6. Cuadro Nacional de Atribución de Frecuencia"
+    ],
+    [
+      "BOE-A-2003-10524",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación de la ley."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-109",
+      "Artículo 109. Modificación de la Ley 41/1995, de 22 de "
     ]
   ],
   "equiparada": [
@@ -11257,6 +11395,36 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-19",
       "Artículo 19. Definición, contenido y estructura del pro"
+    ],
+    [
+      "BOE-A-2024-11858",
+      "title3",
+      "art-14",
+      "Artículo 14. Calificación de la prueba de acceso."
+    ],
+    [
+      "BOE-A-2024-11858",
+      "title3",
+      "art-15",
+      "Artículo 15. Cálculo de la calificación de acceso a la "
+    ],
+    [
+      "BOE-A-2024-11858",
+      "title4",
+      "art-22",
+      "Artículo 22. Procedimientos de admisión de quienes haya"
+    ],
+    [
+      "BOE-A-2024-11858",
+      "title5",
+      "art-30",
+      "Artículo 30. Calificación de la prueba de acceso para p"
+    ],
+    [
+      "BOE-A-2024-11858",
+      "title5",
+      "art-35",
+      "Artículo 35. Calificación de la prueba de acceso para p"
     ]
   ],
   "equivalencias": [
@@ -11463,6 +11631,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title6",
       "art-308",
       "Artículo 308."
+    ],
+    [
+      "BOE-A-2026-12036",
+      "title4",
+      "art-19",
+      "Artículo 19. Organización administrativa de ANECA, O.A."
+    ],
+    [
+      "BOE-A-2024-11858",
+      "title6",
+      "art-45",
+      "Artículo 45. Admisión de estudiantes con estudios unive"
     ]
   ],
   "equiparable": [
@@ -11561,6 +11741,24 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-4",
       "Artículo 4. Titulares de los derechos."
+    ],
+    [
+      "BOE-A-1999-23750",
+      "title5",
+      "art-33",
+      "Artículo 33. Norma general."
+    ],
+    [
+      "BOE-A-1943-7181",
+      "title4",
+      "articulo-dieciocho",
+      "Artículo dieciocho."
+    ],
+    [
+      "BOE-A-1943-7181",
+      "title6",
+      "articulo-cuarenta-y-seis",
+      "Artículo cuarenta y seis."
     ]
   ],
   "equiparado": [
@@ -12169,6 +12367,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "articulo-veintiseis-normas-particulares-para-la-silicosis",
       "Artículo veintiséis. Normas particulares para la silico"
+    ],
+    [
+      "BOE-A-2000-544",
+      "title2",
+      "art-17",
+      "Artículo 17. Familiares reagrupables."
     ]
   ],
   "equiparados": [
@@ -12525,6 +12729,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-1",
       "Artículo 1."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación del texto refundido de la Ley "
     ]
   ],
   "equiparadas": [
@@ -12591,6 +12801,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-3",
       "Artículo 3. Reglas de determinación de la opción mixta "
+    ],
+    [
+      "BOE-A-1994-17681",
+      "title2",
+      "art-6",
+      "Artículo 6. Prohibiciones."
     ]
   ],
   "equipaje": [
@@ -12915,6 +13131,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
       "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title2",
+      "art-10",
+      "Artículo 10. Telecomunicaciones: precios."
     ]
   ],
   "eqf": [
@@ -12987,6 +13209,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-39",
       "Artículo 39. Etiquetado y envasado."
+    ],
+    [
+      "BOE-A-1957-7537",
+      "title6",
+      "articulo-noventa-y-tres",
+      "Artículo noventa y tres."
     ]
   ],
   "equilibren": [
@@ -13301,6 +13529,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-30",
+      "Artículo 30. Beneficiarios y descripción de la práctica"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-31",
+      "Artículo 31. Beneficiarios y descripción de la práctica"
     ]
   ],
   "equilibrios": [
@@ -13641,6 +13881,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title12",
       "art-207",
       "Artículo 207. Motivos del recurso de casación."
+    ],
+    [
+      "BOE-A-1977-27160",
+      "title1",
+      "articulo-septimo",
+      "Artículo séptimo."
     ]
   ],
   "equivocaciones": [
@@ -13745,6 +13991,60 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-8",
       "Artículo 8. Aprobación de los Programas de Cría."
+    ],
+    [
+      "BOE-A-2022-9380",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2022-9380",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-9380",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-9380",
+      "title2",
+      "art-5",
+      "Artículo 5. Autorización de establecimientos de product"
+    ],
+    [
+      "BOE-A-2022-9380",
+      "title3",
+      "art-6",
+      "Artículo 6. Requisitos zootécnicos, sanitarios y de tra"
+    ],
+    [
+      "BOE-A-2022-9380",
+      "title3",
+      "art-8",
+      "Artículo 8. Registro de establecimientos de productos r"
+    ],
+    [
+      "BOE-A-2022-9380",
+      "title3",
+      "art-9",
+      "Artículo 9. Requisitos adicionales en materia de trazab"
+    ],
+    [
+      "BOE-A-2022-9380",
+      "title3",
+      "art-10",
+      "Artículo 10. Excepciones a los requisitos para la comer"
+    ],
+    [
+      "BOE-A-2022-9380",
+      "title4",
+      "art-11",
+      "Artículo 11. Registro de distribuidores."
     ]
   ],
   "equidistribucion": [
@@ -13783,6 +14083,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title7",
       "art-40",
       "Artículo 40. Valoración del suelo en régimen de equidis"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-104",
+      "Artículo 104. Modificación de la Ley 6/1998, de 13 de a"
     ]
   ],
   "equitativamente": [
@@ -13827,6 +14133,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title6",
       "art-308",
       "Artículo 308."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-125",
+      "Artículo 125. Modificaciones de la Ley 25/1990, de 20 d"
     ]
   ],
   "equitacion": [
@@ -13995,6 +14307,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-9",
       "Artículo 9. Información sanitaria."
+    ],
+    [
+      "BOE-A-2022-9380",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "equinas": [

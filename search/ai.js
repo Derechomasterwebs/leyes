@@ -331,6 +331,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-17448",
+      "title1",
+      "art-5",
+      "Artículo 5. Complemento de destino."
     ]
   ],
   "aire": [
@@ -1793,6 +1799,24 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title2",
       "art-5",
       "Artículo 5. Excepciones a la patentabilidad."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-23",
+      "Artículo 23. Canon por utilización de las infraestructu"
+    ],
+    [
+      "BOE-A-2007-21491",
+      "title1",
+      "art-8",
+      "Artículo 8. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title3",
+      "art-11",
+      "Artículo 11. Precio de la energía."
     ]
   ],
   "aisladamente": [
@@ -1927,6 +1951,18 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title29",
       "art-1452",
       "Artículo 1452."
+    ],
+    [
+      "BOE-A-1985-26831",
+      "title2",
+      "articulo-veintiocho-incremento-de-pensiones-de-clases-pasiva",
+      "Artículo veintiocho. Incremento de pensiones de Clases "
+    ],
+    [
+      "BOE-A-1985-26831",
+      "title2",
+      "articulo-treinta-y-uno-incremento-de-pensiones-de-seguridad-",
+      "Artículo treinta y uno. Incremento de pensiones de Segu"
     ]
   ],
   "aislada": [
@@ -2439,6 +2475,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title4",
       "art-57",
       "Artículo 57. Relaciones con posibles efectos o influenc"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-89",
+      "Artículo 89. Modificación de la Ley 87/1978, de 28 de d"
     ]
   ],
   "aisladas": [
@@ -3119,6 +3161,30 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title5",
       "art-253",
       "Artículo 253. Declaración de vertido simplificada de nú"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-23",
+      "Artículo 23. Canon por utilización de las infraestructu"
+    ],
+    [
+      "BOE-A-2006-20843",
+      "title2",
+      "articulo-decimo-modificacion-del-texto-refundido-de-la-ley-d",
+      "Artículo décimo. Modificación del Texto Refundido de la"
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title3",
+      "art-12",
+      "Artículo 12. Desarrollo energético medio-ambiental."
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title3",
+      "art-13-bis",
+      "Artículo 13 bis. Autoconsumo energético."
     ]
   ],
   "aires": [
@@ -3237,6 +3303,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title4",
       "art-39",
       "Artículo 39. Confirmación de la enfermedad."
+    ],
+    [
+      "BOE-A-1973-208",
+      "title3",
+      "art-25",
+      "Artículo 25."
     ]
   ],
   "airef": [
@@ -3441,6 +3513,14 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title5",
       "art-117",
       "Artículo 117. Cinturones de seguridad y sistemas de ret"
+    ]
+  ],
+  "aitona": [
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
     ]
   ]
 };

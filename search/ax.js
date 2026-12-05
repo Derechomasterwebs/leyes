@@ -14,5 +14,13 @@ window.BOE_SEARCH_SHARDS["ax"] = {
       "art-77",
       "Artículo 77. Determinación del requerimiento de subordi"
     ]
+  ],
+  "axarquia": [
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-119",
+      "Artículo 119. Declaración de urgente ocupación de deter"
+    ]
   ]
 };

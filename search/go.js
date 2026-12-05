@@ -2453,6 +2453,42 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title4",
       "art-67",
       "Artículo 67. Sistema de control de calidad interno."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-9734",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-9734",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios del sistema."
+    ],
+    [
+      "BOE-A-2015-9734",
+      "title4",
+      "art-18",
+      "Artículo 18. Refuerzo del control y la capacidad sancio"
+    ],
+    [
+      "BOE-A-2015-9734",
+      "title5",
+      "art-21",
+      "Artículo 21. Evaluación de la formación: Impacto y efic"
+    ],
+    [
+      "BOE-A-2025-20695",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "gozando": [
@@ -2533,6 +2569,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title5",
       "art-57",
       "Artículo 57."
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
     ]
   ],
   "gozar": [
@@ -2709,6 +2751,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title25",
       "art-1021",
       "Artículo 1021."
+    ],
+    [
+      "BOE-A-1986-33382",
+      "title5",
+      "art-44",
+      "Artículo 44. Deducciones de la cuota."
     ]
   ],
   "gobiernos": [
@@ -3017,6 +3065,18 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title4",
       "art-8",
       "Artículo 8. Principios."
+    ],
+    [
+      "BOE-A-2015-13485",
+      "title4",
+      "art-18",
+      "Artículo 18. Situación de servicios especiales."
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
     ]
   ],
   "goce": [
@@ -3343,6 +3403,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title4",
       "art-121",
       "Artículo 121."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-8",
+      "Artículo 8. Impuesto General Indirecto Canario."
     ]
   ],
   "gozara": [
@@ -3765,6 +3831,18 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title2",
       "art-5",
       "Artículo 5. Naturaleza jurídica."
+    ],
+    [
+      "BOE-A-1973-208",
+      "title6",
+      "art-89",
+      "Artículo 89."
+    ],
+    [
+      "BOE-A-1943-7181",
+      "title6",
+      "articulo-treinta-y-nueve",
+      "Articulo treinta y nueve."
     ]
   ],
   "gozan": [
@@ -4725,6 +4803,24 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title4",
       "art-80",
       "Artículo 80. Autorización para la extracción de áridos."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-8",
+      "Artículo 8. Impuesto General Indirecto Canario."
+    ],
+    [
+      "BOE-A-1957-7537",
+      "title5",
+      "articulo-sesenta-y-seis",
+      "Artículo sesenta y seis."
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
     ]
   ],
   "gob": [
@@ -5181,6 +5277,72 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title2",
       "art-10",
       "Artículo 10. Suscripción de acuerdos con organismos int"
+    ],
+    [
+      "BOE-A-1983-19755",
+      "title1",
+      "art-10",
+      "Artículo 10. Sanciones."
+    ],
+    [
+      "BOE-A-1973-208",
+      "title3",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-1973-208",
+      "title3",
+      "art-20",
+      "Artículo 20."
+    ],
+    [
+      "BOE-A-1973-208",
+      "title3",
+      "art-21",
+      "Artículo 21."
+    ],
+    [
+      "BOE-A-1973-208",
+      "title3",
+      "art-27",
+      "Artículo 27."
+    ],
+    [
+      "BOE-A-1973-208",
+      "title3",
+      "art-30",
+      "Artículo 30."
+    ],
+    [
+      "BOE-A-1973-208",
+      "title4",
+      "art-62",
+      "Artículo 62."
+    ],
+    [
+      "BOE-A-1973-208",
+      "title4",
+      "art-64",
+      "Artículo 64."
+    ],
+    [
+      "BOE-A-1973-208",
+      "title4",
+      "art-70",
+      "Artículo 70."
+    ],
+    [
+      "BOE-A-1973-208",
+      "title4",
+      "art-71",
+      "Artículo 71."
+    ],
+    [
+      "BOE-A-1973-208",
+      "title7",
+      "art-131",
+      "Artículo 131."
     ]
   ],
   "goma": [
@@ -5359,6 +5521,30 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title5",
       "art-79",
       "Artículo 79. Modificación de la Ley 27/1992, de 24 de n"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-19",
+      "Artículo 19. Tasa de aterrizaje."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title3",
+      "art-16",
+      "Artículo 16. Capitalidad y circunscripción de los Regis"
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title6",
+      "art-31",
+      "Artículo 31. Ámbito subjetivo de aplicación de la Zona "
     ]
   ],
   "gondola": [
@@ -5587,6 +5773,24 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-58",
       "Artículo 58."
+    ],
+    [
+      "BOE-A-1973-208",
+      "title3",
+      "art-34",
+      "Artículo 34."
+    ],
+    [
+      "BOE-A-1973-208",
+      "title7",
+      "art-141",
+      "Artículo 141."
+    ],
+    [
+      "BOE-A-1973-208",
+      "title7",
+      "art-146",
+      "Artículo 146."
     ]
   ],
   "gobernadores": [
@@ -5667,6 +5871,72 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-1",
       "Artículo 1."
+    ],
+    [
+      "BOE-A-1983-19755",
+      "title1",
+      "art-10",
+      "Artículo 10. Sanciones."
+    ],
+    [
+      "BOE-A-1973-208",
+      "title3",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-1973-208",
+      "title3",
+      "art-19",
+      "Artículo 19."
+    ],
+    [
+      "BOE-A-1973-208",
+      "title3",
+      "art-21",
+      "Artículo 21."
+    ],
+    [
+      "BOE-A-1973-208",
+      "title3",
+      "art-22",
+      "Artículo 22."
+    ],
+    [
+      "BOE-A-1973-208",
+      "title3",
+      "art-23",
+      "Artículo 23."
+    ],
+    [
+      "BOE-A-1973-208",
+      "title4",
+      "art-63",
+      "Artículo 63."
+    ],
+    [
+      "BOE-A-1973-208",
+      "title4",
+      "art-69",
+      "Artículo 69."
+    ],
+    [
+      "BOE-A-1973-208",
+      "title7",
+      "art-141",
+      "Artículo 141."
+    ],
+    [
+      "BOE-A-1973-208",
+      "title7",
+      "art-142",
+      "Artículo 142."
+    ],
+    [
+      "BOE-A-1973-208",
+      "title7",
+      "art-146",
+      "Artículo 146."
     ]
   ],
   "gorgojo": [
@@ -5797,6 +6067,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title2",
       "art-9",
       "Artículo 9. Actividad."
+    ],
+    [
+      "BOE-A-1973-208",
+      "title6",
+      "art-89",
+      "Artículo 89."
     ]
   ],
   "goa": [
@@ -5929,6 +6205,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title22",
       "art-38-3",
       "Artículo 38. Medidas relativas a las concesiones para r"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
     ]
   ],
   "golpearse": [
@@ -6095,6 +6377,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-2000-544",
+      "title3",
+      "art-40",
+      "Artículo 40. Supuestos específicos de exención de la si"
     ]
   ],
   "gofrado": [
@@ -6111,6 +6399,22 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title2",
       "art-10",
       "Artículo 10. Suscripción de acuerdos con organismos int"
+    ]
+  ],
+  "gotero": [
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-9",
+      "Artículo 9. Arbitrio sobre Importaciones y Entregas de "
+    ]
+  ],
+  "gopar": [
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
     ]
   ]
 };

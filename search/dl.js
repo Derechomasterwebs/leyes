@@ -16,5 +16,13 @@ window.BOE_SEARCH_SHARDS["dl"] = {
       "art-74",
       "Art. 74. Clasificación."
     ]
+  ],
+  "dleciseis": [
+    [
+      "BOE-A-1966-20178",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
+    ]
   ]
 };

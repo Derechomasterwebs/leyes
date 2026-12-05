@@ -205,6 +205,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-192",
       "Artículo 192. Contenido del Registro y código de identi"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación del texto refundido de la Ley "
     ]
   ],
   "historico": [
@@ -2023,6 +2029,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-31",
+      "Artículo 31. Beneficiarios y descripción de la práctica"
     ]
   ],
   "hibrido": [
@@ -2859,6 +2877,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title8",
       "art-28",
       "Artículo 28. Inicio del procedimiento."
+    ],
+    [
+      "BOE-A-2015-13485",
+      "title4",
+      "art-37",
+      "Artículo 37. Situación de reserva."
+    ],
+    [
+      "BOE-A-1994-17681",
+      "title5",
+      "art-22",
+      "Artículo 22. Autorización de la publicidad destinada al"
     ]
   ],
   "hipoteca": [
@@ -4207,6 +4237,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title8",
       "art-54",
       "Artículo 54. Pensión de orfandad y prestación de orfand"
+    ],
+    [
+      "BOE-A-1986-33382",
+      "title5",
+      "art-44",
+      "Artículo 44. Deducciones de la cuota."
     ]
   ],
   "hijos": [
@@ -7307,6 +7343,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2000-544",
+      "title3",
+      "art-35-quinquies",
+      "Artículo 35 quinquies. Criterios de aplicación del Plan"
     ]
   ],
   "historicas": [
@@ -7997,6 +8039,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title23",
       "art-617",
       "Artículo 617."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "higiene": [
@@ -9479,6 +9527,48 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-3",
       "Artículo 3. Encomienda del servicio público de radio y "
+    ],
+    [
+      "BOE-A-2024-11858",
+      "title3",
+      "art-12",
+      "Artículo 12. Estructura de la prueba."
+    ],
+    [
+      "BOE-A-2022-5521",
+      "title1",
+      "art-7",
+      "Artículo 7. Objetivos."
+    ],
+    [
+      "BOE-A-2022-5521",
+      "title1",
+      "art-9",
+      "Artículo 9. Materias comunes."
+    ],
+    [
+      "BOE-A-2022-5521",
+      "title1",
+      "art-10",
+      "Artículo 10. Materias específicas de la modalidad de Ar"
+    ],
+    [
+      "BOE-A-2022-5521",
+      "title1",
+      "art-13",
+      "Artículo 13. Materias específicas de la modalidad de Hu"
+    ],
+    [
+      "BOE-A-1999-23750",
+      "title6",
+      "art-38",
+      "Artículo 38. Consejo Consultivo."
+    ],
+    [
+      "BOE-A-1943-7181",
+      "title8",
+      "articulo-sesenta-y-dos",
+      "Artículo sesenta y dos."
     ]
   ],
   "hidraulica": [
@@ -10315,6 +10405,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title9",
       "art-357",
       "Artículo 357. Definiciones."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-8",
+      "Artículo 8. Impuesto General Indirecto Canario."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-9",
+      "Artículo 9. Arbitrio sobre Importaciones y Entregas de "
     ]
   ],
   "hidraulicas": [
@@ -10887,6 +10989,24 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title9",
       "art-356",
       "Artículo 356. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-118",
+      "Artículo 118. Declaración de interés general de obras h"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-119",
+      "Artículo 119. Declaración de urgente ocupación de deter"
     ]
   ],
   "hidricos": [
@@ -15945,6 +16065,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-122",
       "Artículo 122. Actuaciones posteriores a la adjudicación"
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title3",
+      "art-24",
+      "Artículo 24. Formalidades comunes de los libros."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title3",
+      "art-80",
+      "Artículo 80. Remisión al Reglamento Hipotecario."
     ]
   ],
   "hipotesis": [
@@ -17001,6 +17133,30 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-1-bis",
       "Artículo 1 bis. Definiciones."
+    ],
+    [
+      "BOE-A-2022-5521",
+      "title1",
+      "art-29",
+      "Artículo 29. Documentos e informes de evaluación."
+    ],
+    [
+      "BOE-A-2022-5521",
+      "title1",
+      "art-32",
+      "Artículo 32. Historial académico."
+    ],
+    [
+      "BOE-A-2022-5521",
+      "title1",
+      "art-33",
+      "Artículo 33. Informe personal por traslado."
+    ],
+    [
+      "BOE-A-2006-21409",
+      "title1",
+      "art-13",
+      "Artículo 13. Atención a la diversidad."
     ]
   ],
   "hipotecar": [
@@ -17411,6 +17567,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-31",
       "Artículo 31. Documentación para acreditar la profesiona"
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title3",
+      "art-40",
+      "Artículo 40. Reconstrucción del Registro y rectificació"
     ]
   ],
   "hipotecarias": [
@@ -17617,6 +17779,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title10",
       "art-68",
       "Artículo 68. Expedientes de distribución de beneficios "
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-315",
+      "Artículo 315. Cancelación de la inscripción de la emisi"
     ]
   ],
   "hipotecado": [
@@ -17887,6 +18055,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-20",
       "Artículo 20. Comunicación pública."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-8",
+      "Artículo 8. Impuesto General Indirecto Canario."
     ]
   ],
   "historicamente": [
@@ -18205,6 +18385,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-46",
       "Artículo 46. Seguimiento de los proyectos financiados a"
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
     ]
   ],
   "hitos": [
@@ -18483,6 +18669,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-6",
       "Artículo 6. Subsecretaría de Cultura."
+    ],
+    [
+      "BOE-A-2022-5521",
+      "title1",
+      "art-32",
+      "Artículo 32. Historial académico."
     ]
   ],
   "hidroelectricos": [
@@ -18925,6 +19117,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title7",
       "art-69",
       "Artículo 69. Normas comunes para la presentación y tram"
+    ],
+    [
+      "BOE-A-1973-208",
+      "title6",
+      "art-109",
+      "Artículo 109."
     ]
   ],
   "hipocarbonicos": [
@@ -19225,6 +19423,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title7",
       "art-326-quater",
       "Artículo 326 quáter. Normas sobre toma de muestras."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-198",
+      "Artículo 198. Escritura de aumento de capital social."
     ]
   ],
   "higienicas": [
@@ -22107,6 +22311,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-193",
       "Artículo 193. Características del aprovechamiento y det"
+    ],
+    [
+      "BOE-A-2014-12973",
+      "title3",
+      "art-9",
+      "Artículo 9. Titulares iniciales."
     ]
   ],
   "hilos": [
@@ -22163,6 +22373,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-9",
+      "Artículo 9. Arbitrio sobre Importaciones y Entregas de "
     ]
   ],
   "hidrocarburo": [
@@ -22241,6 +22457,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "articulo-setenta-y-cinco",
       "Artículo setenta y cinco."
+    ],
+    [
+      "BOE-A-2006-20843",
+      "title1",
+      "articulo-quinto-modificacion-de-la-ley-58-2003-de-17-de-dici",
+      "Artículo quinto. Modificación de la Ley 58/2003, de 17 "
     ]
   ],
   "hiciesen": [
@@ -22905,6 +23127,24 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-8",
       "Artículo 8. Aprobación de los Programas de Cría."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-83",
+      "Artículo 83. Objeto, ámbito de aplicación y asignación "
+    ],
+    [
+      "BOE-A-2022-9380",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-9380",
+      "title3",
+      "art-10",
+      "Artículo 10. Excepciones a los requisitos para la comer"
     ]
   ],
   "hibridaciones": [
@@ -23211,6 +23451,42 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-9",
+      "Artículo 9. Arbitrio sobre Importaciones y Entregas de "
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-19",
+      "Artículo 19. Tasa de aterrizaje."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-1966-20178",
+      "title3",
+      "art-10",
+      "Artículo 10. Bases y tipos."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title3",
+      "art-16",
+      "Artículo 16. Capitalidad y circunscripción de los Regis"
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title6",
+      "art-31",
+      "Artículo 31. Ámbito subjetivo de aplicación de la Zona "
     ]
   ],
   "higienica": [
@@ -23451,6 +23727,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-59",
       "Artículo 59. Garantías de idoneidad."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-125",
+      "Artículo 125. Modificaciones de la Ley 25/1990, de 20 d"
     ]
   ],
   "hincapie": [
@@ -24927,6 +25209,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-9",
+      "Artículo 9. Arbitrio sobre Importaciones y Entregas de "
     ]
   ],
   "higienizarse": [
@@ -25471,6 +25759,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title18",
       "art-48-4",
       "Artículo 48. Principales determinaciones de los program"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-119",
+      "Artículo 119. Declaración de urgente ocupación de deter"
     ]
   ],
   "hidrodinamico": [
@@ -26169,6 +26463,28 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ]
+  ],
+  "hidrocar": [
+    [
+      "BOE-A-1966-20178",
+      "title3",
+      "art-10",
+      "Artículo 10. Bases y tipos."
+    ],
+    [
+      "BOE-A-1966-20178",
+      "title3",
+      "art-13",
+      "Artículo 13. Caracteres del canon."
+    ]
+  ],
+  "hidrocarbu": [
+    [
+      "BOE-A-1966-20178",
+      "title3",
+      "art-13",
+      "Artículo 13. Caracteres del canon."
     ]
   ]
 };

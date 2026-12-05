@@ -2369,6 +2369,30 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title5",
       "art-53",
       "Artículo 53. Restablecimiento de derechos."
+    ],
+    [
+      "BOE-A-2006-20843",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-1957-7537",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title5",
+      "art-27",
+      "Artículo 27. Reserva para inversiones en Canarias."
     ]
   ],
   "omitida": [
@@ -2407,6 +2431,18 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title6",
       "art-134",
       "Artículo 134. Información sustancialmente incorrecta o "
+    ],
+    [
+      "BOE-A-2006-20843",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-37-1992-de-28-de-dic",
+      "Artículo tercero. Modificación de la Ley 37/1992, de 28"
+    ],
+    [
+      "BOE-A-1957-7537",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
     ]
   ],
   "omite": [
@@ -2657,6 +2693,18 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title8",
       "art-151",
       "Artículo 151. Tramitación."
+    ],
+    [
+      "BOE-A-2024-22298",
+      "title7",
+      "art-37",
+      "Artículo 37. Circulares y Recomendaciones."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title3",
+      "art-36",
+      "Artículo 36. Redacción de asientos."
     ]
   ],
   "omfn": [

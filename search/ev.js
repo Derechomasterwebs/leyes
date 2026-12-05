@@ -223,6 +223,30 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-19",
       "Artículo 19. Instalaciones existentes que se incorporen"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-101",
+      "Artículo 101. Modificación de la Ley 13/1996, de 30 de "
+    ],
+    [
+      "BOE-A-1985-26831",
+      "title2",
+      "articulo-veintiuno-requisitos-para-la-modificacion-de-retrib",
+      "Artículo veintiuno. Requisitos para la modificación de "
+    ],
+    [
+      "BOE-A-1978-20828",
+      "title2",
+      "articulo-catorce",
+      "Artículo catorce."
+    ],
+    [
+      "BOE-A-1986-33382",
+      "title2",
+      "art-24",
+      "Artículo 24. Requisitos para la modificación de retribu"
     ]
   ],
   "evaluacion": [
@@ -2737,6 +2761,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-253",
       "Artículo 253. Declaración de vertido simplificada de nú"
+    ],
+    [
+      "BOE-A-2006-20843",
+      "title2",
+      "articulo-decimo-modificacion-del-texto-refundido-de-la-ley-d",
+      "Artículo décimo. Modificación del Texto Refundido de la"
+    ],
+    [
+      "BOE-A-1973-208",
+      "title6",
+      "art-98",
+      "Artículo 98."
     ]
   ],
   "evacuaciones": [
@@ -5047,6 +5083,36 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-121",
       "Artículo 121."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación de la Ley 19/1994, de 6 de ju"
+    ],
+    [
+      "BOE-A-2000-544",
+      "title3",
+      "art-31-bis",
+      "Artículo 31 bis. Residencia temporal y trabajo de mujer"
+    ],
+    [
+      "BOE-A-2000-544",
+      "title4",
+      "art-59-bis",
+      "Artículo 59 bis. Víctimas de la trata de seres humanos."
+    ],
+    [
+      "BOE-A-1973-208",
+      "title3",
+      "art-20",
+      "Artículo 20."
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title5",
+      "art-27",
+      "Artículo 27. Reserva para inversiones en Canarias."
     ]
   ],
   "eventos": [
@@ -6119,6 +6185,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-8",
       "Artículo 8. Principios."
+    ],
+    [
+      "BOE-A-2000-544",
+      "title4",
+      "art-63",
+      "Artículo 63. Procedimiento preferente."
     ]
   ],
   "evaluara": [
@@ -6925,6 +6997,30 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-115",
       "Artículo 115. Intercambio de información."
+    ],
+    [
+      "BOE-A-2022-5521",
+      "title1",
+      "art-20",
+      "Artículo 20. Evaluación."
+    ],
+    [
+      "BOE-A-2022-22684",
+      "title1",
+      "art-2",
+      "Artículo 2. Gravamen temporal de entidades de crédito y"
+    ],
+    [
+      "BOE-A-1999-23750",
+      "title5",
+      "art-33",
+      "Artículo 33. Norma general."
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
     ]
   ],
   "evitando": [
@@ -7611,6 +7707,30 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-3",
       "Artículo 3. Encomienda del servicio público de radio y "
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-67",
+      "Artículo 67. Objeto, ámbito de aplicación y dotación."
+    ],
+    [
+      "BOE-A-2000-544",
+      "title4",
+      "art-62-ter",
+      "Artículo 62 ter. Deberes de los extranjeros internados."
+    ],
+    [
+      "BOE-A-2007-21491",
+      "title1",
+      "art-2",
+      "Artículo 2. Comunicaciones comerciales."
+    ],
+    [
+      "BOE-A-1973-208",
+      "title4",
+      "art-66",
+      "Artículo 66."
     ]
   ],
   "eventuales": [
@@ -8369,6 +8489,60 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-29",
       "Artículo 29. Organización del trabajo."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title4",
+      "art-110",
+      "Artículo 110. Sistema de alertas y controles preliminar"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title4",
+      "art-112",
+      "Artículo 112. Modificación y adaptación de las solicitu"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title6",
+      "art-124",
+      "Artículo 124. Mecanismo para el establecimiento de los "
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-127",
+      "Artículo 127. Prestaciones accesorias."
+    ],
+    [
+      "BOE-A-1985-26831",
+      "title2",
+      "articulo-catorce-retribuciones-de-los-funcionarios-eventuale",
+      "Artículo catorce. Retribuciones de los funcionarios eve"
+    ],
+    [
+      "BOE-A-1985-26831",
+      "title2",
+      "articulo-veintidos-contratacion-de-personal-laboral-con-carg",
+      "Artículo veintidós. Contratación de personal laboral co"
+    ],
+    [
+      "BOE-A-1985-26831",
+      "title3",
+      "articulo-cuarenta-y-uno-autorizaciones-globales-y-supuestos-",
+      "Artículo cuarenta y uno. Autorizaciones globales y supu"
+    ],
+    [
+      "BOE-A-1986-33382",
+      "title2",
+      "art-16",
+      "Artículo 16. Retribuciones de los funcionarios eventual"
+    ],
+    [
+      "BOE-A-1986-33382",
+      "title2",
+      "art-25",
+      "Artículo 25. Contratación de personal laboral con cargo"
     ]
   ],
   "eventualidades": [
@@ -8867,6 +9041,30 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-14",
       "Artículo 14. Conformidad de los equipos y de las instal"
+    ],
+    [
+      "BOE-A-2015-13485",
+      "title4",
+      "art-27",
+      "Artículo 27. Excedencia voluntaria por interés particul"
+    ],
+    [
+      "BOE-A-2015-13485",
+      "title4",
+      "art-28",
+      "Artículo 28. Excedencia voluntaria por agrupación famil"
+    ],
+    [
+      "BOE-A-2015-13485",
+      "title4",
+      "art-29",
+      "Artículo 29. Excedencia por cuidado de familiares."
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
     ]
   ],
   "evaluativo": [
@@ -10261,6 +10459,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-69",
       "Artículo 69. Archivo de auditoría y documentación del t"
+    ],
+    [
+      "BOE-A-1957-7537",
+      "title6",
+      "articulo-noventa-y-tres",
+      "Artículo noventa y tres."
+    ],
+    [
+      "BOE-A-1957-7537",
+      "title6",
+      "articulo-noventa-y-cuatro",
+      "Artículo noventa y cuatro."
     ]
   ],
   "evaluaran": [
@@ -10557,6 +10767,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-45",
       "Artículo 45. Gestión de riesgos."
+    ],
+    [
+      "BOE-A-2006-21409",
+      "title1",
+      "art-9",
+      "Artículo 9. Evaluación."
     ]
   ],
   "evaluaciones": [
@@ -11701,6 +11917,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-23",
       "Artículo 23. Especificidades de los tipos de programas "
+    ],
+    [
+      "BOE-A-2000-544",
+      "title5",
+      "art-67",
+      "Artículo 67. Coordinación de los órganos de la Administ"
     ]
   ],
   "evaluada": [
@@ -12093,6 +12315,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-34",
       "Artículo 34. Obligación de información de los organismo"
+    ],
+    [
+      "BOE-A-2017-7769",
+      "title3",
+      "art-22",
+      "Artículo 22. Programas de cualificación y reconocimient"
     ]
   ],
   "evaluarse": [
@@ -12179,6 +12407,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-25",
       "Artículo 25. Requisitos de los organismos notificados."
+    ],
+    [
+      "BOE-A-2003-15695",
+      "title2",
+      "art-5",
+      "Artículo 5. Declaración del titular de las instalacione"
+    ],
+    [
+      "BOE-A-2003-15695",
+      "title3",
+      "art-8",
+      "Artículo 8. Declaración del titular de las instalacione"
     ]
   ],
   "evacuar": [
@@ -12513,6 +12753,30 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title16",
       "art-134",
       "Artículo 134. Derechos y obligaciones del usuario legít"
+    ],
+    [
+      "BOE-A-2017-7769",
+      "title1",
+      "art-7",
+      "Artículo 7. Acreditación de las competencias profesiona"
+    ],
+    [
+      "BOE-A-2024-11858",
+      "title3",
+      "art-13",
+      "Artículo 13. Características básicas de los ejercicios "
+    ],
+    [
+      "BOE-A-2024-11858",
+      "title3",
+      "art-20",
+      "Artículo 20. Revisión de las calificaciones."
+    ],
+    [
+      "BOE-A-2024-11858",
+      "title4",
+      "art-22",
+      "Artículo 22. Procedimientos de admisión de quienes haya"
     ]
   ],
   "evaluables": [
@@ -12647,6 +12911,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title6",
       "art-81",
       "Artículo 81. Informes personales."
+    ],
+    [
+      "BOE-A-2025-20695",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "evacuados": [
@@ -12769,6 +13039,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title8",
       "art-88",
       "Artículo 88. Deslinde."
+    ],
+    [
+      "BOE-A-1983-19755",
+      "title1",
+      "art-16",
+      "Artículo 16. Análisis."
     ]
   ],
   "evacuara": [
@@ -12831,6 +13107,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-14",
       "Artículo 14. Contenido y tramitación del informe técnic"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title4",
+      "art-66",
+      "Artículo 66. Modificación del texto refundido de la Ley"
     ]
   ],
   "evidente": [
@@ -13007,6 +13289,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-242-ter",
       "Artículo 242 ter. Efectos de la aprobación del deslinde"
+    ],
+    [
+      "BOE-A-1957-7537",
+      "title6",
+      "articulo-noventa-y-cinco",
+      "Artículo noventa y cinco."
+    ],
+    [
+      "BOE-A-1994-17681",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos generales."
     ]
   ],
   "evaporada": [
@@ -13329,6 +13623,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-9",
       "Artículo 9. Modalidades de pago de la ayuda."
+    ],
+    [
+      "BOE-A-2015-13485",
+      "title4",
+      "art-38",
+      "Artículo 38. Pase a la situación de reserva con carácte"
+    ],
+    [
+      "BOE-A-1981-6683",
+      "title1",
+      "articulo-tercero",
+      "Artículo tercero."
     ]
   ],
   "evitarla": [
@@ -13375,6 +13681,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-13",
       "Artículo 13. Práctica de la inscripción."
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
     ]
   ],
   "evasion": [
@@ -13715,6 +14027,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-3",
       "Artículo 3. Encomienda del servicio público de radio y "
+    ],
+    [
+      "BOE-A-1999-23750",
+      "title2",
+      "art-9",
+      "Artículo 9. Seguridad de los datos."
     ]
   ],
   "evitarse": [
@@ -14301,6 +14619,36 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-26",
       "Artículo 26. Funciones del tribunal evaluador de la pru"
+    ],
+    [
+      "BOE-A-2026-12036",
+      "title3",
+      "art-5",
+      "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2026-12036",
+      "title4",
+      "art-14",
+      "Artículo 14. Funciones del Consejo Rector."
+    ],
+    [
+      "BOE-A-2026-12036",
+      "title4",
+      "art-18",
+      "Artículo 18. Funciones de la Dirección."
+    ],
+    [
+      "BOE-A-2026-12036",
+      "title4",
+      "art-22",
+      "Artículo 22. Funciones y organización de la CNEAI."
+    ],
+    [
+      "BOE-A-2026-12036",
+      "title4",
+      "art-23",
+      "Artículo 23. Funciones y organización de la CNEAT."
     ]
   ],
   "evitable": [
@@ -14677,6 +15025,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-273-ter",
       "Artículo 273 ter. Contaminación de suelos."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-31",
+      "Artículo 31. Beneficiarios y descripción de la práctica"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title4",
+      "art-111",
+      "Artículo 111. Sistema de comunicación con los beneficia"
     ]
   ],
   "evolucionar": [
@@ -14891,6 +15251,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-6",
       "Artículo 6. Cuadro Nacional de Atribución de Frecuencia"
+    ],
+    [
+      "BOE-A-1973-208",
+      "title3",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "evacuen": [
@@ -15127,6 +15493,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title6",
       "art-29",
       "Artículo 29. Evaluación del riesgo."
+    ],
+    [
+      "BOE-A-2026-12036",
+      "title4",
+      "art-9",
+      "Artículo 9. Órganos de asesoramiento y evaluación."
+    ],
+    [
+      "BOE-A-2026-12036",
+      "title4",
+      "art-18",
+      "Artículo 18. Funciones de la Dirección."
+    ],
+    [
+      "BOE-A-2026-12036",
+      "title4",
+      "art-21",
+      "Artículo 21. Comisiones de Evaluación."
     ]
   ],
   "evaluadores": [
@@ -15417,6 +15801,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-26",
       "Artículo 26. Funciones del tribunal evaluador de la pru"
+    ],
+    [
+      "BOE-A-2017-7769",
+      "title3",
+      "art-22",
+      "Artículo 22. Programas de cualificación y reconocimient"
     ]
   ],
   "evaluarlos": [
@@ -15731,6 +16121,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-19",
       "Artículo 19. Instalaciones existentes que se incorporen"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-106",
+      "Artículo 106. Modificación de la Ley 24/1998, de 13 de "
     ]
   ],
   "evalue": [
@@ -16223,6 +16619,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-11",
       "Artículo 11. Requisitos esenciales de seguridad."
+    ],
+    [
+      "BOE-A-1973-208",
+      "title3",
+      "art-27",
+      "Artículo 27."
     ]
   ],
   "evacuada": [
@@ -16243,6 +16645,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-102",
       "Artículo 102. Cesión de cartera de entidades que operen"
+    ],
+    [
+      "BOE-A-2003-15695",
+      "title2",
+      "art-6",
+      "Artículo 6. Procedimiento general para el lavado interi"
     ]
   ],
   "evidenciar": [
@@ -16507,6 +16915,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos específicos para la autorización"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-29",
+      "Artículo 29. Tasa por inspecciones y controles veterina"
     ]
   ],
   "evaluativos": [
@@ -17173,6 +17587,22 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-7",
       "Artículo 7. Contabilidad y auditoría."
+    ]
+  ],
+  "eventulaes": [
+    [
+      "BOE-A-1991-5287",
+      "title1",
+      "art-4",
+      "Art. 4.º"
+    ]
+  ],
+  "evolucionarse": [
+    [
+      "BOE-A-2017-7769",
+      "title6",
+      "art-38",
+      "Artículo 38. Sistema integrado de información de la for"
     ]
   ]
 };

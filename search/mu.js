@@ -301,6 +301,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-9",
+      "Artículo 9. Arbitrio sobre Importaciones y Entregas de "
     ]
   ],
   "municipal": [
@@ -9291,6 +9297,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-69",
       "Artículo 69. Archivo de auditoría y documentación del t"
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-315",
+      "Artículo 315. Cancelación de la inscripción de la emisi"
     ]
   ],
   "muestre": [
@@ -9763,6 +9775,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-39",
       "Artículo 39. Gestión del conocimiento e innovación."
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
     ]
   ],
   "multilingues": [
@@ -12627,6 +12645,60 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-102",
+      "Artículo 102. Beneficiarios y requisitos generales."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-26",
+      "Artículo 26. Modificación del artículo 29 de la Ley 24/"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-96",
+      "Artículo 96. Sistemas de indemnización de los inversore"
+    ],
+    [
+      "BOE-A-2017-7769",
+      "title2",
+      "art-16",
+      "Artículo 16. Módulos económicos y costes de formación."
+    ],
+    [
+      "BOE-A-2022-22684",
+      "title1",
+      "art-2",
+      "Artículo 2. Gravamen temporal de entidades de crédito y"
+    ],
+    [
+      "BOE-A-2006-20843",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-38-1992-de-28-de-dici",
+      "Artículo cuarto. Modificación de la Ley 38/1992, de 28 "
+    ],
+    [
+      "BOE-A-2006-20843",
+      "title2",
+      "articulo-undecimo-modificacion-del-texto-refundido-de-la-ley",
+      "Artículo undécimo. Modificación del Texto Refundido de "
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title6",
+      "art-44",
+      "Artículo 44. Impuesto sobre Sociedades. Determinación d"
+    ],
+    [
+      "BOE-A-1986-33382",
+      "title5",
+      "art-44",
+      "Artículo 44. Deducciones de la cuota."
     ]
   ],
   "multiples": [
@@ -13265,6 +13337,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-6",
       "Artículo 6. Modalidades e instrumentos de actuación."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-109",
+      "Artículo 109. Modificación de la Ley 41/1995, de 22 de "
+    ],
+    [
+      "BOE-A-2017-7769",
+      "title4",
+      "art-25",
+      "Artículo 25. Ayudas, becas y otras percepciones económi"
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-122",
+      "Artículo 122. Acciones."
     ]
   ],
   "multiple": [
@@ -13639,6 +13729,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-47",
       "Artículo 47. Infracciones."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-109",
+      "Artículo 109. Modificación de la Ley 41/1995, de 22 de "
     ]
   ],
   "muerte": [
@@ -15047,6 +15149,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-23",
       "Artículo 23. Normas sobre disponibilidad excepcional de"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title2",
+      "art-43",
+      "Artículo 43. Modificación del texto refundido de las di"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title2",
+      "art-45",
+      "Artículo 45. Modificación del texto refundido de la Ley"
     ]
   ],
   "mujer": [
@@ -17653,6 +17767,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-65",
       "Artículo 65."
+    ],
+    [
+      "BOE-A-2026-12035",
+      "title1",
+      "art-5",
+      "Artículo 5. Implantación de los sistemas inteligentes d"
+    ],
+    [
+      "BOE-A-2026-12035",
+      "title1",
+      "art-6",
+      "Artículo 6. Disponibilidad de datos e implantación de l"
     ]
   ],
   "museos": [
@@ -18701,6 +18827,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-1-bis",
       "Artículo 1 bis. Definiciones."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title3",
+      "art-16",
+      "Artículo 16. Capitalidad y circunscripción de los Regis"
+    ],
+    [
+      "BOE-A-1973-208",
+      "title3",
+      "art-25",
+      "Artículo 25."
     ]
   ],
   "multilaterales": [
@@ -20313,6 +20451,66 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-23",
       "Artículo 23. Normas sobre disponibilidad excepcional de"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title2",
+      "art-44",
+      "Artículo 44. Infracciones y sanciones en el ámbito de l"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title2",
+      "art-46",
+      "Artículo 46. Suministro de información a la Mutualidad "
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-81",
+      "Artículo 81. Sujetos y actos de inscripción obligatoria"
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-257",
+      "Artículo 257. Inscripción de las mutualidades de previs"
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-258",
+      "Artículo 258. Norma supletoria."
+    ],
+    [
+      "BOE-A-1985-26831",
+      "title2",
+      "articulo-treinta-y-cinco-sistemas-o-regimenes-publicos-de-pr",
+      "Artículo treinta y cinco. Sistemas o regímenes públicos"
+    ],
+    [
+      "BOE-A-1943-7181",
+      "title5",
+      "articulo-treinta-y-cuatro",
+      "Artículo treinta y cuatro."
+    ],
+    [
+      "BOE-A-1986-33382",
+      "title3",
+      "art-27",
+      "Articulo 27. Concepto de Pensiones públicas."
+    ],
+    [
+      "BOE-A-1986-33382",
+      "title3",
+      "art-32",
+      "Artículo 32. Revalorización y modificación de los valor"
+    ],
+    [
+      "BOE-A-1986-33382",
+      "title5",
+      "art-44",
+      "Artículo 44. Deducciones de la cuota."
     ]
   ],
   "mutuamente": [
@@ -20585,6 +20783,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title7",
       "art-20",
       "Artículo 20. Solicitud de determinación de tarifas."
+    ],
+    [
+      "BOE-A-1999-23750",
+      "title6",
+      "art-41",
+      "Artículo 41. Órganos correspondientes de las Comunidade"
+    ],
+    [
+      "BOE-A-1994-17681",
+      "title5",
+      "art-28",
+      "Artículo 28. Cooperación entre las autoridades sanitari"
     ]
   ],
   "mutua": [
@@ -21903,6 +22113,72 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-8",
       "Artículo 8."
+    ],
+    [
+      "BOE-A-2026-12710",
+      "title3",
+      "art-9",
+      "Artículo 9. El Consejo Rector."
+    ],
+    [
+      "BOE-A-2026-12710",
+      "title3",
+      "art-11",
+      "Artículo 11. Las comisiones permanentes."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-8",
+      "Artículo 8. Impuesto General Indirecto Canario."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-28",
+      "Artículo 28. Tasa por homologación, equivalencia a titu"
+    ],
+    [
+      "BOE-A-2024-11858",
+      "title3",
+      "art-12",
+      "Artículo 12. Estructura de la prueba."
+    ],
+    [
+      "BOE-A-2022-5521",
+      "title1",
+      "art-3",
+      "Artículo 3. La etapa de Bachillerato en el marco del si"
+    ],
+    [
+      "BOE-A-2022-5521",
+      "title1",
+      "art-8",
+      "Artículo 8. Organización general."
+    ],
+    [
+      "BOE-A-2022-5521",
+      "title1",
+      "art-10",
+      "Artículo 10. Materias específicas de la modalidad de Ar"
+    ],
+    [
+      "BOE-A-2022-5521",
+      "title1",
+      "art-15",
+      "Artículo 15. Organización del Bachillerato en tres años"
+    ],
+    [
+      "BOE-A-2022-5521",
+      "title1",
+      "art-23",
+      "Artículo 23. Obtención del título de Bachiller desde ot"
     ]
   ],
   "multilateralidad": [
@@ -22315,6 +22591,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-19",
       "Artículo 19. Dirección de Cooperación con África, Mundo"
+    ],
+    [
+      "BOE-A-2022-5521",
+      "title1",
+      "art-7",
+      "Artículo 7. Objetivos."
+    ],
+    [
+      "BOE-A-2022-5521",
+      "title1",
+      "art-13",
+      "Artículo 13. Materias específicas de la modalidad de Hu"
     ]
   ],
   "multiplex": [
@@ -22487,6 +22775,30 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1985-26831",
+      "title2",
+      "articulo-dieciseis-retribuciones-del-personal-al-servicio-de",
+      "Artículo dieciséis. Retribuciones del personal al servi"
+    ],
+    [
+      "BOE-A-1985-26831",
+      "title2",
+      "articulo-veinticuatro-determinacion-inicial-de-haberes-de-cl",
+      "Artículo veinticuatro. Determinación inicial de haberes"
+    ],
+    [
+      "BOE-A-1986-33382",
+      "title2",
+      "art-18",
+      "Artículo 18. Retribuciones del personal al servicio de "
+    ],
+    [
+      "BOE-A-1986-33382",
+      "title3",
+      "art-28",
+      "Artículo 28. Determinación inicial de pensiones de Clas"
     ]
   ],
   "mutual": [
@@ -22621,6 +22933,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-211",
       "Artículo 211. Grupos mutuales."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title6",
+      "art-387",
+      "Artículo 387. Datos relativos a la primera inscripción "
     ]
   ],
   "mutualidad": [
@@ -24099,6 +24417,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title7",
       "art-326-bis",
       "Artículo 326 bis. Valoración de daños al dominio públic"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-17",
+      "Artículo 17. Modificación de la tasa por redacción de p"
+    ],
+    [
+      "BOE-A-1985-26831",
+      "title4",
+      "articulo-cincuenta-y-uno-otros-impuestos-locales",
+      "Artículo cincuenta y uno. Otros impuestos locales"
     ]
   ],
   "mutilacion": [
@@ -24251,6 +24581,30 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title9",
       "art-113",
       "Artículo 113. Derechos morales."
+    ],
+    [
+      "BOE-A-1985-26831",
+      "title2",
+      "articulo-quince-retribuciones-del-personal-de-las-fuerzas-ar",
+      "Artículo quince. Retribuciones del personal de las Fuer"
+    ],
+    [
+      "BOE-A-1985-26831",
+      "title2",
+      "articulo-veintiseis-determinacion-de-pensiones-especiales-de",
+      "Artículo veintiséis. Determinación de pensiones especia"
+    ],
+    [
+      "BOE-A-1986-33382",
+      "title2",
+      "art-17",
+      "Artículo 17. Retribuciones del personal de las Fuerzas "
+    ],
+    [
+      "BOE-A-1986-33382",
+      "title3",
+      "art-29",
+      "Artículo 29. Determinación inicial de pensiones especia"
     ]
   ],
   "mutualismo": [
@@ -24547,6 +24901,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-23",
       "Artículo 23. Normas sobre disponibilidad excepcional de"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title2",
+      "art-44",
+      "Artículo 44. Infracciones y sanciones en el ámbito de l"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title2",
+      "art-46",
+      "Artículo 46. Suministro de información a la Mutualidad "
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
     ]
   ],
   "multisectoriales": [
@@ -24609,6 +24981,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title36",
       "art-31-9",
       "Artículo 31. Organización y procedimiento para hacer ef"
+    ],
+    [
+      "BOE-A-2015-9734",
+      "title2",
+      "art-6",
+      "Artículo 6. Financiación."
+    ],
+    [
+      "BOE-A-2017-7769",
+      "title6",
+      "art-35",
+      "Artículo 35. Actuación coordinada y homogénea por el Se"
     ]
   ],
   "murcia": [
@@ -24989,6 +25373,48 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-65",
+      "Artículo 65. Beneficiarios y requisitos."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-19",
+      "Artículo 19. Tasa de aterrizaje."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-1985-26831",
+      "title5",
+      "articulo-cincuenta-y-nueve-participacion-de-las-comunidades-",
+      "Artículo cincuenta y nueve. Participación de las Comuni"
+    ],
+    [
+      "BOE-A-1943-7181",
+      "title3",
+      "articulo-once",
+      "Artículo once."
+    ],
+    [
+      "BOE-A-1943-7181",
+      "title3",
+      "articulo-doce",
+      "Artículo doce."
+    ],
+    [
+      "BOE-A-1986-33382",
+      "title6",
+      "art-62",
+      "Artículo 62. Participación de las Comunidades Autónomas"
     ]
   ],
   "musical": [
@@ -25117,6 +25543,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-5-bis",
       "Artículo 5 bis. Dirección General de Artes Escénicas y "
+    ],
+    [
+      "BOE-A-2024-11858",
+      "title3",
+      "art-12",
+      "Artículo 12. Estructura de la prueba."
+    ],
+    [
+      "BOE-A-2022-5521",
+      "title1",
+      "art-10",
+      "Artículo 10. Materias específicas de la modalidad de Ar"
     ]
   ],
   "municipalizacion": [
@@ -26015,6 +26453,36 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title7",
       "art-326-quater",
       "Artículo 326 quáter. Normas sobre toma de muestras."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-31",
+      "Artículo 31. Beneficiarios y descripción de la práctica"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title4",
+      "art-111",
+      "Artículo 111. Sistema de comunicación con los beneficia"
+    ],
+    [
+      "BOE-A-2015-9734",
+      "title4",
+      "art-17",
+      "Artículo 17. Seguimiento y control."
+    ],
+    [
+      "BOE-A-1983-19755",
+      "title1",
+      "art-15",
+      "Art. 15. Toma de muestras."
+    ],
+    [
+      "BOE-A-1983-19755",
+      "title1",
+      "art-16",
+      "Artículo 16. Análisis."
     ]
   ],
   "multimodalidad": [
@@ -26397,6 +26865,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-9",
+      "Artículo 9. Arbitrio sobre Importaciones y Entregas de "
     ]
   ],
   "mutualista": [
@@ -26797,6 +27271,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-9",
       "Artículo 9. Comisión de prestaciones, aseguramiento y f"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title2",
+      "art-46",
+      "Artículo 46. Suministro de información a la Mutualidad "
     ]
   ],
   "mutilaciones": [
@@ -26969,6 +27449,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-9",
       "Artículo 9. Comisión de prestaciones, aseguramiento y f"
+    ],
+    [
+      "BOE-A-2026-12711",
+      "title1",
+      "articulo-tercero-modificacion-del-real-decreto-577-1997-de-1",
+      "Artículo tercero. Modificación del Real Decreto 577/199"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title2",
+      "art-45",
+      "Artículo 45. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title2",
+      "art-46",
+      "Artículo 46. Suministro de información a la Mutualidad "
     ]
   ],
   "multiplicara": [
@@ -27203,6 +27701,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-9",
       "Artículo 9. Extensión de la vida útil de las instalacio"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title2",
+      "art-9",
+      "Artículo 9. Consideraciones sobre la subvencionabilidad"
     ]
   ],
   "multiplicadores": [
@@ -27289,6 +27793,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title7",
       "art-80",
       "Artículo 80. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2006-20843",
+      "title1",
+      "articulo-quinto-modificacion-de-la-ley-58-2003-de-17-de-dici",
+      "Artículo quinto. Modificación de la Ley 58/2003, de 17 "
+    ],
+    [
+      "BOE-A-1985-26831",
+      "title5",
+      "articulo-cincuenta-y-cinco-participacion-de-los-municipios-e",
+      "Artículo cincuenta y cinco. Participación de los Munici"
+    ],
+    [
+      "BOE-A-1986-33382",
+      "title6",
+      "art-58",
+      "Artículo 58. Participación de los Ayuntamientos en los "
     ]
   ],
   "multigrupo": [
@@ -27497,6 +28019,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-25",
       "Artículo 25. Autorizaciones de venta con recargo."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-184",
+      "Artículo 184. Participaciones."
     ]
   ],
   "mutagenicas": [
@@ -28045,6 +28573,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-62",
       "Artículo 62. Excepciones del ganadero y del agricultor."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1983-19755",
+      "title1",
+      "art-4",
+      "Artículo 4. Infracciones en materia de defensa de la ca"
     ]
   ],
   "multiplicados": [
@@ -29201,6 +29741,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-78",
       "Artículo 78. Normas sobre determinación y revalorizació"
+    ],
+    [
+      "BOE-A-1985-26831",
+      "title2",
+      "articulo-veintiseis-determinacion-de-pensiones-especiales-de",
+      "Artículo veintiséis. Determinación de pensiones especia"
+    ],
+    [
+      "BOE-A-1986-33382",
+      "title5",
+      "art-44",
+      "Artículo 44. Deducciones de la cuota."
     ]
   ],
   "mutatis": [
@@ -29485,6 +30037,36 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-15",
       "Artículo 15. Normas relativas a las organizaciones de p"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title1",
+      "art-2",
+      "Artículo 2. Aplicación a las Islas Canarias."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title4",
+      "art-106",
+      "Artículo 106. Declaración gráfica de superficies."
+    ],
+    [
+      "BOE-A-2022-9380",
+      "title3",
+      "art-6",
+      "Artículo 6. Requisitos zootécnicos, sanitarios y de tra"
+    ],
+    [
+      "BOE-A-2022-9380",
+      "title3",
+      "art-7",
+      "Artículo 7. Requisitos zootécnicos, sanitarios y de tra"
+    ],
+    [
+      "BOE-A-2022-9380",
+      "title3",
+      "art-8",
+      "Artículo 8. Registro de establecimientos de productos r"
     ]
   ],
   "mutandis": [
@@ -29763,6 +30345,30 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-15",
       "Artículo 15. Normas relativas a las organizaciones de p"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title1",
+      "art-2",
+      "Artículo 2. Aplicación a las Islas Canarias."
+    ],
+    [
+      "BOE-A-2022-9380",
+      "title3",
+      "art-6",
+      "Artículo 6. Requisitos zootécnicos, sanitarios y de tra"
+    ],
+    [
+      "BOE-A-2022-9380",
+      "title3",
+      "art-7",
+      "Artículo 7. Requisitos zootécnicos, sanitarios y de tra"
+    ],
+    [
+      "BOE-A-2022-9380",
+      "title3",
+      "art-8",
+      "Artículo 8. Registro de establecimientos de productos r"
     ]
   ],
   "muestrear": [
@@ -29809,6 +30415,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-4",
       "Artículo 4. Beneficiarios."
+    ],
+    [
+      "BOE-A-1973-208",
+      "title3",
+      "art-24",
+      "Artículo 24."
     ]
   ],
   "multidivisa": [
@@ -29837,6 +30449,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-3",
       "Artículo 3. Principios generales de las actuaciones de "
+    ],
+    [
+      "BOE-A-1991-8272",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "multidonantes": [
@@ -29907,6 +30525,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones y ámbito."
+    ],
+    [
+      "BOE-A-2015-9734",
+      "title3",
+      "art-15",
+      "Artículo 15. Acreditación y registro de las entidades d"
     ]
   ],
   "muflon": [
@@ -30319,6 +30943,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 43/1995, de 27 de di"
     ]
   ],
   "muestrarios": [
@@ -30351,6 +30981,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-292",
       "Artículo 292."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 43/1995, de 27 de di"
     ]
   ],
   "mutuales": [
@@ -30677,6 +31313,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title8",
       "art-42",
       "Artículo 42. Régimen de las expropiaciones por razón de"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title4",
+      "art-74",
+      "Artículo 74. Modificación del texto articulado de la Le"
     ]
   ],
   "mutilado": [
@@ -31477,6 +32119,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title26",
       "art-11-12",
       "Artículo 11. Asignación y reserva de recursos."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-119",
+      "Artículo 119. Declaración de urgente ocupación de deter"
     ]
   ],
   "municipalizados": [
@@ -31493,6 +32141,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-9",
       "Artículo 9. Responsabilidad de los explotadores de empr"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title4",
+      "art-106",
+      "Artículo 106. Declaración gráfica de superficies."
     ]
   ],
   "multiplicarse": [
@@ -31757,6 +32411,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
     ]
   ],
   "multiplicaciones": [
@@ -31917,6 +32577,56 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title7",
       "art-80",
       "Artículo 80. Concepto y ámbito objetivo."
+    ]
+  ],
+  "mulching": [
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-42",
+      "Artículo 42. Descripción de la práctica de cubiertas ve"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-43",
+      "Artículo 43. Descripción de la práctica de cubiertas in"
+    ]
+  ],
+  "muretes": [
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-44",
+      "Artículo 44. Ecorrégimen de Agroecología: espacios de b"
+    ]
+  ],
+  "murillo": [
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
+    ]
+  ],
+  "multifuncional": [
+    [
+      "BOE-A-2002-14722",
+      "title3",
+      "art-7",
+      "Artículo 7. Comité Técnico Nacional de Coordinación de "
+    ],
+    [
+      "BOE-A-2002-14722",
+      "title3",
+      "art-10",
+      "Artículo 10. Comité Técnico Nacional para la Medida Agr"
+    ],
+    [
+      "BOE-A-2002-14722",
+      "title6",
+      "art-18",
+      "Artículo 18. Comité de seguimiento de las medidas de ac"
     ]
   ]
 };

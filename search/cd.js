@@ -102,5 +102,13 @@ window.BOE_SEARCH_SHARDS["cd"] = {
       "art-14",
       "Artículo 14. Coherencia del seguro con la sostenibilida"
     ]
+  ],
+  "cds": [
+    [
+      "BOE-A-2014-12973",
+      "title4",
+      "art-13",
+      "Artículo 13. Desajustes temporales negativos generados "
+    ]
   ]
 };

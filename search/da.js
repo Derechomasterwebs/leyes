@@ -4133,6 +4133,24 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-15",
       "Artículo 15. Deber de requerimiento y suministro de inf"
+    ],
+    [
+      "BOE-A-2024-11858",
+      "title3",
+      "art-18",
+      "Artículo 18. Comisiones organizadoras."
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title2",
+      "art-7",
+      "Artículo 7. Transporte marítimo y aéreo de mercancías."
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title2",
+      "art-8",
+      "Artículo 8. Transporte público terrestre."
     ]
   ],
   "datos": [
@@ -6091,6 +6109,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-4",
       "Artículo 4. Objetivos y tipos de intervención."
+    ],
+    [
+      "BOE-A-1973-208",
+      "title5",
+      "art-85",
+      "Artículo 85."
     ]
   ],
   "dato": [
@@ -7685,6 +7709,36 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title8",
       "art-351",
       "Artículo 351. Instalaciones e infraestructuras hidráuli"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-87",
+      "Artículo 87. Beneficiarios y requisitos generales."
+    ],
+    [
+      "BOE-A-2017-7769",
+      "title2",
+      "art-11",
+      "Artículo 11. Crédito de formación asignado a las empres"
+    ],
+    [
+      "BOE-A-1957-7537",
+      "title6",
+      "articulo-noventa-y-cinco",
+      "Artículo noventa y cinco."
+    ],
+    [
+      "BOE-A-1985-26831",
+      "title5",
+      "articulo-sesenta-y-dos-normas-para-el-seguimiento-y-control-",
+      "Artículo sesenta y dos. Normas para el seguimiento y co"
+    ],
+    [
+      "BOE-A-1986-33382",
+      "title6",
+      "art-65",
+      "Artículo 65. Normas para el pago y el control de la ges"
     ]
   ],
   "darse": [
@@ -8467,6 +8521,30 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title4",
       "art-74",
       "Artículo 74. Protección de datos de carácter personal."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-38",
+      "Artículo 38. Declaraciones censales."
+    ],
+    [
+      "BOE-A-2000-544",
+      "title4",
+      "art-64",
+      "Artículo 64. Ejecución de la expulsión."
+    ],
+    [
+      "BOE-A-1983-19755",
+      "title1",
+      "art-10",
+      "Artículo 10. Sanciones."
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
     ]
   ],
   "dado": [
@@ -10543,6 +10621,42 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones y empleo de términos."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-18",
+      "Artículo 18. Tasa por actuaciones de los Registros de b"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title2",
+      "art-48",
+      "Artículo 48. Modificación de la Ley 14/2000, de 29 de d"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title3",
+      "art-61",
+      "Artículo 61. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title4",
+      "art-80",
+      "Artículo 80. Modificación de la Ley 23/1998, de 7 de ju"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title4",
+      "art-86",
+      "Artículo 86. Modificación de la Ley 53/1999, de 28 de d"
     ]
   ],
   "darle": [
@@ -10951,6 +11065,42 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-8",
       "Artículo 8."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-28",
+      "Artículo 28. Tasa por homologación, equivalencia a titu"
+    ],
+    [
+      "BOE-A-2024-11858",
+      "title3",
+      "art-12",
+      "Artículo 12. Estructura de la prueba."
+    ],
+    [
+      "BOE-A-2022-5521",
+      "title1",
+      "art-3",
+      "Artículo 3. La etapa de Bachillerato en el marco del si"
+    ],
+    [
+      "BOE-A-2022-5521",
+      "title1",
+      "art-10",
+      "Artículo 10. Materias específicas de la modalidad de Ar"
+    ],
+    [
+      "BOE-A-2022-5521",
+      "title1",
+      "art-15",
+      "Artículo 15. Organización del Bachillerato en tres años"
+    ],
+    [
+      "BOE-A-2022-5521",
+      "title1",
+      "art-23",
+      "Artículo 23. Obtención del título de Bachiller desde ot"
     ]
   ],
   "darsele": [
@@ -11557,6 +11707,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title2",
+      "art-47",
+      "Artículo 47. Programa de fomento del empleo para el año"
+    ],
+    [
+      "BOE-A-1999-23750",
+      "title4",
+      "art-30",
+      "Artículo 30. Tratamientos con fines de publicidad y de "
     ]
   ],
   "darles": [
@@ -11625,6 +11787,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title25",
       "art-956",
       "Artículo 956."
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
     ]
   ],
   "dacion": [
@@ -11729,6 +11897,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title16",
       "art-259",
       "Artículo 259. Adopción de la traba."
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
     ]
   ],
   "danosa": [
@@ -11787,6 +11961,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title8",
       "art-158",
       "Artículo 158."
+    ],
+    [
+      "BOE-A-1973-208",
+      "title2",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "dane": [
@@ -12465,6 +12645,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-14",
       "Artículo 14. Responsables subsidiarios."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title3",
+      "art-47",
+      "Artículo 47. Operaciones del Registro de origen."
     ]
   ],
   "danen": [
@@ -12615,6 +12801,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-27",
       "Articulo 27. Mozos Arrumbadores"
+    ],
+    [
+      "BOE-A-1966-20178",
+      "title3",
+      "art-29",
+      "Artículo 29. Devengo."
     ]
   ],
   "danadas": [
@@ -13089,6 +13281,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-43",
       "Artículo 43. Modificación de la Ley 13/1996, de 30 de d"
+    ],
+    [
+      "BOE-A-1973-208",
+      "title6",
+      "art-93",
+      "Artículo 93."
     ]
   ],
   "dactilologico": [
@@ -13311,6 +13509,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title25",
       "art-885",
       "Artículo 885."
+    ],
+    [
+      "BOE-A-1983-19755",
+      "title1",
+      "art-4",
+      "Artículo 4. Infracciones en materia de defensa de la ca"
+    ],
+    [
+      "BOE-A-1973-208",
+      "title3",
+      "art-24",
+      "Artículo 24."
     ]
   ],
   "dadiva": [
@@ -13355,6 +13565,38 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ]
+  ],
+  "dalias": [
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-65",
+      "Artículo 65. Beneficiarios y requisitos."
+    ]
+  ],
+  "dalt": [
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
+    ]
+  ],
+  "dalidades": [
+    [
+      "BOE-A-1966-20178",
+      "title3",
+      "art-29",
+      "Artículo 29. Devengo."
+    ]
+  ],
+  "das": [
+    [
+      "BOE-A-1985-26831",
+      "title1",
+      "articulo-nueve-otras-modificaciones-presupuestarias",
+      "Artículo nueve. Otras modificaciones presupuestarias."
     ]
   ]
 };

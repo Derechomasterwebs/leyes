@@ -3583,6 +3583,30 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title9",
       "art-57",
       "Artículo 57. Presupuesto."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title4",
+      "art-68",
+      "Artículo 68. Modificación de la Ley 21/2001, de 27 de d"
+    ],
+    [
+      "BOE-A-1980-1564",
+      "title2",
+      "articulo-noveno",
+      "Artículo noveno."
+    ],
+    [
+      "BOE-A-2014-12973",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-12973",
+      "title4",
+      "art-13",
+      "Artículo 13. Desajustes temporales negativos generados "
     ]
   ],
   "necesaria": [
@@ -9309,6 +9333,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-73",
       "Artículo 73. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-20843",
+      "title1",
+      "articulo-quinto-modificacion-de-la-ley-58-2003-de-17-de-dici",
+      "Artículo quinto. Modificación de la Ley 58/2003, de 17 "
+    ],
+    [
+      "BOE-A-1983-19755",
+      "title1",
+      "art-6",
+      "Artículo 6. Calificación de las infracciones. Infraccio"
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
     ]
   ],
   "negativa": [
@@ -10665,6 +10707,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-67",
       "Artículo 67. Coordinación con autoridades competentes d"
+    ],
+    [
+      "BOE-A-1973-208",
+      "title7",
+      "art-136",
+      "Artículo 136."
+    ],
+    [
+      "BOE-A-1973-208",
+      "title7",
+      "art-137",
+      "Artículo 137."
     ]
   ],
   "negra": [
@@ -10783,6 +10837,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-17",
       "Artículo 17. Régimen especial de bienes usados, objetos"
+    ],
+    [
+      "BOE-A-1977-27160",
+      "title1",
+      "articulo-decimotercero",
+      "Artículo decimotercero."
     ]
   ],
   "negociaciones": [
@@ -11259,6 +11319,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title7",
       "art-23",
       "Artículo 23. Instrucción del procedimiento."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-114",
+      "Artículo 114. Circunstancias de la primera inscripción."
+    ],
+    [
+      "BOE-A-1985-26831",
+      "title2",
+      "articulo-veintiuno-requisitos-para-la-modificacion-de-retrib",
+      "Artículo veintiuno. Requisitos para la modificación de "
+    ],
+    [
+      "BOE-A-1986-33382",
+      "title2",
+      "art-24",
+      "Artículo 24. Requisitos para la modificación de retribu"
     ]
   ],
   "necrofaga": [
@@ -11535,6 +11613,36 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title21",
       "art-195",
       "Artículo 195. Función de salvaguarda de los derechos en"
+    ],
+    [
+      "BOE-A-2024-11858",
+      "title2",
+      "art-6",
+      "Artículo 6. Alumnado de sistemas educativos extranjeros"
+    ],
+    [
+      "BOE-A-2024-11858",
+      "title3",
+      "art-13",
+      "Artículo 13. Características básicas de los ejercicios "
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-103",
+      "Artículo 103. Cierre del acta notarial."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-212",
+      "Artículo 212. Modificación del contrato social."
+    ],
+    [
+      "BOE-A-1977-27160",
+      "title1",
+      "articulo-decimosexto",
+      "Artículo decimosexto."
     ]
   ],
   "negociados": [
@@ -12107,6 +12215,30 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title20",
       "art-174",
       "Artículo 174. Tarifas."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-96",
+      "Artículo 96. Sistemas de indemnización de los inversore"
+    ],
+    [
+      "BOE-A-2006-20843",
+      "title1",
+      "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo segundo. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-1943-7181",
+      "title11",
+      "articulo-ochenta-y-uno",
+      "Artículo ochenta y uno."
     ]
   ],
   "negociadora": [
@@ -12361,6 +12493,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-20",
       "Artículo 20. Comunicación pública."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-114",
+      "Artículo 114. Circunstancias de la primera inscripción."
     ]
   ],
   "negociadoras": [
@@ -14487,6 +14625,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-15",
+      "Artículo 15. Activación de los derechos de ayuda."
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
     ]
   ],
   "negociar": [
@@ -16397,6 +16547,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones y ámbito."
+    ],
+    [
+      "BOE-A-2026-12035",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios para la implantación de los sist"
     ]
   ],
   "negociarse": [
@@ -17819,6 +17975,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-de-contratos-de-las-ad",
       "Artículo único. Modificación de la Ley de Contratos de "
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title4",
+      "art-66",
+      "Artículo 66. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-1973-208",
+      "title6",
+      "art-118",
+      "Artículo 118."
     ]
   ],
   "negociaran": [
@@ -18089,6 +18263,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-126",
       "Artículo 126. Obras dentro y sobre el dominio público h"
+    ],
+    [
+      "BOE-A-1986-33382",
+      "title7",
+      "art-70",
+      "Artículo 70. Contratación en el ámbito de la Seguridad "
     ]
   ],
   "negociadores": [
@@ -18335,6 +18515,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-24",
       "Artículo 24."
+    ],
+    [
+      "BOE-A-2000-544",
+      "title4",
+      "art-66",
+      "Artículo 66. Obligaciones de los transportistas."
     ]
   ],
   "necesitados": [
@@ -19007,6 +19193,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-147",
       "Artículo 147. Valoración de activos."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 37/1992, de 28 de di"
     ]
   ],
   "neta": [
@@ -19495,6 +19687,36 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-20",
       "Artículo 20. Resolución de autorización de la red de di"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title4",
+      "art-106",
+      "Artículo 106. Declaración gráfica de superficies."
+    ],
+    [
+      "BOE-A-2006-20843",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-1985-26831",
+      "title3",
+      "articulo-cuarenta-limite-y-clase-de-la-autorizacion",
+      "Artículo cuarenta. Límite y clase de la autorización."
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title6",
+      "art-31",
+      "Artículo 31. Ámbito subjetivo de aplicación de la Zona "
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title6",
+      "art-44",
+      "Artículo 44. Impuesto sobre Sociedades. Determinación d"
     ]
   ],
   "necesiten": [
@@ -20363,6 +20585,48 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-23",
       "Artículo 23. Normas sobre disponibilidad excepcional de"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title6",
+      "art-128",
+      "Artículo 128. Superación del límite presupuestario glob"
+    ],
+    [
+      "BOE-A-2006-20843",
+      "title2",
+      "articulo-octavo-modificacion-de-la-ley-24-1988-de-28-de-juli",
+      "Artículo octavo. Modificación de la Ley 24/1988, de 28 "
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-224-bis",
+      "Artículo 224 bis. Transformación de una sociedad anónim"
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title5",
+      "art-27",
+      "Artículo 27. Reserva para inversiones en Canarias."
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title6",
+      "art-44",
+      "Artículo 44. Impuesto sobre Sociedades. Determinación d"
+    ],
+    [
+      "BOE-A-1986-33382",
+      "title4",
+      "art-38",
+      "Artículo 38. Límite y clase de la autorización."
+    ],
+    [
+      "BOE-A-1986-33382",
+      "title5",
+      "art-44",
+      "Artículo 44. Deducciones de la cuota."
     ]
   ],
   "negativos": [
@@ -20905,6 +21169,36 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-273-quater",
       "Artículo 273 quater. Recarga artificial de acuíferos."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-2014-12973",
+      "title4",
+      "art-13",
+      "Artículo 13. Desajustes temporales negativos generados "
+    ],
+    [
+      "BOE-A-2014-12973",
+      "title4",
+      "art-14",
+      "Artículo 14. Procedimiento para el cálculo del importe "
+    ],
+    [
+      "BOE-A-2014-12973",
+      "title4",
+      "art-15",
+      "Artículo 15. Fijación de la anualidad."
+    ],
+    [
+      "BOE-A-2014-12973",
+      "title5",
+      "art-17",
+      "Artículo 17. Procedimiento de liquidación de los derech"
     ]
   ],
   "necesitadas": [
@@ -21023,6 +21317,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-20",
       "Artículo 20."
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
     ]
   ],
   "negada": [
@@ -21593,6 +21893,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-4",
       "Artículo 4. Principios fundamentales para el cálculo de"
+    ],
+    [
+      "BOE-A-2022-5521",
+      "title1",
+      "art-30",
+      "Artículo 30. Actas de evaluación."
+    ],
+    [
+      "BOE-A-2006-20843",
+      "title1",
+      "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo segundo. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title8",
+      "art-76",
+      "Artículo 76. Impuesto sobre Sociedades."
     ]
   ],
   "negare": [
@@ -21703,6 +22021,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-96",
       "Artículo 96. Documentación de las actuaciones de contro"
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title3",
+      "art-56",
+      "Artículo 56. Recurso de queja."
     ]
   ],
   "negocial": [
@@ -21729,6 +22053,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title8",
       "art-90",
       "Artículo 90. Cláusulas abusivas sobre competencia y der"
+    ],
+    [
+      "BOE-A-1999-23750",
+      "title2",
+      "art-6",
+      "Artículo 6. Consentimiento del afectado."
     ]
   ],
   "necesitan": [
@@ -21893,6 +22223,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-31-ter",
       "Artículo 31 ter. Accesibilidad para personas con discap"
+    ],
+    [
+      "BOE-A-2003-15695",
+      "title2",
+      "art-3",
+      "Artículo 3. Supuestos obligatorios de lavado, desgasifi"
     ]
   ],
   "negar": [
@@ -22015,6 +22351,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title6",
       "art-125",
       "Artículo 125. Negativa o resistencia a la actuación de "
+    ],
+    [
+      "BOE-A-1973-208",
+      "title7",
+      "art-137",
+      "Artículo 137."
     ]
   ],
   "negociable": [
@@ -22083,6 +22425,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-126",
       "Artículo 126. Negociación en un SMN o SOC sin consentim"
+    ],
+    [
+      "BOE-A-1986-33382",
+      "title4",
+      "art-38",
+      "Artículo 38. Límite y clase de la autorización."
     ]
   ],
   "negociadas": [
@@ -22245,6 +22593,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title6",
       "art-55",
       "Artículo 55. Facultades del organismo de cuenca en rela"
+    ],
+    [
+      "BOE-A-1966-20178",
+      "title3",
+      "art-26",
+      "Artículo 26. Hecho imponible."
     ]
   ],
   "new": [
@@ -22435,6 +22789,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-31",
       "Artículo 31. Reproducciones provisionales y copia priva"
+    ],
+    [
+      "BOE-A-1957-7537",
+      "title5",
+      "articulo-sesenta-y-cinco",
+      "Artículo sesenta y cinco."
     ]
   ],
   "negros": [
@@ -22815,6 +23175,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-298",
       "Artículo 298."
+    ],
+    [
+      "BOE-A-1983-19755",
+      "title1",
+      "art-15",
+      "Art. 15. Toma de muestras."
+    ],
+    [
+      "BOE-A-1973-208",
+      "title4",
+      "art-70",
+      "Artículo 70."
     ]
   ],
   "neutros": [
@@ -23315,6 +23687,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title4",
+      "art-106",
+      "Artículo 106. Declaración gráfica de superficies."
+    ],
+    [
+      "BOE-A-1986-33382",
+      "title4",
+      "art-38",
+      "Artículo 38. Límite y clase de la autorización."
     ]
   ],
   "necesitase": [
@@ -23685,6 +24069,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-9",
+      "Artículo 9. Arbitrio sobre Importaciones y Entregas de "
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title4",
+      "art-14",
+      "Artículo 14. Gestión, valorización, reciclaje y descont"
     ]
   ],
   "network": [
@@ -23707,6 +24103,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-6",
       "Artículo 6. Determinación de agrupación de partidos jud"
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title3",
+      "art-16",
+      "Artículo 16. Capitalidad y circunscripción de los Regis"
     ]
   ],
   "neutrodetergente": [
@@ -23969,6 +24371,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
       "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title5",
+      "art-27",
+      "Artículo 27. Reserva para inversiones en Canarias."
     ]
   ],
   "neumatica": [
@@ -24063,6 +24471,22 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title12",
       "art-121",
       "Artículo 121. Acción negatoria."
+    ]
+  ],
+  "nectar": [
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-44",
+      "Artículo 44. Ecorrégimen de Agroecología: espacios de b"
+    ]
+  ],
+  "nevadas": [
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-89",
+      "Artículo 89. Modificación de la Ley 87/1978, de 28 de d"
     ]
   ]
 };

@@ -1431,6 +1431,96 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-79",
       "Artículo 79. Modificación de la Ley 27/1992, de 24 de n"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-25",
+      "Artículo 25. Dotación financiera y degresividad."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-27",
+      "Artículo 27. Objeto y requisitos generales."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-48",
+      "Artículo 48. Objeto, ámbito de aplicación y dotación."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-52",
+      "Artículo 52. Objeto, ámbito de aplicación y dotación."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-64",
+      "Artículo 64. Objeto, ámbito de aplicación y dotación."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-78",
+      "Artículo 78. Objeto, ámbito de aplicación y dotación.."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-81",
+      "Artículo 81. Objeto y Requisitos generales."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-8",
+      "Artículo 8. Impuesto General Indirecto Canario."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-118",
+      "Artículo 118. Declaración de interés general de obras h"
+    ],
+    [
+      "BOE-A-2000-544",
+      "title3",
+      "art-35-ter",
+      "Artículo 35 ter. Modelo de gestión de contingencias mig"
+    ],
+    [
+      "BOE-A-1985-26831",
+      "title5",
+      "articulo-cincuenta-y-nueve-participacion-de-las-comunidades-",
+      "Artículo cincuenta y nueve. Participación de las Comuni"
+    ],
+    [
+      "BOE-A-1943-7181",
+      "title3",
+      "articulo-doce",
+      "Artículo doce."
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title5",
+      "art-25-bis",
+      "Artículo 25 bis. Fomento de la cultura."
+    ],
+    [
+      "BOE-A-1986-33382",
+      "title6",
+      "art-62",
+      "Artículo 62. Participación de las Comunidades Autónomas"
     ]
   ],
   "bases": [
@@ -4657,6 +4747,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-74",
       "Artículo 74. Régimen de distribución entre los Fondos d"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-24",
+      "Artículo 24. Canon por utilización de los andenes y ter"
     ]
   ],
   "baja": [
@@ -6645,6 +6741,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-259-quinquies",
       "Artículo 259 quinquies. Plan integral de gestión del si"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 37/1992, de 28 de di"
     ]
   ],
   "balizadas": [
@@ -8441,6 +8543,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-1973-208",
+      "title4",
+      "art-65",
+      "Artículo 65."
     ]
   ],
   "basara": [
@@ -9043,6 +9157,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-5",
       "Artículo 5. Método de cálculo de los peajes."
+    ],
+    [
+      "BOE-A-2000-544",
+      "title3",
+      "art-38",
+      "Artículo 38. Autorización de residencia y trabajo por c"
     ]
   ],
   "basada": [
@@ -9939,6 +10059,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title6",
       "art-33",
       "Artículo 33. Planificación estratégica."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title2",
+      "art-12",
+      "Artículo 12. Situaciones de riesgo de incumplimiento de"
     ]
   ],
   "basado": [
@@ -13437,6 +13563,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-24",
       "Artículo 24. Honorarios y transparencia en la remunerac"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-74",
+      "Artículo 74. Beneficiarios y requisitos."
+    ],
+    [
+      "BOE-A-2022-9380",
+      "title3",
+      "art-10",
+      "Artículo 10. Excepciones a los requisitos para la comer"
     ]
   ],
   "baremar": [
@@ -14107,6 +14245,54 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-52",
       "Artículo 52. Proyecto técnico."
+    ],
+    [
+      "BOE-A-1957-7537",
+      "title5",
+      "articulo-setenta",
+      "Artículo setenta."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title3",
+      "art-19",
+      "Artículo 19. Cambio de domicilio a provincia distinta."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title3",
+      "art-33",
+      "Artículo 33. Asientos."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title3",
+      "art-38",
+      "Artículo 38. Constancia de la identidad."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-271",
+      "Artículo 271. Circunstancias de la primera inscripción."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-292",
+      "Artículo 292. Título inscribible."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-316",
+      "Artículo 316. Cancelación mediante convenio."
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
     ]
   ],
   "basadas": [
@@ -14895,6 +15081,48 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title6",
       "art-18",
       "Artículo 18. Universidades, entidades y empresas basada"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title4",
+      "art-106",
+      "Artículo 106. Declaración gráfica de superficies."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title4",
+      "art-109",
+      "Artículo 109. Mecanismo de solicitud automática. Period"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title4",
+      "art-113",
+      "Artículo 113. Retirada total o parcial de solicitudes d"
+    ],
+    [
+      "BOE-A-2015-9734",
+      "title3",
+      "art-13",
+      "Artículo 13. Programación y gestión de las ofertas form"
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title3",
+      "art-68",
+      "Artículo 68. Objeto del recurso."
+    ],
+    [
+      "BOE-A-1986-33382",
+      "title4",
+      "art-38",
+      "Artículo 38. Límite y clase de la autorización."
     ]
   ],
   "basan": [
@@ -15011,6 +15239,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title8",
       "art-96",
       "Artículo 96. Objeto de la protección."
+    ],
+    [
+      "BOE-A-2026-12035",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios para la implantación de los sist"
     ]
   ],
   "bajas": [
@@ -16131,6 +16365,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-12",
       "Artículo 12. Pago de la ayuda."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-115",
+      "Artículo 115. Modificación de la Ley 10/1990, de 15 de "
+    ],
+    [
+      "BOE-A-2024-11858",
+      "title4",
+      "art-25",
+      "Artículo 25. Establecimiento de procedimientos de admis"
     ]
   ],
   "bay": [
@@ -18871,6 +19117,54 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-19",
+      "Artículo 19. Tasa de aterrizaje."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-1985-26831",
+      "title5",
+      "articulo-cincuenta-y-cinco-participacion-de-los-municipios-e",
+      "Artículo cincuenta y cinco. Participación de los Munici"
+    ],
+    [
+      "BOE-A-1985-26831",
+      "title5",
+      "articulo-cincuenta-y-siete-entregas-a-cuenta-y-liquidaciones",
+      "Artículo cincuenta y siete. Entregas a cuenta y liquida"
+    ],
+    [
+      "BOE-A-1943-7181",
+      "title3",
+      "articulo-once",
+      "Artículo once."
+    ],
+    [
+      "BOE-A-1943-7181",
+      "title3",
+      "articulo-doce",
+      "Artículo doce."
+    ],
+    [
+      "BOE-A-1986-33382",
+      "title6",
+      "art-58",
+      "Artículo 58. Participación de los Ayuntamientos en los "
+    ],
+    [
+      "BOE-A-1986-33382",
+      "title6",
+      "art-60",
+      "Articulo 60. Entregas a cuenta y liquidaciones definiti"
     ]
   ],
   "barcos": [
@@ -19373,6 +19667,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title6",
+      "art-409",
+      "Artículo 409. Certificación de denominaciones."
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
     ]
   ],
   "bastaran": [
@@ -20073,6 +20379,60 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-65",
       "Artículo 65. Transmisión de información al Banco Centra"
+    ],
+    [
+      "BOE-A-2022-9380",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2022-9380",
+      "title1",
+      "art-4",
+      "Artículo 4. Competencias."
+    ],
+    [
+      "BOE-A-2022-9380",
+      "title3",
+      "art-10",
+      "Artículo 10. Excepciones a los requisitos para la comer"
+    ],
+    [
+      "BOE-A-2022-9380",
+      "title5",
+      "art-16",
+      "Artículo 16. Registro Nacional de Bancos de Germoplasma"
+    ],
+    [
+      "BOE-A-2006-20843",
+      "title1",
+      "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo segundo. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2007-21491",
+      "title1",
+      "art-5",
+      "Artículo 5. Garantías."
+    ],
+    [
+      "BOE-A-1985-26831",
+      "title4",
+      "articulo-cuarenta-y-seis-deducciones-por-inversiones",
+      "Artículo cuarenta y seis. Deducciones por inversiones"
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title5",
+      "art-24",
+      "Artículo 24. Medidas en favor del sector primario."
+    ],
+    [
+      "BOE-A-1986-33382",
+      "title5",
+      "art-46",
+      "Artículo 46. Deducciones por inversiones."
     ]
   ],
   "balances": [
@@ -20261,6 +20621,24 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-43",
       "Artículo 43. Documentación adicional."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-222",
+      "Artículo 222. Transformación de sociedad limitada en so"
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-310",
+      "Artículo 310. Circunstancias de la inscripción de la em"
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title5",
+      "art-27",
+      "Artículo 27. Reserva para inversiones en Canarias."
     ]
   ],
   "bancarias": [
@@ -20895,6 +21273,30 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title6",
       "art-32",
       "Artículo 32. Solicitud del saldo de la ayuda anual y de"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title4",
+      "art-74",
+      "Artículo 74. Modificación del texto articulado de la Le"
+    ],
+    [
+      "BOE-A-2022-22684",
+      "title1",
+      "art-2",
+      "Artículo 2. Gravamen temporal de entidades de crédito y"
+    ],
+    [
+      "BOE-A-2006-20843",
+      "title2",
+      "articulo-sexto-modificacion-de-la-ley-de-28-de-mayo-de-1862-",
+      "Artículo sexto. Modificación de la Ley de 28 de mayo de"
+    ],
+    [
+      "BOE-A-2007-21491",
+      "title1",
+      "art-5",
+      "Artículo 5. Garantías."
     ]
   ],
   "basaran": [
@@ -21149,6 +21551,24 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-243-quinquies",
       "Artículo 243 quinquies. Zonificación de los perímetros "
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title4",
+      "art-109",
+      "Artículo 109. Mecanismo de solicitud automática. Period"
+    ],
+    [
+      "BOE-A-2000-544",
+      "title1",
+      "art-2-bis",
+      "Artículo 2 bis. La política inmigratoria."
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
     ]
   ],
   "bastantes": [
@@ -21653,6 +22073,60 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-31",
       "Artículo 31. Documentación administrativa."
+    ],
+    [
+      "BOE-A-1957-7537",
+      "title4",
+      "articulo-veinticinco",
+      "Artículo veinticinco."
+    ],
+    [
+      "BOE-A-1957-7537",
+      "title5",
+      "articulo-cuarenta-y-seis-bis",
+      "Artículo cuarenta y seis bis."
+    ],
+    [
+      "BOE-A-1983-19755",
+      "title1",
+      "art-14",
+      "Artículo 14. Obligaciones de los interesados."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-323",
+      "Artículo 323. Remisión de datos al Registro Mercantil C"
+    ],
+    [
+      "BOE-A-1985-26831",
+      "title5",
+      "articulo-cincuenta-y-siete-entregas-a-cuenta-y-liquidaciones",
+      "Artículo cincuenta y siete. Entregas a cuenta y liquida"
+    ],
+    [
+      "BOE-A-1985-26831",
+      "title5",
+      "articulo-cincuenta-y-nueve-participacion-de-las-comunidades-",
+      "Artículo cincuenta y nueve. Participación de las Comuni"
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-1986-33382",
+      "title6",
+      "art-60",
+      "Articulo 60. Entregas a cuenta y liquidaciones definiti"
+    ],
+    [
+      "BOE-A-1986-33382",
+      "title6",
+      "art-62",
+      "Artículo 62. Participación de las Comunidades Autónomas"
     ]
   ],
   "basen": [
@@ -21793,6 +22267,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-5",
       "Artículo 5. Método de cálculo de los peajes."
+    ],
+    [
+      "BOE-A-2006-20843",
+      "title1",
+      "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo segundo. Modificación del Texto Refundido de l"
     ]
   ],
   "bandas": [
@@ -22173,6 +22653,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title8",
       "art-94",
       "Artículo 94. Extinción de los títulos habilitantes para"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-9",
+      "Artículo 9. Arbitrio sobre Importaciones y Entregas de "
+    ],
+    [
+      "BOE-A-2015-13485",
+      "title4",
+      "art-40",
+      "Artículo 40. Condición de prisionero o desaparecido."
     ]
   ],
   "banda": [
@@ -22643,6 +23135,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title8",
       "art-92",
       "Artículo 92. Procedimiento para la reasignación de band"
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title2",
+      "art-10",
+      "Artículo 10. Telecomunicaciones: precios."
     ]
   ],
   "baremo": [
@@ -22987,6 +23485,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "articulo-unico",
       "Artículo único."
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
     ]
   ],
   "barnices": [
@@ -23359,6 +23863,72 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-47",
       "Artículo 47. Creación de Escalas de técnicos especialis"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-28",
+      "Artículo 28. Tasa por homologación, equivalencia a titu"
+    ],
+    [
+      "BOE-A-2024-11858",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2024-11858",
+      "title2",
+      "art-4",
+      "Artículo 4. Alumnado en posesión del título de Bachille"
+    ],
+    [
+      "BOE-A-2024-11858",
+      "title3",
+      "art-10",
+      "Artículo 10. Participación en la prueba."
+    ],
+    [
+      "BOE-A-2024-11858",
+      "title3",
+      "art-12",
+      "Artículo 12. Estructura de la prueba."
+    ],
+    [
+      "BOE-A-2022-5521",
+      "title1",
+      "art-22",
+      "Artículo 22. Título de Bachiller."
+    ],
+    [
+      "BOE-A-2022-5521",
+      "title1",
+      "art-23",
+      "Artículo 23. Obtención del título de Bachiller desde ot"
+    ],
+    [
+      "BOE-A-2022-5521",
+      "title1",
+      "art-30",
+      "Artículo 30. Actas de evaluación."
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-1943-7181",
+      "title4",
+      "articulo-dieciocho",
+      "Artículo dieciocho."
+    ],
+    [
+      "BOE-A-1943-7181",
+      "title9",
+      "articulo-sesenta-y-ocho",
+      "Artículo sesenta y ocho."
     ]
   ],
   "bachillerato": [
@@ -24063,6 +24633,180 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-47",
       "Artículo 47. Creación de Escalas de técnicos especialis"
+    ],
+    [
+      "BOE-A-2024-11858",
+      "title2",
+      "art-6",
+      "Artículo 6. Alumnado de sistemas educativos extranjeros"
+    ],
+    [
+      "BOE-A-2024-11858",
+      "title3",
+      "art-9",
+      "Artículo 9. Finalidad de la prueba."
+    ],
+    [
+      "BOE-A-2024-11858",
+      "title3",
+      "art-11",
+      "Artículo 11. Características generales de la prueba."
+    ],
+    [
+      "BOE-A-2024-11858",
+      "title3",
+      "art-12",
+      "Artículo 12. Estructura de la prueba."
+    ],
+    [
+      "BOE-A-2024-11858",
+      "title3",
+      "art-15",
+      "Artículo 15. Cálculo de la calificación de acceso a la "
+    ],
+    [
+      "BOE-A-2024-11858",
+      "title3",
+      "art-16",
+      "Artículo 16. Convocatorias."
+    ],
+    [
+      "BOE-A-2024-11858",
+      "title3",
+      "art-17",
+      "Artículo 17. Organización de la prueba."
+    ],
+    [
+      "BOE-A-2024-11858",
+      "title3",
+      "art-18",
+      "Artículo 18. Comisiones organizadoras."
+    ],
+    [
+      "BOE-A-2024-11858",
+      "title3",
+      "art-19",
+      "Artículo 19. Tribunales calificadores."
+    ],
+    [
+      "BOE-A-2024-11858",
+      "title4",
+      "art-22",
+      "Artículo 22. Procedimientos de admisión de quienes haya"
+    ],
+    [
+      "BOE-A-2022-5521",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2022-5521",
+      "title1",
+      "art-3",
+      "Artículo 3. La etapa de Bachillerato en el marco del si"
+    ],
+    [
+      "BOE-A-2022-5521",
+      "title1",
+      "art-4",
+      "Artículo 4. Fines."
+    ],
+    [
+      "BOE-A-2022-5521",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios generales."
+    ],
+    [
+      "BOE-A-2022-5521",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios pedagógicos."
+    ],
+    [
+      "BOE-A-2022-5521",
+      "title1",
+      "art-7",
+      "Artículo 7. Objetivos."
+    ],
+    [
+      "BOE-A-2022-5521",
+      "title1",
+      "art-8",
+      "Artículo 8. Organización general."
+    ],
+    [
+      "BOE-A-2022-5521",
+      "title1",
+      "art-9",
+      "Artículo 9. Materias comunes."
+    ],
+    [
+      "BOE-A-2022-5521",
+      "title1",
+      "art-15",
+      "Artículo 15. Organización del Bachillerato en tres años"
+    ],
+    [
+      "BOE-A-2022-5521",
+      "title1",
+      "art-18",
+      "Artículo 18. Currículo."
+    ],
+    [
+      "BOE-A-2022-5521",
+      "title1",
+      "art-19",
+      "Artículo 19. Horario."
+    ],
+    [
+      "BOE-A-2022-5521",
+      "title1",
+      "art-21",
+      "Artículo 21. Promoción."
+    ],
+    [
+      "BOE-A-2022-5521",
+      "title1",
+      "art-22",
+      "Artículo 22. Título de Bachiller."
+    ],
+    [
+      "BOE-A-2022-5521",
+      "title1",
+      "art-23",
+      "Artículo 23. Obtención del título de Bachiller desde ot"
+    ],
+    [
+      "BOE-A-2022-5521",
+      "title1",
+      "art-24",
+      "Artículo 24. Tutoría y orientación."
+    ],
+    [
+      "BOE-A-2022-5521",
+      "title1",
+      "art-26",
+      "Artículo 26. Autonomía de los centros."
+    ],
+    [
+      "BOE-A-2022-5521",
+      "title1",
+      "art-29",
+      "Artículo 29. Documentos e informes de evaluación."
+    ],
+    [
+      "BOE-A-2022-5521",
+      "title1",
+      "art-32",
+      "Artículo 32. Historial académico."
+    ],
+    [
+      "BOE-A-1985-26831",
+      "title6",
+      "articulo-sesenta-y-ocho-modulo-economico-de-distribucion-de-",
+      "Artículo sesenta y ocho. Módulo económico de distribuci"
     ]
   ],
   "bastase": [
@@ -24913,6 +25657,54 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-30",
       "Artículo 30. Ayudas a los servicios de transporte marít"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-26",
+      "Artículo 26. Importe de la ayuda."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-29",
+      "Artículo 29. Ecorrégimen de Agricultura de carbono y ag"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-33",
+      "Artículo 33. Ecorrégimen de Agricultura de carbono y ag"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-35",
+      "Artículo 35. Ecorrégimen de Agricultura de carbono y ag"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-39",
+      "Artículo 39. Ecorrégimen Agricultura de carbono: cubier"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-40",
+      "Artículo 40. Ecorrégimen Agricultura de carbono: cubier"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-41",
+      "Artículo 41. Ecorrégimen Agricultura de carbono: cubier"
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
     ]
   ],
   "barrios": [
@@ -24981,6 +25773,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-33",
       "Artículo 33. Inversión en programas de política de vivi"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
     ]
   ],
   "barrio": [
@@ -24989,6 +25787,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-47",
       "Art. 47."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-119",
+      "Artículo 119. Declaración de urgente ocupación de deter"
+    ],
+    [
+      "BOE-A-1978-20828",
+      "title1",
+      "articulo-cuarto",
+      "Artículo cuarto."
     ]
   ],
   "balear": [
@@ -25147,6 +25957,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title25",
       "art-962",
       "Artículo 962."
+    ],
+    [
+      "BOE-A-1957-7537",
+      "title5",
+      "articulo-setenta",
+      "Artículo setenta."
+    ],
+    [
+      "BOE-A-1957-7537",
+      "title6",
+      "articulo-noventa-y-cinco",
+      "Artículo noventa y cinco."
     ]
   ],
   "baste": [
@@ -25381,6 +26203,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title6",
       "art-18",
       "Artículo 18. Solicitud de arbitraje para fijar una cant"
+    ],
+    [
+      "BOE-A-2003-19572",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1994-17681",
+      "title3",
+      "art-15",
+      "Artículo 15. Soportes válidos."
     ]
   ],
   "baile": [
@@ -25511,6 +26345,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-9",
       "Artículo 9. Modulaciones en vehículos ligeros."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title2",
+      "art-12",
+      "Artículo 12. Situaciones de riesgo de incumplimiento de"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-121",
+      "Artículo 121. Modificación de la Ley 15/2002, de 1 de j"
     ]
   ],
   "bateas": [
@@ -25675,6 +26521,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 38/1992, de 28 de di"
     ]
   ],
   "bastando": [
@@ -25839,6 +26691,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-218",
       "Artículo 218. La Junta General."
+    ],
+    [
+      "BOE-A-1966-20178",
+      "title3",
+      "art-29",
+      "Artículo 29. Devengo."
     ]
   ],
   "baterias": [
@@ -25901,6 +26759,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-15695",
+      "title2",
+      "art-4",
+      "Artículo 4. Requisitos que han de cumplir las instalaci"
     ]
   ],
   "bajada": [
@@ -26119,6 +26983,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-25",
       "Artículo 25. Ayuda extraordinaria y temporal para sufra"
+    ],
+    [
+      "BOE-A-2003-15695",
+      "title3",
+      "art-7",
+      "Artículo 7. Requisitos que deben cumplir las instalacio"
     ]
   ],
   "basura": [
@@ -26193,6 +27063,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-5",
       "Artículo 5. Régimen de ayudas a corporaciones locales."
+    ],
+    [
+      "BOE-A-1986-33382",
+      "title6",
+      "art-60",
+      "Articulo 60. Entregas a cuenta y liquidaciones definiti"
     ]
   ],
   "basilea": [
@@ -26577,6 +27453,36 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-49",
       "Artículo 49. Doble declaración de animales para las ayu"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-44",
+      "Artículo 44. Ecorrégimen de Agroecología: espacios de b"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-101",
+      "Artículo 101. Objeto, ámbito de aplicación y asignación"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-102",
+      "Artículo 102. Beneficiarios y requisitos generales."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title4",
+      "art-106",
+      "Artículo 106. Declaración gráfica de superficies."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title4",
+      "art-116",
+      "Artículo 116. Compatibilidad de los regímenes de pagos "
     ]
   ],
   "baggiolini": [
@@ -26953,6 +27859,36 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-7",
       "Artículo 7. Emisión de perturbaciones y contaminantes."
+    ],
+    [
+      "BOE-A-1985-26831",
+      "title5",
+      "articulo-cincuenta-y-cinco-participacion-de-los-municipios-e",
+      "Artículo cincuenta y cinco. Participación de los Munici"
+    ],
+    [
+      "BOE-A-1985-26831",
+      "title5",
+      "articulo-cincuenta-y-siete-entregas-a-cuenta-y-liquidaciones",
+      "Artículo cincuenta y siete. Entregas a cuenta y liquida"
+    ],
+    [
+      "BOE-A-1973-208",
+      "title3",
+      "art-24",
+      "Artículo 24."
+    ],
+    [
+      "BOE-A-1973-208",
+      "title7",
+      "art-137",
+      "Artículo 137."
+    ],
+    [
+      "BOE-A-1986-33382",
+      "title6",
+      "art-58",
+      "Artículo 58. Participación de los Ayuntamientos en los "
     ]
   ],
   "bastare": [
@@ -27045,6 +27981,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title32",
       "art-1652",
       "Artículo 1652."
+    ],
+    [
+      "BOE-A-1973-208",
+      "title4",
+      "art-63",
+      "Artículo 63."
     ]
   ],
   "barajas": [
@@ -27119,6 +28061,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-22",
       "Artículo 22. Tasa de aproximación."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-19",
+      "Artículo 19. Tasa de aterrizaje."
     ]
   ],
   "badajoz": [
@@ -27253,6 +28201,30 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-19",
+      "Artículo 19. Tasa de aterrizaje."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-119",
+      "Artículo 119. Declaración de urgente ocupación de deter"
+    ],
+    [
+      "BOE-A-1943-7181",
+      "title3",
+      "articulo-doce",
+      "Artículo doce."
     ]
   ],
   "ballesteros": [
@@ -27287,6 +28259,36 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-33",
       "Artículo 33. Vacío o barbecho sanitarios."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title2",
+      "art-12",
+      "Artículo 12. Situaciones de riesgo de incumplimiento de"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-36",
+      "Artículo 36. Descripción de la práctica de rotación de "
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-37",
+      "Artículo 37. Descripción de la práctica de siembra dire"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-44",
+      "Artículo 44. Ecorrégimen de Agroecología: espacios de b"
     ]
   ],
   "barril": [
@@ -27759,6 +28761,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-61",
       "Artículo 61. Porcentajes de pérdidas."
+    ],
+    [
+      "BOE-A-1973-208",
+      "title3",
+      "art-25",
+      "Artículo 25."
     ]
   ],
   "barcazas": [
@@ -28007,6 +29015,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-6",
       "Artículo 6. Determinación de agrupación de partidos jud"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
     ]
   ],
   "bande": [
@@ -28067,6 +29081,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title10",
       "art-124",
       "Artículo 124. Tipos de expedientes de autorización de o"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-119",
+      "Artículo 119. Declaración de urgente ocupación de deter"
     ]
   ],
   "baza": [
@@ -28075,6 +29095,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-1",
       "Artículo 1. Ampliación de la plantilla orgánica del Min"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-65",
+      "Artículo 65. Beneficiarios y requisitos."
     ]
   ],
   "barakaldo": [
@@ -28575,6 +29601,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title9",
       "art-368",
       "Artículo 368. Régimen sancionador aplicable en materia "
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
     ]
   ],
   "banistas": [
@@ -28847,6 +29879,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title9",
       "art-364",
       "Artículo 364. Normas Técnicas de Seguridad de Presas y "
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
     ]
   ],
   "barrancos": [
@@ -29253,6 +30291,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title26",
       "art-11-12",
       "Artículo 11. Asignación y reserva de recursos."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
     ]
   ],
   "batallon": [
@@ -29329,6 +30373,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-40",
       "Artículo 40. Vehículos en régimen de matrícula turístic"
+    ],
+    [
+      "BOE-A-2003-15695",
+      "title3",
+      "art-7",
+      "Artículo 7. Requisitos que deben cumplir las instalacio"
     ]
   ],
   "bajadas": [
@@ -29605,6 +30655,100 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title6",
       "art-301",
       "Artículo 301."
+    ]
+  ],
+  "bancales": [
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-24",
+      "Artículo 24. Ecorregímenes, tipos de superficie y práct"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-41",
+      "Artículo 41. Ecorrégimen Agricultura de carbono: cubier"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-42",
+      "Artículo 42. Descripción de la práctica de cubiertas ve"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-43",
+      "Artículo 43. Descripción de la práctica de cubiertas in"
+    ]
+  ],
+  "barbara": [
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
+    ]
+  ],
+  "barberans": [
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
+    ]
+  ],
+  "barbues": [
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
+    ]
+  ],
+  "barbate": [
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-119",
+      "Artículo 119. Declaración de urgente ocupación de deter"
+    ]
+  ],
+  "bastian": [
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-121",
+      "Artículo 121. Modificación de la Ley 15/2002, de 1 de j"
+    ]
+  ],
+  "bana": [
+    [
+      "BOE-A-1996-17533",
+      "title3",
+      "art-16",
+      "Artículo 16. Capitalidad y circunscripción de los Regis"
+    ]
+  ],
+  "basureros": [
+    [
+      "BOE-A-1973-208",
+      "title3",
+      "art-20",
+      "Artículo 20."
+    ],
+    [
+      "BOE-A-1973-208",
+      "title3",
+      "art-25",
+      "Artículo 25."
+    ],
+    [
+      "BOE-A-1973-208",
+      "title7",
+      "art-138",
+      "Artículo 138."
     ]
   ]
 };

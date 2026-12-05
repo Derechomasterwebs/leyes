@@ -151,6 +151,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title21",
       "art-195",
       "Artículo 195. Función de salvaguarda de los derechos en"
+    ],
+    [
+      "BOE-A-1999-23750",
+      "title2",
+      "art-6",
+      "Artículo 6. Consentimiento del afectado."
     ]
   ],
   "vulnerar": [
@@ -243,6 +249,24 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title4",
       "art-67",
       "Artículo 67. Vehículos prioritarios."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-114",
+      "Artículo 114. Modificación de la Ley 31/1987, de 18 de "
+    ],
+    [
+      "BOE-A-1973-208",
+      "title7",
+      "art-136",
+      "Artículo 136."
+    ],
+    [
+      "BOE-A-1973-208",
+      "title7",
+      "art-137",
+      "Artículo 137."
     ]
   ],
   "vulnerado": [
@@ -983,6 +1007,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title2",
       "art-14",
       "Artículo 14. Derecho a la igualdad de trato y no discri"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-112",
+      "Artículo 112. Modificación del artículo 17.1.b) de la L"
+    ],
+    [
+      "BOE-A-2000-544",
+      "title2",
+      "art-24",
+      "Artículo 24. Aplicabilidad del procedimiento sumario."
     ]
   ],
   "vulneraciones": [
@@ -1905,6 +1941,24 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title4",
       "art-106",
       "Artículo 106. Documentación necesaria."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-35",
+      "Artículo 35. Ecorrégimen de Agricultura de carbono y ag"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-45",
+      "Artículo 45. Agroecología: Ecorrégimen de espacios de b"
+    ],
+    [
+      "BOE-A-2015-9734",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios del sistema."
     ]
   ],
   "vuelos": [
@@ -2105,6 +2159,24 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title4",
       "art-67",
       "Artículo 67. Régimen Jurídico de la Sociedad Estatal pa"
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title2",
+      "art-4",
+      "Artículo 4. Principios de continuidad territorial y lib"
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title2",
+      "art-5",
+      "Artículo 5. Liberalización de servicios."
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title6",
+      "art-44",
+      "Artículo 44. Impuesto sobre Sociedades. Determinación d"
     ]
   ],
   "vuelo": [
@@ -2509,6 +2581,48 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title3",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-2015-13485",
+      "title3",
+      "art-5",
+      "Artículo 5. Pérdida de la condición de militar de carre"
+    ],
+    [
+      "BOE-A-2015-13485",
+      "title4",
+      "art-26",
+      "Artículo 26. Excedencia por prestación de servicios en "
+    ],
+    [
+      "BOE-A-2015-13485",
+      "title4",
+      "art-36",
+      "Artículo 36. Situación de servicio en la Administración"
+    ],
+    [
+      "BOE-A-2006-20843",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-38-1992-de-28-de-dici",
+      "Artículo cuarto. Modificación de la Ley 38/1992, de 28 "
+    ],
+    [
+      "BOE-A-1973-208",
+      "title6",
+      "art-94",
+      "Artículo 94."
+    ],
+    [
+      "BOE-A-1973-208",
+      "title6",
+      "art-114",
+      "Artículo 114."
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title2",
+      "art-6",
+      "Artículo 6. Tráficos regulares de personas."
     ]
   ],
   "vulneran": [
@@ -2705,6 +2819,30 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title2",
       "art-11",
       "Artículo 11. Elección."
+    ],
+    [
+      "BOE-A-2026-12516",
+      "title1",
+      "art-2",
+      "Artículo 2. Reducción del precio del billete para jóven"
+    ],
+    [
+      "BOE-A-2026-12516",
+      "title1",
+      "art-4",
+      "Artículo 4. Reducción del precio del billete para jóven"
+    ],
+    [
+      "BOE-A-2000-544",
+      "title4",
+      "art-66",
+      "Artículo 66. Obligaciones de los transportistas."
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title2",
+      "art-6",
+      "Artículo 6. Tráficos regulares de personas."
     ]
   ],
   "vulnerabilidad": [
@@ -3767,6 +3905,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title21",
       "art-195",
       "Artículo 195. Función de salvaguarda de los derechos en"
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title6",
+      "art-409",
+      "Artículo 409. Certificación de denominaciones."
     ]
   ],
   "vuelvan": [
@@ -4379,6 +4523,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title6",
       "art-75",
       "Artículo 75. Deberes procesales de las partes."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title6",
+      "art-382",
+      "Artículo 382. Publicidad formal."
     ]
   ],
   "vulnerador": [
@@ -4387,6 +4537,22 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title8",
       "art-180",
       "Artículo 180. Medidas cautelares."
+    ]
+  ],
+  "vulgaris": [
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-48",
+      "Artículo 48. Objeto, ámbito de aplicación y dotación."
+    ]
+  ],
+  "vulgar": [
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 29/1987, de 18 de di"
     ]
   ]
 };

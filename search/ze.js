@@ -119,6 +119,18 @@ window.BOE_SEARCH_SHARDS["ze"] = {
       "title7",
       "art-41",
       "Artículo 41. Constitución de entidades ZEC con anterior"
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title6",
+      "art-29",
+      "Artículo 29. Vigencia de la Zona Especial Canaria."
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title8",
+      "art-77",
+      "Artículo 77. Aplicación del régimen fiscal de las entid"
     ]
   ],
   "zee": [

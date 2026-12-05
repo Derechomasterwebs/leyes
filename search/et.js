@@ -571,6 +571,24 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title4",
       "art-40",
       "Artículo 40. Creación y funciones."
+    ],
+    [
+      "BOE-A-2000-544",
+      "title2",
+      "art-23",
+      "Artículo 23. Actos discriminatorios."
+    ],
+    [
+      "BOE-A-2022-5521",
+      "title1",
+      "art-7",
+      "Artículo 7. Objetivos."
+    ],
+    [
+      "BOE-A-1999-23750",
+      "title2",
+      "art-7",
+      "Artículo 7. Datos especialmente protegidos."
     ]
   ],
   "etiquetado": [
@@ -2159,6 +2177,174 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title9",
       "art-362",
       "Artículo 362. Control de la seguridad de la presa y emb"
+    ],
+    [
+      "BOE-A-2024-11858",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales del acceso y la admisi"
+    ],
+    [
+      "BOE-A-2024-11858",
+      "title3",
+      "art-9",
+      "Artículo 9. Finalidad de la prueba."
+    ],
+    [
+      "BOE-A-2024-11858",
+      "title3",
+      "art-17",
+      "Artículo 17. Organización de la prueba."
+    ],
+    [
+      "BOE-A-2024-11858",
+      "title3",
+      "art-21",
+      "Artículo 21. Medidas de accesibilidad para alumnado con"
+    ],
+    [
+      "BOE-A-2022-5521",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2022-5521",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-5521",
+      "title1",
+      "art-3",
+      "Artículo 3. La etapa de Bachillerato en el marco del si"
+    ],
+    [
+      "BOE-A-2022-5521",
+      "title1",
+      "art-4",
+      "Artículo 4. Fines."
+    ],
+    [
+      "BOE-A-2022-5521",
+      "title1",
+      "art-15",
+      "Artículo 15. Organización del Bachillerato en tres años"
+    ],
+    [
+      "BOE-A-2022-5521",
+      "title1",
+      "art-16",
+      "Artículo 16. Competencias clave."
+    ],
+    [
+      "BOE-A-2022-5521",
+      "title1",
+      "art-17",
+      "Artículo 17. Competencias específicas, criterios de eva"
+    ],
+    [
+      "BOE-A-2022-5521",
+      "title1",
+      "art-18",
+      "Artículo 18. Currículo."
+    ],
+    [
+      "BOE-A-2022-5521",
+      "title1",
+      "art-22",
+      "Artículo 22. Título de Bachiller."
+    ],
+    [
+      "BOE-A-2022-5521",
+      "title1",
+      "art-24",
+      "Artículo 24. Tutoría y orientación."
+    ],
+    [
+      "BOE-A-2022-5521",
+      "title1",
+      "art-25",
+      "Artículo 25. Atención a las diferencias individuales."
+    ],
+    [
+      "BOE-A-2022-5521",
+      "title1",
+      "art-27",
+      "Artículo 27. Derecho del alumnado a una evaluación obje"
+    ],
+    [
+      "BOE-A-2022-5521",
+      "title1",
+      "art-30",
+      "Artículo 30. Actas de evaluación."
+    ],
+    [
+      "BOE-A-2022-5521",
+      "title1",
+      "art-31",
+      "Artículo 31. Expediente académico."
+    ],
+    [
+      "BOE-A-2022-5521",
+      "title1",
+      "art-32",
+      "Artículo 32. Historial académico."
+    ],
+    [
+      "BOE-A-2022-5521",
+      "title1",
+      "art-33",
+      "Artículo 33. Informe personal por traslado."
+    ],
+    [
+      "BOE-A-2006-21409",
+      "title1",
+      "art-4",
+      "Artículo 4. Áreas de conocimiento."
+    ],
+    [
+      "BOE-A-2006-21409",
+      "title1",
+      "art-5",
+      "Artículo 5. Currículo."
+    ],
+    [
+      "BOE-A-2006-21409",
+      "title1",
+      "art-6",
+      "Artículo 6. Competencias básicas."
+    ],
+    [
+      "BOE-A-2006-21409",
+      "title1",
+      "art-8",
+      "Artículo 8. Horario."
+    ],
+    [
+      "BOE-A-2006-21409",
+      "title1",
+      "art-10",
+      "Artículo 10. Promoción."
+    ],
+    [
+      "BOE-A-2006-21409",
+      "title1",
+      "art-12",
+      "Artículo 12. Documentos e informes de evaluación."
+    ],
+    [
+      "BOE-A-2006-21409",
+      "title1",
+      "art-13",
+      "Artículo 13. Atención a la diversidad."
+    ],
+    [
+      "BOE-A-2006-21409",
+      "title1",
+      "art-15",
+      "Artículo 15. Evaluación de diagnóstico."
     ]
   ],
   "etiqueta": [
@@ -2617,6 +2803,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title5",
       "art-260-ter",
       "Artículo 260 ter. Protección frente a la contaminación "
+    ],
+    [
+      "BOE-A-1983-19755",
+      "title1",
+      "art-9",
+      "Artículo 9. Responsabilidad por infracciones."
     ]
   ],
   "etapas": [
@@ -3339,6 +3531,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-9734",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios del sistema."
+    ],
+    [
+      "BOE-A-2000-544",
+      "title2",
+      "art-9",
+      "Artículo 9. Derecho a la educación."
     ]
   ],
   "etiquetada": [
@@ -4801,6 +5005,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title2",
       "art-3",
       "Artículo 3. Normas de ética."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-125",
+      "Artículo 125. Modificaciones de la Ley 25/1990, de 20 d"
     ]
   ],
   "etiquetas": [
@@ -5211,6 +5421,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-4",
       "Artículo 4. Funciones y competencias."
+    ],
+    [
+      "BOE-A-1983-19755",
+      "title1",
+      "art-3",
+      "Artículo 3. Infracciones en materia de protección al co"
+    ],
+    [
+      "BOE-A-1983-19755",
+      "title1",
+      "art-4",
+      "Artículo 4. Infracciones en materia de defensa de la ca"
     ]
   ],
   "etico": [
@@ -5591,6 +5813,36 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title5",
       "art-11",
       "Artículo 11. El Consejo Rector."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-125",
+      "Artículo 125. Modificaciones de la Ley 25/1990, de 20 d"
+    ],
+    [
+      "BOE-A-2026-12036",
+      "title3",
+      "art-7",
+      "Artículo 7. Principios de actuación."
+    ],
+    [
+      "BOE-A-2026-12036",
+      "title4",
+      "art-14",
+      "Artículo 14. Funciones del Consejo Rector."
+    ],
+    [
+      "BOE-A-2026-12036",
+      "title4",
+      "art-18",
+      "Artículo 18. Funciones de la Dirección."
+    ],
+    [
+      "BOE-A-2024-22298",
+      "title4",
+      "art-28",
+      "Artículo 28. Deber de secreto profesional."
     ]
   ],
   "etnicas": [
@@ -5733,6 +5985,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title2",
       "art-108-bis",
       "Artículo 108 bis. Productos a los que se refieren los a"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 38/1992, de 28 de di"
     ]
   ],
   "etnografico": [
@@ -6099,6 +6357,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title7",
       "art-140",
       "Artículo 140. Funciones."
+    ],
+    [
+      "BOE-A-2026-12036",
+      "title3",
+      "art-7",
+      "Artículo 7. Principios de actuación."
     ]
   ],
   "etiquetados": [
@@ -6185,6 +6449,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-23",
       "Artículo 23. Condiciones generales de comercialización "
+    ],
+    [
+      "BOE-A-1983-19755",
+      "title1",
+      "art-15",
+      "Art. 15. Toma de muestras."
     ]
   ],
   "etnica": [
@@ -6439,6 +6709,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios de actuación."
+    ],
+    [
+      "BOE-A-2000-544",
+      "title2",
+      "art-23",
+      "Artículo 23. Actos discriminatorios."
     ]
   ],
   "etnicos": [
@@ -6471,6 +6747,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-4",
       "Artículo 4. Dirección General para la Igualdad de Trato"
+    ],
+    [
+      "BOE-A-2000-544",
+      "title4",
+      "art-54",
+      "Artículo 54. Infracciones muy graves."
     ]
   ],
   "etarias": [
@@ -6791,6 +7073,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-9",
+      "Artículo 9. Arbitrio sobre Importaciones y Entregas de "
     ]
   ],
   "etilamina": [
@@ -6813,6 +7101,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title5",
       "art-92",
       "Artículo 92. Declaración de urgente ocupación de determ"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-119",
+      "Artículo 119. Declaración de urgente ocupación de deter"
     ]
   ],
   "etilvainillina": [
@@ -6909,6 +7203,14 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "etimaciones": [
+    [
+      "BOE-A-1986-33382",
+      "title1",
+      "art-2",
+      "Artículo 2. De los estados de gastos e ingresos del Sec"
     ]
   ]
 };

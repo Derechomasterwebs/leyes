@@ -655,6 +655,24 @@ window.BOE_SEARCH_SHARDS["um"] = {
       "title3",
       "art-8",
       "Artículo 8. Modulaciones en vehículos pesados."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-19",
+      "Artículo 19. Cálculo de la ayuda."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-96",
+      "Artículo 96. Beneficiarios y requisitos generales."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-99",
+      "Artículo 99. Beneficiarios y requisitos generales."
     ]
   ],
   "umbral": [
@@ -1269,6 +1287,42 @@ window.BOE_SEARCH_SHARDS["um"] = {
       "title5",
       "art-249",
       "Artículo 249. Resolución."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-13",
+      "Artículo 13. Umbral mínimo para poder recibir pagos dir"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-22",
+      "Artículo 22. Cálculo y duración del pago."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-23",
+      "Artículo 23. Condiciones comunes."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-25",
+      "Artículo 25. Dotación financiera y degresividad."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-96",
+      "Artículo 96. Beneficiarios y requisitos generales."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-99",
+      "Artículo 99. Beneficiarios y requisitos generales."
     ]
   ],
   "umts": [
@@ -1305,6 +1359,40 @@ window.BOE_SEARCH_SHARDS["um"] = {
       "title18",
       "art-48-4",
       "Artículo 48. Principales determinaciones de los program"
+    ]
+  ],
+  "umca": [
+    [
+      "BOE-A-2002-14722",
+      "title3",
+      "art-6",
+      "Artículo 6. Unidades mínimas de cultivo agroambiental."
+    ],
+    [
+      "BOE-A-2002-14722",
+      "title3",
+      "art-7",
+      "Artículo 7. Comité Técnico Nacional de Coordinación de "
+    ],
+    [
+      "BOE-A-2002-14722",
+      "title3",
+      "art-8",
+      "Artículo 8. Cálculo y cuantía de las ayudas."
+    ]
+  ],
+  "umcas": [
+    [
+      "BOE-A-2002-14722",
+      "title3",
+      "art-7",
+      "Artículo 7. Comité Técnico Nacional de Coordinación de "
+    ],
+    [
+      "BOE-A-2002-14722",
+      "title3",
+      "art-8",
+      "Artículo 8. Cálculo y cuantía de las ayudas."
     ]
   ]
 };

@@ -1,0 +1,20 @@
+// Fragmento de índice invertido (rr).
+window.BOE_SEARCH_SHARDS = window.BOE_SEARCH_SHARDS || {};
+window.BOE_SEARCH_SHARDS["rr"] = {
+  "rroga": [
+    [
+      "BOE-A-1966-20178",
+      "title3",
+      "art-10",
+      "Artículo 10. Bases y tipos."
+    ]
+  ],
+  "rreos": [
+    [
+      "BOE-A-1966-20178",
+      "title4",
+      "art-42",
+      "Artículo 42. Correos y Telecomunicación. Derechos obven"
+    ]
+  ]
+};

@@ -3837,6 +3837,18 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title3",
       "art-10",
       "Artículo 10. Concepto de empresario en la Seguridad Soc"
+    ],
+    [
+      "BOE-A-2000-544",
+      "title3",
+      "art-41",
+      "Artículo 41. Excepciones a la autorización de trabajo."
+    ],
+    [
+      "BOE-A-1999-23750",
+      "title2",
+      "art-7",
+      "Artículo 7. Datos especialmente protegidos."
     ]
   ],
   "iguale": [
@@ -3887,6 +3899,18 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title3",
       "art-44",
       "Artículo 44. Previsiones relativas a la actualización d"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title4",
+      "art-87",
+      "Artículo 87. Modificación de la Ley 66/1997, de 30 de d"
+    ],
+    [
+      "BOE-A-1985-26831",
+      "title2",
+      "articulo-veintinueve-normas-limitativas-del-senalamiento-ini",
+      "Artículo veintinueve. Normas limitativas del señalamien"
     ]
   ],
   "igualitario": [
@@ -4209,6 +4233,30 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title1",
       "art-5",
       "Artículo 5. Dirección General de Patrimonio Cultural y "
+    ],
+    [
+      "BOE-A-1957-7537",
+      "title5",
+      "articulo-setenta-y-dos",
+      "Artículo setenta y dos."
+    ],
+    [
+      "BOE-A-1957-7537",
+      "title5",
+      "articulo-setenta-y-ocho",
+      "Artículo setenta y ocho."
+    ],
+    [
+      "BOE-A-1943-7181",
+      "title2",
+      "articulo-noveno",
+      "Artículo noveno."
+    ],
+    [
+      "BOE-A-1943-7181",
+      "title5",
+      "articulo-treinta-y-dos",
+      "Artículo treinta y dos."
     ]
   ],
   "ignorancia": [
@@ -4259,6 +4307,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title38",
       "art-1819",
       "Artículo 1819."
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
     ]
   ],
   "igualitaria": [
@@ -4427,6 +4481,18 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title2",
       "art-28",
       "Artículo 28. Señalizaciones."
+    ],
+    [
+      "BOE-A-1973-208",
+      "title3",
+      "art-25",
+      "Artículo 25."
+    ],
+    [
+      "BOE-A-1973-208",
+      "title7",
+      "art-137",
+      "Artículo 137."
     ]
   ],
   "igualacion": [
@@ -4435,6 +4501,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title5",
       "art-30",
       "Artículo 30."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación del texto refundido de la Ley "
     ]
   ],
   "ignorados": [
@@ -5373,6 +5445,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title1",
       "art-1",
       "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title3",
+      "art-52",
+      "Artículo 52. Convocatoria extraordinaria para la integr"
     ]
   ]
 };

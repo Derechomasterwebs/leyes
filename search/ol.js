@@ -73,6 +73,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title2",
       "art-116",
       "Artículo 116. Porcentajes de pérdidas admisibles en los"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 38/1992, de 28 de di"
     ]
   ],
   "olite": [
@@ -793,6 +799,18 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos de venta o consumo de biocarburan"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-44",
+      "Artículo 44. Ecorrégimen de Agroecología: espacios de b"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-50",
+      "Artículo 50. Aplicación del Memorándum de acuerdo sobre"
     ]
   ],
   "olografa": [
@@ -1081,6 +1099,24 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title31",
       "art-43-6",
       "Artículo 43. Condicionantes a los aprovechamientos supe"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-78",
+      "Artículo 78. Objeto, ámbito de aplicación y dotación.."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-79",
+      "Artículo 79. Beneficiarios y requisitos."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
     ]
   ],
   "oleoso": [
@@ -1135,6 +1171,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title19",
       "art-484",
       "Artículo 484."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-79",
+      "Artículo 79. Beneficiarios y requisitos."
     ]
   ],
   "olfativo": [
@@ -1151,6 +1193,14 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ]
+  ],
+  "olivo": [
+    [
+      "BOE-A-2022-23048",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ]
 };

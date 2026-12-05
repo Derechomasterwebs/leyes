@@ -4401,6 +4401,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-9",
       "Artículo 9. Vocales."
+    ],
+    [
+      "BOE-A-2022-5521",
+      "title1",
+      "art-10",
+      "Artículo 10. Materias específicas de la modalidad de Ar"
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
     ]
   ],
   "vocales": [
@@ -9459,6 +9471,30 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title5",
       "art-101",
       "Artículo 101. Criterios de las actuaciones de inspecció"
+    ],
+    [
+      "BOE-A-2026-12036",
+      "title5",
+      "art-25",
+      "Artículo 25. Recursos económicos."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-171",
+      "Artículo 171. Modalidades especiales de reducción del c"
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-1986-33382",
+      "title4",
+      "art-38",
+      "Artículo 38. Límite y clase de la autorización."
     ]
   ],
   "votacion": [
@@ -10699,6 +10735,24 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-14",
       "Artículo 14. Actas del Consejo y de la Comisión Permane"
+    ],
+    [
+      "BOE-A-1980-1564",
+      "title3",
+      "articulo-trece",
+      "Artículo trece."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-97",
+      "Artículo 97. Contenido del acta."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-102",
+      "Artículo 102. Contenido específico del acta notarial."
     ]
   ],
   "voten": [
@@ -10877,6 +10931,24 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title11",
       "art-116",
       "Artículo 116. Prescripción."
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title6",
+      "art-68",
+      "Artículo 68. Prescripción de las infracciones."
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title6",
+      "art-69",
+      "Artículo 69. Prescripción de las sanciones."
     ]
   ],
   "votado": [
@@ -11173,6 +11245,72 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "articulo-unico",
       "Artículo único."
+    ],
+    [
+      "BOE-A-1980-1564",
+      "title2",
+      "articulo-noveno",
+      "Artículo noveno."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-97",
+      "Artículo 97. Contenido del acta."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-131-bis",
+      "Artículo 131 bis. Inscripción de la constitución de una"
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-196",
+      "Artículo 196. Modificaciones especiales."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-205",
+      "Artículo 205. Ejercicio del derecho de separación."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-206",
+      "Artículo 206. Inscripción de acuerdos que den derecho a"
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-219",
+      "Artículo 219. Transformación de sociedad anónima o soci"
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-221",
+      "Artículo 221. Transformación de sociedad limitada en so"
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-222",
+      "Artículo 222. Transformación de sociedad limitada en so"
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-226-bis",
+      "Artículo 226 bis. Constitución mediante fusión de una s"
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-242",
+      "Artículo 242. Reactivación de la sociedad disuelta."
     ]
   ],
   "vote": [
@@ -11731,6 +11869,30 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title5",
       "art-20",
       "Artículo 20. Dirección de Alianzas para el Desarrollo S"
+    ],
+    [
+      "BOE-A-2000-544",
+      "title3",
+      "art-25-bis",
+      "Artículo 25 bis. Tipos de visado."
+    ],
+    [
+      "BOE-A-2000-544",
+      "title3",
+      "art-30",
+      "Artículo 30. Situación de estancia."
+    ],
+    [
+      "BOE-A-2000-544",
+      "title3",
+      "art-33",
+      "Artículo 33. Régimen de admisión a efectos de estudios,"
+    ],
+    [
+      "BOE-A-1986-33382",
+      "title2",
+      "art-17",
+      "Artículo 17. Retribuciones del personal de las Fuerzas "
     ]
   ],
   "vocalias": [
@@ -12339,6 +12501,78 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-5",
       "Artículo 5. Composición y nombramiento."
+    ],
+    [
+      "BOE-A-2026-12710",
+      "title3",
+      "art-9",
+      "Artículo 9. El Consejo Rector."
+    ],
+    [
+      "BOE-A-2026-12710",
+      "title3",
+      "art-13",
+      "Artículo 13. Composición de las comisiones permanentes."
+    ],
+    [
+      "BOE-A-2026-12036",
+      "title4",
+      "art-12",
+      "Artículo 12. Composición del Consejo Rector."
+    ],
+    [
+      "BOE-A-2026-12036",
+      "title4",
+      "art-15",
+      "Artículo 15. Régimen de funcionamiento del Consejo Rect"
+    ],
+    [
+      "BOE-A-2026-12036",
+      "title4",
+      "art-22",
+      "Artículo 22. Funciones y organización de la CNEAI."
+    ],
+    [
+      "BOE-A-2026-12036",
+      "title4",
+      "art-23",
+      "Artículo 23. Funciones y organización de la CNEAT."
+    ],
+    [
+      "BOE-A-2025-20695",
+      "title1",
+      "art-5",
+      "Artículo 5. El Pleno."
+    ],
+    [
+      "BOE-A-2025-20695",
+      "title1",
+      "art-6",
+      "Artículo 6. El Comité Experto."
+    ],
+    [
+      "BOE-A-2025-20695",
+      "title1",
+      "art-7",
+      "Artículo 7. Las Secciones."
+    ],
+    [
+      "BOE-A-2025-20695",
+      "title1",
+      "art-8",
+      "Artículo 8. La Sección de Calidad de la Arquitectura."
+    ],
+    [
+      "BOE-A-2025-20695",
+      "title1",
+      "art-9",
+      "Artículo 9. La Sección de Sostenibilidad e Innovación."
+    ],
+    [
+      "BOE-A-2025-20695",
+      "title1",
+      "art-10",
+      "Artículo 10. La Subcomisión Sectorial para la Calidad d"
     ]
   ],
   "vocabulario": [
@@ -12457,6 +12691,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-8",
       "Artículo 8. Definiciones."
+    ],
+    [
+      "BOE-A-1943-7181",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
     ]
   ],
   "volcanicas": [
@@ -12635,6 +12875,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-4",
       "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
     ]
   ],
   "volado": [
@@ -12771,6 +13017,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-81",
       "Artículo 81. Instalación de fábricas."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 38/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
     ]
   ],
   "volvera": [
@@ -12899,6 +13157,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title32",
       "art-1653",
       "Artículo 1653."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title6",
+      "art-125",
+      "Artículo 125. Mecanismo de aprovechamiento de fondos."
     ]
   ],
   "voluntarios": [
@@ -13393,6 +13657,30 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones y ámbito."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-23",
+      "Artículo 23. Condiciones comunes."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-115",
+      "Artículo 115. Modificación de la Ley 10/1990, de 15 de "
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-1973-208",
+      "title4",
+      "art-78",
+      "Artículo 78."
     ]
   ],
   "volante": [
@@ -13719,6 +14007,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title24",
       "art-647",
       "Artículo 647."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title6",
+      "art-126",
+      "Artículo 126. Mecanismo complementario de distribución "
     ]
   ],
   "votantes": [
@@ -13805,6 +14099,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "articulo-unico",
       "Artículo único."
+    ],
+    [
+      "BOE-A-1980-1564",
+      "title3",
+      "articulo-trece",
+      "Artículo trece."
+    ],
+    [
+      "BOE-A-1980-1564",
+      "title5",
+      "articulo-dieciseis",
+      "Artículo dieciséis."
     ]
   ],
   "volantes": [
@@ -13825,6 +14131,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-14",
       "Art. 14."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "volcanologia": [
@@ -14743,6 +15055,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-120",
+      "Artículo 120. Modificación de la Ley 22/1988, de 28 de "
+    ],
+    [
+      "BOE-A-2026-12035",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios para la implantación de los sist"
     ]
   ],
   "volatilidad": [
@@ -15075,6 +15399,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title7",
       "art-326-bis",
       "Artículo 326 bis. Valoración de daños al dominio públic"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 38/1992, de 28 de di"
     ]
   ],
   "vocalia": [
@@ -15233,6 +15563,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-5",
       "Artículo 5. Composición y nombramiento."
+    ],
+    [
+      "BOE-A-2025-20695",
+      "title1",
+      "art-10",
+      "Artículo 10. La Subcomisión Sectorial para la Calidad d"
     ]
   ],
   "voluminosos": [
@@ -15413,6 +15749,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title6",
       "art-50",
       "Artículo 50. Votación."
+    ],
+    [
+      "BOE-A-1980-1564",
+      "title5",
+      "articulo-dieciseis",
+      "Artículo dieciséis."
     ]
   ],
   "voluntades": [
@@ -15909,6 +16251,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-9",
+      "Artículo 9. Arbitrio sobre Importaciones y Entregas de "
     ]
   ],
   "volcada": [
@@ -15917,6 +16265,14 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title5",
       "art-242",
       "Artículo 242. Instrucción del procedimiento de apeo y d"
+    ]
+  ],
+  "voluntariados": [
+    [
+      "BOE-A-1985-26831",
+      "title2",
+      "articulo-quince-retribuciones-del-personal-de-las-fuerzas-ar",
+      "Artículo quince. Retribuciones del personal de las Fuer"
     ]
   ]
 };

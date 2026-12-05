@@ -273,6 +273,18 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title10",
       "art-124",
       "Artículo 124. Tipos de expedientes de autorización de o"
+    ],
+    [
+      "BOE-A-2006-20843",
+      "title2",
+      "articulo-sexto-modificacion-de-la-ley-de-28-de-mayo-de-1862-",
+      "Artículo sexto. Modificación de la Ley de 28 de mayo de"
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title6",
+      "art-46",
+      "Artículo 46. Exenciones del Impuesto sobre Transmisione"
     ]
   ],
   "girar": [
@@ -627,6 +639,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title2",
       "art-3",
       "Artículo 3. Denominación y domicilio institucional."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación de la Ley 19/1994, de 6 de ju"
     ]
   ],
   "girada": [
@@ -799,6 +817,18 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title1",
       "art-9",
       "Artículo 9. Oficinas y servicios de farmacia."
+    ],
+    [
+      "BOE-A-1985-26831",
+      "title5",
+      "articulo-cincuenta-y-nueve-participacion-de-las-comunidades-",
+      "Artículo cincuenta y nueve. Participación de las Comuni"
+    ],
+    [
+      "BOE-A-1973-208",
+      "title3",
+      "art-52",
+      "Artículo 52."
     ]
   ],
   "gimnasio": [
@@ -1039,6 +1069,30 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title1",
       "art-5-2",
       "Artículo 5. Coordinación internacional."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-9",
+      "Artículo 9. Arbitrio sobre Importaciones y Entregas de "
+    ],
+    [
+      "BOE-A-2000-544",
+      "title3",
+      "art-34",
+      "Artículo 34. Residencia de apátridas, indocumentados y "
+    ],
+    [
+      "BOE-A-2000-544",
+      "title3",
+      "art-40",
+      "Artículo 40. Supuestos específicos de exención de la si"
+    ],
+    [
+      "BOE-A-2024-11858",
+      "title2",
+      "art-6",
+      "Artículo 6. Alumnado de sistemas educativos extranjeros"
     ]
   ],
   "ginecologicas": [
@@ -1165,6 +1219,18 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title1",
       "art-22",
       "Artículo 22. Tasa de aproximación."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-19",
+      "Artículo 19. Tasa de aterrizaje."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
     ]
   ],
   "giran": [
@@ -1199,6 +1265,18 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-50",
+      "Artículo 50. Aplicación del Memorándum de acuerdo sobre"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-9",
+      "Artículo 9. Arbitrio sobre Importaciones y Entregas de "
     ]
   ],
   "gijon": [
@@ -1451,6 +1529,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-9",
+      "Artículo 9. Arbitrio sobre Importaciones y Entregas de "
     ]
   ],
   "gif": [
@@ -1459,6 +1543,18 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title1",
       "art-29",
       "Artículo 29. Tasa de seguridad del transporte ferroviar"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-24",
+      "Artículo 24. Canon por utilización de los andenes y ter"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-26",
+      "Artículo 26. Modificación del artículo 29 de la Ley 24/"
     ]
   ],
   "gigahertzios": [
@@ -1467,6 +1563,122 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title2",
       "art-3",
       "Artículo 3. Concepto de dominio público radioeléctrico."
+    ]
+  ],
+  "giec": [
+    [
+      "BOE-A-2026-12710",
+      "title1",
+      "articulo-unico-aprobacion-del-estatuto",
+      "Artículo único. Aprobación del Estatuto."
+    ],
+    [
+      "BOE-A-2026-12710",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza jurídica y adscripción."
+    ],
+    [
+      "BOE-A-2026-12710",
+      "title2",
+      "art-3",
+      "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2026-12710",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2026-12710",
+      "title2",
+      "art-5",
+      "Artículo 5. Autonomía de gestión."
+    ],
+    [
+      "BOE-A-2026-12710",
+      "title2",
+      "art-6",
+      "Artículo 6. Actos y resoluciones de la Presidencia."
+    ],
+    [
+      "BOE-A-2026-12710",
+      "title3",
+      "art-7",
+      "Artículo 7. Órganos de gobierno, ejecutivos y colegiado"
+    ],
+    [
+      "BOE-A-2026-12710",
+      "title3",
+      "art-9",
+      "Artículo 9. El Consejo Rector."
+    ],
+    [
+      "BOE-A-2026-12710",
+      "title3",
+      "art-13",
+      "Artículo 13. Composición de las comisiones permanentes."
+    ],
+    [
+      "BOE-A-2026-12710",
+      "title4",
+      "art-15",
+      "Artículo 15. Estructura orgánica básica de la GIEC."
+    ],
+    [
+      "BOE-A-2026-12710",
+      "title5",
+      "art-17",
+      "Artículo 17. Recursos económicos."
+    ],
+    [
+      "BOE-A-2026-12710",
+      "title5",
+      "art-18",
+      "Artículo 18. Régimen patrimonial."
+    ],
+    [
+      "BOE-A-2026-12710",
+      "title5",
+      "art-19",
+      "Artículo 19. Régimen presupuestario y de contratación."
+    ],
+    [
+      "BOE-A-2026-12710",
+      "title5",
+      "art-20",
+      "Artículo 20. Control de la gestión económico-financiera"
+    ],
+    [
+      "BOE-A-2026-12710",
+      "title5",
+      "art-21",
+      "Artículo 21. Régimen de personal."
+    ]
+  ],
+  "gimenells": [
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
+    ]
+  ],
+  "gido": [
+    [
+      "BOE-A-1966-20178",
+      "title2",
+      "art-5",
+      "Artículo 5. Devoluciones."
+    ]
+  ],
+  "gistros": [
+    [
+      "BOE-A-1966-20178",
+      "title3",
+      "art-27",
+      "Artículo 27. Sujetos pasivos."
     ]
   ]
 };

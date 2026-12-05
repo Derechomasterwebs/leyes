@@ -2063,6 +2063,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-6",
       "Artículo 6. Derechos y deberes de las partes."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-106",
+      "Artículo 106. Modificación de la Ley 24/1998, de 13 de "
     ]
   ],
   "uniformes": [
@@ -2203,6 +2209,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-11",
       "Artículo 11. Intervención General de la Administración "
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title3",
+      "art-24",
+      "Artículo 24. Formalidades comunes de los libros."
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
     ]
   ],
   "unicamente": [
@@ -4111,6 +4129,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-25",
       "Artículo 25. Compensación equitativa por copia privada."
+    ],
+    [
+      "BOE-A-2017-7769",
+      "title4",
+      "art-28",
+      "Artículo 28. Programas formativos que incluyan compromi"
+    ],
+    [
+      "BOE-A-2017-7769",
+      "title6",
+      "art-35",
+      "Artículo 35. Actuación coordinada y homogénea por el Se"
     ]
   ],
   "universal": [
@@ -6379,6 +6409,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "articulo-unico",
       "Artículo único."
+    ],
+    [
+      "BOE-A-1977-27160",
+      "title1",
+      "articulo-octavo",
+      "Artículo octavo."
+    ],
+    [
+      "BOE-A-1986-33382",
+      "title1",
+      "art-2",
+      "Artículo 2. De los estados de gastos e ingresos del Sec"
     ]
   ],
   "unidades": [
@@ -9013,6 +9055,78 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-4-bis",
       "Artículo 4 bis. Requisitos para el ejercicio de la acti"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-27",
+      "Artículo 27. Tasa por los servicios de habilitación nac"
+    ],
+    [
+      "BOE-A-2026-12036",
+      "title4",
+      "art-12",
+      "Artículo 12. Composición del Consejo Rector."
+    ],
+    [
+      "BOE-A-2024-11858",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2024-11858",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-11858",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales del acceso y la admisi"
+    ],
+    [
+      "BOE-A-2024-11858",
+      "title2",
+      "art-4",
+      "Artículo 4. Alumnado en posesión del título de Bachille"
+    ],
+    [
+      "BOE-A-2024-11858",
+      "title2",
+      "art-7",
+      "Artículo 7. Alumnado con estudios universitarios."
+    ],
+    [
+      "BOE-A-2024-11858",
+      "title2",
+      "art-8",
+      "Artículo 8. Otras vías de acceso."
+    ],
+    [
+      "BOE-A-2024-11858",
+      "title3",
+      "art-14",
+      "Artículo 14. Calificación de la prueba de acceso."
+    ],
+    [
+      "BOE-A-2024-11858",
+      "title3",
+      "art-15",
+      "Artículo 15. Cálculo de la calificación de acceso a la "
+    ],
+    [
+      "BOE-A-2024-11858",
+      "title4",
+      "art-25",
+      "Artículo 25. Establecimiento de procedimientos de admis"
+    ],
+    [
+      "BOE-A-2024-11858",
+      "title5",
+      "art-27",
+      "Artículo 27. Acceso a las enseñanzas universitarias ofi"
     ]
   ],
   "universitarios": [
@@ -12653,6 +12767,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-109",
       "Artículo 109. Régimen especial de la firma electrónica "
+    ],
+    [
+      "BOE-A-2006-20843",
+      "title1",
+      "articulo-quinto-modificacion-de-la-ley-58-2003-de-17-de-dici",
+      "Artículo quinto. Modificación de la Ley 58/2003, de 17 "
     ]
   ],
   "unilateral": [
@@ -12949,6 +13069,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-32",
       "Artículo 32. Modificación de la Ley 8/1987, de 8 de jun"
+    ],
+    [
+      "BOE-A-1985-26831",
+      "title2",
+      "articulo-veintiuno-requisitos-para-la-modificacion-de-retrib",
+      "Artículo veintiuno. Requisitos para la modificación de "
+    ],
+    [
+      "BOE-A-1986-33382",
+      "title2",
+      "art-24",
+      "Artículo 24. Requisitos para la modificación de retribu"
     ]
   ],
   "unilaterales": [
@@ -13081,6 +13213,48 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-30",
       "Artículo 30. Convocatoria y tribunal."
+    ],
+    [
+      "BOE-A-2000-544",
+      "title3",
+      "art-35-bis",
+      "Artículo 35 bis. Contingencia migratoria extraordinaria"
+    ],
+    [
+      "BOE-A-2000-544",
+      "title3",
+      "art-35-ter",
+      "Artículo 35 ter. Modelo de gestión de contingencias mig"
+    ],
+    [
+      "BOE-A-2000-544",
+      "title3",
+      "art-35-quinquies",
+      "Artículo 35 quinquies. Criterios de aplicación del Plan"
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-114",
+      "Artículo 114. Circunstancias de la primera inscripción."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-175",
+      "Artículo 175. Circunstancias de la primera inscripción."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-266",
+      "Artículo 266. Admisión, separación y exclusión de socio"
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-269",
+      "Artículo 269. Cambio de domicilio."
     ]
   ],
   "uniendose": [
@@ -13725,6 +13899,48 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title7",
       "art-90",
       "Artículo 90. Participación de las Comunidades Autónomas"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title4",
+      "art-77",
+      "Artículo 77. Modificación de la Ley 6/1997, de 14 de ab"
+    ],
+    [
+      "BOE-A-2000-544",
+      "title4",
+      "art-55",
+      "Artículo 55. Sanciones."
+    ],
+    [
+      "BOE-A-1985-26831",
+      "title3",
+      "articulo-treinta-y-nueve-cuantia-y-destino-de-los-mismos",
+      "Artículo treinta y nueve. Cuantía y destino de los mism"
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-1986-33382",
+      "title6",
+      "art-59",
+      "Artículo 59. Participación de las Diputaciones Provinci"
+    ],
+    [
+      "BOE-A-1986-33382",
+      "title6",
+      "art-61",
+      "Artículo 61. Opción para asumir los Ayuntamientos la re"
+    ],
+    [
+      "BOE-A-1986-33382",
+      "title6",
+      "art-62",
+      "Artículo 62. Participación de las Comunidades Autónomas"
     ]
   ],
   "universalmente": [
@@ -13933,6 +14149,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title7",
       "art-74",
       "Artículo 74."
+    ],
+    [
+      "BOE-A-2000-544",
+      "title3",
+      "art-35-bis",
+      "Artículo 35 bis. Contingencia migratoria extraordinaria"
     ]
   ],
   "unidas": [
@@ -14529,6 +14751,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-2",
       "Artículo 2. Líneas de actuación y operaciones financiab"
+    ],
+    [
+      "BOE-A-2006-20843",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del Texto Refundido de l"
     ]
   ],
   "undecima": [
@@ -14777,6 +15005,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-5",
       "Artículo 5. Informe de auditoría de cuentas anuales."
+    ],
+    [
+      "BOE-A-2000-544",
+      "title3",
+      "art-27",
+      "Artículo 27. Expedición del visado."
+    ],
+    [
+      "BOE-A-2000-544",
+      "title3",
+      "art-35-bis",
+      "Artículo 35 bis. Contingencia migratoria extraordinaria"
+    ],
+    [
+      "BOE-A-2024-22298",
+      "title1",
+      "articulo-unico-aprobacion-del-estatuto-de-la-autoridad-indep",
+      "Artículo único. Aprobación del Estatuto de la Autoridad"
     ]
   ],
   "universalidad": [
@@ -14857,6 +15103,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title20",
       "art-600",
       "Artículo 600."
+    ],
+    [
+      "BOE-A-2015-9734",
+      "title2",
+      "art-6",
+      "Artículo 6. Financiación."
     ]
   ],
   "unificacion": [
@@ -15719,6 +15971,132 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-15",
+      "Artículo 15. Activación de los derechos de ayuda."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-19",
+      "Artículo 19. Cálculo de la ayuda."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-25",
+      "Artículo 25. Dotación financiera y degresividad."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-48",
+      "Artículo 48. Objeto, ámbito de aplicación y dotación."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-51",
+      "Artículo 51. Importe de la ayuda."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-54",
+      "Artículo 54. Importe de la ayuda."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-55",
+      "Artículo 55. Objeto, ámbito de aplicación y dotación."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-63",
+      "Artículo 63. Importe de la ayuda."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-72",
+      "Artículo 72. Importe de la ayuda."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-80",
+      "Artículo 80. Importe de la ayuda."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-85",
+      "Artículo 85. Importe de la ayuda."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-88",
+      "Artículo 88. Importe de la ayuda."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-91",
+      "Artículo 91. Importe de la ayuda."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-94",
+      "Artículo 94. Importe de la ayuda."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-97",
+      "Artículo 97. Importe de la ayuda."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-100",
+      "Artículo 100. Importe de la ayuda."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-103",
+      "Artículo 103. Importe de la ayuda."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title6",
+      "art-122",
+      "Artículo 122. Importes unitarios planificados."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title6",
+      "art-124",
+      "Artículo 124. Mecanismo para el establecimiento de los "
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title6",
+      "art-125",
+      "Artículo 125. Mecanismo de aprovechamiento de fondos."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title6",
+      "art-126",
+      "Artículo 126. Mecanismo complementario de distribución "
     ]
   ],
   "unesco": [
@@ -16367,6 +16745,60 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-129",
       "Artículo 129. Calificación."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-106",
+      "Artículo 106. Modificación de la Ley 24/1998, de 13 de "
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-126",
+      "Artículo 126. Precio de certificados médicos oficiales."
+    ],
+    [
+      "BOE-A-2026-12035",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-13485",
+      "title4",
+      "art-24",
+      "Artículo 24. Modalidades de la situación de excedencia."
+    ],
+    [
+      "BOE-A-2002-14722",
+      "title3",
+      "art-8",
+      "Artículo 8. Cálculo y cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2006-20843",
+      "title2",
+      "articulo-undecimo-modificacion-del-texto-refundido-de-la-ley",
+      "Artículo undécimo. Modificación del Texto Refundido de "
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-1943-7181",
+      "title4",
+      "articulo-veinte",
+      "Artículo veinte."
+    ],
+    [
+      "BOE-A-1986-33382",
+      "title4",
+      "art-38",
+      "Artículo 38. Límite y clase de la autorización."
     ]
   ],
   "unitaria": [
@@ -16663,6 +17095,36 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-28",
       "Artículo 28. Tasa de seguridad aeroportuaria."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 38/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-20",
+      "Artículo 20. Incremento del 4 por 100 de la tasa de apr"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-93",
+      "Artículo 93. Modificación de la Ley 34/1998, de 7 de oc"
+    ],
+    [
+      "BOE-A-2025-20695",
+      "title1",
+      "art-8",
+      "Artículo 8. La Sección de Calidad de la Arquitectura."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title3",
+      "art-59",
+      "Artículo 59. Naturaleza y caracteres de la calificación"
     ]
   ],
   "unida": [
@@ -17027,6 +17489,30 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title13",
       "art-148",
       "Artículo 148. Contenido del derecho y ejercicio de acci"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-15",
+      "Artículo 15. Activación de los derechos de ayuda."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-102",
+      "Artículo 102. Contenido específico del acta notarial."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-122",
+      "Artículo 122. Acciones."
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
     ]
   ],
   "unipersonales": [
@@ -17239,6 +17725,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title8",
       "art-92",
       "Artículo 92. Cooperación jurídica internacional y comun"
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
     ]
   ],
   "unspsc": [
@@ -17879,6 +18371,204 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-1-bis",
       "Artículo 1 bis. Definiciones."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-26",
+      "Artículo 26. Importe de la ayuda."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-28",
+      "Artículo 28. Ecorrégimen de Agricultura de carbono y ag"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-33",
+      "Artículo 33. Ecorrégimen de Agricultura de carbono y ag"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-34",
+      "Artículo 34. Ecorrégimen de Agricultura de carbono y ag"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-35",
+      "Artículo 35. Ecorrégimen de Agricultura de carbono y ag"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-39",
+      "Artículo 39. Ecorrégimen Agricultura de carbono: cubier"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-40",
+      "Artículo 40. Ecorrégimen Agricultura de carbono: cubier"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-41",
+      "Artículo 41. Ecorrégimen Agricultura de carbono: cubier"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-44",
+      "Artículo 44. Ecorrégimen de Agroecología: espacios de b"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-45",
+      "Artículo 45. Agroecología: Ecorrégimen de espacios de b"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-51",
+      "Artículo 51. Importe de la ayuda."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-54",
+      "Artículo 54. Importe de la ayuda."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-57",
+      "Artículo 57. Importe de la ayuda."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-63",
+      "Artículo 63. Importe de la ayuda."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-66",
+      "Artículo 66. Importe de la ayuda."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-72",
+      "Artículo 72. Importe de la ayuda."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-80",
+      "Artículo 80. Importe de la ayuda."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-85",
+      "Artículo 85. Importe de la ayuda."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-87",
+      "Artículo 87. Beneficiarios y requisitos generales."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-88",
+      "Artículo 88. Importe de la ayuda."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-91",
+      "Artículo 91. Importe de la ayuda."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-94",
+      "Artículo 94. Importe de la ayuda."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-97",
+      "Artículo 97. Importe de la ayuda."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-100",
+      "Artículo 100. Importe de la ayuda."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-103",
+      "Artículo 103. Importe de la ayuda."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title6",
+      "art-122",
+      "Artículo 122. Importes unitarios planificados."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title6",
+      "art-124",
+      "Artículo 124. Mecanismo para el establecimiento de los "
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title6",
+      "art-125",
+      "Artículo 125. Mecanismo de aprovechamiento de fondos."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title6",
+      "art-126",
+      "Artículo 126. Mecanismo complementario de distribución "
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title6",
+      "art-127",
+      "Artículo 127. Superación de los límites presupuestarios"
+    ],
+    [
+      "BOE-A-2002-14722",
+      "title3",
+      "art-6",
+      "Artículo 6. Unidades mínimas de cultivo agroambiental."
+    ],
+    [
+      "BOE-A-2002-14722",
+      "title3",
+      "art-8",
+      "Artículo 8. Cálculo y cuantía de las ayudas."
     ]
   ],
   "uniformidad": [
@@ -17983,6 +18673,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-12",
       "Artículo 12. Organismo coordinador de organismos de cer"
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title3",
+      "art-60",
+      "Artículo 60. Uniformidad de la calificación."
     ]
   ],
   "univoca": [
@@ -18119,6 +18815,36 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-96",
       "Artículo 96. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2026-12711",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-2650-1979-de-",
+      "Artículo primero. Modificación del Real Decreto 2650/19"
+    ],
+    [
+      "BOE-A-2006-20843",
+      "title2",
+      "articulo-undecimo-modificacion-del-texto-refundido-de-la-ley",
+      "Artículo undécimo. Modificación del Texto Refundido de "
+    ],
+    [
+      "BOE-A-1985-26831",
+      "title4",
+      "articulo-cuarenta-y-seis-deducciones-por-inversiones",
+      "Artículo cuarenta y seis. Deducciones por inversiones"
+    ],
+    [
+      "BOE-A-1977-27160",
+      "title1",
+      "articulo-undecimo",
+      "Artículo undécimo."
+    ],
+    [
+      "BOE-A-1986-33382",
+      "title5",
+      "art-46",
+      "Artículo 46. Deducciones por inversiones."
     ]
   ],
   "unifamiliares": [
@@ -18261,6 +18987,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title6",
       "art-74",
       "Artículo 74. Armonización y adaptación de la normativa "
+    ],
+    [
+      "BOE-A-1957-7537",
+      "title5",
+      "articulo-cincuenta-y-siete",
+      "Artículo cincuenta y siete."
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
     ]
   ],
   "undecies": [
@@ -18563,6 +19301,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-11",
       "Artículo 11. Medida."
+    ],
+    [
+      "BOE-A-1985-26831",
+      "title6",
+      "articulo-sesenta-y-ocho-modulo-economico-de-distribucion-de-",
+      "Artículo sesenta y ocho. Módulo económico de distribuci"
     ]
   ],
   "unit": [
@@ -18695,6 +19439,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title15",
       "art-20-11",
       "Artículo 20. Sistema Turia."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-106",
+      "Artículo 106. Modificación de la Ley 24/1998, de 13 de "
     ]
   ],
   "uniran": [
@@ -19173,6 +19923,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-37",
       "Artículo 37. Coordinación de los organismos notificados"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title6",
+      "art-122",
+      "Artículo 122. Importes unitarios planificados."
+    ],
+    [
+      "BOE-A-1943-7181",
+      "title9",
+      "articulo-setenta",
+      "Artículo setenta."
+    ],
+    [
+      "BOE-A-1943-7181",
+      "title11",
+      "articulo-setenta-y-nueve",
+      "Artículo setenta y nueve."
     ]
   ],
   "unan": [
@@ -19223,6 +19991,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-23",
       "Artículo 23. Bonificación a la tasa del buque (T-1) y t"
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title3",
+      "art-71",
+      "Artículo 71. Alzada ante la Dirección General de los Re"
     ]
   ],
   "unicas": [
@@ -19519,6 +20293,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-105",
       "Artículo 105. Comunicaciones entre el Instituto de Cont"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title4",
+      "art-112",
+      "Artículo 112. Modificación y adaptación de las solicitu"
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
     ]
   ],
   "unificar": [
@@ -19883,6 +20669,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-87",
       "Artículo 87. Uso privativo de aguas subterráneas por di"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-208",
+      "Artículo 208. Inscripción de la separación o de la excl"
     ]
   ],
   "unidos": [
@@ -20125,6 +20923,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-3",
       "Artículo 3. Obligaciones de servicio público."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-50",
+      "Artículo 50. Aplicación del Memorándum de acuerdo sobre"
+    ],
+    [
+      "BOE-A-1985-26831",
+      "title3",
+      "articulo-cuarenta-limite-y-clase-de-la-autorizacion",
+      "Artículo cuarenta. Límite y clase de la autorización."
+    ],
+    [
+      "BOE-A-1986-33382",
+      "title4",
+      "art-38",
+      "Artículo 38. Límite y clase de la autorización."
     ]
   ],
   "unificadas": [
@@ -20387,6 +21203,54 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title10",
       "art-188",
       "Artículo 188. Impugnación de la resolución del recurso "
+    ],
+    [
+      "BOE-A-2026-12036",
+      "title4",
+      "art-16",
+      "Artículo 16. La Dirección."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-114",
+      "Artículo 114. Circunstancias de la primera inscripción."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-174",
+      "Artículo 174. Inscripción de la unipersonalidad sobreve"
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-175",
+      "Artículo 175. Circunstancias de la primera inscripción."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-203",
+      "Artículo 203. Inscripción de la unipersonalidad sobreve"
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title6",
+      "art-387",
+      "Artículo 387. Datos relativos a la primera inscripción "
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title6",
+      "art-388",
+      "Artículo 388. Datos relativos a actos posteriores de so"
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
     ]
   ],
   "unifican": [
@@ -20547,6 +21411,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-12",
       "Artículo 12. Equipos multiprofesionales de atención a l"
+    ],
+    [
+      "BOE-A-2026-12712",
+      "title1",
+      "art-3",
+      "Artículo 3. Devolución y destrucción de sustancias estu"
     ]
   ],
   "unitarias": [
@@ -20861,6 +21731,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-99",
       "Artículo 99. Cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-105",
+      "Artículo 105. Modificación de la Ley 38/1999, de 5 de n"
     ]
   ],
   "uniformados": [
@@ -21127,6 +22003,52 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title6",
       "art-17",
       "Artículo 17. Colaboración público-privada."
+    ]
+  ],
+  "unguiculata": [
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-48",
+      "Artículo 48. Objeto, ámbito de aplicación y dotación."
+    ]
+  ],
+  "unespa": [
+    [
+      "BOE-A-2025-20695",
+      "title1",
+      "art-10",
+      "Artículo 10. La Subcomisión Sectorial para la Calidad d"
+    ]
+  ],
+  "unificara": [
+    [
+      "BOE-A-2000-544",
+      "title5",
+      "art-67",
+      "Artículo 67. Coordinación de los órganos de la Administ"
+    ]
+  ],
+  "unipersonalidad": [
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-174",
+      "Artículo 174. Inscripción de la unipersonalidad sobreve"
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-203",
+      "Artículo 203. Inscripción de la unipersonalidad sobreve"
+    ]
+  ],
+  "universitarlo": [
+    [
+      "BOE-A-1943-7181",
+      "title12",
+      "articulo-noventa-y-cinco",
+      "Artículo noventa y cinco."
     ]
   ]
 };

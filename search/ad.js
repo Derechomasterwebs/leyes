@@ -3025,6 +3025,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-64",
       "Artículo 64. Modificación de la Ley 31/1990, de 27 de d"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title5",
+      "art-25-bis",
+      "Artículo 25 bis. Fomento de la cultura."
     ]
   ],
   "administrativo": [
@@ -4811,6 +4823,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-2",
       "Artículo 2. Normativa reguladora de la actividad de aud"
+    ],
+    [
+      "BOE-A-2000-544",
+      "title4",
+      "art-54",
+      "Artículo 54. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2024-11858",
+      "title6",
+      "art-44",
+      "Artículo 44. Cambio de universidad o de estudios univer"
+    ],
+    [
+      "BOE-A-1957-7537",
+      "title1",
+      "articulo-cuarto",
+      "Artículo cuarto."
     ]
   ],
   "administraciones": [
@@ -7591,6 +7621,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title9",
       "art-185",
       "Artículo 185. Iniciativa de las Administraciones para l"
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
     ]
   ],
   "administrativas": [
@@ -9011,6 +9047,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "art-239",
       "Artículo 239."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-101",
+      "Artículo 101. Modificación de la Ley 13/1996, de 30 de "
+    ],
+    [
+      "BOE-A-1991-8272",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "adquisicion": [
@@ -14011,6 +14059,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "art-23",
       "Artículo 23. Dirección de Cooperación Financiera y Gere"
+    ],
+    [
+      "BOE-A-2026-12710",
+      "title2",
+      "art-5",
+      "Artículo 5. Autonomía de gestión."
+    ],
+    [
+      "BOE-A-2026-12036",
+      "title4",
+      "art-18",
+      "Artículo 18. Funciones de la Dirección."
     ]
   ],
   "adecuadamente": [
@@ -18811,6 +18871,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-2",
       "Artículo 2. Líneas de actuación y operaciones financiab"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-26",
+      "Artículo 26. Modificación del artículo 29 de la Ley 24/"
     ]
   ],
   "administrativos": [
@@ -23923,6 +23989,30 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-1-bis",
       "Artículo 1 bis. Definiciones."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title4",
+      "art-87",
+      "Artículo 87. Modificación de la Ley 66/1997, de 30 de d"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-106",
+      "Artículo 106. Modificación de la Ley 24/1998, de 13 de "
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-1973-208",
+      "title3",
+      "art-20",
+      "Artículo 20."
     ]
   ],
   "adscrita": [
@@ -24513,6 +24603,48 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "art-32",
       "Artículo 32. Intervención Delegada y Asesoría Jurídica."
+    ],
+    [
+      "BOE-A-1991-5287",
+      "title1",
+      "art-4",
+      "Art. 4.º"
+    ],
+    [
+      "BOE-A-1991-5287",
+      "title1",
+      "art-8",
+      "Art. 8.º"
+    ],
+    [
+      "BOE-A-1991-5287",
+      "title1",
+      "art-9",
+      "Art. 9.º"
+    ],
+    [
+      "BOE-A-1991-5287",
+      "title1",
+      "art-11",
+      "Art. 11."
+    ],
+    [
+      "BOE-A-2024-22298",
+      "title3",
+      "art-19",
+      "Artículo 19. Funcionamiento de la Comisión Consultiva d"
+    ],
+    [
+      "BOE-A-1943-7181",
+      "title12",
+      "articulo-ochenta-y-nueve",
+      "Artículo ochenta y nueve."
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title6",
+      "art-35",
+      "Artículo 35. Comisión Técnica."
     ]
   ],
   "adopcion": [
@@ -25483,6 +25615,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title7",
       "art-134",
       "Artículo 134. Derechos de carácter laboral y de segurid"
+    ],
+    [
+      "BOE-A-1991-5287",
+      "title1",
+      "art-8",
+      "Art. 8.º"
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
     ]
   ],
   "adscriba": [
@@ -25563,6 +25707,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-25",
       "Artículo 25. Sistemas de firma de la Administración de "
+    ],
+    [
+      "BOE-A-2024-22298",
+      "title5",
+      "art-30",
+      "Artículo 30. Patrimonio."
     ]
   ],
   "adscritos": [
@@ -31291,6 +31441,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-4",
       "Artículo 4. Principios fundamentales para el cálculo de"
+    ],
+    [
+      "BOE-A-2000-544",
+      "title3",
+      "art-48",
+      "Artículo 48. Cuantía de las tasas."
+    ],
+    [
+      "BOE-A-2024-11858",
+      "title3",
+      "art-13",
+      "Artículo 13. Características básicas de los ejercicios "
+    ],
+    [
+      "BOE-A-2002-14722",
+      "title5",
+      "art-12",
+      "Artículo 12. Beneficiarios."
     ]
   ],
   "adecuacion": [
@@ -34383,6 +34551,36 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-9",
       "Artículo 9. Requisitos de identificación de inversores "
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-42",
+      "Artículo 42. Descripción de la práctica de cubiertas ve"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-111",
+      "Artículo 111. Modificación de la Ley 10/1988, de 3 de m"
+    ],
+    [
+      "BOE-A-1999-23750",
+      "title6",
+      "art-37",
+      "Artículo 37. Funciones."
+    ],
+    [
+      "BOE-A-1985-26831",
+      "title2",
+      "articulo-veinte-normas-especiales",
+      "Artículo veinte. Normas especiales."
+    ],
+    [
+      "BOE-A-1977-27160",
+      "title1",
+      "articulo-cuarto",
+      "Artículo cuarto."
     ]
   ],
   "adoptaran": [
@@ -36115,6 +36313,54 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-65",
       "Artículo 65. Garantía financiera."
+    ],
+    [
+      "BOE-A-2015-9734",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines del sistema."
+    ],
+    [
+      "BOE-A-2015-9734",
+      "title3",
+      "art-10",
+      "Artículo 10. Oferta formativa para trabajadores ocupado"
+    ],
+    [
+      "BOE-A-2017-7769",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-7769",
+      "title1",
+      "art-7",
+      "Artículo 7. Acreditación de las competencias profesiona"
+    ],
+    [
+      "BOE-A-2017-7769",
+      "title3",
+      "art-22",
+      "Artículo 22. Programas de cualificación y reconocimient"
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title5",
+      "art-25",
+      "Artículo 25. Incentivos a la inversión."
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title5",
+      "art-27",
+      "Artículo 27. Reserva para inversiones en Canarias."
+    ],
+    [
+      "BOE-A-1978-20828",
+      "title2",
+      "articulo-dieciseis",
+      "Artículo dieciséis."
     ]
   ],
   "admitiran": [
@@ -36855,6 +37101,42 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-31",
       "Artículo 31."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-48",
+      "Artículo 48. Objeto, ámbito de aplicación y dotación."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title4",
+      "art-108",
+      "Artículo 108. Lugar y plazo de presentación de la solic"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title4",
+      "art-113",
+      "Artículo 113. Retirada total o parcial de solicitudes d"
+    ],
+    [
+      "BOE-A-1957-7537",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title3",
+      "art-44",
+      "Artículo 44. Tiempo de presentación."
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
     ]
   ],
   "adobados": [
@@ -37125,6 +37407,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-53",
       "Artículo 53. Gestión del crédito concedido."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-96",
+      "Artículo 96. Sistemas de indemnización de los inversore"
     ]
   ],
   "adulto": [
@@ -37573,6 +37861,42 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-192",
       "Artículo 192. Contenido del Registro y código de identi"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-9",
+      "Artículo 9. Arbitrio sobre Importaciones y Entregas de "
+    ],
+    [
+      "BOE-A-2006-20843",
+      "title2",
+      "articulo-sexto-modificacion-de-la-ley-de-28-de-mayo-de-1862-",
+      "Artículo sexto. Modificación de la Ley de 28 de mayo de"
+    ],
+    [
+      "BOE-A-1957-7537",
+      "title4",
+      "articulo-treinta-y-siete",
+      "Artículo treinta y siete."
+    ],
+    [
+      "BOE-A-1983-19755",
+      "title1",
+      "art-4",
+      "Artículo 4. Infracciones en materia de defensa de la ca"
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title6",
+      "art-408",
+      "Artículo 408. Concepto de identidad."
+    ],
+    [
+      "BOE-A-1986-33382",
+      "title5",
+      "art-54",
+      "Artículo 54. Tipos impositivos."
     ]
   ],
   "adultos": [
@@ -39027,6 +39351,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-12",
       "Artículo 12. Aranceles notariales y registrales y tasas"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-9",
+      "Artículo 9. Arbitrio sobre Importaciones y Entregas de "
+    ],
+    [
+      "BOE-A-2022-5521",
+      "title1",
+      "art-20",
+      "Artículo 20. Evaluación."
     ]
   ],
   "advertidos": [
@@ -39203,6 +39539,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-105",
       "Artículo 105. Presentación de los mandamientos de embar"
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title6",
+      "art-427",
+      "Artículo 427. Subsanación de errores en la publicación."
     ]
   ],
   "adoptara": [
@@ -41105,6 +41447,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-60",
       "Artículo 60. Clasificación de los fondos propios en niv"
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
     ]
   ],
   "admitido": [
@@ -41887,6 +42235,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-10",
       "Artículo 10. Acumulación y prevalencia de procedimiento"
+    ],
+    [
+      "BOE-A-2000-544",
+      "title3",
+      "art-33",
+      "Artículo 33. Régimen de admisión a efectos de estudios,"
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
     ]
   ],
   "adoptan": [
@@ -42663,6 +43023,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "art-23",
       "Artículo 23. Normas sobre disponibilidad excepcional de"
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
     ]
   ],
   "adecuarse": [
@@ -43001,6 +43367,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-50",
       "Artículo 50. Denegación de solicitudes."
+    ],
+    [
+      "BOE-A-2017-7769",
+      "title2",
+      "art-9",
+      "Artículo 9. Objeto y características."
+    ],
+    [
+      "BOE-A-2024-22298",
+      "title4",
+      "art-23",
+      "Artículo 23. Régimen de personal."
     ]
   ],
   "adaptar": [
@@ -44037,6 +44415,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-4-bis",
       "Artículo 4 bis. Requisitos para el ejercicio de la acti"
+    ],
+    [
+      "BOE-A-2015-13485",
+      "title3",
+      "art-7",
+      "Artículo 7. Adquisición de la condición de militar de c"
     ]
   ],
   "adquiridos": [
@@ -45337,6 +45721,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title6",
       "art-124",
       "Artículo 124. Procedimiento abreviado."
+    ],
+    [
+      "BOE-A-2000-544",
+      "title4",
+      "art-57",
+      "Artículo 57. Expulsión del territorio."
+    ],
+    [
+      "BOE-A-1999-23750",
+      "title2",
+      "art-7",
+      "Artículo 7. Datos especialmente protegidos."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title6",
+      "art-382",
+      "Artículo 382. Publicidad formal."
     ]
   ],
   "adecua": [
@@ -45761,6 +46163,42 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-83",
       "Artículo 83."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title2",
+      "art-5",
+      "Artículo 5. Definición de agricultor activo."
+    ],
+    [
+      "BOE-A-2015-13485",
+      "title3",
+      "art-7",
+      "Artículo 7. Adquisición de la condición de militar de c"
+    ],
+    [
+      "BOE-A-2015-13485",
+      "title3",
+      "art-9",
+      "Artículo 9. Adquisición de la condición de militar de t"
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-1943-7181",
+      "title9",
+      "articulo-sesenta-y-ocho",
+      "Artículo sesenta y ocho."
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title5",
+      "art-27",
+      "Artículo 27. Reserva para inversiones en Canarias."
     ]
   ],
   "adoptandose": [
@@ -46383,6 +46821,54 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "art-29",
       "Artículo 29. Centros Culturales y Centros de Formación."
+    ],
+    [
+      "BOE-A-1991-5287",
+      "title1",
+      "art-5",
+      "Art. 5.º"
+    ],
+    [
+      "BOE-A-2026-12710",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2026-12036",
+      "title4",
+      "art-22",
+      "Artículo 22. Funciones y organización de la CNEAI."
+    ],
+    [
+      "BOE-A-2026-12036",
+      "title4",
+      "art-23",
+      "Artículo 23. Funciones y organización de la CNEAT."
+    ],
+    [
+      "BOE-A-1943-7181",
+      "title12",
+      "articulo-ochenta-y-cinco",
+      "Artículo ochenta y cinco."
+    ],
+    [
+      "BOE-A-1943-7181",
+      "title12",
+      "articulo-ochenta-y-siete",
+      "Artículo ochenta y siete."
+    ],
+    [
+      "BOE-A-1943-7181",
+      "title12",
+      "articulo-ochenta-y-ocho",
+      "Artículo ochenta y ocho."
+    ],
+    [
+      "BOE-A-1943-7181",
+      "title12",
+      "articulo-ochenta-y-nueve",
+      "Artículo ochenta y nueve."
     ]
   ],
   "adjunta": [
@@ -47749,6 +48235,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title14",
       "art-157",
       "Artículo 157. Texto fehaciente de la solicitud de paten"
+    ],
+    [
+      "BOE-A-2022-5521",
+      "title1",
+      "art-33",
+      "Artículo 33. Informe personal por traslado."
+    ],
+    [
+      "BOE-A-1978-7584",
+      "title1",
+      "articulo-septimo",
+      "Artículo séptimo."
     ]
   ],
   "adquiriran": [
@@ -49329,6 +49827,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2026-12035",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios para la implantación de los sist"
     ]
   ],
   "adverso": [
@@ -49391,6 +49895,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-6",
       "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "adoptantes": [
@@ -49501,6 +50011,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title8",
       "art-177",
       "Artículo 177."
+    ],
+    [
+      "BOE-A-1957-7537",
+      "title3",
+      "articulo-dieciseis",
+      "Artículo dieciséis."
+    ],
+    [
+      "BOE-A-1957-7537",
+      "title3",
+      "articulo-veinte",
+      "Artículo veinte."
+    ],
+    [
+      "BOE-A-1957-7537",
+      "title5",
+      "articulo-cincuenta-y-seis",
+      "Artículo cincuenta y seis."
     ]
   ],
   "adoptante": [
@@ -49605,6 +50133,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title25",
       "art-772",
       "Artículo 772."
+    ],
+    [
+      "BOE-A-1957-7537",
+      "title3",
+      "articulo-dieciseis",
+      "Artículo dieciséis."
+    ],
+    [
+      "BOE-A-1957-7537",
+      "title3",
+      "articulo-veinte",
+      "Artículo veinte."
+    ],
+    [
+      "BOE-A-1957-7537",
+      "title5",
+      "articulo-cincuenta-y-seis",
+      "Artículo cincuenta y seis."
     ]
   ],
   "adquirido": [
@@ -51597,6 +52143,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-65",
       "Artículo 65. Actas de liquidación."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title6",
+      "art-426",
+      "Artículo 426. Régimen económico."
     ]
   ],
   "adeuden": [
@@ -52105,6 +52657,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-28",
       "Artículo 28. Señalizaciones."
+    ],
+    [
+      "BOE-A-1999-23750",
+      "title2",
+      "art-5",
+      "Artículo 5. Derecho de información en la recogida de da"
+    ],
+    [
+      "BOE-A-1994-17681",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
     ]
   ],
   "adversos": [
@@ -52605,6 +53169,30 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title7",
       "art-323",
       "Artículo 323. Reposición e indemnización."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-125",
+      "Artículo 125. Modificaciones de la Ley 25/1990, de 20 d"
+    ],
+    [
+      "BOE-A-2022-9380",
+      "title4",
+      "art-12",
+      "Artículo 12. Requisitos zootécnicos y de trazabilidad d"
+    ],
+    [
+      "BOE-A-1999-23750",
+      "title4",
+      "art-29",
+      "Artículo 29. Prestación de servicios de información sob"
+    ],
+    [
+      "BOE-A-1985-26831",
+      "title3",
+      "articulo-cuarenta-limite-y-clase-de-la-autorizacion",
+      "Artículo cuarenta. Límite y clase de la autorización."
     ]
   ],
   "adelante": [
@@ -53769,6 +54357,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-121",
       "Artículo 121. Derecho de tanteo a favor de la Tesorería"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-43",
+      "Artículo 43. Descripción de la práctica de cubiertas in"
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
     ]
   ],
   "adjudicacion": [
@@ -55453,6 +56053,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-50",
       "Artículo 50. Ámbito subjetivo."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-96",
+      "Artículo 96. Sistemas de indemnización de los inversore"
+    ],
+    [
+      "BOE-A-2017-7769",
+      "title4",
+      "art-26",
+      "Artículo 26. Programas de formación de los servicios pú"
     ]
   ],
   "adicionalmente": [
@@ -56663,6 +57275,54 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "art-46",
       "Artículo 46. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-8",
+      "Artículo 8. Impuesto General Indirecto Canario."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title3",
+      "art-54",
+      "Artículo 54. Creación de la escala de agentes medioambi"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-115",
+      "Artículo 115. Modificación de la Ley 10/1990, de 15 de "
+    ],
+    [
+      "BOE-A-2026-12036",
+      "title4",
+      "art-19",
+      "Artículo 19. Organización administrativa de ANECA, O.A."
+    ],
+    [
+      "BOE-A-1966-20178",
+      "title2",
+      "art-6",
+      "Artículo 6. Gestión."
+    ],
+    [
+      "BOE-A-1973-208",
+      "title6",
+      "art-89",
+      "Artículo 89."
+    ],
+    [
+      "BOE-A-1943-7181",
+      "title13",
+      "articulo-ciento-uno",
+      "Artículo ciento uno."
     ]
   ],
   "admitidas": [
@@ -57729,6 +58389,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title8",
       "art-51",
       "Artículo 51. Régimen patrimonial."
+    ],
+    [
+      "BOE-A-2015-13485",
+      "title3",
+      "art-7",
+      "Artículo 7. Adquisición de la condición de militar de c"
+    ],
+    [
+      "BOE-A-2024-22298",
+      "title5",
+      "art-30",
+      "Artículo 30. Patrimonio."
     ]
   ],
   "adjudicador": [
@@ -58617,6 +59289,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title9",
       "art-55",
       "Artículo 55. Recursos económicos."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-109",
+      "Artículo 109. Modificación de la Ley 41/1995, de 22 de "
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
     ]
   ],
   "adquirirse": [
@@ -58775,6 +59459,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title9",
       "art-57",
       "Artículo 57. Presupuesto."
+    ],
+    [
+      "BOE-A-1985-26831",
+      "title6",
+      "articulo-sesenta-y-seis-compromiso-de-gastos-en-materia-de-v",
+      "Artículo sesenta y seis. Compromiso de gastos en materi"
+    ],
+    [
+      "BOE-A-1986-33382",
+      "title7",
+      "art-69",
+      "Artículo 69. Compromiso de gastos en materia de viviend"
+    ],
+    [
+      "BOE-A-1986-33382",
+      "title8",
+      "art-78",
+      "Artículo 78. Normas de gestión de créditos de inversion"
     ]
   ],
   "adscribe": [
@@ -59131,6 +59833,30 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-2",
       "Artículo 2. Creación y adscripción."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title3",
+      "art-54",
+      "Artículo 54. Creación de la escala de agentes medioambi"
+    ],
+    [
+      "BOE-A-2026-12036",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza, régimen jurídico y adscripción."
+    ],
+    [
+      "BOE-A-1985-26831",
+      "title2",
+      "articulo-veinte-normas-especiales",
+      "Artículo veinte. Normas especiales."
+    ],
+    [
+      "BOE-A-1986-33382",
+      "title2",
+      "art-22",
+      "Artículo 22. Normas especiales."
     ]
   ],
   "adscribira": [
@@ -59175,6 +59901,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title7",
       "art-69",
       "Artículo 69. Unidad de la Agencia Estatal de Administra"
+    ],
+    [
+      "BOE-A-1991-5287",
+      "title1",
+      "art-7",
+      "Art. 7.º"
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
     ]
   ],
   "aduaneras": [
@@ -59631,6 +60369,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-12",
       "Artículo 12. Control parlamentario."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-123",
+      "Artículo 123. Restricciones a la libre transmisibilidad"
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-188",
+      "Artículo 188. Cláusulas estatutarias sobre transmisión "
     ]
   ],
   "aduana": [
@@ -62369,6 +63119,42 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-9",
+      "Artículo 9. Arbitrio sobre Importaciones y Entregas de "
+    ],
+    [
+      "BOE-A-2022-9380",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title4",
+      "art-14",
+      "Artículo 14. Gestión, valorización, reciclaje y descont"
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title6",
+      "art-42",
+      "Artículo 42. Impuesto sobre Sociedades. Régimen especia"
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title7",
+      "art-72",
+      "Artículo 72. Régimen jurídico aplicable a las Zonas Fra"
     ]
   ],
   "aduanera": [
@@ -63019,6 +63805,36 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-20",
       "Artículo 20."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-8",
+      "Artículo 8. Impuesto General Indirecto Canario."
+    ],
+    [
+      "BOE-A-2006-20843",
+      "title1",
+      "articulo-quinto-modificacion-de-la-ley-58-2003-de-17-de-dici",
+      "Artículo quinto. Modificación de la Ley 58/2003, de 17 "
+    ],
+    [
+      "BOE-A-1999-23750",
+      "title5",
+      "art-34",
+      "Artículo 34. Excepciones."
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title1",
+      "art-3-bis",
+      "Artículo 3 bis. Principios derivados de la consideració"
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title6",
+      "art-42",
+      "Artículo 42. Impuesto sobre Sociedades. Régimen especia"
     ]
   ],
   "adictivos": [
@@ -63239,6 +64055,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title9",
       "art-110",
       "Artículo 110. Contrato de trabajo y de arrendamiento de"
+    ],
+    [
+      "BOE-A-2015-13485",
+      "title3",
+      "art-4",
+      "Artículo 4. Adquisición de la condición de militar de c"
+    ],
+    [
+      "BOE-A-2007-21491",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
     ]
   ],
   "adapten": [
@@ -63463,6 +64291,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-58",
       "Artículo 58. El Comité de Auditoría de Cuentas."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-74",
+      "Artículo 74. Beneficiarios y requisitos."
+    ],
+    [
+      "BOE-A-2022-5521",
+      "title1",
+      "art-25",
+      "Artículo 25. Atención a las diferencias individuales."
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title5",
+      "art-23",
+      "Artículo 23. Formación profesional."
     ]
   ],
   "adopta": [
@@ -63705,6 +64551,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-18",
       "Artículo 18. Recomendaciones sobre restricciones a la r"
+    ],
+    [
+      "BOE-A-1973-208",
+      "title5",
+      "art-84",
+      "Artículo 84."
     ]
   ],
   "adjudica": [
@@ -63865,6 +64717,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "art-21",
       "Artículo 21. Procedimiento del almacenamiento público."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-114",
+      "Artículo 114. Circunstancias de la primera inscripción."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-166",
+      "Artículo 166. Escritura de aumento del capital social."
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
     ]
   ],
   "adjudicatario": [
@@ -64641,6 +65511,36 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-74",
       "Artículo 74. Normas complementarias de procedimiento en"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title2",
+      "art-8",
+      "Artículo 8. Consideraciones generales para el ejercicio"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-23",
+      "Artículo 23. Condiciones comunes."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title4",
+      "art-74",
+      "Artículo 74. Modificación del texto articulado de la Le"
+    ],
+    [
+      "BOE-A-1985-26831",
+      "title6",
+      "articulo-sesenta-y-cuatro-contratacion-directa-de-inversione",
+      "Artículo sesenta y cuatro. Contratación directa de inve"
+    ],
+    [
+      "BOE-A-1986-33382",
+      "title7",
+      "art-67",
+      "Artículo 67. Contratación directa de inversiones."
     ]
   ],
   "adquirida": [
@@ -65365,6 +66265,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title6",
       "art-75",
       "Artículo 75. Desarrollo de la carrera."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-93",
+      "Artículo 93. Modificación de la Ley 34/1998, de 7 de oc"
     ]
   ],
   "advirtiendole": [
@@ -65487,6 +66393,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-148",
       "Artículo 148."
+    ],
+    [
+      "BOE-A-2000-544",
+      "title4",
+      "art-63",
+      "Artículo 63. Procedimiento preferente."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title3",
+      "art-47",
+      "Artículo 47. Operaciones del Registro de origen."
     ]
   ],
   "adjudicatarios": [
@@ -66339,6 +67257,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "art-254-ter",
       "Artículo 254 ter. Sistema informático de soporte al Cen"
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2006-21409",
+      "title1",
+      "art-4",
+      "Artículo 4. Áreas de conocimiento."
+    ],
+    [
+      "BOE-A-1943-7181",
+      "title13",
+      "articulo-ciento-uno",
+      "Artículo ciento uno."
     ]
   ],
   "adhieran": [
@@ -66529,6 +67465,30 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-19",
       "Artículo 19. Estructura general de las especialidades."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-92",
+      "Artículo 92. Modificación de la Ley 54/1997, de 27 de n"
+    ],
+    [
+      "BOE-A-2024-11858",
+      "title3",
+      "art-16",
+      "Artículo 16. Convocatorias."
+    ],
+    [
+      "BOE-A-1957-7537",
+      "title5",
+      "articulo-cincuenta-y-cinco",
+      "Artículo cincuenta y cinco."
+    ],
+    [
+      "BOE-A-1989-22056",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "administran": [
@@ -66839,6 +67799,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-8",
       "Artículo 8. Definiciones."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-96",
+      "Artículo 96. Sistemas de indemnización de los inversore"
     ]
   ],
   "admitir": [
@@ -67531,6 +68497,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "art-237",
       "Artículo 237. Estudio para la evaluación de los efectos"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-30",
+      "Artículo 30. Beneficiarios y descripción de la práctica"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title4",
+      "art-74",
+      "Artículo 74. Modificación del texto articulado de la Le"
+    ],
+    [
+      "BOE-A-1994-17681",
+      "title3",
+      "art-15",
+      "Artículo 15. Soportes válidos."
     ]
   ],
   "adoptase": [
@@ -67697,6 +68681,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title7",
       "art-41",
       "Artículo 41. Clases de personal."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title3",
+      "art-50",
+      "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
     ]
   ],
   "admitirse": [
@@ -68421,6 +69411,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-54",
       "Artículo 54. Obligaciones de suministro de información."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-96",
+      "Artículo 96. Sistemas de indemnización de los inversore"
     ]
   ],
   "admisibles": [
@@ -70293,6 +71289,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title7",
       "art-69",
       "Artículo 69. Normas comunes para la presentación y tram"
+    ],
+    [
+      "BOE-A-2000-544",
+      "title4",
+      "art-57",
+      "Artículo 57. Expulsión del territorio."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-82",
+      "Artículo 82. Advertencia del Notario."
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
     ]
   ],
   "advirtiendose": [
@@ -70855,6 +71869,42 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title7",
       "art-88",
       "Artículo 88. Superación de los límites en la cantidad d"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-8",
+      "Artículo 8. Impuesto General Indirecto Canario."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-91",
+      "Artículo 91. Derecho preferente de «Red Eléctrica de Es"
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title5",
+      "art-25",
+      "Artículo 25. Incentivos a la inversión."
+    ],
+    [
+      "BOE-A-1986-33382",
+      "title4",
+      "art-38",
+      "Artículo 38. Límite y clase de la autorización."
     ]
   ],
   "adversas": [
@@ -71073,6 +72123,30 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-11",
       "Artículo 11. Recargos."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-36",
+      "Artículo 36. Descripción de la práctica de rotación de "
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-42",
+      "Artículo 42. Descripción de la práctica de cubiertas ve"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-125",
+      "Artículo 125. Modificaciones de la Ley 25/1990, de 20 d"
+    ],
+    [
+      "BOE-A-1994-17681",
+      "title3",
+      "art-12",
+      "Artículo 12. La visita médica."
     ]
   ],
   "administrado": [
@@ -71195,6 +72269,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title28",
       "art-1439",
       "Artículo 1439."
+    ],
+    [
+      "BOE-A-1985-26831",
+      "title3",
+      "articulo-cuarenta-y-uno-autorizaciones-globales-y-supuestos-",
+      "Artículo cuarenta y uno. Autorizaciones globales y supu"
+    ],
+    [
+      "BOE-A-1943-7181",
+      "title12",
+      "articulo-noventa-y-siete",
+      "Artículo noventa y siete."
     ]
   ],
   "adaptan": [
@@ -71323,6 +72409,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-7",
       "Artículo 7. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2022-5521",
+      "title1",
+      "art-20",
+      "Artículo 20. Evaluación."
     ]
   ],
   "adoptare": [
@@ -71507,6 +72599,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title16",
       "art-284",
       "Artículo 284. Consecuencias del incumplimiento del empr"
+    ],
+    [
+      "BOE-A-1957-7537",
+      "title4",
+      "articulo-veintiseis",
+      "Artículo veintiséis."
+    ],
+    [
+      "BOE-A-1973-208",
+      "title3",
+      "art-44",
+      "Artículo 44."
     ]
   ],
   "adjudicatarias": [
@@ -72065,6 +73169,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-113-bis",
       "Artículo 113 bis. Enajenación por concurso."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 37/1992, de 28 de di"
     ]
   ],
   "adjudicarse": [
@@ -73289,6 +74399,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-11",
       "Artículo 11. Coordinación."
+    ],
+    [
+      "BOE-A-2025-20695",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title6",
+      "art-394",
+      "Artículo 394. Reelaboración de la información."
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
     ]
   ],
   "adjudique": [
@@ -73435,6 +74563,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title16",
       "art-404",
       "Artículo 404."
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
     ]
   ],
   "administre": [
@@ -74551,6 +75685,30 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-14",
       "Artículo 14. Fomento de la compra pública innovadora pa"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title4",
+      "art-70",
+      "Artículo 70. Generación de crédito del Ministerio de Ju"
+    ],
+    [
+      "BOE-A-2017-7769",
+      "title3",
+      "art-19",
+      "Artículo 19. Objeto y características."
+    ],
+    [
+      "BOE-A-2017-7769",
+      "title4",
+      "art-26",
+      "Artículo 26. Programas de formación de los servicios pú"
+    ],
+    [
+      "BOE-A-2017-7769",
+      "title4",
+      "art-27",
+      "Artículo 27. Programas específicos de formación."
     ]
   ],
   "adjudicado": [
@@ -74889,6 +76047,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-129",
       "Artículo 129. Calificación."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-198",
+      "Artículo 198. Escritura de aumento de capital social."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-200",
+      "Artículo 200. Circunstancias de la inscripción del aume"
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
     ]
   ],
   "adopto": [
@@ -75241,6 +76417,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title7",
       "art-20",
       "Artículo 20. Solicitud de determinación de tarifas."
+    ],
+    [
+      "BOE-A-2015-13485",
+      "title4",
+      "art-19",
+      "Artículo 19. Declaración de la situación de servicios e"
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-98",
+      "Artículo 98. Lista de asistentes a las Juntas o Asamble"
     ]
   ],
   "adquieran": [
@@ -75819,6 +77007,78 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-41",
       "Artículo 41. Compromisos de gasto de carácter plurianua"
+    ],
+    [
+      "BOE-A-2026-12516",
+      "title2",
+      "art-6",
+      "Artículo 6. Reducción del precio del Pase Interrail par"
+    ],
+    [
+      "BOE-A-2017-7769",
+      "title4",
+      "art-24",
+      "Artículo 24. Objeto y características."
+    ],
+    [
+      "BOE-A-2017-7769",
+      "title4",
+      "art-28",
+      "Artículo 28. Programas formativos que incluyan compromi"
+    ],
+    [
+      "BOE-A-2017-7769",
+      "title6",
+      "art-35",
+      "Artículo 35. Actuación coordinada y homogénea por el Se"
+    ],
+    [
+      "BOE-A-2015-13485",
+      "title4",
+      "art-18",
+      "Artículo 18. Situación de servicios especiales."
+    ],
+    [
+      "BOE-A-2006-20843",
+      "title2",
+      "articulo-sexto-modificacion-de-la-ley-de-28-de-mayo-de-1862-",
+      "Artículo sexto. Modificación de la Ley de 28 de mayo de"
+    ],
+    [
+      "BOE-A-2006-20843",
+      "title2",
+      "articulo-septimo-modificacion-de-la-ley-hipotecaria-de-8-de-",
+      "Artículo séptimo. Modificación de la Ley Hipotecaria, d"
+    ],
+    [
+      "BOE-A-2007-21491",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title2",
+      "art-8",
+      "Artículo 8. Fe pública."
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-1973-208",
+      "title6",
+      "art-94",
+      "Artículo 94."
+    ],
+    [
+      "BOE-A-1943-7181",
+      "title12",
+      "articulo-noventa-y-cinco",
+      "Artículo noventa y cinco."
     ]
   ],
   "adeudada": [
@@ -76041,6 +77301,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "art-90",
       "Artículo 90."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-82",
+      "Artículo 82. Advertencia del Notario."
     ]
   ],
   "admisibilidad": [
@@ -76499,6 +77765,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title7",
       "art-23",
       "Artículo 23. Instrucción del procedimiento."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title4",
+      "art-113",
+      "Artículo 113. Retirada total o parcial de solicitudes d"
     ]
   ],
   "adjudicarlos": [
@@ -76739,6 +78011,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title7",
       "art-72",
       "Artículo 72. Presupuestos de la indemnización de daños "
+    ],
+    [
+      "BOE-A-1973-208",
+      "title4",
+      "art-58",
+      "Artículo 58."
     ]
   ],
   "admitieran": [
@@ -77009,6 +78287,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-36",
       "Artículo 36. Requisitos para la determinación o modific"
+    ],
+    [
+      "BOE-A-1985-26831",
+      "title2",
+      "articulo-veintiuno-requisitos-para-la-modificacion-de-retrib",
+      "Artículo veintiuno. Requisitos para la modificación de "
+    ],
+    [
+      "BOE-A-1986-33382",
+      "title2",
+      "art-24",
+      "Artículo 24. Requisitos para la modificación de retribu"
     ]
   ],
   "adjudicando": [
@@ -77029,6 +78319,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title25",
       "art-1061",
       "Artículo 1061."
+    ],
+    [
+      "BOE-A-1986-33382",
+      "title4",
+      "art-38",
+      "Artículo 38. Límite y clase de la autorización."
     ]
   ],
   "advertirse": [
@@ -77499,6 +78795,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-2",
       "Artículo 2. Actuaciones a desarrollar por las mutuas en"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-96",
+      "Artículo 96. Sistemas de indemnización de los inversore"
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title4",
+      "art-14",
+      "Artículo 14. Gestión, valorización, reciclaje y descont"
     ]
   ],
   "adyacentes": [
@@ -77669,6 +78977,30 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-5",
       "Artículo 5. Consumidores no industriales conectados a u"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-44",
+      "Artículo 44. Ecorrégimen de Agroecología: espacios de b"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-109",
+      "Artículo 109. Modificación de la Ley 41/1995, de 22 de "
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-121",
+      "Artículo 121. Modificación de la Ley 15/2002, de 1 de j"
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title3",
+      "art-16",
+      "Artículo 16. Capitalidad y circunscripción de los Regis"
     ]
   ],
   "adaptadores": [
@@ -77961,6 +79293,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-12",
       "Artículo 12. Negociaciones y propuesta en la mediación."
+    ],
+    [
+      "BOE-A-2026-12712",
+      "title1",
+      "art-3",
+      "Artículo 3. Devolución y destrucción de sustancias estu"
+    ],
+    [
+      "BOE-A-2000-544",
+      "title2",
+      "art-17",
+      "Artículo 17. Familiares reagrupables."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-222",
+      "Artículo 222. Transformación de sociedad limitada en so"
     ]
   ],
   "adorno": [
@@ -77993,6 +79343,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title15",
       "art-376",
       "Artículo 376."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-8",
+      "Artículo 8. Impuesto General Indirecto Canario."
     ]
   ],
   "adquirieron": [
@@ -78225,6 +79581,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-13",
       "Artículo 13. Comunicaciones a la Unión Europea."
+    ],
+    [
+      "BOE-A-1973-208",
+      "title6",
+      "art-111",
+      "Artículo 111."
+    ],
+    [
+      "BOE-A-1973-208",
+      "title6",
+      "art-112",
+      "Artículo 112."
     ]
   ],
   "adecuara": [
@@ -78431,6 +79799,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-1985-26831",
+      "title2",
+      "articulo-dieciocho-aumento-de-las-retribuciones-en-casos-esp",
+      "Artículo dieciocho. Aumento de las retribuciones en cas"
+    ],
+    [
+      "BOE-A-1986-33382",
+      "title2",
+      "art-20",
+      "Artículo 20. Aumento de las retribuciones en casos espe"
     ]
   ],
   "adaptada": [
@@ -78751,6 +80131,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-13",
       "Artículo 13. Informe de auditoría sobre otros estados f"
+    ],
+    [
+      "BOE-A-2024-11858",
+      "title5",
+      "art-33",
+      "Artículo 33. Acceso para personas mayores de 45 años."
     ]
   ],
   "adaptadas": [
@@ -78987,6 +80373,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-3",
       "Artículo 3. Tipos de Intervenciones subvencionables."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-8",
+      "Artículo 8. Impuesto General Indirecto Canario."
     ]
   ],
   "adoptivos": [
@@ -79031,6 +80423,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title25",
       "art-772",
       "Artículo 772."
+    ],
+    [
+      "BOE-A-2000-544",
+      "title2",
+      "art-17",
+      "Artículo 17. Familiares reagrupables."
+    ],
+    [
+      "BOE-A-1957-7537",
+      "title3",
+      "articulo-dieciseis",
+      "Artículo dieciséis."
     ]
   ],
   "adecuen": [
@@ -79865,6 +81269,30 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title6",
       "art-43",
       "Artículo 43. Actuación policial especializada."
+    ],
+    [
+      "BOE-A-2000-544",
+      "title3",
+      "art-35-bis",
+      "Artículo 35 bis. Contingencia migratoria extraordinaria"
+    ],
+    [
+      "BOE-A-2000-544",
+      "title3",
+      "art-35-ter",
+      "Artículo 35 ter. Modelo de gestión de contingencias mig"
+    ],
+    [
+      "BOE-A-2000-544",
+      "title3",
+      "art-35-quater",
+      "Artículo 35 quáter. Plan de respuesta solidaria ante la"
+    ],
+    [
+      "BOE-A-2000-544",
+      "title3",
+      "art-35-quinquies",
+      "Artículo 35 quinquies. Criterios de aplicación del Plan"
     ]
   ],
   "adjuntando": [
@@ -80053,6 +81481,30 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-16",
       "Artículo 16. Requisitos de reconocimiento."
+    ],
+    [
+      "BOE-A-2015-13485",
+      "title4",
+      "art-19",
+      "Artículo 19. Declaración de la situación de servicios e"
+    ],
+    [
+      "BOE-A-2015-13485",
+      "title4",
+      "art-21",
+      "Artículo 21. Consideración de candidato."
+    ],
+    [
+      "BOE-A-2000-544",
+      "title3",
+      "art-35",
+      "Artículo 35. Menores no acompañados."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title5",
+      "art-349",
+      "Artículo 349. Solicitud de nombramiento de expertos en "
     ]
   ],
   "adjuntado": [
@@ -80081,6 +81533,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title15",
       "art-234",
       "Artículo 234. Iniciación y tramitación del procedimient"
+    ],
+    [
+      "BOE-A-2000-544",
+      "title4",
+      "art-63",
+      "Artículo 63. Procedimiento preferente."
     ]
   ],
   "administra": [
@@ -80487,6 +81945,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-13",
       "Artículo 13. Derecho a la igualdad de trato y no discri"
+    ],
+    [
+      "BOE-A-2000-544",
+      "title3",
+      "art-35-ter",
+      "Artículo 35 ter. Modelo de gestión de contingencias mig"
     ]
   ],
   "administradoras": [
@@ -80847,6 +82311,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-105",
       "Artículo 105. Tramitación de la concesión administrativ"
+    ],
+    [
+      "BOE-A-2002-14722",
+      "title6",
+      "art-15",
+      "Artículo 15. Solicitudes."
+    ],
+    [
+      "BOE-A-1973-208",
+      "title6",
+      "art-128",
+      "Artículo 128."
     ]
   ],
   "advertidas": [
@@ -80909,6 +82385,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-2",
       "Artículo 2. Autoridad de gestión del Plan Estratégico."
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
     ]
   ],
   "advirtiere": [
@@ -81021,6 +82503,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-18",
       "Artículo 18. Adecuación del contenido de los planes de "
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
     ]
   ],
   "adhieren": [
@@ -81065,6 +82553,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-8",
       "Artículo 8. Consulta e intercambio de información entre"
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
     ]
   ],
   "admitiere": [
@@ -81121,6 +82615,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title36",
       "art-1772",
       "Artículo 1772."
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
     ]
   ],
   "adecuando": [
@@ -81201,6 +82701,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
       "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title3",
+      "art-11",
+      "Artículo 11. Precio de la energía."
     ]
   ],
   "adiciones": [
@@ -81311,6 +82817,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title16",
       "art-136",
       "Artículo 136. Plazo de protección."
+    ],
+    [
+      "BOE-A-1957-7537",
+      "title4",
+      "articulo-treinta-y-cuatro",
+      "Artículo treinta y cuatro."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-313",
+      "Artículo 313. Inscripción del Reglamento del Sindicato."
     ]
   ],
   "adolezcan": [
@@ -81367,6 +82885,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title27",
       "art-1300",
       "Artículo 1300."
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
     ]
   ],
   "advirtiese": [
@@ -81411,6 +82935,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "articulo-ciento-treinta-y-cuatro",
       "Artículo ciento treinta y cuatro"
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
     ]
   ],
   "adolecer": [
@@ -81443,6 +82973,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "articulo-decimoquinto-modificacion-de-la-ley-1-2000-de-7-de-",
       "Artículo decimoquinto. Modificación de la Ley 1/2000, d"
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
     ]
   ],
   "adjuntos": [
@@ -81553,6 +83089,36 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title6",
       "art-121",
       "Artículo 121. Propuesta de resolución."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title5",
+      "art-354",
+      "Artículo 354. Oposición de la sociedad al nombramiento "
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-1943-7181",
+      "title8",
+      "articulo-cincuenta-y-seis",
+      "Artículo cincuenta y seis."
+    ],
+    [
+      "BOE-A-1943-7181",
+      "title8",
+      "articulo-sesenta-y-dos",
+      "Artículo sesenta y dos."
+    ],
+    [
+      "BOE-A-1943-7181",
+      "title8",
+      "articulo-sesenta-y-seis",
+      "Artículo sesenta y seis."
     ]
   ],
   "aducidos": [
@@ -81663,6 +83229,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-39",
       "Artículo 39. Relativas a la práctica de las inscripcion"
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
     ]
   ],
   "aducida": [
@@ -81689,6 +83261,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-5",
       "Artículo 5. Requisitos específicos para la resolución d"
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
     ]
   ],
   "adquiriese": [
@@ -81733,6 +83311,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-148",
       "Artículo 148."
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
     ]
   ],
   "adquirio": [
@@ -81833,6 +83417,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title6",
       "art-113",
       "Artículo 113. Requisitos y condiciones de participación"
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
     ]
   ],
   "adscriben": [
@@ -82033,6 +83623,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-92",
       "Artículo 92."
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
     ]
   ],
   "adoptarla": [
@@ -82047,6 +83643,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title7",
       "art-99",
       "Artículo 99. Rescate de concesiones."
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
     ]
   ],
   "adecuarlo": [
@@ -82103,6 +83705,30 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-8",
       "Artículo 8. Ampliación de la línea de financiación esta"
+    ],
+    [
+      "BOE-A-2026-12036",
+      "title4",
+      "art-22",
+      "Artículo 22. Funciones y organización de la CNEAI."
+    ],
+    [
+      "BOE-A-2026-12036",
+      "title4",
+      "art-23",
+      "Artículo 23. Funciones y organización de la CNEAT."
+    ],
+    [
+      "BOE-A-2022-5521",
+      "title1",
+      "art-26",
+      "Artículo 26. Autonomía de los centros."
+    ],
+    [
+      "BOE-A-2006-20843",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del Texto Refundido de l"
     ]
   ],
   "administraran": [
@@ -82205,6 +83831,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "art-36",
       "Artículo 36. Funcionamiento de la sociedad de gestión d"
+    ],
+    [
+      "BOE-A-2015-9734",
+      "title3",
+      "art-13",
+      "Artículo 13. Programación y gestión de las ofertas form"
+    ],
+    [
+      "BOE-A-1943-7181",
+      "title12",
+      "articulo-ochenta-y-cuatro",
+      "Artículo ochenta y cuatro."
     ]
   ],
   "adoptarlo": [
@@ -82985,6 +84623,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "art-15",
       "Artículo 15. Licencias de prueba para empresas emergent"
+    ],
+    [
+      "BOE-A-1973-208",
+      "title3",
+      "art-27",
+      "Artículo 27."
     ]
   ],
   "admisiones": [
@@ -83449,6 +85093,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title7",
       "art-328",
       "Artículo 328. Inicio del procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "adhiera": [
@@ -83787,6 +85437,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-16",
       "Artículo 16. Reglas y condiciones para la colocación de"
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title1",
+      "articulo-unico-aprobacion-del-reglamento",
+      "Artículo único. Aprobación del Reglamento."
+    ],
+    [
+      "BOE-A-1943-7181",
+      "title8",
+      "articulo-cincuenta-y-nueve",
+      "Artículo cincuenta y nueve."
     ]
   ],
   "adelanta": [
@@ -84129,6 +85791,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación del ámbito objetivo del Impues"
     ]
   ],
   "adaptables": [
@@ -84155,6 +85823,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-48",
       "Artículo 48. Velocidades máximas en vías fuera de pobla"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-8",
+      "Artículo 8. Impuesto General Indirecto Canario."
     ]
   ],
   "adquirirlo": [
@@ -84169,6 +85843,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title9",
       "art-190",
       "Artículo 190."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-93",
+      "Artículo 93. Modificación de la Ley 34/1998, de 7 de oc"
     ]
   ],
   "adicionara": [
@@ -84267,6 +85947,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-59",
       "Artículo 59. Obligaciones específicas de los fabricante"
+    ],
+    [
+      "BOE-A-2006-20843",
+      "title1",
+      "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo segundo. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-1985-26831",
+      "title3",
+      "articulo-cuarenta-y-uno-autorizaciones-globales-y-supuestos-",
+      "Artículo cuarenta y uno. Autorizaciones globales y supu"
+    ],
+    [
+      "BOE-A-1986-33382",
+      "title4",
+      "art-39",
+      "Artículo 39. Autorizaciones globales y supuestos especi"
     ]
   ],
   "adolezca": [
@@ -84567,6 +86265,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-16",
       "Artículo 16. Programa plurianual de controles oficiales"
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title5",
+      "art-372",
+      "Artículo 372. Obligación de presentación de las cuentas"
     ]
   ],
   "adquirirla": [
@@ -85587,6 +87291,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-8",
       "Artículo 8. Envasado."
+    ],
+    [
+      "BOE-A-2003-15695",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "adscribiendose": [
@@ -85773,6 +87483,30 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-7",
       "Artículo 7. Fase 1. Distribución de los múltiples digit"
+    ],
+    [
+      "BOE-A-2015-9734",
+      "title3",
+      "art-14",
+      "Artículo 14. Impartición de la formación."
+    ],
+    [
+      "BOE-A-2017-7769",
+      "title3",
+      "art-19",
+      "Artículo 19. Objeto y características."
+    ],
+    [
+      "BOE-A-2017-7769",
+      "title4",
+      "art-26",
+      "Artículo 26. Programas de formación de los servicios pú"
+    ],
+    [
+      "BOE-A-2017-7769",
+      "title4",
+      "art-27",
+      "Artículo 27. Programas específicos de formación."
     ]
   ],
   "adjudicadora": [
@@ -85861,6 +87595,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-42",
       "Artículo 42. Incorporaciones de crédito."
+    ],
+    [
+      "BOE-A-1986-33382",
+      "title4",
+      "art-38",
+      "Artículo 38. Límite y clase de la autorización."
     ]
   ],
   "aditividad": [
@@ -86389,6 +88129,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-14",
       "Artículo 14. Planes de inversión de transporte y autori"
+    ],
+    [
+      "BOE-A-1986-33382",
+      "title2",
+      "art-15",
+      "Artículo 15. Retribuciones de los funcionarios del Esta"
     ]
   ],
   "adaptandolas": [
@@ -86397,6 +88143,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-40",
       "Artículo 40. Objetivos."
+    ],
+    [
+      "BOE-A-2006-21409",
+      "title1",
+      "art-14",
+      "Artículo 14. Autonomía de los centros."
     ]
   ],
   "adulta": [
@@ -86443,6 +88195,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-3",
       "Artículo 3. Denominación de las fundaciones."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title6",
+      "art-408",
+      "Artículo 408. Concepto de identidad."
     ]
   ],
   "adverado": [
@@ -86811,6 +88569,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "art-47",
       "Artículo 47. Infracciones en materia de defensa de los "
+    ],
+    [
+      "BOE-A-1983-19755",
+      "title1",
+      "art-3",
+      "Artículo 3. Infracciones en materia de protección al co"
+    ],
+    [
+      "BOE-A-1983-19755",
+      "title1",
+      "art-8",
+      "Artículo 8. Calificación de las infracciones. Infraccio"
     ]
   ],
   "adelantado": [
@@ -87079,6 +88849,30 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 38/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-34",
+      "Artículo 34. Modificación de la Ley 25/1990, de 20 de d"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title4",
+      "art-74",
+      "Artículo 74. Modificación del texto articulado de la Le"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-111",
+      "Artículo 111. Modificación de la Ley 10/1988, de 3 de m"
     ]
   ],
   "adenda": [
@@ -87441,6 +89235,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-3",
       "Artículo 3. Formas de presentación, conservación y prep"
+    ],
+    [
+      "BOE-A-1983-19755",
+      "title1",
+      "art-3",
+      "Artículo 3. Infracciones en materia de protección al co"
     ]
   ],
   "adop": [
@@ -87527,6 +89327,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title8",
       "art-96",
       "Artículo 96. Zona de limitación a la edificabilidad."
+    ],
+    [
+      "BOE-A-2022-5521",
+      "title1",
+      "art-26",
+      "Artículo 26. Autonomía de los centros."
     ]
   ],
   "adicionando": [
@@ -87669,6 +89475,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-27",
       "Articulo 27. Mozos Arrumbadores"
+    ],
+    [
+      "BOE-A-1966-20178",
+      "title2",
+      "art-1",
+      "Artículo 1. Concepto."
     ]
   ],
   "advirtiesen": [
@@ -88087,6 +89899,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-10",
       "Artículo 10. Disposiciones para la aplicación efectiva "
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-97",
+      "Artículo 97. Modificación de la Ley 10/1975, de 12 de m"
     ]
   ],
   "adic": [
@@ -88161,6 +89979,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
       "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title5",
+      "art-20",
+      "Artículo 20. Incentivos económicos regionales."
     ]
   ],
   "adicionan": [
@@ -88175,6 +89999,30 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-34",
       "Artículo 34. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title4",
+      "art-68",
+      "Artículo 68. Modificación de la Ley 21/2001, de 27 de d"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-97",
+      "Artículo 97. Modificación de la Ley 10/1975, de 12 de m"
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-158",
+      "Artículo 158. Escritura de la modificación estatutaria."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-164",
+      "Artículo 164. Circunstancias de la inscripción."
     ]
   ],
   "admitirlo": [
@@ -88317,6 +90165,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title10",
       "art-53",
       "Artículo 53. Sanciones accesorias."
+    ],
+    [
+      "BOE-A-1983-19755",
+      "title1",
+      "art-10",
+      "Artículo 10. Sanciones."
     ]
   ],
   "admitirla": [
@@ -88985,6 +90839,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title8",
       "art-84",
       "Artículo 84. Arista exterior de la explanación."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-120",
+      "Artículo 120. Modificación de la Ley 22/1988, de 28 de "
     ]
   ],
   "adscricpion": [
@@ -89099,6 +90959,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
       "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-89",
+      "Artículo 89. Modificación de la Ley 87/1978, de 28 de d"
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title5",
+      "art-24",
+      "Artículo 24. Medidas en favor del sector primario."
     ]
   ],
   "adicionarse": [
@@ -89113,6 +90985,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "art-24",
       "Artículo 24. Toma de muestras."
+    ],
+    [
+      "BOE-A-1985-26831",
+      "title3",
+      "articulo-cuarenta-y-uno-autorizaciones-globales-y-supuestos-",
+      "Artículo cuarenta y uno. Autorizaciones globales y supu"
+    ],
+    [
+      "BOE-A-1986-33382",
+      "title4",
+      "art-39",
+      "Artículo 39. Autorizaciones globales y supuestos especi"
     ]
   ],
   "advirtieren": [
@@ -89495,6 +91379,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-14",
       "Artículo 14. Conciertos entre las universidades y los s"
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title6",
+      "art-405",
+      "Artículo 405. Prohibición de denominaciones oficiales."
     ]
   ],
   "adhirio": [
@@ -89693,6 +91583,50 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-2",
       "Artículo 2. Normativa reguladora de la actividad de aud"
+    ]
+  ],
+  "adriano": [
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
+    ]
+  ],
+  "adoleciere": [
+    [
+      "BOE-A-1996-17533",
+      "title3",
+      "art-39",
+      "Artículo 39. Plazo para la práctica de los asientos."
+    ]
+  ],
+  "adjetivos": [
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-124",
+      "Artículo 124. Administración y representación de la soc"
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-185",
+      "Artículo 185. Administración y representación de la soc"
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title6",
+      "art-405",
+      "Artículo 405. Prohibición de denominaciones oficiales."
+    ]
+  ],
+  "advocacion": [
+    [
+      "BOE-A-1943-7181",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
     ]
   ]
 };

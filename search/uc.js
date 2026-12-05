@@ -355,6 +355,12 @@ window.BOE_SEARCH_SHARDS["uc"] = {
       "title1",
       "art-23",
       "Artículo 23. Dirección General de Fondos Europeos."
+    ],
+    [
+      "BOE-A-2022-22684",
+      "title1",
+      "art-2",
+      "Artículo 2. Gravamen temporal de entidades de crédito y"
     ]
   ],
   "ucranianas": [

@@ -85,6 +85,12 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-9",
+      "Artículo 9. Arbitrio sobre Importaciones y Entregas de "
     ]
   ],
   "kilogramos": [
@@ -495,6 +501,12 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title2",
       "art-129",
       "Artículo 129. Normas específicas sobre la primera trans"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-84",
+      "Artículo 84. Beneficiarios y requisitos generales."
     ]
   ],
   "kilovatio": [
@@ -793,6 +805,30 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title1",
       "art-3",
       "Artículo 3. Red de distribución de energía eléctrica ce"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title2",
+      "art-12",
+      "Artículo 12. Situaciones de riesgo de incumplimiento de"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-30",
+      "Artículo 30. Beneficiarios y descripción de la práctica"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-23",
+      "Artículo 23. Canon por utilización de las infraestructu"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-109",
+      "Artículo 109. Modificación de la Ley 41/1995, de 22 de "
     ]
   ],
   "kilogramo": [
@@ -915,6 +951,12 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title2",
       "art-42",
       "Artículo 42. Abastecimiento de labores y efectos."
+    ],
+    [
+      "BOE-A-1986-33382",
+      "title5",
+      "art-54",
+      "Artículo 54. Tipos impositivos."
     ]
   ],
   "kioto": [
@@ -1223,6 +1265,12 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title2",
       "art-40",
       "Artículo 40. Fichas del alumno."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-23",
+      "Artículo 23. Canon por utilización de las infraestructu"
     ]
   ],
   "kit": [

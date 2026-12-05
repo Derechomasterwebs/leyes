@@ -15737,6 +15737,30 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-8",
       "Artículo 8. Contenido de la Certificación de eficiencia"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title4",
+      "art-105",
+      "Artículo 105. Requisitos comunes."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-8",
+      "Artículo 8. Impuesto General Indirecto Canario."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-135",
+      "Artículo 135. Sucesivos desembolsos."
     ]
   ],
   "jurisdiccional": [
@@ -22803,6 +22827,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-8",
       "Artículo 8."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-8",
+      "Artículo 8. Impuesto General Indirecto Canario."
+    ],
+    [
+      "BOE-A-1991-8272",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "jugador": [
@@ -23017,6 +23059,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-7",
       "Artículo 7. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-115",
+      "Artículo 115. Modificación de la Ley 10/1990, de 15 de "
     ]
   ],
   "jugada": [
@@ -24027,6 +24075,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-110",
       "Artículo 110. Solicitud de información."
+    ],
+    [
+      "BOE-A-2022-5521",
+      "title1",
+      "art-28",
+      "Artículo 28. Participación y derecho a la información d"
+    ],
+    [
+      "BOE-A-1985-26831",
+      "title1",
+      "articulo-cuatro-principios-generales",
+      "Artículo cuatro. Principios Generales."
+    ],
+    [
+      "BOE-A-1986-33382",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios generales."
     ]
   ],
   "jubilacion": [
@@ -26525,6 +26591,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-130",
       "Artículo 130. Procedimiento para otorgar concesiones de"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-8",
+      "Artículo 8. Impuesto General Indirecto Canario."
+    ],
+    [
+      "BOE-A-2017-7769",
+      "title2",
+      "art-18",
+      "Artículo 18. Aplicación y justificación de las bonifica"
     ]
   ],
   "justificaron": [
@@ -26743,6 +26827,30 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-7",
       "Artículo 7. Condiciones básicas de la aceptación en rea"
+    ],
+    [
+      "BOE-A-2022-9380",
+      "title2",
+      "art-5",
+      "Artículo 5. Autorización de establecimientos de product"
+    ],
+    [
+      "BOE-A-2022-9380",
+      "title3",
+      "art-8",
+      "Artículo 8. Registro de establecimientos de productos r"
+    ],
+    [
+      "BOE-A-2022-9380",
+      "title4",
+      "art-11",
+      "Artículo 11. Registro de distribuidores."
+    ],
+    [
+      "BOE-A-2000-544",
+      "title2",
+      "art-5",
+      "Artículo 5. Derecho a la libertad de circulación."
     ]
   ],
   "justificado": [
@@ -27615,6 +27723,36 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-23",
       "Artículo 23. Normas sobre disponibilidad excepcional de"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title2",
+      "art-5",
+      "Artículo 5. Definición de agricultor activo."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-30",
+      "Artículo 30. Beneficiarios y descripción de la práctica"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-84",
+      "Artículo 84. Beneficiarios y requisitos generales."
+    ],
+    [
+      "BOE-A-2026-12035",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios para la implantación de los sist"
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-86",
+      "Artículo 86. Obligaciones fiscales."
     ]
   ],
   "justificativas": [
@@ -29181,6 +29319,66 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-34",
       "Artículo 34. Dispensas y prórrogas."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title2",
+      "art-5",
+      "Artículo 5. Definición de agricultor activo."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title2",
+      "art-6",
+      "Artículo 6. Actividades excluidas."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-14",
+      "Artículo 14. Beneficiarios y requisitos."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title4",
+      "art-66",
+      "Artículo 66. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title4",
+      "art-73",
+      "Artículo 73. Contratos para el traslado de extranjeros "
+    ],
+    [
+      "BOE-A-2024-22298",
+      "title7",
+      "art-37",
+      "Artículo 37. Circulares y Recomendaciones."
+    ],
+    [
+      "BOE-A-2006-20843",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-37-1992-de-28-de-dic",
+      "Artículo tercero. Modificación de la Ley 37/1992, de 28"
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title5",
+      "art-378",
+      "Artículo 378. Cierre del Registro por falta de depósito"
+    ],
+    [
+      "BOE-A-1977-27160",
+      "title1",
+      "articulo-decimoquinto",
+      "Artículo decimoquinto."
+    ],
+    [
+      "BOE-A-1986-33382",
+      "title5",
+      "art-53",
+      "Artículo 53. Operaciones sujetas."
     ]
   ],
   "justificandolo": [
@@ -30967,6 +31165,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-11",
       "Artículo 11. Normas específicas sobre inversiones en ac"
+    ],
+    [
+      "BOE-A-1983-19755",
+      "title1",
+      "art-16",
+      "Artículo 16. Análisis."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-158",
+      "Artículo 158. Escritura de la modificación estatutaria."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-230",
+      "Artículo 230. Documentos complementarios."
     ]
   ],
   "justificados": [
@@ -32075,6 +32291,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title12",
       "art-206",
       "Artículo 206. Resoluciones procesales recurribles en ca"
+    ],
+    [
+      "BOE-A-1999-23750",
+      "title2",
+      "art-7",
+      "Artículo 7. Datos especialmente protegidos."
     ]
   ],
   "jueces": [
@@ -34187,6 +34409,78 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-220",
       "Artículo 220."
+    ],
+    [
+      "BOE-A-1957-7537",
+      "title5",
+      "articulo-noventa-y-uno",
+      "Artículo noventa y uno."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title3",
+      "art-32",
+      "Artículo 32. Legajos."
+    ],
+    [
+      "BOE-A-1977-27160",
+      "title1",
+      "articulo-decimo",
+      "Artículo décimo."
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-1973-208",
+      "title3",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-1973-208",
+      "title5",
+      "art-81",
+      "Artículo 81."
+    ],
+    [
+      "BOE-A-1973-208",
+      "title5",
+      "art-83",
+      "Artículo 83."
+    ],
+    [
+      "BOE-A-1943-7181",
+      "title6",
+      "articulo-cuarenta-y-nueve",
+      "Artículo cuarenta y nueve."
+    ],
+    [
+      "BOE-A-1943-7181",
+      "title6",
+      "articulo-cincuenta",
+      "Artículo cincuenta."
+    ],
+    [
+      "BOE-A-1943-7181",
+      "title10",
+      "articulo-setenta-y-cuatro",
+      "Artículo setenta y cuatro."
+    ],
+    [
+      "BOE-A-1943-7181",
+      "title11",
+      "articulo-ochenta",
+      "Artículo ochenta."
+    ],
+    [
+      "BOE-A-1943-7181",
+      "title13",
+      "articulo-ciento-uno",
+      "Artículo ciento uno."
     ]
   ],
   "juvenil": [
@@ -34477,6 +34771,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2017-7769",
+      "title1",
+      "art-5",
+      "Artículo 5. Destinatarios de las iniciativas de formaci"
     ]
   ],
   "junta": [
@@ -35657,6 +35957,48 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-8",
       "Artículo 8. Ingreso."
+    ],
+    [
+      "BOE-A-1957-7537",
+      "title3",
+      "articulo-dieciseis",
+      "Artículo dieciséis."
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-1973-208",
+      "title3",
+      "art-30",
+      "Artículo 30."
+    ],
+    [
+      "BOE-A-1943-7181",
+      "title7",
+      "articulo-cincuenta-y-dos",
+      "Artículo cincuenta y dos."
+    ],
+    [
+      "BOE-A-1943-7181",
+      "title8",
+      "articulo-cincuenta-y-nueve",
+      "Artículo cincuenta y nueve."
+    ],
+    [
+      "BOE-A-1943-7181",
+      "title8",
+      "articulo-sesenta-y-dos",
+      "Artículo sesenta y dos."
+    ],
+    [
+      "BOE-A-1943-7181",
+      "title9",
+      "articulo-sesenta-y-nueve",
+      "Artículo sesenta y nueve."
     ]
   ],
   "juventud": [
@@ -36043,6 +36385,36 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-25",
       "Artículo 25. Principios de producción y programación."
+    ],
+    [
+      "BOE-A-2000-544",
+      "title3",
+      "art-35-ter",
+      "Artículo 35 ter. Modelo de gestión de contingencias mig"
+    ],
+    [
+      "BOE-A-2000-544",
+      "title3",
+      "art-35-quinquies",
+      "Artículo 35 quinquies. Criterios de aplicación del Plan"
+    ],
+    [
+      "BOE-A-1943-7181",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ],
+    [
+      "BOE-A-1943-7181",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
+    ],
+    [
+      "BOE-A-1943-7181",
+      "title5",
+      "articulo-treinta-y-cinco",
+      "Artículo treinta y cinco."
     ]
   ],
   "juristas": [
@@ -36225,6 +36597,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "articulo-unico",
       "Artículo único."
+    ],
+    [
+      "BOE-A-2024-22298",
+      "title3",
+      "art-15",
+      "Artículo 15. La Comisión Consultiva de Protección del I"
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
     ]
   ],
   "jurisdiccionalmente": [
@@ -36511,6 +36895,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-166",
       "Artículo 166."
+    ],
+    [
+      "BOE-A-1973-208",
+      "title3",
+      "art-51",
+      "Artículo 51."
     ]
   ],
   "judicialmente": [
@@ -37395,6 +37785,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title6",
       "art-19",
       "Artículo 19. Desarrollo del procedimiento."
+    ],
+    [
+      "BOE-A-1966-20178",
+      "title2",
+      "art-6",
+      "Artículo 6. Gestión."
     ]
   ],
   "justificaran": [
@@ -37745,6 +38141,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title8",
       "art-50",
       "Artículo 50. Contratación."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-8",
+      "Artículo 8. Impuesto General Indirecto Canario."
     ]
   ],
   "justificandose": [
@@ -38725,6 +39133,42 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-58",
       "Artículo 58. Solicitud de autorización para la puesta e"
+    ],
+    [
+      "BOE-A-2026-12712",
+      "title1",
+      "art-4",
+      "Artículo 4. Otros supuestos de destrucción de sustancia"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title4",
+      "art-112",
+      "Artículo 112. Modificación y adaptación de las solicitu"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-1973-208",
+      "title4",
+      "art-67",
+      "Artículo 67."
+    ],
+    [
+      "BOE-A-1973-208",
+      "title6",
+      "art-110",
+      "Artículo 110."
+    ],
+    [
+      "BOE-A-1973-208",
+      "title6",
+      "art-112",
+      "Artículo 112."
     ]
   ],
   "justificandolas": [
@@ -39545,6 +39989,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-227",
       "Artículo 227."
+    ],
+    [
+      "BOE-A-2025-20695",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-1973-208",
+      "title3",
+      "art-29",
+      "Artículo 29."
+    ],
+    [
+      "BOE-A-1973-208",
+      "title3",
+      "art-30",
+      "Artículo 30."
     ]
   ],
   "justifica": [
@@ -39835,6 +40297,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos de venta o consumo de biocarburan"
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-104",
+      "Artículo 104. Anotación preventiva de la solicitud de a"
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-111",
+      "Artículo 111. Certificación expedida por persona no ins"
+    ],
+    [
+      "BOE-A-1943-7181",
+      "title12",
+      "articulo-noventa-y-cuatro",
+      "Artículo noventa y cuatro."
     ]
   ],
   "justificaciones": [
@@ -40329,6 +40809,36 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-30",
       "Artículo 30. Competencias."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-97",
+      "Artículo 97. Modificación de la Ley 10/1975, de 12 de m"
+    ],
+    [
+      "BOE-A-1977-27160",
+      "title1",
+      "articulo-vigesimo-quinto",
+      "Artículo vigésimo quinto."
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-1973-208",
+      "title4",
+      "art-64",
+      "Artículo 64."
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title6",
+      "art-44",
+      "Artículo 44. Impuesto sobre Sociedades. Determinación d"
     ]
   ],
   "juveniles": [
@@ -41459,6 +41969,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-69",
       "Artículo 69. Archivo de auditoría y documentación del t"
+    ],
+    [
+      "BOE-A-2025-20695",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2006-20843",
+      "title2",
+      "articulo-sexto-modificacion-de-la-ley-de-28-de-mayo-de-1862-",
+      "Artículo sexto. Modificación de la Ley de 28 de mayo de"
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
     ]
   ],
   "jubilados": [
@@ -41617,6 +42145,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-102",
       "Artículo 102. Prestaciones Sociales."
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-1943-7181",
+      "title7",
+      "articulo-cincuenta-y-dos",
+      "Artículo cincuenta y dos."
     ]
   ],
   "jurista": [
@@ -41649,6 +42189,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title6",
       "art-80",
       "Artículo 80. Comisión de personas expertas en movilidad"
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
     ]
   ],
   "juro": [
@@ -41691,6 +42237,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title14",
       "art-373",
       "Artículo 373."
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
     ]
   ],
   "jubilarse": [
@@ -41793,6 +42345,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title27",
       "art-1282",
       "Artículo 1282."
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-1994-17681",
+      "title3",
+      "art-10",
+      "Artículo 10. Contenido mínimo."
+    ],
+    [
+      "BOE-A-1994-17681",
+      "title3",
+      "art-14",
+      "Artículo 14. Contenido mínimo."
     ]
   ],
   "jurisprudencial": [
@@ -41843,6 +42413,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title13",
       "art-224",
       "Artículo 224. Contenido del escrito de interposición de"
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title3",
+      "art-62",
+      "Artículo 62. Efectos de la calificación."
     ]
   ],
   "juntamente": [
@@ -42141,6 +42717,36 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title7",
       "art-27",
       "Artículo 27. Suspensiones de pagos."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title3",
+      "art-23",
+      "Artículo 23. Libros."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-114",
+      "Artículo 114. Circunstancias de la primera inscripción."
+    ],
+    [
+      "BOE-A-1973-208",
+      "title3",
+      "art-14",
+      "Artículo 14."
+    ],
+    [
+      "BOE-A-1973-208",
+      "title3",
+      "art-35",
+      "Artículo 35."
+    ],
+    [
+      "BOE-A-1943-7181",
+      "title11",
+      "articulo-ochenta",
+      "Artículo ochenta."
     ]
   ],
   "jurados": [
@@ -42251,6 +42857,42 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-88",
       "Artículo 88. Comité de Auditoría de Cuentas, Consejo de"
+    ],
+    [
+      "BOE-A-1966-20178",
+      "title2",
+      "art-7",
+      "Artículo 7. Controversias."
+    ],
+    [
+      "BOE-A-1973-208",
+      "title3",
+      "art-27",
+      "Artículo 27."
+    ],
+    [
+      "BOE-A-1973-208",
+      "title3",
+      "art-28",
+      "Artículo 28."
+    ],
+    [
+      "BOE-A-1973-208",
+      "title3",
+      "art-30",
+      "Artículo 30."
+    ],
+    [
+      "BOE-A-1973-208",
+      "title3",
+      "art-32",
+      "Artículo 32."
+    ],
+    [
+      "BOE-A-1973-208",
+      "title7",
+      "art-131",
+      "Artículo 131."
     ]
   ],
   "juan": [
@@ -42283,6 +42925,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-3",
       "Artículo 3. Denominación y domicilio institucional."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
     ]
   ],
   "jubilaciones": [
@@ -42327,6 +42975,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-78",
       "Artículo 78. Aportaciones por ayudas equivalentes a jub"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title2",
+      "art-7",
+      "Artículo 7. Excepciones a las obligaciones de agriculto"
     ]
   ],
   "juzgada": [
@@ -42659,6 +43313,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-10",
       "Artículo 10. Principio de juego seguro."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-52",
+      "Artículo 52. Objeto, ámbito de aplicación y dotación."
     ]
   ],
   "juguetes": [
@@ -42907,6 +43567,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title7",
       "art-73",
       "Artículo 73. Concesión."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-101",
+      "Artículo 101. Acta notarial de la Junta."
     ]
   ],
   "juegan": [
@@ -43157,6 +43823,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-92",
       "Artículo 92. Declaración de urgente ocupación de determ"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-119",
+      "Artículo 119. Declaración de urgente ocupación de deter"
     ]
   ],
   "judicatura": [
@@ -43431,6 +44103,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-9",
+      "Artículo 9. Arbitrio sobre Importaciones y Entregas de "
     ]
   ],
   "jugos": [
@@ -43457,6 +44135,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-9",
+      "Artículo 9. Arbitrio sobre Importaciones y Entregas de "
     ]
   ],
   "jubilada": [
@@ -43565,6 +44249,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-15",
       "Artículo 15. Derechos y obligaciones de los participant"
+    ],
+    [
+      "BOE-A-1991-8272",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "jugar": [
@@ -44291,6 +44981,36 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-13",
       "Artículo 13. Práctica de la inscripción."
+    ]
+  ],
+  "juncea": [
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-48",
+      "Artículo 48. Objeto, ámbito de aplicación y dotación."
+    ]
+  ],
+  "judia": [
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-48",
+      "Artículo 48. Objeto, ámbito de aplicación y dotación."
+    ]
+  ],
+  "juventudes": [
+    [
+      "BOE-A-1943-7181",
+      "title5",
+      "articulo-treinta-y-cuatro",
+      "Artículo treinta y cuatro."
+    ],
+    [
+      "BOE-A-1943-7181",
+      "title6",
+      "articulo-cincuenta",
+      "Artículo cincuenta."
     ]
   ]
 };

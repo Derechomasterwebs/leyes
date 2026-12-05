@@ -5405,6 +5405,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-17",
       "Artículo 17. Dirección de Cooperación Sectorial, Europe"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-119",
+      "Artículo 119. Declaración de urgente ocupación de deter"
     ]
   ],
   "salvaguarda": [
@@ -6175,6 +6181,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-135",
       "Artículo 135. Criterios de graduación de las sanciones."
+    ],
+    [
+      "BOE-A-1999-23750",
+      "title5",
+      "art-34",
+      "Artículo 34. Excepciones."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title2",
+      "art-7",
+      "Artículo 7. Legitimación."
     ]
   ],
   "salvo": [
@@ -10385,6 +10403,42 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-7",
       "Artículo 7. Clasificación de los locales según su acces"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2000-544",
+      "title3",
+      "art-28",
+      "Artículo 28. De la salida de España."
+    ],
+    [
+      "BOE-A-2000-544",
+      "title4",
+      "art-53",
+      "Artículo 53. Infracciones graves."
+    ],
+    [
+      "BOE-A-1977-27160",
+      "title1",
+      "articulo-septimo",
+      "Artículo séptimo."
+    ],
+    [
+      "BOE-A-1977-27160",
+      "title1",
+      "articulo-noveno",
+      "Artículo noveno."
+    ],
+    [
+      "BOE-A-1978-20828",
+      "title2",
+      "articulo-dieciseis",
+      "Artículo dieciséis."
     ]
   ],
   "sancionadora": [
@@ -12347,6 +12401,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title22",
       "art-198",
       "Artículo 198. Protección de la información para la gest"
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
     ]
   ],
   "salido": [
@@ -13161,6 +13221,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title4",
+      "art-117",
+      "Artículo 117. Publicación y cesión de datos."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-107",
+      "Artículo 107. Modificación de la Ley 12/1997, de 24 de "
+    ],
+    [
+      "BOE-A-1999-23750",
+      "title2",
+      "art-7",
+      "Artículo 7. Datos especialmente protegidos."
     ]
   ],
   "sancionadas": [
@@ -15465,6 +15543,36 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title7",
       "art-318",
       "Artículo 318."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title2",
+      "art-10",
+      "Artículo 10. Regadíos ilegales."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-115",
+      "Artículo 115. Modificación de la Ley 10/1990, de 15 de "
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-1973-208",
+      "title4",
+      "art-70",
+      "Artículo 70."
+    ],
+    [
+      "BOE-A-1973-208",
+      "title7",
+      "art-146",
+      "Artículo 146."
     ]
   ],
   "sancionado": [
@@ -16313,6 +16421,60 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title7",
       "art-316",
       "Artículo 316. Infracciones administrativas menos graves"
+    ],
+    [
+      "BOE-A-2000-544",
+      "title4",
+      "art-53",
+      "Artículo 53. Infracciones graves."
+    ],
+    [
+      "BOE-A-2000-544",
+      "title4",
+      "art-54",
+      "Artículo 54. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2000-544",
+      "title4",
+      "art-55",
+      "Artículo 55. Sanciones."
+    ],
+    [
+      "BOE-A-2000-544",
+      "title4",
+      "art-57",
+      "Artículo 57. Expulsión del territorio."
+    ],
+    [
+      "BOE-A-2000-544",
+      "title4",
+      "art-64",
+      "Artículo 64. Ejecución de la expulsión."
+    ],
+    [
+      "BOE-A-2006-20843",
+      "title1",
+      "articulo-quinto-modificacion-de-la-ley-58-2003-de-17-de-dici",
+      "Artículo quinto. Modificación de la Ley 58/2003, de 17 "
+    ],
+    [
+      "BOE-A-1983-19755",
+      "title1",
+      "art-13",
+      "Artículo 13. Inspección."
+    ],
+    [
+      "BOE-A-1966-20178",
+      "title2",
+      "art-6",
+      "Artículo 6. Gestión."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-326",
+      "Artículo 326. Medidas administrativas inscribibles."
     ]
   ],
   "sancion": [
@@ -17667,6 +17829,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-135",
       "Artículo 135. Criterios de graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-109",
+      "Artículo 109. Modificación de la Ley 41/1995, de 22 de "
+    ],
+    [
+      "BOE-A-2000-544",
+      "title4",
+      "art-65",
+      "Artículo 65. Carácter recurrible de las resoluciones so"
     ]
   ],
   "salazones": [
@@ -17839,6 +18013,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-42",
       "Artículo 42. Movimiento y reposición."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-87",
+      "Artículo 87. Beneficiarios y requisitos generales."
     ]
   ],
   "sacrificio": [
@@ -18321,6 +18501,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-10",
       "Artículo 10. Modificación de las Leyes 20/1991, de 7 de"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-87",
+      "Artículo 87. Beneficiarios y requisitos generales."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-90",
+      "Artículo 90. Beneficiarios y requisitos generales."
     ]
   ],
   "sacrificado": [
@@ -23151,6 +23343,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-33",
       "Artículo 33. Fomento de la convivencia responsable con "
+    ],
+    [
+      "BOE-A-2022-5521",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-5521",
+      "title1",
+      "art-17",
+      "Artículo 17. Competencias específicas, criterios de eva"
+    ],
+    [
+      "BOE-A-2022-5521",
+      "title1",
+      "art-18",
+      "Artículo 18. Currículo."
     ]
   ],
   "salariales": [
@@ -23537,6 +23747,54 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-9",
       "Artículo 9. Derecho a la igualdad de trato y no discrim"
+    ],
+    [
+      "BOE-A-2015-9734",
+      "title3",
+      "art-9",
+      "Artículo 9. Formación programada por las empresas."
+    ],
+    [
+      "BOE-A-2017-7769",
+      "title2",
+      "art-16",
+      "Artículo 16. Módulos económicos y costes de formación."
+    ],
+    [
+      "BOE-A-2017-7769",
+      "title2",
+      "art-17",
+      "Artículo 17. Cofinanciación privada."
+    ],
+    [
+      "BOE-A-2017-7769",
+      "title5",
+      "art-29",
+      "Artículo 29. Permisos individuales de formación."
+    ],
+    [
+      "BOE-A-1985-26831",
+      "title2",
+      "articulo-once-aumento-de-retribuciones-del-personal-al-servi",
+      "Artículo once. Aumento de retribuciones del personal al"
+    ],
+    [
+      "BOE-A-1985-26831",
+      "title2",
+      "articulo-veintiuno-requisitos-para-la-modificacion-de-retrib",
+      "Artículo veintiuno. Requisitos para la modificación de "
+    ],
+    [
+      "BOE-A-1986-33382",
+      "title2",
+      "art-12",
+      "Artículo 12. Aumento de retribuciones del personal al s"
+    ],
+    [
+      "BOE-A-1986-33382",
+      "title2",
+      "art-24",
+      "Artículo 24. Requisitos para la modificación de retribu"
     ]
   ],
   "salarial": [
@@ -24343,6 +24601,42 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-4",
       "Artículo 4. Gestión."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title2",
+      "art-39",
+      "Artículo 39. Relación laboral de carácter especial de l"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title2",
+      "art-47",
+      "Artículo 47. Programa de fomento del empleo para el año"
+    ],
+    [
+      "BOE-A-1985-26831",
+      "title2",
+      "articulo-once-aumento-de-retribuciones-del-personal-al-servi",
+      "Artículo once. Aumento de retribuciones del personal al"
+    ],
+    [
+      "BOE-A-1985-26831",
+      "title2",
+      "articulo-veintiuno-requisitos-para-la-modificacion-de-retrib",
+      "Artículo veintiuno. Requisitos para la modificación de "
+    ],
+    [
+      "BOE-A-1986-33382",
+      "title2",
+      "art-12",
+      "Artículo 12. Aumento de retribuciones del personal al s"
+    ],
+    [
+      "BOE-A-1986-33382",
+      "title2",
+      "art-24",
+      "Artículo 24. Requisitos para la modificación de retribu"
     ]
   ],
   "salarios": [
@@ -25083,6 +25377,30 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-23",
       "Artículo 23. Normas sobre disponibilidad excepcional de"
+    ],
+    [
+      "BOE-A-2017-7769",
+      "title5",
+      "art-29",
+      "Artículo 29. Permisos individuales de formación."
+    ],
+    [
+      "BOE-A-1985-26831",
+      "title6",
+      "articulo-sesenta-y-ocho-modulo-economico-de-distribucion-de-",
+      "Artículo sesenta y ocho. Módulo económico de distribuci"
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title5",
+      "art-27",
+      "Artículo 27. Reserva para inversiones en Canarias."
+    ],
+    [
+      "BOE-A-1986-33382",
+      "title7",
+      "art-74",
+      "Artículo 74. Módulo económico de distribución de fondos"
     ]
   ],
   "salvedad": [
@@ -25391,6 +25709,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-5",
       "Artículo 5. Informe de auditoría de cuentas anuales."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-102",
+      "Artículo 102. Modificación de la Ley 14/2000, de 29 de "
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-120",
+      "Artículo 120. Modificación de la Ley 22/1988, de 28 de "
     ]
   ],
   "salario": [
@@ -26457,6 +26787,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-70",
       "Artículo 70. Responsabilidad administrativa."
+    ],
+    [
+      "BOE-A-2000-544",
+      "title4",
+      "art-57",
+      "Artículo 57. Expulsión del territorio."
     ]
   ],
   "satisfaga": [
@@ -28215,6 +28551,36 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-84",
       "Artículo 84. Providencia de apremio: naturaleza y conte"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-8",
+      "Artículo 8. Impuesto General Indirecto Canario."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-106",
+      "Artículo 106. Modificación de la Ley 24/1998, de 13 de "
+    ],
+    [
+      "BOE-A-2022-22684",
+      "title1",
+      "art-3",
+      "Artículo 3. Impuesto Temporal de Solidaridad de las Gra"
+    ],
+    [
+      "BOE-A-1986-33382",
+      "title5",
+      "art-44",
+      "Artículo 44. Deducciones de la cuota."
     ]
   ],
   "satisfechos": [
@@ -28733,6 +29099,54 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-15",
       "Artículo 15. Procedimiento arbitral."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación de la Ley 19/1994, de 6 de ju"
+    ],
+    [
+      "BOE-A-2000-544",
+      "title3",
+      "art-38",
+      "Artículo 38. Autorización de residencia y trabajo por c"
+    ],
+    [
+      "BOE-A-2022-22684",
+      "title1",
+      "art-3",
+      "Artículo 3. Impuesto Temporal de Solidaridad de las Gra"
+    ],
+    [
+      "BOE-A-2014-12973",
+      "title5",
+      "art-17",
+      "Artículo 17. Procedimiento de liquidación de los derech"
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title6",
+      "art-426",
+      "Artículo 426. Régimen económico."
+    ],
+    [
+      "BOE-A-1985-26831",
+      "title4",
+      "articulo-cuarenta-y-cinco-tipos-de-gravamen-en-el-impuesto-s",
+      "Artículo cuarenta y cinco. Tipos de gravamen en el Impu"
+    ],
+    [
+      "BOE-A-1986-33382",
+      "title5",
+      "art-44",
+      "Artículo 44. Deducciones de la cuota."
+    ],
+    [
+      "BOE-A-1986-33382",
+      "title5",
+      "art-45",
+      "Artículo 45. Tipos de gravamen en el Impuesto sobre Soc"
     ]
   ],
   "sabado": [
@@ -29963,6 +30377,30 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title8",
       "art-355",
       "Artículo 355. La oferta pública de adquisición de derec"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-14",
+      "Artículo 14. Modificación de las tasas del Boletín Ofic"
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-134",
+      "Artículo 134. Desembolsos pendientes."
+    ],
+    [
+      "BOE-A-1985-26831",
+      "title2",
+      "articulo-once-aumento-de-retribuciones-del-personal-al-servi",
+      "Artículo once. Aumento de retribuciones del personal al"
+    ],
+    [
+      "BOE-A-1986-33382",
+      "title2",
+      "art-12",
+      "Artículo 12. Aumento de retribuciones del personal al s"
     ]
   ],
   "sancionarse": [
@@ -30629,6 +31067,30 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-137",
       "Artículo 137. Normas especiales."
+    ],
+    [
+      "BOE-A-2022-22684",
+      "title1",
+      "art-3",
+      "Artículo 3. Impuesto Temporal de Solidaridad de las Gra"
+    ],
+    [
+      "BOE-A-1977-27160",
+      "title1",
+      "articulo-vigesimo-segundo",
+      "Artículo vigésimo segundo."
+    ],
+    [
+      "BOE-A-1943-7181",
+      "title13",
+      "articulo-ciento-uno",
+      "Artículo ciento uno."
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title6",
+      "art-67",
+      "Artículo 67. Sanciones."
     ]
   ],
   "sancionada": [
@@ -31045,6 +31507,42 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-50",
       "Artículo 50. Sanciones accesorias y sustitución de sanc"
+    ],
+    [
+      "BOE-A-1991-5287",
+      "title1",
+      "art-10",
+      "Art. 10."
+    ],
+    [
+      "BOE-A-2000-544",
+      "title4",
+      "art-55",
+      "Artículo 55. Sanciones."
+    ],
+    [
+      "BOE-A-2006-20843",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-38-1992-de-28-de-dici",
+      "Artículo cuarto. Modificación de la Ley 38/1992, de 28 "
+    ],
+    [
+      "BOE-A-1983-19755",
+      "title1",
+      "art-10",
+      "Artículo 10. Sanciones."
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title5",
+      "art-27",
+      "Artículo 27. Reserva para inversiones en Canarias."
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title6",
+      "art-67",
+      "Artículo 67. Sanciones."
     ]
   ],
   "sanguesa": [
@@ -32313,6 +32811,36 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-296",
       "Artículo 296."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-14",
+      "Artículo 14. Modificación de las tasas del Boletín Ofic"
+    ],
+    [
+      "BOE-A-1966-20178",
+      "title2",
+      "art-4",
+      "Artículo 4. Pago y recaudación."
+    ],
+    [
+      "BOE-A-1966-20178",
+      "title3",
+      "art-30",
+      "Artículo 30. Forma de pago."
+    ],
+    [
+      "BOE-A-1966-20178",
+      "title3",
+      "art-38",
+      "Artículo 38. Bases y tipos."
+    ],
+    [
+      "BOE-A-1986-33382",
+      "title7",
+      "art-74",
+      "Artículo 74. Módulo económico de distribución de fondos"
     ]
   ],
   "satisfactorio": [
@@ -32459,6 +32987,48 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-55",
       "Artículo 55. Reconocimiento técnico de las instalacione"
+    ],
+    [
+      "BOE-A-2015-9734",
+      "title3",
+      "art-9",
+      "Artículo 9. Formación programada por las empresas."
+    ],
+    [
+      "BOE-A-2015-9734",
+      "title3",
+      "art-12",
+      "Artículo 12. Organización de la formación programada po"
+    ],
+    [
+      "BOE-A-2017-7769",
+      "title2",
+      "art-12",
+      "Artículo 12. Empresas beneficiarias y obligaciones."
+    ],
+    [
+      "BOE-A-2017-7769",
+      "title2",
+      "art-14",
+      "Artículo 14. Organización y ejecución de la formación."
+    ],
+    [
+      "BOE-A-2017-7769",
+      "title2",
+      "art-15",
+      "Artículo 15. Comunicación de las acciones formativas."
+    ],
+    [
+      "BOE-A-2017-7769",
+      "title4",
+      "art-28",
+      "Artículo 28. Programas formativos que incluyan compromi"
+    ],
+    [
+      "BOE-A-2002-14722",
+      "title3",
+      "art-7",
+      "Artículo 7. Comité Técnico Nacional de Coordinación de "
     ]
   ],
   "salvaguardando": [
@@ -32533,6 +33103,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-21",
       "Artículo 21. Registros."
+    ],
+    [
+      "BOE-A-2000-544",
+      "title4",
+      "art-62-bis",
+      "Artículo 62 bis. Derechos de los extranjeros internados"
     ]
   ],
   "satisfacerla": [
@@ -32951,6 +33527,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-44",
       "Artículo 44. Requisitos generales del sistema de gobier"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-74",
+      "Artículo 74. Beneficiarios y requisitos."
     ]
   ],
   "saldos": [
@@ -33631,6 +34213,54 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-53",
       "Artículo 53. Elaboración de información significativa."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title4",
+      "art-68",
+      "Artículo 68. Modificación de la Ley 21/2001, de 27 de d"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title4",
+      "art-70",
+      "Artículo 70. Generación de crédito del Ministerio de Ju"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-96",
+      "Artículo 96. Sistemas de indemnización de los inversore"
+    ],
+    [
+      "BOE-A-2006-20843",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-37-1992-de-28-de-dic",
+      "Artículo tercero. Modificación de la Ley 37/1992, de 28"
+    ],
+    [
+      "BOE-A-1985-26831",
+      "title5",
+      "articulo-cincuenta-y-siete-entregas-a-cuenta-y-liquidaciones",
+      "Artículo cincuenta y siete. Entregas a cuenta y liquida"
+    ],
+    [
+      "BOE-A-1977-27160",
+      "title1",
+      "articulo-decimoquinto",
+      "Artículo decimoquinto."
+    ],
+    [
+      "BOE-A-1986-33382",
+      "title6",
+      "art-60",
+      "Articulo 60. Entregas a cuenta y liquidaciones definiti"
+    ],
+    [
+      "BOE-A-1986-33382",
+      "title7",
+      "art-72",
+      "Artículo 72. Sistema de Información Contable."
     ]
   ],
   "salvedades": [
@@ -33963,6 +34593,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-5",
       "Artículo 5. Informe de auditoría de cuentas anuales."
+    ],
+    [
+      "BOE-A-1985-26831",
+      "title8",
+      "articulo-setenta-y-dos-normas-de-gestion-de-los-creditos-del",
+      "Artículo setenta y dos. Normas de gestión de los crédit"
+    ],
+    [
+      "BOE-A-1986-33382",
+      "title8",
+      "art-76",
+      "Articulo 76. Disposiciones generales."
     ]
   ],
   "satisfacerlas": [
@@ -34135,6 +34777,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-23",
       "Artículo 23. Revocación de la autorización."
+    ],
+    [
+      "BOE-A-1973-208",
+      "title5",
+      "art-85",
+      "Artículo 85."
     ]
   ],
   "satisface": [
@@ -34787,6 +35435,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-12",
       "Artículo 12. No inicio del período ejecutivo para deter"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-38",
+      "Artículo 38. Declaraciones censales."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-135",
+      "Artículo 135. Sucesivos desembolsos."
+    ],
+    [
+      "BOE-A-1973-208",
+      "title6",
+      "art-101",
+      "Artículo 101."
     ]
   ],
   "sanguineo": [
@@ -35681,6 +36347,42 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-21",
       "Artículo 21. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 29/1987, de 18 de di"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 38/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2022-22684",
+      "title1",
+      "art-2",
+      "Artículo 2. Gravamen temporal de entidades de crédito y"
+    ],
+    [
+      "BOE-A-2006-20843",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-1983-19755",
+      "title1",
+      "art-14",
+      "Artículo 14. Obligaciones de los interesados."
+    ],
+    [
+      "BOE-A-1994-17681",
+      "title5",
+      "art-29",
+      "Artículo 29. Tipificación de faltas y sanciones."
     ]
   ],
   "satisfara": [
@@ -35761,6 +36463,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title19",
       "art-477",
       "Artículo 477."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-134",
+      "Artículo 134. Desembolsos pendientes."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title6",
+      "art-426",
+      "Artículo 426. Régimen económico."
     ]
   ],
   "sano": [
@@ -35981,6 +36695,30 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title3",
+      "art-16",
+      "Artículo 16. Capitalidad y circunscripción de los Regis"
+    ],
+    [
+      "BOE-A-1985-26831",
+      "title5",
+      "articulo-cincuenta-y-seis-participacion-de-las-diputaciones-",
+      "Artículo cincuenta y seis. Participación de las Diputac"
+    ],
+    [
+      "BOE-A-1986-33382",
+      "title6",
+      "art-59",
+      "Artículo 59. Participación de las Diputaciones Provinci"
     ]
   ],
   "salvoconductos": [
@@ -36321,6 +37059,36 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-19",
+      "Artículo 19. Tasa de aterrizaje."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title3",
+      "art-16",
+      "Artículo 16. Capitalidad y circunscripción de los Regis"
+    ],
+    [
+      "BOE-A-1985-26831",
+      "title2",
+      "articulo-quince-retribuciones-del-personal-de-las-fuerzas-ar",
+      "Artículo quince. Retribuciones del personal de las Fuer"
+    ],
+    [
+      "BOE-A-1986-33382",
+      "title2",
+      "art-17",
+      "Artículo 17. Retribuciones del personal de las Fuerzas "
     ]
   ],
   "sancionar": [
@@ -36623,6 +37391,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title7",
       "art-327",
       "Artículo 327. Prescripción de las infracciones."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title2",
+      "art-44",
+      "Artículo 44. Infracciones y sanciones en el ámbito de l"
+    ],
+    [
+      "BOE-A-2015-9734",
+      "title4",
+      "art-18",
+      "Artículo 18. Refuerzo del control y la capacidad sancio"
+    ],
+    [
+      "BOE-A-1973-208",
+      "title7",
+      "art-141",
+      "Artículo 141."
     ]
   ],
   "sabados": [
@@ -36757,6 +37543,30 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-8",
       "Artículo 8. Cómputo de plazos."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title3",
+      "art-51",
+      "Artículo 51. Modificación del texto articulado de la Le"
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title3",
+      "art-21",
+      "Artículo 21. Apertura al público del Registro."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title6",
+      "art-424",
+      "Artículo 424. Periodicidad."
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
     ]
   ],
   "sancione": [
@@ -36813,6 +37623,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-64",
       "Artículo 64. Pérdida de puntos."
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
     ]
   ],
   "saliente": [
@@ -36959,6 +37775,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-8",
       "Artículo 8. Nombramiento y suplencia de los vocales del"
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title3",
+      "art-31",
+      "Artículo 31. Inventario."
     ]
   ],
   "salientes": [
@@ -37329,6 +38151,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-5",
       "Artículo 5. Dirección General de Patrimonio Cultural y "
+    ],
+    [
+      "BOE-A-2024-22298",
+      "title4",
+      "art-23",
+      "Artículo 23. Régimen de personal."
     ]
   ],
   "salubridad": [
@@ -37741,6 +38569,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-39",
       "Artículo 39. Normas comunes a las deducciones previstas"
+    ],
+    [
+      "BOE-A-1985-26831",
+      "title4",
+      "articulo-cuarenta-y-seis-deducciones-por-inversiones",
+      "Artículo cuarenta y seis. Deducciones por inversiones"
+    ],
+    [
+      "BOE-A-1986-33382",
+      "title5",
+      "art-46",
+      "Artículo 46. Deducciones por inversiones."
     ]
   ],
   "sasemar": [
@@ -38129,6 +38969,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-11",
       "Artículo 11. Competencias profesionales, personales y s"
+    ],
+    [
+      "BOE-A-2022-5521",
+      "title1",
+      "art-7",
+      "Artículo 7. Objetivos."
     ]
   ],
   "satelite": [
@@ -39115,6 +39961,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-79",
       "Artículo 79. Modificación de la Ley 27/1992, de 24 de n"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-19",
+      "Artículo 19. Tasa de aterrizaje."
+    ],
+    [
+      "BOE-A-1943-7181",
+      "title3",
+      "articulo-doce",
+      "Artículo doce."
     ]
   ],
   "santidad": [
@@ -39365,6 +40223,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-66",
       "Artículo 66. Obligaciones específicas de los fabricante"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-87",
+      "Artículo 87. Beneficiarios y requisitos generales."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-90",
+      "Artículo 90. Beneficiarios y requisitos generales."
     ]
   ],
   "sabor": [
@@ -39569,6 +40439,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-60",
       "Artículo 60. Prohibición de explotación indirecta de la"
+    ],
+    [
+      "BOE-A-1957-7537",
+      "title4",
+      "articulo-treinta-y-seis",
+      "Artículo treinta y seis."
     ]
   ],
   "satisfacerlos": [
@@ -39675,6 +40551,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-132",
       "Artículo 132. Utilización con fines hidroeléctricos de "
+    ],
+    [
+      "BOE-A-1957-7537",
+      "title4",
+      "articulo-treinta-y-uno",
+      "Artículo treinta y uno."
     ]
   ],
   "saldran": [
@@ -40161,6 +41043,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-2",
       "Artículo 2. Valores y finalidad."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title4",
+      "art-110",
+      "Artículo 110. Sistema de alertas y controles preliminar"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title4",
+      "art-111",
+      "Artículo 111. Sistema de comunicación con los beneficia"
     ]
   ],
   "satisfactorias": [
@@ -40187,6 +41081,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "articulo-veintisiete",
       "Artículo veintisiete"
+    ],
+    [
+      "BOE-A-1943-7181",
+      "title4",
+      "articulo-diecinueve",
+      "Artículo diecinueve."
     ]
   ],
   "salvando": [
@@ -40521,6 +41421,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-43",
       "Artículo 43. Documentación adicional."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-31",
+      "Artículo 31. Beneficiarios y descripción de la práctica"
     ]
   ],
   "saturadas": [
@@ -40683,6 +41589,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-38",
       "Artículo 38. Control de los ingresos agrarios."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title2",
+      "art-5",
+      "Artículo 5. Definición de agricultor activo."
     ]
   ],
   "saldra": [
@@ -40715,6 +41627,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-114",
       "Artículo 114. Puertas."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-75",
+      "Artículo 75. Desmotadoras autorizadas y período de entr"
     ]
   ],
   "satelitales": [
@@ -41031,6 +41949,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-22",
       "Artículo 22. Tasa de aproximación."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-19",
+      "Artículo 19. Tasa de aterrizaje."
     ]
   ],
   "santiago": [
@@ -41117,6 +42041,30 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-19",
+      "Artículo 19. Tasa de aterrizaje."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title3",
+      "art-16",
+      "Artículo 16. Capitalidad y circunscripción de los Regis"
+    ],
+    [
+      "BOE-A-1943-7181",
+      "title3",
+      "articulo-once",
+      "Artículo once."
+    ],
+    [
+      "BOE-A-1943-7181",
+      "title3",
+      "articulo-doce",
+      "Artículo doce."
     ]
   ],
   "salamanca": [
@@ -41215,6 +42163,30 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-19",
+      "Artículo 19. Tasa de aterrizaje."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-1943-7181",
+      "title3",
+      "articulo-once",
+      "Artículo once."
+    ],
+    [
+      "BOE-A-1943-7181",
+      "title3",
+      "articulo-doce",
+      "Artículo doce."
     ]
   ],
   "satisfaciendose": [
@@ -41433,6 +42405,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-9",
+      "Artículo 9. Arbitrio sobre Importaciones y Entregas de "
     ]
   ],
   "salvas": [
@@ -41753,6 +42731,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-9",
+      "Artículo 9. Arbitrio sobre Importaciones y Entregas de "
     ]
   ],
   "save": [
@@ -42195,6 +43179,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title12",
       "art-215",
       "Artículo 215. Efectos de la sentencia."
+    ],
+    [
+      "BOE-A-1957-7537",
+      "title4",
+      "articulo-treinta-y-cuatro",
+      "Artículo treinta y cuatro."
     ]
   ],
   "salva": [
@@ -42633,6 +43623,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-45",
       "Art. 45."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-1943-7181",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
     ]
   ],
   "sangonera": [
@@ -42727,6 +43729,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-79",
       "Artículo 79. Modificación de la Ley 27/1992, de 24 de n"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-65",
+      "Artículo 65. Beneficiarios y requisitos."
     ]
   ],
   "safor": [
@@ -42861,6 +43869,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title26",
       "art-11-12",
       "Artículo 11. Asignación y reserva de recursos."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-119",
+      "Artículo 119. Declaración de urgente ocupación de deter"
     ]
   ],
   "saih": [
@@ -42869,6 +43883,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title28",
       "art-9-10",
       "Artículo 9. Definición, control y seguimiento del régim"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-119",
+      "Artículo 119. Declaración de urgente ocupación de deter"
     ]
   ],
   "saponificacion": [
@@ -43367,6 +44387,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-9",
+      "Artículo 9. Arbitrio sobre Importaciones y Entregas de "
     ]
   ],
   "salados": [
@@ -43399,6 +44425,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-48",
+      "Artículo 48. Objeto, ámbito de aplicación y dotación."
     ]
   ],
   "sar": [
@@ -43452,6 +44484,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
   "sarinena": [
     [
       "BOE-A-2001-24965",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2002-25412",
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
@@ -43537,6 +44575,86 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-6",
       "Artículo 6."
+    ]
+  ],
+  "sativus": [
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-48",
+      "Artículo 48. Objeto, ámbito de aplicación y dotación."
+    ]
+  ],
+  "sativum": [
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-48",
+      "Artículo 48. Objeto, ámbito de aplicación y dotación."
+    ]
+  ],
+  "sangarren": [
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
+    ]
+  ],
+  "sancedo": [
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
+    ]
+  ],
+  "sajazarra": [
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
+    ]
+  ],
+  "saso": [
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
+    ]
+  ],
+  "sabilidad": [
+    [
+      "BOE-A-2000-544",
+      "title4",
+      "art-59-bis",
+      "Artículo 59 bis. Víctimas de la trata de seres humanos."
+    ]
+  ],
+  "sacramental": [
+    [
+      "BOE-A-1957-7537",
+      "title5",
+      "articulo-setenta-y-uno",
+      "Artículo setenta y uno."
+    ]
+  ],
+  "santiso": [
+    [
+      "BOE-A-1996-17533",
+      "title3",
+      "art-16",
+      "Artículo 16. Capitalidad y circunscripción de los Regis"
+    ]
+  ],
+  "sagrados": [
+    [
+      "BOE-A-1943-7181",
+      "title2",
+      "articulo-noveno",
+      "Artículo noveno."
     ]
   ]
 };

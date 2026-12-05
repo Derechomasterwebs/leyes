@@ -175,6 +175,12 @@ window.BOE_SEARCH_SHARDS["kw"] = {
       "title4",
       "art-133",
       "Artículo 133. Inicio de la tramitación para aprovechami"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-94",
+      "Artículo 94. Metodología para la aprobación o modificac"
     ]
   ]
 };

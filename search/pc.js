@@ -193,6 +193,12 @@ window.BOE_SEARCH_SHARDS["pc"] = {
       "title2",
       "art-6",
       "Artículo 6. Novedad."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-15",
+      "Artículo 15. Tasa de Examen Preliminar Internacional de"
     ]
   ]
 };

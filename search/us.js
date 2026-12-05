@@ -1919,6 +1919,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title4",
       "art-98",
       "Artículo 98. Embargo de títulos, valores u otros activo"
+    ],
+    [
+      "BOE-A-1978-20828",
+      "title1",
+      "articulo-tercero",
+      "Artículo tercero."
     ]
   ],
   "uso": [
@@ -4313,6 +4319,24 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title8",
       "art-344",
       "Artículo 344. Formalización y contenido de los contrato"
+    ],
+    [
+      "BOE-A-1957-7537",
+      "title4",
+      "articulo-treinta-y-cuatro",
+      "Artículo treinta y cuatro."
+    ],
+    [
+      "BOE-A-1973-208",
+      "title4",
+      "art-74",
+      "Artículo 74."
+    ],
+    [
+      "BOE-A-1943-7181",
+      "title9",
+      "articulo-setenta",
+      "Artículo setenta."
     ]
   ],
   "usadas": [
@@ -4405,6 +4429,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
     ]
   ],
   "usados": [
@@ -4803,6 +4833,60 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación de la Ley 19/1994, de 6 de ju"
+    ],
+    [
+      "BOE-A-2000-544",
+      "title3",
+      "art-35",
+      "Artículo 35. Menores no acompañados."
+    ],
+    [
+      "BOE-A-2006-20843",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-38-1992-de-28-de-dici",
+      "Artículo cuarto. Modificación de la Ley 38/1992, de 28 "
+    ],
+    [
+      "BOE-A-1985-26831",
+      "title4",
+      "articulo-cincuenta-y-dos-impuestos-sobre-transmisiones-patri",
+      "Artículo cincuenta y dos. Impuestos sobre Transmisiones"
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title5",
+      "art-25",
+      "Artículo 25. Incentivos a la inversión."
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title5",
+      "art-27",
+      "Artículo 27. Reserva para inversiones en Canarias."
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title6",
+      "art-31",
+      "Artículo 31. Ámbito subjetivo de aplicación de la Zona "
+    ],
+    [
+      "BOE-A-1986-33382",
+      "title5",
+      "art-53",
+      "Artículo 53. Operaciones sujetas."
     ]
   ],
   "usuario": [
@@ -5815,6 +5899,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title20",
       "art-546",
       "Artículo 546."
+    ],
+    [
+      "BOE-A-1999-23750",
+      "title2",
+      "art-4",
+      "Artículo 4. Calidad de los datos."
     ]
   ],
   "usando": [
@@ -5913,6 +6003,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-18",
       "Artículo 18. Derecho a la igualdad de trato y no discri"
+    ],
+    [
+      "BOE-A-1957-7537",
+      "title5",
+      "articulo-cincuenta-y-nueve",
+      "Artículo cincuenta y nueve."
     ]
   ],
   "usufructo": [
@@ -6437,6 +6533,36 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title33",
       "art-1675",
       "Artículo 1675."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title2",
+      "art-11",
+      "Artículo 11. Parcelas agrícolas a disposición del agric"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-14",
+      "Artículo 14. Beneficiarios y requisitos."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title4",
+      "art-106",
+      "Artículo 106. Declaración gráfica de superficies."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 29/1987, de 18 de di"
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title5",
+      "art-363",
+      "Artículo 363. Nombramiento de auditores para determinar"
     ]
   ],
   "usualmente": [
@@ -6533,6 +6659,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-7",
       "Artículo 7. Señalización interior accesible."
+    ],
+    [
+      "BOE-A-2000-544",
+      "title4",
+      "art-62-quinquies",
+      "Artículo 62 quinquies. Medidas de seguridad."
     ]
   ],
   "usuaria": [
@@ -6813,6 +6945,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title4",
       "art-198",
       "Artículo 198. Normas generales."
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
     ]
   ],
   "usufructuario": [
@@ -7205,6 +7343,30 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title3",
       "art-46",
       "Artículo 46. En el Régimen Especial de los Trabajadores"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 29/1987, de 18 de di"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title2",
+      "art-41",
+      "Artículo 41. Modificación del texto refundido de las Le"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title2",
+      "art-42",
+      "Artículo 42. Modificación del texto refundido de las Le"
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title5",
+      "art-363",
+      "Artículo 363. Nombramiento de auditores para determinar"
     ]
   ],
   "usufructos": [
@@ -7219,6 +7381,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-18",
       "Artículo 18. Contenido de la solicitud de autorización "
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 29/1987, de 18 de di"
     ]
   ],
   "usan": [
@@ -7415,6 +7583,36 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title25",
       "art-973",
       "Artículo 973."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 38/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación de la Ley 19/1994, de 6 de ju"
+    ],
+    [
+      "BOE-A-1957-7537",
+      "title5",
+      "articulo-cincuenta-y-nueve",
+      "Artículo cincuenta y nueve."
+    ],
+    [
+      "BOE-A-1977-27160",
+      "title1",
+      "articulo-septimo",
+      "Artículo séptimo."
+    ],
+    [
+      "BOE-A-1973-208",
+      "title4",
+      "art-67",
+      "Artículo 67."
     ]
   ],
   "usual": [
@@ -7459,6 +7657,30 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title4",
       "art-30",
       "Artículo 30. Garantías de identificación."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title4",
+      "art-74",
+      "Artículo 74. Modificación del texto articulado de la Le"
+    ],
+    [
+      "BOE-A-1957-7537",
+      "title5",
+      "articulo-cincuenta-y-cuatro",
+      "Artículo cincuenta y cuatro."
+    ],
+    [
+      "BOE-A-1994-17681",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos generales."
+    ],
+    [
+      "BOE-A-1994-17681",
+      "title3",
+      "art-11",
+      "Artículo 11. Publicidad de recuerdo."
     ]
   ],
   "usura": [
@@ -7569,6 +7791,24 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title15",
       "art-365",
       "Artículo 365."
+    ],
+    [
+      "BOE-A-1985-26831",
+      "title3",
+      "articulo-cuarenta-y-uno-autorizaciones-globales-y-supuestos-",
+      "Artículo cuarenta y uno. Autorizaciones globales y supu"
+    ],
+    [
+      "BOE-A-1986-33382",
+      "title4",
+      "art-38",
+      "Artículo 38. Límite y clase de la autorización."
+    ],
+    [
+      "BOE-A-1986-33382",
+      "title4",
+      "art-39",
+      "Artículo 39. Autorizaciones globales y supuestos especi"
     ]
   ],
   "usara": [
@@ -7819,6 +8059,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title25",
       "art-987",
       "Artículo 987."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-198",
+      "Artículo 198. Escritura de aumento de capital social."
     ]
   ],
   "usufructuarias": [

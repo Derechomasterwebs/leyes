@@ -895,6 +895,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title2",
       "art-3",
       "Artículo 3. Normas de ética."
+    ],
+    [
+      "BOE-A-2015-9734",
+      "title2",
+      "art-6",
+      "Artículo 6. Financiación."
     ]
   ],
   "ajustaran": [
@@ -3731,6 +3737,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title3",
       "art-133",
       "Artículo 133. Tablas de mortalidad, de supervivencia, d"
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title6",
+      "art-410",
+      "Artículo 410. Entrada de solicitudes."
     ]
   ],
   "ajena": [
@@ -5145,6 +5157,60 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title13",
       "art-228",
       "Artículo 228. Sentencia."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-50",
+      "Artículo 50. Aplicación del Memorándum de acuerdo sobre"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 38/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2015-9734",
+      "title2",
+      "art-6",
+      "Artículo 6. Financiación."
+    ],
+    [
+      "BOE-A-2015-9734",
+      "title3",
+      "art-11",
+      "Artículo 11. Oferta formativa para trabajadores desempl"
+    ],
+    [
+      "BOE-A-2017-7769",
+      "title1",
+      "art-8",
+      "Artículo 8. Financiación de las acciones formativas."
+    ],
+    [
+      "BOE-A-2017-7769",
+      "title4",
+      "art-24",
+      "Artículo 24. Objeto y características."
+    ],
+    [
+      "BOE-A-2017-7769",
+      "title4",
+      "art-26",
+      "Artículo 26. Programas de formación de los servicios pú"
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title6",
+      "art-396",
+      "Artículo 396. Inclusión de entidades no inscribibles en"
     ]
   ],
   "ajustan": [
@@ -5549,6 +5615,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title5",
       "art-55",
       "Artículo 55. Reconocimiento técnico de las instalacione"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-125",
+      "Artículo 125. Modificaciones de la Ley 25/1990, de 20 d"
     ]
   ],
   "ajusta": [
@@ -5923,6 +5995,30 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title5",
       "art-56",
       "Artículo 56. Certificaciones de instalación sustitutiva"
+    ],
+    [
+      "BOE-A-1999-23750",
+      "title4",
+      "art-26",
+      "Artículo 26. Notificación e inscripción registral."
+    ],
+    [
+      "BOE-A-1999-23750",
+      "title4",
+      "art-32",
+      "Artículo 32. Códigos tipo."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title6",
+      "art-411",
+      "Artículo 411. Calificación y recursos."
+    ],
+    [
+      "BOE-A-1994-17681",
+      "title4",
+      "art-21",
+      "Artículo 21. Obligaciones."
     ]
   ],
   "ajustes": [
@@ -8269,6 +8365,96 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title2",
       "art-5",
       "Artículo 5. Método de cálculo de los peajes."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-25",
+      "Artículo 25. Dotación financiera y degresividad."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-51",
+      "Artículo 51. Importe de la ayuda."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-54",
+      "Artículo 54. Importe de la ayuda."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-57",
+      "Artículo 57. Importe de la ayuda."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-63",
+      "Artículo 63. Importe de la ayuda."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-66",
+      "Artículo 66. Importe de la ayuda."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-72",
+      "Artículo 72. Importe de la ayuda."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-80",
+      "Artículo 80. Importe de la ayuda."
+    ],
+    [
+      "BOE-A-2015-9734",
+      "title2",
+      "art-7",
+      "Artículo 7. Módulos económicos."
+    ],
+    [
+      "BOE-A-2015-9734",
+      "title3",
+      "art-9",
+      "Artículo 9. Formación programada por las empresas."
+    ],
+    [
+      "BOE-A-2002-14722",
+      "title2",
+      "art-2",
+      "Artículo 2. Criterios de prioridad."
+    ],
+    [
+      "BOE-A-2002-14722",
+      "title3",
+      "art-5",
+      "Artículo 5. Criterios de prioridad."
+    ],
+    [
+      "BOE-A-2002-14722",
+      "title4",
+      "art-11",
+      "Artículo 11. Criterios de prioridad."
+    ],
+    [
+      "BOE-A-2002-14722",
+      "title5",
+      "art-13",
+      "Artículo 13. Criterios de prioridad."
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title2",
+      "art-5",
+      "Artículo 5. Liberalización de servicios."
     ]
   ],
   "ajustados": [
@@ -8553,6 +8739,24 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title3",
       "art-17",
       "Artículo 17. Controles."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-77",
+      "Artículo 77. Importe de la ayuda."
+    ],
+    [
+      "BOE-A-1980-1564",
+      "title5",
+      "articulo-dieciseis",
+      "Artículo dieciséis."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title3",
+      "art-36",
+      "Artículo 36. Redacción de asientos."
     ]
   ],
   "ajustandose": [
@@ -8855,6 +9059,24 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title1",
       "art-5",
       "Artículo 5. Elaboración de los planes de actividades pr"
+    ],
+    [
+      "BOE-A-2026-12036",
+      "title4",
+      "art-24",
+      "Artículo 24. Otras comisiones."
+    ],
+    [
+      "BOE-A-2024-22298",
+      "title2",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title6",
+      "art-33",
+      "Artículo 33. Régimen jurídico."
     ]
   ],
   "ajusten": [
@@ -9667,6 +9889,24 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title8",
       "art-30",
       "Artículo 30. Remisión de información a la Comisión Naci"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title2",
+      "art-9",
+      "Artículo 9. Consideraciones sobre la subvencionabilidad"
+    ],
+    [
+      "BOE-A-1980-1564",
+      "title5",
+      "articulo-dieciseis",
+      "Artículo dieciséis."
+    ],
+    [
+      "BOE-A-1973-208",
+      "title3",
+      "art-52",
+      "Artículo 52."
     ]
   ],
   "ajenas": [
@@ -10449,6 +10689,48 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title4",
       "art-59",
       "Artículo 59. Condiciones de eliminación del instrumento"
+    ],
+    [
+      "BOE-A-2015-9734",
+      "title4",
+      "art-18",
+      "Artículo 18. Refuerzo del control y la capacidad sancio"
+    ],
+    [
+      "BOE-A-2015-9734",
+      "title5",
+      "art-21",
+      "Artículo 21. Evaluación de la formación: Impacto y efic"
+    ],
+    [
+      "BOE-A-1980-1564",
+      "title5",
+      "articulo-dieciseis",
+      "Artículo dieciséis."
+    ],
+    [
+      "BOE-A-1985-26831",
+      "title2",
+      "articulo-veintiocho-incremento-de-pensiones-de-clases-pasiva",
+      "Artículo veintiocho. Incremento de pensiones de Clases "
+    ],
+    [
+      "BOE-A-1985-26831",
+      "title2",
+      "articulo-veintinueve-normas-limitativas-del-senalamiento-ini",
+      "Artículo veintinueve. Normas limitativas del señalamien"
+    ],
+    [
+      "BOE-A-1978-7584",
+      "title1",
+      "articulo-cuarto",
+      "Artículo cuarto."
+    ],
+    [
+      "BOE-A-1986-33382",
+      "title3",
+      "art-31",
+      "Artículo 31. Limitación del señalamiento inicial de pen"
     ]
   ],
   "ajustado": [
@@ -11183,6 +11465,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title1",
       "articulo-tercero",
       "Artículo tercero."
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
     ]
   ],
   "ajustando": [

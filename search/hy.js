@@ -8,5 +8,13 @@ window.BOE_SEARCH_SHARDS["hy"] = {
       "art-12",
       "Artículo 12."
     ]
+  ],
+  "hypogaea": [
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-48",
+      "Artículo 48. Objeto, ámbito de aplicación y dotación."
+    ]
   ]
 };

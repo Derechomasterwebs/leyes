@@ -2093,6 +2093,24 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-55",
       "Artículo 55. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2006-20843",
+      "title1",
+      "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo segundo. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-81",
+      "Artículo 81. Sujetos y actos de inscripción obligatoria"
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-307",
+      "Artículo 307. Ámbito de aplicación."
     ]
   ],
   "lugares": [
@@ -3967,6 +3985,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title2",
       "art-29",
       "Artículo 29. Obligaciones de los expendedores."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-14",
+      "Artículo 14. Modificación de las tasas del Boletín Ofic"
     ]
   ],
   "lucrativos": [
@@ -4443,6 +4467,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title9",
       "art-55",
       "Artículo 55. Recursos económicos."
+    ],
+    [
+      "BOE-A-2006-20843",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-37-1992-de-28-de-dic",
+      "Artículo tercero. Modificación de la Ley 37/1992, de 28"
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
     ]
   ],
   "luchar": [
@@ -4565,6 +4601,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-3",
       "Artículo 3. Tipos de Intervenciones subvencionables."
+    ],
+    [
+      "BOE-A-1973-208",
+      "title3",
+      "art-12",
+      "Artículo 12."
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title5",
+      "art-21",
+      "Artículo 21. Creación de empleo."
     ]
   ],
   "lugano": [
@@ -4573,6 +4621,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-3",
       "Artículo 3. Territorialidad."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-8",
+      "Artículo 8. Impuesto General Indirecto Canario."
     ]
   ],
   "lucrativa": [
@@ -4779,6 +4833,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title20",
       "art-164",
       "Artículo 164. Tarifas generales."
+    ],
+    [
+      "BOE-A-2000-544",
+      "title3",
+      "art-36",
+      "Artículo 36. Autorización de residencia y trabajo."
+    ],
+    [
+      "BOE-A-2000-544",
+      "title3",
+      "art-47",
+      "Artículo 47. Exención."
     ]
   ],
   "lubricantes": [
@@ -4829,6 +4895,24 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title2",
       "art-116",
       "Artículo 116. Porcentajes de pérdidas admisibles en los"
+    ],
+    [
+      "BOE-A-1985-26831",
+      "title4",
+      "articulo-cincuenta-y-cuatro-tasas-y-tributos-parafiscales",
+      "Artículo cincuenta y cuatro. Tasas y Tributos Parafisca"
+    ],
+    [
+      "BOE-A-1986-33382",
+      "title5",
+      "art-54",
+      "Artículo 54. Tipos impositivos."
+    ],
+    [
+      "BOE-A-1986-33382",
+      "title5",
+      "art-57",
+      "Artículo 57. Tasas y tributos parafiscales."
     ]
   ],
   "lubrificantes": [
@@ -4905,6 +4989,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-1943-7181",
+      "title3",
+      "articulo-doce",
+      "Artículo doce."
     ]
   ],
   "luz": [
@@ -5267,6 +5357,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-6",
       "Artículo 6. Presunción de autoría, obras anónimas o seu"
+    ],
+    [
+      "BOE-A-2017-7769",
+      "title2",
+      "art-16",
+      "Artículo 16. Módulos económicos y costes de formación."
+    ],
+    [
+      "BOE-A-1973-208",
+      "title3",
+      "art-25",
+      "Artículo 25."
     ]
   ],
   "lucrativas": [
@@ -5371,6 +5473,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title2",
       "art-1",
       "Art. 1."
+    ],
+    [
+      "BOE-A-2000-544",
+      "title3",
+      "art-31",
+      "Artículo 31. Situación de residencia temporal."
+    ],
+    [
+      "BOE-A-1943-7181",
+      "title1",
+      "articulo-quinto",
+      "Artículo quinto."
     ]
   ],
   "luminica": [
@@ -5411,6 +5525,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title10",
       "art-338",
       "Artículo 338. Exención del Impuesto sobre el Valor Añad"
+    ],
+    [
+      "BOE-A-2006-20843",
+      "title2",
+      "articulo-octavo-modificacion-de-la-ley-24-1988-de-28-de-juli",
+      "Artículo octavo. Modificación de la Ley 24/1988, de 28 "
     ]
   ],
   "luces": [
@@ -6251,6 +6371,54 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-11",
       "Artículo 11. Especificaciones técnicas de las emisiones"
+    ]
+  ],
+  "luteus": [
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-48",
+      "Artículo 48. Objeto, ámbito de aplicación y dotación."
+    ]
+  ],
+  "lunatus": [
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-48",
+      "Artículo 48. Objeto, ámbito de aplicación y dotación."
+    ]
+  ],
+  "lupinus": [
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-48",
+      "Artículo 48. Objeto, ámbito de aplicación y dotación."
+    ]
+  ],
+  "lue": [
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
+    ]
+  ],
+  "luxemburgo": [
+    [
+      "BOE-A-2024-11858",
+      "title2",
+      "art-6",
+      "Artículo 6. Alumnado de sistemas educativos extranjeros"
+    ]
+  ],
+  "lubricar": [
+    [
+      "BOE-A-1986-33382",
+      "title5",
+      "art-54",
+      "Artículo 54. Tipos impositivos."
     ]
   ]
 };

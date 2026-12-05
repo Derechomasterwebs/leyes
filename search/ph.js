@@ -48,5 +48,13 @@ window.BOE_SEARCH_SHARDS["ph"] = {
       "art-69",
       "Artículo 69. Amortización acelerada de determinados veh"
     ]
+  ],
+  "phaseolus": [
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-48",
+      "Artículo 48. Objeto, ámbito de aplicación y dotación."
+    ]
   ]
 };

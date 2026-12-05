@@ -32,5 +32,21 @@ window.BOE_SEARCH_SHARDS["14"] = {
       "art-85",
       "Artículo 85. Tipo Impositivo."
     ]
+  ],
+  "142a": [
+    [
+      "BOE-A-2002-25412",
+      "title4",
+      "art-70",
+      "Artículo 70. Generación de crédito del Ministerio de Ju"
+    ]
+  ],
+  "141b": [
+    [
+      "BOE-A-2002-25412",
+      "title4",
+      "art-70",
+      "Artículo 70. Generación de crédito del Ministerio de Ju"
+    ]
   ]
 };

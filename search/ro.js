@@ -205,6 +205,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title5",
       "art-22",
       "Artículo 22. Dirección de Acción Humanitaria."
+    ],
+    [
+      "BOE-A-1966-20178",
+      "title3",
+      "art-39",
+      "Artículo 39. Exenciones."
     ]
   ],
   "rol": [
@@ -661,6 +667,54 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-85",
       "Artículo 85. Rotación interna."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-24",
+      "Artículo 24. Ecorregímenes, tipos de superficie y práct"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-32",
+      "Artículo 32. Objeto y requisitos generales."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-33",
+      "Artículo 33. Ecorrégimen de Agricultura de carbono y ag"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-34",
+      "Artículo 34. Ecorrégimen de Agricultura de carbono y ag"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-35",
+      "Artículo 35. Ecorrégimen de Agricultura de carbono y ag"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-36",
+      "Artículo 36. Descripción de la práctica de rotación de "
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-37",
+      "Artículo 37. Descripción de la práctica de siembra dire"
     ]
   ],
   "roles": [
@@ -867,6 +921,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-5",
       "Artículo 5. Composición y nombramiento."
+    ],
+    [
+      "BOE-A-2025-20695",
+      "title1",
+      "art-10",
+      "Artículo 10. La Subcomisión Sectorial para la Calidad d"
     ]
   ],
   "robos": [
@@ -1031,6 +1091,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title43",
       "art-1962",
       "Artículo 1962."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-106",
+      "Artículo 106. Modificación de la Ley 24/1998, de 13 de "
     ]
   ],
   "rodio": [
@@ -1247,6 +1313,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title28",
       "art-1346",
       "Artículo 1346."
+    ],
+    [
+      "BOE-A-2000-544",
+      "title4",
+      "art-62-quinquies",
+      "Artículo 62 quinquies. Medidas de seguridad."
     ]
   ],
   "ronda": [
@@ -1305,6 +1377,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title25",
       "art-713",
       "Artículo 713."
+    ],
+    [
+      "BOE-A-2000-544",
+      "title2",
+      "art-16",
+      "Artículo 16. Derecho a la intimidad familiar."
+    ],
+    [
+      "BOE-A-1943-7181",
+      "title4",
+      "articulo-trece",
+      "Artículo trece."
     ]
   ],
   "rollet": [
@@ -1395,6 +1479,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "articulo-trece",
       "Artículo trece."
+    ],
+    [
+      "BOE-A-2025-20695",
+      "title1",
+      "art-5",
+      "Artículo 5. El Pleno."
     ]
   ],
   "rotulacion": [
@@ -1445,6 +1535,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-8",
       "Artículo 8. Accesibilidad de los locales electorales."
+    ],
+    [
+      "BOE-A-1983-19755",
+      "title1",
+      "art-4",
+      "Artículo 4. Infracciones en materia de defensa de la ca"
     ]
   ],
   "roca": [
@@ -1737,6 +1833,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 38/1992, de 28 de di"
     ]
   ],
   "rollo": [
@@ -1939,6 +2041,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-61",
       "Artículo 61. Infracciones graves."
+    ],
+    [
+      "BOE-A-1983-19755",
+      "title1",
+      "art-3",
+      "Artículo 3. Infracciones en materia de protección al co"
     ]
   ],
   "rodadura": [
@@ -2251,6 +2359,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-126-ter",
       "Artículo 126 ter. Criterios de diseño y conservación pa"
+    ],
+    [
+      "BOE-A-2006-20843",
+      "title2",
+      "articulo-decimo-modificacion-del-texto-refundido-de-la-ley-d",
+      "Artículo décimo. Modificación del Texto Refundido de la"
     ]
   ],
   "rotulo": [
@@ -2337,6 +2451,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-38",
       "Artículo 38. Instalaciones."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-90",
+      "Artículo 90. Circunstancias de la primera inscripción."
     ]
   ],
   "rotaciones": [
@@ -2369,6 +2489,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title5",
       "art-22",
       "Artículo 22. Enrolamientos múltiples y simultáneos."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-24",
+      "Artículo 24. Ecorregímenes, tipos de superficie y práct"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-74",
+      "Artículo 74. Beneficiarios y requisitos."
     ]
   ],
   "romper": [
@@ -2403,6 +2535,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-10",
       "Artículo 10. Definiciones."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-121",
+      "Artículo 121. Modificación de la Ley 15/2002, de 1 de j"
     ]
   ],
   "romanos": [
@@ -2411,6 +2549,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-3",
       "Artículo 3. Denominación de las fundaciones."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title6",
+      "art-399",
+      "Artículo 399. Signos de la denominación."
     ]
   ],
   "rodeara": [
@@ -2551,6 +2695,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-5",
       "Artículo 5. Prioridades y periodicidad."
+    ],
+    [
+      "BOE-A-1981-6683",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "robustos": [
@@ -2977,6 +3127,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title5",
       "art-79",
       "Artículo 79. Modificación de la Ley 27/1992, de 24 de n"
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title3",
+      "art-16",
+      "Artículo 16. Capitalidad y circunscripción de los Regis"
     ]
   ],
   "rotara": [
@@ -3015,6 +3171,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-65",
       "Artículo 65. Islas y territorios insulares."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title3",
+      "art-16",
+      "Artículo 16. Capitalidad y circunscripción de los Regis"
     ]
   ],
   "roesb": [
@@ -3593,6 +3755,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-36",
+      "Artículo 36. Descripción de la práctica de rotación de "
     ]
   ],
   "robaron": [
@@ -3665,6 +3833,70 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-5",
       "Artículo 5. Composición y nombramiento."
+    ]
+  ],
+  "rojos": [
+    [
+      "BOE-A-2022-23048",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ]
+  ],
+  "roth": [
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-48",
+      "Artículo 48. Objeto, ámbito de aplicación y dotación."
+    ]
+  ],
+  "roques": [
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
+    ]
+  ],
+  "rotativos": [
+    [
+      "BOE-A-2003-15695",
+      "title2",
+      "art-4",
+      "Artículo 4. Requisitos que han de cumplir las instalaci"
+    ]
+  ],
+  "ros": [
+    [
+      "BOE-A-1966-20178",
+      "title3",
+      "art-13",
+      "Artículo 13. Caracteres del canon."
+    ]
+  ],
+  "rois": [
+    [
+      "BOE-A-1996-17533",
+      "title3",
+      "art-16",
+      "Artículo 16. Capitalidad y circunscripción de los Regis"
+    ]
+  ],
+  "rodearan": [
+    [
+      "BOE-A-1973-208",
+      "title3",
+      "art-25",
+      "Artículo 25."
+    ]
+  ],
+  "rocursos": [
+    [
+      "BOE-A-1973-208",
+      "title6",
+      "art-101",
+      "Artículo 101."
     ]
   ]
 };

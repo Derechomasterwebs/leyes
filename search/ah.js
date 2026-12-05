@@ -1227,6 +1227,48 @@ window.BOE_SEARCH_SHARDS["ah"] = {
       "title1",
       "art-7",
       "Artículo 7. Secretaría General Técnica."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-98",
+      "Artículo 98. Modificación de la Ley 26/1988, de 29 de j"
+    ],
+    [
+      "BOE-A-2000-544",
+      "title2",
+      "art-15",
+      "Artículo 15. Sujeción de los extranjeros a los mismos i"
+    ],
+    [
+      "BOE-A-2007-21491",
+      "title1",
+      "art-5",
+      "Artículo 5. Garantías."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-270",
+      "Artículo 270. Contenido de la hoja."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-271",
+      "Artículo 271. Circunstancias de la primera inscripción."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-272",
+      "Artículo 272. Estatutos."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-274",
+      "Artículo 274. Título inscribible."
     ]
   ],
   "ahorradores": [

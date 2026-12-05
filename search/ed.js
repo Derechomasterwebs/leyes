@@ -2087,6 +2087,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-201",
       "Artículo 201. Constitución de la Comunidad de usuarios."
+    ],
+    [
+      "BOE-A-1980-1564",
+      "title1",
+      "articulo-tercero",
+      "Artículo tercero."
     ]
   ],
   "edicto": [
@@ -7843,6 +7849,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-58",
       "Artículo 58. Modificación de la Ley 26/1994, de 29 de s"
+    ],
+    [
+      "BOE-A-2015-13485",
+      "title4",
+      "art-39",
+      "Artículo 39. Declaración del pase a la situación de res"
+    ],
+    [
+      "BOE-A-2006-21409",
+      "title1",
+      "art-4",
+      "Artículo 4. Áreas de conocimiento."
     ]
   ],
   "edificio": [
@@ -8765,6 +8783,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-26",
       "Artículo 26. Formación de fincas y parcelas, relación e"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-120",
+      "Artículo 120. Modificación de la Ley 22/1988, de 28 de "
     ]
   ],
   "edificar": [
@@ -8971,6 +8995,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-29",
       "Artículo 29."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-24",
+      "Artículo 24. Canon por utilización de los andenes y ter"
+    ],
+    [
+      "BOE-A-1985-26831",
+      "title4",
+      "articulo-cuarenta-y-nueve-contribucion-territorial-urbana",
+      "Artículo cuarenta y nueve. Contribución Territorial Urb"
     ]
   ],
   "edificaciones": [
@@ -10427,6 +10463,36 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title6",
       "art-72",
       "Artículo 72. Control de tirada."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title6",
+      "art-423",
+      "Artículo 423. Organismo editor."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title6",
+      "art-424",
+      "Artículo 424. Periodicidad."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title6",
+      "art-425",
+      "Artículo 425. Remisión de datos al organismo editor."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title6",
+      "art-426",
+      "Artículo 426. Régimen económico."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title6",
+      "art-427",
+      "Artículo 427. Subsanación de errores en la publicación."
     ]
   ],
   "edulcorantes": [
@@ -10779,6 +10845,48 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2026-12036",
+      "title3",
+      "art-5",
+      "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2026-12036",
+      "title3",
+      "art-6",
+      "Artículo 6. Ejercicio de las funciones."
+    ],
+    [
+      "BOE-A-1999-23750",
+      "title4",
+      "art-28",
+      "Artículo 28. Datos incluidos en las fuentes de acceso p"
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title6",
+      "art-423",
+      "Artículo 423. Organismo editor."
+    ],
+    [
+      "BOE-A-1985-26831",
+      "title4",
+      "articulo-cuarenta-y-seis-deducciones-por-inversiones",
+      "Artículo cuarenta y seis. Deducciones por inversiones"
+    ],
+    [
+      "BOE-A-1943-7181",
+      "title4",
+      "articulo-treinta",
+      "Artículo treinta."
+    ],
+    [
+      "BOE-A-1986-33382",
+      "title5",
+      "art-46",
+      "Artículo 46. Deducciones por inversiones."
     ]
   ],
   "ediciones": [
@@ -10847,6 +10955,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title14",
       "art-129",
       "Artículo 129. Obras inéditas en dominio público y obras"
+    ],
+    [
+      "BOE-A-1943-7181",
+      "title6",
+      "articulo-cuarenta-y-siete",
+      "Artículo cuarenta y siete."
     ]
   ],
   "edictal": [
@@ -11247,6 +11361,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title10",
       "art-110",
       "Artículo 110. Renuncia."
+    ],
+    [
+      "BOE-A-1999-23750",
+      "title4",
+      "art-31",
+      "Artículo 31. Censo promocional."
     ]
   ],
   "editaran": [
@@ -11483,6 +11603,24 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title15",
       "art-363",
       "Artículo 363."
+    ],
+    [
+      "BOE-A-2025-20695",
+      "title1",
+      "art-9",
+      "Artículo 9. La Sección de Sostenibilidad e Innovación."
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title5",
+      "art-25",
+      "Artículo 25. Incentivos a la inversión."
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title5",
+      "art-27",
+      "Artículo 27. Reserva para inversiones en Canarias."
     ]
   ],
   "edificatorio": [
@@ -11753,6 +11891,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-30",
       "Artículo 30. Normas."
+    ],
+    [
+      "BOE-A-1980-1564",
+      "title1",
+      "articulo-tercero",
+      "Artículo tercero."
+    ],
+    [
+      "BOE-A-1999-23750",
+      "title4",
+      "art-28",
+      "Artículo 28. Datos incluidos en las fuentes de acceso p"
     ]
   ],
   "editarse": [
@@ -12019,6 +12169,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-6",
       "Artículo 6. Operaciones subvencionables."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title2",
+      "art-9",
+      "Artículo 9. Consideraciones sobre la subvencionabilidad"
     ]
   ],
   "edafoclimaticamente": [
@@ -12167,6 +12323,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title10",
       "art-228",
       "Artículo 228."
+    ],
+    [
+      "BOE-A-1943-7181",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "edu": [
@@ -12207,6 +12369,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-18",
       "Artículo 18. Deberes vinculados a la promoción de las a"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-120",
+      "Artículo 120. Modificación de la Ley 22/1988, de 28 de "
     ]
   ],
   "edafologia": [
@@ -12353,6 +12521,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title21",
       "art-14-11",
       "Artículo 14. Restricciones ambientales al uso de caudal"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-119",
+      "Artículo 119. Declaración de urgente ocupación de deter"
     ]
   ],
   "edars": [
@@ -12445,6 +12625,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-9",
+      "Artículo 9. Arbitrio sobre Importaciones y Entregas de "
     ]
   ],
   "edulcorante": [
@@ -12475,6 +12661,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-8",
       "Artículo 8. Obra colectiva."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-126",
+      "Artículo 126. Precio de certificados médicos oficiales."
     ]
   ],
   "edite": [
@@ -12489,6 +12681,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title8",
       "art-97",
       "Artículo 97. Titularidad de los derechos."
+    ],
+    [
+      "BOE-A-1999-23750",
+      "title4",
+      "art-28",
+      "Artículo 28. Datos incluidos en las fuentes de acceso p"
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title6",
+      "art-424",
+      "Artículo 424. Periodicidad."
     ]
   ],
   "editada": [
@@ -12497,6 +12701,14 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-32",
       "Artículo 32. Citas y reseñas e ilustración con fines ed"
+    ]
+  ],
+  "edafoclimatico": [
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-74",
+      "Artículo 74. Beneficiarios y requisitos."
     ]
   ]
 };

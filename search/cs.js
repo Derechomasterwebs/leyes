@@ -33,6 +33,18 @@ window.BOE_SEARCH_SHARDS["cs"] = {
       "title3",
       "art-43",
       "Artículo 43. Declaración completa de superficies."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title2",
+      "art-9",
+      "Artículo 9. Consideraciones sobre la subvencionabilidad"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title4",
+      "art-106",
+      "Artículo 106. Declaración gráfica de superficies."
     ]
   ],
   "csub": [

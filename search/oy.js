@@ -115,6 +115,18 @@ window.BOE_SEARCH_SHARDS["oy"] = {
       "title8",
       "art-142",
       "Artículo 142. Documentación en procesos por accidente d"
+    ],
+    [
+      "BOE-A-1973-208",
+      "title6",
+      "art-88",
+      "Artículo 88."
+    ],
+    [
+      "BOE-A-1973-208",
+      "title7",
+      "art-146",
+      "Artículo 146."
     ]
   ],
   "oyente": [

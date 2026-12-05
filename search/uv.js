@@ -261,6 +261,30 @@ window.BOE_SEARCH_SHARDS["uv"] = {
       "title2",
       "art-5",
       "Artículo 5. Categorías de reconocimiento."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-67",
+      "Artículo 67. Objeto, ámbito de aplicación y dotación."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-68",
+      "Artículo 68. Beneficiarios y requisitos."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-69",
+      "Artículo 69. Forma, contenido y fecha de celebración de"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-71",
+      "Artículo 71. Contenido mínimo de los contratos o, en el"
     ]
   ]
 };

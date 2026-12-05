@@ -68,5 +68,13 @@ window.BOE_SEARCH_SHARDS["eg"] = {
       "art-159",
       "Artículo 159. Estatutos."
     ]
+  ],
+  "egnos": [
+    [
+      "BOE-A-2026-12035",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios para la implantación de los sist"
+    ]
   ]
 };

@@ -5045,6 +5045,24 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title2",
       "art-13",
       "Artículo 13. Impagos, penalizaciones y fraude."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2000-544",
+      "title3",
+      "art-48",
+      "Artículo 48. Cuantía de las tasas."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-313",
+      "Artículo 313. Inscripción del Reglamento del Sindicato."
     ]
   ],
   "ultimaran": [
@@ -5175,6 +5193,18 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title20",
       "art-170",
       "Artículo 170. Disposiciones generales."
+    ],
+    [
+      "BOE-A-1957-7537",
+      "title6",
+      "articulo-noventa-y-cuatro",
+      "Artículo noventa y cuatro."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-103",
+      "Artículo 103. Cierre del acta notarial."
     ]
   ],
   "ultimacion": [
@@ -5315,6 +5345,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title2",
       "art-26",
       "Artículo 26. Condiciones para ser concesionario."
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title5",
+      "art-25",
+      "Artículo 25. Incentivos a la inversión."
     ]
   ],
   "ultimen": [
@@ -5461,6 +5497,24 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title2",
       "art-7",
       "Artículo 7. Estructura de la Corporación RTVE."
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title3",
+      "art-11",
+      "Artículo 11. Precio de la energía."
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title5",
+      "art-18",
+      "Artículo 18. Promoción comercial."
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title5",
+      "art-22-bis",
+      "Artículo 22 bis. Universidades."
     ]
   ],
   "ultimados": [
@@ -5529,6 +5583,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title4",
       "art-163",
       "Artículo 163. Tramitación de expedientes de extinción."
+    ],
+    [
+      "BOE-A-1973-208",
+      "title6",
+      "art-116",
+      "Artículo 116."
     ]
   ],
   "ultrarrapido": [
@@ -5665,6 +5725,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title4",
       "art-142",
       "Artículo 142. Tramitación de una novación."
+    ],
+    [
+      "BOE-A-1983-19755",
+      "title1",
+      "art-4",
+      "Artículo 4. Infracciones en materia de defensa de la ca"
     ]
   ],
   "ultraperiferica": [
@@ -5775,6 +5841,90 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title1",
       "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
       "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title2",
+      "art-5",
+      "Artículo 5. Definición de agricultor activo."
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad de la Ley."
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title1",
+      "art-3-bis",
+      "Artículo 3 bis. Principios derivados de la consideració"
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title2",
+      "art-4",
+      "Artículo 4. Principios de continuidad territorial y lib"
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title2",
+      "art-5",
+      "Artículo 5. Liberalización de servicios."
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title2",
+      "art-6",
+      "Artículo 6. Tráficos regulares de personas."
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title2",
+      "art-7",
+      "Artículo 7. Transporte marítimo y aéreo de mercancías."
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title2",
+      "art-10",
+      "Artículo 10. Telecomunicaciones: precios."
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title5",
+      "art-21",
+      "Artículo 21. Creación de empleo."
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title5",
+      "art-21-bis",
+      "Artículo 21 bis. Fomento de la integración social."
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title5",
+      "art-22",
+      "Artículo 22. Incentivos a la inversión."
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title5",
+      "art-22-bis",
+      "Artículo 22 bis. Universidades."
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title5",
+      "art-24",
+      "Artículo 24. Medidas en favor del sector primario."
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title5",
+      "art-25-bis",
+      "Artículo 25 bis. Fomento de la cultura."
     ]
   ],
   "ultrarrapida": [
@@ -5919,6 +6069,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title43",
       "art-1958",
       "Artículo 1958."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-8",
+      "Artículo 8. Impuesto General Indirecto Canario."
     ]
   ],
   "ultimara": [
@@ -6069,6 +6225,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title1",
       "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
       "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title2",
+      "art-8",
+      "Artículo 8. Transporte público terrestre."
     ]
   ],
   "ultraperiferico": [
@@ -6095,6 +6257,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title1",
       "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
       "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title3",
+      "art-11",
+      "Artículo 11. Precio de la energía."
     ]
   ],
   "ultravioleta": [

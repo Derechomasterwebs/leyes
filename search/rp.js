@@ -957,6 +957,12 @@ window.BOE_SEARCH_SHARDS["rp"] = {
       "title7",
       "art-44",
       "Artículo 44. Ordenación y provisión de puestos de traba"
+    ],
+    [
+      "BOE-A-2026-12036",
+      "title7",
+      "art-31",
+      "Artículo 31. Ordenación de puestos de trabajo."
     ]
   ]
 };

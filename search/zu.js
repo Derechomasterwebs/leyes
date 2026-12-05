@@ -78,5 +78,21 @@ window.BOE_SEARCH_SHARDS["zu"] = {
       "art-14-6",
       "Artículo 14. Reserva de potencial hidroeléctrico."
     ]
+  ],
+  "zulla": [
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-48",
+      "Artículo 48. Objeto, ámbito de aplicación y dotación."
+    ]
+  ],
+  "zurgena": [
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-119",
+      "Artículo 119. Declaración de urgente ocupación de deter"
+    ]
   ]
 };

@@ -3331,6 +3331,18 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title6",
       "art-39",
       "Artículo 39. Gestión del conocimiento e innovación."
+    ],
+    [
+      "BOE-A-2000-544",
+      "title3",
+      "art-39",
+      "Artículo 39. Gestión colectiva de contrataciones en ori"
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title5",
+      "art-17",
+      "Artículo 17. Inspección del comercio exterior."
     ]
   ],
   "buscan": [
@@ -5397,6 +5409,54 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title7",
       "art-140",
       "Artículo 140. Funciones."
+    ],
+    [
+      "BOE-A-2022-5521",
+      "title1",
+      "art-30",
+      "Artículo 30. Actas de evaluación."
+    ],
+    [
+      "BOE-A-2022-5521",
+      "title1",
+      "art-32",
+      "Artículo 32. Historial académico."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-98",
+      "Artículo 98. Lista de asistentes a las Juntas o Asamble"
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-99",
+      "Artículo 99. Aprobación del acta."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-109",
+      "Artículo 109. Facultad de certificar."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-130",
+      "Artículo 130. Contenido específico de la escritura de f"
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-260",
+      "Artículo 260. Comisión de Control."
+    ],
+    [
+      "BOE-A-1943-7181",
+      "title13",
+      "articulo-ciento-uno",
+      "Artículo ciento uno."
     ]
   ],
   "bulto": [
@@ -6021,6 +6081,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-4",
       "Artículo 4. Conceptos y definiciones."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-8",
+      "Artículo 8. Impuesto General Indirecto Canario."
     ]
   ],
   "butano": [
@@ -7307,6 +7373,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title20",
       "art-175",
       "Artículo 175. Recaudación y utilización de los derechos"
+    ],
+    [
+      "BOE-A-2006-21409",
+      "title1",
+      "art-13",
+      "Artículo 13. Atención a la diversidad."
     ]
   ],
   "buscaran": [
@@ -7525,6 +7597,30 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-19",
+      "Artículo 19. Tasa de aterrizaje."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-118",
+      "Artículo 118. Declaración de interés general de obras h"
+    ],
+    [
+      "BOE-A-1943-7181",
+      "title3",
+      "articulo-doce",
+      "Artículo doce."
     ]
   ],
   "burlon": [
@@ -7661,6 +7757,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-8",
       "Artículo 8. Configuración de los puestos de atención."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-108",
+      "Artículo 108. Modificación del Real Decreto-ley 7/2000,"
     ]
   ],
   "burocraticos": [
@@ -7675,6 +7777,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title4",
       "art-37",
       "Artículo 37. Los entes locales."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title3",
+      "art-60",
+      "Artículo 60. Modificación del texto refundido de las di"
     ]
   ],
   "burocraticas": [
@@ -7711,6 +7819,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-12",
       "Artículo 12. Industrialización avanzada en la construcc"
+    ],
+    [
+      "BOE-A-2025-20695",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "bucles": [
@@ -7897,6 +8011,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title15",
       "art-14-6",
       "Artículo 14. Reserva de potencial hidroeléctrico."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-119",
+      "Artículo 119. Declaración de urgente ocupación de deter"
     ]
   ],
   "bullas": [
@@ -8031,6 +8151,76 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title5",
       "art-27",
       "Artículo 27. Descripción de la Invención."
+    ]
+  ],
+  "buitrago": [
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
+    ]
+  ],
+  "burriana": [
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
+    ]
+  ],
+  "buendia": [
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-119",
+      "Artículo 119. Declaración de urgente ocupación de deter"
+    ]
+  ],
+  "bueu": [
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-121",
+      "Artículo 121. Modificación de la Ley 15/2002, de 1 de j"
+    ]
+  ],
+  "buto": [
+    [
+      "BOE-A-1966-20178",
+      "title2",
+      "art-3",
+      "Artículo 3. Sujetos pasivos y responsables."
+    ]
+  ],
+  "buros": [
+    [
+      "BOE-A-1966-20178",
+      "title3",
+      "art-10",
+      "Artículo 10. Bases y tipos."
+    ],
+    [
+      "BOE-A-1966-20178",
+      "title3",
+      "art-13",
+      "Artículo 13. Caracteres del canon."
+    ]
+  ],
+  "buido": [
+    [
+      "BOE-A-1966-20178",
+      "title3",
+      "art-38",
+      "Artículo 38. Bases y tipos."
+    ]
+  ],
+  "butario": [
+    [
+      "BOE-A-1966-20178",
+      "title4",
+      "art-43",
+      "Artículo 43. Tasas de origen parafiscal."
     ]
   ]
 };

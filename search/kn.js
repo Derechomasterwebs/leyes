@@ -26,5 +26,13 @@ window.BOE_SEARCH_SHARDS["kn"] = {
       "art-2",
       "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
     ]
+  ],
+  "knm2": [
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-9",
+      "Artículo 9. Arbitrio sobre Importaciones y Entregas de "
+    ]
   ]
 };

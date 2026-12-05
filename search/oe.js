@@ -81,6 +81,12 @@ window.BOE_SEARCH_SHARDS["oe"] = {
       "title4",
       "art-65",
       "Artículo 65. Islas y territorios insulares."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title3",
+      "art-16",
+      "Artículo 16. Capitalidad y circunscripción de los Regis"
     ]
   ],
   "oepm": [

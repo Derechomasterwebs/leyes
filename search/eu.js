@@ -4979,6 +4979,30 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title3",
       "art-9",
       "Artículo 9. Modulaciones en vehículos ligeros."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-94",
+      "Artículo 94. Metodología para la aprobación o modificac"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-97",
+      "Artículo 97. Modificación de la Ley 10/1975, de 12 de m"
+    ],
+    [
+      "BOE-A-1985-26831",
+      "title8",
+      "articulo-setenta-y-tres-ampliacion-y-transferencias-de-credi",
+      "Artículo setenta y tres. Ampliación y transferencias de"
     ]
   ],
   "europa": [
@@ -5383,6 +5407,24 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title1",
       "art-4",
       "Artículo 4. Dirección General de Derechos Culturales."
+    ],
+    [
+      "BOE-A-2026-12035",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios para la implantación de los sist"
+    ],
+    [
+      "BOE-A-2000-544",
+      "title4",
+      "art-59-bis",
+      "Artículo 59 bis. Víctimas de la trata de seres humanos."
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title5",
+      "art-24",
+      "Artículo 24. Medidas en favor del sector primario."
     ]
   ],
   "euromediterranea": [
@@ -5467,6 +5509,12 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title4",
       "art-46",
       "Artículo 46. Ayuda extraordinaria y temporal para sufra"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title4",
+      "art-70",
+      "Artículo 70. Generación de crédito del Ministerio de Ju"
     ]
   ],
   "euromediterraneo": [
@@ -5579,6 +5627,12 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title3",
       "art-55",
       "Artículo 55. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title4",
+      "art-117",
+      "Artículo 117. Publicación y cesión de datos."
     ]
   ],
   "eurogrupo": [
@@ -5891,6 +5945,32 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title1",
       "art-6",
       "Artículo 6."
+    ]
+  ],
+  "euid": [
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-94-bis",
+      "Artículo 94 bis."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-308-ter",
+      "Artículo 308 ter. Documentación a presentar para la cre"
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-308-quinquies",
+      "Artículo 308 quinquies. Información societaria europea."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-308-2",
+      "Artículo 308 sexties. Información sobre sucursales de s"
     ]
   ]
 };

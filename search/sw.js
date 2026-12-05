@@ -7,6 +7,12 @@ window.BOE_SEARCH_SHARDS["sw"] = {
       "title4",
       "art-23",
       "Artículo 23. De los bonos hipotecarios."
+    ],
+    [
+      "BOE-A-2014-12973",
+      "title4",
+      "art-13",
+      "Artículo 13. Desajustes temporales negativos generados "
     ]
   ],
   "swaps": [

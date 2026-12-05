@@ -16,5 +16,21 @@ window.BOE_SEARCH_SHARDS["aq"] = {
       "art-1566",
       "Artículo 1566."
     ]
+  ],
+  "aquejadas": [
+    [
+      "BOE-A-2006-20843",
+      "title2",
+      "articulo-septimo-modificacion-de-la-ley-hipotecaria-de-8-de-",
+      "Artículo séptimo. Modificación de la Ley Hipotecaria, d"
+    ]
+  ],
+  "aquino": [
+    [
+      "BOE-A-1943-7181",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
+    ]
   ]
 };

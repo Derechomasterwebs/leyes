@@ -55,6 +55,12 @@ window.BOE_SEARCH_SHARDS["yo"] = {
       "title1",
       "art-2",
       "Artículo 2. Gestión del Registro Español."
+    ],
+    [
+      "BOE-A-2000-544",
+      "title3",
+      "art-34",
+      "Artículo 34. Residencia de apátridas, indocumentados y "
     ]
   ],
   "yodada": [

@@ -99,6 +99,12 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title2",
       "art-9",
       "Artículo 9. Atribuciones complementarias de las titulac"
+    ],
+    [
+      "BOE-A-2003-17448",
+      "title1",
+      "art-5",
+      "Artículo 5. Complemento de destino."
     ]
   ],
   "iberico": [
@@ -273,6 +279,12 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title2",
       "art-38",
       "Artículo 38. Reintroducción en el establecimiento de or"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 38/1992, de 28 de di"
     ]
   ],
   "ibiza": [
@@ -425,6 +437,24 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title1",
       "art-22",
       "Artículo 22. Tasa de aproximación."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-19",
+      "Artículo 19. Tasa de aterrizaje."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-118",
+      "Artículo 118. Declaración de interés general de obras h"
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
     ]
   ],
   "ibc": [
@@ -567,6 +597,18 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title5",
       "art-18",
       "Artículo 18. Dirección de Cooperación con América Latin"
+    ],
+    [
+      "BOE-A-2026-12036",
+      "title4",
+      "art-19",
+      "Artículo 19. Organización administrativa de ANECA, O.A."
+    ],
+    [
+      "BOE-A-1957-7537",
+      "title5",
+      "articulo-sesenta-y-seis",
+      "Artículo sesenta y seis."
     ]
   ],
   "iberoamerica": [
@@ -755,6 +797,18 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title2",
       "art-24",
       "Artículo 24."
+    ],
+    [
+      "BOE-A-2000-544",
+      "title3",
+      "art-47",
+      "Artículo 47. Exención."
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title5",
+      "art-18",
+      "Artículo 18. Promoción comercial."
     ]
   ],
   "iba": [
@@ -829,6 +883,14 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title1",
       "art-6",
       "Artículo 6. Obtención de la calificación sanitaria ofic"
+    ]
+  ],
+  "iberdrola": [
+    [
+      "BOE-A-2014-12973",
+      "title3",
+      "art-9",
+      "Artículo 9. Titulares iniciales."
     ]
   ]
 };

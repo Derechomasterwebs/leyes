@@ -529,6 +529,24 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title7",
       "art-140",
       "Artículo 140. Funciones."
+    ],
+    [
+      "BOE-A-2026-12036",
+      "title3",
+      "art-7",
+      "Artículo 7. Principios de actuación."
+    ],
+    [
+      "BOE-A-1966-20178",
+      "title3",
+      "art-13",
+      "Artículo 13. Caracteres del canon."
+    ],
+    [
+      "BOE-A-1966-20178",
+      "title3",
+      "art-14",
+      "Artículo 14. Pago del canon."
     ]
   ],
   "llevara": [
@@ -3151,6 +3169,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-97",
       "Artículo 97. Embargo de créditos y derechos realizables"
+    ],
+    [
+      "BOE-A-2000-544",
+      "title4",
+      "art-66",
+      "Artículo 66. Obligaciones de los transportistas."
+    ],
+    [
+      "BOE-A-1973-208",
+      "title3",
+      "art-14",
+      "Artículo 14."
     ]
   ],
   "llevaran": [
@@ -4481,6 +4511,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title8",
       "art-90",
       "Artículo 90. Modificación de los títulos habilitantes p"
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title2",
+      "art-2",
+      "Artículo 2. Objeto del Registro Mercantil."
     ]
   ],
   "llevarse": [
@@ -6719,6 +6755,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-56",
       "Artículo 56. Comunicaciones fuera de la oficina judicia"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-108",
+      "Artículo 108. Modificación del Real Decreto-ley 7/2000,"
     ]
   ],
   "llevando": [
@@ -6979,6 +7021,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-114",
       "Artículo 114. Deberes de comunicación."
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
     ]
   ],
   "llevan": [
@@ -7323,6 +7371,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "articulo-unico",
       "Artículo único."
+    ],
+    [
+      "BOE-A-2015-9734",
+      "title6",
+      "art-26",
+      "Artículo 26. Estructuras paritarias sectoriales."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-127",
+      "Artículo 127. Prestaciones accesorias."
     ]
   ],
   "llamamiento": [
@@ -7583,6 +7643,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title25",
       "art-945",
       "Artículo 945."
+    ],
+    [
+      "BOE-A-2024-11858",
+      "title3",
+      "art-19",
+      "Artículo 19. Tribunales calificadores."
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
     ]
   ],
   "llegue": [
@@ -7969,6 +8041,24 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-63",
       "Artículo 63. Deber de colaboración con los Estados miem"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-36",
+      "Artículo 36. Descripción de la práctica de rotación de "
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-29",
+      "Artículo 29. Tasa por inspecciones y controles veterina"
+    ],
+    [
+      "BOE-A-1973-208",
+      "title3",
+      "art-49",
+      "Artículo 49."
     ]
   ],
   "llevadas": [
@@ -8697,6 +8787,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-96",
       "Artículo 96. Documentación de las actuaciones de contro"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-9",
+      "Artículo 9. Arbitrio sobre Importaciones y Entregas de "
+    ],
+    [
+      "BOE-A-2026-12036",
+      "title4",
+      "art-19",
+      "Artículo 19. Organización administrativa de ANECA, O.A."
     ]
   ],
   "llevado": [
@@ -9473,6 +9575,36 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-114",
       "Artículo 114. Deberes de comunicación."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2026-12036",
+      "title4",
+      "art-22",
+      "Artículo 22. Funciones y organización de la CNEAI."
+    ],
+    [
+      "BOE-A-2026-12036",
+      "title4",
+      "art-23",
+      "Artículo 23. Funciones y organización de la CNEAT."
+    ],
+    [
+      "BOE-A-2017-7769",
+      "title2",
+      "art-18",
+      "Artículo 18. Aplicación y justificación de las bonifica"
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
     ]
   ],
   "llevarla": [
@@ -9673,6 +9805,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-40",
       "Artículo 40. Fichas del alumno."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-170",
+      "Artículo 170. Escritura de reducción del capital social"
     ]
   ],
   "llegasen": [
@@ -10469,6 +10607,48 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-2",
       "Artículo 2. Delimitación del ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-9380",
+      "title1",
+      "art-4",
+      "Artículo 4. Competencias."
+    ],
+    [
+      "BOE-A-2006-20843",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-37-1992-de-28-de-dic",
+      "Artículo tercero. Modificación de la Ley 37/1992, de 28"
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-94",
+      "Artículo 94. Contenido de la hoja."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-122",
+      "Artículo 122. Acciones."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-174",
+      "Artículo 174. Inscripción de la unipersonalidad sobreve"
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title6",
+      "art-379",
+      "Artículo 379. Objeto."
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
     ]
   ],
   "llega": [
@@ -10573,6 +10753,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title36",
       "art-1771",
       "Artículo 1771."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-125",
+      "Artículo 125. Modificaciones de la Ley 25/1990, de 20 d"
     ]
   ],
   "llegado": [
@@ -10977,6 +11163,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-2",
       "Artículo 2. Líneas de actuación y operaciones financiab"
+    ],
+    [
+      "BOE-A-1983-19755",
+      "title1",
+      "art-16",
+      "Artículo 16. Análisis."
+    ],
+    [
+      "BOE-A-1996-17533",
+      "title4",
+      "art-134",
+      "Artículo 134. Desembolsos pendientes."
     ]
   ],
   "llevaron": [
@@ -11577,6 +11775,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-76",
       "Artículo 76. Supuestos especiales."
+    ],
+    [
+      "BOE-A-2000-544",
+      "title4",
+      "art-66",
+      "Artículo 66. Obligaciones de los transportistas."
     ]
   ],
   "llamada": [
@@ -12261,6 +12465,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-1",
       "Artículo 1. Ámbito objetivo."
+    ],
+    [
+      "BOE-A-2022-9380",
+      "title3",
+      "art-6",
+      "Artículo 6. Requisitos zootécnicos, sanitarios y de tra"
+    ],
+    [
+      "BOE-A-1973-208",
+      "title3",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "llamados": [
@@ -12467,6 +12683,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title7",
       "art-84",
       "Artículo 84. Celebración del acto de conciliación."
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
     ]
   ],
   "llamando": [
@@ -12591,6 +12813,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-51",
       "Artículo 51. Forma de corregir."
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
     ]
   ],
   "llamado": [
@@ -12959,6 +13187,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-73",
       "Artículo 73. Plantaciones y corta de especies leñosas."
+    ],
+    [
+      "BOE-A-2003-23644",
+      "title1",
+      "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
+      "Artículo único. Modificaciones de la Ley Orgánica del P"
     ]
   ],
   "llevare": [
@@ -13073,6 +13307,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-17",
       "Artículo 17. Control del vehículo o de animales."
+    ],
+    [
+      "BOE-A-1973-208",
+      "title3",
+      "art-53",
+      "Artículo 53."
     ]
   ],
   "llenado": [
@@ -13213,6 +13453,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title9",
       "art-364",
       "Artículo 364. Normas Técnicas de Seguridad de Presas y "
+    ],
+    [
+      "BOE-A-2022-9380",
+      "title4",
+      "art-12",
+      "Artículo 12. Requisitos zootécnicos y de trazabilidad d"
     ]
   ],
   "llull": [
@@ -13345,6 +13591,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-32",
       "Artículo 32. Citas y reseñas e ilustración con fines ed"
+    ],
+    [
+      "BOE-A-1985-26831",
+      "title5",
+      "articulo-cincuenta-y-ocho-opcion-para-asumir-los-ayuntamient",
+      "Artículo cincuenta y ocho. Opción para asumir los Ayunt"
     ]
   ],
   "llenadores": [
@@ -13851,6 +14103,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title7",
       "art-84",
       "Artículo 84. Celebración del acto de conciliación."
+    ],
+    [
+      "BOE-A-1980-1564",
+      "title2",
+      "articulo-octavo",
+      "Artículo octavo."
     ]
   ],
   "llegarse": [
@@ -14023,6 +14281,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-259-quinquies",
       "Artículo 259 quinquies. Plan integral de gestión del si"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-65",
+      "Artículo 65. Beneficiarios y requisitos."
     ]
   ],
   "llego": [
@@ -14199,6 +14463,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-9",
       "Artículo 9. Demarcaciones de los Juzgados Togados Milit"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-65",
+      "Artículo 65. Beneficiarios y requisitos."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
     ]
   ],
   "llobregat": [
@@ -14251,6 +14527,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-2-2",
       "Artículo 2. Definición de los sistemas de explotación d"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
     ]
   ],
   "llerena": [
@@ -14465,6 +14747,30 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-24",
+      "Artículo 24. Ecorregímenes, tipos de superficie y práct"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-38",
+      "Artículo 38. Objeto y requisitos generales."
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-39",
+      "Artículo 39. Ecorrégimen Agricultura de carbono: cubier"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
     ]
   ],
   "llenador": [
@@ -14517,6 +14823,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-39",
       "Artículo 39. Tramitación anticipada de expedientes de g"
+    ],
+    [
+      "BOE-A-1973-208",
+      "title5",
+      "art-83",
+      "Artículo 83."
+    ],
+    [
+      "BOE-A-1973-208",
+      "title5",
+      "art-87",
+      "Artículo 87."
     ]
   ],
   "llevaba": [
@@ -14583,6 +14901,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-28",
       "Artículo 28. Señalizaciones."
+    ],
+    [
+      "BOE-A-1973-208",
+      "title3",
+      "art-24",
+      "Artículo 24."
     ]
   ],
   "llantas": [

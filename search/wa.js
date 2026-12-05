@@ -34,5 +34,21 @@ window.BOE_SEARCH_SHARDS["wa"] = {
       "art-66",
       "Artículo 66. Requisitos de idoneidad relativos a los va"
     ]
+  ],
+  "walp": [
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-48",
+      "Artículo 48. Objeto, ámbito de aplicación y dotación."
+    ]
+  ],
+  "wagon": [
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-9",
+      "Artículo 9. Arbitrio sobre Importaciones y Entregas de "
+    ]
   ]
 };

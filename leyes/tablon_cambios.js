@@ -1,7 +1,7 @@
 // Tablón cronológico de cambios normativos consolidados.
 window.BOE_TABLON_CAMBIOS = {
-  "generado": "2026-12-05T02:32:47.454168+00:00",
-  "total": 72,
+  "generado": "2026-12-05T03:02:47.642232+00:00",
+  "total": 76,
   "entradas": [
     {
       "fecha": "2026-11-28",
@@ -7358,6 +7358,366 @@ window.BOE_TABLON_CAMBIOS = {
         }
       ],
       "indiceScript": "leyes/BOE-A-2026-14112/indice.js"
+    },
+    {
+      "fecha": "2026-06-12",
+      "idBoe": "BOE-A-2026-12712",
+      "titulo": "Real Decreto 467/2026, de 10 de junio, por el que se regulan la devolución y destrucción de sustancias estupefacientes y psicotrópicas y de medicamentos estupefacientes por las oficinas y servicios de farmacia.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "estado": "Nueva",
+      "proximaVigencia": "",
+      "articulosAfectados": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2026-12712 (vigencia 2026-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2026-12712 (vigencia 2026-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Devolución y destrucción de sustancias estupefacientes y psicotrópicas, y medicamentos estupefacientes de uso humano o de uso veterinario en los que concurra alguna de las circunstancias previstas en el Real Decreto 726/1982, de 17 de marzo, por el que se regula la caducidad y devoluciones de las especialidades farmacéuticas a los laboratorios farmacéuticos.",
+          "nota": "Ref. BOE-A-2026-12712 (vigencia 2026-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Otros supuestos de destrucción de sustancias estupefacientes y psicotrópicas y medicamentos estupefacientes de uso humano o de uso veterinario caducados o deteriorados.",
+          "nota": "Ref. BOE-A-2026-12712 (vigencia 2026-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Residuos de medicamentos estupefacientes y fórmulas magistrales con sustancias estupefacientes y psicotrópicas que se generen en los domicilios.",
+          "nota": "Ref. BOE-A-2026-12712 (vigencia 2026-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Conservación de los registros.",
+          "nota": "Ref. BOE-A-2026-12712 (vigencia 2026-07-01)",
+          "derogado": false
+        }
+      ],
+      "indiceScript": "leyes/BOE-A-2026-12712/indice.js"
+    },
+    {
+      "fecha": "2026-06-12",
+      "idBoe": "BOE-A-2026-12711",
+      "titulo": "Real Decreto 466/2026, de 10 de junio, de adaptación de organismos públicos existentes en el ámbito estatal a la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "estado": "Nueva",
+      "proximaVigencia": "",
+      "articulosAfectados": [
+        {
+          "slug": "articulo-primero-modificacion-del-real-decreto-2650-1979-de-",
+          "titulo": "Artículo primero. Modificación del Real Decreto 2650/1979, de 11 de octubre, por el que se crea y estructura el Organismo autónomo Entidad Estatal de Seguros Agrarios.",
+          "nota": "d) Elevar la propuesta de modificación de la estructura organizativa y de la relación de puestos de trabajo del organismo.",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-segundo-modificacion-del-real-decreto-7-1997-de-10-",
+          "titulo": "Artículo segundo. Modificación del Real Decreto 7/1997, de 10 de enero, de estructura orgánica y funciones del Instituto de la Cinematografía y de las Artes Audiovisuales.",
+          "nota": "f) La gestión y administración de los recursos humanos del organismo, así como la propuesta de modificación de su estructura organizativa y de la relación de puestos de trabajo.",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-tercero-modificacion-del-real-decreto-577-1997-de-1",
+          "titulo": "Artículo tercero. Modificación del Real Decreto 577/1997, de 18 de abril, por el que se establece la estructura de los órganos de gobierno, administración y representación de la Mutualidad General de Funcionarios Civiles del Estado (MUFACE).",
+          "nota": "«Real Decreto 577/1997, de 18 de abril, por el que se aprueba el Estatuto de la Mutualidad General de Funcionarias y Funcionarios Civiles del Estado, O.A.»",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-cuarto-modificacion-del-real-decreto-1214-1997-de-1",
+          "titulo": "Artículo cuarto. Modificación del Real Decreto 1214/1997, de 18 de julio, sobre organización del Centro de Investigaciones Sociológicas.",
+          "nota": "e) Elevar la propuesta de modificación de la estructura orgánica y de la relación de puestos de trabajo del organismo.",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-quinto-modificacion-del-real-decreto-63-2001-de-26-",
+          "titulo": "Artículo quinto. Modificación del Real Decreto 63/2001, de 26 de enero, por el que se aprueba el Estatuto del organismo autónomo Instituto de Estudios Fiscales.",
+          "nota": "«Disposición adicional primera. Remisión normativa.",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-sexto-modificacion-del-estatuto-del-organismo-auton",
+          "titulo": "Artículo sexto. Modificación del Estatuto del organismo autónomo Centro Español de Metrología, aprobado mediante Real Decreto 1342/2007, de 11 de octubre.",
+          "nota": "«3. Corresponde al Ministerio de Industria y Turismo, a través de la Secretaría de Estado de Industria, la dirección estratégica, la evaluación y el control de los resultados de su actividad así como también el control de eficacia, que se realizará a través de la Inspección de servicios. La supervisión continua se efectuará a través de la Intervención General de la Administración del Estado, de acuerdo con lo establecido en el artículo 85.3 de la Ley 40/2015, de 1 de octubre.»",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-septimo-modificacion-del-reglamento-general-de-la-s",
+          "titulo": "Artículo séptimo. Modificación del Reglamento General de la Seguridad Social de las Fuerzas Armadas, aprobado por el Real Decreto 1726/2007, de 21 de diciembre.",
+          "nota": "«Artículo 9. Funciones y adscripción.",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-octavo-modificacion-del-real-decreto-464-2011-de-1-",
+          "titulo": "Artículo octavo. Modificación del Real Decreto 464/2011, de 1 de abril, por el que se aprueba el Estatuto del Instituto Nacional de Administración Pública.",
+          "nota": "1. La Comisión Permanente de Selección es el órgano colegiado encargado de la realización de los procesos selectivos para ingreso en los cuerpos y escalas de personal funcionario de la Administración General del Estado que se determinan en la Orden HFP/266/2023, de 12 de marzo, por la que se determina la composición y funcionamiento de la Comisión Permanente de Selección, y sus modificaciones posteriores. Está adscrita al Instituto Nacional de Administración Pública.",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-noveno-modificacion-del-estatuto-de-la-agencia-de-i",
+          "titulo": "Artículo noveno. Modificación del Estatuto de la Agencia de Información y Control Alimentarios, aprobado por el Real Decreto 227/2014, de 4 de abril.",
+          "nota": "d) Elevar al Consejo Rector la propuesta de modificación de la estructura organizativa y de la relación de puestos de trabajo del organismo autónomo a que se refiere el artículo 7.",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-decimo-modificacion-del-real-decreto-925-2015-de-16",
+          "titulo": "Artículo décimo. Modificación del Real Decreto 925/2015, de 16 de octubre por el que se aprueba el Estatuto del Instituto Nacional de Técnica Aeroespacial «Esteban Terradas».",
+          "nota": "«Disposición adicional sexta. Remisión normativa.",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-decimoprimero-modificacion-del-estatuto-de-la-bibli",
+          "titulo": "Artículo decimoprimero. Modificación del Estatuto de la Biblioteca Nacional de España, aprobado mediante Real Decreto 640/2016, de 9 de diciembre.",
+          "nota": "«1. La Biblioteca Nacional de España es un organismo autónomo de los previstos en el artículo 98 de la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público, adscrito al Ministerio de Cultura, y forma parte del Sistema Español de Bibliotecas, de acuerdo con lo establecido en la Ley 10/2007, de 22 de junio, de la lectura, del libro y de las bibliotecas. Su denominación es Biblioteca Nacional de España O.A.",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-decimosegundo-modificacion-del-estatuto-del-organis",
+          "titulo": "Artículo decimosegundo. Modificación del Estatuto del organismo autónomo Instituto de Vivienda, Infraestructura y Equipamiento de la Defensa, aprobado por Real Decreto 1080/2017, de 29 de diciembre.",
+          "nota": "«Artículo 2. Régimen jurídico.",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-decimotercero-modificacion-del-estatuto-del-institu",
+          "titulo": "Artículo decimotercero. Modificación del Estatuto del Instituto para la Transición Justa O.A., aprobado por el Real Decreto 179/2021, de 23 de marzo.",
+          "nota": "«d) La aprobación de los gastos y la ordenación de los pagos del Instituto en ejecución del Presupuesto, salvo los casos reservados por Ley a la competencia del Gobierno, así como la suscripción de convenios.»",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-decimocuarto-modificacion-del-real-decreto-697-2022",
+          "titulo": "Artículo decimocuarto. Modificación del Real Decreto 697/2022, de 23 de agosto, por el que se aprueba el Estatuto del Organismo Autónomo Agencia Española de Seguridad Alimentaria y Nutrición.",
+          "nota": "«Disposición adicional quinta. Remisión normativa.",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-decimoquinto-modificacion-del-real-decreto-184-2008",
+          "titulo": "Artículo decimoquinto. Modificación del Real Decreto 184/2008, de 8 de febrero, por el que se aprueba el Estatuto de la Agencia Estatal de Seguridad Aérea.",
+          "nota": "«Disposición adicional segunda bis. Supresión de órganos operativos de la Agencia Estatal de Seguridad Aérea.",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-decimosexto-modificacion-del-real-decreto-1072-2014",
+          "titulo": "Artículo decimosexto. Modificación del Real Decreto 1072/2014, de 19 de diciembre, por el que se crea la Agencia Estatal de Seguridad Ferroviaria y se aprueba su Estatuto.",
+          "nota": "e) Expedir, renovar, modificar o revocar los certificados de seguridad de las empresas ferroviarias, cuando le corresponda a la Agencia ser emisora de la autorización conforme al Real Decreto 929/2020, de 27 de octubre, o asistir a la Agencia Ferroviaria de la Unión Europea en los demás casos, así como supervisarlos posteriormente.",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-decimoseptimo-modificacion-del-estatuto-de-la-agenc",
+          "titulo": "Artículo decimoséptimo. Modificación del Estatuto de la Agencia Estatal Comisión Española para la Lucha Antidopaje en el Deporte aprobado mediante Real Decreto 908/2022, de 25 de octubre.",
+          "nota": "«1. La asistencia jurídica de la Agencia, consistente en el asesoramiento jurídico y en la representación y defensa en juicio, corresponde a la Abogacía General del Estado, mediante la formalización del oportuno convenio en los términos previstos en la Ley 52/1997, de 27 de noviembre, de Asistencia Jurídica al Estado e Instituciones Públicas, y su normativa de desarrollo.»",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-decimoctavo-modificacion-del-real-decreto-1118-2024",
+          "titulo": "Artículo decimoctavo. Modificación del Real Decreto 1118/2024, de 5 de noviembre, por el que se aprueba el Estatuto de la Agencia Estatal de Administración Digital.",
+          "nota": "Se suprimen los siguientes órganos de la Agencia Estatal de Administración Digital, que figuran en su Estatuto, aprobado por el Real Decreto 1118/2024, de 5 de noviembre:",
+          "derogado": false
+        }
+      ],
+      "indiceScript": "leyes/BOE-A-2026-12711/indice.js"
+    },
+    {
+      "fecha": "2026-06-12",
+      "idBoe": "BOE-A-2026-12710",
+      "titulo": "Real Decreto 465/2026, de 10 de junio, por el que se aprueba el Estatuto de la Gerencia de Infraestructuras y Equipamientos de Cultura, O.A.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "estado": "Nueva",
+      "proximaVigencia": "",
+      "articulosAfectados": [
+        {
+          "slug": "articulo-unico-aprobacion-del-estatuto",
+          "titulo": "Artículo único. Aprobación del Estatuto.",
+          "nota": "Ref. BOE-A-2026-12710 (vigencia 2026-06-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Naturaleza jurídica y adscripción.",
+          "nota": "Ref. BOE-A-2026-12710 (vigencia 2026-06-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Régimen jurídico.",
+          "nota": "Ref. BOE-A-2026-12710 (vigencia 2026-06-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Fines.",
+          "nota": "Ref. BOE-A-2026-12710 (vigencia 2026-06-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Funciones.",
+          "nota": "Ref. BOE-A-2026-12710 (vigencia 2026-06-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Autonomía de gestión.",
+          "nota": "Ref. BOE-A-2026-12710 (vigencia 2026-06-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Actos y resoluciones de la Presidencia.",
+          "nota": "Ref. BOE-A-2026-12710 (vigencia 2026-06-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Órganos de gobierno, ejecutivos y colegiados.",
+          "nota": "Ref. BOE-A-2026-12710 (vigencia 2026-06-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. La Presidencia.",
+          "nota": "Ref. BOE-A-2026-12710 (vigencia 2026-06-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. El Consejo Rector.",
+          "nota": "Ref. BOE-A-2026-12710 (vigencia 2026-06-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Funciones del Consejo Rector.",
+          "nota": "Ref. BOE-A-2026-12710 (vigencia 2026-06-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Las comisiones permanentes.",
+          "nota": "Ref. BOE-A-2026-12710 (vigencia 2026-06-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Funciones de las comisiones permanentes.",
+          "nota": "Ref. BOE-A-2026-12710 (vigencia 2026-06-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Composición de las comisiones permanentes.",
+          "nota": "Ref. BOE-A-2026-12710 (vigencia 2026-06-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Normas de funcionamiento del Consejo Rector y de las comisiones permanentes.",
+          "nota": "Ref. BOE-A-2026-12710 (vigencia 2026-06-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Estructura orgánica básica de la GIEC.",
+          "nota": "Ref. BOE-A-2026-12710 (vigencia 2026-06-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Funciones de los órganos ejecutivos.",
+          "nota": "Ref. BOE-A-2026-12710 (vigencia 2026-06-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Recursos económicos.",
+          "nota": "Ref. BOE-A-2026-12710 (vigencia 2026-06-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Régimen patrimonial.",
+          "nota": "Ref. BOE-A-2026-12710 (vigencia 2026-06-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Régimen presupuestario y de contratación.",
+          "nota": "Ref. BOE-A-2026-12710 (vigencia 2026-06-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Control de la gestión económico-financiera.",
+          "nota": "Ref. BOE-A-2026-12710 (vigencia 2026-06-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Régimen de personal.",
+          "nota": "Ref. BOE-A-2026-12710 (vigencia 2026-06-13)",
+          "derogado": false
+        }
+      ],
+      "indiceScript": "leyes/BOE-A-2026-12710/indice.js"
+    },
+    {
+      "fecha": "2026-06-10",
+      "idBoe": "BOE-A-2026-12516",
+      "titulo": "Real Decreto-ley 14/2026, de 9 de junio, de medidas de promoción del uso del transporte público colectivo por parte de la juventud para los viajes realizados en el periodo estival de 2026.",
+      "rango": "Real Decreto-ley",
+      "ambito": "Estatal",
+      "estado": "Nueva",
+      "proximaVigencia": "",
+      "articulosAfectados": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Reducción del precio de los billetes para jóvenes en los servicios de transporte público colectivo durante el periodo estival de 2026.",
+          "nota": "Ref. BOE-A-2026-12516 (vigencia 2026-06-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Reducción del precio del billete para jóvenes en los servicios de transporte ferroviario de viajeros de media distancia prestados sobre la red convencional y la red de ancho métrico y en los servicios Avant sometidos a obligaciones de servicio público prestados por Renfe Viajeros S.M.E., SA.",
+          "nota": "Ref. BOE-A-2026-12516 (vigencia 2026-06-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Reducción del precio del billete para jóvenes en los servicios comerciales de transporte ferroviario de viajeros prestados sobre la Red Ferroviaria de Interés General.",
+          "nota": "Ref. BOE-A-2026-12516 (vigencia 2026-06-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Reducción del precio del billete para jóvenes en las concesiones de servicios de transporte regular de viajeros de uso general por carretera competencia de la Administración General del Estado.",
+          "nota": "Ref. BOE-A-2026-12516 (vigencia 2026-06-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Obligación de información, comunicación, visibilidad y publicidad.",
+          "nota": "Ref. BOE-A-2026-12516 (vigencia 2026-06-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Reducción del precio del Pase Interrail para jóvenes comercializado a través de Renfe Viajeros S.M.E., SA, durante el periodo estival de 2026.",
+          "nota": "Ref. BOE-A-2026-12516 (vigencia 2026-06-11)",
+          "derogado": false
+        }
+      ],
+      "indiceScript": "leyes/BOE-A-2026-12516/indice.js"
     }
   ]
 };

@@ -72,5 +72,13 @@ window.BOE_SEARCH_SHARDS["wi"] = {
       "art-49-bis",
       "Artículo 49 bis. Orden de preferencia de usos privativo"
     ]
+  ],
+  "willd": [
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-48",
+      "Artículo 48. Objeto, ámbito de aplicación y dotación."
+    ]
   ]
 };

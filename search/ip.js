@@ -157,6 +157,12 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title4",
       "art-25",
       "Artículo 25. Ayuda extraordinaria y temporal para sufra"
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-102",
+      "Artículo 102. Modificación de la Ley 14/2000, de 29 de "
     ]
   ],
   "iprem": [
@@ -333,6 +339,12 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title5",
       "art-23",
       "Artículo 23. Normas sobre disponibilidad excepcional de"
+    ],
+    [
+      "BOE-A-2017-7769",
+      "title4",
+      "art-25",
+      "Artículo 25. Ayudas, becas y otras percepciones económi"
     ]
   ],
   "ipeem": [

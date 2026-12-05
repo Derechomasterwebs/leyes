@@ -1,0 +1,101 @@
+// Índice de artículos de BOE-A-2026-12516 agrupados por Título.
+window.BOE_INDICES = window.BOE_INDICES || {};
+window.BOE_INDICES["BOE-A-2026-12516"] = {
+  "idBoe": "BOE-A-2026-12516",
+  "titulo": "Real Decreto-ley 14/2026, de 9 de junio, de medidas de promoción del uso del transporte público colectivo por parte de la juventud para los viajes realizados en el periodo estival de 2026.",
+  "rango": "Real Decreto-ley",
+  "ambito": "Estatal",
+  "fechaDisposicion": "20260609",
+  "fechaPublicacion": "20260610",
+  "fechaVigencia": "20260611",
+  "fechaActualizacionBoe": "20260707T104122Z",
+  "estatusDerogacion": "",
+  "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
+  "vigenciaAgotada": "N",
+  "urlEli": "https://www.boe.es/eli/es/rdl/2026/06/09/14",
+  "actualizadoLocal": "2026-12-05",
+  "proximaVigenciaBoe": "",
+  "totalBloques": 2,
+  "articulos": [
+    {
+      "id": "art-1",
+      "titulo": "Artículo 1. Reducción del precio de los billetes para jóvenes en los servicios de transporte público colectivo durante el periodo estival de 2026.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2026-12516/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO I — Ayudas directas para jóvenes en los servicios de transporte público colectivo durante el periodo estival de 2026",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-2",
+      "titulo": "Artículo 2. Reducción del precio del billete para jóvenes en los servicios de transporte ferroviario de viajeros de media distancia prestados sobre la red convencional y la red de ancho métrico y en los servicios Avant sometidos a obligaciones de servicio público prestados por Renfe Viajeros S.M.E., SA.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2026-12516/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO I — Ayudas directas para jóvenes en los servicios de transporte público colectivo durante el periodo estival de 2026",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-3",
+      "titulo": "Artículo 3. Reducción del precio del billete para jóvenes en los servicios comerciales de transporte ferroviario de viajeros prestados sobre la Red Ferroviaria de Interés General.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2026-12516/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO I — Ayudas directas para jóvenes en los servicios de transporte público colectivo durante el periodo estival de 2026",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-4",
+      "titulo": "Artículo 4. Reducción del precio del billete para jóvenes en las concesiones de servicios de transporte regular de viajeros de uso general por carretera competencia de la Administración General del Estado.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2026-12516/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO I — Ayudas directas para jóvenes en los servicios de transporte público colectivo durante el periodo estival de 2026",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-5",
+      "titulo": "Artículo 5. Obligación de información, comunicación, visibilidad y publicidad.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2026-12516/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO I — Ayudas directas para jóvenes en los servicios de transporte público colectivo durante el periodo estival de 2026",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-6",
+      "titulo": "Artículo 6. Reducción del precio del Pase Interrail para jóvenes comercializado a través de Renfe Viajeros S.M.E., SA, durante el periodo estival de 2026.",
+      "bloque": "title2",
+      "archivo": "leyes/BOE-A-2026-12516/title2.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO II — Reducción del precio del Pase Interrail en 2026",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    }
+  ]
+};

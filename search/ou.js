@@ -56,5 +56,13 @@ window.BOE_SEARCH_SHARDS["ou"] = {
       "art-73",
       "Artículo 73. Reducción del precio de abonos y títulos m"
     ]
+  ],
+  "outes": [
+    [
+      "BOE-A-1996-17533",
+      "title3",
+      "art-16",
+      "Artículo 16. Capitalidad y circunscripción de los Regis"
+    ]
   ]
 };

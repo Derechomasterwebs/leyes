@@ -132,5 +132,21 @@ window.BOE_SEARCH_SHARDS["ye"] = {
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
     ]
+  ],
+  "yeros": [
+    [
+      "BOE-A-2022-23048",
+      "title3",
+      "art-48",
+      "Artículo 48. Objeto, ámbito de aplicación y dotación."
+    ]
+  ],
+  "yernes": [
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
+    ]
   ]
 };

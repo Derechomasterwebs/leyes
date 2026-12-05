@@ -97,6 +97,12 @@ window.BOE_SEARCH_SHARDS["iz"] = {
       "title4",
       "art-39",
       "Artículo 39. Normas generales."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
     ]
   ],
   "izquierda": [
@@ -300,6 +306,12 @@ window.BOE_SEARCH_SHARDS["iz"] = {
     ],
     [
       "BOE-A-2001-24965",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2002-25412",
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"

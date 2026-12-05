@@ -644,5 +644,13 @@ window.BOE_SEARCH_SHARDS["st"] = {
       "art-18",
       "Artículo 18. Universidades, entidades y empresas basada"
     ]
+  ],
+  "station": [
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-9",
+      "Artículo 9. Arbitrio sobre Importaciones y Entregas de "
+    ]
   ]
 };

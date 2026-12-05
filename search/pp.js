@@ -140,5 +140,13 @@ window.BOE_SEARCH_SHARDS["pp"] = {
       "art-2",
       "Artículo 2. Líneas de actuación y operaciones financiab"
     ]
+  ],
+  "pppo": [
+    [
+      "BOE-A-1986-33382",
+      "title6",
+      "art-62",
+      "Artículo 62. Participación de las Comunidades Autónomas"
+    ]
   ]
 };

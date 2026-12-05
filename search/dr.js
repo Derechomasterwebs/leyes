@@ -79,6 +79,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-1994-15794",
+      "title8",
+      "art-73-bis",
+      "Artículo 73 bis. Requisitos y límites."
     ]
   ],
   "drogas": [
@@ -877,6 +883,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title20",
       "art-166",
       "Artículo 166. Excepciones."
+    ],
+    [
+      "BOE-A-2002-25412",
+      "title1",
+      "art-28",
+      "Artículo 28. Tasa por homologación, equivalencia a titu"
     ]
   ],
   "drenajes": [
@@ -1127,6 +1139,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title6",
       "art-74",
       "Artículo 74. Concepto."
+    ],
+    [
+      "BOE-A-2022-5521",
+      "title1",
+      "art-10",
+      "Artículo 10. Materias específicas de la modalidad de Ar"
     ]
   ],
   "drogodependencia": [
@@ -1135,6 +1153,22 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title2",
       "art-15",
       "Artículo 15. Derecho a la igualdad de trato y no discri"
+    ]
+  ],
+  "drogadiccion": [
+    [
+      "BOE-A-2002-25412",
+      "title2",
+      "art-47",
+      "Artículo 47. Programa de fomento del empleo para el año"
+    ]
+  ],
+  "dragonera": [
+    [
+      "BOE-A-1996-17533",
+      "title3",
+      "art-16",
+      "Artículo 16. Capitalidad y circunscripción de los Regis"
     ]
   ]
 };

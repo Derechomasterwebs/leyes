@@ -39,6 +39,12 @@ window.BOE_SEARCH_SHARDS["ia"] = {
       "title4",
       "art-25",
       "Artículo 25. Ayuda extraordinaria y temporal para sufra"
+    ],
+    [
+      "BOE-A-2022-23048",
+      "title2",
+      "art-6",
+      "Artículo 6. Actividades excluidas."
     ]
   ],
   "ia2023": [
@@ -89,6 +95,14 @@ window.BOE_SEARCH_SHARDS["ia"] = {
       "title7",
       "art-108",
       "Artículo 108. Cesión de rendimientos recaudatorios del "
+    ]
+  ],
+  "ias": [
+    [
+      "BOE-A-1985-26831",
+      "title5",
+      "articulo-cincuenta-y-nueve-participacion-de-las-comunidades-",
+      "Artículo cincuenta y nueve. Participación de las Comuni"
     ]
   ]
 };
