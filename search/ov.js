@@ -287,6 +287,12 @@ window.BOE_SEARCH_SHARDS["ov"] = {
       "title5",
       "art-36",
       "Artículo 36."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-85",
+      "Artículo 85. Integración en el Cuerpo de Profesores de "
     ]
   ],
   "overa": [
@@ -295,6 +301,12 @@ window.BOE_SEARCH_SHARDS["ov"] = {
       "title1",
       "art-1",
       "Artículo 1. Ampliación de la plantilla orgánica del Min"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
     ]
   ],
   "ovinos": [

@@ -334,5 +334,13 @@ window.BOE_SEARCH_SHARDS["fc"] = {
       "art-116",
       "Artículo 116. Porcentajes de pérdidas admisibles en los"
     ]
+  ],
+  "fcl": [
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-20",
+      "Artículo 20. Tasa por prestación de servicios y realiza"
+    ]
   ]
 };

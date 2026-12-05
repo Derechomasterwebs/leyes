@@ -1787,6 +1787,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title3",
       "art-8",
       "Artículo 8. Planes de inversión de distribución y autor"
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title2",
+      "art-5",
+      "Artículo 5. Excepciones a la patentabilidad."
     ]
   ],
   "aisladamente": [
@@ -1915,6 +1921,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title1",
       "art-11",
       "Artículo 11. Compatibilidad."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title29",
+      "art-1452",
+      "Artículo 1452."
     ]
   ],
   "aislada": [
@@ -2373,6 +2385,30 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title5",
       "art-29",
       "Artículo 29. Aprobación de una línea de avales para la "
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title15",
+      "art-374",
+      "Artículo 374."
+    ],
+    [
+      "BOE-A-1999-15353",
+      "title1",
+      "art-17",
+      "Artículo 17. Obligaciones materiales de los distribuido"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title4",
+      "art-61",
+      "Artículo 61. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title2",
+      "art-4",
+      "Artículo 4. Invenciones patentables."
     ]
   ],
   "aisladas": [
@@ -3149,6 +3185,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2024-3792",
+      "title1",
+      "art-9",
+      "Artículo 9. Dirección General de Presupuestos."
     ]
   ],
   "aislamientos": [

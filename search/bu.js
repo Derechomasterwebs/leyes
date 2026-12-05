@@ -3271,6 +3271,30 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title4",
       "art-54",
       "Artículo 54. Comunicación edictal electrónica."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-22",
+      "Artículo 22. Tasa de aproximación."
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title5",
+      "art-36",
+      "Artículo 36. Emisión del informe sobre el estado de la "
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title14",
+      "art-174",
+      "Artículo 174. La Oficina Española como Administración d"
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title16",
+      "art-183",
+      "Artículo 183. Reembolso de las tasas."
     ]
   ],
   "buscan": [
@@ -5283,6 +5307,42 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-8",
       "Artículo 8. Personal de la ITEAF."
+    ],
+    [
+      "BOE-A-1987-9161",
+      "title7",
+      "art-69",
+      "Artículo 69."
+    ],
+    [
+      "BOE-A-1987-9161",
+      "title7",
+      "art-72",
+      "Artículo 72."
+    ],
+    [
+      "BOE-A-1987-9161",
+      "title7",
+      "art-77",
+      "Artículo 77."
+    ],
+    [
+      "BOE-A-1991-13211",
+      "title1",
+      "art-8",
+      "Art. 8.º Relación de las acciones agrupadas."
+    ],
+    [
+      "BOE-A-1991-13211",
+      "title1",
+      "art-10",
+      "Art. 10. Inscripción del nombramiento."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-722",
+      "Artículo 722."
     ]
   ],
   "bulto": [
@@ -5539,6 +5599,180 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-13561",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2010-13561",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones previas."
+    ],
+    [
+      "BOE-A-2010-13561",
+      "title2",
+      "art-3",
+      "Artículo 3. Identificación del título de Técnico Deport"
+    ],
+    [
+      "BOE-A-2010-13561",
+      "title2",
+      "art-4",
+      "Artículo 4. Organización de las enseñanzas conducentes "
+    ],
+    [
+      "BOE-A-2010-13561",
+      "title2",
+      "art-5",
+      "Artículo 5. Especializaciones del título de Técnico Dep"
+    ],
+    [
+      "BOE-A-2010-13561",
+      "title3",
+      "art-6",
+      "Artículo 6. Perfil profesional de los ciclos de grado m"
+    ],
+    [
+      "BOE-A-2010-13561",
+      "title3",
+      "art-7",
+      "Artículo 7. Competencia general del ciclo inicial de gr"
+    ],
+    [
+      "BOE-A-2010-13561",
+      "title3",
+      "art-8",
+      "Artículo 8. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2010-13561",
+      "title3",
+      "art-9",
+      "Artículo 9. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2010-13561",
+      "title3",
+      "art-10",
+      "Artículo 10. Entorno profesional, laboral y deportivo d"
+    ],
+    [
+      "BOE-A-2010-13561",
+      "title3",
+      "art-11",
+      "Artículo 11. Competencia general del ciclo final de gra"
+    ],
+    [
+      "BOE-A-2010-13561",
+      "title3",
+      "art-12",
+      "Artículo 12. Competencias profesionales, personales y s"
+    ],
+    [
+      "BOE-A-2010-13561",
+      "title3",
+      "art-13",
+      "Artículo 13. Entorno profesional, laboral y deportivo d"
+    ],
+    [
+      "BOE-A-2010-13561",
+      "title4",
+      "art-14",
+      "Artículo 14. Estructura de los ciclos inicial y final d"
+    ],
+    [
+      "BOE-A-2010-13561",
+      "title4",
+      "art-15",
+      "Artículo 15. Ratio Profesor/alumno."
+    ],
+    [
+      "BOE-A-2010-13561",
+      "title4",
+      "art-16",
+      "Artículo 16. Módulo de formación práctica."
+    ],
+    [
+      "BOE-A-2010-13561",
+      "title4",
+      "art-18",
+      "Artículo 18. Espacios y equipamientos deportivos."
+    ],
+    [
+      "BOE-A-2010-13561",
+      "title5",
+      "art-19",
+      "Artículo 19. Requisitos generales de acceso a los ciclo"
+    ],
+    [
+      "BOE-A-2010-13561",
+      "title5",
+      "art-20",
+      "Artículo 20. Requisitos de acceso al ciclo inicial de g"
+    ],
+    [
+      "BOE-A-2010-13561",
+      "title5",
+      "art-21",
+      "Artículo 21. Requisito de acceso específico al ciclo in"
+    ],
+    [
+      "BOE-A-2010-13561",
+      "title5",
+      "art-22",
+      "Artículo 22. Efectos y vigencia de las pruebas de carác"
+    ],
+    [
+      "BOE-A-2010-13561",
+      "title5",
+      "art-23",
+      "Artículo 23. Exención de la superación de la prueba de "
+    ],
+    [
+      "BOE-A-2010-13561",
+      "title5",
+      "art-25",
+      "Artículo 25. Composición y perfil del tribunal de la pr"
+    ],
+    [
+      "BOE-A-2010-13561",
+      "title6",
+      "art-27",
+      "Artículo 27. Los requisitos de titulación del profesora"
+    ],
+    [
+      "BOE-A-2010-13561",
+      "title6",
+      "art-28",
+      "Artículo 28. Los requisitos de titulación del Profesora"
+    ],
+    [
+      "BOE-A-2010-13561",
+      "title7",
+      "art-29",
+      "Artículo 29. Acceso a otros estudios."
+    ],
+    [
+      "BOE-A-2010-13561",
+      "title7",
+      "art-30",
+      "Artículo 30. Convalidación de estas enseñanzas."
+    ],
+    [
+      "BOE-A-2010-13561",
+      "title7",
+      "art-31",
+      "Artículo 31. Exención del módulo de formación práctica."
+    ],
+    [
+      "BOE-A-2010-13561",
+      "title7",
+      "art-32",
+      "Artículo 32. Correspondencia formativa de los módulos d"
     ]
   ],
   "bursatil": [
@@ -5759,6 +5993,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-5",
       "Artículo 5. Especificaciones técnicas de los gases licu"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
     ]
   ],
   "bulbos": [
@@ -6611,6 +6851,18 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title5",
       "art-18",
       "Artículo 18. Patrimonio: Régimen jurídico y normas gene"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title9",
+      "art-181",
+      "Artículo 181."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title9",
+      "art-184",
+      "Artículo 184."
     ]
   ],
   "butlleti": [
@@ -6775,6 +7027,36 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-10",
       "Artículo 10. Clasificación de personas trabajadoras."
+    ],
+    [
+      "BOE-A-2010-13561",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones previas."
+    ],
+    [
+      "BOE-A-2010-13561",
+      "title3",
+      "art-7",
+      "Artículo 7. Competencia general del ciclo inicial de gr"
+    ],
+    [
+      "BOE-A-2010-13561",
+      "title3",
+      "art-8",
+      "Artículo 8. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2010-13561",
+      "title3",
+      "art-9",
+      "Artículo 9. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2010-13561",
+      "title3",
+      "art-10",
+      "Artículo 10. Entorno profesional, laboral y deportivo d"
     ]
   ],
   "buscada": [
@@ -7049,6 +7331,18 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title4",
       "art-235",
       "Artículo 235. De las operaciones de entrada en la zona "
+    ],
+    [
+      "BOE-A-2024-11776",
+      "title2",
+      "art-4",
+      "Artículo 4. Efectos sobre la responsabilidad penal."
+    ],
+    [
+      "BOE-A-2024-11776",
+      "title3",
+      "art-11",
+      "Artículo 11. Procedimiento en el ámbito penal."
     ]
   ],
   "burgos": [
@@ -7111,6 +7405,24 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-10",
       "Artículo 10. Demarcaciones de los Juzgados Togados Mili"
+    ],
+    [
+      "BOE-A-1987-9161",
+      "title2",
+      "art-5",
+      "Artículo 5.º"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-92",
+      "Artículo 92. Declaración de urgente ocupación de determ"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
     ]
   ],
   "burlon": [
@@ -7155,6 +7467,60 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title5",
       "art-15",
       "Artículo 15. Balizamiento."
+    ],
+    [
+      "BOE-A-2010-13561",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones previas."
+    ],
+    [
+      "BOE-A-2010-13561",
+      "title3",
+      "art-8",
+      "Artículo 8. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2010-13561",
+      "title3",
+      "art-10",
+      "Artículo 10. Entorno profesional, laboral y deportivo d"
+    ],
+    [
+      "BOE-A-2010-13561",
+      "title3",
+      "art-11",
+      "Artículo 11. Competencia general del ciclo final de gra"
+    ],
+    [
+      "BOE-A-2010-13561",
+      "title3",
+      "art-12",
+      "Artículo 12. Competencias profesionales, personales y s"
+    ],
+    [
+      "BOE-A-2010-13561",
+      "title3",
+      "art-13",
+      "Artículo 13. Entorno profesional, laboral y deportivo d"
+    ],
+    [
+      "BOE-A-2010-13561",
+      "title4",
+      "art-14",
+      "Artículo 14. Estructura de los ciclos inicial y final d"
+    ],
+    [
+      "BOE-A-2010-13561",
+      "title5",
+      "art-21",
+      "Artículo 21. Requisito de acceso específico al ciclo in"
+    ],
+    [
+      "BOE-A-2010-13561",
+      "title5",
+      "art-23",
+      "Artículo 23. Exención de la superación de la prueba de "
     ]
   ],
   "bucle": [
@@ -7181,6 +7547,18 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title3",
       "art-98",
       "Artículo 98. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2011-5714",
+      "title3",
+      "art-4",
+      "Artículo 4. Mesas electorales, apoyos complementarios e"
+    ],
+    [
+      "BOE-A-2007-6239",
+      "title2",
+      "art-8",
+      "Artículo 8. Configuración de los puestos de atención."
     ]
   ],
   "burocraticos": [
@@ -7245,6 +7623,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title3",
       "art-107",
       "Artículo 107. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2007-6239",
+      "title2",
+      "art-7",
+      "Artículo 7. Señalización interior accesible."
     ]
   ],
   "buscara": [
@@ -7265,6 +7649,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title6",
       "art-102",
       "Artículo 102. Intervención coordinada con otras institu"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title8",
+      "art-172-ter",
+      "Artículo 172 ter."
     ]
   ],
   "buzon": [
@@ -7293,6 +7683,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title3",
       "art-28-ter",
       "Artículo 28 ter. Medidas para garantizar el derecho a l"
+    ],
+    [
+      "BOE-A-2022-14630",
+      "title8",
+      "art-55",
+      "Artículo 55. Completa recuperación y garantías de no re"
     ]
   ],
   "bullying": [
@@ -7501,6 +7897,38 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-6",
       "Artículo 6. Licenciados sanitarios."
+    ]
+  ],
+  "bufete": [
+    [
+      "BOE-A-2026-15030",
+      "title3",
+      "art-14",
+      "Artículo 14. Adscripción a una Organización Territorial"
+    ]
+  ],
+  "butanos": [
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ]
+  ],
+  "bup": [
+    [
+      "BOE-A-2001-24965",
+      "title3",
+      "art-47",
+      "Artículo 47. Creación de Escalas de técnicos especialis"
+    ]
+  ],
+  "budapest": [
+    [
+      "BOE-A-2015-8328",
+      "title5",
+      "art-27",
+      "Artículo 27. Descripción de la Invención."
     ]
   ]
 };

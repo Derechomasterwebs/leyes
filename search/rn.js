@@ -50,5 +50,13 @@ window.BOE_SEARCH_SHARDS["rn"] = {
       "art-2",
       "Artículo 2. Definiciones."
     ]
+  ],
+  "rnav": [
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-20",
+      "Artículo 20. Tasa por prestación de servicios y realiza"
+    ]
   ]
 };

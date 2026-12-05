@@ -59,6 +59,24 @@ window.BOE_SEARCH_SHARDS["ji"] = {
       "title5",
       "art-27",
       "Artículo 27. Exención de la superación de la prueba de "
+    ],
+    [
+      "BOE-A-2010-13563",
+      "title3",
+      "art-6",
+      "Artículo 6. Competencia general del ciclo de grado supe"
+    ],
+    [
+      "BOE-A-2010-13563",
+      "title3",
+      "art-7",
+      "Artículo 7. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2010-13563",
+      "title4",
+      "art-9",
+      "Artículo 9. Estructura de ciclo de grado superior en hí"
     ]
   ],
   "jinetes": [
@@ -103,6 +121,12 @@ window.BOE_SEARCH_SHARDS["ji"] = {
       "title5",
       "art-27",
       "Artículo 27. Exención de la superación de la prueba de "
+    ],
+    [
+      "BOE-A-2010-13563",
+      "title3",
+      "art-7",
+      "Artículo 7. Competencias profesionales, personales y so"
     ]
   ],
   "jijona": [

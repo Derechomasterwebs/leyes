@@ -1779,6 +1779,18 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title1",
       "art-7",
       "Artículo 7. Vocales."
+    ],
+    [
+      "BOE-A-2018-14803",
+      "title2",
+      "art-8",
+      "Artículo 8. Criterios de admisibilidad."
+    ],
+    [
+      "BOE-A-2018-14803",
+      "title2",
+      "art-10",
+      "Artículo 10. Criterios de prioridad."
     ]
   ],
   "jornadas": [
@@ -2285,6 +2297,30 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title3",
       "art-13",
       "Artículo 13. Dedicación exclusiva al cargo."
+    ],
+    [
+      "BOE-A-2017-12663",
+      "title2",
+      "art-2-ter",
+      "Artículo 2 ter. Intensidad de ayuda y cofinanciación."
+    ],
+    [
+      "BOE-A-1996-4997",
+      "title2",
+      "art-6",
+      "Artículo 6. Centro de Información Administrativa."
+    ],
+    [
+      "BOE-A-2026-15030",
+      "title5",
+      "art-42",
+      "Artículo 42. Competencias."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title2",
+      "art-33",
+      "Artículo 33. Jornada de trabajo y descansos en los buqu"
     ]
   ],
   "joven": [
@@ -2457,6 +2493,12 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title6",
       "art-82",
       "Artículo 82. Armonización de la normativa del Impuesto "
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1044",
+      "Artículo 1044."
     ]
   ],
   "joyeria": [
@@ -2509,6 +2551,12 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title1",
       "art-2",
       "Artículo 2. Duración de los programas de apoyo."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-22",
+      "Artículo 22. Tasa de aproximación."
     ]
   ],
   "jose": [
@@ -2579,6 +2627,12 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-de-enjuiciamiento-cr",
       "Artículo segundo. Modificación de la Ley de Enjuiciamie"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title31",
+      "art-1593",
+      "Artículo 1593."
     ]
   ],
   "jornal": [
@@ -2637,6 +2691,22 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title15",
       "art-24-11",
       "Artículo 24. Sistema Marina Baja."
+    ]
+  ],
+  "jornaleros": [
+    [
+      "BOE-A-1889-4763",
+      "title43",
+      "art-1967",
+      "Artículo 1967."
+    ]
+  ],
+  "jojoba": [
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
     ]
   ]
 };

@@ -1967,6 +1967,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title6",
       "art-33",
       "Artículo 33. De las embarcaciones de las escuelas."
+    ],
+    [
+      "BOE-A-2011-12632",
+      "title3",
+      "art-13",
+      "Artículo 13. Entorno profesional, laboral y deportivo d"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-25",
+      "Artículo 25. Tasas por los Servicios de Inspección y Co"
     ]
   ],
   "nacional": [
@@ -2925,6 +2937,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-9",
       "Artículo 9. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title15",
+      "art-371",
+      "Artículo 371."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title20",
+      "art-553",
+      "Artículo 553."
     ]
   ],
   "nauticas": [
@@ -3197,6 +3221,30 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title7",
       "art-35",
       "Artículo 35. Requisitos de las habilitaciones."
+    ],
+    [
+      "BOE-A-2010-13564",
+      "title3",
+      "art-10",
+      "Artículo 10. Entorno profesional, laboral y deportivo d"
+    ],
+    [
+      "BOE-A-2010-13564",
+      "title3",
+      "art-13",
+      "Artículo 13. Entorno profesional, laboral y deportivo d"
+    ],
+    [
+      "BOE-A-2010-13564",
+      "title3",
+      "art-16",
+      "Artículo 16. Entorno profesional, laboral y deportivo d"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
     ]
   ],
   "navegaciones": [
@@ -3403,6 +3451,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-15",
       "Artículo 15. Reglas generales sobre la realización de l"
+    ],
+    [
+      "BOE-A-2010-13564",
+      "title3",
+      "art-8",
+      "Artículo 8. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2010-13564",
+      "title3",
+      "art-12",
+      "Artículo 12. Competencias profesionales, personales y s"
     ]
   ],
   "nacionales": [
@@ -4685,6 +4745,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "articulo-cuatro-pagos-fraccionados-de-las-entidades-inscrita",
       "Artículo cuatro. Pagos fraccionados de las entidades in"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-17",
+      "Artículo 17. Tasa por actuaciones de los Registros de b"
     ]
   ],
   "naviera": [
@@ -4849,6 +4921,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-68",
       "Artículo 68. Procedimiento para el reconocimiento de lo"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
     ]
   ],
   "navales": [
@@ -4971,6 +5049,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-23",
       "Artículo 23. Subdirección General de Sistemas Navales."
+    ],
+    [
+      "BOE-A-2024-26931",
+      "title1",
+      "art-4",
+      "Artículo 4. Servicios de alquiler de alojamientos de co"
     ]
   ],
   "naturaleza": [
@@ -5929,6 +6013,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title7",
       "art-66",
       "Artículo 66. Secretaría de la Comisión."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title9",
+      "art-181",
+      "Artículo 181."
     ]
   ],
   "naviero": [
@@ -6117,6 +6207,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title9",
       "art-103",
       "Artículo 103. Infracciones graves."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-26",
+      "Artículo 26."
     ]
   ],
   "nacionalidad": [
@@ -7515,6 +7611,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-134",
       "Artículo 134. Especialidades del procedimiento iniciado"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title43",
+      "art-1956",
+      "Artículo 1956."
     ]
   ],
   "naufragados": [
@@ -7635,6 +7737,24 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-44",
       "Art. 44. Exenciones."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title9",
+      "art-194",
+      "Artículo 194."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-731",
+      "Artículo 731."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title36",
+      "art-1781",
+      "Artículo 1781."
     ]
   ],
   "navegable": [
@@ -7661,6 +7781,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-9",
       "Artículo 9. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title15",
+      "art-372",
+      "Artículo 372."
     ]
   ],
   "navegar": [
@@ -7839,6 +7965,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-2",
       "Artículo 2. Identificación de los títulos de Técnico De"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-25",
+      "Artículo 25. Tasas por los Servicios de Inspección y Co"
     ]
   ],
   "nacimiento": [
@@ -10049,6 +10181,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-32",
       "Artículo 32. Mecanismos de colaboración con las adminis"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación de las Leyes 20/1991, de 7 de"
     ]
   ],
   "navidad": [
@@ -10363,6 +10501,66 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-65",
       "Artículo 65. Nacimiento y efectividad del derecho de as"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title2",
+      "art-17",
+      "Artículo 17."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title2",
+      "art-20",
+      "Artículo 20."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title2",
+      "art-22",
+      "Artículo 22."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title2",
+      "art-24",
+      "Artículo 24."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title3",
+      "art-29",
+      "Artículo 29."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title3",
+      "art-31",
+      "Artículo 31."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title6",
+      "art-117",
+      "Artículo 117."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title15",
+      "art-357",
+      "Artículo 357."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-962",
+      "Artículo 962."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title3",
+      "art-32",
+      "Artículo 32. Acumulación de procesos relativos a la ext"
     ]
   ],
   "nacion": [
@@ -10905,6 +11103,60 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
       "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
+    ],
+    [
+      "BOE-A-1992-17363",
+      "title3",
+      "art-12",
+      "Artículo 12. Reglamentos de Seguridad."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-732",
+      "Artículo 732."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-733",
+      "Artículo 733."
+    ],
+    [
+      "BOE-A-2014-12588",
+      "title2",
+      "art-8",
+      "Artículo 8. Proceso de declaración."
+    ],
+    [
+      "BOE-A-2014-12588",
+      "title2",
+      "art-12",
+      "Artículo 12. Pérdida de la condición."
+    ],
+    [
+      "BOE-A-2014-12588",
+      "title4",
+      "art-20",
+      "Artículo 20. Los Planes Rectores de Uso y Gestión."
+    ],
+    [
+      "BOE-A-2014-12588",
+      "title5",
+      "art-21",
+      "Artículo 21. La gestión de los parques nacionales."
+    ],
+    [
+      "BOE-A-2007-13409",
+      "title3",
+      "art-22",
+      "Artículo 22. Consejo del Trabajo Autónomo."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-101",
+      "Artículo 101. Modificación del texto refundido de la Le"
     ]
   ],
   "natos": [
@@ -11063,6 +11315,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-15",
       "Artículo 15. El Comité de Dirección."
+    ],
+    [
+      "BOE-A-2005-1843",
+      "title1",
+      "art-11",
+      "Artículo 11. Duración del mandato."
+    ],
+    [
+      "BOE-A-2026-15030",
+      "title4",
+      "art-29",
+      "Artículo 29. Composición."
     ]
   ],
   "nauticos": [
@@ -11161,6 +11425,24 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-19",
       "Artículo 19. Prácticas reglamentarias de navegación a v"
+    ],
+    [
+      "BOE-A-2010-13564",
+      "title3",
+      "art-8",
+      "Artículo 8. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2010-13564",
+      "title3",
+      "art-12",
+      "Artículo 12. Competencias profesionales, personales y s"
+    ],
+    [
+      "BOE-A-2010-13564",
+      "title3",
+      "art-15",
+      "Artículo 15. Competencias profesionales, personales y s"
     ]
   ],
   "naciones": [
@@ -11571,6 +11853,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-8",
       "Artículo 8. Dirección General de Cooperación Jurídica I"
+    ],
+    [
+      "BOE-A-2024-11776",
+      "title1",
+      "art-2",
+      "Artículo 2. Exclusiones."
     ]
   ],
   "navarra": [
@@ -12347,6 +12635,24 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title7",
       "art-81",
       "Artículo 81. Participación de las provincias, Comunidad"
+    ],
+    [
+      "BOE-A-2024-3792",
+      "title1",
+      "art-3",
+      "Artículo 3. Secretaría General de Financiación Autonómi"
+    ],
+    [
+      "BOE-A-2024-3792",
+      "title1",
+      "art-4",
+      "Artículo 4. Dirección General de Estabilidad Presupuest"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-92",
+      "Artículo 92. Declaración de urgente ocupación de determ"
     ]
   ],
   "navarros": [
@@ -12461,6 +12767,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title6",
       "art-89",
       "Artículo 89. Tripulantes con funciones de asistencia al"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title1",
+      "art-9",
+      "Artículo 9."
     ]
   ],
   "nacientes": [
@@ -12795,6 +13107,60 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title12",
       "art-115",
       "Artículo 115. Órganos de selección."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title8",
+      "art-175",
+      "Artículo 175."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title15",
+      "art-349",
+      "Artículo 349."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title17",
+      "art-414",
+      "Artículo 414."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-493",
+      "Artículo 493."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title20",
+      "art-590",
+      "Artículo 590."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-991",
+      "Artículo 991."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title26",
+      "art-1105",
+      "Artículo 1105."
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-18",
+      "Artículo 18. Obligaciones de los titulares de las insta"
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title8",
+      "art-88",
+      "Artículo 88. Ofrecimiento de licencias de pleno derecho"
     ]
   ],
   "nace": [
@@ -12935,6 +13301,36 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
       "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title17",
+      "art-412",
+      "Artículo 412."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title26",
+      "art-1095",
+      "Artículo 1095."
+    ],
+    [
+      "BOE-A-2024-26931",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación de las Leyes 20/1991, de 7 de"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-98",
+      "Artículo 98. Juicio de suficiencia de la representación"
     ]
   ],
   "navegado": [
@@ -13083,6 +13479,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title7",
       "art-88",
       "Artículo 88. Retenciones a practicar a los municipios e"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title3",
+      "art-29",
+      "Artículo 29."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-960",
+      "Artículo 960."
     ]
   ],
   "nave": [
@@ -13199,6 +13607,30 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-21",
       "Art. 21."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title5",
+      "art-52",
+      "Artículo 52."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title9",
+      "art-194",
+      "Artículo 194."
+    ],
+    [
+      "BOE-A-2007-13409",
+      "title4",
+      "art-26",
+      "Artículo 26. Acción protectora."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-25",
+      "Artículo 25. Tasas por los Servicios de Inspección y Co"
     ]
   ],
   "nacidos": [
@@ -13369,6 +13801,54 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-111",
       "Artículo 111. Subsidio especial por maternidad o patern"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title1",
+      "art-14",
+      "Artículo 14."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title2",
+      "art-17",
+      "Artículo 17."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title2",
+      "art-24",
+      "Artículo 24."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title6",
+      "art-116",
+      "Artículo 116."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title15",
+      "art-357",
+      "Artículo 357."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-627",
+      "Artículo 627."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title29",
+      "art-1519",
+      "Artículo 1519."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title2",
+      "art-34",
+      "Artículo 34. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "nacionalizado": [
@@ -13485,6 +13965,30 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-5",
       "Artículo 5. Prohibición de venta de alimentos y bebidas"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title15",
+      "art-370",
+      "Artículo 370."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title15",
+      "art-372",
+      "Artículo 372."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title20",
+      "art-552",
+      "Artículo 552."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title43",
+      "art-1944",
+      "Artículo 1944."
     ]
   ],
   "nazcan": [
@@ -13523,6 +14027,36 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-113",
       "Artículo 113. Cuantía del subsidio."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title17",
+      "art-407",
+      "Artículo 407."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title17",
+      "art-408",
+      "Artículo 408."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title18",
+      "art-443",
+      "Artículo 443."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title26",
+      "art-1092",
+      "Artículo 1092."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title2",
+      "art-34",
+      "Artículo 34. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "nacionalizacion": [
@@ -13605,6 +14139,96 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-34",
       "Artículo 34. Informes sobre asuntos del servicio."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title1",
+      "art-9",
+      "Artículo 9."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title3",
+      "art-39",
+      "Artículo 39."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title6",
+      "art-121",
+      "Artículo 121."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title10",
+      "art-229",
+      "Artículo 229."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title15",
+      "art-383",
+      "Artículo 383."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-489",
+      "Artículo 489."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-527",
+      "Artículo 527."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-792",
+      "Artículo 792."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-878",
+      "Artículo 878."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title26",
+      "art-1224",
+      "Artículo 1224."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title29",
+      "art-1475",
+      "Artículo 1475."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title29",
+      "art-1478",
+      "Artículo 1478."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title29",
+      "art-1530",
+      "Artículo 1530."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title31",
+      "art-1574",
+      "Artículo 1574."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-98",
+      "Artículo 98. Juicio de suficiencia de la representación"
     ]
   ],
   "narraran": [
@@ -13815,6 +14439,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-16",
       "Artículo 16. Plan estatal para el control de la legalid"
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title5",
+      "art-23",
+      "Artículo 23. Requisitos de la solicitud."
     ]
   ],
   "nacen": [
@@ -13829,6 +14459,48 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-20",
       "Artículo 20. Fuentes de las obligaciones."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title1",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title17",
+      "art-415",
+      "Artículo 415."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title26",
+      "art-1089",
+      "Artículo 1089."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title26",
+      "art-1091",
+      "Artículo 1091."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title29",
+      "art-1472",
+      "Artículo 1472."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title35",
+      "art-1742",
+      "Artículo 1742."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title36",
+      "art-1764",
+      "Artículo 1764."
     ]
   ],
   "naceran": [
@@ -14073,6 +14745,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-26",
       "Artículo 26. Autonomía de los centros de enseñanzas art"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
     ]
   ],
   "nasas": [
@@ -14125,6 +14803,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title8",
       "art-23-2",
       "Artículo 23. Condiciones de la circulación."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
     ]
   ],
   "narrajera": [
@@ -14211,6 +14895,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title22",
       "art-26-3",
       "Artículo 26. Vertidos domésticos de escasa entidad."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-25",
+      "Artículo 25. Tasas por los Servicios de Inspección y Co"
     ]
   ],
   "nazantini": [
@@ -14475,6 +15165,36 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-29",
       "Artículo 29. Requisitos de acceso específicos a los cic"
+    ],
+    [
+      "BOE-A-2011-12721",
+      "title3",
+      "art-8",
+      "Artículo 8. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2011-12632",
+      "title3",
+      "art-7",
+      "Artículo 7. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2011-12632",
+      "title3",
+      "art-8",
+      "Artículo 8. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2011-12632",
+      "title3",
+      "art-12",
+      "Artículo 12. Relación de cualificaciones y unidades de "
+    ],
+    [
+      "BOE-A-2011-12632",
+      "title5",
+      "art-21",
+      "Artículo 21. Requisitos de acceso específicos al ciclo "
     ]
   ],
   "naturalizado": [
@@ -14515,6 +15235,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title8",
       "art-37",
       "Artículo 37. Atención a personas con discapacidad."
+    ],
+    [
+      "BOE-A-2026-16550",
+      "title7",
+      "art-24",
+      "Artículo 24. Accesibilidad y lenguaje claro, inclusivo "
     ]
   ],
   "narcoticas": [
@@ -14771,6 +15497,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-25",
       "Artículo 25. Derogación parcial de los anejos de la Ord"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
     ]
   ],
   "naturally": [
@@ -14829,6 +15561,94 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-33",
       "Artículo 33. Cuerpo de Ingenieros de la Armada."
+    ]
+  ],
+  "navios": [
+    [
+      "BOE-A-1889-4763",
+      "title1",
+      "art-11",
+      "Artículo 11."
+    ]
+  ],
+  "nacer": [
+    [
+      "BOE-A-1889-4763",
+      "title1",
+      "art-14",
+      "Artículo 14."
+    ]
+  ],
+  "naufragada": [
+    [
+      "BOE-A-1889-4763",
+      "title9",
+      "art-194",
+      "Artículo 194."
+    ]
+  ],
+  "naciere": [
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-964",
+      "Artículo 964."
+    ]
+  ],
+  "naturaliza": [
+    [
+      "BOE-A-2022-14630",
+      "title3",
+      "art-9",
+      "Artículo 9. Campañas institucionales de prevención e in"
+    ]
+  ],
+  "napas": [
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ]
+  ],
+  "nabos": [
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ]
+  ],
+  "nabina": [
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ]
+  ],
+  "navas": [
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-92",
+      "Artículo 92. Declaración de urgente ocupación de determ"
+    ]
+  ],
+  "nava": [
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
+    ]
+  ],
+  "najerilla": [
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
     ]
   ]
 };

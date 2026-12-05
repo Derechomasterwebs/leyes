@@ -5747,6 +5747,60 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title6",
       "art-66",
       "Artículo 66. Colaboración de los particulares."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title26",
+      "art-1176",
+      "Artículo 1176."
+    ],
+    [
+      "BOE-A-1999-15353",
+      "title3",
+      "art-52",
+      "Artículo 52. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1999-15353",
+      "title3",
+      "art-58",
+      "Artículo 58. Infracciones leves."
+    ],
+    [
+      "BOE-A-1999-15353",
+      "title3",
+      "art-62",
+      "Artículo 62. Infracciones leves."
+    ],
+    [
+      "BOE-A-1999-15353",
+      "title3",
+      "art-64",
+      "Artículo 64. Infracciones leves de sujetos no autorizad"
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title6",
+      "art-59",
+      "Artículo 59. Prohibición de explotación directa de la i"
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title8",
+      "art-87",
+      "Artículo 87. Licencias de pleno derecho."
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title8",
+      "art-88",
+      "Artículo 88. Ofrecimiento de licencias de pleno derecho"
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title8",
+      "art-89",
+      "Artículo 89. Obtención de licencias de pleno derecho."
     ]
   ],
   "oficiales": [
@@ -8863,6 +8917,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-26",
       "Artículo 26. Garantías exigibles para la autorización d"
+    ],
+    [
+      "BOE-A-1996-4997",
+      "title2",
+      "art-9",
+      "Artículo 9. Oficinas de información y atención al ciuda"
     ]
   ],
   "ofertados": [
@@ -9051,6 +9111,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-8",
       "Artículo 8. Condiciones y requisitos para la creación y"
+    ],
+    [
+      "BOE-A-2008-745",
+      "title7",
+      "art-45",
+      "Artículo 45. Memoria descriptiva de actividades."
     ]
   ],
   "oficina": [
@@ -10357,6 +10423,30 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-13",
       "Artículo 13. Dirección de atención a víctimas de discri"
+    ],
+    [
+      "BOE-A-2026-16550",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2026-16550",
+      "title3",
+      "art-13",
+      "Artículo 13. La Subdirección General para la Asistencia"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-6",
+      "Artículo 6. Sustitución de los umbrales fijados en ecus"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación de las Leyes 20/1991, de 7 de"
     ]
   ],
   "ofertan": [
@@ -10469,6 +10559,30 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-13",
       "Artículo 13. La Carpeta en el ámbito de la Administraci"
+    ],
+    [
+      "BOE-A-1996-4997",
+      "title1",
+      "art-2",
+      "Artículo 2. La información general."
+    ],
+    [
+      "BOE-A-1996-4997",
+      "title2",
+      "art-10",
+      "Artículo 10. Colaboración entre Administraciones públic"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1400",
+      "Artículo 1400."
+    ],
+    [
+      "BOE-A-2022-14630",
+      "title5",
+      "art-34",
+      "Artículo 34. Derecho a la información."
     ]
   ],
   "ofertadas": [
@@ -11413,6 +11527,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title27",
+      "art-1306",
+      "Artículo 1306."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title29",
+      "art-1505",
+      "Artículo 1505."
     ]
   ],
   "ofensas": [
@@ -12029,6 +12155,36 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-75",
       "Artículo 75. Submódulo de riesgo de renta variable basa"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title20",
+      "art-545",
+      "Artículo 545."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title32",
+      "art-1637",
+      "Artículo 1637."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title7",
+      "art-89",
+      "Artículo 89. Documentación del acto de juicio."
+    ],
+    [
+      "BOE-A-2022-23046",
+      "title7",
+      "art-27",
+      "Artículo 27. Suspensiones de pagos."
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title6",
+      "art-60",
+      "Artículo 60. Prohibición de explotación indirecta de la"
     ]
   ],
   "ofrecida": [
@@ -12289,6 +12445,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-14",
       "Artículo 14. Requerimiento previo."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title26",
+      "art-1185",
+      "Artículo 1185."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-121",
+      "Artículo 121. Plazo de ejercicio de la acción. Carga de"
+    ],
+    [
+      "BOE-A-2024-26931",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "ofrecen": [
@@ -12657,6 +12831,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-61",
       "Artículo 61. Efectos de las actuaciones por videoconfer"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title8",
+      "art-178",
+      "Artículo 178."
+    ],
+    [
+      "BOE-A-2022-23046",
+      "title5",
+      "art-16",
+      "Artículo 16. Procedimiento de liquidación financiera."
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title15",
+      "art-176",
+      "Artículo 176. Agentes de la Propiedad Industrial."
     ]
   ],
   "oferentes": [
@@ -12695,6 +12887,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title10",
       "art-192",
       "Artículo 192. Contenido de las proposiciones."
+    ],
+    [
+      "BOE-A-2022-23046",
+      "title5",
+      "art-21",
+      "Artículo 21. Procedimiento del almacenamiento público."
     ]
   ],
   "ofrecera": [
@@ -12925,6 +13123,36 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-12",
       "Artículo 12. Punto de Acceso General de la Administraci"
+    ],
+    [
+      "BOE-A-2026-16550",
+      "title7",
+      "art-24",
+      "Artículo 24. Accesibilidad y lenguaje claro, inclusivo "
+    ],
+    [
+      "BOE-A-2022-14630",
+      "title2",
+      "art-5",
+      "Artículo 5. Órgano responsable."
+    ],
+    [
+      "BOE-A-2011-14252",
+      "title5",
+      "art-23",
+      "Artículo 23. Requisitos relativos a las autoridades not"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title2",
+      "art-24",
+      "Artículo 24. Pago de prestaciones por el Fondo de Garan"
+    ],
+    [
+      "BOE-A-2022-23046",
+      "title8",
+      "art-31",
+      "Artículo 31. Funciones de las autoridades regionales de"
     ]
   ],
   "ofertado": [
@@ -13107,6 +13335,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-9",
       "Artículo 9. Contenido de los módulos de enseñanza depor"
+    ],
+    [
+      "BOE-A-1999-15353",
+      "title2",
+      "art-35",
+      "Artículo 35. Reglas generales para la provisión de expe"
     ]
   ],
   "ofreceran": [
@@ -13289,6 +13523,30 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-15",
       "Artículo 15. Denuncia."
+    ],
+    [
+      "BOE-A-2007-6239",
+      "title3",
+      "art-12",
+      "Artículo 12. Disponibilidad de documentos e impresos."
+    ],
+    [
+      "BOE-A-2022-14630",
+      "title3",
+      "art-12",
+      "Artículo 12. Prevención y sensibilización en el ámbito "
+    ],
+    [
+      "BOE-A-2022-14630",
+      "title3",
+      "art-13",
+      "Artículo 13. Prevención y sensibilización en la Adminis"
+    ],
+    [
+      "BOE-A-2022-23046",
+      "title3",
+      "art-9",
+      "Artículo 9. Organismos pagadores."
     ]
   ],
   "ofreciera": [
@@ -13625,6 +13883,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-22",
       "Artículo 22. Resolución del procedimiento."
+    ],
+    [
+      "BOE-A-2024-26931",
+      "title1",
+      "art-6",
+      "Artículo 6. Obligaciones de las plataformas en línea de"
+    ],
+    [
+      "BOE-A-2024-26931",
+      "title1",
+      "art-7",
+      "Artículo 7. Ventanilla Única Digital de Arrendamientos."
     ]
   ],
   "oficinales": [
@@ -13717,6 +13987,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación de las Leyes 20/1991, de 7 de"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-94",
+      "Artículo 94. Modificación de la Ley 25/1990, de 20 de d"
     ]
   ],
   "oferte": [
@@ -13875,6 +14157,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title6",
       "art-58",
       "Artículo 58. Competencias en el orden penal."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-756",
+      "Artículo 756."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-856",
+      "Artículo 856."
     ]
   ],
   "ofensivas": [
@@ -13895,6 +14189,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-20",
       "Artículo 20. Requisito de acceso específico al ciclo in"
+    ],
+    [
+      "BOE-A-2021-18141",
+      "title3",
+      "art-11",
+      "Artículo 11. Competencias profesionales, personales y s"
     ]
   ],
   "ofertarse": [
@@ -13957,6 +14257,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-2",
       "Artículo 2. Procesos de estabilización de empleo tempor"
+    ],
+    [
+      "BOE-A-2017-12663",
+      "title3",
+      "art-28",
+      "Artículo 28. Requisitos para optar a la ayuda."
     ]
   ],
   "oficios": [
@@ -14109,6 +14415,30 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-6",
       "Artículo 6. Transmisión, difusión y promoción."
+    ],
+    [
+      "BOE-A-1987-9161",
+      "title2",
+      "art-4",
+      "Artículo 4.º"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title14",
+      "art-336",
+      "Artículo 336."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title43",
+      "art-1967",
+      "Artículo 1967."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title4",
+      "art-62",
+      "Artículo 62. Competencia del letrado o letrada de la Ad"
     ]
   ],
   "ofimaticos": [
@@ -14179,6 +14509,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-14",
       "Artículo 14. Dirección General de Servicios."
+    ],
+    [
+      "BOE-A-2024-3792",
+      "title1",
+      "art-12",
+      "Artículo 12. Subsecretaría de Hacienda."
     ]
   ],
   "oferente": [
@@ -14361,6 +14697,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-76",
       "Artículo 76. Información estadística."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title27",
+      "art-1262",
+      "Artículo 1262."
+    ],
+    [
+      "BOE-A-2022-23046",
+      "title5",
+      "art-21",
+      "Artículo 21. Procedimiento del almacenamiento público."
     ]
   ],
   "ofreciese": [
@@ -14375,6 +14723,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "articulo-decimoquinto-modificacion-de-la-ley-1-2000-de-7-de-",
       "Artículo decimoquinto. Modificación de la Ley 1/2000, d"
+    ],
+    [
+      "BOE-A-1999-15353",
+      "title1",
+      "art-11",
+      "Artículo 11. Actividades promocionales."
     ]
   ],
   "ofrecio": [
@@ -14389,6 +14743,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title19",
       "art-670",
       "Artículo 670. Aprobación del remate. Pago. Adjudicación"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title30",
+      "art-1539",
+      "Artículo 1539."
     ]
   ],
   "ofreciendo": [
@@ -14511,6 +14871,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title8",
       "art-36",
       "Artículo 36. Accesibilidad y lenguaje sencillo y no sex"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title40",
+      "art-1862",
+      "Artículo 1862."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title7",
+      "art-85",
+      "Artículo 85. Celebración del juicio."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title12",
+      "art-210",
+      "Artículo 210. Interposición del recurso."
     ]
   ],
   "ofrecerla": [
@@ -14741,6 +15119,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-35",
       "Artículo 35."
+    ],
+    [
+      "BOE-A-2018-13186",
+      "title3",
+      "art-8",
+      "Artículo 8. Subsanación de las declaraciones y causas d"
     ]
   ],
   "ofreceria": [
@@ -14841,6 +15225,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title6",
       "art-66",
       "Artículo 66. Colaboración de los particulares."
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title8",
+      "art-88",
+      "Artículo 88. Ofrecimiento de licencias de pleno derecho"
     ]
   ],
   "ofrecerlos": [
@@ -14895,6 +15285,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-51",
       "Artículo 51. Oficina de Información y Asistencia a las "
+    ],
+    [
+      "BOE-A-2026-15030",
+      "title9",
+      "art-61",
+      "Artículo 61. Tipificación de las infracciones."
     ]
   ],
   "oftalmologo": [
@@ -14919,6 +15315,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-7",
       "Artículo 7. Faltas graves."
+    ],
+    [
+      "BOE-A-2015-12777",
+      "title2",
+      "art-4",
+      "Artículo 4. Especializaciones del título de Técnico Dep"
     ]
   ],
   "ofreciesen": [
@@ -14951,6 +15353,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-11",
       "Artículo 11."
+    ],
+    [
+      "BOE-A-1992-24855",
+      "title1",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "ofertando": [
@@ -14959,6 +15367,30 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-125",
       "Artículo 125. Deber particular de información en los se"
+    ]
+  ],
+  "ofensor": [
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-856",
+      "Artículo 856."
+    ]
+  ],
+  "ofreciendose": [
+    [
+      "BOE-A-1889-4763",
+      "title32",
+      "art-1619",
+      "Artículo 1619."
+    ]
+  ],
+  "oficioso": [
+    [
+      "BOE-A-1889-4763",
+      "title41",
+      "art-1889",
+      "Artículo 1889."
     ]
   ]
 };

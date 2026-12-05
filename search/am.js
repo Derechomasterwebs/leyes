@@ -7003,6 +7003,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-25",
       "Artículo 25. Comisión Nacional de Zootecnia."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title5",
+      "art-92",
+      "Artículo 92."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-756",
+      "Artículo 756."
+    ],
+    [
+      "BOE-A-2024-11776",
+      "title1",
+      "art-2",
+      "Artículo 2. Exclusiones."
     ]
   ],
   "ampararse": [
@@ -7349,6 +7367,30 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-37",
       "Artículo 37. Efectos de la moratoria."
+    ],
+    [
+      "BOE-A-2008-745",
+      "title4",
+      "art-21",
+      "Artículo 21. Condiciones para el arrendamiento de biene"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title7",
+      "art-85",
+      "Artículo 85. Celebración del juicio."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title7",
+      "art-101",
+      "Artículo 101. Proceso monitorio."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title2",
+      "art-34",
+      "Artículo 34. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "ambientales": [
@@ -9533,6 +9575,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-16",
       "Artículo 16. Reconocimiento y mantenimiento del derecho"
+    ],
+    [
+      "BOE-A-2022-23046",
+      "title5",
+      "art-21",
+      "Artículo 21. Procedimiento del almacenamiento público."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-114",
+      "Artículo 114. Constatación fehaciente de hechos relacio"
     ]
   ],
   "ampliar": [
@@ -10261,6 +10315,42 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title6",
       "art-212",
       "Artículo 212. Situaciones adversas excepcionales y cont"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-905",
+      "Artículo 905."
+    ],
+    [
+      "BOE-A-2018-14803",
+      "title2",
+      "art-6",
+      "Artículo 6. Autorizaciones para nuevas plantaciones."
+    ],
+    [
+      "BOE-A-2018-14803",
+      "title2",
+      "art-16",
+      "Artículo 16. Autorizaciones para replantación anticipad"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title5",
+      "art-64",
+      "Artículo 64. Excepciones a la conciliación o mediación "
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-103",
+      "Artículo 103. Presentación de la demanda por despido."
+    ],
+    [
+      "BOE-A-2024-26931",
+      "title1",
+      "art-11",
+      "Artículo 11. Estadística oficial."
     ]
   ],
   "amplitud": [
@@ -10407,6 +10497,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-13",
       "Artículo 13. Datos del servicio objeto de inscripción."
+    ],
+    [
+      "BOE-A-1987-9161",
+      "title5",
+      "art-49",
+      "Artículo 49."
+    ],
+    [
+      "BOE-A-2022-14630",
+      "title2",
+      "art-4",
+      "Artículo 4. Investigación y datos."
     ]
   ],
   "ampliando": [
@@ -10475,6 +10577,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2017-12663",
+      "title3",
+      "art-14",
+      "Artículo 14. Ordenación, instrucción, evaluación y reso"
     ]
   ],
   "amistad": [
@@ -10531,6 +10639,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-11",
       "Artículo 11. Definición de conflicto de intereses."
+    ],
+    [
+      "BOE-A-2024-11776",
+      "title1",
+      "art-2",
+      "Artículo 2. Exclusiones."
     ]
   ],
   "ampliables": [
@@ -10719,6 +10833,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-4",
       "Artículo 4. Régimen de ayudas a corporaciones locales."
+    ],
+    [
+      "BOE-A-2026-16173",
+      "title2",
+      "art-11",
+      "Artículo 11. Trabajo de personas menores de edad."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-101",
+      "Artículo 101. Modificación del texto refundido de la Le"
     ]
   ],
   "ampare": [
@@ -10811,6 +10937,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-85",
       "Artículo 85. Contabilidad de las fábricas de alcohol."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title9",
+      "art-181",
+      "Artículo 181."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title11",
+      "art-196",
+      "Artículo 196. Escrito de interposición."
     ]
   ],
   "ampliaciones": [
@@ -11497,6 +11635,30 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title6",
       "art-78",
       "Artículo 78. Adquisición de la condición y compromisos "
+    ],
+    [
+      "BOE-A-2026-16173",
+      "title2",
+      "art-11",
+      "Artículo 11. Trabajo de personas menores de edad."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title40",
+      "art-1877",
+      "Artículo 1877."
+    ],
+    [
+      "BOE-A-2007-13409",
+      "title2",
+      "art-10",
+      "Artículo 10. Garantías económicas."
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "ampliaran": [
@@ -11535,6 +11697,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-160",
       "Artículo 160. Plazos de presentación de la información "
+    ],
+    [
+      "BOE-A-2022-14630",
+      "title6",
+      "art-43",
+      "Artículo 43. Actuación policial especializada."
     ]
   ],
   "ambulancias": [
@@ -11953,6 +12121,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title6",
       "art-54",
       "Artículo 54. Funciones."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title1",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "ampliarse": [
@@ -12231,6 +12405,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-31",
       "Artículo 31. Recepción de productos que circulan al amp"
+    ],
+    [
+      "BOE-A-2026-16173",
+      "title2",
+      "art-11",
+      "Artículo 11. Trabajo de personas menores de edad."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title3",
+      "art-26",
+      "Artículo 26. Supuestos especiales de acumulación de acc"
     ]
   ],
   "amortizacion": [
@@ -13183,6 +13369,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title6",
       "art-69",
       "Artículo 69. Amortización acelerada de determinados veh"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
     ]
   ],
   "ampliado": [
@@ -13455,6 +13647,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-45",
       "Artículo 45. Aprobación definitiva."
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title10",
+      "art-102",
+      "Artículo 102. Causas de nulidad."
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title13",
+      "art-149",
+      "Artículo 149. Nulidad."
     ]
   ],
   "amortizar": [
@@ -13883,6 +14087,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-52",
       "Artículo 52. Información de la evolución de la Deuda de"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
     ]
   ],
   "ampliada": [
@@ -14149,6 +14359,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
       "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title6",
+      "art-68",
+      "Artículo 68. Alcance de la protección."
     ]
   ],
   "amplio": [
@@ -14325,6 +14541,30 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-14",
       "Artículo 14. Dirección de prevención, estudios y estadí"
+    ],
+    [
+      "BOE-A-2026-16173",
+      "title2",
+      "art-17",
+      "Artículo 17. Descansos, fiestas y vacaciones."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-154",
+      "Artículo 154. Legitimación activa."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-155",
+      "Artículo 155. Intervención de sindicatos, asociaciones "
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title16",
+      "art-247",
+      "Artículo 247. Ejecución en conflictos colectivos."
     ]
   ],
   "amparandose": [
@@ -14727,6 +14967,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-6",
       "Artículo 6. Presentación de solicitudes."
+    ],
+    [
+      "BOE-A-2003-19801",
+      "title2",
+      "art-32",
+      "Artículo 32. Modificación de la autorización de ejercic"
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title5",
+      "art-48",
+      "Artículo 48. Modificaciones."
     ]
   ],
   "amortizada": [
@@ -14765,6 +15017,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-de-contratos-de-las-ad",
       "Artículo único. Modificación de la Ley de Contratos de "
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title3",
+      "art-54",
+      "Artículo 54. Modificación del apartado 2 del artículo 5"
     ]
   ],
   "amortizados": [
@@ -14833,6 +15091,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-108",
       "Artículo 108. Remuneración variable."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
     ]
   ],
   "amueblados": [
@@ -14869,6 +15133,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-30",
       "Artículo 30. Importaciones de bienes personales destina"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title14",
+      "art-346",
+      "Artículo 346."
     ]
   ],
   "amuebladas": [
@@ -15163,6 +15433,30 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-116-bis",
       "Artículo 116 bis. Productos comprendidos en la tarifa 2"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title18",
+      "art-446",
+      "Artículo 446."
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title6",
+      "art-63",
+      "Artículo 63. Derechos derivados de la utilización anter"
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title10",
+      "art-108",
+      "Artículo 108. Causas de caducidad."
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title12",
+      "art-128",
+      "Artículo 128. Posibles medidas cautelares."
     ]
   ],
   "amparara": [
@@ -15243,6 +15537,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-116-bis",
       "Artículo 116 bis. Productos comprendidos en la tarifa 2"
+    ],
+    [
+      "BOE-A-1999-15353",
+      "title2",
+      "art-25",
+      "Artículo 25. Autorizaciones de venta con recargo."
+    ],
+    [
+      "BOE-A-1999-15353",
+      "title2",
+      "art-42",
+      "Artículo 42. Abastecimiento de labores y efectos."
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title5",
+      "art-31",
+      "Artículo 31. Reivindicación de la prioridad."
     ]
   ],
   "amortizado": [
@@ -15287,6 +15599,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title6",
       "art-91",
       "Artículo 91. Vacantes para el ascenso."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-89",
+      "Artículo 89. Modificación de la Ley 52/1980, de 16 de o"
     ]
   ],
   "ampliatorio": [
@@ -15389,6 +15707,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-72",
       "Artículo 72. Iniciativa privada."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title15",
+      "art-349",
+      "Artículo 349."
     ]
   ],
   "amonestados": [
@@ -15681,6 +16005,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title7",
       "art-85",
       "Artículo 85. Otras subvenciones a las Entidades Locales"
+    ],
+    [
+      "BOE-A-2026-16173",
+      "title2",
+      "art-11",
+      "Artículo 11. Trabajo de personas menores de edad."
     ]
   ],
   "amenazados": [
@@ -15947,6 +16277,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title11",
       "art-112",
       "Artículo 112. Infracciones en materia de productos sani"
+    ],
+    [
+      "BOE-A-2007-6239",
+      "title2",
+      "art-4",
+      "Artículo 4. Ubicación de las Oficinas de Atención al Ci"
     ]
   ],
   "amenazada": [
@@ -16005,6 +16341,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-41",
       "Artículo 41. Ampliación de plazos para películas benefi"
+    ],
+    [
+      "BOE-A-2007-6239",
+      "title2",
+      "art-7",
+      "Artículo 7. Señalización interior accesible."
     ]
   ],
   "amparen": [
@@ -16425,6 +16767,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-21",
       "Artículo 21. Inscripción de los actos relativos a las p"
+    ],
+    [
+      "BOE-A-2026-15030",
+      "title9",
+      "art-62",
+      "Artículo 62. Sanciones."
     ]
   ],
   "amparada": [
@@ -16625,6 +16973,30 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-11",
       "Artículo 11. Compatibilidad."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-86",
+      "Artículo 86. Modificación de la Ley 11/1998, de 24 de a"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-109",
+      "Artículo 109. Régimen especial de la firma electrónica "
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-112",
+      "Artículo 112. Presentación de títulos por vía telemátic"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-114",
+      "Artículo 114. Constatación fehaciente de hechos relacio"
     ]
   ],
   "amortizadas": [
@@ -16675,6 +17047,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-21-bis",
       "Artículo 21 bis. Retribución por incentivo a la fiabili"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title3",
+      "art-47",
+      "Artículo 47. Creación de Escalas de técnicos especialis"
     ]
   ],
   "amparadas": [
@@ -16935,6 +17313,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-134-bis",
       "Artículo 134 bis. Disposiciones especiales."
+    ],
+    [
+      "BOE-A-2022-14630",
+      "title7",
+      "art-51",
+      "Artículo 51. Asistencia de Embajadas y Oficinas Consula"
+    ],
+    [
+      "BOE-A-2022-23046",
+      "title5",
+      "art-21",
+      "Artículo 21. Procedimiento del almacenamiento público."
     ]
   ],
   "amplios": [
@@ -16997,6 +17387,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-36",
       "Artículo 36. Autorización de sucursales de entidades as"
+    ],
+    [
+      "BOE-A-2006-16212",
+      "title1",
+      "art-7",
+      "Artículo 7. Actualización de la cartera de servicios co"
     ]
   ],
   "ambulatorio": [
@@ -17355,6 +17751,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title7",
       "art-106",
       "Artículo 106. Contratos de arrendamiento financiero."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
     ]
   ],
   "aminoradas": [
@@ -17865,6 +18267,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-23",
       "Artículo 23. Requisitos."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title4",
+      "art-69",
+      "Artículo 69. Modificación de la disposición adicional v"
     ]
   ],
   "america": [
@@ -17981,6 +18389,78 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-32",
       "Artículo 32. Servicios efectivos al Estado."
+    ],
+    [
+      "BOE-A-2024-11776",
+      "title1",
+      "art-2",
+      "Artículo 2. Exclusiones."
+    ],
+    [
+      "BOE-A-2024-11776",
+      "title2",
+      "art-3",
+      "Artículo 3. Extinción de la responsabilidad penal, admi"
+    ],
+    [
+      "BOE-A-2024-11776",
+      "title2",
+      "art-4",
+      "Artículo 4. Efectos sobre la responsabilidad penal."
+    ],
+    [
+      "BOE-A-2024-11776",
+      "title2",
+      "art-5",
+      "Artículo 5. Efectos sobre la responsabilidad administra"
+    ],
+    [
+      "BOE-A-2024-11776",
+      "title2",
+      "art-7",
+      "Artículo 7. Efectos sobre indemnizaciones y restitucion"
+    ],
+    [
+      "BOE-A-2024-11776",
+      "title2",
+      "art-8",
+      "Artículo 8. Efectos sobre la responsabilidad civil y co"
+    ],
+    [
+      "BOE-A-2024-11776",
+      "title3",
+      "art-9",
+      "Artículo 9. Competencia para la aplicación de la amnist"
+    ],
+    [
+      "BOE-A-2024-11776",
+      "title3",
+      "art-10",
+      "Artículo 10. Tramitación preferente y urgente."
+    ],
+    [
+      "BOE-A-2024-11776",
+      "title3",
+      "art-11",
+      "Artículo 11. Procedimiento en el ámbito penal."
+    ],
+    [
+      "BOE-A-2024-11776",
+      "title3",
+      "art-12",
+      "Artículo 12. Procedimiento en el ámbito contencioso-adm"
+    ],
+    [
+      "BOE-A-2024-11776",
+      "title3",
+      "art-13",
+      "Artículo 13. Procedimiento en el ámbito contable."
+    ],
+    [
+      "BOE-A-2024-11776",
+      "title3",
+      "art-14",
+      "Artículo 14. Procedimiento en el ámbito administrativo."
     ]
   ],
   "amplias": [
@@ -18429,6 +18909,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-170",
       "Artículo 170. Excusa, negativa o resistencia a la actua"
+    ],
+    [
+      "BOE-A-2022-14630",
+      "title6",
+      "art-45",
+      "Artículo 45. Protección efectiva de las víctimas en rie"
+    ],
+    [
+      "BOE-A-2022-14630",
+      "title8",
+      "art-55",
+      "Artículo 55. Completa recuperación y garantías de no re"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title2",
+      "art-43",
+      "Artículo 43. Modificación de la Ley 13/1996, de 30 de d"
     ]
   ],
   "amparan": [
@@ -18473,6 +18971,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-1",
       "Artículo 1. Conceptos y definiciones"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-109",
+      "Artículo 109. Régimen especial de la firma electrónica "
     ]
   ],
   "amigable": [
@@ -18489,6 +18993,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-18",
       "Artículo 18. Etiquetado y presentación de los bienes y "
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title27",
+      "art-1287",
+      "Artículo 1287."
     ]
   ],
   "ambigua": [
@@ -18571,6 +19081,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title10",
       "art-107",
       "Artículo 107. Fundamentos de los sistemas de informació"
+    ],
+    [
+      "BOE-A-2022-14630",
+      "title3",
+      "art-21",
+      "Artículo 21. Detección e intervención en el ámbito soci"
     ]
   ],
   "amarras": [
@@ -18739,6 +19255,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-3",
       "Artículo 3. Formas de presentación, conservación y prep"
+    ],
+    [
+      "BOE-A-2018-14803",
+      "title4",
+      "art-30",
+      "Artículo 30. Variedades de uva de vinificación y portai"
     ]
   ],
   "ambientalmente": [
@@ -18815,6 +19337,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-19",
       "Artículo 19. Medidas para facilitar la accesibilidad al"
+    ],
+    [
+      "BOE-A-2007-6239",
+      "title2",
+      "art-9",
+      "Artículo 9. Sistemas interactivos de información."
     ]
   ],
   "ampliandolas": [
@@ -18831,6 +19359,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-31",
       "Artículo 31."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
     ]
   ],
   "amiga": [
@@ -18859,6 +19393,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title15",
       "art-13-10",
       "Artículo 13. Asignación de recursos para usos y demanda"
+    ],
+    [
+      "BOE-A-2007-6239",
+      "title3",
+      "art-12",
+      "Artículo 12. Disponibilidad de documentos e impresos."
     ]
   ],
   "amarillas": [
@@ -19185,6 +19725,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-15",
       "Artículo 15. Competencias profesionales, personales y s"
+    ],
+    [
+      "BOE-A-2010-13563",
+      "title3",
+      "art-7",
+      "Artículo 7. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2010-13563",
+      "title4",
+      "art-9",
+      "Artículo 9. Estructura de ciclo de grado superior en hí"
     ]
   ],
   "amazonas": [
@@ -19199,6 +19751,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-9",
       "Artículo 9. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2010-13563",
+      "title3",
+      "art-7",
+      "Artículo 7. Competencias profesionales, personales y so"
     ]
   ],
   "aminorando": [
@@ -19433,6 +19991,154 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-11",
       "Artículo 11. Programa de actividades."
+    ]
+  ],
+  "amenazase": [
+    [
+      "BOE-A-1889-4763",
+      "title15",
+      "art-389",
+      "Artículo 389."
+    ]
+  ],
+  "amenazare": [
+    [
+      "BOE-A-1889-4763",
+      "title15",
+      "art-390",
+      "Artículo 390."
+    ]
+  ],
+  "amigables": [
+    [
+      "BOE-A-1889-4763",
+      "title16",
+      "art-402",
+      "Artículo 402."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title34",
+      "art-1713",
+      "Artículo 1713."
+    ]
+  ],
+  "amo": [
+    [
+      "BOE-A-1889-4763",
+      "title31",
+      "art-1584",
+      "Artículo 1584."
+    ]
+  ],
+  "amos": [
+    [
+      "BOE-A-1889-4763",
+      "title31",
+      "art-1585",
+      "Artículo 1585."
+    ]
+  ],
+  "amonedado": [
+    [
+      "BOE-A-1889-4763",
+      "title35",
+      "art-1754",
+      "Artículo 1754."
+    ]
+  ],
+  "amplificadores": [
+    [
+      "BOE-A-2007-6239",
+      "title2",
+      "art-7",
+      "Artículo 7. Señalización interior accesible."
+    ]
+  ],
+  "amortiguar": [
+    [
+      "BOE-A-2014-12588",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ]
+  ],
+  "amnistiados": [
+    [
+      "BOE-A-2024-11776",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito objetivo."
+    ],
+    [
+      "BOE-A-2024-11776",
+      "title2",
+      "art-4",
+      "Artículo 4. Efectos sobre la responsabilidad penal."
+    ],
+    [
+      "BOE-A-2024-11776",
+      "title3",
+      "art-11",
+      "Artículo 11. Procedimiento en el ámbito penal."
+    ],
+    [
+      "BOE-A-2024-11776",
+      "title3",
+      "art-13",
+      "Artículo 13. Procedimiento en el ámbito contable."
+    ],
+    [
+      "BOE-A-2024-11776",
+      "title3",
+      "art-14",
+      "Artículo 14. Procedimiento en el ámbito administrativo."
+    ]
+  ],
+  "amnistiado": [
+    [
+      "BOE-A-2024-11776",
+      "title2",
+      "art-4",
+      "Artículo 4. Efectos sobre la responsabilidad penal."
+    ],
+    [
+      "BOE-A-2024-11776",
+      "title3",
+      "art-9",
+      "Artículo 9. Competencia para la aplicación de la amnist"
+    ]
+  ],
+  "amnistiadas": [
+    [
+      "BOE-A-2024-11776",
+      "title2",
+      "art-4",
+      "Artículo 4. Efectos sobre la responsabilidad penal."
+    ]
+  ],
+  "amueblado": [
+    [
+      "BOE-A-2024-26931",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "ampollas": [
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ]
+  ],
+  "ampurdan": [
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
     ]
   ]
 };

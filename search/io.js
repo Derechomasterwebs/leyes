@@ -329,6 +329,12 @@ window.BOE_SEARCH_SHARDS["io"] = {
       "title8",
       "art-34",
       "Art. 34."
+    ],
+    [
+      "BOE-A-1987-9161",
+      "title7",
+      "art-78",
+      "Artículo 78."
     ]
   ],
   "ionizante": [
@@ -365,6 +371,14 @@ window.BOE_SEARCH_SHARDS["io"] = {
       "title3",
       "art-38",
       "Art. 38."
+    ]
+  ],
+  "iopp": [
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-25",
+      "Artículo 25. Tasas por los Servicios de Inspección y Co"
     ]
   ]
 };

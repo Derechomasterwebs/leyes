@@ -125,6 +125,12 @@ window.BOE_SEARCH_SHARDS["hf"] = {
       "title3",
       "art-17",
       "Artículo 17. Excepciones a la extensión de plazos para "
+    ],
+    [
+      "BOE-A-2024-3792",
+      "title1",
+      "art-11",
+      "Artículo 11. Intervención General de la Administración "
     ]
   ]
 };

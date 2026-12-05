@@ -52,5 +52,13 @@ window.BOE_SEARCH_SHARDS["oj"] = {
       "art-10-10",
       "Artículo 10. Circulación preferente por cauces naturale"
     ]
+  ],
+  "oja": [
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
+    ]
   ]
 };

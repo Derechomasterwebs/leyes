@@ -3007,6 +3007,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-12",
       "Artículo 12. Devolución a iniciativa del perceptor."
+    ],
+    [
+      "BOE-A-2024-3792",
+      "title1",
+      "art-21",
+      "Artículo 21. Funciones de las Delegaciones de Economía "
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación de las Leyes 20/1991, de 7 de"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title4",
+      "art-64",
+      "Artículo 64. Modificación de la Ley 31/1990, de 27 de d"
     ]
   ],
   "administrativo": [
@@ -4643,6 +4661,132 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title6",
       "art-101",
       "Artículo 101. Provisión de destinos."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title5",
+      "art-102",
+      "Artículo 102."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title5",
+      "art-103",
+      "Artículo 103."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title12",
+      "art-279",
+      "Artículo 279."
+    ],
+    [
+      "BOE-A-2007-13409",
+      "title2",
+      "art-11",
+      "Artículo 11. Concepto y ámbito subjetivo."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title7",
+      "art-82",
+      "Artículo 82. Señalamiento de los actos de conciliación "
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title7",
+      "art-87",
+      "Artículo 87. Práctica de la prueba en el acto de juicio"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title7",
+      "art-90",
+      "Artículo 90. Preparación y admisibilidad de los medios "
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title7",
+      "art-94",
+      "Artículo 94. Prueba documental."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-118",
+      "Artículo 118. Celebración del acto de juicio."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-124",
+      "Artículo 124. Despidos colectivos por causas económicas"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-147",
+      "Artículo 147. Impugnación de prestaciones por desempleo"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-150",
+      "Artículo 150. Admisión de la demanda y tramitación."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-160",
+      "Artículo 160. Celebración del juicio y sentencia."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-166",
+      "Artículo 166. Celebración del juicio y sentencia."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-174",
+      "Artículo 174. Remisión del expediente."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-181",
+      "Artículo 181. Conciliación y juicio."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title16",
+      "art-260",
+      "Artículo 260. Tercería de dominio."
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-21",
+      "Artículo 21. Comunicación de instalaciones"
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title5",
+      "art-33",
+      "Artículo 33. Establecimiento de fecha de presentación y"
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title5",
+      "art-35",
+      "Artículo 35. Examen de oficio."
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title13",
+      "art-142",
+      "Artículo 142. Asignación de fecha de presentación y exa"
     ]
   ],
   "administraciones": [
@@ -8801,6 +8945,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-6",
       "Artículo 6. Reglas de comportamiento del militar."
+    ],
+    [
+      "BOE-A-2017-12663",
+      "title2",
+      "art-6",
+      "Artículo 6. Requisitos específicos y gastos elegibles p"
+    ],
+    [
+      "BOE-A-1999-15353",
+      "title1",
+      "art-19",
+      "Artículo 19. Condiciones de crédito y financiación en l"
+    ],
+    [
+      "BOE-A-2007-13409",
+      "title2",
+      "art-14",
+      "Artículo 14. Jornada de la actividad profesional."
     ]
   ],
   "adquisicion": [
@@ -13723,6 +13885,48 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-7",
       "Artículo 7. Resolución."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title8",
+      "art-154",
+      "Artículo 154."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title10",
+      "art-228",
+      "Artículo 228."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title27",
+      "art-1280",
+      "Artículo 1280."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title33",
+      "art-1684",
+      "Artículo 1684."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title33",
+      "art-1695",
+      "Artículo 1695."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title37",
+      "art-1798",
+      "Artículo 1798."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title43",
+      "art-1932",
+      "Artículo 1932."
     ]
   ],
   "adecuadamente": [
@@ -18481,6 +18685,30 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-7",
       "Artículo 7. Inspección y acta de inspección en el contr"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title8",
+      "art-164",
+      "Artículo 164."
+    ],
+    [
+      "BOE-A-2022-23046",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y definiciones."
+    ],
+    [
+      "BOE-A-2026-15030",
+      "title10",
+      "art-71",
+      "Artículo 71. Principio de caja común."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-29",
+      "Artículo 29. Tasa de seguridad del transporte ferroviar"
     ]
   ],
   "administrativos": [
@@ -21157,6 +21385,36 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title7",
       "art-112",
       "Artículo 112. Prescripción y caducidad."
+    ],
+    [
+      "BOE-A-2002-22192",
+      "title1",
+      "art-6",
+      "Artículo 6. Resolución administrativa."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title1",
+      "art-15",
+      "Artículo 15."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title8",
+      "art-165",
+      "Artículo 165."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-965",
+      "Artículo 965."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1346",
+      "Artículo 1346."
     ]
   ],
   "administradores": [
@@ -23455,6 +23713,96 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-14",
       "Artículo 14. Responsabilidad."
+    ],
+    [
+      "BOE-A-1987-9161",
+      "title7",
+      "art-70",
+      "Artículo 70."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title8",
+      "art-172-bis",
+      "Artículo 172 bis."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title8",
+      "art-175",
+      "Artículo 175."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title8",
+      "art-176",
+      "Artículo 176."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title8",
+      "art-177",
+      "Artículo 177."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title8",
+      "art-178",
+      "Artículo 178."
+    ],
+    [
+      "BOE-A-2011-5714",
+      "title3",
+      "art-4",
+      "Artículo 4. Mesas electorales, apoyos complementarios e"
+    ],
+    [
+      "BOE-A-2022-14630",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title7",
+      "art-77",
+      "Artículo 77. Exhibición previa de documentos."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title7",
+      "art-82",
+      "Artículo 82. Señalamiento de los actos de conciliación "
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title7",
+      "art-83",
+      "Artículo 83. Suspensión de los actos de conciliación y "
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-180",
+      "Artículo 180. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title13",
+      "art-225-bis",
+      "Artículo 225 bis. Suspensión de recursos de casación pe"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title17",
+      "art-293",
+      "Artículo 293. Incumplimiento de la obligación de reinte"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-109",
+      "Artículo 109. Régimen especial de la firma electrónica "
     ]
   ],
   "adscrita": [
@@ -23937,6 +24285,42 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-19",
       "Artículo 19. Oficina de Conflictos de Intereses."
+    ],
+    [
+      "BOE-A-2024-3792",
+      "title1",
+      "art-8",
+      "Artículo 8. Secretaría de Estado de Presupuestos y Gast"
+    ],
+    [
+      "BOE-A-1992-17363",
+      "title4",
+      "art-26",
+      "Artículo 26. Comisión de Registro e Información Industr"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-133",
+      "Artículo 133. Denegación del registro de actas. Compete"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-167",
+      "Artículo 167. Legitimación."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title2",
+      "art-43",
+      "Artículo 43. Modificación de la Ley 13/1996, de 30 de d"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title3",
+      "art-47",
+      "Artículo 47. Creación de Escalas de técnicos especialis"
     ]
   ],
   "adopcion": [
@@ -26665,6 +27049,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title6",
       "art-73",
       "Artículo 73. Registro Electrónico Común de la Administr"
+    ],
+    [
+      "BOE-A-2024-3792",
+      "title1",
+      "art-16",
+      "Artículo 16. Dirección General de Racionalización y Cen"
+    ],
+    [
+      "BOE-A-2022-23046",
+      "title8",
+      "art-28",
+      "Artículo 28. Instrumentos Financieros."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-32",
+      "Artículo 32. Modificación de la Ley 8/1987, de 8 de jun"
     ]
   ],
   "adopte": [
@@ -27581,6 +27983,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title16",
       "art-304",
       "Artículo 304. Hundimiento de buques."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title10",
+      "art-204",
+      "Artículo 204."
     ]
   ],
   "adoptarse": [
@@ -30559,6 +30967,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title13",
       "art-118",
       "Artículo 118. Principios y criterios orientadores de la"
+    ],
+    [
+      "BOE-A-2017-12663",
+      "title3",
+      "art-24",
+      "Artículo 24. Criterios de valoración."
+    ],
+    [
+      "BOE-A-2017-12663",
+      "title3",
+      "art-36",
+      "Artículo 36. Criterios de valoración."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-32",
+      "Artículo 32. Modificación de la Ley 8/1987, de 8 de jun"
     ]
   ],
   "adecuacion": [
@@ -33603,6 +34029,30 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title8",
       "art-89",
       "Artículo 89. Interoperabilidad de los sistemas de infor"
+    ],
+    [
+      "BOE-A-1992-17363",
+      "title3",
+      "art-11",
+      "Artículo 11. Instalaciones y actividades peligrosas y c"
+    ],
+    [
+      "BOE-A-1992-24855",
+      "title1",
+      "art-14",
+      "Artículo 14."
+    ],
+    [
+      "BOE-A-2015-12778",
+      "title3",
+      "art-7",
+      "Artículo 7. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2015-12778",
+      "title3",
+      "art-11",
+      "Artículo 11. Competencias profesionales, personales y s"
     ]
   ],
   "adoptaran": [
@@ -35281,6 +35731,36 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-19",
       "Artículo 19. Instalaciones existentes que se incorporen"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title8",
+      "art-180",
+      "Artículo 180."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title18",
+      "art-464",
+      "Artículo 464."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title43",
+      "art-1955",
+      "Artículo 1955."
+    ],
+    [
+      "BOE-A-1999-15353",
+      "title2",
+      "art-24",
+      "Artículo 24. Estatuto concesional."
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-9",
+      "Artículo 9. Profesionales habilitados."
     ]
   ],
   "admitiran": [
@@ -35919,6 +36399,72 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title6",
       "art-70",
       "Artículo 70. Registro judicial electrónico."
+    ],
+    [
+      "BOE-A-2003-19801",
+      "title2",
+      "art-37",
+      "Artículo 37. Suspensión cautelar e intervención inmedia"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title7",
+      "art-82",
+      "Artículo 82. Señalamiento de los actos de conciliación "
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title7",
+      "art-87",
+      "Artículo 87. Práctica de la prueba en el acto de juicio"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title7",
+      "art-90",
+      "Artículo 90. Preparación y admisibilidad de los medios "
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title7",
+      "art-92",
+      "Artículo 92. Interrogatorio de testigos."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-105",
+      "Artículo 105. Posición de las partes."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-118",
+      "Artículo 118. Celebración del acto de juicio."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-180",
+      "Artículo 180. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title5",
+      "art-49",
+      "Artículo 49. Rectificación de errores."
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title12",
+      "art-129",
+      "Artículo 129. Fianzas."
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title16",
+      "art-186",
+      "Artículo 186. Reducción de tasas."
     ]
   ],
   "adobados": [
@@ -36147,6 +36693,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-123-bis",
       "Artículo 123 bis. Exención para tiendas libres de impue"
+    ],
+    [
+      "BOE-A-2022-23046",
+      "title8",
+      "art-28",
+      "Artículo 28. Instrumentos Financieros."
     ]
   ],
   "adulto": [
@@ -36197,6 +36749,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-13",
       "Artículo 13. Datos del servicio objeto de inscripción."
+    ],
+    [
+      "BOE-A-2011-14252",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "adicion": [
@@ -36547,6 +37105,30 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-115",
       "Artículo 115. Contabilidad reglamentaria."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-32",
+      "Artículo 32. Modificación de la Ley 8/1987, de 8 de jun"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title4",
+      "art-59",
+      "Artículo 59. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-104",
+      "Artículo 104. Adición de cinco nuevos apartados 4, 5, 6"
     ]
   ],
   "adultos": [
@@ -36657,6 +37239,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-12",
       "Artículo 12. Prestación de atención primaria."
+    ],
+    [
+      "BOE-A-2011-14252",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "admisible": [
@@ -37517,6 +38105,48 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-11",
       "Artículo 11. Compatibilidad."
+    ],
+    [
+      "BOE-A-2018-14803",
+      "title2",
+      "art-8",
+      "Artículo 8. Criterios de admisibilidad."
+    ],
+    [
+      "BOE-A-2018-14803",
+      "title2",
+      "art-9",
+      "Artículo 9. Presentación de solicitudes."
+    ],
+    [
+      "BOE-A-2018-14803",
+      "title2",
+      "art-10",
+      "Artículo 10. Criterios de prioridad."
+    ],
+    [
+      "BOE-A-2018-14803",
+      "title2",
+      "art-11",
+      "Artículo 11. Autorizaciones de nueva plantación."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title7",
+      "art-81",
+      "Artículo 81. Admisión de la demanda."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title7",
+      "art-101",
+      "Artículo 101. Proceso monitorio."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title16",
+      "art-239",
+      "Artículo 239. Solicitud de ejecución."
     ]
   ],
   "adobada": [
@@ -37911,6 +38541,36 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title13",
       "art-118",
       "Artículo 118. Principios y criterios orientadores de la"
+    ],
+    [
+      "BOE-A-2003-19801",
+      "title2",
+      "art-18",
+      "Artículo 18. Vehículos aportados por los interesados."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title8",
+      "art-154",
+      "Artículo 154."
+    ],
+    [
+      "BOE-A-2007-6239",
+      "title2",
+      "art-9",
+      "Artículo 9. Sistemas interactivos de información."
+    ],
+    [
+      "BOE-A-2022-14630",
+      "title5",
+      "art-35",
+      "Artículo 35. Servicios de asistencia integral especiali"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
     ]
   ],
   "advertidos": [
@@ -38051,6 +38711,36 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-42",
       "Artículo 42. Bloqueo de pasos a nivel."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title11",
+      "art-191",
+      "Artículo 191. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title12",
+      "art-206",
+      "Artículo 206. Resoluciones procesales recurribles en ca"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title12",
+      "art-213",
+      "Artículo 213. Decisión sobre la admisión del recurso."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title13",
+      "art-225",
+      "Artículo 225. Decisión sobre la admisión del recurso."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title14",
+      "art-230",
+      "Artículo 230. Consignación de cantidad."
     ]
   ],
   "adoptara": [
@@ -40669,6 +41359,60 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-39",
       "Artículo 39. Los documentos judiciales electrónicos."
+    ],
+    [
+      "BOE-A-2017-12663",
+      "title3",
+      "art-25",
+      "Artículo 25. Gastos subvencionables y acreditación."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1084",
+      "Artículo 1084."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title10",
+      "art-187",
+      "Artículo 187. Tramitación."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title12",
+      "art-214",
+      "Artículo 214. Traslado al Ministerio Fiscal."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title17",
+      "art-290",
+      "Artículo 290. Ejecución provisional con cargo a cantida"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-15",
+      "Artículo 15. Modificación de la Ley 16/1979, de 2 de oc"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-81",
+      "Artículo 81. Modificación de la Ley 24/1998, de 13 de j"
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title5",
+      "art-43",
+      "Artículo 43. Oposiciones."
     ]
   ],
   "adoptan": [
@@ -41409,6 +42153,36 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-27",
       "Artículo 27. Incremento extraordinario en la prestación"
+    ],
+    [
+      "BOE-A-2013-3210",
+      "title1",
+      "art-4",
+      "Artículo 4. Autoridades de vigilancia del mercado."
+    ],
+    [
+      "BOE-A-2011-14252",
+      "title1",
+      "art-3",
+      "Articulo 3. Autoridades de vigilancia del mercado."
+    ],
+    [
+      "BOE-A-2011-14252",
+      "title5",
+      "art-33",
+      "Artículo 33. Obligaciones operativas de los organismos "
+    ],
+    [
+      "BOE-A-2011-14252",
+      "title6",
+      "art-40",
+      "Artículo 40. Procedimiento en el caso de juguetes que e"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-90",
+      "Artículo 90. Modificación del Real Decreto-ley 8/1995, "
     ]
   ],
   "adecuarse": [
@@ -41735,6 +42509,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "art-20",
       "Artículo 20. Clases de personal."
+    ],
+    [
+      "BOE-A-2022-23046",
+      "title3",
+      "art-9",
+      "Artículo 9. Organismos pagadores."
     ]
   ],
   "adaptar": [
@@ -42517,6 +43297,90 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title14",
       "art-125",
       "Artículo 125. Régimen jurídico del personal directivo p"
+    ],
+    [
+      "BOE-A-2021-18141",
+      "title3",
+      "art-10",
+      "Artículo 10. Competencia general del ciclo final de gra"
+    ],
+    [
+      "BOE-A-2021-18141",
+      "title3",
+      "art-11",
+      "Artículo 11. Competencias profesionales, personales y s"
+    ],
+    [
+      "BOE-A-2010-13561",
+      "title3",
+      "art-11",
+      "Artículo 11. Competencia general del ciclo final de gra"
+    ],
+    [
+      "BOE-A-2010-13561",
+      "title3",
+      "art-12",
+      "Artículo 12. Competencias profesionales, personales y s"
+    ],
+    [
+      "BOE-A-2015-12778",
+      "title3",
+      "art-7",
+      "Artículo 7. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2015-12778",
+      "title3",
+      "art-11",
+      "Artículo 11. Competencias profesionales, personales y s"
+    ],
+    [
+      "BOE-A-2011-12721",
+      "title3",
+      "art-7",
+      "Artículo 7. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2010-13564",
+      "title3",
+      "art-11",
+      "Artículo 11. Competencia general del ciclo final de gra"
+    ],
+    [
+      "BOE-A-2010-13564",
+      "title3",
+      "art-12",
+      "Artículo 12. Competencias profesionales, personales y s"
+    ],
+    [
+      "BOE-A-2010-13564",
+      "title3",
+      "art-14",
+      "Artículo 14. Competencia general del ciclo final de gra"
+    ],
+    [
+      "BOE-A-2010-13564",
+      "title3",
+      "art-15",
+      "Artículo 15. Competencias profesionales, personales y s"
+    ],
+    [
+      "BOE-A-2011-12632",
+      "title3",
+      "art-10",
+      "Artículo 10. Competencia general del ciclo final de gra"
+    ],
+    [
+      "BOE-A-2011-12632",
+      "title3",
+      "art-11",
+      "Artículo 11. Competencias profesionales, personales y s"
+    ],
+    [
+      "BOE-A-2026-15030",
+      "title2",
+      "art-2",
+      "Artículo 2. Fines y funciones."
     ]
   ],
   "adscribirse": [
@@ -42639,6 +43503,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title6",
       "art-77",
       "Artículo 77. Adquisición de la condición y compromisos "
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-32",
+      "Artículo 32. Modificación de la Ley 8/1987, de 8 de jun"
     ]
   ],
   "adquiridos": [
@@ -43885,6 +44755,30 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-85",
       "Artículo 85. Obligaciones del que adelanta durante la e"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title7",
+      "art-81",
+      "Artículo 81. Admisión de la demanda."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title7",
+      "art-84",
+      "Artículo 84. Celebración del acto de conciliación."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-158",
+      "Artículo 158. Iniciación por la autoridad laboral."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-164",
+      "Artículo 164. Requisitos de la comunicación de oficio."
     ]
   ],
   "adecua": [
@@ -43929,6 +44823,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-8",
       "Artículo 8. Procedimiento."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-115",
+      "Artículo 115. Modificación de la Ley de 28 de mayo de 1"
     ]
   ],
   "adquiere": [
@@ -44165,6 +45065,132 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title9",
       "art-119",
       "Artículo 119. Entregas a los Ayuntamientos de vías urba"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title1",
+      "art-14",
+      "Artículo 14."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title2",
+      "art-19",
+      "Artículo 19."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title2",
+      "art-21",
+      "Artículo 21."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title3",
+      "art-30",
+      "Artículo 30."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title6",
+      "art-119",
+      "Artículo 119."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title15",
+      "art-375",
+      "Artículo 375."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title17",
+      "art-409",
+      "Artículo 409."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title18",
+      "art-438",
+      "Artículo 438."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title18",
+      "art-447",
+      "Artículo 447."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title20",
+      "art-581",
+      "Artículo 581."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title22",
+      "art-609",
+      "Artículo 609."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-862",
+      "Artículo 862."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-881",
+      "Artículo 881."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-882",
+      "Artículo 882."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1411",
+      "Artículo 1411."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title29",
+      "art-1521",
+      "Artículo 1521."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title31",
+      "art-1546",
+      "Artículo 1546."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title35",
+      "art-1741",
+      "Artículo 1741."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title35",
+      "art-1753",
+      "Artículo 1753."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title40",
+      "art-1881",
+      "Artículo 1881."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title40",
+      "art-1884",
+      "Artículo 1884."
     ]
   ],
   "adoptandose": [
@@ -44685,6 +45711,36 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-12",
       "Artículo 12. Subsecretaría de la Presidencia, Justicia "
+    ],
+    [
+      "BOE-A-2024-3792",
+      "title1",
+      "art-10",
+      "Artículo 10. Dirección General de Costes de Personal."
+    ],
+    [
+      "BOE-A-2024-3792",
+      "title1",
+      "art-15",
+      "Artículo 15. Inspección General."
+    ],
+    [
+      "BOE-A-2022-14630",
+      "title7",
+      "art-47",
+      "Artículo 47. Unidades de valoración forense integral."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title3",
+      "art-47",
+      "Artículo 47. Creación de Escalas de técnicos especialis"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title3",
+      "art-49",
+      "Artículo 49. Creación de los Cuerpos Técnicos del Minis"
     ]
   ],
   "adjunta": [
@@ -46003,6 +47059,48 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-31",
       "Artículo 31. Escala de suboficiales."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title15",
+      "art-381",
+      "Artículo 381."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-518",
+      "Artículo 518."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-784",
+      "Artículo 784."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title26",
+      "art-1095",
+      "Artículo 1095."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title29",
+      "art-1509",
+      "Artículo 1509."
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title8",
+      "art-81",
+      "Artículo 81. Expropiación."
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title14",
+      "art-157",
+      "Artículo 157. Texto fehaciente de la solicitud de paten"
     ]
   ],
   "adquiriran": [
@@ -46137,6 +47235,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-3",
       "Artículo 3. Especialidades fundamentales."
+    ],
+    [
+      "BOE-A-2026-16173",
+      "title1",
+      "art-7",
+      "Artículo 7. Duración y modalidades del contrato de trab"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-761",
+      "Artículo 761."
     ]
   ],
   "adoptado": [
@@ -47511,6 +48621,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-22",
       "Artículo 22. Estructura del ciclo inicial de grado medi"
+    ],
+    [
+      "BOE-A-2022-14630",
+      "title5",
+      "art-34",
+      "Artículo 34. Derecho a la información."
     ]
   ],
   "adverso": [
@@ -47647,6 +48763,36 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "art-115",
       "Artículo 115. Beneficiarios de la prestación."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title1",
+      "art-14",
+      "Artículo 14."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title1",
+      "art-15",
+      "Artículo 15."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title8",
+      "art-175",
+      "Artículo 175."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title8",
+      "art-176",
+      "Artículo 176."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title8",
+      "art-177",
+      "Artículo 177."
     ]
   ],
   "adoptante": [
@@ -47715,6 +48861,42 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "art-112",
       "Artículo 112. Beneficiarios del subsidio."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title8",
+      "art-175",
+      "Artículo 175."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title8",
+      "art-176",
+      "Artículo 176."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title8",
+      "art-177",
+      "Artículo 177."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title8",
+      "art-178",
+      "Artículo 178."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title8",
+      "art-179",
+      "Artículo 179."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-772",
+      "Artículo 772."
     ]
   ],
   "adquirido": [
@@ -49689,6 +50871,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-36",
       "Artículo 36. Control de la recaudación."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title3",
+      "art-26",
+      "Artículo 26. Supuestos especiales de acumulación de acc"
     ]
   ],
   "adeuden": [
@@ -50155,6 +51343,36 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title6",
       "art-217",
       "Artículo 217. Intervención en la liquidación."
+    ],
+    [
+      "BOE-A-2024-3792",
+      "title1",
+      "art-4",
+      "Artículo 4. Dirección General de Estabilidad Presupuest"
+    ],
+    [
+      "BOE-A-2011-14252",
+      "title3",
+      "art-12",
+      "Artículo 12. Advertencias."
+    ],
+    [
+      "BOE-A-2011-14252",
+      "title8",
+      "art-47",
+      "Artículo 47. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title4",
+      "art-56",
+      "Artículo 56. Comunicaciones fuera de la oficina judicia"
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-28",
+      "Artículo 28. Señalizaciones."
     ]
   ],
   "adversos": [
@@ -51777,6 +52995,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "articulo-ochenta-y-nueve",
       "Artículo ochenta y nueve."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title23",
+      "art-615",
+      "Artículo 615."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1001",
+      "Artículo 1001."
     ]
   ],
   "adjudicacion": [
@@ -52927,6 +54157,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-79",
       "Artículo 79. Autorización de modelos internos."
+    ],
+    [
+      "BOE-A-2022-14630",
+      "title6",
+      "art-43",
+      "Artículo 43. Actuación policial especializada."
     ]
   ],
   "adaptando": [
@@ -53031,6 +54267,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-16",
       "Artículo 16. Competencias profesionales, personales y s"
+    ],
+    [
+      "BOE-A-2026-16173",
+      "title1",
+      "art-9",
+      "Artículo 9. Protección efectiva frente a la violencia y"
     ]
   ],
   "adaptarlos": [
@@ -53407,6 +54649,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title8",
       "art-98",
       "Artículo 98. Transferencia de tecnología entre administ"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title16",
+      "art-247",
+      "Artículo 247. Ejecución en conflictos colectivos."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-32",
+      "Artículo 32. Modificación de la Ley 8/1987, de 8 de jun"
     ]
   ],
   "adicionalmente": [
@@ -54569,6 +55823,42 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-8",
       "Artículo 8. Subsecretaría de Defensa."
+    ],
+    [
+      "BOE-A-2007-13409",
+      "title2",
+      "art-10",
+      "Artículo 10. Garantías económicas."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title16",
+      "art-253",
+      "Artículo 253. Intervención en la ejecución del Fondo de"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title16",
+      "art-263",
+      "Artículo 263. Procedimientos para la liquidación de los"
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-13",
+      "Artículo 13. Obligaciones de las empresas frigoristas."
+    ],
+    [
+      "BOE-A-2026-15030",
+      "title8",
+      "art-57",
+      "Artículo 57. Responsabilidad disciplinaria derivada del"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación de las Leyes 20/1991, de 7 de"
     ]
   ],
   "admitidas": [
@@ -55617,6 +56907,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title6",
       "art-28",
       "Artículo 28. Patrimonio y régimen de financiación."
+    ],
+    [
+      "BOE-A-2026-16550",
+      "title5",
+      "art-16",
+      "Artículo 16. Régimen económico y patrimonial."
     ]
   ],
   "adjudicador": [
@@ -56125,6 +57421,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-4",
       "Artículo 4. Régimen de contratación."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title4",
+      "art-67",
+      "Artículo 67. Régimen Jurídico de la Sociedad Estatal pa"
     ]
   ],
   "adjudicados": [
@@ -56421,6 +57723,36 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-22",
       "Artículo 22. Tipos de certámenes de ganado selecto."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1068",
+      "Artículo 1068."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1069",
+      "Artículo 1069."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1078",
+      "Artículo 1078."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1401",
+      "Artículo 1401."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 40/1998, de 9 de dic"
     ]
   ],
   "adquirirse": [
@@ -56537,6 +57869,36 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-15",
       "Artículo 15. Socios. Evaluación de la adquisición de pa"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title18",
+      "art-439",
+      "Artículo 439."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title18",
+      "art-441",
+      "Artículo 441."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title20",
+      "art-539",
+      "Artículo 539."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title20",
+      "art-540",
+      "Artículo 540."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title22",
+      "art-609",
+      "Artículo 609."
     ]
   ],
   "adscribe": [
@@ -56851,6 +58213,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y adscripción."
+    ],
+    [
+      "BOE-A-2024-3792",
+      "title1",
+      "art-1",
+      "Artículo 1. Organización general del departamento."
+    ],
+    [
+      "BOE-A-2024-3792",
+      "title1",
+      "art-12",
+      "Artículo 12. Subsecretaría de Hacienda."
     ]
   ],
   "adscribira": [
@@ -57155,6 +58529,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-19",
       "Artículo 19. Régimen general de la circulación."
+    ],
+    [
+      "BOE-A-2013-3210",
+      "title1",
+      "art-4",
+      "Artículo 4. Autoridades de vigilancia del mercado."
     ]
   ],
   "adicionados": [
@@ -57309,6 +58689,30 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-23",
       "Artículo 23. Operaciones de distribución de beneficios "
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-831",
+      "Artículo 831."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1400",
+      "Artículo 1400."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1410",
+      "Artículo 1410."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 40/1998, de 9 de dic"
     ]
   ],
   "aduana": [
@@ -59265,6 +60669,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title9",
       "art-64",
       "Artículo 64. Principios orientadores y medidas de fomen"
+    ],
+    [
+      "BOE-A-2026-15030",
+      "title6",
+      "art-51",
+      "Artículo 51. Escrutinio. Proclamación de los resultados"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title4",
+      "art-67",
+      "Artículo 67. Régimen Jurídico de la Sociedad Estatal pa"
     ]
   ],
   "aduanero": [
@@ -59963,6 +61379,72 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
       "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
+    ],
+    [
+      "BOE-A-2024-3792",
+      "title1",
+      "art-12",
+      "Artículo 12. Subsecretaría de Hacienda."
+    ],
+    [
+      "BOE-A-2024-3792",
+      "title1",
+      "art-21",
+      "Artículo 21. Funciones de las Delegaciones de Economía "
+    ],
+    [
+      "BOE-A-1999-15353",
+      "title1",
+      "art-2",
+      "Artículo 2. Causas generales de incapacidad para ser op"
+    ],
+    [
+      "BOE-A-1999-15353",
+      "title1",
+      "art-15",
+      "Artículo 15. Obligaciones materiales de los importadore"
+    ],
+    [
+      "BOE-A-1999-15353",
+      "title2",
+      "art-24",
+      "Artículo 24. Estatuto concesional."
+    ],
+    [
+      "BOE-A-1999-15353",
+      "title2",
+      "art-42",
+      "Artículo 42. Abastecimiento de labores y efectos."
+    ],
+    [
+      "BOE-A-1999-15353",
+      "title3",
+      "art-57",
+      "Artículo 57. Infracciones graves."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación de las Leyes 20/1991, de 7 de"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title3",
+      "art-49",
+      "Artículo 49. Creación de los Cuerpos Técnicos del Minis"
     ]
   ],
   "aduanera": [
@@ -60595,6 +62077,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
       "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
+    ],
+    [
+      "BOE-A-1999-15353",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen jurídico de la importación de labor"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title3",
+      "art-49",
+      "Artículo 49. Creación de los Cuerpos Técnicos del Minis"
     ]
   ],
   "adictivos": [
@@ -60773,6 +62267,42 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title15",
+      "art-367",
+      "Artículo 367."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title20",
+      "art-537",
+      "Artículo 537."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title22",
+      "art-609",
+      "Artículo 609."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title23",
+      "art-610",
+      "Artículo 610."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title29",
+      "art-1494",
+      "Artículo 1494."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title43",
+      "art-1930",
+      "Artículo 1930."
     ]
   ],
   "adapten": [
@@ -60979,6 +62509,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title11",
       "art-108",
       "Artículo 108. Oferta de Empleo Público."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title9",
+      "art-185",
+      "Artículo 185."
     ]
   ],
   "adopta": [
@@ -61203,6 +62739,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "art-198",
       "Artículo 198. Autorización para acogerse al régimen de "
+    ],
+    [
+      "BOE-A-2011-14252",
+      "title6",
+      "art-40",
+      "Artículo 40. Procedimiento en el caso de juguetes que e"
+    ],
+    [
+      "BOE-A-2018-14803",
+      "title2",
+      "art-7",
+      "Artículo 7. Recomendaciones sobre limitaciones a nuevas"
+    ],
+    [
+      "BOE-A-2018-14803",
+      "title2",
+      "art-18",
+      "Artículo 18. Recomendaciones sobre restricciones a la r"
     ]
   ],
   "adjudica": [
@@ -61339,6 +62893,30 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-65",
       "Art. 65."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1066",
+      "Artículo 1066."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1074",
+      "Artículo 1074."
+    ],
+    [
+      "BOE-A-1999-15353",
+      "title2",
+      "art-33",
+      "Artículo 33. Clasificación de expendedurías."
+    ],
+    [
+      "BOE-A-2022-23046",
+      "title5",
+      "art-21",
+      "Artículo 21. Procedimiento del almacenamiento público."
     ]
   ],
   "adjudicatario": [
@@ -62037,6 +63615,36 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-14",
       "Artículo 14. Limitaciones patrimoniales en participacio"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1065",
+      "Artículo 1065."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1070",
+      "Artículo 1070."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1085",
+      "Artículo 1085."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1407",
+      "Artículo 1407."
+    ],
+    [
+      "BOE-A-2022-23046",
+      "title5",
+      "art-21",
+      "Artículo 21. Procedimiento del almacenamiento público."
     ]
   ],
   "adquirida": [
@@ -62549,6 +64157,90 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title13",
       "art-122",
       "Artículo 122. Carrera horizontal."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title1",
+      "art-9",
+      "Artículo 9."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title18",
+      "art-435",
+      "Artículo 435."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title18",
+      "art-439",
+      "Artículo 439."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title18",
+      "art-464",
+      "Artículo 464."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title20",
+      "art-567",
+      "Artículo 567."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title20",
+      "art-598",
+      "Artículo 598."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title29",
+      "art-1480",
+      "Artículo 1480."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title29",
+      "art-1502",
+      "Artículo 1502."
+    ],
+    [
+      "BOE-A-2018-14803",
+      "title4",
+      "art-30-bis",
+      "Artículo 30 bis. Modalidades de clasificación de varied"
+    ],
+    [
+      "BOE-A-2022-23046",
+      "title2",
+      "art-6",
+      "Artículo 6. Red Nacional de la PAC."
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-9",
+      "Artículo 9. Profesionales habilitados."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title3",
+      "art-49",
+      "Artículo 49. Creación de los Cuerpos Técnicos del Minis"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title4",
+      "art-62",
+      "Artículo 62. Modificación de la Ley 26/1999, de 9 de ju"
     ]
   ],
   "adquiriendo": [
@@ -63011,6 +64703,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-45",
       "Artículo 45. Otras normas generales de gestión."
+    ],
+    [
+      "BOE-A-1999-15353",
+      "title2",
+      "art-42",
+      "Artículo 42. Abastecimiento de labores y efectos."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title16",
+      "art-265",
+      "Artículo 265. Reparto entre los ejecutantes."
     ]
   ],
   "adheridos": [
@@ -63199,6 +64903,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title11",
       "art-118",
       "Artículo 118. Autorización."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-32",
+      "Artículo 32. Modificación de la Ley 8/1987, de 8 de jun"
     ]
   ],
   "adaptara": [
@@ -63495,6 +65205,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-22",
       "Artículo 22. Disponibilidad, horarios, permisos y licen"
+    ],
+    [
+      "BOE-A-2026-15030",
+      "title5",
+      "art-44",
+      "Artículo 44. Organización."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-32",
+      "Artículo 32. Modificación de la Ley 8/1987, de 8 de jun"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title4",
+      "art-59",
+      "Artículo 59. Modificación del texto refundido de la Ley"
     ]
   ],
   "adhieran": [
@@ -63729,6 +65457,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-28",
       "Artículo 28. Garantías de seguridad."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-32",
+      "Artículo 32. Modificación de la Ley 8/1987, de 8 de jun"
     ]
   ],
   "administren": [
@@ -63911,6 +65645,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-19",
       "Artículo 19. Condiciones de prescripción y dispensación"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title8",
+      "art-165",
+      "Artículo 165."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title2",
+      "art-16",
+      "Artículo 16. Capacidad procesal y representación."
     ]
   ],
   "admitir": [
@@ -64555,6 +66301,36 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-20",
       "Artículo 20. Sistemas de firma admitidos por la Adminis"
+    ],
+    [
+      "BOE-A-2017-12663",
+      "title3",
+      "art-13",
+      "Artículo 13. Forma y plazo de presentación de solicitud"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-888",
+      "Artículo 888."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-132",
+      "Artículo 132. Especialidades del proceso."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-114",
+      "Artículo 114. Constatación fehaciente de hechos relacio"
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title14",
+      "art-152",
+      "Artículo 152. Presentación de solicitudes de patente eu"
     ]
   ],
   "adoptase": [
@@ -64697,6 +66473,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title7",
       "art-68-bis",
       "Artículo 68 bis. Unidades de la Administración General "
+    ],
+    [
+      "BOE-A-1999-15353",
+      "title2",
+      "art-35",
+      "Artículo 35. Reglas generales para la provisión de expe"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title3",
+      "art-49",
+      "Artículo 49. Creación de los Cuerpos Técnicos del Minis"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title4",
+      "art-61",
+      "Artículo 61. Modificación del texto refundido de la Ley"
     ]
   ],
   "admitirse": [
@@ -65023,6 +66817,42 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title6",
       "art-145",
       "Artículo 145. Señales de reglamentación. Objeto, clases"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title7",
+      "art-87",
+      "Artículo 87. Práctica de la prueba en el acto de juicio"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-124",
+      "Artículo 124. Despidos colectivos por causas económicas"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-143",
+      "Artículo 143. Remisión del expediente administrativo."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-180",
+      "Artículo 180. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title14",
+      "art-233",
+      "Artículo 233. Admisión de documentos nuevos."
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title8",
+      "art-88",
+      "Artículo 88. Ofrecimiento de licencias de pleno derecho"
     ]
   ],
   "adheridas": [
@@ -65259,6 +67089,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-97",
       "Artículo 97. Circulación."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title14",
+      "art-334",
+      "Artículo 334."
+    ],
+    [
+      "BOE-A-2022-23046",
+      "title8",
+      "art-31",
+      "Artículo 31. Funciones de las autoridades regionales de"
     ]
   ],
   "admisibles": [
@@ -66355,6 +68197,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-14",
       "Artículo 14. Aumentos y reducciones de capital social y"
+    ],
+    [
+      "BOE-A-2018-14803",
+      "title2",
+      "art-8",
+      "Artículo 8. Criterios de admisibilidad."
     ]
   ],
   "advertencia": [
@@ -66987,6 +68835,48 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-6",
       "Artículo 6. Instrucción."
+    ],
+    [
+      "BOE-A-2017-12663",
+      "title3",
+      "art-19",
+      "Artículo 19. Reintegro."
+    ],
+    [
+      "BOE-A-1999-15353",
+      "title2",
+      "art-38-bis",
+      "Artículo 38 bis. Régimen de las Máquinas Expendedoras."
+    ],
+    [
+      "BOE-A-2011-14252",
+      "title3",
+      "art-12",
+      "Artículo 12. Advertencias."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title4",
+      "art-57",
+      "Artículo 57. Reglas subsidiarias para las comunicacione"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title7",
+      "art-92",
+      "Artículo 92. Interrogatorio de testigos."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title16",
+      "art-244",
+      "Artículo 244. Supuestos de suspensión y aplazamiento de"
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-28",
+      "Artículo 28. Señalizaciones."
     ]
   ],
   "advirtiendose": [
@@ -67031,6 +68921,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-29",
       "Artículo 29. Procedimiento de recaudación de la Segurid"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title3",
+      "art-27",
+      "Artículo 27. Acciones indebidamente acumuladas."
     ]
   ],
   "adquirentes": [
@@ -67501,6 +69397,30 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-16",
       "Artículo 16. Colaboración entre autoridades supervisora"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title26",
+      "art-1124",
+      "Artículo 1124."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1434",
+      "Artículo 1434."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación de las Leyes 20/1991, de 7 de"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
     ]
   ],
   "adversas": [
@@ -67823,6 +69743,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1439",
+      "Artículo 1439."
     ]
   ],
   "adaptan": [
@@ -67930,6 +69856,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
     ],
     [
       "BOE-A-2012-7706",
+      "title3",
+      "art-7",
+      "Artículo 7. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2021-18141",
+      "title3",
+      "art-7",
+      "Artículo 7. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2010-13564",
+      "title3",
+      "art-8",
+      "Artículo 8. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2011-12632",
       "title3",
       "art-7",
       "Artículo 7. Competencias profesionales, personales y so"
@@ -68087,6 +70031,36 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-114",
       "Artículo 114. Procedimiento de autorización de la escis"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title7",
+      "art-84",
+      "Artículo 84. Celebración del acto de conciliación."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-147",
+      "Artículo 147. Impugnación de prestaciones por desempleo"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-150",
+      "Artículo 150. Admisión de la demanda y tramitación."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-179",
+      "Artículo 179. Tramitación."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title16",
+      "art-284",
+      "Artículo 284. Consecuencias del incumplimiento del empr"
     ]
   ],
   "adjudicatarias": [
@@ -68609,6 +70583,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-9",
       "Artículo 9. Participación pública y privada en las actu"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-841",
+      "Artículo 841."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title32",
+      "art-1619",
+      "Artículo 1619."
     ]
   ],
   "adjudicarse": [
@@ -68815,6 +70801,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-19",
       "Artículo 19. Modificación de la Ley 13/1982, de 7 de ab"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1062",
+      "Artículo 1062."
     ]
   ],
   "adquirente": [
@@ -69949,6 +71941,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "art-43",
       "Artículo 43. Requisitos de las obras y servicios."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title16",
+      "art-399",
+      "Artículo 399."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title16",
+      "art-404",
+      "Artículo 404."
     ]
   ],
   "administre": [
@@ -70047,6 +72051,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-37",
       "Artículo 37. Prescripción de medicamentos veterinarios."
+    ],
+    [
+      "BOE-A-2026-15030",
+      "title10",
+      "art-67",
+      "Artículo 67. Recursos extraordinarios del Instituto."
     ]
   ],
   "admitira": [
@@ -70871,6 +72881,84 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-28",
       "Artículo 28. Admisión de los sistemas de firma e identi"
+    ],
+    [
+      "BOE-A-2003-19801",
+      "title2",
+      "art-26",
+      "Artículo 26. Extinción."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title5",
+      "art-42",
+      "Artículo 42."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title8",
+      "art-177",
+      "Artículo 177."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title27",
+      "art-1260",
+      "Artículo 1260."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1409",
+      "Artículo 1409."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title39",
+      "art-1855",
+      "Artículo 1855."
+    ],
+    [
+      "BOE-A-1999-15353",
+      "title2",
+      "art-38",
+      "Artículo 38. Instalaciones."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title4",
+      "art-45",
+      "Artículo 45. Plazo y lugar de presentación de escritos."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title4",
+      "art-60",
+      "Artículo 60. Inadmisibilidad de respuestas en las comun"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title7",
+      "art-81",
+      "Artículo 81. Admisión de la demanda."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title7",
+      "art-82",
+      "Artículo 82. Señalamiento de los actos de conciliación "
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title7",
+      "art-85",
+      "Artículo 85. Celebración del juicio."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title7",
+      "art-91",
+      "Artículo 91. Interrogatorio de las partes."
     ]
   ],
   "adjudicataria": [
@@ -71253,6 +73341,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "art-43",
       "Artículo 43. Supuestos y requisitos para su concesión."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1380",
+      "Artículo 1380."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title29",
+      "art-1517",
+      "Artículo 1517."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title3",
+      "art-53",
+      "Artículo 53. Modificación de la Ley 7/1985, de 2 de abr"
     ]
   ],
   "adopto": [
@@ -71315,6 +73421,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title11",
       "art-109",
       "Artículo 109. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2002-22192",
+      "title1",
+      "art-6",
+      "Artículo 6. Resolución administrativa."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title5",
+      "art-67",
+      "Artículo 67. Impugnación del acuerdo de conciliación o "
     ]
   ],
   "adjuntara": [
@@ -71545,6 +73663,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title10",
       "art-129",
       "Artículo 129. Efectos de la autorización."
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-21",
+      "Artículo 21. Comunicación de instalaciones"
     ]
   ],
   "adquieran": [
@@ -72057,6 +74181,66 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-10",
       "Artículo 10. Altas."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title2",
+      "art-24",
+      "Artículo 24."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title5",
+      "art-103",
+      "Artículo 103."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1355",
+      "Artículo 1355."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title32",
+      "art-1618",
+      "Artículo 1618."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title33",
+      "art-1673",
+      "Artículo 1673."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title33",
+      "art-1674",
+      "Artículo 1674."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title33",
+      "art-1675",
+      "Artículo 1675."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-29",
+      "Artículo 29. Tasa de seguridad del transporte ferroviar"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title2",
+      "art-38",
+      "Artículo 38. Renta activa de inserción."
     ]
   ],
   "adeudada": [
@@ -72173,6 +74357,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "articulo-quince",
       "Artículo quince."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title17",
+      "art-293",
+      "Artículo 293. Incumplimiento de la obligación de reinte"
     ]
   ],
   "adjunte": [
@@ -72255,6 +74445,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-113",
       "Artículo 113. Advertencias de otros vehículos."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title5",
+      "art-90",
+      "Artículo 90."
     ]
   ],
   "admisibilidad": [
@@ -72593,6 +74789,66 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-13",
       "Artículo 13. Dirección de atención a víctimas de discri"
+    ],
+    [
+      "BOE-A-2017-12663",
+      "title2",
+      "art-3",
+      "Artículo 3. Requisitos generales de los beneficiarios y"
+    ],
+    [
+      "BOE-A-2017-12663",
+      "title3",
+      "art-23",
+      "Artículo 23. Solicitudes."
+    ],
+    [
+      "BOE-A-2018-14803",
+      "title2",
+      "art-8",
+      "Artículo 8. Criterios de admisibilidad."
+    ],
+    [
+      "BOE-A-2018-14803",
+      "title2",
+      "art-9",
+      "Artículo 9. Presentación de solicitudes."
+    ],
+    [
+      "BOE-A-2018-14803",
+      "title2",
+      "art-12",
+      "Artículo 12. Creación de condiciones artificiales."
+    ],
+    [
+      "BOE-A-2018-14803",
+      "title3",
+      "art-29",
+      "Artículo 29. Controles."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title7",
+      "art-81",
+      "Artículo 81. Admisión de la demanda."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title7",
+      "art-90",
+      "Artículo 90. Preparación y admisibilidad de los medios "
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title10",
+      "art-188",
+      "Artículo 188. Impugnación de la resolución del recurso "
+    ],
+    [
+      "BOE-A-2022-23046",
+      "title5",
+      "art-21",
+      "Artículo 21. Procedimiento del almacenamiento público."
     ]
   ],
   "adjudicarlos": [
@@ -72815,6 +75071,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-32",
       "Artículo 32. Marcha atrás."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-695",
+      "Artículo 695."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title31",
+      "art-1590",
+      "Artículo 1590."
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title7",
+      "art-72",
+      "Artículo 72. Presupuestos de la indemnización de daños "
     ]
   ],
   "admitieran": [
@@ -72981,6 +75255,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-33-septies",
       "Artículo 33 septies. Pruebas de recepción alternativas."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title16",
+      "art-248",
+      "Artículo 248. Concurrencia de embargos."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
     ]
   ],
   "adhesiones": [
@@ -73081,6 +75367,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "articulo-ochenta-y-nueve",
       "Artículo ochenta y nueve."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1061",
+      "Artículo 1061."
     ]
   ],
   "advertirse": [
@@ -73125,6 +75417,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-109",
       "Artículo 109. Advertencias ópticas."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title7",
+      "art-91",
+      "Artículo 91. Interrogatorio de las partes."
     ]
   ],
   "admiten": [
@@ -73213,6 +75511,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title7",
       "art-281",
       "Artículo 281. Nuevo proceso de adjudicación en concesió"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-958",
+      "Artículo 958."
     ]
   ],
   "adaptarlo": [
@@ -73307,6 +75611,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title8",
       "art-38",
       "Artículo 38. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title4",
+      "art-69",
+      "Artículo 69. Modificación de la disposición adicional v"
     ]
   ],
   "adjudicadoras": [
@@ -73661,6 +75971,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title10",
       "art-124",
       "Artículo 124. Tipos de expedientes de autorización de o"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title15",
+      "art-371",
+      "Artículo 371."
+    ],
+    [
+      "BOE-A-2007-6239",
+      "title2",
+      "art-7",
+      "Artículo 7. Señalización interior accesible."
+    ],
+    [
+      "BOE-A-2014-12588",
+      "title8",
+      "art-31",
+      "Artículo 31. Áreas de influencia socioeconómica."
     ]
   ],
   "adaptadores": [
@@ -73899,6 +76227,54 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title8",
       "art-92",
       "Artículo 92. Cooperación jurídica internacional y comun"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-821",
+      "Artículo 821."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title36",
+      "art-1772",
+      "Artículo 1772."
+    ],
+    [
+      "BOE-A-1999-15353",
+      "title2",
+      "art-33",
+      "Artículo 33. Clasificación de expendedurías."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-135",
+      "Artículo 135. Especialidades del proceso."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-136",
+      "Artículo 136. Certificación de capacidad representativa"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-137",
+      "Artículo 137. Reclamación de categoría o grupo profesio"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-142",
+      "Artículo 142. Documentación en procesos por accidente d"
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title10",
+      "art-108",
+      "Artículo 108. Causas de caducidad."
     ]
   ],
   "adorno": [
@@ -73925,6 +76301,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title15",
+      "art-376",
+      "Artículo 376."
     ]
   ],
   "adquirieron": [
@@ -74031,6 +76413,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "art-24",
       "Artículo 24. Toma de muestras."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
     ]
   ],
   "adviertan": [
@@ -74339,6 +76727,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-13",
       "Artículo 13. Dirección de atención a víctimas de discri"
+    ],
+    [
+      "BOE-A-2017-12663",
+      "title3",
+      "art-25",
+      "Artículo 25. Gastos subvencionables y acreditación."
+    ],
+    [
+      "BOE-A-2007-6239",
+      "title2",
+      "art-7",
+      "Artículo 7. Señalización interior accesible."
     ]
   ],
   "adaptada": [
@@ -74617,6 +77017,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-13",
       "Artículo 13. Estructura de los ciclos inicial y final d"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title8",
+      "art-172",
+      "Artículo 172."
+    ],
+    [
+      "BOE-A-2007-13409",
+      "title2",
+      "art-8",
+      "Artículo 8. Prevención de riesgos laborales."
+    ],
+    [
+      "BOE-A-2010-13564",
+      "title4",
+      "art-17",
+      "Artículo 17. Estructura de los ciclos inicial de grado "
     ]
   ],
   "adaptadas": [
@@ -74835,6 +77253,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-76",
       "Artículo 76. Contenido de la revisión y evaluación supe"
+    ],
+    [
+      "BOE-A-2022-14630",
+      "title3",
+      "art-7",
+      "Artículo 7. Prevención y sensibilización en el ámbito e"
     ]
   ],
   "adoptivos": [
@@ -74873,6 +77297,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-14",
       "Artículo 14. Beneficiarios de los mutualistas."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-772",
+      "Artículo 772."
     ]
   ],
   "adecuen": [
@@ -74959,6 +77389,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-96",
       "Artículo 96. Libros y registros contables de las entida"
+    ],
+    [
+      "BOE-A-2022-14630",
+      "title3",
+      "art-12",
+      "Artículo 12. Prevención y sensibilización en el ámbito "
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title3",
+      "art-49",
+      "Artículo 49. Creación de los Cuerpos Técnicos del Minis"
     ]
   ],
   "adultas": [
@@ -75665,6 +78107,30 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-12",
       "Artículo 12. Prestación de atención primaria."
+    ],
+    [
+      "BOE-A-2022-14630",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-14630",
+      "title3",
+      "art-18",
+      "Artículo 18. Responsabilidad institucional de detección"
+    ],
+    [
+      "BOE-A-2022-14630",
+      "title5",
+      "art-34",
+      "Artículo 34. Derecho a la información."
+    ],
+    [
+      "BOE-A-2022-14630",
+      "title6",
+      "art-43",
+      "Artículo 43. Actuación policial especializada."
     ]
   ],
   "adjuntando": [
@@ -75823,6 +78289,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-114",
       "Artículo 114. Procedimiento de autorización de la escis"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-114",
+      "Artículo 114. Constatación fehaciente de hechos relacio"
     ]
   ],
   "adjuntado": [
@@ -76191,6 +78663,60 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-12",
       "Artículo 12. Punto de Acceso General de la Administraci"
+    ],
+    [
+      "BOE-A-2022-14630",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2022-14630",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-14630",
+      "title3",
+      "art-9",
+      "Artículo 9. Campañas institucionales de prevención e in"
+    ],
+    [
+      "BOE-A-2022-14630",
+      "title3",
+      "art-11",
+      "Artículo 11. Prevención y sensibilización en el ámbito "
+    ],
+    [
+      "BOE-A-2022-14630",
+      "title4",
+      "art-27",
+      "Artículo 27. Formación en las Carreras Judicial y Fisca"
+    ],
+    [
+      "BOE-A-2022-14630",
+      "title4",
+      "art-28",
+      "Artículo 28. Formación en el ámbito de la abogacía."
+    ],
+    [
+      "BOE-A-2022-14630",
+      "title4",
+      "art-29",
+      "Artículo 29. Formación en el ámbito forense."
+    ],
+    [
+      "BOE-A-2022-14630",
+      "title4",
+      "art-30",
+      "Artículo 30. Formación en el ámbito penitenciario y otr"
+    ],
+    [
+      "BOE-A-2022-14630",
+      "title5",
+      "art-34",
+      "Artículo 34. Derecho a la información."
     ]
   ],
   "administradoras": [
@@ -76571,6 +79097,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title11",
+      "art-202",
+      "Artículo 202. Efectos de la estimación del recurso."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title12",
+      "art-215",
+      "Artículo 215. Efectos de la sentencia."
+    ],
+    [
+      "BOE-A-2022-23046",
+      "title2",
+      "art-2",
+      "Artículo 2. Autoridad de gestión del Plan Estratégico."
     ]
   ],
   "advirtiere": [
@@ -76609,6 +79153,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "articulo-septimo",
       "Artículo séptimo."
+    ],
+    [
+      "BOE-A-1987-9161",
+      "title3",
+      "art-26",
+      "Artículo 26."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-102",
+      "Artículo 102. Modalidades procesales."
     ]
   ],
   "advertida": [
@@ -76759,6 +79315,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "articulo-decimoquinto-modificacion-de-la-ley-1-2000-de-7-de-",
       "Artículo decimoquinto. Modificación de la Ley 1/2000, d"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title27",
+      "art-1284",
+      "Artículo 1284."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title36",
+      "art-1772",
+      "Artículo 1772."
     ]
   ],
   "adecuando": [
@@ -76987,6 +79555,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "art-165",
       "Artículo 165. Selección y evaluación de cargos."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title27",
+      "art-1300",
+      "Artículo 1300."
     ]
   ],
   "advirtiese": [
@@ -77155,6 +79729,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-2",
       "Artículo 2. Comisión de seguimiento."
+    ],
+    [
+      "BOE-A-2013-3210",
+      "title4",
+      "art-16",
+      "Artículo 16. Reglas y condiciones para la colocación de"
     ]
   ],
   "aducidos": [
@@ -77229,6 +79809,30 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title10",
       "art-127",
       "Artículo 127. Tramitación de las solicitudes de autoriz"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title7",
+      "art-80",
+      "Artículo 80. Forma y contenido de la demanda."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title11",
+      "art-200",
+      "Artículo 200. Inadmisión del recurso."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title12",
+      "art-213",
+      "Artículo 213. Decisión sobre la admisión del recurso."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title13",
+      "art-225",
+      "Artículo 225. Decisión sobre la admisión del recurso."
     ]
   ],
   "aducida": [
@@ -77287,6 +79891,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-9",
       "Artículo 9. Derecho de opción por razón de incompatibil"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-486",
+      "Artículo 486."
     ]
   ],
   "adquirio": [
@@ -77349,6 +79959,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-53",
       "Artículo 53. Informes a instrumentos de planificación, "
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title18",
+      "art-436",
+      "Artículo 436."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title3",
+      "art-11",
+      "Artículo 11. Solicitud de patente por persona no legiti"
     ]
   ],
   "adjudico": [
@@ -77545,6 +80173,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-42",
       "Artículo 42. Capacidades profesionales."
+    ],
+    [
+      "BOE-A-2024-3792",
+      "title1",
+      "art-14",
+      "Artículo 14. Dirección General del Patrimonio del Estad"
     ]
   ],
   "adoptarla": [
@@ -77635,6 +80269,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-7",
       "Artículo 7. Créditos presupuestarios."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title8",
+      "art-164",
+      "Artículo 164."
     ]
   ],
   "adjuntas": [
@@ -77853,6 +80493,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-6",
       "Artículo 6. Funcionamiento."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title5",
+      "art-92",
+      "Artículo 92."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title5",
+      "art-94",
+      "Artículo 94."
+    ],
+    [
+      "BOE-A-1999-15353",
+      "title1",
+      "art-19",
+      "Artículo 19. Condiciones de crédito y financiación en l"
     ]
   ],
   "aducidas": [
@@ -77945,6 +80603,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-6",
       "Artículo 6. Instrucción."
+    ],
+    [
+      "BOE-A-2017-12663",
+      "title3",
+      "art-14",
+      "Artículo 14. Ordenación, instrucción, evaluación y reso"
+    ],
+    [
+      "BOE-A-2026-15030",
+      "title9",
+      "art-64",
+      "Artículo 64. Procedimiento disciplinario."
     ]
   ],
   "adoptasen": [
@@ -78143,6 +80813,30 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title7",
       "art-127",
       "Artículo 127. Formación de los reservistas voluntarios."
+    ],
+    [
+      "BOE-A-2003-19801",
+      "title2",
+      "art-8",
+      "Artículo 8. Personal docente."
+    ],
+    [
+      "BOE-A-2010-13563",
+      "title3",
+      "art-8",
+      "Artículo 8. Entorno profesional, laboral y deportivo de"
+    ],
+    [
+      "BOE-A-2022-14630",
+      "title3",
+      "art-14",
+      "Artículo 14. Prevención y sensibilización en el ámbito "
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
     ]
   ],
   "aduciendo": [
@@ -78157,6 +80851,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "art-124",
       "Artículo 124. Facultades inspectoras."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title16",
+      "art-239",
+      "Artículo 239. Solicitud de ejecución."
     ]
   ],
   "adulterar": [
@@ -78439,6 +81139,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-110",
       "Artículo 110. Requisitos y procedimiento de admisión."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title13",
+      "art-225",
+      "Artículo 225. Decisión sobre la admisión del recurso."
     ]
   ],
   "adelantar": [
@@ -78767,6 +81473,30 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-32",
       "Artículo 32. Obligaciones de información del FROB."
+    ],
+    [
+      "BOE-A-2008-745",
+      "title4",
+      "art-18",
+      "Artículo 18. Inversiones en largometrajes y cortometraj"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title9",
+      "art-181",
+      "Artículo 181."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-732",
+      "Artículo 732."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-908",
+      "Artículo 908."
     ]
   ],
   "administradas": [
@@ -79131,6 +81861,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-6",
       "Artículo 6. Libro de explotación."
+    ],
+    [
+      "BOE-A-2024-3792",
+      "title1",
+      "art-19",
+      "Artículo 19. Persona titular de la Delegación de Econom"
+    ],
+    [
+      "BOE-A-2011-14252",
+      "title3",
+      "art-16",
+      "Artículo 16. Reglas y condiciones para la colocación de"
     ]
   ],
   "adelanta": [
@@ -79467,6 +82209,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-6",
       "Artículo 6. Ingredientes autorizados."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
     ]
   ],
   "adaptables": [
@@ -79501,6 +82249,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-77",
       "Artículo 77. Hecho imponible."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title9",
+      "art-190",
+      "Artículo 190."
     ]
   ],
   "adicionara": [
@@ -79655,6 +82409,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-89",
       "Artículo 89. Subsanación."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-147",
+      "Artículo 147. Impugnación de prestaciones por desempleo"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-150",
+      "Artículo 150. Admisión de la demanda y tramitación."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title16",
+      "art-239",
+      "Artículo 239. Solicitud de ejecución."
     ]
   ],
   "advierte": [
@@ -79789,6 +82561,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "articulo-tercero-modificacion-de-la-ley-1-2000-de-7-de-enero",
       "Artículo tercero. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title31",
+      "art-1597",
+      "Artículo 1597."
+    ],
+    [
+      "BOE-A-2007-13409",
+      "title2",
+      "art-10",
+      "Artículo 10. Garantías económicas."
     ]
   ],
   "adjuntaran": [
@@ -79877,6 +82661,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-14",
       "Artículo 14. Servicios relativos a la Deuda Pública."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-861",
+      "Artículo 861."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-878",
+      "Artículo 878."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title29",
+      "art-1479",
+      "Artículo 1479."
     ]
   ],
   "adoptaron": [
@@ -80099,6 +82901,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title18",
       "art-37-8",
       "Artículo 37. Evaluación de necesidades y sometimiento a"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-143",
+      "Artículo 143. Remisión del expediente administrativo."
     ]
   ],
   "adoleciese": [
@@ -80121,6 +82929,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title11",
       "art-418",
       "Artículo 418. Defectos de capacidad o representación. E"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title11",
+      "art-196",
+      "Artículo 196. Escrito de interposición."
     ]
   ],
   "admitiendolos": [
@@ -80319,6 +83133,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title10",
       "art-68",
       "Artículo 68. Expedientes de distribución de beneficios "
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-490",
+      "Artículo 490."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1072",
+      "Artículo 1072."
     ]
   ],
   "adjuntarse": [
@@ -80967,6 +83793,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title7",
       "art-79",
       "Artículo 79. Proyecto."
+    ],
+    [
+      "BOE-A-1999-15353",
+      "title2",
+      "art-39",
+      "Artículo 39. Cambio de emplazamiento de expendedurías."
     ]
   ],
   "adjudicadora": [
@@ -81031,6 +83863,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-22",
       "Artículo 22. Competencias profesionales, personales y s"
+    ],
+    [
+      "BOE-A-2015-12778",
+      "title3",
+      "art-7",
+      "Artículo 7. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2015-12778",
+      "title3",
+      "art-11",
+      "Artículo 11. Competencias profesionales, personales y s"
     ]
   ],
   "aditividad": [
@@ -81147,6 +83991,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-15",
       "Artículo 15. Principios rectores y objetivos."
+    ],
+    [
+      "BOE-A-2024-3792",
+      "title1",
+      "art-23",
+      "Artículo 23. Dirección General de Fondos Europeos."
     ]
   ],
   "adeudo": [
@@ -81615,6 +84465,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-26",
       "Artículo 26. Plazo de solicitud de inscripción."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-692",
+      "Artículo 692."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-693",
+      "Artículo 693."
     ]
   ],
   "adquirirlos": [
@@ -81641,6 +84503,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "art-46",
       "Artículo 46. Condiciones para circular con estos permis"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title15",
+      "art-351",
+      "Artículo 351."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-763",
+      "Artículo 763."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title43",
+      "art-1931",
+      "Artículo 1931."
     ]
   ],
   "adiprem": [
@@ -82153,6 +85033,30 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title15",
       "art-128",
       "Artículo 128. Modificación de la Ley 7/1985, de 2 de ab"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 40/1998, de 9 de dic"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title2",
+      "art-34",
+      "Artículo 34. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title4",
+      "art-61",
+      "Artículo 61. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-86",
+      "Artículo 86. Modificación de la Ley 11/1998, de 24 de a"
     ]
   ],
   "adenda": [
@@ -82203,6 +85107,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title6",
       "art-86",
       "Artículo 86. Aprobación de una línea de avales para la "
+    ],
+    [
+      "BOE-A-2024-3792",
+      "title1",
+      "art-9",
+      "Artículo 9. Dirección General de Presupuestos."
     ]
   ],
   "adolecen": [
@@ -82241,6 +85151,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title21",
       "art-691-quater",
       "Artículo 691 quater. Tramitación de la solicitud."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title27",
+      "art-1313",
+      "Artículo 1313."
     ]
   ],
   "adendas": [
@@ -82269,6 +85185,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-3",
       "Artículo 3. La Dirección General de Servicios para las "
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title1",
+      "art-9",
+      "Artículo 9."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title8",
+      "art-177",
+      "Artículo 177."
     ]
   ],
   "administrada": [
@@ -82301,6 +85229,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "art-18",
       "Artículo 18. Base de datos de control del dopaje."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1032",
+      "Artículo 1032."
     ]
   ],
   "adeudara": [
@@ -82365,6 +85299,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-88",
       "Artículo 88. Vehículos inmovilizados."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title31",
+      "art-1552",
+      "Artículo 1552."
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title16",
+      "art-184",
+      "Artículo 184. Anualidades y tasa de mantenimiento."
     ]
   ],
   "advirtiendoseles": [
@@ -82521,6 +85467,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-2",
       "Artículo 2. Complementos salariales."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
     ]
   ],
   "adaptandolo": [
@@ -82639,6 +85591,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-2",
       "Artículo 2. Especificaciones técnicas de gasolinas."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1079",
+      "Artículo 1079."
     ]
   ],
   "adpic": [
@@ -82723,6 +85681,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-85",
       "Artículo 85. Contabilidad de las fábricas de alcohol."
+    ],
+    [
+      "BOE-A-2007-6239",
+      "title2",
+      "art-5",
+      "Artículo 5. Acceso a las Oficinas."
     ]
   ],
   "adeudables": [
@@ -82933,6 +85897,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "art-49",
       "Artículo 49. Caracteres, dimensiones y otros requisitos"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title18",
+      "art-454",
+      "Artículo 454."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
     ]
   ],
   "adherira": [
@@ -83153,6 +86129,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "articulo-trigesimo-segundo-regimen-disciplinario",
       "Artículo trigésimo segundo. Régimen disciplinario."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title2",
+      "art-34",
+      "Artículo 34. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "admitirlo": [
@@ -83161,6 +86143,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-43",
       "Artículo 43. Consignación."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title26",
+      "art-1176",
+      "Artículo 1176."
     ]
   ],
   "adiestrado": [
@@ -83469,6 +86457,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-15",
       "Artículo 15. Bancos de germoplasma."
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title2",
+      "art-5",
+      "Artículo 5. Excepciones a la patentabilidad."
     ]
   ],
   "adimensionales": [
@@ -83533,6 +86527,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title7",
       "art-64",
       "Artículo 64."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-691",
+      "Artículo 691."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title7",
+      "art-87",
+      "Artículo 87. Práctica de la prueba en el acto de juicio"
     ]
   ],
   "adecuandolo": [
@@ -83579,6 +86585,36 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-10",
       "Artículo 10. Competencias profesionales, personales y s"
+    ],
+    [
+      "BOE-A-2010-13563",
+      "title3",
+      "art-7",
+      "Artículo 7. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2015-12778",
+      "title3",
+      "art-7",
+      "Artículo 7. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2015-12778",
+      "title3",
+      "art-11",
+      "Artículo 11. Competencias profesionales, personales y s"
+    ],
+    [
+      "BOE-A-2013-10218",
+      "title3",
+      "art-7",
+      "Artículo 7. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2011-12721",
+      "title3",
+      "art-7",
+      "Artículo 7. Competencias profesionales, personales y so"
     ]
   ],
   "adecuandose": [
@@ -83659,6 +86695,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-9",
       "Artículo 9. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2021-18141",
+      "title3",
+      "art-7",
+      "Artículo 7. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2010-13564",
+      "title3",
+      "art-8",
+      "Artículo 8. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2011-12632",
+      "title3",
+      "art-7",
+      "Artículo 7. Competencias profesionales, personales y so"
     ]
   ],
   "adherir": [
@@ -83781,6 +86835,54 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-19",
       "Artículo 19. Competencias profesionales, personales y s"
+    ],
+    [
+      "BOE-A-2021-18141",
+      "title3",
+      "art-7",
+      "Artículo 7. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2021-18141",
+      "title3",
+      "art-11",
+      "Artículo 11. Competencias profesionales, personales y s"
+    ],
+    [
+      "BOE-A-2010-13561",
+      "title3",
+      "art-8",
+      "Artículo 8. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2010-13564",
+      "title3",
+      "art-8",
+      "Artículo 8. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2010-13564",
+      "title3",
+      "art-12",
+      "Artículo 12. Competencias profesionales, personales y s"
+    ],
+    [
+      "BOE-A-2010-13564",
+      "title3",
+      "art-15",
+      "Artículo 15. Competencias profesionales, personales y s"
+    ],
+    [
+      "BOE-A-2011-12632",
+      "title3",
+      "art-7",
+      "Artículo 7. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2011-12632",
+      "title3",
+      "art-11",
+      "Artículo 11. Competencias profesionales, personales y s"
     ]
   ],
   "admitirles": [
@@ -83999,6 +87101,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-47",
       "Artículo 47. Medicamentos de terapia avanzada."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title6",
+      "art-108",
+      "Artículo 108."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title8",
+      "art-178",
+      "Artículo 178."
     ]
   ],
   "adventistas": [
@@ -84347,6 +87461,116 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-14",
       "Artículo 14. Limitaciones patrimoniales en participacio"
+    ]
+  ],
+  "adminsitracion": [
+    [
+      "BOE-A-1992-17363",
+      "title2",
+      "art-5",
+      "Artículo 5. Programas de promoción industrial."
+    ]
+  ],
+  "adminsitraciones": [
+    [
+      "BOE-A-1992-17363",
+      "title2",
+      "art-6",
+      "Artículo 6. Medidas aplicables y procedimiento."
+    ]
+  ],
+  "adirse": [
+    [
+      "BOE-A-1889-4763",
+      "title18",
+      "art-440",
+      "Artículo 440."
+    ]
+  ],
+  "adoleciesen": [
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-997",
+      "Artículo 997."
+    ]
+  ],
+  "adjudicandole": [
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1405",
+      "Artículo 1405."
+    ]
+  ],
+  "adquirieran": [
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1414",
+      "Artículo 1414."
+    ]
+  ],
+  "adiestrarse": [
+    [
+      "BOE-A-1889-4763",
+      "title37",
+      "art-1800",
+      "Artículo 1800."
+    ]
+  ],
+  "aducido": [
+    [
+      "BOE-A-2011-15936",
+      "title16",
+      "art-239",
+      "Artículo 239. Solicitud de ejecución."
+    ]
+  ],
+  "adha": [
+    [
+      "BOE-A-1992-24855",
+      "title1",
+      "art-12",
+      "Artículo 12."
+    ]
+  ],
+  "adecuandola": [
+    [
+      "BOE-A-2015-12777",
+      "title3",
+      "art-7",
+      "Artículo 7. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2026-15030",
+      "title4",
+      "art-30",
+      "Artículo 30. Competencias."
+    ]
+  ],
+  "adiestrada": [
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-18",
+      "Artículo 18. Obligaciones de los titulares de las insta"
+    ]
+  ],
+  "adolfo": [
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-22",
+      "Artículo 22. Tasa de aproximación."
+    ]
+  ],
+  "adherentes": [
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-99",
+      "Artículo 99. Incorporación como anexo a la matriz de la"
     ]
   ]
 };

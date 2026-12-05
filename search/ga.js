@@ -2015,6 +2015,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-116",
       "Artículo 116. Porcentajes de pérdidas admisibles en los"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-76",
+      "Artículo 76. Modificación de la Ley 34/1998, de 7 de oc"
     ]
   ],
   "ganancias": [
@@ -5937,6 +5943,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title8",
       "art-44",
       "Artículo 44. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-19",
+      "Artículo 19. Modificación de la Ley 34/1998, de 7 de oc"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-76",
+      "Artículo 76. Modificación de la Ley 34/1998, de 7 de oc"
     ]
   ],
   "garantizan": [
@@ -10137,6 +10155,42 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-41",
       "Artículo 41. Forma de presentación de documentos."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title8",
+      "art-172-bis",
+      "Artículo 172 bis."
+    ],
+    [
+      "BOE-A-2022-14630",
+      "title5",
+      "art-38",
+      "Artículo 38. Derechos laborales y de Seguridad Social."
+    ],
+    [
+      "BOE-A-2022-14630",
+      "title9",
+      "art-60",
+      "Artículo 60. Estrategia estatal de prevención y respues"
+    ],
+    [
+      "BOE-A-2022-14630",
+      "title9",
+      "art-61",
+      "Artículo 61. Mesa de coordinación estatal sobre violenc"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title17",
+      "art-290",
+      "Artículo 290. Ejecución provisional con cargo a cantida"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-86",
+      "Artículo 86. Modificación de la Ley 11/1998, de 24 de a"
     ]
   ],
   "garantizando": [
@@ -11929,6 +11983,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
       "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
+    ],
+    [
+      "BOE-A-2018-14803",
+      "title2",
+      "art-8",
+      "Artículo 8. Criterios de admisibilidad."
+    ],
+    [
+      "BOE-A-2018-14803",
+      "title3",
+      "art-28",
+      "Artículo 28. Registro vitícola."
     ]
   ],
   "ganadera": [
@@ -12153,6 +12219,24 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-23046",
+      "title2",
+      "art-6",
+      "Artículo 6. Red Nacional de la PAC."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 40/1998, de 9 de dic"
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title6",
+      "art-62",
+      "Artículo 62. Excepciones del ganadero y del agricultor."
     ]
   ],
   "ganado": [
@@ -12881,6 +12965,66 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title10",
       "art-124",
       "Artículo 124. Tipos de expedientes de autorización de o"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-499",
+      "Artículo 499."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-526",
+      "Artículo 526."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1350",
+      "Artículo 1350."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title43",
+      "art-1962",
+      "Artículo 1962."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title13",
+      "art-221",
+      "Artículo 221. Forma y contenido del escrito de preparac"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title16",
+      "art-239",
+      "Artículo 239. Solicitud de ejecución."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title17",
+      "art-303",
+      "Artículo 303. Ejecución provisional de sentencias dicta"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación de las Leyes 20/1991, de 7 de"
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title6",
+      "art-62",
+      "Artículo 62. Excepciones del ganadero y del agricultor."
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title10",
+      "art-109",
+      "Artículo 109. Caducidad por falta de pago en tiempo opo"
     ]
   ],
   "ganaderos": [
@@ -13375,6 +13519,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
       "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title6",
+      "art-62",
+      "Artículo 62. Excepciones del ganadero y del agricultor."
     ]
   ],
   "garanticen": [
@@ -14705,6 +14855,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
       "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title6",
+      "art-62",
+      "Artículo 62. Excepciones del ganadero y del agricultor."
     ]
   ],
   "garantiza": [
@@ -15505,6 +15661,42 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-36",
       "Artículo 36. Autorización de sucursales de entidades as"
+    ],
+    [
+      "BOE-A-2017-12663",
+      "title3",
+      "art-17",
+      "Artículo 17. Gastos subvencionables y justificación de "
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title39",
+      "art-1828",
+      "Artículo 1828."
+    ],
+    [
+      "BOE-A-2011-5714",
+      "title3",
+      "art-3",
+      "Artículo 3. Accesibilidad de los locales electorales."
+    ],
+    [
+      "BOE-A-2022-23046",
+      "title2",
+      "art-5",
+      "Artículo 5. Comités de seguimiento."
+    ],
+    [
+      "BOE-A-1992-24855",
+      "title1",
+      "art-9",
+      "Artículo 9."
+    ],
+    [
+      "BOE-A-1992-24855",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "garantizarse": [
@@ -16017,6 +16209,30 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title5",
       "art-63",
       "Artículo 63. Medios técnicos."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title37",
+      "art-1797",
+      "Artículo 1797."
+    ],
+    [
+      "BOE-A-2006-16212",
+      "title1",
+      "art-11",
+      "Artículo 11. Cartera de servicios complementaria de las"
+    ],
+    [
+      "BOE-A-2013-3210",
+      "title4",
+      "art-16",
+      "Artículo 16. Reglas y condiciones para la colocación de"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-32",
+      "Artículo 32. Modificación de la Ley 8/1987, de 8 de jun"
     ]
   ],
   "garantizado": [
@@ -16727,6 +16943,24 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-15",
       "Artículo 15. Denuncia."
+    ],
+    [
+      "BOE-A-2022-14630",
+      "title5",
+      "art-34",
+      "Artículo 34. Derecho a la información."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title16",
+      "art-249",
+      "Artículo 249. Manifestación de bienes para la ejecución"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title17",
+      "art-290",
+      "Artículo 290. Ejecución provisional con cargo a cantida"
     ]
   ],
   "galerias": [
@@ -16861,6 +17095,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
       "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
+    ],
+    [
+      "BOE-A-2008-745",
+      "title4",
+      "art-23",
+      "Artículo 23. Delimitación de zonas comerciales y de áre"
     ]
   ],
   "ganaderia": [
@@ -17643,6 +17883,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
       "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
     ]
   ],
   "garantizarles": [
@@ -19221,6 +19473,60 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title7",
       "art-82",
       "Artículo 82. Sobre las condiciones y licencias de reuti"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1431",
+      "Artículo 1431."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title42",
+      "art-1922",
+      "Artículo 1922."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title42",
+      "art-1923",
+      "Artículo 1923."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title16",
+      "art-248",
+      "Artículo 248. Concurrencia de embargos."
+    ],
+    [
+      "BOE-A-2022-23046",
+      "title8",
+      "art-30",
+      "Artículo 30. Funciones de la Autoridad de gestión del P"
+    ],
+    [
+      "BOE-A-2022-23046",
+      "title8",
+      "art-31",
+      "Artículo 31. Funciones de las autoridades regionales de"
+    ],
+    [
+      "BOE-A-2022-23046",
+      "title8",
+      "art-32",
+      "Artículo 32. Funciones del organismo que ejecute el IFG"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-94",
+      "Artículo 94. Modificación de la Ley 25/1990, de 20 de d"
     ]
   ],
   "gas": [
@@ -21241,6 +21547,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-116",
       "Artículo 116. Porcentajes de pérdidas admisibles en los"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-19",
+      "Artículo 19. Modificación de la Ley 34/1998, de 7 de oc"
     ]
   ],
   "gasoleos": [
@@ -21447,6 +21765,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-116",
       "Artículo 116. Porcentajes de pérdidas admisibles en los"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-19",
+      "Artículo 19. Modificación de la Ley 34/1998, de 7 de oc"
     ]
   ],
   "garajes": [
@@ -21545,6 +21875,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title10",
       "art-124",
       "Artículo 124. Tipos de expedientes de autorización de o"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación de las Leyes 20/1991, de 7 de"
     ]
   ],
   "galvanicos": [
@@ -22271,6 +22607,66 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-17",
       "Artículo 17. Mandato y renovación del Consejo Consultiv"
+    ],
+    [
+      "BOE-A-2024-3792",
+      "title1",
+      "art-1",
+      "Artículo 1. Organización general del departamento."
+    ],
+    [
+      "BOE-A-2024-3792",
+      "title1",
+      "art-2",
+      "Artículo 2. Secretaría de Estado de Hacienda."
+    ],
+    [
+      "BOE-A-2024-3792",
+      "title1",
+      "art-3",
+      "Artículo 3. Secretaría General de Financiación Autonómi"
+    ],
+    [
+      "BOE-A-2024-3792",
+      "title1",
+      "art-8",
+      "Artículo 8. Secretaría de Estado de Presupuestos y Gast"
+    ],
+    [
+      "BOE-A-2024-3792",
+      "title1",
+      "art-11",
+      "Artículo 11. Intervención General de la Administración "
+    ],
+    [
+      "BOE-A-2024-3792",
+      "title1",
+      "art-12",
+      "Artículo 12. Subsecretaría de Hacienda."
+    ],
+    [
+      "BOE-A-2024-3792",
+      "title1",
+      "art-13",
+      "Artículo 13. Secretaría General Técnica."
+    ],
+    [
+      "BOE-A-2024-3792",
+      "title1",
+      "art-22",
+      "Artículo 22. La Secretaría General de Fondos Europeos."
+    ],
+    [
+      "BOE-A-2018-14803",
+      "title2",
+      "art-14",
+      "Artículo 14. Presentación de solicitud de arranque de v"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title3",
+      "art-49",
+      "Artículo 49. Creación de los Cuerpos Técnicos del Minis"
     ]
   ],
   "garaje": [
@@ -22765,6 +23161,30 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title7",
       "art-93",
       "Artículo 93. Fondo de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-2024-3792",
+      "title1",
+      "art-18",
+      "Artículo 18. Delegaciones de Economía y Hacienda."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-79",
+      "Artículo 79. Modificación de la Ley 27/1992, de 24 de n"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-85",
+      "Artículo 85. Integración en el Cuerpo de Profesores de "
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
     ]
   ],
   "gallego": [
@@ -23267,6 +23687,30 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-10",
       "Artículo 10. Principio de juego seguro."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title26",
+      "art-1106",
+      "Artículo 1106."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title7",
+      "art-74",
+      "Artículo 74. Cálculo de los daños y perjuicios e indemn"
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title7",
+      "art-75",
+      "Artículo 75. Incidencia de los beneficios comerciales."
     ]
   ],
   "gama": [
@@ -23425,6 +23869,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title6",
       "art-143",
       "Artículo 143. Deber general de información."
+    ],
+    [
+      "BOE-A-2007-6239",
+      "title2",
+      "art-7",
+      "Artículo 7. Señalización interior accesible."
     ]
   ],
   "gananciales": [
@@ -23517,6 +23967,240 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-101",
       "Artículo 101. Acuerdo de enajenación y anuncio de la su"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title5",
+      "art-103",
+      "Artículo 103."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-968",
+      "Artículo 968."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1316",
+      "Artículo 1316."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1344",
+      "Artículo 1344."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1345",
+      "Artículo 1345."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1347",
+      "Artículo 1347."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1348",
+      "Artículo 1348."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1349",
+      "Artículo 1349."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1350",
+      "Artículo 1350."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1351",
+      "Artículo 1351."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1353",
+      "Artículo 1353."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1354",
+      "Artículo 1354."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1355",
+      "Artículo 1355."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1358",
+      "Artículo 1358."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1359",
+      "Artículo 1359."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1361",
+      "Artículo 1361."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1362",
+      "Artículo 1362."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1365",
+      "Artículo 1365."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1367",
+      "Artículo 1367."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1368",
+      "Artículo 1368."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1371",
+      "Artículo 1371."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1373",
+      "Artículo 1373."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1374",
+      "Artículo 1374."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1375",
+      "Artículo 1375."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1377",
+      "Artículo 1377."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1378",
+      "Artículo 1378."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1379",
+      "Artículo 1379."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1381",
+      "Artículo 1381."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1387",
+      "Artículo 1387."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1392",
+      "Artículo 1392."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1393",
+      "Artículo 1393."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1395",
+      "Artículo 1395."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1397",
+      "Artículo 1397."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1400",
+      "Artículo 1400."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1402",
+      "Artículo 1402."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1404",
+      "Artículo 1404."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1409",
+      "Artículo 1409."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1415",
+      "Artículo 1415."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1435",
+      "Artículo 1435."
     ]
   ],
   "gastronomia": [
@@ -23653,6 +24337,42 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-17",
       "Artículo 17. Control del vehículo o de animales."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-499",
+      "Artículo 499."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title20",
+      "art-556",
+      "Artículo 556."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title20",
+      "art-570",
+      "Artículo 570."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title29",
+      "art-1494",
+      "Artículo 1494."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title29",
+      "art-1499",
+      "Artículo 1499."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title31",
+      "art-1579",
+      "Artículo 1579."
     ]
   ],
   "garantizarlo": [
@@ -23667,6 +24387,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "articulo-decimo-modificacion-de-la-ley-de-procedimiento-labo",
       "Artículo décimo. Modificación de la Ley de Procedimient"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title16",
+      "art-258",
+      "Artículo 258. Reembargo."
     ]
   ],
   "gasolina": [
@@ -24221,6 +24947,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-69",
       "Artículo 69. Extensión y efectos de la prescripción."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title43",
+      "art-1933",
+      "Artículo 1933."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title43",
+      "art-1935",
+      "Artículo 1935."
     ]
   ],
   "gais": [
@@ -24241,6 +24979,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-5",
       "Artículo 5. Dirección General para la Igualdad real y e"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title2",
+      "art-17",
+      "Artículo 17. Legitimación."
     ]
   ],
   "garantizaba": [
@@ -24979,6 +25723,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-116",
       "Artículo 116. Porcentajes de pérdidas admisibles en los"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-19",
+      "Artículo 19. Modificación de la Ley 34/1998, de 7 de oc"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-76",
+      "Artículo 76. Modificación de la Ley 34/1998, de 7 de oc"
     ]
   ],
   "galvanica": [
@@ -25003,6 +25759,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-4",
       "Artículo 4. Planificación en materia de hidrocarburos."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-76",
+      "Artículo 76. Modificación de la Ley 34/1998, de 7 de oc"
     ]
   ],
   "gaseosa": [
@@ -25105,6 +25867,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title12",
       "art-502",
       "Artículo 502. Resolución sobre la solicitud."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1372",
+      "Artículo 1372."
     ]
   ],
   "ganadora": [
@@ -25121,6 +25889,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-89",
       "Artículo 89. Controles administrativos."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1398",
+      "Artículo 1398."
     ]
   ],
   "gal": [
@@ -25129,6 +25903,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-108",
       "Artículo 108. Controles de ayudas para el desarrollo lo"
+    ],
+    [
+      "BOE-A-2022-23046",
+      "title2",
+      "art-6",
+      "Artículo 6. Red Nacional de la PAC."
     ]
   ],
   "gateway": [
@@ -25145,6 +25925,60 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-125",
       "Artículo 125. Derecho a solicitar la disolución de la s"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1347",
+      "Artículo 1347."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1354",
+      "Artículo 1354."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1355",
+      "Artículo 1355."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1356",
+      "Artículo 1356."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1357",
+      "Artículo 1357."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1370",
+      "Artículo 1370."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1380",
+      "Artículo 1380."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1382",
+      "Artículo 1382."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1444",
+      "Artículo 1444."
     ]
   ],
   "gato": [
@@ -25303,6 +26137,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-9",
       "Artículo 9. Requisitos de los establecimientos de fabri"
+    ],
+    [
+      "BOE-A-1987-9161",
+      "title7",
+      "art-82",
+      "Artículo 82."
     ]
   ],
   "garantir": [
@@ -25401,6 +26241,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-135",
       "Artículo 135. Palomas mensajeras y las cestas en que ve"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-736",
+      "Artículo 736."
     ]
   ],
   "garantizantes": [
@@ -25453,6 +26299,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title15",
       "art-22-11",
       "Artículo 22. Sistema Serpis."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-79",
+      "Artículo 79. Modificación de la Ley 27/1992, de 24 de n"
     ]
   ],
   "gav": [
@@ -25735,6 +26587,30 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-24",
       "Artículo 24. Tipo impositivo y cuota tributaria."
+    ],
+    [
+      "BOE-A-2024-3792",
+      "title1",
+      "art-5",
+      "Artículo 5. Dirección General de Tributos."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title18",
+      "art-454",
+      "Artículo 454."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1042",
+      "Artículo 1042."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title26",
+      "art-1160",
+      "Artículo 1160."
     ]
   ],
   "gatos": [
@@ -25961,6 +26837,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title9",
       "art-44",
       "Artículo 44. Autorización de fondeo de buques tanque u "
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-25",
+      "Artículo 25. Tasas por los Servicios de Inspección y Co"
     ]
   ],
   "gazpachos": [
@@ -26169,6 +27051,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title15",
       "art-14-6",
       "Artículo 14. Reserva de potencial hidroeléctrico."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-22",
+      "Artículo 22. Tasa de aproximación."
     ]
   ],
   "gasset": [
@@ -26207,6 +27095,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title18",
       "art-48-4",
       "Artículo 48. Principales determinaciones de los program"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
     ]
   ],
   "garbanzos": [
@@ -26295,6 +27189,84 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
       "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
+    ]
+  ],
+  "gana": [
+    [
+      "BOE-A-1889-4763",
+      "title37",
+      "art-1798",
+      "Artículo 1798."
+    ]
+  ],
+  "gano": [
+    [
+      "BOE-A-2011-15936",
+      "title13",
+      "art-224",
+      "Artículo 224. Contenido del escrito de interposición de"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-101",
+      "Artículo 101. Modificación del texto refundido de la Le"
+    ]
+  ],
+  "galleteria": [
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ]
+  ],
+  "gallina": [
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ]
+  ],
+  "gasificada": [
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ]
+  ],
+  "garganta": [
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ]
+  ],
+  "gananciosas": [
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-24",
+      "Artículo 24. Tasas fiscales."
+    ]
+  ],
+  "gafo": [
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-92",
+      "Artículo 92. Declaración de urgente ocupación de determ"
+    ]
+  ],
+  "gata": [
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
     ]
   ]
 };

@@ -1197,6 +1197,18 @@ window.BOE_SEARCH_SHARDS["ah"] = {
       "title2",
       "art-20",
       "Artículo 20. Oficinas de las entidades de crédito."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-72",
+      "Artículo 72. Modificación de la Ley 46/1998, de 17 de d"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-75",
+      "Artículo 75. Reforma del régimen jurídico de la Confede"
     ]
   ],
   "ahorradores": [
@@ -1299,6 +1311,22 @@ window.BOE_SEARCH_SHARDS["ah"] = {
       "title2",
       "art-5",
       "Artículo 5. Medios de identificación de los bovinos."
+    ]
+  ],
+  "ahumados": [
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ]
+  ],
+  "ahumada": [
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
     ]
   ]
 };

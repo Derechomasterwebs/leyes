@@ -787,6 +787,30 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title4",
       "art-15",
       "Artículo 15. Control de ejecución de los planes de inve"
+    ],
+    [
+      "BOE-A-1999-15353",
+      "title2",
+      "art-25",
+      "Artículo 25. Autorizaciones de venta con recargo."
+    ],
+    [
+      "BOE-A-1999-15353",
+      "title2",
+      "art-34",
+      "Artículo 34. Extensiones transitorias de expendedurías."
+    ],
+    [
+      "BOE-A-1999-15353",
+      "title2",
+      "art-35",
+      "Artículo 35. Reglas generales para la provisión de expe"
+    ],
+    [
+      "BOE-A-2022-23046",
+      "title5",
+      "art-21",
+      "Artículo 21. Procedimiento del almacenamiento público."
     ]
   ],
   "ubique": [
@@ -1263,6 +1287,54 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title10",
       "art-127",
       "Artículo 127. Tramitación de las solicitudes de autoriz"
+    ],
+    [
+      "BOE-A-1999-15353",
+      "title2",
+      "art-39",
+      "Artículo 39. Cambio de emplazamiento de expendedurías."
+    ],
+    [
+      "BOE-A-2007-6239",
+      "title2",
+      "art-11",
+      "Artículo 11. Excepciones."
+    ],
+    [
+      "BOE-A-2018-14803",
+      "title2",
+      "art-7",
+      "Artículo 7. Recomendaciones sobre limitaciones a nuevas"
+    ],
+    [
+      "BOE-A-2018-14803",
+      "title2",
+      "art-8",
+      "Artículo 8. Criterios de admisibilidad."
+    ],
+    [
+      "BOE-A-2018-14803",
+      "title2",
+      "art-10",
+      "Artículo 10. Criterios de prioridad."
+    ],
+    [
+      "BOE-A-2018-14803",
+      "title2",
+      "art-18",
+      "Artículo 18. Recomendaciones sobre restricciones a la r"
+    ],
+    [
+      "BOE-A-2018-14803",
+      "title2",
+      "art-26",
+      "Artículo 26. Sanciones administrativas."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title4",
+      "art-62",
+      "Artículo 62. Modificación de la Ley 26/1999, de 9 de ju"
     ]
   ],
   "ubicados": [
@@ -1931,6 +2003,24 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title3",
       "art-12",
       "Artículo 12. Punto de Acceso General de la Administraci"
+    ],
+    [
+      "BOE-A-2008-745",
+      "title4",
+      "art-23",
+      "Artículo 23. Delimitación de zonas comerciales y de áre"
+    ],
+    [
+      "BOE-A-1999-15353",
+      "title2",
+      "art-25",
+      "Artículo 25. Autorizaciones de venta con recargo."
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-8",
+      "Artículo 8. Clasificación de las instalaciones frigoríf"
     ]
   ],
   "ubicacion": [
@@ -2967,6 +3057,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title1",
       "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
       "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
+    ],
+    [
+      "BOE-A-1999-15353",
+      "title2",
+      "art-37",
+      "Artículo 37. Reglas de provisión y funcionamiento de lo"
     ]
   ],
   "ubicaciones": [
@@ -3451,6 +3547,18 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title1",
       "art-4",
       "Artículo 4. Servicios electrónicos de la Administración"
+    ],
+    [
+      "BOE-A-1996-4997",
+      "title2",
+      "art-8",
+      "Artículo 8. Oficinas de información y atención al ciuda"
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-7",
+      "Artículo 7. Clasificación de los locales según su acces"
     ]
   ],
   "ubica": [
@@ -3741,6 +3849,54 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title3",
       "art-20",
       "Artículo 20. Entorno profesional, laboral y deportivo d"
+    ],
+    [
+      "BOE-A-2021-18141",
+      "title3",
+      "art-9",
+      "Artículo 9. Entorno profesional, laboral y deportivo de"
+    ],
+    [
+      "BOE-A-2021-18141",
+      "title3",
+      "art-12",
+      "Artículo 12. Entorno profesional, laboral y deportivo d"
+    ],
+    [
+      "BOE-A-1999-15353",
+      "title2",
+      "art-38",
+      "Artículo 38. Instalaciones."
+    ],
+    [
+      "BOE-A-2007-6239",
+      "title2",
+      "art-7",
+      "Artículo 7. Señalización interior accesible."
+    ],
+    [
+      "BOE-A-2018-14803",
+      "title2",
+      "art-10",
+      "Artículo 10. Criterios de prioridad."
+    ],
+    [
+      "BOE-A-2010-13564",
+      "title3",
+      "art-10",
+      "Artículo 10. Entorno profesional, laboral y deportivo d"
+    ],
+    [
+      "BOE-A-2010-13564",
+      "title3",
+      "art-13",
+      "Artículo 13. Entorno profesional, laboral y deportivo d"
+    ],
+    [
+      "BOE-A-2010-13564",
+      "title3",
+      "art-16",
+      "Artículo 16. Entorno profesional, laboral y deportivo d"
     ]
   ],
   "ubicada": [
@@ -4001,6 +4157,36 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title8",
       "art-83",
       "Artículo 83. Zonas de protección de la carretera."
+    ],
+    [
+      "BOE-A-2003-19801",
+      "title2",
+      "art-21",
+      "Artículo 21. Solicitud de la autorización de apertura y"
+    ],
+    [
+      "BOE-A-1999-15353",
+      "title2",
+      "art-29",
+      "Artículo 29. Obligaciones de los expendedores."
+    ],
+    [
+      "BOE-A-2018-14803",
+      "title2",
+      "art-7",
+      "Artículo 7. Recomendaciones sobre limitaciones a nuevas"
+    ],
+    [
+      "BOE-A-2018-14803",
+      "title2",
+      "art-11",
+      "Artículo 11. Autorizaciones de nueva plantación."
+    ],
+    [
+      "BOE-A-2018-14803",
+      "title2",
+      "art-18",
+      "Artículo 18. Recomendaciones sobre restricciones a la r"
     ]
   ],
   "ubicarla": [
@@ -4065,6 +4251,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title10",
       "art-124",
       "Artículo 124. Tipos de expedientes de autorización de o"
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-7",
+      "Artículo 7. Clasificación de los locales según su acces"
     ]
   ],
   "ubicado": [
@@ -4385,6 +4577,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title1",
       "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
       "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
+    ],
+    [
+      "BOE-A-2018-14803",
+      "title4",
+      "art-30-bis",
+      "Artículo 30 bis. Modalidades de clasificación de varied"
     ]
   ],
   "ubicaran": [
@@ -4429,6 +4627,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title10",
       "art-124",
       "Artículo 124. Tipos de expedientes de autorización de o"
+    ],
+    [
+      "BOE-A-2007-6239",
+      "title2",
+      "art-8",
+      "Artículo 8. Configuración de los puestos de atención."
     ]
   ],
   "ubicar": [
@@ -4497,6 +4701,18 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title10",
       "art-124",
       "Artículo 124. Tipos de expedientes de autorización de o"
+    ],
+    [
+      "BOE-A-1999-15353",
+      "title2",
+      "art-37",
+      "Artículo 37. Reglas de provisión y funcionamiento de lo"
+    ],
+    [
+      "BOE-A-2011-5714",
+      "title3",
+      "art-3",
+      "Artículo 3. Accesibilidad de los locales electorales."
     ]
   ],
   "ubicara": [
@@ -4541,6 +4757,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title3",
       "art-22",
       "Artículo 22. Subdirección General de Sistemas Terrestre"
+    ],
+    [
+      "BOE-A-2007-6239",
+      "title2",
+      "art-4",
+      "Artículo 4. Ubicación de las Oficinas de Atención al Ci"
     ]
   ],
   "ubicuidad": [

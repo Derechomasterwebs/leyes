@@ -1,7 +1,7 @@
 // Tablón cronológico de cambios normativos consolidados.
 window.BOE_TABLON_CAMBIOS = {
-  "generado": "2026-12-05T01:32:38.666143+00:00",
-  "total": 64,
+  "generado": "2026-12-05T02:03:11.528481+00:00",
+  "total": 72,
   "entradas": [
     {
       "fecha": "2026-11-28",
@@ -5795,6 +5795,42 @@ window.BOE_TABLON_CAMBIOS = {
     },
     {
       "fecha": "2026-09-02",
+      "idBoe": "BOE-A-2026-18508",
+      "titulo": "Real Decreto 718/2026, de 2 de septiembre, por el que se modifica el Real Decreto 705/2026, de 26 de agosto, por el que se aprueba la Declaración de Recursos a emplear en la situación de interés para la Seguridad Nacional en la ciudad de Ceuta, en aplicación de lo dispuesto en el artículo 29 de la Ley 36/2015, de 28 de septiembre, de Seguridad Nacional.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "estado": "Nueva",
+      "proximaVigencia": "",
+      "articulosAfectados": [
+        {
+          "slug": "art-29",
+          "titulo": "Artículo único. Modificación del Real Decreto 705/2026, de 26 de agosto, por el que se aprueba la Declaración de Recursos a emplear en la situación de interés para la Seguridad Nacional en la ciudad de Ceuta, en aplicación de lo dispuesto en el artículo 29 de la Ley 36/2015, de 28 de septiembre, de Seguridad Nacional.",
+          "nota": "«ANEXO",
+          "derogado": false
+        }
+      ],
+      "indiceScript": "leyes/BOE-A-2026-18508/indice.js"
+    },
+    {
+      "fecha": "2026-09-02",
+      "idBoe": "BOE-A-2026-18430",
+      "titulo": "Real Decreto 706/2026, de 1 de septiembre, por el que se modifica el Real Decreto 681/2026, de 25 de agosto, por el que se declara la situación de interés para la seguridad nacional en la ciudad de Ceuta.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "estado": "Nueva",
+      "proximaVigencia": "",
+      "articulosAfectados": [
+        {
+          "slug": "articulo-unico-modificacion-del-real-decreto-681-2026-de-25-",
+          "titulo": "Artículo único. Modificación del Real Decreto 681/2026, de 25 de agosto, por el que se declara la situación de interés para la seguridad nacional en la ciudad de Ceuta.",
+          "nota": "«ANEXO I",
+          "derogado": false
+        }
+      ],
+      "indiceScript": "leyes/BOE-A-2026-18430/indice.js"
+    },
+    {
+      "fecha": "2026-09-02",
       "idBoe": "BOE-A-2026-18429",
       "titulo": "Real Decreto-ley 22/2026, de 1 de septiembre, por el que se aprueban medidas urgentes de carácter social y económico de apoyo a la ciudad de Ceuta.",
       "rango": "Real Decreto-ley",
@@ -6178,6 +6214,312 @@ window.BOE_TABLON_CAMBIOS = {
       "indiceScript": "leyes/BOE-A-2026-16661/indice.js"
     },
     {
+      "fecha": "2026-07-31",
+      "idBoe": "BOE-A-2026-16654",
+      "titulo": "Ley 3/2026, de 29 de julio, de modificación de normas sobre el programa de cribado neonatal del Sistema Nacional de Salud y de otra normativa.",
+      "rango": "Ley",
+      "ambito": "Estatal",
+      "estado": "Nueva",
+      "proximaVigencia": "",
+      "articulosAfectados": [
+        {
+          "slug": "articulo-primero-modificacion-de-la-ley-16-2003-de-28-de-may",
+          "titulo": "Artículo primero. Modificación de la Ley 16/2003, de 28 de mayo, de cohesión y calidad del Sistema Nacional de Salud.",
+          "nota": "«Cinco. El Ministerio de Sanidad, en coordinación con las comunidades autónomas, garantizará la evaluación periódica del programa de cribado neonatal de enfermedades congénitas en prueba del talón, integrado en la cartera común básica de servicios asistenciales del Sistema Nacional de Salud.",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-segundo-modificacion-del-real-decreto-1030-2006-de-",
+          "titulo": "Artículo segundo. Modificación del Real Decreto 1030/2006, de 15 de septiembre, por el que se establece la cartera de servicios comunes del Sistema Nacional de Salud y el procedimiento para su actualización.",
+          "nota": "«La implantación del programa de cribado neonatal de enfermedades congénitas en prueba del talón de la cartera común básica de servicios asistenciales del Sistema Nacional de Salud se acompañará por parte del Ministerio de Sanidad de la revisión y actualización del actual Sistema de Información del Programa de Cribado Neonatal, a fin de garantizar su coordinación y eficiencia para el seguimiento, evaluación y coordinación del programa en los niveles estatal y autonómico. El Ministerio de Sanidad elaborará un informe técnico anual de evaluación del programa de cribado que pondrá a disposición de la ciudadanía y las administraciones en su página web.",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-tercero-modificacion-del-real-decreto-legislativo-1",
+          "titulo": "Artículo tercero. Modificación del Real Decreto Legislativo 1/2015, de 24 de julio, por el que se aprueba el texto refundido de la Ley de garantías y uso racional de los medicamentos y productos sanitarios.",
+          "nota": "«Artículo 97. Información económica.",
+          "derogado": false
+        }
+      ],
+      "indiceScript": "leyes/BOE-A-2026-16654/indice.js"
+    },
+    {
+      "fecha": "2026-07-30",
+      "idBoe": "BOE-A-2026-16550",
+      "titulo": "Real Decreto 634/2026, de 29 de julio, por el que se aprueban los Estatutos del Instituto de las Mujeres, O.A.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "estado": "Nueva",
+      "proximaVigencia": "",
+      "articulosAfectados": [
+        {
+          "slug": "articulo-unico-aprobacion-de-los-estatutos-del-instituto-de-",
+          "titulo": "Artículo único. Aprobación de los Estatutos del Instituto de las Mujeres, O.A.",
+          "nota": "Ref. BOE-A-2026-16550 (vigencia 2026-07-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Naturaleza, denominación, régimen jurídico y sede.",
+          "nota": "Ref. BOE-A-2026-16550 (vigencia 2026-07-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Fines.",
+          "nota": "Ref. BOE-A-2026-16550 (vigencia 2026-07-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Autonomía.",
+          "nota": "Ref. BOE-A-2026-16550 (vigencia 2026-07-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Principios de actuación.",
+          "nota": "Ref. BOE-A-2026-16550 (vigencia 2026-07-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Funciones.",
+          "nota": "Ref. BOE-A-2026-16550 (vigencia 2026-07-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Estructura organizativa.",
+          "nota": "Ref. BOE-A-2026-16550 (vigencia 2026-07-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. La Presidencia.",
+          "nota": "Ref. BOE-A-2026-16550 (vigencia 2026-07-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. El Consejo Rector.",
+          "nota": "Ref. BOE-A-2026-16550 (vigencia 2026-07-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. La Secretaría General.",
+          "nota": "Ref. BOE-A-2026-16550 (vigencia 2026-07-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. La Subdirección General de Estudios, Estadísticas y Cooperación.",
+          "nota": "Ref. BOE-A-2026-16550 (vigencia 2026-07-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. La Subdirección General de Programas.",
+          "nota": "Ref. BOE-A-2026-16550 (vigencia 2026-07-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. La Subdirección General para la Igualdad en el Empleo.",
+          "nota": "Ref. BOE-A-2026-16550 (vigencia 2026-07-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. La Subdirección General para la Asistencia a Víctimas de Discriminación y Atención a la Ciudadanía.",
+          "nota": "Ref. BOE-A-2026-16550 (vigencia 2026-07-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Nombramiento y régimen de las personas titulares de la Secretaría General y Subdirecciones Generales.",
+          "nota": "Ref. BOE-A-2026-16550 (vigencia 2026-07-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Plan anual de actuación, memoria anual y cuentas anuales.",
+          "nota": "Ref. BOE-A-2026-16550 (vigencia 2026-07-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Régimen económico y patrimonial.",
+          "nota": "Ref. BOE-A-2026-16550 (vigencia 2026-07-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Régimen presupuestario, económico-financiero y de contratación.",
+          "nota": "Ref. BOE-A-2026-16550 (vigencia 2026-07-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Régimen de control.",
+          "nota": "Ref. BOE-A-2026-16550 (vigencia 2026-07-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Régimen relativo a los recursos humanos.",
+          "nota": "Ref. BOE-A-2026-16550 (vigencia 2026-07-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Relación de puestos de trabajo.",
+          "nota": "Ref. BOE-A-2026-16550 (vigencia 2026-07-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Incompatibilidades del personal.",
+          "nota": "Ref. BOE-A-2026-16550 (vigencia 2026-07-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Deber de secreto profesional.",
+          "nota": "Ref. BOE-A-2026-16550 (vigencia 2026-07-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Transparencia y acceso a los documentos.",
+          "nota": "Ref. BOE-A-2026-16550 (vigencia 2026-07-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Accesibilidad y lenguaje claro, inclusivo y no sexista.",
+          "nota": "Ref. BOE-A-2026-16550 (vigencia 2026-07-31)",
+          "derogado": false
+        }
+      ],
+      "indiceScript": "leyes/BOE-A-2026-16550/indice.js"
+    },
+    {
+      "fecha": "2026-07-25",
+      "idBoe": "BOE-A-2026-16173",
+      "titulo": "Real Decreto 607/2026, de 22 de julio, por el que se regula la relación laboral especial de las personas artistas que desarrollan su actividad en las artes escénicas, audiovisuales y musicales, así como de las personas que realizan actividades técnicas o auxiliares necesarias para el desarrollo de dicha actividad.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "estado": "Nueva",
+      "proximaVigencia": "2027-05-25",
+      "articulosAfectados": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2026-16173 (vigencia 2027-05-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2026-16173 (vigencia 2027-05-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2026-16173 (vigencia 2027-05-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Fuentes reguladoras de la relación laboral especial.",
+          "nota": "Ref. BOE-A-2026-16173 (vigencia 2027-05-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Forma del contrato.",
+          "nota": "Ref. BOE-A-2026-16173 (vigencia 2027-05-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Período de prueba.",
+          "nota": "Ref. BOE-A-2026-16173 (vigencia 2027-05-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Duración y modalidades del contrato de trabajo.",
+          "nota": "Ref. BOE-A-2026-16173 (vigencia 2027-05-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Extinción del contrato de duración determinada.",
+          "nota": "Ref. BOE-A-2026-16173 (vigencia 2027-05-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Protección efectiva frente a la violencia y el acoso.",
+          "nota": "Ref. BOE-A-2026-16173 (vigencia 2027-05-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Desplazamientos y giras.",
+          "nota": "Ref. BOE-A-2026-16173 (vigencia 2027-05-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Trabajo de personas menores de edad.",
+          "nota": "Ref. BOE-A-2026-16173 (vigencia 2027-05-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Derechos y obligaciones.",
+          "nota": "Ref. BOE-A-2026-16173 (vigencia 2027-05-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Pacto de plena dedicación.",
+          "nota": "Ref. BOE-A-2026-16173 (vigencia 2027-05-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Derechos de propiedad intelectual, a la propia imagen y otros derechos digitales.",
+          "nota": "Ref. BOE-A-2026-16173 (vigencia 2027-05-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Retribuciones.",
+          "nota": "Ref. BOE-A-2026-16173 (vigencia 2027-05-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Jornada de trabajo.",
+          "nota": "Ref. BOE-A-2026-16173 (vigencia 2027-05-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Descansos, fiestas y vacaciones.",
+          "nota": "Ref. BOE-A-2026-16173 (vigencia 2027-05-25)",
+          "derogado": false
+        }
+      ],
+      "indiceScript": "leyes/BOE-A-2026-16173/indice.js"
+    },
+    {
       "fecha": "2026-07-25",
       "idBoe": "BOE-A-2026-16172",
       "titulo": "Real Decreto 606/2026, de 22 de julio, por el que se aprueba el Estatuto de la Autoridad Independiente para la Igualdad de Trato y la No Discriminación, A.A.I.",
@@ -6502,6 +6844,318 @@ window.BOE_TABLON_CAMBIOS = {
       "indiceScript": "leyes/BOE-A-2026-16011/indice.js"
     },
     {
+      "fecha": "2026-07-16",
+      "idBoe": "BOE-A-2026-15460",
+      "titulo": "Real Decreto 592/2026, de 15 de julio, por el que se regula el régimen jurídico de las entidades del Tercer Sector de Acción Social colaboradoras con la Administración General del Estado.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "estado": "Nueva",
+      "proximaVigencia": "2027-01-02",
+      "articulosAfectados": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2026-15460 (vigencia 2027-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2026-15460 (vigencia 2027-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Actuaciones de las entidades del Tercer Sector colaboradoras.",
+          "nota": "Ref. BOE-A-2026-15460 (vigencia 2027-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Ámbitos específicos de colaboración.",
+          "nota": "Ref. BOE-A-2026-15460 (vigencia 2027-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Derechos de las entidades del Tercer Sector de Acción Social colaboradoras con la Administración General del Estado.",
+          "nota": "Ref. BOE-A-2026-15460 (vigencia 2027-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Obligaciones de las entidades del Tercer Sector de Acción Social colaboradoras con la Administración General del Estado.",
+          "nota": "Ref. BOE-A-2026-15460 (vigencia 2027-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Supervisión de las entidades colaboradoras.",
+          "nota": "Ref. BOE-A-2026-15460 (vigencia 2027-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Requisitos.",
+          "nota": "Ref. BOE-A-2026-15460 (vigencia 2027-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Presentación y contenido de la solicitud.",
+          "nota": "Ref. BOE-A-2026-15460 (vigencia 2027-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Documentación acreditativa de los requisitos.",
+          "nota": "Ref. BOE-A-2026-15460 (vigencia 2027-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Memoria de actividades.",
+          "nota": "Ref. BOE-A-2026-15460 (vigencia 2027-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Instrucción.",
+          "nota": "Ref. BOE-A-2026-15460 (vigencia 2027-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Resolución del procedimiento.",
+          "nota": "Ref. BOE-A-2026-15460 (vigencia 2027-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Inventario de entidades del Tercer Sector de Acción Social colaboradoras con la Administración General del Estado.",
+          "nota": "Ref. BOE-A-2026-15460 (vigencia 2027-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Creación de la Comisión de Evaluación.",
+          "nota": "Ref. BOE-A-2026-15460 (vigencia 2027-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Funciones de la Comisión de Evaluación.",
+          "nota": "Ref. BOE-A-2026-15460 (vigencia 2027-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Estructura y composición de la Comisión de Evaluación.",
+          "nota": "Redactada la letra a) del apartado 2 conforme a la corrección de errores publicada en BOE núm. 226, de 12 de septiembre de 2026. Ref. BOE-A-2026-19052",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Funcionamiento y organización de la Comisión de Evaluación.",
+          "nota": "Ref. BOE-A-2026-15460 (vigencia 2027-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Vigencia del reconocimiento.",
+          "nota": "Ref. BOE-A-2026-15460 (vigencia 2027-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Pérdida del reconocimiento.",
+          "nota": "Ref. BOE-A-2026-15460 (vigencia 2027-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Revisión del reconocimiento y procedimiento de revocación.",
+          "nota": "Ref. BOE-A-2026-15460 (vigencia 2027-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Actuaciones de carácter urgente.",
+          "nota": "Ref. BOE-A-2026-15460 (vigencia 2027-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Plan de Actuaciones.",
+          "nota": "Redactado el segundo párrafo del apartado 2.c) conforme a la corrección de errores publicada en BOE núm. 226, de 12 de septiembre de 2026. Ref. BOE-A-2026-19052",
+          "derogado": false
+        }
+      ],
+      "indiceScript": "leyes/BOE-A-2026-15460/indice.js"
+    },
+    {
+      "fecha": "2026-07-10",
+      "idBoe": "BOE-A-2026-15030",
+      "titulo": "Real Decreto 563/2026, de 8 de julio, por el que se aprueban los Estatutos del Instituto de Censores Jurados de Cuentas de España.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "estado": "Nueva",
+      "proximaVigencia": "",
+      "articulosAfectados": [
+        {
+          "slug": "articulo-unico-aprobacion-de-los-estatutos-del-instituto-de-",
+          "titulo": "Artículo único. Aprobación de los Estatutos del Instituto de Censores Jurados de Cuentas de España.",
+          "nota": "Ref. BOE-A-2026-15030 (vigencia 2026-07-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Naturaleza y origen.",
+          "nota": "Ref. BOE-A-2026-15030 (vigencia 2026-07-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Fines y funciones.",
+          "nota": "Ref. BOE-A-2026-15030 (vigencia 2026-07-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Actividad de los miembros.",
+          "nota": "Ref. BOE-A-2026-15030 (vigencia 2026-07-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Régimen jurídico y ámbito territorial.",
+          "nota": "Ref. BOE-A-2026-15030 (vigencia 2026-07-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Clases de miembros. Otras formas de participación en la vida corporativa.",
+          "nota": "Ref. BOE-A-2026-15030 (vigencia 2026-07-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Miembros auditores de cuentas.",
+          "nota": "Ref. BOE-A-2026-15030 (vigencia 2026-07-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Miembros de honor.",
+          "nota": "Ref. BOE-A-2026-15030 (vigencia 2026-07-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Ingreso.",
+          "nota": "Ref. BOE-A-2026-15030 (vigencia 2026-07-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Derechos de los miembros.",
+          "nota": "Ref. BOE-A-2026-15030 (vigencia 2026-07-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Deberes de los miembros.",
+          "nota": "Ref. BOE-A-2026-15030 (vigencia 2026-07-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Sello distintivo.",
+          "nota": "Ref. BOE-A-2026-15030 (vigencia 2026-07-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Pérdida de la condición de miembro.",
+          "nota": "Ref. BOE-A-2026-15030 (vigencia 2026-07-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Miembros fundadores.",
+          "nota": "Ref. BOE-A-2026-15030 (vigencia 2026-07-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Adscripción a una Organización Territorial.",
+          "nota": "Ref. BOE-A-2026-15030 (vigencia 2026-07-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Órganos de Gobierno.",
+          "nota": "Ref. BOE-A-2026-15030 (vigencia 2026-07-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Definición.",
+          "nota": "Ref. BOE-A-2026-15030 (vigencia 2026-07-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Adopción de acuerdos. Mesa de la Asamblea.",
+          "nota": "Ref. BOE-A-2026-15030 (vigencia 2026-07-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Propuesta de inclusión de asuntos en el Orden del Día.",
+          "nota": "Ref. BOE-A-2026-15030 (vigencia 2026-07-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Competencias.",
+          "nota": "Ref. BOE-A-2026-15030 (vigencia 2026-07-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Clases.",
+          "nota": "Ref. BOE-A-2026-15030 (vigencia 2026-07-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Asamblea General ordinaria.",
+          "nota": "Ref. BOE-A-2026-15030 (vigencia 2026-07-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Asamblea General extraordinaria.",
+          "nota": "Ref. BOE-A-2026-15030 (vigencia 2026-07-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Convocatoria.",
+          "nota": "Ref. BOE-A-2026-15030 (vigencia 2026-07-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Constitución.",
+          "nota": "Ref. BOE-A-2026-15030 (vigencia 2026-07-30)",
+          "derogado": false
+        }
+      ],
+      "indiceScript": "leyes/BOE-A-2026-15030/indice.js"
+    },
+    {
       "fecha": "2026-07-09",
       "idBoe": "BOE-A-2026-14879",
       "titulo": "Real Decreto 560/2026, de 8 de julio, por el que se amplía y modifica la plantilla orgánica del Ministerio Fiscal para adecuarla a las necesidades existentes.",
@@ -6524,6 +7178,24 @@ window.BOE_TABLON_CAMBIOS = {
         }
       ],
       "indiceScript": "leyes/BOE-A-2026-14879/indice.js"
+    },
+    {
+      "fecha": "2026-06-30",
+      "idBoe": "BOE-A-2026-14113",
+      "titulo": "Real Decreto-ley 19/2026, de 29 de junio, de medidas urgentes en materia de jubilación parcial anticipada del personal laboral de las Administraciones Públicas y de complemento de insularidad en Illes Balears.",
+      "rango": "Real Decreto-ley",
+      "ambito": "Estatal",
+      "estado": "Nueva",
+      "proximaVigencia": "",
+      "articulosAfectados": [
+        {
+          "slug": "articulo-unico-regimen-aplicable-a-los-contratos-de-relevo-e",
+          "titulo": "Artículo único. Régimen aplicable a los contratos de relevo en la jubilación parcial del personal laboral de las Administraciones Públicas.",
+          "nota": "Ref. BOE-A-2026-14113 (vigencia 2026-07-01)",
+          "derogado": false
+        }
+      ],
+      "indiceScript": "leyes/BOE-A-2026-14113/indice.js"
     },
     {
       "fecha": "2026-06-30",

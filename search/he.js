@@ -151,6 +151,24 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title5",
       "art-67",
       "Artículo 67. Hecho imponible y cuantías."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title29",
+      "art-1523",
+      "Artículo 1523."
+    ],
+    [
+      "BOE-A-2018-14803",
+      "title2",
+      "art-25",
+      "Artículo 25. Penalizaciones y recuperación de costes."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-21",
+      "Artículo 21. Tasas por Inscripción y de Acreditación Ca"
     ]
   ],
   "hecha": [
@@ -819,6 +837,240 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title3",
       "art-13",
       "Artículo 13. Dirección de atención a víctimas de discri"
+    ],
+    [
+      "BOE-A-1987-9161",
+      "title7",
+      "art-67",
+      "Artículo 67."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title1",
+      "art-12",
+      "Artículo 12."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title5",
+      "art-43",
+      "Artículo 43."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title18",
+      "art-460",
+      "Artículo 460."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title20",
+      "art-597",
+      "Artículo 597."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-633",
+      "Artículo 633."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-637",
+      "Artículo 637."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-643",
+      "Artículo 643."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-644",
+      "Artículo 644."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-668",
+      "Artículo 668."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-748",
+      "Artículo 748."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-751",
+      "Artículo 751."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-753",
+      "Artículo 753."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-794",
+      "Artículo 794."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-826",
+      "Artículo 826."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-851",
+      "Artículo 851."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-856",
+      "Artículo 856."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-877",
+      "Artículo 877."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-983",
+      "Artículo 983."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1046",
+      "Artículo 1046."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1068",
+      "Artículo 1068."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1069",
+      "Artículo 1069."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1075",
+      "Artículo 1075."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1080",
+      "Artículo 1080."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1081",
+      "Artículo 1081."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1084",
+      "Artículo 1084."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title26",
+      "art-1146",
+      "Artículo 1146."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title26",
+      "art-1180",
+      "Artículo 1180."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title26",
+      "art-1181",
+      "Artículo 1181."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title26",
+      "art-1188",
+      "Artículo 1188."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title26",
+      "art-1198",
+      "Artículo 1198."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1359",
+      "Artículo 1359."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title29",
+      "art-1452",
+      "Artículo 1452."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title29",
+      "art-1453",
+      "Artículo 1453."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title29",
+      "art-1471",
+      "Artículo 1471."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title33",
+      "art-1687",
+      "Artículo 1687."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title33",
+      "art-1690",
+      "Artículo 1690."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title33",
+      "art-1705",
+      "Artículo 1705."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title33",
+      "art-1706",
+      "Artículo 1706."
     ]
   ],
   "hecho": [
@@ -3829,6 +4081,48 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title7",
       "art-45",
       "Artículo 45. Financiación."
+    ],
+    [
+      "BOE-A-1987-9161",
+      "title7",
+      "art-67",
+      "Artículo 67."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title6",
+      "art-111",
+      "Artículo 111."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title8",
+      "art-179",
+      "Artículo 179."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-921",
+      "Artículo 921."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1402",
+      "Artículo 1402."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title33",
+      "art-1708",
+      "Artículo 1708."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de la Ley 37/1992, de 28 de di"
     ]
   ],
   "helipuertos": [
@@ -4705,6 +4999,270 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title4",
       "art-51",
       "Artículo 51. Sucesión en el ejercicio de los derechos."
+    ],
+    [
+      "BOE-A-2003-19801",
+      "title2",
+      "art-26",
+      "Artículo 26. Extinción."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title5",
+      "art-101",
+      "Artículo 101."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title6",
+      "art-132",
+      "Artículo 132."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title6",
+      "art-133",
+      "Artículo 133."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title6",
+      "art-137",
+      "Artículo 137."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title6",
+      "art-140",
+      "Artículo 140."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title6",
+      "art-141",
+      "Artículo 141."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title7",
+      "art-148",
+      "Artículo 148."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title9",
+      "art-186",
+      "Artículo 186."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title9",
+      "art-196",
+      "Artículo 196."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title10",
+      "art-232",
+      "Artículo 232."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title12",
+      "art-292",
+      "Artículo 292."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-473",
+      "Artículo 473."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-522",
+      "Artículo 522."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-653",
+      "Artículo 653."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-655",
+      "Artículo 655."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-661",
+      "Artículo 661."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-670",
+      "Artículo 670."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-682",
+      "Artículo 682."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-718",
+      "Artículo 718."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-759",
+      "Artículo 759."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-763",
+      "Artículo 763."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-764",
+      "Artículo 764."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-765",
+      "Artículo 765."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-766",
+      "Artículo 766."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-769",
+      "Artículo 769."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-774",
+      "Artículo 774."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-777",
+      "Artículo 777."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-778",
+      "Artículo 778."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-779",
+      "Artículo 779."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-784",
+      "Artículo 784."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-786",
+      "Artículo 786."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-788",
+      "Artículo 788."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-789",
+      "Artículo 789."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-791",
+      "Artículo 791."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-797",
+      "Artículo 797."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-799",
+      "Artículo 799."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-802",
+      "Artículo 802."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-806",
+      "Artículo 806."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-807",
+      "Artículo 807."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-813",
+      "Artículo 813."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-814",
+      "Artículo 814."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-816",
+      "Artículo 816."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-817",
+      "Artículo 817."
     ]
   ],
   "heterogeneidad": [
@@ -5207,6 +5765,216 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title4",
       "art-47",
       "Artículo 47. Efectos sobre la ordenación territorial y "
+    ],
+    [
+      "BOE-A-1987-9161",
+      "title2",
+      "art-4",
+      "Artículo 4.º"
+    ],
+    [
+      "BOE-A-1987-9161",
+      "title5",
+      "art-56",
+      "Artículo 56."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title1",
+      "art-9",
+      "Artículo 9."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title10",
+      "art-203",
+      "Artículo 203."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title10",
+      "art-204",
+      "Artículo 204."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title15",
+      "art-358",
+      "Artículo 358."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title15",
+      "art-359",
+      "Artículo 359."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-627",
+      "Artículo 627."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-628",
+      "Artículo 628."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-637",
+      "Artículo 637."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-749",
+      "Artículo 749."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-753",
+      "Artículo 753."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-764",
+      "Artículo 764."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-819",
+      "Artículo 819."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-820",
+      "Artículo 820."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-958-bis",
+      "Artículo 958 bis."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-974",
+      "Artículo 974."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-976",
+      "Artículo 976."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-997",
+      "Artículo 997."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1040",
+      "Artículo 1040."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1063",
+      "Artículo 1063."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title26",
+      "art-1143",
+      "Artículo 1143."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title26",
+      "art-1219",
+      "Artículo 1219."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title27",
+      "art-1297",
+      "Artículo 1297."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1404",
+      "Artículo 1404."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1433",
+      "Artículo 1433."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title29",
+      "art-1453",
+      "Artículo 1453."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title29",
+      "art-1493",
+      "Artículo 1493."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title29",
+      "art-1536",
+      "Artículo 1536."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title32",
+      "art-1656",
+      "Artículo 1656."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title42",
+      "art-1924",
+      "Artículo 1924."
+    ],
+    [
+      "BOE-A-2011-14252",
+      "title3",
+      "art-12",
+      "Artículo 12. Advertencias."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title7",
+      "art-88",
+      "Artículo 88. Diligencias finales."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title7",
+      "art-94",
+      "Artículo 94. Prueba documental."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-24",
+      "Artículo 24. Tasas fiscales."
     ]
   ],
   "herramienta": [
@@ -5431,6 +6199,24 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title14",
       "art-125",
       "Artículo 125. Régimen jurídico del personal directivo p"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title31",
+      "art-1587",
+      "Artículo 1587."
+    ],
+    [
+      "BOE-A-2013-3210",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-23046",
+      "title6",
+      "art-25",
+      "Artículo 25. Lucha contra el fraude y conflicto de inte"
     ]
   ],
   "herencia": [
@@ -5787,6 +6573,552 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title3",
       "articulo-ochenta-y-cinco",
       "Artículo ochenta y cinco."
+    ],
+    [
+      "BOE-A-2003-19801",
+      "title2",
+      "art-4",
+      "Artículo 4. Titular."
+    ],
+    [
+      "BOE-A-2003-19801",
+      "title2",
+      "art-26",
+      "Artículo 26. Extinción."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title8",
+      "art-166",
+      "Artículo 166."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title9",
+      "art-192",
+      "Artículo 192."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title12",
+      "art-287",
+      "Artículo 287."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title12",
+      "art-289",
+      "Artículo 289."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title16",
+      "art-406",
+      "Artículo 406."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title18",
+      "art-440",
+      "Artículo 440."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-508",
+      "Artículo 508."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-510",
+      "Artículo 510."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-655",
+      "Artículo 655."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-659",
+      "Artículo 659."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-668",
+      "Artículo 668."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-674",
+      "Artículo 674."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-713",
+      "Artículo 713."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-736",
+      "Artículo 736."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-754",
+      "Artículo 754."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-756",
+      "Artículo 756."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-761",
+      "Artículo 761."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-762",
+      "Artículo 762."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-764",
+      "Artículo 764."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-766",
+      "Artículo 766."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-770",
+      "Artículo 770."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-774",
+      "Artículo 774."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-781",
+      "Artículo 781."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-783",
+      "Artículo 783."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-787",
+      "Artículo 787."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-801",
+      "Artículo 801."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-809",
+      "Artículo 809."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-810",
+      "Artículo 810."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-814",
+      "Artículo 814."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-820",
+      "Artículo 820."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-831",
+      "Artículo 831."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-833",
+      "Artículo 833."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-834",
+      "Artículo 834."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-837",
+      "Artículo 837."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-838",
+      "Artículo 838."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-839",
+      "Artículo 839."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-842",
+      "Artículo 842."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-844",
+      "Artículo 844."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-867",
+      "Artículo 867."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-875",
+      "Artículo 875."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-879",
+      "Artículo 879."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-886",
+      "Artículo 886."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-887",
+      "Artículo 887."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-888",
+      "Artículo 888."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-890",
+      "Artículo 890."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-891",
+      "Artículo 891."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-903",
+      "Artículo 903."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-912",
+      "Artículo 912."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-923",
+      "Artículo 923."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-926",
+      "Artículo 926."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-928",
+      "Artículo 928."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-932",
+      "Artículo 932."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-937",
+      "Artículo 937."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-939",
+      "Artículo 939."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-949",
+      "Artículo 949."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-954",
+      "Artículo 954."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-957",
+      "Artículo 957."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-959",
+      "Artículo 959."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-966",
+      "Artículo 966."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-973",
+      "Artículo 973."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-981",
+      "Artículo 981."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-982",
+      "Artículo 982."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-984",
+      "Artículo 984."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-988",
+      "Artículo 988."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-990",
+      "Artículo 990."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-991",
+      "Artículo 991."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-992",
+      "Artículo 992."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-993",
+      "Artículo 993."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-994",
+      "Artículo 994."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-995",
+      "Artículo 995."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-996",
+      "Artículo 996."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-997",
+      "Artículo 997."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-998",
+      "Artículo 998."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-999",
+      "Artículo 999."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1000",
+      "Artículo 1000."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1001",
+      "Artículo 1001."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1002",
+      "Artículo 1002."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1003",
+      "Artículo 1003."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1004",
+      "Artículo 1004."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1005",
+      "Artículo 1005."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1006",
+      "Artículo 1006."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1007",
+      "Artículo 1007."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1008",
+      "Artículo 1008."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1009",
+      "Artículo 1009."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1010",
+      "Artículo 1010."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1013",
+      "Artículo 1013."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1014",
+      "Artículo 1014."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1015",
+      "Artículo 1015."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1016",
+      "Artículo 1016."
     ]
   ],
   "helenica": [
@@ -6129,6 +7461,144 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-14",
       "Artículo 14. Beneficiarios de los mutualistas."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title5",
+      "art-92",
+      "Artículo 92."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title6",
+      "art-109",
+      "Artículo 109."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title6",
+      "art-125",
+      "Artículo 125."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title7",
+      "art-143",
+      "Artículo 143."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title7",
+      "art-144",
+      "Artículo 144."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title8",
+      "art-160",
+      "Artículo 160."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title8",
+      "art-161",
+      "Artículo 161."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title8",
+      "art-172-ter",
+      "Artículo 172 ter."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title8",
+      "art-175",
+      "Artículo 175."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title8",
+      "art-178",
+      "Artículo 178."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title9",
+      "art-184",
+      "Artículo 184."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title10",
+      "art-215",
+      "Artículo 215."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-770",
+      "Artículo 770."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-842",
+      "Artículo 842."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-925",
+      "Artículo 925."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-927",
+      "Artículo 927."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-946",
+      "Artículo 946."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-947",
+      "Artículo 947."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-948",
+      "Artículo 948."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-949",
+      "Artículo 949."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-950",
+      "Artículo 950."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-951",
+      "Artículo 951."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-954",
+      "Artículo 954."
     ]
   ],
   "hepatitis": [
@@ -6171,6 +7641,78 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title6",
       "art-49",
       "Artículo 49. Titularidad de los elementos de la servidu"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title14",
+      "art-334",
+      "Artículo 334."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title15",
+      "art-368",
+      "Artículo 368."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title15",
+      "art-372",
+      "Artículo 372."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title15",
+      "art-374",
+      "Artículo 374."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title17",
+      "art-408",
+      "Artículo 408."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title20",
+      "art-562",
+      "Artículo 562."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title20",
+      "art-564",
+      "Artículo 564."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title20",
+      "art-573",
+      "Artículo 573."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title20",
+      "art-574",
+      "Artículo 574."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title20",
+      "art-591",
+      "Artículo 591."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title20",
+      "art-592",
+      "Artículo 592."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title41",
+      "art-1906",
+      "Artículo 1906."
     ]
   ],
   "hermano": [
@@ -6203,6 +7745,42 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title6",
       "art-62",
       "Artículo 62. Deducciones por familia numerosa o persona"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title5",
+      "art-94",
+      "Artículo 94."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title10",
+      "art-213",
+      "Artículo 213."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title10",
+      "art-218",
+      "Artículo 218."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title12",
+      "art-276",
+      "Artículo 276."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-811",
+      "Artículo 811."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-918",
+      "Artículo 918."
     ]
   ],
   "heligoland": [
@@ -6535,6 +8113,540 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-2",
       "Artículo 2. Empleos militares del Rey y del Príncipe de"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title6",
+      "art-136",
+      "Artículo 136."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title7",
+      "art-152",
+      "Artículo 152."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title18",
+      "art-440",
+      "Artículo 440."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-653",
+      "Artículo 653."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-660",
+      "Artículo 660."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-668",
+      "Artículo 668."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-672",
+      "Artículo 672."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-674",
+      "Artículo 674."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-690",
+      "Artículo 690."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-713",
+      "Artículo 713."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-740",
+      "Artículo 740."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-756",
+      "Artículo 756."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-758",
+      "Artículo 758."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-759",
+      "Artículo 759."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-764",
+      "Artículo 764."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-766",
+      "Artículo 766."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-767",
+      "Artículo 767."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-768",
+      "Artículo 768."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-772",
+      "Artículo 772."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-773",
+      "Artículo 773."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-774",
+      "Artículo 774."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-781",
+      "Artículo 781."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-785",
+      "Artículo 785."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-788",
+      "Artículo 788."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-792",
+      "Artículo 792."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-794",
+      "Artículo 794."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-795",
+      "Artículo 795."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-798",
+      "Artículo 798."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-799",
+      "Artículo 799."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-800",
+      "Artículo 800."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-801",
+      "Artículo 801."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-802",
+      "Artículo 802."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-803",
+      "Artículo 803."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-805",
+      "Artículo 805."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-814",
+      "Artículo 814."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-815",
+      "Artículo 815."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-851",
+      "Artículo 851."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-858",
+      "Artículo 858."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-861",
+      "Artículo 861."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-863",
+      "Artículo 863."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-864",
+      "Artículo 864."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-867",
+      "Artículo 867."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-869",
+      "Artículo 869."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-870",
+      "Artículo 870."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-875",
+      "Artículo 875."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-876",
+      "Artículo 876."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-877",
+      "Artículo 877."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-878",
+      "Artículo 878."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-885",
+      "Artículo 885."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-886",
+      "Artículo 886."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-890",
+      "Artículo 890."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-902",
+      "Artículo 902."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-912",
+      "Artículo 912."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-914-bis",
+      "Artículo 914 bis."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-958",
+      "Artículo 958."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-983",
+      "Artículo 983."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-999",
+      "Artículo 999."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1000",
+      "Artículo 1000."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1001",
+      "Artículo 1001."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1003",
+      "Artículo 1003."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1004",
+      "Artículo 1004."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1005",
+      "Artículo 1005."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1006",
+      "Artículo 1006."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1009",
+      "Artículo 1009."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1010",
+      "Artículo 1010."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1012",
+      "Artículo 1012."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1014",
+      "Artículo 1014."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1015",
+      "Artículo 1015."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1016",
+      "Artículo 1016."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1018",
+      "Artículo 1018."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1019",
+      "Artículo 1019."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1022",
+      "Artículo 1022."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1023",
+      "Artículo 1023."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1024",
+      "Artículo 1024."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1026",
+      "Artículo 1026."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1032",
+      "Artículo 1032."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1033",
+      "Artículo 1033."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1034",
+      "Artículo 1034."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1035",
+      "Artículo 1035."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1068",
+      "Artículo 1068."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1077",
+      "Artículo 1077."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1078",
+      "Artículo 1078."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1081",
+      "Artículo 1081."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1087",
+      "Artículo 1087."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title29",
+      "art-1531",
+      "Artículo 1531."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title33",
+      "art-1704",
+      "Artículo 1704."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title36",
+      "art-1778",
+      "Artículo 1778."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title40",
+      "art-1860",
+      "Artículo 1860."
+    ],
+    [
+      "BOE-A-2018-14803",
+      "title2",
+      "art-24",
+      "Artículo 24. Transferencias de autorizaciones de planta"
     ]
   ],
   "hereditarias": [
@@ -6549,6 +8661,36 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-20",
       "Artículo 20. Normas especiales para las adquisiciones h"
+    ],
+    [
+      "BOE-A-2003-19801",
+      "title2",
+      "art-4",
+      "Artículo 4. Titular."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title14",
+      "art-336",
+      "Artículo 336."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-510",
+      "Artículo 510."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-995",
+      "Artículo 995."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title29",
+      "art-1459",
+      "Artículo 1459."
     ]
   ],
   "hereditaria": [
@@ -6611,6 +8753,42 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title3",
       "art-14",
       "Artículo 14. Limitaciones patrimoniales en participacio"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-841",
+      "Artículo 841."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-842",
+      "Artículo 842."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1035",
+      "Artículo 1035."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1047",
+      "Artículo 1047."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1049",
+      "Artículo 1049."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1084",
+      "Artículo 1084."
     ]
   ],
   "hereditario": [
@@ -6673,6 +8851,84 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-20-quater",
       "Artículo 20 quáter. Liquidación del caudal hereditario."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title5",
+      "art-101",
+      "Artículo 101."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title18",
+      "art-442",
+      "Artículo 442."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-682",
+      "Artículo 682."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-808",
+      "Artículo 808."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-809",
+      "Artículo 809."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-887",
+      "Artículo 887."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-956",
+      "Artículo 956."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1023",
+      "Artículo 1023."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1057",
+      "Artículo 1057."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1066",
+      "Artículo 1066."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1067",
+      "Artículo 1067."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1071",
+      "Artículo 1071."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1072",
+      "Artículo 1072."
     ]
   ],
   "heredera": [
@@ -6809,6 +9065,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-1",
       "Art. 1.º Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
     ]
   ],
   "hereditarios": [
@@ -6823,6 +9085,108 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-20-ter",
       "Artículo 20 ter. Efectos de la declaración de heredero "
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title18",
+      "art-440",
+      "Artículo 440."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-760",
+      "Artículo 760."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-785",
+      "Artículo 785."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-818",
+      "Artículo 818."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-832",
+      "Artículo 832."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-840",
+      "Artículo 840."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-841",
+      "Artículo 841."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-958",
+      "Artículo 958."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-964",
+      "Artículo 964."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-967",
+      "Artículo 967."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1020",
+      "Artículo 1020."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1030",
+      "Artículo 1030."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1031",
+      "Artículo 1031."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1045",
+      "Artículo 1045."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1049",
+      "Artículo 1049."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1063",
+      "Artículo 1063."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title27",
+      "art-1280",
+      "Artículo 1280."
     ]
   ],
   "hermanas": [
@@ -6973,6 +9337,42 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title22",
       "art-38-3",
       "Artículo 38. Medidas relativas a las concesiones para r"
+    ],
+    [
+      "BOE-A-2014-12588",
+      "title2",
+      "art-6",
+      "Artículo 6. Requerimientos territoriales."
+    ],
+    [
+      "BOE-A-2018-14803",
+      "title2",
+      "art-5",
+      "Artículo 5. Superficies exentas del régimen de autoriza"
+    ],
+    [
+      "BOE-A-2018-14803",
+      "title2",
+      "art-6",
+      "Artículo 6. Autorizaciones para nuevas plantaciones."
+    ],
+    [
+      "BOE-A-2018-14803",
+      "title2",
+      "art-9",
+      "Artículo 9. Presentación de solicitudes."
+    ],
+    [
+      "BOE-A-2018-14803",
+      "title2",
+      "art-23",
+      "Artículo 23. Modificación de la localización de la supe"
+    ],
+    [
+      "BOE-A-2018-14803",
+      "title2",
+      "art-26",
+      "Artículo 26. Sanciones administrativas."
     ]
   ],
   "hermosura": [
@@ -7001,6 +9401,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-20",
+      "Artículo 20. Tasa por prestación de servicios y realiza"
     ]
   ],
   "helipuerto": [
@@ -7225,6 +9631,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-2-5",
       "Artículo 2. Definición de los sistemas de explotación d"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
     ]
   ],
   "herrera": [
@@ -7603,6 +10015,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title3",
       "art-13",
       "Artículo 13. Transporte y alojamiento de los familiares"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title14",
+      "art-333-bis",
+      "Artículo 333 bis."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-716",
+      "Artículo 716."
     ]
   ],
   "helio": [
@@ -7647,6 +10071,54 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-20-bis",
       "Artículo 20 bis. Procedimiento para la declaración de l"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title8",
+      "art-164",
+      "Artículo 164."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-764",
+      "Artículo 764."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-766",
+      "Artículo 766."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-924",
+      "Artículo 924."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-954",
+      "Artículo 954."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-956",
+      "Artículo 956."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-991",
+      "Artículo 991."
+    ],
+    [
+      "BOE-A-2018-14803",
+      "title2",
+      "art-24",
+      "Artículo 24. Transferencias de autorizaciones de planta"
     ]
   ],
   "hermetica": [
@@ -7771,6 +10243,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title13",
       "art-123",
       "Artículo 123. Cuantía y particularidades que afectan al"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-23",
+      "Artículo 23. Tasas exigibles por los servicios y activi"
     ]
   ],
   "helsinki": [
@@ -7819,6 +10297,260 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
       "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
+    ]
+  ],
+  "heredades": [
+    [
+      "BOE-A-1889-4763",
+      "title14",
+      "art-334",
+      "Artículo 334."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title15",
+      "art-366",
+      "Artículo 366."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title15",
+      "art-367",
+      "Artículo 367."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title15",
+      "art-370",
+      "Artículo 370."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title15",
+      "art-388",
+      "Artículo 388."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-473",
+      "Artículo 473."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title20",
+      "art-564",
+      "Artículo 564."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title20",
+      "art-573",
+      "Artículo 573."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title20",
+      "art-574",
+      "Artículo 574."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title20",
+      "art-590",
+      "Artículo 590."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title20",
+      "art-591",
+      "Artículo 591."
+    ]
+  ],
+  "heredaran": [
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-765",
+      "Artículo 765."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-921",
+      "Artículo 921."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-923",
+      "Artículo 923."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-927",
+      "Artículo 927."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-932",
+      "Artículo 932."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-933",
+      "Artículo 933."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-934",
+      "Artículo 934."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-935",
+      "Artículo 935."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-936",
+      "Artículo 936."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-943",
+      "Artículo 943."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-947",
+      "Artículo 947."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-948",
+      "Artículo 948."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-950",
+      "Artículo 950."
+    ]
+  ],
+  "heredare": [
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-811",
+      "Artículo 811."
+    ]
+  ],
+  "herede": [
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-926",
+      "Artículo 926."
+    ]
+  ],
+  "hereden": [
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-926",
+      "Artículo 926."
+    ]
+  ],
+  "heredaria": [
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-926",
+      "Artículo 926."
+    ]
+  ],
+  "heredara": [
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-956",
+      "Artículo 956."
+    ]
+  ],
+  "heredados": [
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-956",
+      "Artículo 956."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1419",
+      "Artículo 1419."
+    ]
+  ],
+  "heredado": [
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-973",
+      "Artículo 973."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1038",
+      "Artículo 1038."
+    ]
+  ],
+  "hereda": [
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-989",
+      "Artículo 989."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title39",
+      "art-1848",
+      "Artículo 1848."
+    ]
+  ],
+  "hermanamiento": [
+    [
+      "BOE-A-2014-12588",
+      "title3",
+      "art-16",
+      "Artículo 16. Funciones de la Administración General del"
+    ]
+  ],
+  "herbemont": [
+    [
+      "BOE-A-2018-14803",
+      "title4",
+      "art-30",
+      "Artículo 30. Variedades de uva de vinificación y portai"
+    ]
+  ],
+  "herradura": [
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
     ]
   ]
 };

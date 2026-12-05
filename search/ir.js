@@ -67,6 +67,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title7",
       "art-117",
       "Artículo 117. Valor de los trabajos técnicos."
+    ],
+    [
+      "BOE-A-2014-12588",
+      "title2",
+      "art-13",
+      "Artículo 13. Declaración del estado de emergencia por c"
+    ],
+    [
+      "BOE-A-2014-12588",
+      "title5",
+      "art-22",
+      "Artículo 22. Intervención en caso de conservación desfa"
     ]
   ],
   "iran": [
@@ -537,6 +549,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
       "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
+    ],
+    [
+      "BOE-A-2011-14252",
+      "title3",
+      "art-12",
+      "Artículo 12. Advertencias."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-94",
+      "Artículo 94. Modificación de la Ley 25/1990, de 20 de d"
     ]
   ],
   "ira": [
@@ -1295,6 +1319,48 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-23",
       "Artículo 23. Solicitud de autorización judicial para la"
+    ],
+    [
+      "BOE-A-2018-13186",
+      "title4",
+      "art-12",
+      "Artículo 12. Procedimiento para presentar las declaraci"
+    ],
+    [
+      "BOE-A-2003-19801",
+      "title2",
+      "art-22",
+      "Artículo 22. Expedición de la autorización de apertura."
+    ],
+    [
+      "BOE-A-1987-9161",
+      "title7",
+      "art-74",
+      "Artículo 74."
+    ],
+    [
+      "BOE-A-2007-21089",
+      "title1",
+      "art-5",
+      "Artículo 5. Especialidades de las Elecciones a Cortes G"
+    ],
+    [
+      "BOE-A-2014-12588",
+      "title3",
+      "art-16",
+      "Artículo 16. Funciones de la Administración General del"
+    ],
+    [
+      "BOE-A-2011-14252",
+      "title5",
+      "art-29",
+      "Artículo 29. Solicitud de notificación."
+    ],
+    [
+      "BOE-A-2018-14803",
+      "title2",
+      "art-9",
+      "Artículo 9. Presentación de solicitudes."
     ]
   ],
   "irregular": [
@@ -1897,6 +1963,54 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-30",
       "Artículo 30. Ordenación y supervisión de entidades aseg"
+    ],
+    [
+      "BOE-A-1996-4997",
+      "title1",
+      "art-4",
+      "Artículo 4. Las funciones de atención al ciudadano."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1416",
+      "Artículo 1416."
+    ],
+    [
+      "BOE-A-1999-15353",
+      "title3",
+      "art-53",
+      "Artículo 53. Infracciones graves."
+    ],
+    [
+      "BOE-A-2022-14630",
+      "title5",
+      "art-36",
+      "Artículo 36. Garantía de los derechos de las víctimas e"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-138",
+      "Artículo 138. Tramitación."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-151",
+      "Artículo 151. Tramitación."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title16",
+      "art-279",
+      "Artículo 279. Plazos para solicitar la readmisión por e"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title16",
+      "art-281",
+      "Artículo 281. Auto de resolución del incidente."
     ]
   ],
   "irrecurrible": [
@@ -1955,6 +2069,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-646",
+      "Artículo 646."
     ]
   ],
   "irretroactividad": [
@@ -2115,6 +2235,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-2",
       "Artículo 2. Identificación de los títulos de Técnico De"
+    ],
+    [
+      "BOE-A-2007-13409",
+      "title1",
+      "art-1",
+      "Artículo 1. Supuestos incluidos."
     ]
   ],
   "irregularidades": [
@@ -2645,6 +2771,24 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-98",
       "Artículo 98. Auditoría de las cuentas anuales de entida"
+    ],
+    [
+      "BOE-A-2024-3792",
+      "title1",
+      "art-11",
+      "Artículo 11. Intervención General de la Administración "
+    ],
+    [
+      "BOE-A-2022-23046",
+      "title6",
+      "art-24",
+      "Artículo 24. Comunicación de irregularidades."
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title13",
+      "art-142",
+      "Artículo 142. Asignación de fecha de presentación y exa"
     ]
   ],
   "irrevocables": [
@@ -2689,6 +2833,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-14",
       "Artículo 14. Autorización para firmar los acuerdos con "
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-997",
+      "Artículo 997."
     ]
   ],
   "irrevocabilidad": [
@@ -2939,6 +3089,24 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-17",
       "Artículo 17. Irregularidades en la circulación intracom"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title16",
+      "art-239",
+      "Artículo 239. Solicitud de ejecución."
+    ],
+    [
+      "BOE-A-2022-23046",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y definiciones."
+    ],
+    [
+      "BOE-A-2022-23046",
+      "title6",
+      "art-25",
+      "Artículo 25. Lucha contra el fraude y conflicto de inte"
     ]
   ],
   "irrevocable": [
@@ -3091,6 +3259,30 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "articulo-noventa-y-nueve",
       "Artículo noventa y nueve."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title8",
+      "art-180",
+      "Artículo 180."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-877",
+      "Artículo 877."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title33",
+      "art-1692",
+      "Artículo 1692."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
     ]
   ],
   "irse": [
@@ -3151,6 +3343,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title4",
       "art-107",
       "Artículo 107. Inutilización o avería del alumbrado."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title33",
+      "art-1694",
+      "Artículo 1694."
     ]
   ],
   "irrelevante": [
@@ -3251,6 +3449,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-de-contratos-de-las-ad",
       "Artículo único. Modificación de la Ley de Contratos de "
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title41",
+      "art-1889",
+      "Artículo 1889."
     ]
   ],
   "irregularmente": [
@@ -3331,6 +3535,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title5",
       "art-156",
       "Artículo 156. Efectos del incumplimiento de las obligac"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title26",
+      "art-1154",
+      "Artículo 1154."
     ]
   ],
   "irrecurribles": [
@@ -3459,6 +3669,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title6",
       "art-34",
       "Artículo 34. Resolución y suspensión temporal de los co"
+    ],
+    [
+      "BOE-A-2014-12588",
+      "title2",
+      "art-12",
+      "Artículo 12. Pérdida de la condición."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
     ]
   ],
   "irrogarian": [
@@ -3805,6 +4027,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title17",
+      "art-303",
+      "Artículo 303. Ejecución provisional de sentencias dicta"
     ]
   ],
   "irrecuperable": [
@@ -3847,6 +4075,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-117",
       "Artículo 117. Pólizas y tarifas de primas."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title20",
+      "art-569",
+      "Artículo 569."
     ]
   ],
   "irun": [
@@ -4111,6 +4345,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title18",
       "art-37-4",
       "Artículo 37. Identificación de presas y canales con pos"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-92",
+      "Artículo 92. Declaración de urgente ocupación de determ"
     ]
   ],
   "irradiada": [
@@ -4153,6 +4393,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-68",
       "Artículo 68. Excepción de todos los requisitos de infor"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title29",
+      "art-1509",
+      "Artículo 1509."
     ]
   ],
   "irrision": [
@@ -4191,6 +4437,30 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title4",
       "art-46",
       "Artículo 46. Moderación de la velocidad. Casos."
+    ]
+  ],
+  "irredimible": [
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1086",
+      "Artículo 1086."
+    ]
+  ],
+  "irresistible": [
+    [
+      "BOE-A-1889-4763",
+      "title27",
+      "art-1267",
+      "Artículo 1267."
+    ]
+  ],
+  "irrogaren": [
+    [
+      "BOE-A-1889-4763",
+      "title41",
+      "art-1896",
+      "Artículo 1896."
     ]
   ]
 };

@@ -1797,6 +1797,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title4",
       "art-40",
       "Artículo 40. Documento original y copias electrónicas."
+    ],
+    [
+      "BOE-A-1987-9161",
+      "title3",
+      "art-6",
+      "Artículo 6.º"
     ]
   ],
   "gobernanza": [
@@ -2339,6 +2345,72 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title7",
       "art-33",
       "Artículo 33. Colaboración."
+    ],
+    [
+      "BOE-A-2024-3792",
+      "title1",
+      "art-8",
+      "Artículo 8. Secretaría de Estado de Presupuestos y Gast"
+    ],
+    [
+      "BOE-A-2024-3792",
+      "title1",
+      "art-9",
+      "Artículo 9. Dirección General de Presupuestos."
+    ],
+    [
+      "BOE-A-2024-3792",
+      "title1",
+      "art-13",
+      "Artículo 13. Secretaría General Técnica."
+    ],
+    [
+      "BOE-A-2024-3792",
+      "title1",
+      "art-14",
+      "Artículo 14. Dirección General del Patrimonio del Estad"
+    ],
+    [
+      "BOE-A-2022-23046",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y definiciones."
+    ],
+    [
+      "BOE-A-2022-23046",
+      "title3",
+      "art-8",
+      "Artículo 8. Autoridades competentes para la autorizació"
+    ],
+    [
+      "BOE-A-2022-23046",
+      "title3",
+      "art-9",
+      "Artículo 9. Organismos pagadores."
+    ],
+    [
+      "BOE-A-2022-23046",
+      "title3",
+      "art-12",
+      "Artículo 12. Organismo coordinador de organismos de cer"
+    ],
+    [
+      "BOE-A-2022-23046",
+      "title5",
+      "art-16",
+      "Artículo 16. Procedimiento de liquidación financiera."
+    ],
+    [
+      "BOE-A-2022-23046",
+      "title7",
+      "art-27",
+      "Artículo 27. Suspensiones de pagos."
+    ],
+    [
+      "BOE-A-2022-23046",
+      "title8",
+      "art-29",
+      "Artículo 29. Estructura de gobernanza del Instrumento F"
     ]
   ],
   "gozando": [
@@ -2407,6 +2479,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title7",
       "art-43",
       "Artículo 43. Gestión, liquidación y recaudación."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title42",
+      "art-1928",
+      "Artículo 1928."
     ]
   ],
   "gozar": [
@@ -2571,6 +2649,18 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title5",
       "art-145",
       "Artículo 145. Procedimiento para la aplicación de la re"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title15",
+      "art-348",
+      "Artículo 348."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1021",
+      "Artículo 1021."
     ]
   ],
   "gobiernos": [
@@ -2867,6 +2957,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title6",
       "art-109",
       "Artículo 109. Situación de servicios especiales."
+    ],
+    [
+      "BOE-A-1996-4997",
+      "title2",
+      "art-9",
+      "Artículo 9. Oficinas de información y atención al ciuda"
     ]
   ],
   "goce": [
@@ -3103,6 +3199,84 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title2",
       "art-69",
       "Artículo 69. Supuestos de no sujeción."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title6",
+      "art-140",
+      "Artículo 140."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-475",
+      "Artículo 475."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-491",
+      "Artículo 491."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-518",
+      "Artículo 518."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1032",
+      "Artículo 1032."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1437",
+      "Artículo 1437."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title31",
+      "art-1543",
+      "Artículo 1543."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title31",
+      "art-1554",
+      "Artículo 1554."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title33",
+      "art-1701",
+      "Artículo 1701."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title40",
+      "art-1883",
+      "Artículo 1883."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title14",
+      "art-231",
+      "Artículo 231. Nombramiento de letrado o graduado social"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title14",
+      "art-235",
+      "Artículo 235. Imposición de costas y convenio transacci"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación de las Leyes 20/1991, de 7 de"
     ]
   ],
   "gozara": [
@@ -3477,6 +3651,24 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title2",
       "articulo-veinticuatro",
       "Artículo veinticuatro."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1007",
+      "Artículo 1007."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title29",
+      "art-1499",
+      "Artículo 1499."
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title3",
+      "art-11",
+      "Artículo 11. Solicitud de patente por persona no legiti"
     ]
   ],
   "gozan": [
@@ -3815,6 +4007,54 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title2",
+      "art-27",
+      "Artículo 27"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title42",
+      "art-1922",
+      "Artículo 1922."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title42",
+      "art-1923",
+      "Artículo 1923."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title42",
+      "art-1924",
+      "Artículo 1924."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title42",
+      "art-1926",
+      "Artículo 1926."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title42",
+      "art-1927",
+      "Artículo 1927."
+    ],
+    [
+      "BOE-A-1992-24855",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-115",
+      "Artículo 115. Modificación de la Ley de 28 de mayo de 1"
     ]
   ],
   "goza": [
@@ -3931,6 +4171,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title3",
       "art-153",
       "Artículo 153. Módulo de riesgo de incumplimiento de la "
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title39",
+      "art-1836",
+      "Artículo 1836."
     ]
   ],
   "gocen": [
@@ -4269,6 +4515,36 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title10",
       "art-92",
       "Artículo 92. Procedimiento para la financiación pública"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title1",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title4",
+      "art-40",
+      "Artículo 40."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title42",
+      "art-1926",
+      "Artículo 1926."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title42",
+      "art-1928",
+      "Artículo 1928."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title42",
+      "art-1929",
+      "Artículo 1929."
     ]
   ],
   "gob": [
@@ -4433,6 +4709,18 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-7",
       "Artículo 7. Resolución."
+    ],
+    [
+      "BOE-A-2017-12663",
+      "title3",
+      "art-12",
+      "Artículo 12. Procedimiento de concesión, notificaciones"
+    ],
+    [
+      "BOE-A-2017-12663",
+      "title3",
+      "art-13",
+      "Artículo 13. Forma y plazo de presentación de solicitud"
     ]
   ],
   "goya": [
@@ -4689,6 +4977,18 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title4",
       "art-74",
       "Art. 74."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-747",
+      "Artículo 747."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-788",
+      "Artículo 788."
     ]
   ],
   "goma": [
@@ -4861,6 +5161,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
       "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-79",
+      "Artículo 79. Modificación de la Ley 27/1992, de 24 de n"
     ]
   ],
   "gondola": [
@@ -4905,6 +5211,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "articulo-decimo-modificacion-de-la-ley-de-procedimiento-labo",
       "Artículo décimo. Modificación de la Ley de Procedimient"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title14",
+      "art-230",
+      "Artículo 230. Consignación de cantidad."
     ]
   ],
   "golfo": [
@@ -5151,6 +5463,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title4",
       "art-82",
       "Art. 82."
+    ],
+    [
+      "BOE-A-1996-4997",
+      "title2",
+      "art-9",
+      "Artículo 9. Oficinas de información y atención al ciuda"
     ]
   ],
   "gorgojo": [
@@ -5501,6 +5819,30 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title3",
       "art-15",
       "Artículo 15. Competencia general del ciclo final de gra"
+    ],
+    [
+      "BOE-A-2010-13564",
+      "title3",
+      "art-7",
+      "Artículo 7. Competencia general del ciclo inicial de gr"
+    ],
+    [
+      "BOE-A-2010-13564",
+      "title3",
+      "art-8",
+      "Artículo 8. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2010-13564",
+      "title3",
+      "art-11",
+      "Artículo 11. Competencia general del ciclo final de gra"
+    ],
+    [
+      "BOE-A-2010-13564",
+      "title3",
+      "art-12",
+      "Artículo 12. Competencias profesionales, personales y s"
     ]
   ],
   "gotas": [
@@ -5517,6 +5859,46 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title10",
       "art-124",
       "Artículo 124. Tipos de expedientes de autorización de o"
+    ]
+  ],
+  "gozaren": [
+    [
+      "BOE-A-1889-4763",
+      "title42",
+      "art-1929",
+      "Artículo 1929."
+    ]
+  ],
+  "golpeo": [
+    [
+      "BOE-A-2007-6239",
+      "title2",
+      "art-5",
+      "Artículo 5. Acceso a las Oficinas."
+    ]
+  ],
+  "golosinas": [
+    [
+      "BOE-A-2011-14252",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "gozado": [
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ]
+  ],
+  "gofrado": [
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
     ]
   ]
 };

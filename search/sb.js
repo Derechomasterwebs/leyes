@@ -1,0 +1,56 @@
+// Fragmento de índice invertido (sb).
+window.BOE_SEARCH_SHARDS = window.BOE_SEARCH_SHARDS || {};
+window.BOE_SEARCH_SHARDS["sb"] = {
+  "sba": [
+    [
+      "BOE-A-2010-13561",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones previas."
+    ],
+    [
+      "BOE-A-2010-13561",
+      "title3",
+      "art-8",
+      "Artículo 8. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2010-13561",
+      "title3",
+      "art-9",
+      "Artículo 9. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2010-13561",
+      "title5",
+      "art-21",
+      "Artículo 21. Requisito de acceso específico al ciclo in"
+    ]
+  ],
+  "sbsa": [
+    [
+      "BOE-A-2010-13561",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones previas."
+    ],
+    [
+      "BOE-A-2010-13561",
+      "title3",
+      "art-8",
+      "Artículo 8. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2010-13561",
+      "title3",
+      "art-9",
+      "Artículo 9. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2010-13561",
+      "title5",
+      "art-21",
+      "Artículo 21. Requisito de acceso específico al ciclo in"
+    ]
+  ]
+};

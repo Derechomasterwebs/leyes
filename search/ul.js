@@ -3505,6 +3505,108 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title7",
       "art-82",
       "Artículo 82. Sobre las condiciones y licencias de reuti"
+    ],
+    [
+      "BOE-A-2017-12663",
+      "title3",
+      "art-11",
+      "Artículo 11. Incompatibilidades."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title5",
+      "art-48",
+      "Artículo 48."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title5",
+      "art-84",
+      "Artículo 84."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title10",
+      "art-219",
+      "Artículo 219."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-492",
+      "Artículo 492."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-793",
+      "Artículo 793."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-831",
+      "Artículo 831."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title1",
+      "art-5",
+      "Artículo 5. Apreciación de oficio de la falta de jurisd"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title2",
+      "art-23",
+      "Artículo 23. Intervención del Fondo de Garantía Salaria"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title4",
+      "art-50",
+      "Artículo 50. Sentencias orales."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title7",
+      "art-85",
+      "Artículo 85. Celebración del juicio."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title7",
+      "art-87",
+      "Artículo 87. Práctica de la prueba en el acto de juicio"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title7",
+      "art-89",
+      "Artículo 89. Documentación del acto de juicio."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title7",
+      "art-101",
+      "Artículo 101. Proceso monitorio."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-138",
+      "Artículo 138. Tramitación."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-157",
+      "Artículo 157. Contenido de la demanda."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-180",
+      "Artículo 180. Medidas cautelares."
     ]
   ],
   "ultimar": [
@@ -4847,6 +4949,84 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title6",
       "art-213",
       "Artículo 213. Procedimiento de adopción de medidas de c"
+    ],
+    [
+      "BOE-A-2017-12663",
+      "title3",
+      "art-23",
+      "Artículo 23. Solicitudes."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-979",
+      "Artículo 979."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title26",
+      "art-1221",
+      "Artículo 1221."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title33",
+      "art-1704",
+      "Artículo 1704."
+    ],
+    [
+      "BOE-A-1999-15353",
+      "title2",
+      "art-41",
+      "Artículo 41. Autorizaciones de obras."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title2",
+      "art-17",
+      "Artículo 17. Legitimación."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title3",
+      "art-25",
+      "Artículo 25. Requisitos de la acumulación objetiva y su"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title5",
+      "art-66",
+      "Artículo 66. Consecuencias de la no asistencia al acto "
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title14",
+      "art-231",
+      "Artículo 231. Nombramiento de letrado o graduado social"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title16",
+      "art-255",
+      "Artículo 255. Embargo de bienes inmuebles."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title16",
+      "art-258",
+      "Artículo 258. Reembargo."
+    ],
+    [
+      "BOE-A-2024-11776",
+      "title3",
+      "art-10",
+      "Artículo 10. Tramitación preferente y urgente."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
     ]
   ],
   "ultimaran": [
@@ -4965,6 +5145,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title1",
       "art-3",
       "Artículo 3. Cálculo de la pensión."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-180",
+      "Artículo 180. Medidas cautelares."
     ]
   ],
   "ultimacion": [
@@ -5099,6 +5285,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title2",
       "art-105",
       "Artículo 105. Proyectos piloto relativos a biocarburant"
+    ],
+    [
+      "BOE-A-1999-15353",
+      "title2",
+      "art-26",
+      "Artículo 26. Condiciones para ser concesionario."
     ]
   ],
   "ultimen": [
@@ -5153,6 +5345,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title3",
       "art-3",
       "Artículo 3. Formación de los censos tributarios en el á"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
     ]
   ],
   "ultraperifericas": [
@@ -5221,6 +5419,18 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title1",
       "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
       "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
+    ],
+    [
+      "BOE-A-2017-12663",
+      "title2",
+      "art-2-ter",
+      "Artículo 2 ter. Intensidad de ayuda y cofinanciación."
+    ],
+    [
+      "BOE-A-2022-23046",
+      "title3",
+      "art-9",
+      "Artículo 9. Organismos pagadores."
     ]
   ],
   "ultimados": [
@@ -5637,6 +5847,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title4",
       "art-142",
       "Artículo 142."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title43",
+      "art-1958",
+      "Artículo 1958."
     ]
   ],
   "ultimara": [
@@ -5695,6 +5911,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title4",
       "art-31",
       "Artículo 31. Cálculo de pensiones."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title26",
+      "art-1135",
+      "Artículo 1135."
     ]
   ],
   "ultraactividad": [
@@ -5939,6 +6161,14 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title2",
       "art-116",
       "Artículo 116. Porcentajes de pérdidas admisibles en los"
+    ]
+  ],
+  "ultraperifericos": [
+    [
+      "BOE-A-2017-12663",
+      "title2",
+      "art-6",
+      "Artículo 6. Requisitos específicos y gastos elegibles p"
     ]
   ]
 };

@@ -445,6 +445,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title7",
       "art-119",
       "Artículo 119. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
     ]
   ],
   "flotante": [
@@ -817,6 +823,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-10",
       "Artículo 10. Excepciones."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title14",
+      "art-334",
+      "Artículo 334."
     ]
   ],
   "flote": [
@@ -1361,6 +1373,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title3",
       "art-148",
       "Artículo 148. Cálculo del capital de solvencia obligato"
+    ],
+    [
+      "BOE-A-2024-3792",
+      "title1",
+      "art-23",
+      "Artículo 23. Dirección General de Fondos Europeos."
     ]
   ],
   "flexibilizar": [
@@ -1707,6 +1725,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
       "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
+    ],
+    [
+      "BOE-A-1992-17363",
+      "title2",
+      "art-5",
+      "Artículo 5. Programas de promoción industrial."
     ]
   ],
   "flexible": [
@@ -1991,6 +2015,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-16",
       "Artículo 16. Marcado de animales positivos."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-139",
+      "Artículo 139. Tramitación."
     ]
   ],
   "flora": [
@@ -2269,6 +2299,42 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title5",
       "art-19",
       "Artículo 19. Duración y obligaciones de la autorización"
+    ],
+    [
+      "BOE-A-1992-17363",
+      "title3",
+      "art-9",
+      "Artículo 9. Objeto de la seguridad."
+    ],
+    [
+      "BOE-A-1992-17363",
+      "title3",
+      "art-10",
+      "Artículo 10. Prevención y limitación de riesgos."
+    ],
+    [
+      "BOE-A-1992-17363",
+      "title3",
+      "art-11",
+      "Artículo 11. Instalaciones y actividades peligrosas y c"
+    ],
+    [
+      "BOE-A-1992-17363",
+      "title5",
+      "art-31",
+      "Artículo 31. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2014-12588",
+      "title2",
+      "art-4",
+      "Artículo 4. Caracterización."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title4",
+      "art-69",
+      "Artículo 69. Modificación de la disposición adicional v"
     ]
   ],
   "flagrante": [
@@ -2705,6 +2771,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title3",
       "art-21",
       "Artículo 21. Relación de cualificaciones y unidades de "
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title20",
+      "art-553",
+      "Artículo 553."
     ]
   ],
   "flujo": [
@@ -3375,6 +3447,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-12632",
+      "title3",
+      "art-13",
+      "Artículo 13. Entorno profesional, laboral y deportivo d"
     ]
   ],
   "fletamento": [
@@ -3425,6 +3503,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title6",
       "art-80",
       "Artículo 80. Armonización y adaptación de la normativa "
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación de las Leyes 20/1991, de 7 de"
     ]
   ],
   "fluidos": [
@@ -3517,6 +3607,48 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-4",
       "Art. 4.º Sustancias congelantes."
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-4",
+      "Artículo 4. Refrigerantes."
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-5",
+      "Artículo 5. Fluidos secundarios."
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-8",
+      "Artículo 8. Clasificación de las instalaciones frigoríf"
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-11",
+      "Artículo 11. Ámbito de actuación de las empresas frigor"
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-13",
+      "Artículo 13. Obligaciones de las empresas frigoristas."
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-15",
+      "Artículo 15. Responsabilidad de la empresa frigorista."
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-21",
+      "Artículo 21. Comunicación de instalaciones"
     ]
   ],
   "fletamiento": [
@@ -4033,6 +4165,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title20",
+      "art-553",
+      "Artículo 553."
     ]
   ],
   "fluido": [
@@ -4095,6 +4233,36 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-6",
+      "Artículo 6. Clasificación de los sistemas de refrigerac"
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-8",
+      "Artículo 8. Clasificación de las instalaciones frigoríf"
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-15",
+      "Artículo 15. Responsabilidad de la empresa frigorista."
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-24",
+      "Artículo 24. Modificación de instalaciones."
     ]
   ],
   "flexibilizarse": [
@@ -4273,6 +4441,24 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title5",
       "art-147",
       "Artículo 147. Revocación del número de identificación f"
+    ],
+    [
+      "BOE-A-2024-3792",
+      "title1",
+      "art-5",
+      "Artículo 5. Dirección General de Tributos."
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-9",
+      "Artículo 9. Profesionales habilitados."
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-15",
+      "Artículo 15. Responsabilidad de la empresa frigorista."
     ]
   ],
   "fluorado": [
@@ -4677,6 +4863,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title7",
       "art-67",
       "Artículo 67. Concepto de explotación."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-22",
+      "Artículo 22. Tasa de aproximación."
     ]
   ],
   "flamenco": [
@@ -4895,6 +5087,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title5",
       "art-31",
       "Artículo 31. Artes menores de parada."
+    ],
+    [
+      "BOE-A-2010-13561",
+      "title3",
+      "art-8",
+      "Artículo 8. Competencias profesionales, personales y so"
     ]
   ],
   "florencia": [
@@ -5165,6 +5363,36 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-14",
       "Artículo 14. Senda de flexibilidad para el cumplimiento"
+    ]
+  ],
+  "flotables": [
+    [
+      "BOE-A-1889-4763",
+      "title15",
+      "art-371",
+      "Artículo 371."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title20",
+      "art-553",
+      "Artículo 553."
+    ]
+  ],
+  "flotable": [
+    [
+      "BOE-A-1889-4763",
+      "title15",
+      "art-372",
+      "Artículo 372."
+    ]
+  ],
+  "flumen": [
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
     ]
   ]
 };

@@ -72,5 +72,109 @@ window.BOE_SEARCH_SHARDS["bm"] = {
       "art-9",
       "Artículo 9. Estructura del ciclo de grado superior en b"
     ]
+  ],
+  "bmbm203": [
+    [
+      "BOE-A-2021-18141",
+      "title4",
+      "art-13",
+      "Artículo 13. Estructura de los ciclos inicial y final d"
+    ]
+  ],
+  "bmbm205": [
+    [
+      "BOE-A-2021-18141",
+      "title4",
+      "art-13",
+      "Artículo 13. Estructura de los ciclos inicial y final d"
+    ]
+  ],
+  "bmbm208": [
+    [
+      "BOE-A-2021-18141",
+      "title4",
+      "art-13",
+      "Artículo 13. Estructura de los ciclos inicial y final d"
+    ]
+  ],
+  "bmbm202": [
+    [
+      "BOE-A-2021-18141",
+      "title4",
+      "art-13",
+      "Artículo 13. Estructura de los ciclos inicial y final d"
+    ]
+  ],
+  "bmbm102": [
+    [
+      "BOE-A-2021-18141",
+      "title4",
+      "art-13",
+      "Artículo 13. Estructura de los ciclos inicial y final d"
+    ]
+  ],
+  "bmbm105": [
+    [
+      "BOE-A-2021-18141",
+      "title4",
+      "art-13",
+      "Artículo 13. Estructura de los ciclos inicial y final d"
+    ]
+  ],
+  "bmbm103": [
+    [
+      "BOE-A-2021-18141",
+      "title4",
+      "art-13",
+      "Artículo 13. Estructura de los ciclos inicial y final d"
+    ]
+  ],
+  "bmbm207": [
+    [
+      "BOE-A-2021-18141",
+      "title4",
+      "art-13",
+      "Artículo 13. Estructura de los ciclos inicial y final d"
+    ]
+  ],
+  "bmbm201": [
+    [
+      "BOE-A-2021-18141",
+      "title4",
+      "art-13",
+      "Artículo 13. Estructura de los ciclos inicial y final d"
+    ]
+  ],
+  "bmbm206": [
+    [
+      "BOE-A-2021-18141",
+      "title4",
+      "art-13",
+      "Artículo 13. Estructura de los ciclos inicial y final d"
+    ]
+  ],
+  "bmbm104": [
+    [
+      "BOE-A-2021-18141",
+      "title4",
+      "art-13",
+      "Artículo 13. Estructura de los ciclos inicial y final d"
+    ]
+  ],
+  "bmbm204": [
+    [
+      "BOE-A-2021-18141",
+      "title4",
+      "art-13",
+      "Artículo 13. Estructura de los ciclos inicial y final d"
+    ]
+  ],
+  "bmbm101": [
+    [
+      "BOE-A-2021-18141",
+      "title5",
+      "art-20",
+      "Artículo 20. Requisito de acceso específico al ciclo in"
+    ]
   ]
 };

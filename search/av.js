@@ -219,6 +219,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-110",
       "Artículo 110. Avituallamiento de gasóleo a embarcacione"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
     ]
   ],
   "avales": [
@@ -977,6 +983,24 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title5",
       "art-40",
       "Artículo 40. Modalidades y principios generales del eje"
+    ],
+    [
+      "BOE-A-2017-12663",
+      "title2",
+      "art-6",
+      "Artículo 6. Requisitos específicos y gastos elegibles p"
+    ],
+    [
+      "BOE-A-2024-3792",
+      "title1",
+      "art-4",
+      "Artículo 4. Dirección General de Estabilidad Presupuest"
+    ],
+    [
+      "BOE-A-1992-17363",
+      "title3",
+      "art-15",
+      "Artículo 15.Organismos de Control."
     ]
   ],
   "aval": [
@@ -1711,6 +1735,42 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title6",
       "art-66",
       "Artículo 66. Colaboración de los particulares."
+    ],
+    [
+      "BOE-A-2017-12663",
+      "title3",
+      "art-16",
+      "Artículo 16. Pago y anticipos."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title12",
+      "art-287",
+      "Artículo 287."
+    ],
+    [
+      "BOE-A-2018-14803",
+      "title2",
+      "art-16",
+      "Artículo 16. Autorizaciones para replantación anticipad"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title14",
+      "art-230",
+      "Artículo 230. Consignación de cantidad."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title17",
+      "art-290",
+      "Artículo 290. Ejecución provisional con cargo a cantida"
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title12",
+      "art-129",
+      "Artículo 129. Fianzas."
     ]
   ],
   "avanzada": [
@@ -2013,6 +2073,48 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-29",
       "Artículo 29. Identificación de los ciudadanos y ciudada"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title7",
+      "art-78",
+      "Artículo 78. Causas y normas aplicables a la anticipaci"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-101",
+      "Artículo 101. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-110",
+      "Artículo 110. Utilización de la firma electrónica en el"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-111",
+      "Artículo 111. Formalización de negocios jurídicos a dis"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-114",
+      "Artículo 114. Constatación fehaciente de hechos relacio"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-115",
+      "Artículo 115. Modificación de la Ley de 28 de mayo de 1"
     ]
   ],
   "aviso": [
@@ -2645,6 +2747,90 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-20",
       "Artículo 20. Organización de los controles oficiales y "
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title17",
+      "art-426",
+      "Artículo 426."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-501",
+      "Artículo 501."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-961",
+      "Artículo 961."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-963",
+      "Artículo 963."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title32",
+      "art-1630",
+      "Artículo 1630."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title32",
+      "art-1637",
+      "Artículo 1637."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title32",
+      "art-1639",
+      "Artículo 1639."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title32",
+      "art-1640",
+      "Artículo 1640."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title32",
+      "art-1646",
+      "Artículo 1646."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title32",
+      "art-1656",
+      "Artículo 1656."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title35",
+      "art-1751",
+      "Artículo 1751."
+    ],
+    [
+      "BOE-A-2007-6239",
+      "title2",
+      "art-5",
+      "Artículo 5. Acceso a las Oficinas."
+    ],
+    [
+      "BOE-A-2007-6239",
+      "title2",
+      "art-7",
+      "Artículo 7. Señalización interior accesible."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title4",
+      "art-57",
+      "Artículo 57. Reglas subsidiarias para las comunicacione"
     ]
   ],
   "avalen": [
@@ -2715,6 +2901,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-20",
       "Artículo 20. Delegación y avocación de competencias."
+    ],
+    [
+      "BOE-A-1987-9161",
+      "title7",
+      "art-68",
+      "Artículo 68."
     ]
   ],
   "avocado": [
@@ -2981,6 +3173,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title5",
       "art-30-bis",
       "Artículo 30 bis. Novación de las operaciones de financi"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-32",
+      "Artículo 32. Modificación de la Ley 8/1987, de 8 de jun"
     ]
   ],
   "avanza": [
@@ -3307,6 +3505,24 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-8",
       "Artículo 8. Funciones."
+    ],
+    [
+      "BOE-A-1992-17363",
+      "title2",
+      "art-5",
+      "Artículo 5. Programas de promoción industrial."
+    ],
+    [
+      "BOE-A-2022-14630",
+      "title6",
+      "art-44",
+      "Artículo 44. Investigación policial."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
     ]
   ],
   "avalista": [
@@ -3749,6 +3965,36 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-7",
       "Artículo 7. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1996-4997",
+      "title1",
+      "art-2",
+      "Artículo 2. La información general."
+    ],
+    [
+      "BOE-A-2026-15030",
+      "title4",
+      "art-24",
+      "Artículo 24. Constitución."
+    ],
+    [
+      "BOE-A-2026-15030",
+      "title4",
+      "art-30",
+      "Artículo 30. Competencias."
+    ],
+    [
+      "BOE-A-2026-15030",
+      "title6",
+      "art-50",
+      "Artículo 50. Votación."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-115",
+      "Artículo 115. Modificación de la Ley de 28 de mayo de 1"
     ]
   ],
   "averias": [
@@ -3937,6 +4183,24 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-3",
       "Artículo 3. Junta Consultiva de Seguros y Fondos de Pen"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title31",
+      "art-1602",
+      "Artículo 1602."
+    ],
+    [
+      "BOE-A-1999-15353",
+      "title2",
+      "art-43",
+      "Artículo 43. Faltas y averías."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-25",
+      "Artículo 25. Tasas por los Servicios de Inspección y Co"
     ]
   ],
   "aviones": [
@@ -4115,6 +4379,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-20",
+      "Artículo 20. Tasa por prestación de servicios y realiza"
     ]
   ],
   "aviacion": [
@@ -4819,6 +5089,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
       "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title4",
+      "art-67",
+      "Artículo 67. Régimen Jurídico de la Sociedad Estatal pa"
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title6",
+      "art-61",
+      "Artículo 61. Límites generales y agotamiento del derech"
     ]
   ],
   "avanzado": [
@@ -5001,6 +5283,30 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-13561",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones previas."
+    ],
+    [
+      "BOE-A-2010-13561",
+      "title3",
+      "art-11",
+      "Artículo 11. Competencia general del ciclo final de gra"
+    ],
+    [
+      "BOE-A-2010-13561",
+      "title4",
+      "art-14",
+      "Artículo 14. Estructura de los ciclos inicial y final d"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
     ]
   ],
   "avanzar": [
@@ -5117,6 +5423,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title21",
       "art-11-11",
       "Artículo 11. Circulación preferente por cauces naturale"
+    ],
+    [
+      "BOE-A-2026-16550",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2026-16550",
+      "title3",
+      "art-10",
+      "Artículo 10. La Subdirección General de Estudios, Estad"
     ]
   ],
   "averiguacion": [
@@ -5323,6 +5641,24 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title7",
       "art-95",
       "Artículo 95. Procedimiento sancionador ordinario."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title4",
+      "art-59",
+      "Artículo 59. Comunicación edictal."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title7",
+      "art-76",
+      "Artículo 76. Solicitud de actos preparatorios y diligen"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title16",
+      "art-276",
+      "Artículo 276. Intervención del Fondo de Garantía Salari"
     ]
   ],
   "avenidas": [
@@ -5541,6 +5877,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-5",
       "Artículo 5. Régimen de ayudas a entidades locales para "
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title17",
+      "art-413",
+      "Artículo 413."
     ]
   ],
   "avance": [
@@ -5861,6 +6203,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-27",
       "Artículo 27. Procedimiento de aprobación y revisión de "
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
     ]
   ],
   "avanzados": [
@@ -6161,6 +6509,24 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title7",
       "art-82",
       "Artículo 82."
+    ],
+    [
+      "BOE-A-2007-13409",
+      "title2",
+      "art-18",
+      "Artículo 18. Procedimientos no jurisdiccionales de solu"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title7",
+      "art-84",
+      "Artículo 84. Celebración del acto de conciliación."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title16",
+      "art-247",
+      "Artículo 247. Ejecución en conflictos colectivos."
     ]
   ],
   "avenamiento": [
@@ -6313,6 +6679,30 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-4",
       "Artículo 4. Obligaciones relativas a las sustancias ind"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title4",
+      "art-59",
+      "Artículo 59. Comunicación edictal."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title7",
+      "art-76",
+      "Artículo 76. Solicitud de actos preparatorios y diligen"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title7",
+      "art-101",
+      "Artículo 101. Proceso monitorio."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title16",
+      "art-250",
+      "Artículo 250. Investigación judicial del patrimonio del"
     ]
   ],
   "averiguar": [
@@ -6393,6 +6783,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-59",
       "Artículo 59. Reconocimiento de los derechos derivados d"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title21",
+      "art-607",
+      "Artículo 607."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-96",
+      "Artículo 96. Modificación del texto refundido de la Ley"
     ]
   ],
   "avalistas": [
@@ -6591,6 +6993,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "articulo-decimoquinto-modificacion-de-la-ley-1-2000-de-7-de-",
       "Artículo decimoquinto. Modificación de la Ley 1/2000, d"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-482",
+      "Artículo 482."
     ]
   ],
   "avaluos": [
@@ -6817,6 +7225,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-56",
       "Artículo 56. Actuaciones automatizadas."
+    ],
+    [
+      "BOE-A-2007-6239",
+      "title2",
+      "art-7",
+      "Artículo 7. Señalización interior accesible."
     ]
   ],
   "avisado": [
@@ -7091,6 +7505,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title10",
       "art-124",
       "Artículo 124. Tipos de expedientes de autorización de o"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title31",
+      "art-1602",
+      "Artículo 1602."
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-13",
+      "Artículo 13. Obligaciones de las empresas frigoristas."
     ]
   ],
   "avanzaran": [
@@ -7163,6 +7589,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title6",
       "art-64",
       "Artículo 64. Importe de los pagos a cuenta en Ceuta y M"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 40/1998, de 9 de dic"
     ]
   ],
   "averien": [
@@ -7473,6 +7905,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
     ]
   ],
   "avocarlas": [
@@ -7553,6 +7991,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-13",
       "Artículo 13."
+    ],
+    [
+      "BOE-A-2014-12588",
+      "title5",
+      "art-21",
+      "Artículo 21. La gestión de los parques nacionales."
     ]
   ],
   "avise": [
@@ -7693,6 +8137,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-10",
       "Artículo 10. Demarcaciones de los Juzgados Togados Mili"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-92",
+      "Artículo 92. Declaración de urgente ocupación de determ"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
     ]
   ],
   "averiguando": [
@@ -7865,6 +8321,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-39",
       "Artículo 39. Normas generales."
+    ],
+    [
+      "BOE-A-1999-15353",
+      "title2",
+      "art-43",
+      "Artículo 43. Faltas y averías."
     ]
   ],
   "avisara": [
@@ -8075,6 +8537,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-6",
       "Artículo 6. De los presupuestos de los Entes referidos "
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-79",
+      "Artículo 79. Modificación de la Ley 27/1992, de 24 de n"
     ]
   ],
   "avod": [
@@ -8139,6 +8607,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-11",
       "Artículo 11. Requisitos para el suministro de alimentos"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-29",
+      "Artículo 29. Tasa de seguridad del transporte ferroviar"
     ]
   ],
   "avena": [
@@ -8359,6 +8833,20 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-4",
       "Artículo 4. Exenciones en el marco de las relaciones in"
+    ]
+  ],
+  "avisarlo": [
+    [
+      "BOE-A-1889-4763",
+      "title32",
+      "art-1609",
+      "Artículo 1609."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title32",
+      "art-1637",
+      "Artículo 1637."
     ]
   ]
 };

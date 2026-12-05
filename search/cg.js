@@ -54,5 +54,13 @@ window.BOE_SEARCH_SHARDS["cg"] = {
       "art-24-11",
       "Artículo 24. Sistema Marina Baja."
     ]
+  ],
+  "cgs": [
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-25",
+      "Artículo 25. Tasas por los Servicios de Inspección y Co"
+    ]
   ]
 };

@@ -349,6 +349,12 @@ window.BOE_SEARCH_SHARDS["uc"] = {
       "title4",
       "art-27",
       "Artículo 27. Incremento extraordinario en la prestación"
+    ],
+    [
+      "BOE-A-2024-3792",
+      "title1",
+      "art-23",
+      "Artículo 23. Dirección General de Fondos Europeos."
     ]
   ],
   "ucranianas": [
@@ -457,6 +463,36 @@ window.BOE_SEARCH_SHARDS["uc"] = {
       "title3",
       "art-21",
       "Artículo 21. Relación de cualificaciones y unidades de "
+    ],
+    [
+      "BOE-A-2010-13561",
+      "title3",
+      "art-9",
+      "Artículo 9. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2011-12721",
+      "title3",
+      "art-8",
+      "Artículo 8. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2010-13564",
+      "title3",
+      "art-9",
+      "Artículo 9. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2011-12632",
+      "title3",
+      "art-8",
+      "Artículo 8. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2011-12632",
+      "title3",
+      "art-12",
+      "Artículo 12. Relación de cualificaciones y unidades de "
     ]
   ],
   "uc1655": [
@@ -793,6 +829,162 @@ window.BOE_SEARCH_SHARDS["uc"] = {
       "title3",
       "art-21",
       "Artículo 21. Relación de cualificaciones y unidades de "
+    ]
+  ],
+  "uc1639": [
+    [
+      "BOE-A-2010-13561",
+      "title3",
+      "art-9",
+      "Artículo 9. Relación de cualificaciones y unidades de c"
+    ]
+  ],
+  "uc1637": [
+    [
+      "BOE-A-2010-13561",
+      "title3",
+      "art-9",
+      "Artículo 9. Relación de cualificaciones y unidades de c"
+    ]
+  ],
+  "uc1638": [
+    [
+      "BOE-A-2010-13561",
+      "title3",
+      "art-9",
+      "Artículo 9. Relación de cualificaciones y unidades de c"
+    ]
+  ],
+  "uc1764": [
+    [
+      "BOE-A-2011-12721",
+      "title3",
+      "art-8",
+      "Artículo 8. Relación de cualificaciones y unidades de c"
+    ]
+  ],
+  "uc1762": [
+    [
+      "BOE-A-2011-12721",
+      "title3",
+      "art-8",
+      "Artículo 8. Relación de cualificaciones y unidades de c"
+    ]
+  ],
+  "uc0269": [
+    [
+      "BOE-A-2011-12721",
+      "title3",
+      "art-8",
+      "Artículo 8. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2011-12632",
+      "title3",
+      "art-8",
+      "Artículo 8. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2011-12632",
+      "title3",
+      "art-12",
+      "Artículo 12. Relación de cualificaciones y unidades de "
+    ]
+  ],
+  "uc1763": [
+    [
+      "BOE-A-2011-12721",
+      "title3",
+      "art-8",
+      "Artículo 8. Relación de cualificaciones y unidades de c"
+    ]
+  ],
+  "uc1653": [
+    [
+      "BOE-A-2010-13564",
+      "title3",
+      "art-9",
+      "Artículo 9. Relación de cualificaciones y unidades de c"
+    ]
+  ],
+  "uc1654": [
+    [
+      "BOE-A-2010-13564",
+      "title3",
+      "art-9",
+      "Artículo 9. Relación de cualificaciones y unidades de c"
+    ]
+  ],
+  "uc1652": [
+    [
+      "BOE-A-2010-13564",
+      "title3",
+      "art-9",
+      "Artículo 9. Relación de cualificaciones y unidades de c"
+    ]
+  ],
+  "uc1651": [
+    [
+      "BOE-A-2010-13564",
+      "title3",
+      "art-9",
+      "Artículo 9. Relación de cualificaciones y unidades de c"
+    ]
+  ],
+  "uc1759": [
+    [
+      "BOE-A-2011-12632",
+      "title3",
+      "art-8",
+      "Artículo 8. Relación de cualificaciones y unidades de c"
+    ]
+  ],
+  "uc0270": [
+    [
+      "BOE-A-2011-12632",
+      "title3",
+      "art-8",
+      "Artículo 8. Relación de cualificaciones y unidades de c"
+    ]
+  ],
+  "uc0271": [
+    [
+      "BOE-A-2011-12632",
+      "title3",
+      "art-8",
+      "Artículo 8. Relación de cualificaciones y unidades de c"
+    ]
+  ],
+  "uc1761": [
+    [
+      "BOE-A-2011-12632",
+      "title3",
+      "art-8",
+      "Artículo 8. Relación de cualificaciones y unidades de c"
+    ]
+  ],
+  "uc1760": [
+    [
+      "BOE-A-2011-12632",
+      "title3",
+      "art-8",
+      "Artículo 8. Relación de cualificaciones y unidades de c"
+    ]
+  ],
+  "uc01083": [
+    [
+      "BOE-A-2011-12632",
+      "title3",
+      "art-12",
+      "Artículo 12. Relación de cualificaciones y unidades de "
+    ]
+  ],
+  "uc1082": [
+    [
+      "BOE-A-2011-12632",
+      "title3",
+      "art-12",
+      "Artículo 12. Relación de cualificaciones y unidades de "
     ]
   ]
 };

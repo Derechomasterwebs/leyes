@@ -5521,6 +5521,18 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title43",
+      "art-1937",
+      "Artículo 1937."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title2",
+      "art-21",
+      "Artículo 21. Intervención de abogado, graduado social c"
     ]
   ],
   "utiles": [
@@ -5937,6 +5949,78 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title2",
       "art-58",
       "Artículo 58. Instalación de fábricas y control de opera"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title18",
+      "art-453",
+      "Artículo 453."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-487",
+      "Artículo 487."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1063",
+      "Artículo 1063."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title29",
+      "art-1518",
+      "Artículo 1518."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title31",
+      "art-1573",
+      "Artículo 1573."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title32",
+      "art-1638",
+      "Artículo 1638."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title32",
+      "art-1640",
+      "Artículo 1640."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title32",
+      "art-1656",
+      "Artículo 1656."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title41",
+      "art-1893",
+      "Artículo 1893."
+    ],
+    [
+      "BOE-A-1999-15353",
+      "title1",
+      "art-11",
+      "Artículo 11. Actividades promocionales."
+    ],
+    [
+      "BOE-A-2007-13409",
+      "title2",
+      "art-8",
+      "Artículo 8. Prevención de riesgos laborales."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title7",
+      "art-87",
+      "Artículo 87. Práctica de la prueba en el acto de juicio"
     ]
   ],
   "utilizaran": [
@@ -8201,6 +8285,30 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title2",
       "art-4",
       "Artículo 4. Red de transporte de energía eléctrica."
+    ],
+    [
+      "BOE-A-2010-13561",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones previas."
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-9",
+      "Artículo 9. Profesionales habilitados."
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-21",
+      "Artículo 21. Comunicación de instalaciones"
     ]
   ],
   "utilicen": [
@@ -13659,6 +13767,42 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title3",
       "art-132",
       "Artículo 132. Tipo de interés."
+    ],
+    [
+      "BOE-A-2007-6239",
+      "title2",
+      "art-7",
+      "Artículo 7. Señalización interior accesible."
+    ],
+    [
+      "BOE-A-2011-14252",
+      "title4",
+      "art-18",
+      "Artículo 18. Procedimientos de evaluación de la conform"
+    ],
+    [
+      "BOE-A-2011-14252",
+      "title5",
+      "art-30",
+      "Artículo 30. Procedimiento de notificación."
+    ],
+    [
+      "BOE-A-2022-23046",
+      "title8",
+      "art-31",
+      "Artículo 31. Funciones de las autoridades regionales de"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-22",
+      "Artículo 22. Tasa de aproximación."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-25",
+      "Artículo 25. Tasas por los Servicios de Inspección y Co"
     ]
   ],
   "utilizables": [
@@ -13975,6 +14119,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones mínimas que deben reunir las ex"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title14",
+      "art-334",
+      "Artículo 334."
     ]
   ],
   "utilizo": [
@@ -14099,6 +14249,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title5",
       "art-80",
       "Artículo 80. Utilización de los instrumentos financiero"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title4",
+      "art-56",
+      "Artículo 56. Comunicaciones fuera de la oficina judicia"
     ]
   ],
   "utiliza": [
@@ -14437,6 +14593,18 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title3",
       "art-92",
       "Artículo 92. Contenido del informe sobre la situación f"
+    ],
+    [
+      "BOE-A-2011-14252",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "utilizandolas": [
@@ -14537,6 +14705,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title2",
       "art-5",
       "Artículo 5. Normas de circulación."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title16",
+      "art-394",
+      "Artículo 394."
     ]
   ],
   "utilidades": [
@@ -14635,6 +14809,18 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title4",
       "art-36",
       "Artículo 36. Intercambios orientados al dato."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title16",
+      "art-399",
+      "Artículo 399."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-477",
+      "Artículo 477."
     ]
   ],
   "utilizable": [
@@ -14795,6 +14981,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title2",
+      "art-5",
+      "Artículo 5. Excepciones a la patentabilidad."
     ]
   ],
   "uti": [
@@ -14875,6 +15067,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title4",
       "art-101",
       "Art. 101. Manipulación."
+    ],
+    [
+      "BOE-A-1999-15353",
+      "title1",
+      "art-11",
+      "Artículo 11. Actividades promocionales."
     ]
   ],
   "uterinos": [
@@ -14883,6 +15081,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-de-enjuiciamiento-cr",
       "Artículo segundo. Modificación de la Ley de Enjuiciamie"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title7",
+      "art-144",
+      "Artículo 144."
     ]
   ],
   "utileria": [
@@ -14987,6 +15191,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title5",
       "art-33",
       "Artículo 33. Encargado del tratamiento."
+    ],
+    [
+      "BOE-A-2011-14252",
+      "title3",
+      "art-16",
+      "Artículo 16. Reglas y condiciones para la colocación de"
     ]
   ],
   "utilizaren": [
@@ -14995,6 +15205,20 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title2",
       "articulo-veintiuno-impago-de-los-gastos-comunes-medidas-prev",
       "Artículo veintiuno. Impago de los gastos comunes, medid"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1352",
+      "Artículo 1352."
+    ]
+  ],
+  "utilizare": [
+    [
+      "BOE-A-1889-4763",
+      "title20",
+      "art-544",
+      "Artículo 544."
     ]
   ]
 };

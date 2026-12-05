@@ -453,6 +453,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title1",
       "art-7",
       "Artículo 7. Ensayos de aptitud."
+    ],
+    [
+      "BOE-A-2018-14803",
+      "title2",
+      "art-8",
+      "Artículo 8. Criterios de admisibilidad."
     ]
   ],
   "olimpicas": [
@@ -687,6 +693,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title5",
       "art-24",
       "Artículo 24. Toma de muestras."
+    ],
+    [
+      "BOE-A-2011-14252",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "olvido": [
@@ -727,6 +739,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title2",
       "art-2",
       "Artículo 2. Identificación de los títulos de Técnico De"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title23",
+      "art-617",
+      "Artículo 617."
     ]
   ],
   "oleoducto": [
@@ -939,6 +957,78 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title7",
       "art-62",
       "Artículo 62."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-672",
+      "Artículo 672."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-676",
+      "Artículo 676."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-678",
+      "Artículo 678."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-688",
+      "Artículo 688."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-689",
+      "Artículo 689."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-690",
+      "Artículo 690."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-691",
+      "Artículo 691."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-693",
+      "Artículo 693."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-715",
+      "Artículo 715."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-729",
+      "Artículo 729."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-732",
+      "Artículo 732."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-736",
+      "Artículo 736."
     ]
   ],
   "olografos": [
@@ -947,6 +1037,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title7",
       "art-61",
       "Artículo 61."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-724",
+      "Artículo 724."
     ]
   ],
   "olivar": [
@@ -1007,6 +1103,36 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title2",
       "art-116",
       "Artículo 116. Porcentajes de pérdidas admisibles en los"
+    ]
+  ],
+  "olivares": [
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-483",
+      "Artículo 483."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-484",
+      "Artículo 484."
+    ]
+  ],
+  "olfativo": [
+    [
+      "BOE-A-2011-14252",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "olivedo": [
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
     ]
   ]
 };

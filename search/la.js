@@ -2551,6 +2551,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
       "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1017",
+      "Artículo 1017."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-32",
+      "Artículo 32. Modificación de la Ley 8/1987, de 8 de jun"
     ]
   ],
   "laborales": [
@@ -4855,6 +4867,36 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-157",
       "Artículo 157. Obligaciones derivadas de la gestión sepa"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title20",
+      "art-573",
+      "Artículo 573."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title20",
+      "art-574",
+      "Artículo 574."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-925",
+      "Artículo 925."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-74",
+      "Artículo 74. Régimen de distribución entre los Fondos d"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-108",
+      "Artículo 108. Adecuación a los principios rectores de l"
     ]
   ],
   "lavado": [
@@ -5031,6 +5073,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title5",
       "art-24",
       "Artículo 24. Toma de muestras."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
     ]
   ],
   "laboratorios": [
@@ -6067,6 +6115,48 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "articulo-quinto",
       "Artículo quinto."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencia territorial de los Juzgados de"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title1",
+      "art-11",
+      "Artículo 11. Competencia territorial de las Salas de lo"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title5",
+      "art-65",
+      "Artículo 65. Efectos de la solicitud de conciliación o "
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-128",
+      "Artículo 128. Fundamento de la demanda."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-129",
+      "Artículo 129. Legitimación pasiva."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-132",
+      "Artículo 132. Especialidades del proceso."
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title12",
+      "art-136",
+      "Artículo 136. Arbitraje y mediación."
     ]
   ],
   "laudos": [
@@ -6159,6 +6249,90 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-10",
       "Artículo 10. Infracciones."
+    ],
+    [
+      "BOE-A-2007-13409",
+      "title2",
+      "art-18",
+      "Artículo 18. Procedimientos no jurisdiccionales de solu"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito del orden jurisdiccional social."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title1",
+      "art-8",
+      "Artículo 8. Sala de lo Social de la Audiencia Nacional."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title1",
+      "art-9",
+      "Artículo 9. Sala de lo Social del Tribunal Supremo."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencia territorial de los Juzgados de"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title1",
+      "art-11",
+      "Artículo 11. Competencia territorial de las Salas de lo"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title2",
+      "art-23",
+      "Artículo 23. Intervención del Fondo de Garantía Salaria"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title5",
+      "art-64",
+      "Artículo 64. Excepciones a la conciliación o mediación "
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title5",
+      "art-65",
+      "Artículo 65. Efectos de la solicitud de conciliación o "
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title5",
+      "art-68",
+      "Artículo 68. Ejecutividad del acuerdo de conciliación o"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-127",
+      "Artículo 127. Supuestos, legitimación y plazo."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-153",
+      "Artículo 153. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-163",
+      "Artículo 163. Iniciación."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title15",
+      "art-236",
+      "Artículo 236. Revisión y error judicial, competencia y "
     ]
   ],
   "lactancia": [
@@ -6611,6 +6785,42 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title5",
       "art-93",
       "Artículo 93. Situación de riesgo durante el embarazo o "
+    ],
+    [
+      "BOE-A-2007-13409",
+      "title2",
+      "art-4",
+      "Artículo 4. Derechos profesionales."
+    ],
+    [
+      "BOE-A-2007-13409",
+      "title2",
+      "art-11",
+      "Artículo 11. Concepto y ámbito subjetivo."
+    ],
+    [
+      "BOE-A-2007-13409",
+      "title2",
+      "art-16",
+      "Artículo 16. Interrupciones justificadas de la activida"
+    ],
+    [
+      "BOE-A-2007-13409",
+      "title4",
+      "art-26",
+      "Artículo 26. Acción protectora."
+    ],
+    [
+      "BOE-A-2007-13409",
+      "title5",
+      "art-30",
+      "Artículo 30. Bonificación a los trabajadores por cuenta"
+    ],
+    [
+      "BOE-A-2007-13409",
+      "title5",
+      "art-38",
+      "Artículo 38. Bonificación de cuotas para trabajadores a"
     ]
   ],
   "lactante": [
@@ -6703,6 +6913,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-11",
       "Artículo 11. Bonificaciones de cuotas de Seguridad Soci"
+    ],
+    [
+      "BOE-A-2007-13409",
+      "title2",
+      "art-4",
+      "Artículo 4. Derechos profesionales."
+    ],
+    [
+      "BOE-A-2007-13409",
+      "title4",
+      "art-26",
+      "Artículo 26. Acción protectora."
     ]
   ],
   "laborables": [
@@ -6795,6 +7017,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-73",
       "Artículo 73. Alcohol desnaturalizado. Normas generales."
+    ],
+    [
+      "BOE-A-1999-15353",
+      "title2",
+      "art-47",
+      "Artículo 47. Cierres temporales de expendedurías."
     ]
   ],
   "laborable": [
@@ -8031,6 +8259,24 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title28",
       "art-9-6",
       "Artículo 9. Régimen de caudales ecológicos."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title17",
+      "art-407",
+      "Artículo 407."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title17",
+      "art-408",
+      "Artículo 408."
+    ],
+    [
+      "BOE-A-2011-12632",
+      "title3",
+      "art-13",
+      "Artículo 13. Entorno profesional, laboral y deportivo d"
     ]
   ],
   "lagunas": [
@@ -8159,6 +8405,24 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-3",
       "Artículo 3. Reconocimiento y cálculo de la pensión."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title15",
+      "art-367",
+      "Artículo 367."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title17",
+      "art-407",
+      "Artículo 407."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title17",
+      "art-408",
+      "Artículo 408."
     ]
   ],
   "laboratorio": [
@@ -9207,6 +9471,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title21",
       "art-13-11",
       "Artículo 13. Requerimientos hídricos de lagos y zonas h"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title14",
+      "art-334",
+      "Artículo 334."
     ]
   ],
   "lactantes": [
@@ -9315,6 +9585,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title4",
       "art-281",
       "Artículo 281."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-526",
+      "Artículo 526."
     ]
   ],
   "laminas": [
@@ -9341,6 +9617,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-19",
       "Artículo 19. Visibilidad en el vehículo."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
     ]
   ],
   "latas": [
@@ -9477,6 +9759,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title4",
       "art-30",
       "Artículo 30. Ayudas a los servicios de transporte marít"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-22",
+      "Artículo 22. Tasa de aproximación."
     ]
   ],
   "lanzamientos": [
@@ -9515,6 +9803,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title4",
       "art-13",
       "Artículo 13. Estructura de los ciclos inicial y final d"
+    ],
+    [
+      "BOE-A-2013-10218",
+      "title2",
+      "art-4",
+      "Artículo 4. Especializaciones del título de Técnico Dep"
+    ],
+    [
+      "BOE-A-2013-10218",
+      "title4",
+      "art-9",
+      "Artículo 9. Estructura del ciclo de grado superior de a"
     ]
   ],
   "laterales": [
@@ -9595,6 +9895,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title8",
       "art-96",
       "Artículo 96. Zona de limitación a la edificabilidad."
+    ],
+    [
+      "BOE-A-2003-19801",
+      "title2",
+      "art-16",
+      "Artículo 16. Requisitos de los vehículos."
+    ],
+    [
+      "BOE-A-2003-19801",
+      "title2",
+      "art-17",
+      "Artículo 17. Agrupaciones para la utilización compartid"
     ]
   ],
   "laicos": [
@@ -9873,6 +10185,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title9",
       "art-115",
       "Artículo 115. Travesías."
+    ],
+    [
+      "BOE-A-2007-6239",
+      "title2",
+      "art-4",
+      "Artículo 4. Ubicación de las Oficinas de Atención al Ci"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación de las Leyes 20/1991, de 7 de"
     ]
   ],
   "laminados": [
@@ -10081,6 +10405,24 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "articulo-tercero-modificacion-de-la-ley-1-2000-de-7-de-enero",
       "Artículo tercero. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title16",
+      "art-285",
+      "Artículo 285. Lanzamiento del trabajador de la vivienda"
+    ],
+    [
+      "BOE-A-2015-12777",
+      "title2",
+      "art-4",
+      "Artículo 4. Especializaciones del título de Técnico Dep"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
     ]
   ],
   "largas": [
@@ -10249,6 +10591,24 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-5",
       "Artículo 5. Períodos mínimos de cotización."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-910",
+      "Artículo 910."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title43",
+      "art-1939",
+      "Artículo 1939."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title43",
+      "art-1961",
+      "Artículo 1961."
     ]
   ],
   "laminada": [
@@ -10433,6 +10793,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title10",
       "art-124",
       "Artículo 124. Tipos de expedientes de autorización de o"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-476",
+      "Artículo 476."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-477",
+      "Artículo 477."
     ]
   ],
   "lacteos": [
@@ -10597,6 +10969,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title4",
       "art-39",
       "Artículo 39. Confirmación de la enfermedad."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación de las Leyes 20/1991, de 7 de"
     ]
   ],
   "largos": [
@@ -10617,6 +10995,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-54",
       "Artículo 54. Estructura temporal pertinente de tipos de"
+    ],
+    [
+      "BOE-A-2026-16173",
+      "title2",
+      "art-12",
+      "Artículo 12. Derechos y obligaciones."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title20",
+      "art-532",
+      "Artículo 532."
     ]
   ],
   "latentes": [
@@ -11021,6 +11411,24 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
       "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
+    ],
+    [
+      "BOE-A-2008-745",
+      "title4",
+      "art-18",
+      "Artículo 18. Inversiones en largometrajes y cortometraj"
+    ],
+    [
+      "BOE-A-2008-745",
+      "title6",
+      "art-38",
+      "Artículo 38. Límites de la acumulación de las ayudas."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
     ]
   ],
   "lacustres": [
@@ -11081,6 +11489,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-5",
       "Artículo 5. Esfuerzo pesquero."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title31",
+      "art-1575",
+      "Artículo 1575."
     ]
   ],
   "largando": [
@@ -11163,6 +11577,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-4-bis",
       "Artículo 4 bis. Medidas de gestión para la pesca recrea"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
     ]
   ],
   "larvas": [
@@ -11275,6 +11695,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title6",
       "art-410",
       "Artículo 410."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title31",
+      "art-1586",
+      "Artículo 1586."
     ]
   ],
   "lanzadera": [
@@ -11675,6 +12101,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-14252",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "lan": [
@@ -12025,6 +12457,96 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-15",
       "Artículo 15. Dirección General de Libertad Religiosa."
+    ]
+  ],
+  "labrador": [
+    [
+      "BOE-A-1987-9161",
+      "title2",
+      "art-4",
+      "Artículo 4.º"
+    ]
+  ],
+  "labrantias": [
+    [
+      "BOE-A-1889-4763",
+      "title31",
+      "art-1577",
+      "Artículo 1577."
+    ]
+  ],
+  "laudemio": [
+    [
+      "BOE-A-1889-4763",
+      "title32",
+      "art-1631",
+      "Artículo 1631."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title32",
+      "art-1644",
+      "Artículo 1644."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title32",
+      "art-1645",
+      "Artículo 1645."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title32",
+      "art-1646",
+      "Artículo 1646."
+    ]
+  ],
+  "labial": [
+    [
+      "BOE-A-2007-6239",
+      "title2",
+      "art-8",
+      "Artículo 8. Configuración de los puestos de atención."
+    ]
+  ],
+  "largometraje": [
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ]
+  ],
+  "lasanas": [
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ]
+  ],
+  "lactuca": [
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ]
+  ],
+  "lavar": [
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ]
+  ],
+  "lasesa": [
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
     ]
   ]
 };

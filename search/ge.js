@@ -2507,6 +2507,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-69",
       "Artículo 69. Configuración del capital de solvencia obl"
+    ],
+    [
+      "BOE-A-2018-14803",
+      "title2",
+      "art-7",
+      "Artículo 7. Recomendaciones sobre limitaciones a nuevas"
+    ],
+    [
+      "BOE-A-2018-14803",
+      "title2",
+      "art-11",
+      "Artículo 11. Autorizaciones de nueva plantación."
+    ],
+    [
+      "BOE-A-2018-14803",
+      "title2",
+      "art-18",
+      "Artículo 18. Recomendaciones sobre restricciones a la r"
     ]
   ],
   "gestionadas": [
@@ -3121,6 +3139,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-6",
       "Artículo 6. Derechos y deberes de los y las profesional"
+    ],
+    [
+      "BOE-A-2017-12663",
+      "title3",
+      "art-9",
+      "Artículo 9. Líneas de ayudas gestionadas por el Ministe"
+    ],
+    [
+      "BOE-A-1992-24855",
+      "title1",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-107",
+      "Artículo 107. Implantación obligatoria de sistemas tele"
     ]
   ],
   "gestionados": [
@@ -5203,6 +5239,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
       "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
+    ],
+    [
+      "BOE-A-2024-11776",
+      "title2",
+      "art-7",
+      "Artículo 7. Efectos sobre indemnizaciones y restitucion"
     ]
   ],
   "gestores": [
@@ -7741,6 +7783,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-29",
       "Artículo 29. Identificación de los ciudadanos y ciudada"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-141",
+      "Artículo 141. Legitimación de las Entidades gestoras y "
+    ],
+    [
+      "BOE-A-2026-15030",
+      "title10",
+      "art-66",
+      "Artículo 66. Recursos ordinarios del Instituto."
+    ],
+    [
+      "BOE-A-2026-15030",
+      "title10",
+      "art-67",
+      "Artículo 67. Recursos extraordinarios del Instituto."
     ]
   ],
   "gestionara": [
@@ -8043,6 +8103,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-3",
       "Artículo 3. Autonomía e independencia."
+    ],
+    [
+      "BOE-A-2026-16550",
+      "title2",
+      "art-3",
+      "Artículo 3. Autonomía."
+    ],
+    [
+      "BOE-A-1999-15353",
+      "title2",
+      "art-25",
+      "Artículo 25. Autorizaciones de venta con recargo."
+    ],
+    [
+      "BOE-A-2011-14252",
+      "title5",
+      "art-23",
+      "Artículo 23. Requisitos relativos a las autoridades not"
+    ],
+    [
+      "BOE-A-2022-23046",
+      "title5",
+      "art-21",
+      "Artículo 21. Procedimiento del almacenamiento público."
     ]
   ],
   "genere": [
@@ -8531,6 +8615,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-57",
       "Artículo 57. Actuaciones asistidas."
+    ],
+    [
+      "BOE-A-2026-15030",
+      "title10",
+      "art-66",
+      "Artículo 66. Recursos ordinarios del Instituto."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
     ]
   ],
   "gerentes": [
@@ -8581,6 +8677,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-50",
       "Art. 50."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title7",
+      "art-91",
+      "Artículo 91. Interrogatorio de las partes."
     ]
   ],
   "geograficos": [
@@ -8841,6 +8943,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-26",
       "Artículo 26. Requisitos para reconocimiento y obligacio"
+    ],
+    [
+      "BOE-A-2014-12588",
+      "title2",
+      "art-8",
+      "Artículo 8. Proceso de declaración."
+    ],
+    [
+      "BOE-A-2014-12588",
+      "title2",
+      "art-10",
+      "Artículo 10. Contenido de la declaración."
     ]
   ],
   "generar": [
@@ -9731,6 +9845,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-14",
       "Artículo 14. Dirección de prevención, estudios y estadí"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title12",
+      "art-281",
+      "Artículo 281."
+    ],
+    [
+      "BOE-A-2013-3210",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "generados": [
@@ -13689,6 +13815,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-65",
       "Artículo 65. Utilización de las salas de vistas virtual"
+    ],
+    [
+      "BOE-A-2024-3792",
+      "title1",
+      "art-21",
+      "Artículo 21. Funciones de las Delegaciones de Economía "
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
     ]
   ],
   "geografico": [
@@ -14495,6 +14633,54 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-13",
       "Artículo 13. Datos del servicio objeto de inscripción."
+    ],
+    [
+      "BOE-A-2008-745",
+      "title7",
+      "art-39",
+      "Artículo 39. Estanqueidad de la Zona Especial Canaria."
+    ],
+    [
+      "BOE-A-2008-745",
+      "title7",
+      "art-50",
+      "Artículo 50. Determinación de servicios prestados en el"
+    ],
+    [
+      "BOE-A-2008-745",
+      "title7",
+      "art-50-bis",
+      "Artículo 50 bis. Aeronaves que contribuyen a mejorar la"
+    ],
+    [
+      "BOE-A-1987-9161",
+      "title2",
+      "art-4",
+      "Artículo 4.º"
+    ],
+    [
+      "BOE-A-2022-14630",
+      "title5",
+      "art-35",
+      "Artículo 35. Servicios de asistencia integral especiali"
+    ],
+    [
+      "BOE-A-2006-16212",
+      "title1",
+      "art-2",
+      "Artículo 2. Cartera de servicios comunes del Sistema Na"
+    ],
+    [
+      "BOE-A-2024-26931",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title5",
+      "art-23",
+      "Artículo 23. Requisitos de la solicitud."
     ]
   ],
   "gestionarse": [
@@ -15447,6 +15633,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
       "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title2",
+      "art-4",
+      "Artículo 4. Invenciones patentables."
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title2",
+      "art-5",
+      "Artículo 5. Excepciones a la patentabilidad."
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title6",
+      "art-59",
+      "Artículo 59. Prohibición de explotación directa de la i"
     ]
   ],
   "genealogico": [
@@ -16623,6 +16827,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-57",
       "Artículo 57. Actuaciones asistidas."
+    ],
+    [
+      "BOE-A-2024-3792",
+      "title1",
+      "art-12",
+      "Artículo 12. Subsecretaría de Hacienda."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
     ]
   ],
   "generador": [
@@ -16841,6 +17057,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-14",
       "Artículo 14. Aplicaciones de juego gratuito."
+    ],
+    [
+      "BOE-A-2008-745",
+      "title2",
+      "art-4",
+      "Artículo 4. Determinación de establecimiento permanente"
     ]
   ],
   "generalista": [
@@ -17067,6 +17289,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title12",
       "art-113",
       "Artículo 113. Acceso al empleo público de personas con "
+    ],
+    [
+      "BOE-A-2018-13186",
+      "title4",
+      "art-10",
+      "Artículo 10. Objeto y publicidad del Registro de Activi"
     ]
   ],
   "gestionado": [
@@ -17549,6 +17777,36 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-73",
       "Artículo 73. Registro Electrónico Común de la Administr"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1015",
+      "Artículo 1015."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1439",
+      "Artículo 1439."
+    ],
+    [
+      "BOE-A-1999-15353",
+      "title2",
+      "art-38-bis",
+      "Artículo 38 bis. Régimen de las Máquinas Expendedoras."
+    ],
+    [
+      "BOE-A-2011-14252",
+      "title5",
+      "art-30",
+      "Artículo 30. Procedimiento de notificación."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-26",
+      "Artículo 26."
     ]
   ],
   "generan": [
@@ -17755,6 +18013,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-128",
       "Artículo 128. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-12663",
+      "title3",
+      "art-31",
+      "Artículo 31. Gastos subvencionables y acreditación."
+    ],
+    [
+      "BOE-A-2008-745",
+      "title6",
+      "art-37",
+      "Artículo 37. Cómputo de las ayudas a efectos de su acum"
+    ],
+    [
+      "BOE-A-2022-23046",
+      "title7",
+      "art-26",
+      "Artículo 26. Reducciones de pagos y correcciones financ"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-32",
+      "Artículo 32. Modificación de la Ley 8/1987, de 8 de jun"
     ]
   ],
   "geolocalizacion": [
@@ -19365,6 +19647,36 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-5",
       "Artículo 5. Las Comisiones Ministeriales de Administrac"
+    ],
+    [
+      "BOE-A-2022-23046",
+      "title4",
+      "art-13",
+      "Artículo 13. Anticipo de fondos a los organismos pagado"
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-13",
+      "Artículo 13. Obligaciones de las empresas frigoristas."
+    ],
+    [
+      "BOE-A-2026-15030",
+      "title10",
+      "art-66",
+      "Artículo 66. Recursos ordinarios del Instituto."
+    ],
+    [
+      "BOE-A-2026-15030",
+      "title10",
+      "art-69",
+      "Artículo 69. Financiación de las actividades de las Org"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title2",
+      "art-34",
+      "Artículo 34. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "gestantes": [
@@ -19635,6 +19947,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-8",
       "Artículo 8. Sede judicial electrónica."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-101",
+      "Artículo 101. Modificación del texto refundido de la Le"
     ]
   ],
   "generada": [
@@ -20261,6 +20579,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-39",
       "Artículo 39. Los documentos judiciales electrónicos."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
     ]
   ],
   "generos": [
@@ -20659,6 +20983,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-45",
       "Artículo 45. Otras normas generales de gestión."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title43",
+      "art-1967",
+      "Artículo 1967."
+    ],
+    [
+      "BOE-A-1999-15353",
+      "title1",
+      "art-15",
+      "Artículo 15. Obligaciones materiales de los importadore"
+    ],
+    [
+      "BOE-A-1999-15353",
+      "title2",
+      "art-43",
+      "Artículo 43. Faltas y averías."
     ]
   ],
   "geotermicos": [
@@ -21741,6 +22083,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-11",
       "Artículo 11. De la Seguridad Social."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-915",
+      "Artículo 915."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-918",
+      "Artículo 918."
+    ],
+    [
+      "BOE-A-2014-12588",
+      "title3",
+      "art-15",
+      "Artículo 15. Objetivos."
     ]
   ],
   "generaus": [
@@ -23455,6 +23815,48 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-57",
       "Artículo 57. Actuaciones asistidas."
+    ],
+    [
+      "BOE-A-2024-3792",
+      "title1",
+      "art-4",
+      "Artículo 4. Dirección General de Estabilidad Presupuest"
+    ],
+    [
+      "BOE-A-2002-22192",
+      "title1",
+      "art-8",
+      "Artículo 8. Documentos del expediente de eliminación."
+    ],
+    [
+      "BOE-A-2008-745",
+      "title2",
+      "art-5",
+      "Artículo 5. Determinación del beneficio del establecimi"
+    ],
+    [
+      "BOE-A-2008-745",
+      "title7",
+      "art-46",
+      "Artículo 46. Procedimientos de información y colaboraci"
+    ],
+    [
+      "BOE-A-2023-11645",
+      "title1",
+      "art-3",
+      "Artículo 3. Reglas de determinación de la opción mixta "
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-109",
+      "Artículo 109. Régimen especial de la firma electrónica "
     ]
   ],
   "generadoras": [
@@ -23875,6 +24277,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title8",
       "art-93",
       "Artículo 93. Uso de la zona de servidumbre por el Minis"
+    ],
+    [
+      "BOE-A-2007-6239",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title4",
+      "art-56",
+      "Artículo 56. Comunicaciones fuera de la oficina judicia"
     ]
   ],
   "generica": [
@@ -24231,6 +24645,54 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-118",
       "Artículo 118. Normas generales sobre bases técnicas."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-772",
+      "Artículo 772."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-875",
+      "Artículo 875."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title26",
+      "art-1096",
+      "Artículo 1096."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title26",
+      "art-1167",
+      "Artículo 1167."
+    ],
+    [
+      "BOE-A-2014-12588",
+      "title6",
+      "art-28",
+      "Artículo 28. El Comité Científico de parques nacionales"
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-7",
+      "Artículo 7. Clasificación de los locales según su acces"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-23",
+      "Artículo 23. Tasas exigibles por los servicios y activi"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-94",
+      "Artículo 94. Modificación de la Ley 25/1990, de 20 de d"
     ]
   ],
   "generalmente": [
@@ -24581,6 +25043,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-2",
       "Artículo 2. Identificación de los títulos de Técnico De"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-720",
+      "Artículo 720."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title7",
+      "art-78",
+      "Artículo 78. Causas y normas aplicables a la anticipaci"
+    ],
+    [
+      "BOE-A-2026-15030",
+      "title10",
+      "art-70",
+      "Artículo 70. Formulación de las cuentas anuales."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title4",
+      "art-70",
+      "Artículo 70. Modificación de la disposición adicional d"
     ]
   ],
   "gestione": [
@@ -24955,6 +25441,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y principios."
+    ],
+    [
+      "BOE-A-1987-9161",
+      "title3",
+      "art-26",
+      "Artículo 26."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1406",
+      "Artículo 1406."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title41",
+      "art-1889",
+      "Artículo 1889."
+    ],
+    [
+      "BOE-A-2022-23046",
+      "title5",
+      "art-21",
+      "Artículo 21. Procedimiento del almacenamiento público."
     ]
   ],
   "generico": [
@@ -25227,6 +25737,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-74",
       "Artículo 74. El Registro Electrónico de Apoderamientos "
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-872",
+      "Artículo 872."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-884",
+      "Artículo 884."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-153",
+      "Artículo 153. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-157",
+      "Artículo 157. Contenido de la demanda."
     ]
   ],
   "geotecnico": [
@@ -25659,6 +26193,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-48",
       "Artículo 48. Radiofármacos."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
     ]
   ],
   "gerencia": [
@@ -26021,6 +26561,54 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-9",
       "Artículo 9. Medios y servicios digitales comunes y decl"
+    ],
+    [
+      "BOE-A-1987-9161",
+      "title7",
+      "art-65",
+      "Artículo 65."
+    ],
+    [
+      "BOE-A-1987-9161",
+      "title7",
+      "art-66",
+      "Artículo 66."
+    ],
+    [
+      "BOE-A-1987-9161",
+      "title7",
+      "art-68",
+      "Artículo 68."
+    ],
+    [
+      "BOE-A-1987-9161",
+      "title7",
+      "art-70",
+      "Artículo 70."
+    ],
+    [
+      "BOE-A-1987-9161",
+      "title7",
+      "art-80",
+      "Artículo 80."
+    ],
+    [
+      "BOE-A-1987-9161",
+      "title7",
+      "art-81",
+      "Artículo 81."
+    ],
+    [
+      "BOE-A-1987-9161",
+      "title7",
+      "art-85-bis",
+      "Artículo 85 bis."
+    ],
+    [
+      "BOE-A-2007-13409",
+      "title1",
+      "art-1",
+      "Artículo 1. Supuestos incluidos."
     ]
   ],
   "gerente": [
@@ -26371,6 +26959,36 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title8",
       "art-136",
       "Artículo 136. Disposiciones Generales."
+    ],
+    [
+      "BOE-A-1992-17363",
+      "title5",
+      "art-33",
+      "Artículo 33. Responsables."
+    ],
+    [
+      "BOE-A-1987-9161",
+      "title3",
+      "art-9",
+      "Artículo 9.º"
+    ],
+    [
+      "BOE-A-1987-9161",
+      "title7",
+      "art-71",
+      "Artículo 71."
+    ],
+    [
+      "BOE-A-1987-9161",
+      "title7",
+      "art-75",
+      "Artículo 75."
+    ],
+    [
+      "BOE-A-1987-9161",
+      "title7",
+      "art-79",
+      "Artículo 79."
     ]
   ],
   "genericos": [
@@ -26565,6 +27183,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-67",
       "Artículo 67. Hecho imponible y cuantías."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title2",
+      "art-19",
+      "Artículo 19. Presentación de la demanda y pluralidad de"
     ]
   ],
   "gestacion": [
@@ -26675,6 +27299,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-26",
       "Artículo 26. Prevención en el ámbito familiar."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-965",
+      "Artículo 965."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-967",
+      "Artículo 967."
     ]
   ],
   "gestiona": [
@@ -26917,6 +27553,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title11",
       "art-107",
       "Artículo 107. La planificación estratégica de los recur"
+    ],
+    [
+      "BOE-A-2024-3792",
+      "title1",
+      "art-1",
+      "Artículo 1. Organización general del departamento."
+    ],
+    [
+      "BOE-A-2007-6239",
+      "title2",
+      "art-8",
+      "Artículo 8. Configuración de los puestos de atención."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title2",
+      "art-23",
+      "Artículo 23. Intervención del Fondo de Garantía Salaria"
     ]
   ],
   "geograficamente": [
@@ -26993,6 +27647,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-2",
       "Artículo 2. Ambito personal de aplicación."
+    ],
+    [
+      "BOE-A-2022-14630",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-14630",
+      "title3",
+      "art-13",
+      "Artículo 13. Prevención y sensibilización en la Adminis"
+    ],
+    [
+      "BOE-A-2022-14630",
+      "title3",
+      "art-22",
+      "Artículo 22. Detección de casos de mutilación genital f"
+    ],
+    [
+      "BOE-A-2022-14630",
+      "title8",
+      "art-55",
+      "Artículo 55. Completa recuperación y garantías de no re"
     ]
   ],
   "genocidio": [
@@ -27129,6 +27807,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-53",
       "Artículo 53. Informes a instrumentos de planificación, "
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title27",
+      "art-1283",
+      "Artículo 1283."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title11",
+      "art-191",
+      "Artículo 191. Ámbito de aplicación."
     ]
   ],
   "gerencias": [
@@ -27215,6 +27905,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-14",
       "Artículo 14. Dirección General de Servicios."
+    ],
+    [
+      "BOE-A-2024-3792",
+      "title1",
+      "art-6",
+      "Artículo 6. Dirección General del Catastro."
+    ],
+    [
+      "BOE-A-2024-3792",
+      "title1",
+      "art-14",
+      "Artículo 14. Dirección General del Patrimonio del Estad"
+    ],
+    [
+      "BOE-A-2024-3792",
+      "title1",
+      "art-21",
+      "Artículo 21. Funciones de las Delegaciones de Economía "
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title3",
+      "art-49",
+      "Artículo 49. Creación de los Cuerpos Técnicos del Minis"
     ]
   ],
   "gestionaran": [
@@ -27397,6 +28111,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-8",
       "Artículo 8. Recursos humanos y materiales."
+    ],
+    [
+      "BOE-A-2018-13186",
+      "title3",
+      "art-6",
+      "Artículo 6. Dependencia y gestión de los Registros."
+    ],
+    [
+      "BOE-A-2022-23046",
+      "title5",
+      "art-21",
+      "Artículo 21. Procedimiento del almacenamiento público."
     ]
   ],
   "gestoria": [
@@ -27615,6 +28341,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-5",
       "Artículo 5. Gerencias Territoriales del Ministerio de l"
+    ],
+    [
+      "BOE-A-1996-4997",
+      "title2",
+      "art-5",
+      "Artículo 5. Unidades departamentales de información adm"
+    ],
+    [
+      "BOE-A-2010-13561",
+      "title3",
+      "art-12",
+      "Artículo 12. Competencias profesionales, personales y s"
+    ],
+    [
+      "BOE-A-2015-12777",
+      "title3",
+      "art-7",
+      "Artículo 7. Competencias profesionales, personales y so"
     ]
   ],
   "genericamente": [
@@ -27677,6 +28421,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-10",
       "Artículo 10. Representatividad del sector."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-751",
+      "Artículo 751."
     ]
   ],
   "geoportal": [
@@ -28129,6 +28879,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title9",
       "art-255",
       "Artículo 255. Obligaciones de consolidación."
+    ],
+    [
+      "BOE-A-1992-17363",
+      "title2",
+      "art-5",
+      "Artículo 5. Programas de promoción industrial."
     ]
   ],
   "geologicas": [
@@ -28209,6 +28965,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title8",
       "art-95",
       "Artículo 95. Zona de afección."
+    ],
+    [
+      "BOE-A-2014-12588",
+      "title6",
+      "art-28",
+      "Artículo 28. El Comité Científico de parques nacionales"
     ]
   ],
   "geologicos": [
@@ -28355,6 +29117,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-33",
       "Artículo 33. Proyectos de construcción."
+    ],
+    [
+      "BOE-A-1992-17363",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación y competencias."
+    ],
+    [
+      "BOE-A-2014-12588",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "geologico": [
@@ -28739,6 +29513,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-43",
       "Artículo 43. Garantías."
+    ],
+    [
+      "BOE-A-2024-3792",
+      "title1",
+      "art-11",
+      "Artículo 11. Intervención General de la Administración "
     ]
   ],
   "generaron": [
@@ -28783,6 +29563,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title11",
       "art-115",
       "Artículo 115. Desclasificación de materiales residuales"
+    ],
+    [
+      "BOE-A-2007-13409",
+      "title5",
+      "art-33",
+      "Artículo 33. Compatibilización de la prestación por des"
     ]
   ],
   "gestionada": [
@@ -29635,6 +30421,36 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title6",
+      "art-120",
+      "Artículo 120."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title6",
+      "art-124",
+      "Artículo 124."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title6",
+      "art-137",
+      "Artículo 137."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title6",
+      "art-139",
+      "Artículo 139."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-958-bis",
+      "Artículo 958 bis."
     ]
   ],
   "generalistas": [
@@ -29717,6 +30533,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title11",
       "art-113",
       "Artículo 113. Infracciones en materia de productos cosm"
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title9",
+      "art-95",
+      "Artículo 95. Licencias obligatorias por motivos de inte"
     ]
   ],
   "generalizaran": [
@@ -29767,6 +30589,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-20",
       "Artículo 20. Elección del emplazamiento para una instal"
+    ],
+    [
+      "BOE-A-2014-12588",
+      "title2",
+      "art-4",
+      "Artículo 4. Caracterización."
     ]
   ],
   "ged": [
@@ -30237,6 +31065,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-20",
       "Artículo 20. Centros Nacionales de Referencia."
+    ],
+    [
+      "BOE-A-2018-14803",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-14803",
+      "title2",
+      "art-5",
+      "Artículo 5. Superficies exentas del régimen de autoriza"
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title5",
+      "art-23",
+      "Artículo 23. Requisitos de la solicitud."
     ]
   ],
   "geoespaciales": [
@@ -30817,6 +31663,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-31",
       "Artículo 31."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
     ]
   ],
   "georreferenciados": [
@@ -31009,6 +31861,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-15",
       "Artículo 15. Laboratorios oficiales de las comunidades "
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title2",
+      "art-5",
+      "Artículo 5. Excepciones a la patentabilidad."
     ]
   ],
   "gesiton": [
@@ -31037,6 +31895,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-147",
       "Artículo 147."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-80",
+      "Artículo 80. Modificación de la Ley 16/1987, de 30 de j"
     ]
   ],
   "gestionarlo": [
@@ -31199,6 +32063,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-8",
       "Artículo 8. Cotos mineros."
+    ],
+    [
+      "BOE-A-2014-12588",
+      "title2",
+      "art-4",
+      "Artículo 4. Caracterización."
     ]
   ],
   "gerencial": [
@@ -31207,6 +32077,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-79",
       "Artículo 79. Concesión y justificación de subvenciones "
+    ],
+    [
+      "BOE-A-2007-13409",
+      "title5",
+      "art-28",
+      "Artículo 28. Formación profesional y asesoramiento técn"
     ]
   ],
   "geotecnica": [
@@ -31787,6 +32663,22 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title10",
       "art-124",
       "Artículo 124. Tipos de expedientes de autorización de o"
+    ]
+  ],
+  "geria": [
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
+    ]
+  ],
+  "germinal": [
+    [
+      "BOE-A-2015-8328",
+      "title2",
+      "art-5",
+      "Artículo 5. Excepciones a la patentabilidad."
     ]
   ]
 };

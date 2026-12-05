@@ -295,6 +295,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title6",
       "art-145",
       "Artículo 145. Señales de reglamentación. Objeto, clases"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
     ]
   ],
   "blanqueo": [
@@ -1435,6 +1441,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title5",
       "art-55",
       "Artículo 55. Obligaciones del titular."
+    ],
+    [
+      "BOE-A-2026-15030",
+      "title4",
+      "art-32",
+      "Artículo 32. Adopción de acuerdos."
     ]
   ],
   "blanca": [
@@ -2395,6 +2407,252 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title7",
       "art-38",
       "Artículo 38. Convalidación de estas enseñanzas."
+    ],
+    [
+      "BOE-A-2021-18141",
+      "title4",
+      "art-13",
+      "Artículo 13. Estructura de los ciclos inicial y final d"
+    ],
+    [
+      "BOE-A-2021-18141",
+      "title4",
+      "art-14",
+      "Artículo 14. Ratio profesor/alumno."
+    ],
+    [
+      "BOE-A-2021-18141",
+      "title6",
+      "art-26",
+      "Artículo 26. Requisitos de titulación del profesorado e"
+    ],
+    [
+      "BOE-A-2021-18141",
+      "title6",
+      "art-27",
+      "Artículo 27. Los requisitos de titulación del profesora"
+    ],
+    [
+      "BOE-A-2021-18141",
+      "title7",
+      "art-29",
+      "Artículo 29. Convalidación de estas enseñanzas."
+    ],
+    [
+      "BOE-A-2010-13561",
+      "title4",
+      "art-14",
+      "Artículo 14. Estructura de los ciclos inicial y final d"
+    ],
+    [
+      "BOE-A-2010-13561",
+      "title4",
+      "art-15",
+      "Artículo 15. Ratio Profesor/alumno."
+    ],
+    [
+      "BOE-A-2010-13561",
+      "title6",
+      "art-27",
+      "Artículo 27. Los requisitos de titulación del profesora"
+    ],
+    [
+      "BOE-A-2010-13561",
+      "title6",
+      "art-28",
+      "Artículo 28. Los requisitos de titulación del Profesora"
+    ],
+    [
+      "BOE-A-2010-13561",
+      "title7",
+      "art-30",
+      "Artículo 30. Convalidación de estas enseñanzas."
+    ],
+    [
+      "BOE-A-2010-13563",
+      "title4",
+      "art-9",
+      "Artículo 9. Estructura de ciclo de grado superior en hí"
+    ],
+    [
+      "BOE-A-2010-13563",
+      "title4",
+      "art-10",
+      "Artículo 10. Ratio profesor/alumno."
+    ],
+    [
+      "BOE-A-2010-13563",
+      "title6",
+      "art-22",
+      "Artículo 22. Los requisitos de titulación del profesora"
+    ],
+    [
+      "BOE-A-2010-13563",
+      "title6",
+      "art-23",
+      "Artículo 23. Los requisitos de titulación del profesora"
+    ],
+    [
+      "BOE-A-2010-13563",
+      "title7",
+      "art-25",
+      "Artículo 25. Convalidación de estas enseñanzas."
+    ],
+    [
+      "BOE-A-2015-12778",
+      "title4",
+      "art-13",
+      "Artículo 13. Estructura de los ciclos de grado superior"
+    ],
+    [
+      "BOE-A-2015-12778",
+      "title4",
+      "art-14",
+      "Artículo 14. Ratio profesor/alumno."
+    ],
+    [
+      "BOE-A-2015-12778",
+      "title6",
+      "art-20",
+      "Artículo 20. Requisitos de titulación del profesorado e"
+    ],
+    [
+      "BOE-A-2015-12778",
+      "title6",
+      "art-21",
+      "Artículo 21. Requisitos de titulación del profesorado e"
+    ],
+    [
+      "BOE-A-2015-12778",
+      "title7",
+      "art-23",
+      "Artículo 23. Convalidación de estas enseñanzas."
+    ],
+    [
+      "BOE-A-2013-10218",
+      "title4",
+      "art-9",
+      "Artículo 9. Estructura del ciclo de grado superior de a"
+    ],
+    [
+      "BOE-A-2013-10218",
+      "title4",
+      "art-10",
+      "Artículo 10. Ratio profesor/alumno."
+    ],
+    [
+      "BOE-A-2013-10218",
+      "title6",
+      "art-16",
+      "Artículo 16. Requisitos de titulación del profesorado e"
+    ],
+    [
+      "BOE-A-2013-10218",
+      "title6",
+      "art-17",
+      "Artículo 17. Requisitos de titulación del profesorado e"
+    ],
+    [
+      "BOE-A-2013-10218",
+      "title7",
+      "art-19",
+      "Artículo 19. Convalidación de estas enseñanzas."
+    ],
+    [
+      "BOE-A-2011-12721",
+      "title4",
+      "art-10",
+      "Artículo 10. Estructura de ciclo de grado superior en s"
+    ],
+    [
+      "BOE-A-2011-12721",
+      "title4",
+      "art-11",
+      "Artículo 11. Ratio profesor/alumno."
+    ],
+    [
+      "BOE-A-2011-12721",
+      "title6",
+      "art-18",
+      "Artículo 18. Requisitos de titulación del profesorado e"
+    ],
+    [
+      "BOE-A-2011-12721",
+      "title6",
+      "art-19",
+      "Artículo 19. Requisitos de titulación del profesorado e"
+    ],
+    [
+      "BOE-A-2011-12721",
+      "title7",
+      "art-21",
+      "Artículo 21. Convalidación de estas enseñanzas."
+    ],
+    [
+      "BOE-A-2015-12777",
+      "title4",
+      "art-9",
+      "Artículo 9. Estructura de ciclo de grado superior de ba"
+    ],
+    [
+      "BOE-A-2015-12777",
+      "title4",
+      "art-10",
+      "Artículo 10. Ratio profesor/alumno."
+    ],
+    [
+      "BOE-A-2015-12777",
+      "title6",
+      "art-16",
+      "Artículo 16. Requisitos de titulación del profesorado e"
+    ],
+    [
+      "BOE-A-2015-12777",
+      "title6",
+      "art-17",
+      "Artículo 17. Requisitos de titulación del profesorado e"
+    ],
+    [
+      "BOE-A-2015-12777",
+      "title7",
+      "art-19",
+      "Artículo 19. Convalidación de estas enseñanzas."
+    ],
+    [
+      "BOE-A-2010-13564",
+      "title4",
+      "art-17",
+      "Artículo 17. Estructura de los ciclos inicial de grado "
+    ],
+    [
+      "BOE-A-2010-13564",
+      "title4",
+      "art-18",
+      "Artículo 18. Ratio profesor/alumno."
+    ],
+    [
+      "BOE-A-2010-13564",
+      "title6",
+      "art-30",
+      "Artículo 30. Requisitos de titulación del profesorado e"
+    ],
+    [
+      "BOE-A-2010-13564",
+      "title6",
+      "art-31",
+      "Artículo 31. Los requisitos de titulación del profesora"
+    ],
+    [
+      "BOE-A-2010-13564",
+      "title7",
+      "art-33",
+      "Artículo 33. Convalidación de estas enseñanzas."
+    ],
+    [
+      "BOE-A-2011-12632",
+      "title4",
+      "art-14",
+      "Artículo 14. Estructura de los ciclos inicial y final d"
     ]
   ],
   "bloquear": [

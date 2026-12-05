@@ -175,6 +175,30 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "articulo-setenta-y-siete",
       "Artículo setenta y siete."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-647",
+      "Artículo 647."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-649",
+      "Artículo 649."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title26",
+      "art-1212",
+      "Artículo 1212."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title39",
+      "art-1852",
+      "Artículo 1852."
     ]
   ],
   "historico": [
@@ -2745,6 +2769,42 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-15",
       "Artículo 15. Denuncia."
+    ],
+    [
+      "BOE-A-2026-15460",
+      "title4",
+      "art-12",
+      "Artículo 12. Instrucción."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title5",
+      "art-96",
+      "Artículo 96."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title12",
+      "art-279",
+      "Artículo 279."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title3",
+      "art-27",
+      "Artículo 27. Acciones indebidamente acumuladas."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title7",
+      "art-89",
+      "Artículo 89. Documentación del acto de juicio."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title16",
+      "art-283",
+      "Artículo 283. Incumplimiento de la sentencia de readmis"
     ]
   ],
   "hipoteca": [
@@ -3605,6 +3665,48 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-147",
       "Artículo 147. Valoración de activos."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title16",
+      "art-399",
+      "Artículo 399."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title16",
+      "art-405",
+      "Artículo 405."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-509",
+      "Artículo 509."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-522",
+      "Artículo 522."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-645",
+      "Artículo 645."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-788",
+      "Artículo 788."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-978",
+      "Artículo 978."
     ]
   ],
   "hijas": [
@@ -4033,6 +4135,24 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-15",
       "Artículo 15. Personas beneficiarias en caso de fallecim"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title8",
+      "art-154",
+      "Artículo 154."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title8",
+      "art-156",
+      "Artículo 156."
+    ],
+    [
+      "BOE-A-2022-14630",
+      "title8",
+      "art-54",
+      "Artículo 54. Pensión de orfandad y prestación de orfand"
     ]
   ],
   "hijos": [
@@ -5717,6 +5837,126 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-118",
       "Artículo 118. Prestación económica de pago único por na"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title1",
+      "art-9",
+      "Artículo 9."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title1",
+      "art-14",
+      "Artículo 14."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title2",
+      "art-17",
+      "Artículo 17."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title5",
+      "art-91",
+      "Artículo 91."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title5",
+      "art-94",
+      "Artículo 94."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title6",
+      "art-109",
+      "Artículo 109."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title6",
+      "art-111",
+      "Artículo 111."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title6",
+      "art-112",
+      "Artículo 112."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title6",
+      "art-117",
+      "Artículo 117."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title6",
+      "art-119",
+      "Artículo 119."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title6",
+      "art-123",
+      "Artículo 123."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title6",
+      "art-132",
+      "Artículo 132."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title6",
+      "art-133",
+      "Artículo 133."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title6",
+      "art-134",
+      "Artículo 134."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title6",
+      "art-136",
+      "Artículo 136."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title6",
+      "art-137",
+      "Artículo 137."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title6",
+      "art-139",
+      "Artículo 139."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title6",
+      "art-140",
+      "Artículo 140."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title7",
+      "art-145",
+      "Artículo 145."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title8",
+      "art-156",
+      "Artículo 156."
     ]
   ],
   "hija": [
@@ -5845,6 +6085,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-93",
       "Artículo 93. Situación de riesgo durante el embarazo o "
+    ],
+    [
+      "BOE-A-2007-13409",
+      "title4",
+      "art-26",
+      "Artículo 26. Acción protectora."
+    ],
+    [
+      "BOE-A-2007-13409",
+      "title5",
+      "art-38-bis",
+      "Artículo 38 bis. Bonificación a las trabajadoras autóno"
     ]
   ],
   "historica": [
@@ -6075,6 +6327,24 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title15",
       "art-13-10",
       "Artículo 13. Asignación de recursos para usos y demanda"
+    ],
+    [
+      "BOE-A-1987-9161",
+      "title7",
+      "art-82",
+      "Artículo 82."
+    ],
+    [
+      "BOE-A-2014-12588",
+      "title2",
+      "art-6",
+      "Artículo 6. Requerimientos territoriales."
+    ],
+    [
+      "BOE-A-2014-12588",
+      "title8",
+      "art-33",
+      "Artículo 33. Integración de usos y actividades locales."
     ]
   ],
   "historicos": [
@@ -6851,6 +7121,42 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-124",
       "Artículo 124. Deber particular de información en los se"
+    ],
+    [
+      "BOE-A-1987-9161",
+      "title3",
+      "art-25",
+      "Artículo 25."
+    ],
+    [
+      "BOE-A-1987-9161",
+      "title4",
+      "art-44",
+      "Artículo 44."
+    ],
+    [
+      "BOE-A-1987-9161",
+      "title7",
+      "art-66",
+      "Artículo 66."
+    ],
+    [
+      "BOE-A-1987-9161",
+      "title7",
+      "art-70",
+      "Artículo 70."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1321",
+      "Artículo 1321."
     ]
   ],
   "historicas": [
@@ -6997,6 +7303,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-14",
       "Artículo 14. Dirección de prevención, estudios y estadí"
+    ],
+    [
+      "BOE-A-2002-22192",
+      "title1",
+      "art-2",
+      "Artículo 2. Régimen de la eliminación de documentos y, "
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-20",
+      "Artículo 20. Tasa por prestación de servicios y realiza"
     ]
   ],
   "hidraulicos": [
@@ -7269,6 +7587,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-33",
       "Artículo 33. Proyectos de construcción."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-91",
+      "Artículo 91. Modificación del texto refundido de la Ley"
     ]
   ],
   "hierbas": [
@@ -7403,6 +7733,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-67",
       "Artículo 67. Hecho imponible y cuantías."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title23",
+      "art-617",
+      "Artículo 617."
     ]
   ],
   "higiene": [
@@ -8843,6 +9179,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-64",
       "Artículo 64. Enseñanza de formación."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title8",
+      "art-180",
+      "Artículo 180."
     ]
   ],
   "hidraulica": [
@@ -9463,6 +9805,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title10",
       "art-124",
       "Artículo 124. Tipos de expedientes de autorización de o"
+    ],
+    [
+      "BOE-A-2014-12588",
+      "title2",
+      "art-7",
+      "Artículo 7. Efectos jurídicos ligados a la declaración."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
     ]
   ],
   "hidraulicas": [
@@ -9819,6 +10173,24 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-55",
       "Artículo 55. Puesta en servicio y ejecución de sondeos "
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-91",
+      "Artículo 91. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-92",
+      "Artículo 92. Declaración de urgente ocupación de determ"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
     ]
   ],
   "hidricos": [
@@ -10121,6 +10493,24 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-53",
       "Artículo 53. Medidas administrativas excepcionales."
+    ],
+    [
+      "BOE-A-2008-745",
+      "title3",
+      "art-11",
+      "Artículo 11. Inversiones que contribuyen a la mejora y "
+    ],
+    [
+      "BOE-A-2014-12588",
+      "title2",
+      "art-7",
+      "Artículo 7. Efectos jurídicos ligados a la declaración."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-91",
+      "Artículo 91. Modificación del texto refundido de la Ley"
     ]
   ],
   "hidraulico": [
@@ -12667,6 +13057,24 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-147",
       "Artículo 147. Valoración de activos."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title14",
+      "art-336",
+      "Artículo 336."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title42",
+      "art-1923",
+      "Artículo 1923."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title42",
+      "art-1927",
+      "Artículo 1927."
     ]
   ],
   "hidrologicos": [
@@ -13017,6 +13425,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-33",
       "Artículo 33. Proyectos de construcción."
+    ],
+    [
+      "BOE-A-2014-12588",
+      "title2",
+      "art-7",
+      "Artículo 7. Efectos jurídicos ligados a la declaración."
     ]
   ],
   "hicieron": [
@@ -13963,6 +14377,48 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title10",
       "art-129",
       "Artículo 129. Efectos de la autorización."
+    ],
+    [
+      "BOE-A-1987-9161",
+      "title3",
+      "art-9",
+      "Artículo 9.º"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title8",
+      "art-164",
+      "Artículo 164."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title18",
+      "art-462",
+      "Artículo 462."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title21",
+      "art-608",
+      "Artículo 608."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-647",
+      "Artículo 647."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-975",
+      "Artículo 975."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-977",
+      "Artículo 977."
     ]
   ],
   "hipotecario": [
@@ -14397,6 +14853,30 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-147",
       "Artículo 147. Valoración de activos."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title40",
+      "art-1878",
+      "Artículo 1878."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-101",
+      "Artículo 101. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-112",
+      "Artículo 112. Presentación de títulos por vía telemátic"
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title10",
+      "art-109",
+      "Artículo 109. Caducidad por falta de pago en tiempo opo"
     ]
   ],
   "hipotesis": [
@@ -15085,6 +15565,36 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "articulo-cuarenta",
       "Artículo cuarenta."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-645",
+      "Artículo 645."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-650",
+      "Artículo 650."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title40",
+      "art-1877",
+      "Artículo 1877."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title40",
+      "art-1879",
+      "Artículo 1879."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title42",
+      "art-1923",
+      "Artículo 1923."
     ]
   ],
   "historial": [
@@ -15413,6 +15923,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-de-contratos-de-las-ad",
       "Artículo único. Modificación de la Ley de Contratos de "
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title34",
+      "art-1713",
+      "Artículo 1713."
     ]
   ],
   "hipotecables": [
@@ -15495,6 +16011,24 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-de-contratos-de-las-ad",
       "Artículo único. Modificación de la Ley de Contratos de "
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-509",
+      "Artículo 509."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-867",
+      "Artículo 867."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title40",
+      "art-1857",
+      "Artículo 1857."
     ]
   ],
   "hiciere": [
@@ -15647,6 +16181,126 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-32",
       "Artículo 32. Recargo."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title6",
+      "art-122",
+      "Artículo 122."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title9",
+      "art-194",
+      "Artículo 194."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title15",
+      "art-360",
+      "Artículo 360."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-500",
+      "Artículo 500."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-502",
+      "Artículo 502."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-511",
+      "Artículo 511."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-737",
+      "Artículo 737."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-867",
+      "Artículo 867."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1056",
+      "Artículo 1056."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title26",
+      "art-1098",
+      "Artículo 1098."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title26",
+      "art-1110",
+      "Artículo 1110."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title26",
+      "art-1176",
+      "Artículo 1176."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title27",
+      "art-1260",
+      "Artículo 1260."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1355",
+      "Artículo 1355."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title29",
+      "art-1494",
+      "Artículo 1494."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title33",
+      "art-1695",
+      "Artículo 1695."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title40",
+      "art-1870",
+      "Artículo 1870."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title43",
+      "art-1948",
+      "Artículo 1948."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-138",
+      "Artículo 138. Tramitación."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title14",
+      "art-231",
+      "Artículo 231. Nombramiento de letrado o graduado social"
     ]
   ],
   "hipotecarias": [
@@ -16259,6 +16913,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title7",
       "art-72",
       "Artículo 72."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title10",
+      "art-206",
+      "Artículo 206."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title29",
+      "art-1515",
+      "Artículo 1515."
     ]
   ],
   "hicieran": [
@@ -16399,6 +17065,24 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-36",
       "Artículo 36. Inscripción de las asociaciones profesiona"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title5",
+      "art-96",
+      "Artículo 96."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title7",
+      "art-87",
+      "Artículo 87. Práctica de la prueba en el acto de juicio"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title16",
+      "art-261",
+      "Artículo 261. Tasación de los bienes embargados."
     ]
   ],
   "hitos": [
@@ -16599,6 +17283,54 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title8",
       "art-88",
       "Artículo 88. Deslinde."
+    ],
+    [
+      "BOE-A-2024-3792",
+      "title1",
+      "art-22",
+      "Artículo 22. La Secretaría General de Fondos Europeos."
+    ],
+    [
+      "BOE-A-2024-3792",
+      "title1",
+      "art-24",
+      "Artículo 24. Dirección General del Plan y del Mecanismo"
+    ],
+    [
+      "BOE-A-2022-23046",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y definiciones."
+    ],
+    [
+      "BOE-A-2022-23046",
+      "title2",
+      "art-3",
+      "Artículo 3. Autoridades regionales de gestión."
+    ],
+    [
+      "BOE-A-2022-23046",
+      "title3",
+      "art-10",
+      "Artículo 10. Organismo de coordinación de organismos pa"
+    ],
+    [
+      "BOE-A-2022-23046",
+      "title5",
+      "art-18",
+      "Artículo 18. Examen bienal del rendimiento."
+    ],
+    [
+      "BOE-A-2022-23046",
+      "title5",
+      "art-22",
+      "Artículo 22. Coordinación de las solicitudes de modific"
+    ],
+    [
+      "BOE-A-2022-23046",
+      "title7",
+      "art-27",
+      "Artículo 27. Suspensiones de pagos."
     ]
   ],
   "hidroelectricos": [
@@ -16793,6 +17525,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-29",
       "Artículo 29. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2014-12588",
+      "title2",
+      "art-7",
+      "Artículo 7. Efectos jurídicos ligados a la declaración."
     ]
   ],
   "hiciese": [
@@ -16921,6 +17659,30 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-6",
       "Artículo 6. Instrucción."
+    ],
+    [
+      "BOE-A-2017-12663",
+      "title3",
+      "art-13",
+      "Artículo 13. Forma y plazo de presentación de solicitud"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-633",
+      "Artículo 633."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title26",
+      "art-1172",
+      "Artículo 1172."
+    ],
+    [
+      "BOE-A-1999-15353",
+      "title1",
+      "art-15",
+      "Artículo 15. Obligaciones materiales de los importadore"
     ]
   ],
   "hipocarbonicos": [
@@ -17119,6 +17881,90 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-75",
       "Artículo 75. Punto de contacto."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title15",
+      "art-382",
+      "Artículo 382."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-644",
+      "Artículo 644."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-741",
+      "Artículo 741."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1076",
+      "Artículo 1076."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title26",
+      "art-1126",
+      "Artículo 1126."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title26",
+      "art-1145",
+      "Artículo 1145."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title26",
+      "art-1188",
+      "Artículo 1188."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title26",
+      "art-1198",
+      "Artículo 1198."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title27",
+      "art-1262",
+      "Artículo 1262."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title34",
+      "art-1724",
+      "Artículo 1724."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title34",
+      "art-1728",
+      "Artículo 1728."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title34",
+      "art-1735",
+      "Artículo 1735."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title36",
+      "art-1774",
+      "Artículo 1774."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title41",
+      "art-1901",
+      "Artículo 1901."
     ]
   ],
   "higienicas": [
@@ -18997,6 +19843,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-145",
       "Artículo 145. Procedimiento para la aplicación de la re"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-92",
+      "Artículo 92. Declaración de urgente ocupación de determ"
     ]
   ],
   "hidrologia": [
@@ -19787,6 +20639,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-298",
       "Artículo 298."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
     ]
   ],
   "hidrocarburo": [
@@ -20167,6 +21025,42 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-7",
       "Artículo 7. Otras obligaciones."
+    ],
+    [
+      "BOE-A-2007-6239",
+      "title2",
+      "art-10",
+      "Artículo 10. Elementos complementarios de accesibilidad"
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-13",
+      "Artículo 13. Obligaciones de las empresas frigoristas."
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-15",
+      "Artículo 15. Responsabilidad de la empresa frigorista."
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-20",
+      "Artículo 20. Diseño y ejecución de las Instalaciones fr"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación de las Leyes 20/1991, de 7 de"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
     ]
   ],
   "hibridada": [
@@ -20781,6 +21675,24 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
       "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title20",
+      "art-581",
+      "Artículo 581."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación de las Leyes 20/1991, de 7 de"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
     ]
   ],
   "higienica": [
@@ -21067,6 +21979,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-28",
       "Artículo 28. Extensión excepcional de los hitos adminis"
+    ],
+    [
+      "BOE-A-2022-23046",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y definiciones."
     ]
   ],
   "hidrica": [
@@ -21463,6 +22381,24 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title6",
       "art-74",
       "Artículo 74. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-2010-13561",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones previas."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-27",
+      "Artículo 27. Modificación de la tarifa H de la tasa por"
     ]
   ],
   "hibridado": [
@@ -21719,6 +22655,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-341",
       "Artículo 341."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
     ]
   ],
   "hilazas": [
@@ -21969,6 +22911,150 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title7",
       "art-34",
       "Artículo 34. Convalidación de estas enseñanzas."
+    ],
+    [
+      "BOE-A-2010-13563",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2010-13563",
+      "title2",
+      "art-2",
+      "Artículo 2. Identificación del título de Técnico Deport"
+    ],
+    [
+      "BOE-A-2010-13563",
+      "title2",
+      "art-3",
+      "Artículo 3. Organización de las enseñanzas conducentes "
+    ],
+    [
+      "BOE-A-2010-13563",
+      "title2",
+      "art-4",
+      "Artículo 4. Especializaciones del título de Técnico Dep"
+    ],
+    [
+      "BOE-A-2010-13563",
+      "title3",
+      "art-5",
+      "Artículo 5. Perfil profesional del ciclo de grado super"
+    ],
+    [
+      "BOE-A-2010-13563",
+      "title3",
+      "art-6",
+      "Artículo 6. Competencia general del ciclo de grado supe"
+    ],
+    [
+      "BOE-A-2010-13563",
+      "title3",
+      "art-7",
+      "Artículo 7. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2010-13563",
+      "title3",
+      "art-8",
+      "Artículo 8. Entorno profesional, laboral y deportivo de"
+    ],
+    [
+      "BOE-A-2010-13563",
+      "title4",
+      "art-9",
+      "Artículo 9. Estructura de ciclo de grado superior en hí"
+    ],
+    [
+      "BOE-A-2010-13563",
+      "title4",
+      "art-10",
+      "Artículo 10. Ratio profesor/alumno."
+    ],
+    [
+      "BOE-A-2010-13563",
+      "title4",
+      "art-11",
+      "Artículo 11. Módulo de formación práctica."
+    ],
+    [
+      "BOE-A-2010-13563",
+      "title4",
+      "art-13",
+      "Artículo 13. Espacios y equipamientos deportivos."
+    ],
+    [
+      "BOE-A-2010-13563",
+      "title5",
+      "art-14",
+      "Artículo 14. Requisitos generales de acceso al ciclo de"
+    ],
+    [
+      "BOE-A-2010-13563",
+      "title5",
+      "art-15",
+      "Artículo 15. Requisitos de acceso al ciclo de grado sup"
+    ],
+    [
+      "BOE-A-2010-13563",
+      "title5",
+      "art-16",
+      "Artículo 16. Requisitos de acceso específicos al ciclo "
+    ],
+    [
+      "BOE-A-2010-13563",
+      "title5",
+      "art-17",
+      "Artículo 17. Efectos y vigencia de las pruebas de carác"
+    ],
+    [
+      "BOE-A-2010-13563",
+      "title5",
+      "art-18",
+      "Artículo 18. Exención de la superación de la prueba de "
+    ],
+    [
+      "BOE-A-2010-13563",
+      "title5",
+      "art-20",
+      "Artículo 20. Composición y perfil del tribunal de la pr"
+    ],
+    [
+      "BOE-A-2010-13563",
+      "title6",
+      "art-22",
+      "Artículo 22. Los requisitos de titulación del profesora"
+    ],
+    [
+      "BOE-A-2010-13563",
+      "title6",
+      "art-23",
+      "Artículo 23. Los requisitos de titulación del profesora"
+    ],
+    [
+      "BOE-A-2010-13563",
+      "title7",
+      "art-24",
+      "Artículo 24. Acceso a otros estudios."
+    ],
+    [
+      "BOE-A-2010-13563",
+      "title7",
+      "art-25",
+      "Artículo 25. Convalidación de estas enseñanzas."
+    ],
+    [
+      "BOE-A-2010-13563",
+      "title7",
+      "art-26",
+      "Artículo 26. Exención del módulo de formación práctica."
+    ],
+    [
+      "BOE-A-2010-13563",
+      "title7",
+      "art-27",
+      "Artículo 27. Correspondencia formativa de los módulos d"
     ]
   ],
   "hipicas": [
@@ -22133,6 +23219,48 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-8",
       "Artículo 8. Aprobación de los Programas de Cría."
+    ],
+    [
+      "BOE-A-2010-13563",
+      "title3",
+      "art-7",
+      "Artículo 7. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2010-13563",
+      "title3",
+      "art-8",
+      "Artículo 8. Entorno profesional, laboral y deportivo de"
+    ],
+    [
+      "BOE-A-2010-13563",
+      "title4",
+      "art-9",
+      "Artículo 9. Estructura de ciclo de grado superior en hí"
+    ],
+    [
+      "BOE-A-2010-13563",
+      "title5",
+      "art-14",
+      "Artículo 14. Requisitos generales de acceso al ciclo de"
+    ],
+    [
+      "BOE-A-2010-13563",
+      "title5",
+      "art-15",
+      "Artículo 15. Requisitos de acceso al ciclo de grado sup"
+    ],
+    [
+      "BOE-A-2010-13563",
+      "title5",
+      "art-16",
+      "Artículo 16. Requisitos de acceso específicos al ciclo "
+    ],
+    [
+      "BOE-A-2010-13563",
+      "title5",
+      "art-18",
+      "Artículo 18. Exención de la superación de la prueba de "
     ]
   ],
   "hidromasaje": [
@@ -22221,6 +23349,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-11",
       "Artículo 11. Requisitos higiénico-sanitarios."
+    ],
+    [
+      "BOE-A-2011-14252",
+      "title4",
+      "art-17",
+      "Artículo 17. Evaluaciones de la seguridad."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
     ]
   ],
   "higienizarse": [
@@ -23197,6 +24337,162 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-29",
       "Artículo 29. Requisitos de acceso específicos a los cic"
+    ]
+  ],
+  "hiperbaricas": [
+    [
+      "BOE-A-2010-13561",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones previas."
+    ],
+    [
+      "BOE-A-2010-13561",
+      "title3",
+      "art-9",
+      "Artículo 9. Relación de cualificaciones y unidades de c"
+    ]
+  ],
+  "hiperbarica": [
+    [
+      "BOE-A-2010-13561",
+      "title3",
+      "art-9",
+      "Artículo 9. Relación de cualificaciones y unidades de c"
+    ]
+  ],
+  "hihi305": [
+    [
+      "BOE-A-2010-13563",
+      "title4",
+      "art-9",
+      "Artículo 9. Estructura de ciclo de grado superior en hí"
+    ]
+  ],
+  "hihi309": [
+    [
+      "BOE-A-2010-13563",
+      "title4",
+      "art-9",
+      "Artículo 9. Estructura de ciclo de grado superior en hí"
+    ]
+  ],
+  "hihi307": [
+    [
+      "BOE-A-2010-13563",
+      "title4",
+      "art-9",
+      "Artículo 9. Estructura de ciclo de grado superior en hí"
+    ]
+  ],
+  "hihi310": [
+    [
+      "BOE-A-2010-13563",
+      "title4",
+      "art-9",
+      "Artículo 9. Estructura de ciclo de grado superior en hí"
+    ]
+  ],
+  "hihi302": [
+    [
+      "BOE-A-2010-13563",
+      "title4",
+      "art-9",
+      "Artículo 9. Estructura de ciclo de grado superior en hí"
+    ]
+  ],
+  "hihi304": [
+    [
+      "BOE-A-2010-13563",
+      "title4",
+      "art-9",
+      "Artículo 9. Estructura de ciclo de grado superior en hí"
+    ]
+  ],
+  "hihi308": [
+    [
+      "BOE-A-2010-13563",
+      "title4",
+      "art-9",
+      "Artículo 9. Estructura de ciclo de grado superior en hí"
+    ]
+  ],
+  "hihi303": [
+    [
+      "BOE-A-2010-13563",
+      "title4",
+      "art-9",
+      "Artículo 9. Estructura de ciclo de grado superior en hí"
+    ]
+  ],
+  "hihi306": [
+    [
+      "BOE-A-2010-13563",
+      "title4",
+      "art-9",
+      "Artículo 9. Estructura de ciclo de grado superior en hí"
+    ]
+  ],
+  "hipotecarlos": [
+    [
+      "BOE-A-1889-4763",
+      "title9",
+      "art-186",
+      "Artículo 186."
+    ]
+  ],
+  "hipotecarla": [
+    [
+      "BOE-A-1889-4763",
+      "title16",
+      "art-399",
+      "Artículo 399."
+    ]
+  ],
+  "hipotecando": [
+    [
+      "BOE-A-1889-4763",
+      "title40",
+      "art-1857",
+      "Artículo 1857."
+    ]
+  ],
+  "hipoteco": [
+    [
+      "BOE-A-1889-4763",
+      "title40",
+      "art-1877",
+      "Artículo 1877."
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title10",
+      "art-109",
+      "Artículo 109. Caducidad por falta de pago en tiempo opo"
+    ]
+  ],
+  "hiyra": [
+    [
+      "BOE-A-1992-24855",
+      "title1",
+      "art-12",
+      "Artículo 12."
+    ]
+  ],
+  "higienizada": [
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación de las Leyes 20/1991, de 7 de"
+    ]
+  ],
+  "hidrofugas": [
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
     ]
   ]
 };

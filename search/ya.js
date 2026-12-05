@@ -217,6 +217,18 @@ window.BOE_SEARCH_SHARDS["ya"] = {
       "title1",
       "art-17",
       "Artículo 17. Contabilización de existencias mínimas de "
+    ],
+    [
+      "BOE-A-1992-17363",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación y competencias."
+    ],
+    [
+      "BOE-A-2007-13409",
+      "title5",
+      "art-27",
+      "Artículo 27. Política de fomento del trabajo autónomo."
     ]
   ],
   "yacentes": [
@@ -267,6 +279,12 @@ window.BOE_SEARCH_SHARDS["ya"] = {
       "title2",
       "art-16",
       "Artículo 16. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de la Ley 37/1992, de 28 de di"
     ]
   ],
   "yacente": [
@@ -373,6 +391,12 @@ window.BOE_SEARCH_SHARDS["ya"] = {
       "title2",
       "art-3",
       "Artículo 3. Plan de restauración: requisitos generales "
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title14",
+      "art-334",
+      "Artículo 334."
     ]
   ],
   "yacijas": [

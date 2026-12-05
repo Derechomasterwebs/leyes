@@ -44,5 +44,93 @@ window.BOE_SEARCH_SHARDS["pp"] = {
       "art-19",
       "Artículo 19. Duración y obligaciones de la autorización"
     ]
+  ],
+  "ppyc": [
+    [
+      "BOE-A-2017-12663",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-12663",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-12663",
+      "title2",
+      "art-2-ter",
+      "Artículo 2 ter. Intensidad de ayuda y cofinanciación."
+    ],
+    [
+      "BOE-A-2017-12663",
+      "title2",
+      "art-4",
+      "Artículo 4. Requisitos específicos y cálculo para la lí"
+    ],
+    [
+      "BOE-A-2017-12663",
+      "title2",
+      "art-5",
+      "Artículo 5. Normas en materia de subcontratación de pla"
+    ],
+    [
+      "BOE-A-2017-12663",
+      "title2",
+      "art-6",
+      "Artículo 6. Requisitos específicos y gastos elegibles p"
+    ],
+    [
+      "BOE-A-2017-12663",
+      "title3",
+      "art-16",
+      "Artículo 16. Pago y anticipos."
+    ],
+    [
+      "BOE-A-2017-12663",
+      "title3",
+      "art-17",
+      "Artículo 17. Gastos subvencionables y justificación de "
+    ],
+    [
+      "BOE-A-2017-12663",
+      "title3",
+      "art-21",
+      "Artículo 21. Beneficiarios de las ayudas a los planes d"
+    ],
+    [
+      "BOE-A-2017-12663",
+      "title3",
+      "art-22",
+      "Artículo 22. Requisitos para optar a la ayuda."
+    ],
+    [
+      "BOE-A-2017-12663",
+      "title3",
+      "art-24",
+      "Artículo 24. Criterios de valoración."
+    ],
+    [
+      "BOE-A-2017-12663",
+      "title3",
+      "art-25",
+      "Artículo 25. Gastos subvencionables y acreditación."
+    ],
+    [
+      "BOE-A-2017-12663",
+      "title3",
+      "art-26",
+      "Artículo 26. Cálculo de la cuantía de la ayuda."
+    ]
+  ],
+  "ppc": [
+    [
+      "BOE-A-2017-12663",
+      "title2",
+      "art-2-ter",
+      "Artículo 2 ter. Intensidad de ayuda y cofinanciación."
+    ]
   ]
 };

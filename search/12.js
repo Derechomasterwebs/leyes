@@ -7,6 +7,12 @@ window.BOE_SEARCH_SHARDS["12"] = {
       "title6",
       "art-89",
       "Artículo 89. Importe."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-27",
+      "Artículo 27. Modificación de la tarifa H de la tasa por"
     ]
   ],
   "122b": [

@@ -3247,6 +3247,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-31",
       "Artículo 31. Determinación de las condiciones de ejerci"
+    ],
+    [
+      "BOE-A-2024-3792",
+      "title1",
+      "art-4",
+      "Artículo 4. Dirección General de Estabilidad Presupuest"
+    ],
+    [
+      "BOE-A-2024-3792",
+      "title1",
+      "art-14",
+      "Artículo 14. Dirección General del Patrimonio del Estad"
     ]
   ],
   "ejercera": [
@@ -6821,6 +6833,48 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title6",
       "art-28",
       "Artículo 28. Patrimonio y régimen de financiación."
+    ],
+    [
+      "BOE-A-1987-9161",
+      "title6",
+      "art-64",
+      "Artículo 64."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title5",
+      "art-92",
+      "Artículo 92."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title8",
+      "art-156",
+      "Artículo 156."
+    ],
+    [
+      "BOE-A-2007-13409",
+      "title4",
+      "art-25",
+      "Artículo 25. Cotización a la Seguridad Social."
+    ],
+    [
+      "BOE-A-2007-13409",
+      "title4",
+      "art-26",
+      "Artículo 26. Acción protectora."
+    ],
+    [
+      "BOE-A-2022-14630",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2006-16212",
+      "title1",
+      "art-9",
+      "Artículo 9. Comisión de prestaciones, aseguramiento y f"
     ]
   ],
   "ejercen": [
@@ -7615,6 +7669,54 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-12663",
+      "title2",
+      "art-5",
+      "Artículo 5. Normas en materia de subcontratación de pla"
+    ],
+    [
+      "BOE-A-2024-3792",
+      "title1",
+      "art-17",
+      "Artículo 17. Administración territorial de Economía y H"
+    ],
+    [
+      "BOE-A-2024-3792",
+      "title1",
+      "art-18",
+      "Artículo 18. Delegaciones de Economía y Hacienda."
+    ],
+    [
+      "BOE-A-2026-15030",
+      "title2",
+      "art-3",
+      "Artículo 3. Actividad de los miembros."
+    ],
+    [
+      "BOE-A-2026-15030",
+      "title4",
+      "art-30",
+      "Artículo 30. Competencias."
+    ],
+    [
+      "BOE-A-2026-15030",
+      "title5",
+      "art-42",
+      "Artículo 42. Competencias."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación de las Leyes 20/1991, de 7 de"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title4",
+      "art-60",
+      "Artículo 60. Habilitación a la Administración General d"
     ]
   ],
   "ejerzan": [
@@ -8621,6 +8723,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title9",
       "art-78",
       "Artículo 78. Prescripción de las sanciones."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title16",
+      "art-239",
+      "Artículo 239. Solicitud de ejecución."
     ]
   ],
   "ejercitar": [
@@ -10457,6 +10565,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-9",
       "Artículo 9. Personas responsables de las faltas discipl"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title33",
+      "art-1698",
+      "Artículo 1698."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title34",
+      "art-1718",
+      "Artículo 1718."
     ]
   ],
   "ejecuta": [
@@ -10657,6 +10777,30 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title8",
       "art-112",
       "Artículo 112. Responsables."
+    ],
+    [
+      "BOE-A-2014-12588",
+      "title6",
+      "art-24",
+      "Artículo 24. Los Patronatos."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title16",
+      "art-241",
+      "Artículo 241. Tutela ejecutiva."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title16",
+      "art-244",
+      "Artículo 244. Supuestos de suspensión y aplazamiento de"
+    ],
+    [
+      "BOE-A-2022-23046",
+      "title8",
+      "art-28",
+      "Artículo 28. Instrumentos Financieros."
     ]
   ],
   "ejecutar": [
@@ -11705,6 +11849,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-60",
       "Artículo 60. Ejecutividad de las sanciones."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title5",
+      "art-68",
+      "Artículo 68. Ejecutividad del acuerdo de conciliación o"
     ]
   ],
   "ejes": [
@@ -13621,6 +13771,72 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title10",
       "art-129",
       "Artículo 129. Efectos de la autorización."
+    ],
+    [
+      "BOE-A-2017-12663",
+      "title2",
+      "art-4",
+      "Artículo 4. Requisitos específicos y cálculo para la lí"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title15",
+      "art-360",
+      "Artículo 360."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title17",
+      "art-305",
+      "Artículo 305. Aplicación de las normas de la Ley de Enj"
+    ],
+    [
+      "BOE-A-2022-23046",
+      "title8",
+      "art-32",
+      "Artículo 32. Funciones del organismo que ejecute el IFG"
+    ],
+    [
+      "BOE-A-2024-11776",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito objetivo."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title4",
+      "art-60",
+      "Artículo 60. Habilitación a la Administración General d"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title4",
+      "art-61",
+      "Artículo 61. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title4",
+      "art-67",
+      "Artículo 67. Régimen Jurídico de la Sociedad Estatal pa"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title7",
+      "art-71",
+      "Artículo 71. Acciones civiles."
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title10",
+      "art-104",
+      "Artículo 104. Efectos de la declaración de nulidad."
     ]
   ],
   "ejecutivo": [
@@ -14909,6 +15125,84 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-29",
       "Artículo 29. Aprobación de una línea de avales para la "
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title3",
+      "art-36",
+      "Artículo 36. Supuestos de acumulación de ejecuciones co"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title3",
+      "art-37",
+      "Artículo 37. Acumulación de ejecuciones dinerarias."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title3",
+      "art-38",
+      "Artículo 38. Reglas de la acumulación."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title3",
+      "art-39",
+      "Artículo 39. Tramitación del incidente de acumulación."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title3",
+      "art-40",
+      "Artículo 40. No suspensión de las ejecuciones."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title3",
+      "art-41",
+      "Artículo 41. Limitación temporal a la acumulación de ej"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title16",
+      "art-237",
+      "Artículo 237. Competencia."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title16",
+      "art-239",
+      "Artículo 239. Solicitud de ejecución."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title16",
+      "art-248",
+      "Artículo 248. Concurrencia de embargos."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title16",
+      "art-270",
+      "Artículo 270. Insuficiencia de bienes en ejecuciones ac"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title16",
+      "art-276",
+      "Artículo 276. Intervención del Fondo de Garantía Salari"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación de las Leyes 20/1991, de 7 de"
     ]
   ],
   "ejercido": [
@@ -16647,6 +16941,72 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-21",
       "Artículo 21. Inscripción de los actos relativos a las p"
+    ],
+    [
+      "BOE-A-2018-13186",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-19801",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligaciones del personal directivo."
+    ],
+    [
+      "BOE-A-2003-19801",
+      "title2",
+      "art-9",
+      "Artículo 9. Obligaciones de los profesores."
+    ],
+    [
+      "BOE-A-2003-19801",
+      "title2",
+      "art-10",
+      "Artículo 10. Personal administrativo y otros."
+    ],
+    [
+      "BOE-A-2003-19801",
+      "title2",
+      "art-43",
+      "Artículo 43. Actividades de control: Inspecciones y aud"
+    ],
+    [
+      "BOE-A-2026-16550",
+      "title3",
+      "art-8",
+      "Artículo 8. El Consejo Rector."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title1",
+      "art-4",
+      "Artículo 4. Competencia funcional por conexión."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title5",
+      "art-68",
+      "Artículo 68. Ejecutividad del acuerdo de conciliación o"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title17",
+      "art-294",
+      "Artículo 294. Ejecución provisional de la sentencia con"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title17",
+      "art-303",
+      "Artículo 303. Ejecución provisional de sentencias dicta"
+    ],
+    [
+      "BOE-A-2026-15030",
+      "title4",
+      "art-39",
+      "Artículo 39. Dirección General."
     ]
   ],
   "ejemplar": [
@@ -17183,6 +17543,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-171",
       "Artículo 171. Diligencias."
+    ],
+    [
+      "BOE-A-2003-19801",
+      "title2",
+      "art-42",
+      "Artículo 42. Contrato de enseñanza."
+    ],
+    [
+      "BOE-A-2007-21089",
+      "title1",
+      "art-9",
+      "Artículo 9. Control."
     ]
   ],
   "ejerciendo": [
@@ -17785,6 +18157,36 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-7",
       "Artículo 7. Requisitos para la ampliación de la autoriz"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title12",
+      "art-263",
+      "Artículo 263."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title12",
+      "art-279",
+      "Artículo 279."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1406",
+      "Artículo 1406."
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-10",
+      "Artículo 10. Empresas frigoristas."
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title6",
+      "art-63",
+      "Artículo 63. Derechos derivados de la utilización anter"
     ]
   ],
   "ejercitado": [
@@ -18081,6 +18483,36 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-100",
       "Artículo 100. Procedimiento de autorización de la cesió"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title2",
+      "art-22",
+      "Artículo 22."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-653",
+      "Artículo 653."
+    ],
+    [
+      "BOE-A-2022-14630",
+      "title5",
+      "art-38",
+      "Artículo 38. Derechos laborales y de Seguridad Social."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-183",
+      "Artículo 183. Indemnizaciones."
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title12",
+      "art-120",
+      "Artículo 120. Nulidad de la patente del actor."
     ]
   ],
   "ejercitarse": [
@@ -18587,6 +19019,108 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-102",
       "Artículo 102. Cesión de cartera de entidades que operen"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title1",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title2",
+      "art-25",
+      "Artículo 25."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title8",
+      "art-158",
+      "Artículo 158."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title27",
+      "art-1294",
+      "Artículo 1294."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title29",
+      "art-1517",
+      "Artículo 1517."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title29",
+      "art-1524",
+      "Artículo 1524."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title43",
+      "art-1969",
+      "Artículo 1969."
+    ],
+    [
+      "BOE-A-2023-11645",
+      "title1",
+      "art-5",
+      "Artículo 5. Ejercicio de la opción."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title1",
+      "art-5",
+      "Artículo 5. Apreciación de oficio de la falta de jurisd"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-110",
+      "Artículo 110. Efectos del despido improcedente."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title16",
+      "art-279",
+      "Artículo 279. Plazos para solicitar la readmisión por e"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title17",
+      "art-303",
+      "Artículo 303. Ejecución provisional de sentencias dicta"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title2",
+      "art-34",
+      "Artículo 34. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title7",
+      "art-78",
+      "Artículo 78. Prescripción y límite al ejercicio de las "
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title10",
+      "art-103",
+      "Artículo 103. Ejercicio de la acción de nulidad."
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title12",
+      "art-131",
+      "Artículo 131. Levantamiento de las medidas cautelares."
     ]
   ],
   "ejercita": [
@@ -18649,6 +19183,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-50",
       "Artículo 50. Controles contables."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title6",
+      "art-109",
+      "Artículo 109."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title7",
+      "art-85",
+      "Artículo 85. Celebración del juicio."
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title12",
+      "art-126",
+      "Artículo 126. Compensación de la parte afectada."
     ]
   ],
   "ejercerlos": [
@@ -18767,6 +19319,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-de-contratos-de-las-ad",
       "Artículo único. Modificación de la Ley de Contratos de "
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title20",
+      "art-538",
+      "Artículo 538."
     ]
   ],
   "ejecutarse": [
@@ -19111,6 +19669,30 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title11",
       "art-108",
       "Artículo 108. Oferta de Empleo Público."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title26",
+      "art-1171",
+      "Artículo 1171."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1409",
+      "Artículo 1409."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-150",
+      "Artículo 150. Admisión de la demanda y tramitación."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title16",
+      "art-242",
+      "Artículo 242. Ejecución parcial."
     ]
   ],
   "ejecutivos": [
@@ -19545,6 +20127,84 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2018-13186",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1987-9161",
+      "title7",
+      "art-65",
+      "Artículo 65."
+    ],
+    [
+      "BOE-A-2026-16550",
+      "title2",
+      "art-3",
+      "Artículo 3. Autonomía."
+    ],
+    [
+      "BOE-A-2026-16550",
+      "title3",
+      "art-6",
+      "Artículo 6. Estructura organizativa."
+    ],
+    [
+      "BOE-A-2026-16550",
+      "title3",
+      "art-7",
+      "Artículo 7. La Presidencia."
+    ],
+    [
+      "BOE-A-2026-16550",
+      "title3",
+      "art-8",
+      "Artículo 8. El Consejo Rector."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title3",
+      "art-36",
+      "Artículo 36. Supuestos de acumulación de ejecuciones co"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title16",
+      "art-240",
+      "Artículo 240. Partes y sujetos de la ejecución."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title16",
+      "art-245",
+      "Artículo 245. Reglas para la suspensión de la ejecución"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title16",
+      "art-247",
+      "Artículo 247. Ejecución en conflictos colectivos."
+    ],
+    [
+      "BOE-A-2026-15030",
+      "title4",
+      "art-34",
+      "Artículo 34. Comisión Ejecutiva."
+    ],
+    [
+      "BOE-A-2026-15030",
+      "title4",
+      "art-35",
+      "Artículo 35. Presidencia."
+    ],
+    [
+      "BOE-A-2026-15030",
+      "title4",
+      "art-39",
+      "Artículo 39. Dirección General."
     ]
   ],
   "ejercicios": [
@@ -20743,6 +21403,60 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-10",
       "Artículo 10. Altas."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-831",
+      "Artículo 831."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title3",
+      "art-26",
+      "Artículo 26. Supuestos especiales de acumulación de acc"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title7",
+      "art-79",
+      "Artículo 79. Régimen aplicable para la adopción de medi"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-100",
+      "Artículo 100. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title8",
+      "art-80",
+      "Artículo 80. Cotitularidad."
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title12",
+      "art-117",
+      "Artículo 117. Legitimación para el ejercicio de las acc"
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title12",
+      "art-120",
+      "Artículo 120. Nulidad de la patente del actor."
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title12",
+      "art-127",
+      "Artículo 127. Petición de medidas cautelares."
     ]
   ],
   "ejemplo": [
@@ -21201,6 +21915,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-6",
       "Artículo 6. Reglas de comportamiento del militar."
+    ],
+    [
+      "BOE-A-2010-13561",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones previas."
+    ],
+    [
+      "BOE-A-2018-14803",
+      "title2",
+      "art-24",
+      "Artículo 24. Transferencias de autorizaciones de planta"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
     ]
   ],
   "ejemplares": [
@@ -21847,6 +22579,42 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-11",
       "Artículo 11. Baja, mantenimiento facultativo y suspensi"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title5",
+      "art-94",
+      "Artículo 94."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title12",
+      "art-252",
+      "Artículo 252."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title7",
+      "art-84",
+      "Artículo 84. Celebración del acto de conciliación."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title2",
+      "art-40",
+      "Artículo 40. Régimen de Seguridad Social del personal d"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title3",
+      "art-55",
+      "Artículo 55. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title12",
+      "art-117",
+      "Artículo 117. Legitimación para el ejercicio de las acc"
     ]
   ],
   "ejecutoriedad": [
@@ -22037,6 +22805,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-4",
       "Artículo 4. Supuestos de no aplicación de los requisito"
+    ],
+    [
+      "BOE-A-2024-3792",
+      "title1",
+      "art-11",
+      "Artículo 11. Intervención General de la Administración "
+    ],
+    [
+      "BOE-A-2007-13409",
+      "title2",
+      "art-8",
+      "Artículo 8. Prevención de riesgos laborales."
     ]
   ],
   "ejercerse": [
@@ -22465,6 +23245,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-187",
       "Artículo 187. Inclusión de la participación proporciona"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title8",
+      "art-172-bis",
+      "Artículo 172 bis."
     ]
   ],
   "ejecuten": [
@@ -22923,6 +23709,42 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title10",
       "art-124",
       "Artículo 124. Tipos de expedientes de autorización de o"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title17",
+      "art-407",
+      "Artículo 407."
+    ],
+    [
+      "BOE-A-2007-13409",
+      "title2",
+      "art-8",
+      "Artículo 8. Prevención de riesgos laborales."
+    ],
+    [
+      "BOE-A-2007-13409",
+      "title2",
+      "art-13",
+      "Artículo 13. Acuerdos de interés profesional."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title3",
+      "art-37",
+      "Artículo 37. Acumulación de ejecuciones dinerarias."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-154",
+      "Artículo 154. Legitimación activa."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de la Ley 37/1992, de 28 de di"
     ]
   ],
   "ejecutado": [
@@ -24229,6 +25051,78 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title7",
       "art-77",
       "Artículo 77. Adjudicación de concesiones de áreas de se"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title31",
+      "art-1595",
+      "Artículo 1595."
+    ],
+    [
+      "BOE-A-2018-14803",
+      "title2",
+      "art-11",
+      "Artículo 11. Autorizaciones de nueva plantación."
+    ],
+    [
+      "BOE-A-2018-14803",
+      "title2",
+      "art-19",
+      "Artículo 19. Autorizaciones de replantación de viñedo."
+    ],
+    [
+      "BOE-A-2018-14803",
+      "title2",
+      "art-23",
+      "Artículo 23. Modificación de la localización de la supe"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title2",
+      "art-24",
+      "Artículo 24. Pago de prestaciones por el Fondo de Garan"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-113",
+      "Artículo 113. Efectos de la declaración de nulidad del "
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title16",
+      "art-239",
+      "Artículo 239. Solicitud de ejecución."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title16",
+      "art-247",
+      "Artículo 247. Ejecución en conflictos colectivos."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title16",
+      "art-282",
+      "Artículo 282. Ejecución del fallo de la sentencia."
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-21",
+      "Artículo 21. Comunicación de instalaciones"
+    ],
+    [
+      "BOE-A-2024-11776",
+      "title2",
+      "art-4",
+      "Artículo 4. Efectos sobre la responsabilidad penal."
+    ],
+    [
+      "BOE-A-2024-11776",
+      "title2",
+      "art-8",
+      "Artículo 8. Efectos sobre la responsabilidad civil y co"
     ]
   ],
   "ejecutara": [
@@ -24495,6 +25389,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-3",
       "Artículo 3. Especialidades fundamentales."
+    ],
+    [
+      "BOE-A-2022-23046",
+      "title8",
+      "art-28",
+      "Artículo 28. Instrumentos Financieros."
     ]
   ],
   "ejecutarla": [
@@ -24545,6 +25445,30 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-29",
       "Artículo 29. Procedimiento de recaudación de la Segurid"
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title5",
+      "art-27",
+      "Artículo 27. Descripción de la Invención."
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title5",
+      "art-43",
+      "Artículo 43. Oposiciones."
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title10",
+      "art-102",
+      "Artículo 102. Causas de nulidad."
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title13",
+      "art-149",
+      "Artículo 149. Nulidad."
     ]
   ],
   "ejecutando": [
@@ -24627,6 +25551,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title7",
       "art-95",
       "Artículo 95. Disposiciones comunes."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title27",
+      "art-1311",
+      "Artículo 1311."
     ]
   ],
   "ejecutaran": [
@@ -24875,6 +25805,30 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title6",
       "art-212",
       "Artículo 212. Situaciones adversas excepcionales y cont"
+    ],
+    [
+      "BOE-A-1992-17363",
+      "title2",
+      "art-5",
+      "Artículo 5. Programas de promoción industrial."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title16",
+      "art-247",
+      "Artículo 247. Ejecución en conflictos colectivos."
+    ],
+    [
+      "BOE-A-2022-23046",
+      "title6",
+      "art-25",
+      "Artículo 25. Lucha contra el fraude y conflicto de inte"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-101",
+      "Artículo 101. Modificación del texto refundido de la Le"
     ]
   ],
   "ejecutarlas": [
@@ -25251,6 +26205,78 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-de-contratos-de-las-ad",
       "Artículo único. Modificación de la Ley de Contratos de "
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title31",
+      "art-1588",
+      "Artículo 1588."
+    ],
+    [
+      "BOE-A-2007-13409",
+      "title2",
+      "art-10",
+      "Artículo 10. Garantías económicas."
+    ],
+    [
+      "BOE-A-2013-3210",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title3",
+      "art-41",
+      "Artículo 41. Limitación temporal a la acumulación de ej"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title16",
+      "art-241",
+      "Artículo 241. Tutela ejecutiva."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title16",
+      "art-243",
+      "Artículo 243. Plazo para solicitar la ejecución."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title16",
+      "art-250",
+      "Artículo 250. Investigación judicial del patrimonio del"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title16",
+      "art-276",
+      "Artículo 276. Intervención del Fondo de Garantía Salari"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title17",
+      "art-290",
+      "Artículo 290. Ejecución provisional con cargo a cantida"
+    ],
+    [
+      "BOE-A-2022-23046",
+      "title8",
+      "art-30",
+      "Artículo 30. Funciones de la Autoridad de gestión del P"
+    ],
+    [
+      "BOE-A-2022-23046",
+      "title8",
+      "art-32",
+      "Artículo 32. Funciones del organismo que ejecute el IFG"
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title12",
+      "art-124",
+      "Artículo 124. Práctica de las diligencias."
     ]
   ],
   "ejerciendolos": [
@@ -25519,6 +26545,54 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-37",
       "Artículo 37. Contratación de personal laboral con cargo"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title1",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title18",
+      "art-444",
+      "Artículo 444."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title18",
+      "art-463",
+      "Artículo 463."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title43",
+      "art-1942",
+      "Artículo 1942."
+    ],
+    [
+      "BOE-A-2018-14803",
+      "title2",
+      "art-14",
+      "Artículo 14. Presentación de solicitud de arranque de v"
+    ],
+    [
+      "BOE-A-2022-23046",
+      "title8",
+      "art-28",
+      "Artículo 28. Instrumentos Financieros."
+    ],
+    [
+      "BOE-A-2024-11776",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito objetivo."
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title10",
+      "art-104",
+      "Artículo 104. Efectos de la declaración de nulidad."
     ]
   ],
   "ejercitadas": [
@@ -25629,6 +26703,48 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "articulo-once",
       "Artículo once."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title10",
+      "art-219",
+      "Artículo 219."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title26",
+      "art-1141",
+      "Artículo 1141."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title3",
+      "art-32",
+      "Artículo 32. Acumulación de procesos relativos a la ext"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title3",
+      "art-37",
+      "Artículo 37. Acumulación de ejecuciones dinerarias."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-102",
+      "Artículo 102. Modalidades procesales."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-157",
+      "Artículo 157. Contenido de la demanda."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-182",
+      "Artículo 182. Sentencia."
     ]
   ],
   "ejercio": [
@@ -25795,6 +26911,84 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-17",
       "Artículo 17."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title6",
+      "art-141",
+      "Artículo 141."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title12",
+      "art-264",
+      "Artículo 264."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title1",
+      "art-5",
+      "Artículo 5. Apreciación de oficio de la falta de jurisd"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title2",
+      "art-19",
+      "Artículo 19. Presentación de la demanda y pluralidad de"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title3",
+      "art-27",
+      "Artículo 27. Acciones indebidamente acumuladas."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title5",
+      "art-64",
+      "Artículo 64. Excepciones a la conciliación o mediación "
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title7",
+      "art-80",
+      "Artículo 80. Forma y contenido de la demanda."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title7",
+      "art-87",
+      "Artículo 87. Práctica de la prueba en el acto de juicio"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-111",
+      "Artículo 111. Efectos del recurso contra la sentencia d"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-112",
+      "Artículo 112. Efectos del recurso contra la sentencia d"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title12",
+      "art-120",
+      "Artículo 120. Nulidad de la patente del actor."
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title12",
+      "art-121",
+      "Artículo 121. Acción negatoria."
     ]
   ],
   "ejerciten": [
@@ -26025,6 +27219,48 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-108",
       "Artículo 108. Traslado del domicilio social al extranje"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title1",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1059",
+      "Artículo 1059."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title2",
+      "art-20",
+      "Artículo 20. Representación por los sindicatos."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title5",
+      "art-64",
+      "Artículo 64. Excepciones a la conciliación o mediación "
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title11",
+      "art-192",
+      "Artículo 192. Determinación de la cuantía del proceso."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title17",
+      "art-297",
+      "Artículo 297. Ejecución provisional de la sentencia que"
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title12",
+      "art-120",
+      "Artículo 120. Nulidad de la patente del actor."
     ]
   ],
   "ejercerlo": [
@@ -26157,6 +27393,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-8",
       "Artículo 8. Dirección General de Cooperación Jurídica I"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title16",
+      "art-251",
+      "Artículo 251. Intereses de demora y costas."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title16",
+      "art-287",
+      "Artículo 287. Cumplimiento de la sentencia por Entes pú"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-102",
+      "Artículo 102. Modificación del texto refundido de la Le"
     ]
   ],
   "ejecutorias": [
@@ -26253,6 +27507,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-33",
       "Artículo 33. Excepciones a la obligación de notificar p"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title3",
+      "art-57",
+      "Artículo 57. Modificación de la Ley 42/1999, de 25 de n"
     ]
   ],
   "ejemplaridad": [
@@ -26353,6 +27613,54 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-6",
       "Artículo 6. Derechos y deberes de los y las profesional"
+    ],
+    [
+      "BOE-A-2026-15030",
+      "title3",
+      "art-5",
+      "Artículo 5. Clases de miembros. Otras formas de partici"
+    ],
+    [
+      "BOE-A-2026-15030",
+      "title3",
+      "art-6",
+      "Artículo 6. Miembros auditores de cuentas."
+    ],
+    [
+      "BOE-A-2026-15030",
+      "title4",
+      "art-17",
+      "Artículo 17. Adopción de acuerdos. Mesa de la Asamblea."
+    ],
+    [
+      "BOE-A-2026-15030",
+      "title4",
+      "art-29",
+      "Artículo 29. Composición."
+    ],
+    [
+      "BOE-A-2026-15030",
+      "title6",
+      "art-48",
+      "Artículo 48. Candidaturas. Presentación y proclamación."
+    ],
+    [
+      "BOE-A-2026-15030",
+      "title6",
+      "art-49",
+      "Artículo 49. Mesa electoral."
+    ],
+    [
+      "BOE-A-2026-15030",
+      "title6",
+      "art-50",
+      "Artículo 50. Votación."
+    ],
+    [
+      "BOE-A-2026-15030",
+      "title8",
+      "art-59",
+      "Artículo 59. Composición de la Comisión Nacional de Deo"
     ]
   ],
   "ejerciente": [
@@ -26447,6 +27755,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-27",
       "Artículo 27. Toma de posesión de los bienes adjudicados"
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title12",
+      "art-125",
+      "Artículo 125. Certificaciones y copias de las diligenci"
     ]
   ],
   "ejercitasen": [
@@ -26467,6 +27781,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title3",
+      "art-28",
+      "Artículo 28. Acumulación de procesos seguidos ante el m"
     ]
   ],
   "ejercitarlo": [
@@ -26505,6 +27825,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-11",
       "Artículo 11. Baja, mantenimiento facultativo y suspensi"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de la Ley 37/1992, de 28 de di"
     ]
   ],
   "ejercitase": [
@@ -26653,6 +27979,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title6",
       "art-72",
       "Artículo 72. Régimen transitorio de la reducción de ing"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title3",
+      "art-27",
+      "Artículo 27. Acciones indebidamente acumuladas."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-102",
+      "Artículo 102. Modalidades procesales."
     ]
   ],
   "ejecutoriados": [
@@ -27377,6 +28715,42 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "articulo-ochenta-y-siete",
       "Artículo ochenta y siete."
+    ],
+    [
+      "BOE-A-2026-16173",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title16",
+      "art-244",
+      "Artículo 244. Supuestos de suspensión y aplazamiento de"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title16",
+      "art-247",
+      "Artículo 247. Ejecución en conflictos colectivos."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title16",
+      "art-257",
+      "Artículo 257. Designación de depositario."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title16",
+      "art-275",
+      "Artículo 275. Tramitación de las tercerías de mejor der"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title16",
+      "art-281",
+      "Artículo 281. Auto de resolución del incidente."
     ]
   ],
   "ejerciera": [
@@ -27435,6 +28809,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "articulo-cuarto",
       "Artículo cuarto."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1385",
+      "Artículo 1385."
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title8",
+      "art-83",
+      "Artículo 83. Licencias contractuales."
     ]
   ],
   "ejercitandose": [
@@ -27449,6 +28835,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "articulo-decimo-modificacion-de-la-ley-de-procedimiento-labo",
       "Artículo décimo. Modificación de la Ley de Procedimient"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title3",
+      "art-25",
+      "Artículo 25. Requisitos de la acumulación objetiva y su"
     ]
   ],
   "ejecutare": [
@@ -27463,6 +28855,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title6",
       "art-175",
       "Artículo 175."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title26",
+      "art-1099",
+      "Artículo 1099."
     ]
   ],
   "ejecutantes": [
@@ -27549,6 +28947,54 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-81",
       "Art. 81."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title2",
+      "art-24",
+      "Artículo 24. Pago de prestaciones por el Fondo de Garan"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title3",
+      "art-40",
+      "Artículo 40. No suspensión de las ejecuciones."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title16",
+      "art-247",
+      "Artículo 247. Ejecución en conflictos colectivos."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title16",
+      "art-265",
+      "Artículo 265. Reparto entre los ejecutantes."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title16",
+      "art-266",
+      "Artículo 266. Calidad de la adquisición a favor de los "
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title16",
+      "art-268",
+      "Artículo 268. Orden de los pagos."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title16",
+      "art-271",
+      "Artículo 271. Reglas de reparto entre los ejecutantes e"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title16",
+      "art-274",
+      "Artículo 274. Participación en la distribución proporci"
     ]
   ],
   "ejecutorio": [
@@ -27619,6 +29065,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-26",
       "Artículo 26. Plazo de solicitud de inscripción."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title16",
+      "art-245",
+      "Artículo 245. Reglas para la suspensión de la ejecución"
     ]
   ],
   "ejecutores": [
@@ -27697,6 +29149,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "articulo-treinta-y-uno",
       "Artículo treinta y uno."
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title3",
+      "art-12",
+      "Artículo 12. Reivindicación de titularidad."
     ]
   ],
   "ejecuto": [
@@ -27711,6 +29169,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title9",
       "art-41",
       "Artículo 41. Régimen jurídico de los edificios e instal"
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-18",
+      "Artículo 18. Obligaciones de los titulares de las insta"
     ]
   ],
   "ejercitarla": [
@@ -27743,6 +29207,30 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-de-contratos-de-las-ad",
       "Artículo único. Modificación de la Ley de Contratos de "
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title2",
+      "art-20",
+      "Artículo 20."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title10",
+      "art-231",
+      "Artículo 231."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-486",
+      "Artículo 486."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title3",
+      "art-27",
+      "Artículo 27. Acciones indebidamente acumuladas."
     ]
   ],
   "ejecutoras": [
@@ -28133,6 +29621,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "articulo-decimo-modificacion-de-la-ley-de-procedimiento-labo",
       "Artículo décimo. Modificación de la Ley de Procedimient"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title11",
+      "art-191",
+      "Artículo 191. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title12",
+      "art-206",
+      "Artículo 206. Resoluciones procesales recurribles en ca"
     ]
   ],
   "ejercitarlas": [
@@ -28141,6 +29641,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "articulo-decimo-modificacion-de-la-ley-de-procedimiento-labo",
       "Artículo décimo. Modificación de la Ley de Procedimient"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title10",
+      "art-205",
+      "Artículo 205."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title3",
+      "art-27",
+      "Artículo 27. Acciones indebidamente acumuladas."
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title12",
+      "art-117",
+      "Artículo 117. Legitimación para el ejercicio de las acc"
     ]
   ],
   "ejecutora": [
@@ -28167,6 +29685,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title6",
       "art-86",
       "Artículo 86. Aprobación de una línea de avales para la "
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title2",
+      "art-43",
+      "Artículo 43. Modificación de la Ley 13/1996, de 30 de d"
     ]
   ],
   "ejercito": [
@@ -28631,6 +30155,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-28",
       "Artículo 28. Iniciativas y quejas."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-716",
+      "Artículo 716."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-720",
+      "Artículo 720."
     ]
   ],
   "ejido": [
@@ -28639,6 +30175,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-1",
       "Artículo 1. Ampliación de la plantilla orgánica del Min"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
     ]
   ],
   "ejercitarlos": [
@@ -28671,6 +30213,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-62",
       "Artículo 62. Infracciones."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title8",
+      "art-168",
+      "Artículo 168."
     ]
   ],
   "ejecutandose": [
@@ -28695,6 +30243,50 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-30",
       "Artículo 30. Régimen de cobranza y garantías."
+    ]
+  ],
+  "ejercitable": [
+    [
+      "BOE-A-1991-13211",
+      "title1",
+      "art-1",
+      "Artículo 1.º Ámbito de aplicación del sistema de repres"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title9",
+      "art-182",
+      "Artículo 182."
+    ]
+  ],
+  "ejercieran": [
+    [
+      "BOE-A-1889-4763",
+      "title5",
+      "art-53",
+      "Artículo 53."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title29",
+      "art-1459",
+      "Artículo 1459."
+    ]
+  ],
+  "ejecutarlos": [
+    [
+      "BOE-A-1889-4763",
+      "title18",
+      "art-463",
+      "Artículo 463."
+    ]
+  ],
+  "ejercitan": [
+    [
+      "BOE-A-2011-15936",
+      "title3",
+      "art-25",
+      "Artículo 25. Requisitos de la acumulación objetiva y su"
     ]
   ]
 };

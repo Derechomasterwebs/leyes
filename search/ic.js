@@ -355,6 +355,12 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title1",
       "art-8",
       "Artículo 8. Dirección General de Seguros y Fondos de Pe"
+    ],
+    [
+      "BOE-A-2026-15030",
+      "title9",
+      "art-61",
+      "Artículo 61. Tipificación de las infracciones."
     ]
   ],
   "ice": [
@@ -653,6 +659,28 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title2",
       "art-18",
       "Artículo 18. Laboratorios de genética molecular animal."
+    ]
+  ],
+  "iconos": [
+    [
+      "BOE-A-2007-6239",
+      "title2",
+      "art-9",
+      "Artículo 9. Sistemas interactivos de información."
+    ]
+  ],
+  "icjce": [
+    [
+      "BOE-A-2026-15030",
+      "title7",
+      "art-54",
+      "Artículo 54. Turno para las actuaciones profesionales s"
+    ],
+    [
+      "BOE-A-2026-15030",
+      "title8",
+      "art-58",
+      "Artículo 58. Comisión Nacional de Deontología."
     ]
   ]
 };

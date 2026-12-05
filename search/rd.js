@@ -738,5 +738,25 @@ window.BOE_SEARCH_SHARDS["rd"] = {
       "art-6-12",
       "Artículo 6. Condiciones de referencia y límites de camb"
     ]
+  ],
+  "rdc": [
+    [
+      "BOE-A-2017-12663",
+      "title2",
+      "art-3",
+      "Artículo 3. Requisitos generales de los beneficiarios y"
+    ],
+    [
+      "BOE-A-2017-12663",
+      "title3",
+      "art-19",
+      "Artículo 19. Reintegro."
+    ],
+    [
+      "BOE-A-2017-12663",
+      "title3",
+      "art-23",
+      "Artículo 23. Solicitudes."
+    ]
   ]
 };

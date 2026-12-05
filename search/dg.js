@@ -21,6 +21,42 @@ window.BOE_SEARCH_SHARDS["dg"] = {
       "title7",
       "art-99",
       "Artículo 99. Punto de contacto nacional."
+    ],
+    [
+      "BOE-A-2003-19801",
+      "title2",
+      "art-21",
+      "Artículo 21. Solicitud de la autorización de apertura y"
+    ],
+    [
+      "BOE-A-2003-19801",
+      "title2",
+      "art-22",
+      "Artículo 22. Expedición de la autorización de apertura."
+    ],
+    [
+      "BOE-A-2003-19801",
+      "title2",
+      "art-24",
+      "Artículo 24. Modificación de la autorización de apertur"
+    ],
+    [
+      "BOE-A-2003-19801",
+      "title2",
+      "art-25",
+      "Artículo 25. Suspensión voluntaria de actividades."
+    ],
+    [
+      "BOE-A-2003-19801",
+      "title2",
+      "art-26",
+      "Artículo 26. Extinción."
+    ],
+    [
+      "BOE-A-2003-19801",
+      "title2",
+      "art-28",
+      "Artículo 28. Solicitud de la autorización y documentos "
     ]
   ]
 };

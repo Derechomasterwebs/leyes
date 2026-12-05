@@ -49,6 +49,12 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title1",
       "art-54",
       "Artículo 54. Derogación total de disposiciones."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
     ]
   ],
   "jamones": [
@@ -75,6 +81,12 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title6",
       "art-16",
       "Artículo 16. Deber de información."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
     ]
   ],
   "jamaica": [
@@ -427,6 +439,54 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title9",
       "art-115",
       "Artículo 115. Travesías."
+    ],
+    [
+      "BOE-A-1987-9161",
+      "title2",
+      "art-4",
+      "Artículo 4.º"
+    ],
+    [
+      "BOE-A-1987-9161",
+      "title4",
+      "art-44",
+      "Artículo 44."
+    ],
+    [
+      "BOE-A-1987-9161",
+      "title7",
+      "art-83",
+      "Artículo 83."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title20",
+      "art-559",
+      "Artículo 559."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title20",
+      "art-572",
+      "Artículo 572."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title20",
+      "art-573",
+      "Artículo 573."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title20",
+      "art-592",
+      "Artículo 592."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación de las Leyes 20/1991, de 7 de"
     ]
   ],
   "jazz": [
@@ -503,6 +563,12 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title2",
       "art-12",
       "Artículo 12. Medios de identificación de los lepóridos "
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
     ]
   ],
   "jardin": [
@@ -707,6 +773,12 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title1",
       "art-8",
       "Artículo 8. Demarcaciones de los Juzgados Togados Milit"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-22",
+      "Artículo 22. Tasa de aproximación."
     ]
   ],
   "jardinerias": [
@@ -917,6 +989,12 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title6",
       "art-21",
       "Artículo 21. Manteca de palma."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
     ]
   ],
   "jabones": [
@@ -937,6 +1015,12 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title5",
       "art-76",
       "Artículo 76. Contenido de la prestación farmacéutica."
+    ],
+    [
+      "BOE-A-2011-14252",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "jauria": [
@@ -1031,6 +1115,12 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title26",
       "art-11-12",
       "Artículo 11. Asignación y reserva de recursos."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
     ]
   ],
   "jardineros": [
@@ -1063,6 +1153,38 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ]
+  ],
+  "jacquez": [
+    [
+      "BOE-A-2018-14803",
+      "title4",
+      "art-30",
+      "Artículo 30. Variedades de uva de vinificación y portai"
+    ]
+  ],
+  "jaleas": [
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ]
+  ],
+  "jar": [
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-20",
+      "Artículo 20. Tasa por prestación de servicios y realiza"
+    ]
+  ],
+  "jadraque": [
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
     ]
   ]
 };

@@ -775,6 +775,36 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-15",
       "Artículo 15. Derecho de sufragio."
+    ],
+    [
+      "BOE-A-2003-19801",
+      "title2",
+      "art-12",
+      "Artículo 12. Prohibiciones."
+    ],
+    [
+      "BOE-A-2022-14630",
+      "title7",
+      "art-47",
+      "Artículo 47. Unidades de valoración forense integral."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title4",
+      "art-45",
+      "Artículo 45. Plazo y lugar de presentación de escritos."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title2",
+      "art-43",
+      "Artículo 43. Modificación de la Ley 13/1996, de 30 de d"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title3",
+      "art-57",
+      "Artículo 57. Modificación de la Ley 42/1999, de 25 de n"
     ]
   ],
   "gubernativa": [
@@ -1805,6 +1835,36 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title8",
       "art-98",
       "Artículo 98. Transferencia de tecnología entre administ"
+    ],
+    [
+      "BOE-A-2010-13561",
+      "title3",
+      "art-12",
+      "Artículo 12. Competencias profesionales, personales y s"
+    ],
+    [
+      "BOE-A-1992-17363",
+      "title3",
+      "art-18",
+      "Artículo 18. Consejo de Coordinación de la Seguridad In"
+    ],
+    [
+      "BOE-A-2022-14630",
+      "title5",
+      "art-33",
+      "Artículo 33. El derecho a la asistencia integral especi"
+    ],
+    [
+      "BOE-A-2026-15030",
+      "title2",
+      "art-2",
+      "Artículo 2. Fines y funciones."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-86",
+      "Artículo 86. Modificación de la Ley 11/1998, de 24 de a"
     ]
   ],
   "guia": [
@@ -3593,6 +3653,36 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title5",
       "art-115",
       "Artículo 115. Beneficiarios de la prestación."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title2",
+      "art-22",
+      "Artículo 22."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title5",
+      "art-92",
+      "Artículo 92."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title5",
+      "art-103",
+      "Artículo 103."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title8",
+      "art-158",
+      "Artículo 158."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title8",
+      "art-172",
+      "Artículo 172."
     ]
   ],
   "guardando": [
@@ -3815,6 +3905,42 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title7",
       "art-82",
       "Artículo 82. Responsables."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title5",
+      "art-75",
+      "Artículo 75."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title8",
+      "art-172",
+      "Artículo 172."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title8",
+      "art-172-ter",
+      "Artículo 172 ter."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title8",
+      "art-176-bis",
+      "Artículo 176 bis."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title8",
+      "art-177",
+      "Artículo 177."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title10",
+      "art-237",
+      "Artículo 237."
     ]
   ],
   "guardador": [
@@ -3889,6 +4015,54 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-13",
       "Artículo 13. Determinación de la cuantía."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title8",
+      "art-177",
+      "Artículo 177."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title10",
+      "art-237",
+      "Artículo 237."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title12",
+      "art-253",
+      "Artículo 253."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title12",
+      "art-264",
+      "Artículo 264."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title12",
+      "art-265",
+      "Artículo 265."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title12",
+      "art-266",
+      "Artículo 266."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title12",
+      "art-267",
+      "Artículo 267."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title12",
+      "art-276",
+      "Artículo 276."
     ]
   ],
   "guardadora": [
@@ -4091,6 +4265,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-21",
       "Artículo 21. Deber de reserva."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title7",
+      "art-145",
+      "Artículo 145."
     ]
   ],
   "guardar": [
@@ -4795,6 +4975,66 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title5",
       "art-25",
       "Artículo 25. Deber de secreto profesional."
+    ],
+    [
+      "BOE-A-2017-12663",
+      "title3",
+      "art-17",
+      "Artículo 17. Gastos subvencionables y justificación de "
+    ],
+    [
+      "BOE-A-2026-15460",
+      "title5",
+      "art-18",
+      "Artículo 18. Funcionamiento y organización de la Comisi"
+    ],
+    [
+      "BOE-A-2026-16550",
+      "title6",
+      "art-22",
+      "Artículo 22. Deber de secreto profesional."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title20",
+      "art-590",
+      "Artículo 590."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1061",
+      "Artículo 1061."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title36",
+      "art-1766",
+      "Artículo 1766."
+    ],
+    [
+      "BOE-A-1999-15353",
+      "title2",
+      "art-39",
+      "Artículo 39. Cambio de emplazamiento de expendedurías."
+    ],
+    [
+      "BOE-A-1999-15353",
+      "title3",
+      "art-51",
+      "Artículo 51. Graduación de sanciones."
+    ],
+    [
+      "BOE-A-2014-12588",
+      "title2",
+      "art-6",
+      "Artículo 6. Requerimientos territoriales."
+    ],
+    [
+      "BOE-A-2026-15030",
+      "title3",
+      "art-10",
+      "Artículo 10. Deberes de los miembros."
     ]
   ],
   "guarden": [
@@ -5223,6 +5463,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-18",
       "Artículo 18. Acumulación de denuncias o de procedimient"
+    ],
+    [
+      "BOE-A-1987-9161",
+      "title7",
+      "art-88",
+      "Artículo 88."
+    ],
+    [
+      "BOE-A-2006-16212",
+      "title1",
+      "art-5",
+      "Artículo 5. Criterios y requisitos."
     ]
   ],
   "gubernativas": [
@@ -5455,6 +5707,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title5",
       "art-70",
       "Artículo 70. Contenido de la asistencia sanitaria por a"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-711",
+      "Artículo 711."
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title5",
+      "art-53",
+      "Artículo 53. Restablecimiento de derechos."
     ]
   ],
   "guie": [
@@ -5753,6 +6017,36 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-7",
       "Artículo 7. Vocales."
+    ],
+    [
+      "BOE-A-2026-16550",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2026-16550",
+      "title3",
+      "art-10",
+      "Artículo 10. La Subdirección General de Estudios, Estad"
+    ],
+    [
+      "BOE-A-2026-16550",
+      "title7",
+      "art-26",
+      "Artículo 26. Colaboración con otros organismos e instit"
+    ],
+    [
+      "BOE-A-2022-23046",
+      "title2",
+      "art-5",
+      "Artículo 5. Comités de seguimiento."
+    ],
+    [
+      "BOE-A-2022-23046",
+      "title2",
+      "art-6",
+      "Artículo 6. Red Nacional de la PAC."
     ]
   ],
   "guerra": [
@@ -6607,6 +6901,54 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-6",
       "Artículo 6. Reglas de comportamiento del militar."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title2",
+      "art-24",
+      "Artículo 24."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title9",
+      "art-194",
+      "Artículo 194."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-716",
+      "Artículo 716."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-717",
+      "Artículo 717."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-720",
+      "Artículo 720."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-722",
+      "Artículo 722."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-723",
+      "Artículo 723."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-725",
+      "Artículo 725."
     ]
   ],
   "guiones": [
@@ -6651,6 +6993,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title4",
       "art-55",
       "Art. 55."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-72",
+      "Artículo 72. Modificación de la Ley 46/1998, de 17 de d"
     ]
   ],
   "guion": [
@@ -6755,6 +7109,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-10",
       "Artículo 10. Derogación parcial de la Reglamentación Té"
+    ],
+    [
+      "BOE-A-2011-14252",
+      "title4",
+      "art-19",
+      "Artículo 19. Examen CE de tipo."
     ]
   ],
   "guarderia": [
@@ -6985,6 +7345,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title4",
       "art-35",
       "Artículo 35. Principio general de orientación al dato."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-102",
+      "Artículo 102. Modificación del texto refundido de la Le"
     ]
   ],
   "gubernativos": [
@@ -7169,6 +7535,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title4",
       "art-45",
       "Artículo 45. Convocatoria y celebración de reuniones de"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title3",
+      "art-57",
+      "Artículo 57. Modificación de la Ley 42/1999, de 25 de n"
     ]
   ],
   "guardaran": [
@@ -7519,6 +7891,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-21",
       "Artículo 21. Relación de cualificaciones y unidades de "
+    ],
+    [
+      "BOE-A-2010-13561",
+      "title3",
+      "art-8",
+      "Artículo 8. Competencias profesionales, personales y so"
     ]
   ],
   "guardas": [
@@ -7563,6 +7941,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title5",
       "art-48",
       "Art. 48."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title8",
+      "art-174",
+      "Artículo 174."
     ]
   ],
   "guinovart": [
@@ -7597,6 +7981,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title4",
       "art-33",
       "Artículo 33. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2026-16173",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "guarderias": [
@@ -7711,6 +8101,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title22",
       "art-32-3",
       "Artículo 32. Normas específicas para el otorgamiento de"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title5",
+      "art-68",
+      "Artículo 68."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title33",
+      "art-1687",
+      "Artículo 1687."
     ]
   ],
   "guardadas": [
@@ -7883,6 +8285,24 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title4",
       "art-55",
       "Artículo 55. Puesta en servicio y ejecución de sondeos "
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-90",
+      "Artículo 90. Modificación del Real Decreto-ley 8/1995, "
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-92",
+      "Artículo 92. Declaración de urgente ocupación de determ"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
     ]
   ],
   "guadalquivir": [
@@ -8215,6 +8635,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title4",
       "art-55",
       "Artículo 55. Puesta en servicio y ejecución de sondeos "
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-92",
+      "Artículo 92. Declaración de urgente ocupación de determ"
     ]
   ],
   "guardan": [
@@ -8311,6 +8737,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-7",
       "Artículo 7. Demarcaciones de los Juzgados Togados Milit"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
     ]
   ],
   "guardado": [
@@ -8325,6 +8757,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title7",
       "art-59",
       "Artículo 59."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title26",
+      "art-1109",
+      "Artículo 1109."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title33",
+      "art-1704",
+      "Artículo 1704."
     ]
   ],
   "guardacostas": [
@@ -8353,6 +8797,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title4",
       "art-259",
       "Artículo 259. Comercio de cabotaje y asimilado."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title2",
+      "art-22",
+      "Artículo 22."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title2",
+      "art-24",
+      "Artículo 24."
     ]
   ],
   "gula": [
@@ -8669,6 +9125,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title6",
       "art-140",
       "Artículo 140."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title29",
+      "art-1463",
+      "Artículo 1463."
     ]
   ],
   "guarnicion": [
@@ -8861,6 +9323,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title18",
       "art-53-3",
       "Artículo 53. Normas para la protección de la calidad fr"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-92",
+      "Artículo 92. Declaración de urgente ocupación de determ"
     ]
   ],
   "guiraos": [
@@ -8975,6 +9443,118 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title6",
       "art-39",
       "Artículo 39. Supervisión del funcionamiento de las enti"
+    ]
+  ],
+  "guiandoles": [
+    [
+      "BOE-A-2010-13561",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones previas."
+    ]
+  ],
+  "gustar": [
+    [
+      "BOE-A-1889-4763",
+      "title29",
+      "art-1453",
+      "Artículo 1453."
+    ]
+  ],
+  "guardarla": [
+    [
+      "BOE-A-1889-4763",
+      "title36",
+      "art-1758",
+      "Artículo 1758."
+    ]
+  ],
+  "gustativo": [
+    [
+      "BOE-A-2011-14252",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "guardamalletas": [
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ]
+  ],
+  "guayabas": [
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ]
+  ],
+  "guatas": [
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ]
+  ],
+  "guayaba": [
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ]
+  ],
+  "guata": [
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ]
+  ],
+  "guarnecidos": [
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ]
+  ],
+  "guinamets": [
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
+    ]
+  ],
+  "gualchos": [
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
+    ]
+  ],
+  "guadalhorce": [
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
+    ]
+  ],
+  "guma": [
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
     ]
   ]
 };

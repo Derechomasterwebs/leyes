@@ -20,5 +20,13 @@ window.BOE_SEARCH_SHARDS["rs"] = {
       "art-89",
       "Artículo 89. Títulos habilitantes otorgados mediante un"
     ]
+  ],
+  "rsif": [
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-21",
+      "Artículo 21. Comunicación de instalaciones"
+    ]
   ]
 };

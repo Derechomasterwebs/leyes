@@ -847,6 +847,18 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title11",
       "art-107",
       "Artículo 107. La planificación estratégica de los recur"
+    ],
+    [
+      "BOE-A-2010-13561",
+      "title3",
+      "art-9",
+      "Artículo 9. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2007-6239",
+      "title2",
+      "art-4",
+      "Artículo 4. Ubicación de las Oficinas de Atención al Ci"
     ]
   ],
   "itinerario": [
@@ -1641,6 +1653,30 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title13",
       "art-122",
       "Artículo 122. Carrera horizontal."
+    ],
+    [
+      "BOE-A-2010-13561",
+      "title3",
+      "art-7",
+      "Artículo 7. Competencia general del ciclo inicial de gr"
+    ],
+    [
+      "BOE-A-2010-13561",
+      "title3",
+      "art-8",
+      "Artículo 8. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2007-6239",
+      "title2",
+      "art-4",
+      "Artículo 4. Ubicación de las Oficinas de Atención al Ci"
+    ],
+    [
+      "BOE-A-2022-14630",
+      "title4",
+      "art-32",
+      "Artículo 32. Medidas relativas a la evaluación, verific"
     ]
   ],
   "itinerantes": [
@@ -1661,6 +1697,12 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title2",
       "art-3",
       "Artículo 3. Información general."
+    ],
+    [
+      "BOE-A-2026-16173",
+      "title1",
+      "art-10",
+      "Artículo 10. Desplazamientos y giras."
     ]
   ],
   "italia": [
@@ -1897,6 +1939,12 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title1",
       "art-1",
       "Artículo 1. Limitación de la variación del valor del co"
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-27",
+      "Artículo 27. Almacenamientos permitidos en sala de máqu"
     ]
   ],
   "italianos": [
@@ -2029,6 +2077,12 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title1",
       "art-4",
       "Artículo 4. Dirección General de Planificación y Gestió"
+    ],
+    [
+      "BOE-A-2007-6239",
+      "title2",
+      "art-4",
+      "Artículo 4. Ubicación de las Oficinas de Atención al Ci"
     ]
   ],
   "ites": [

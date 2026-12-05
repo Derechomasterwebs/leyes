@@ -2033,6 +2033,66 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title4",
       "art-37",
       "Artículo 37. Estatutos."
+    ],
+    [
+      "BOE-A-1987-9161",
+      "title7",
+      "art-67",
+      "Artículo 67."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-811",
+      "Artículo 811."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-878",
+      "Artículo 878."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-968",
+      "Artículo 968."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1035",
+      "Artículo 1035."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title32",
+      "art-1617",
+      "Artículo 1617."
+    ],
+    [
+      "BOE-A-2007-13409",
+      "title1",
+      "art-1",
+      "Artículo 1. Supuestos incluidos."
+    ],
+    [
+      "BOE-A-2007-13409",
+      "title2",
+      "art-11",
+      "Artículo 11. Concepto y ámbito subjetivo."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title2",
+      "art-34",
+      "Artículo 34. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title3",
+      "art-55",
+      "Artículo 55. Modificación del texto refundido de la Ley"
     ]
   ],
   "lugares": [
@@ -3901,6 +3961,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title5",
       "art-45",
       "Art. 45."
+    ],
+    [
+      "BOE-A-1999-15353",
+      "title2",
+      "art-29",
+      "Artículo 29. Obligaciones de los expendedores."
     ]
   ],
   "lucrativos": [
@@ -4353,6 +4419,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title16",
       "art-129",
       "Artículo 129. Modificación de la Ley 49/2002, de 23 de "
+    ],
+    [
+      "BOE-A-2024-3792",
+      "title1",
+      "art-5",
+      "Artículo 5. Dirección General de Tributos."
     ]
   ],
   "luchar": [
@@ -4647,6 +4719,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-15",
       "Artículo 15. Denuncia."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 40/1998, de 9 de dic"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación de las Leyes 20/1991, de 7 de"
     ]
   ],
   "lubricantes": [
@@ -4767,6 +4851,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-10",
       "Artículo 10. Demarcaciones de los Juzgados Togados Mili"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
     ]
   ],
   "luz": [
@@ -5111,6 +5201,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title7",
       "art-76",
       "Artículo 76. Infracciones graves."
+    ],
+    [
+      "BOE-A-2017-12663",
+      "title2",
+      "art-6",
+      "Artículo 6. Requisitos específicos y gastos elegibles p"
+    ],
+    [
+      "BOE-A-2018-14803",
+      "title2",
+      "art-6",
+      "Artículo 6. Autorizaciones para nuevas plantaciones."
     ]
   ],
   "lucrativas": [
@@ -5497,6 +5599,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title8",
       "art-23-2",
       "Artículo 23. Condiciones de la circulación."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title20",
+      "art-581",
+      "Artículo 581."
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-28",
+      "Artículo 28. Señalizaciones."
     ]
   ],
   "lucernarios": [
@@ -5651,6 +5765,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title2",
       "art-9",
       "Artículo 9. Principio de responsabilidad social."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title18",
+      "art-454",
+      "Artículo 454."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title18",
+      "art-455",
+      "Artículo 455."
     ]
   ],
   "luchando": [
@@ -6023,6 +6149,22 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title6",
       "art-148",
       "Artículo 148. Señalización de tramos con obras o tareas"
+    ]
+  ],
+  "lufa": [
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ]
+  ],
+  "lubinas": [
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
     ]
   ]
 };

@@ -1,6 +1,6 @@
 // Grafo de remisiones y concordancias entre normas y artículos.
 window.BOE_REMISIONES = {
-  "actualizado": "2026-12-05T01:35:06.791574+00:00",
+  "actualizado": "2026-12-05T02:06:20.347521+00:00",
   "normas": {
     "BOE-A-2014-318": {
       "citasSalientes": [],
@@ -178245,7 +178245,12309 @@ window.BOE_REMISIONES = {
           }
         ]
       }
+    },
+    "BOE-A-2017-12663": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-1": [
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-26-d",
+            "texto": "artículo 26 d"
+          },
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-26",
+            "texto": "artículo 26"
+          },
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-15-d",
+            "texto": "artículo 15 d"
+          }
+        ],
+        "art-10": [
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-2-ter-d",
+            "texto": "artículo 2 ter d"
+          },
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-63-y",
+            "texto": "artículos 63 y"
+          },
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-13-d",
+            "texto": "artículo 13 d"
+          }
+        ],
+        "art-12": [
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-23-d",
+            "texto": "artículo 23 d"
+          },
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-8",
+            "texto": "artículo 8"
+          },
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-45",
+            "texto": "artículo 45"
+          },
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-26-d",
+            "texto": "artículo 26 d"
+          },
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-14",
+            "texto": "artículo 14"
+          }
+        ],
+        "art-13": [
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-16",
+            "texto": "artículo 16"
+          },
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-23",
+            "texto": "artículo 23"
+          },
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-21",
+            "texto": "artículo 21"
+          },
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-68",
+            "texto": "artículo 68"
+          },
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-22",
+            "texto": "artículo 22"
+          },
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-23-d",
+            "texto": "artículo 23 d"
+          }
+        ],
+        "art-14": [
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-12",
+            "texto": "artículo 12"
+          },
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-22",
+            "texto": "artículo 22"
+          },
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-25-d",
+            "texto": "artículo 25 d"
+          },
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-123-d",
+            "texto": "artículo 123 d"
+          },
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-18-y",
+            "texto": "artículos 18 y"
+          },
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-40-y",
+            "texto": "artículos 40 y"
+          },
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-25",
+            "texto": "artículo 25"
+          }
+        ],
+        "art-16": [
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-34",
+            "texto": "artículo 34"
+          }
+        ],
+        "art-17": [
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-72-d",
+            "texto": "artículo 72 d"
+          },
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-72",
+            "texto": "artículo 72"
+          },
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-25",
+            "texto": "artículo 25"
+          },
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-74-d",
+            "texto": "artículo 74 d"
+          },
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-74",
+            "texto": "artículo 74"
+          },
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-69-y",
+            "texto": "artículos 69 y"
+          },
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-14",
+            "texto": "artículo 14"
+          },
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-78",
+            "texto": "artículo 78"
+          },
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-53",
+            "texto": "artículo 53"
+          },
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-85-d",
+            "texto": "artículo 85 d"
+          },
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-9-d",
+            "texto": "artículo 9 d"
+          }
+        ],
+        "art-18": [
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-108",
+            "texto": "artículo 108"
+          },
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-7-d",
+            "texto": "artículo 7 d"
+          }
+        ],
+        "art-19": [
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-65-d",
+            "texto": "artículo 65 d"
+          },
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-17-d",
+            "texto": "artículo 17 d"
+          },
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-36-y",
+            "texto": "artículos 36 y"
+          },
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-15-d",
+            "texto": "artículo 15 d"
+          },
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-70",
+            "texto": "artículo 70"
+          },
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-31",
+            "texto": "artículo 31"
+          },
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-119-d",
+            "texto": "artículo 119 d"
+          },
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-37-d",
+            "texto": "artículo 37 d"
+          }
+        ],
+        "art-2-bis": [
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-8-d",
+            "texto": "artículo 8 d"
+          },
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-14-d",
+            "texto": "artículo 14 d"
+          }
+        ],
+        "art-2-ter": [
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-47-d",
+            "texto": "artículo 47 d"
+          },
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-15-d",
+            "texto": "artículo 15 d"
+          }
+        ],
+        "art-20": [
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-12-y",
+            "texto": "artículos 12 y"
+          }
+        ],
+        "art-21": [
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-8-d",
+            "texto": "artículo 8 d"
+          }
+        ],
+        "art-22": [
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-3-y",
+            "texto": "artículos 3 y"
+          },
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-14-d",
+            "texto": "artículo 14 d"
+          },
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-28",
+            "texto": "artículo 28"
+          },
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-15-d",
+            "texto": "artículo 15 d"
+          }
+        ],
+        "art-23": [
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-13",
+            "texto": "artículo 13"
+          },
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-5-y",
+            "texto": "artículo 5 y"
+          },
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-131",
+            "texto": "artículo 131"
+          },
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-14-d",
+            "texto": "artículo 14 d"
+          },
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-37-d",
+            "texto": "artículo 37 d"
+          },
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-10-d",
+            "texto": "artículo 10 d"
+          },
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-105-l",
+            "texto": "artículo 105 l"
+          },
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-13-d",
+            "texto": "artículo 13 d"
+          },
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-69-d",
+            "texto": "artículo 69 d"
+          },
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-14",
+            "texto": "artículos 14"
+          }
+        ],
+        "art-24": [
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-2-d",
+            "texto": "artículo 2 d"
+          },
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-22",
+            "texto": "artículo 22"
+          },
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-14-d",
+            "texto": "artículo 14 d"
+          }
+        ],
+        "art-25": [
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-30-d",
+            "texto": "artículo 30 d"
+          },
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-74-d",
+            "texto": "artículo 74 d"
+          },
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-5",
+            "texto": "artículo 5"
+          },
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-31",
+            "texto": "artículo 31"
+          },
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-17",
+            "texto": "artículo 17"
+          }
+        ],
+        "art-26": [
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-14-y",
+            "texto": "artículos 14 y"
+          },
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-4",
+            "texto": "artículo 4"
+          }
+        ],
+        "art-27": [
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-8-d",
+            "texto": "artículo 8 d"
+          }
+        ],
+        "art-28": [
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-16",
+            "texto": "artículo 16"
+          },
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-30-d",
+            "texto": "artículo 30 d"
+          },
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-33-d",
+            "texto": "artículo 33 d"
+          },
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-7-d",
+            "texto": "artículo 7 d"
+          },
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-30",
+            "texto": "artículo 30"
+          },
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-6-d",
+            "texto": "artículo 6 d"
+          }
+        ],
+        "art-29": [
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-13",
+            "texto": "artículo 13"
+          },
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-23",
+            "texto": "artículo 23"
+          }
+        ],
+        "art-3": [
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-11-d",
+            "texto": "artículo 11 d"
+          },
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-65-y",
+            "texto": "artículos 65 y"
+          },
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-13-d",
+            "texto": "artículo 13 d"
+          },
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-13",
+            "texto": "artículo 13"
+          },
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-63-a",
+            "texto": "artículo 63 a"
+          }
+        ],
+        "art-30": [
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-24-d",
+            "texto": "artículo 24 d"
+          },
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-16",
+            "texto": "artículo 16"
+          },
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-2",
+            "texto": "artículo 2"
+          },
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-22",
+            "texto": "artículo 22"
+          },
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-14-d",
+            "texto": "artículo 14 d"
+          }
+        ],
+        "art-31": [
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-28",
+            "texto": "artículo 28"
+          },
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-30-d",
+            "texto": "artículo 30 d"
+          },
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-69",
+            "texto": "artículo 69"
+          }
+        ],
+        "art-32": [
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-16-y",
+            "texto": "artículos 16 y"
+          },
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-4",
+            "texto": "artículo 4"
+          }
+        ],
+        "art-33": [
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-6-d",
+            "texto": "artículo 6 d"
+          },
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-9",
+            "texto": "artículo 9"
+          }
+        ],
+        "art-35": [
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-13",
+            "texto": "artículo 13"
+          },
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-23",
+            "texto": "artículo 23"
+          }
+        ],
+        "art-36": [
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-24-d",
+            "texto": "artículo 24 d"
+          },
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-22",
+            "texto": "artículo 22"
+          },
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-14-d",
+            "texto": "artículo 14 d"
+          }
+        ],
+        "art-37": [
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-6-y",
+            "texto": "artículo 6 y"
+          }
+        ],
+        "art-38": [
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-4",
+            "texto": "artículo 4"
+          },
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-6",
+            "texto": "artículo 6"
+          }
+        ],
+        "art-4": [
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-26-d",
+            "texto": "artículo 26 d"
+          },
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-15-d",
+            "texto": "artículo 15 d"
+          },
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-23",
+            "texto": "artículo 23"
+          }
+        ],
+        "art-5": [
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-29",
+            "texto": "artículo 29"
+          },
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-31",
+            "texto": "artículo 31"
+          },
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-29-d",
+            "texto": "artículo 29 d"
+          },
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-107-y",
+            "texto": "artículos 107 y"
+          }
+        ],
+        "art-6": [
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-4",
+            "texto": "artículo 4"
+          }
+        ],
+        "art-9": [
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-2-d",
+            "texto": "artículo 2 d"
+          },
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-26-d",
+            "texto": "artículo 26 d"
+          },
+          {
+            "idBoe": "BOE-A-2017-12663",
+            "articulo": "art-8-d",
+            "texto": "artículo 8 d"
+          }
+        ]
+      }
+    },
+    "BOE-A-2026-16654": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "articulo-primero-modificacion-de-la-ley-16-2003-de-28-de-may": [
+          {
+            "idBoe": "BOE-A-2026-16654",
+            "articulo": "art-21",
+            "texto": "artículo 21"
+          }
+        ],
+        "articulo-tercero-modificacion-del-real-decreto-legislativo-1": [
+          {
+            "idBoe": "BOE-A-2026-16654",
+            "articulo": "art-97-q",
+            "texto": "artículo 97 q"
+          },
+          {
+            "idBoe": "BOE-A-2026-16654",
+            "articulo": "art-106-q",
+            "texto": "artículo 106 q"
+          }
+        ]
+      }
+    },
+    "BOE-A-2026-15460": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-10": [
+          {
+            "idBoe": "BOE-A-2026-15460",
+            "articulo": "art-11-d",
+            "texto": "artículo 11 d"
+          },
+          {
+            "idBoe": "BOE-A-2026-15460",
+            "articulo": "art-8-d",
+            "texto": "artículo 8 d"
+          }
+        ],
+        "art-11": [
+          {
+            "idBoe": "BOE-A-2026-15460",
+            "articulo": "art-8-d",
+            "texto": "artículo 8 d"
+          }
+        ],
+        "art-12": [
+          {
+            "idBoe": "BOE-A-2026-15460",
+            "articulo": "art-68-d",
+            "texto": "artículo 68 d"
+          }
+        ],
+        "art-15": [
+          {
+            "idBoe": "BOE-A-2026-15460",
+            "articulo": "art-22",
+            "texto": "artículo 22"
+          }
+        ],
+        "art-16": [
+          {
+            "idBoe": "BOE-A-2026-15460",
+            "articulo": "art-12",
+            "texto": "artículo 12"
+          },
+          {
+            "idBoe": "BOE-A-2026-15460",
+            "articulo": "art-7",
+            "texto": "artículo 7"
+          },
+          {
+            "idBoe": "BOE-A-2026-15460",
+            "articulo": "art-21-y",
+            "texto": "artículo 21 y"
+          },
+          {
+            "idBoe": "BOE-A-2026-15460",
+            "articulo": "art-20",
+            "texto": "artículo 20"
+          },
+          {
+            "idBoe": "BOE-A-2026-15460",
+            "articulo": "art-5",
+            "texto": "artículo 5"
+          },
+          {
+            "idBoe": "BOE-A-2026-15460",
+            "articulo": "art-22-y",
+            "texto": "artículos 22 y"
+          }
+        ],
+        "art-18": [
+          {
+            "idBoe": "BOE-A-2026-15460",
+            "articulo": "art-22-y",
+            "texto": "artículos 22 y"
+          }
+        ],
+        "art-19": [
+          {
+            "idBoe": "BOE-A-2026-15460",
+            "articulo": "art-7",
+            "texto": "artículo 7"
+          },
+          {
+            "idBoe": "BOE-A-2026-15460",
+            "articulo": "art-11-d",
+            "texto": "artículo 11 d"
+          }
+        ],
+        "art-2": [
+          {
+            "idBoe": "BOE-A-2026-15460",
+            "articulo": "art-2-d",
+            "texto": "artículo 2 d"
+          },
+          {
+            "idBoe": "BOE-A-2026-15460",
+            "articulo": "art-3-d",
+            "texto": "artículo 3 d"
+          }
+        ],
+        "art-21": [
+          {
+            "idBoe": "BOE-A-2026-15460",
+            "articulo": "art-8",
+            "texto": "artículo 8"
+          },
+          {
+            "idBoe": "BOE-A-2026-15460",
+            "articulo": "art-6",
+            "texto": "artículo 6"
+          },
+          {
+            "idBoe": "BOE-A-2026-15460",
+            "articulo": "art-8-o",
+            "texto": "artículo 8 o"
+          }
+        ],
+        "art-22": [
+          {
+            "idBoe": "BOE-A-2026-15460",
+            "articulo": "art-3",
+            "texto": "artículo 3"
+          }
+        ],
+        "art-3": [
+          {
+            "idBoe": "BOE-A-2026-15460",
+            "articulo": "art-4",
+            "texto": "artículo 4"
+          }
+        ],
+        "art-5": [
+          {
+            "idBoe": "BOE-A-2026-15460",
+            "articulo": "art-4",
+            "texto": "artículo 4"
+          },
+          {
+            "idBoe": "BOE-A-2026-15460",
+            "articulo": "art-8-y",
+            "texto": "artículo 8 y"
+          },
+          {
+            "idBoe": "BOE-A-2026-15460",
+            "articulo": "art-14",
+            "texto": "artículo 14"
+          }
+        ],
+        "art-6": [
+          {
+            "idBoe": "BOE-A-2026-15460",
+            "articulo": "art-8-y",
+            "texto": "artículo 8 y"
+          },
+          {
+            "idBoe": "BOE-A-2026-15460",
+            "articulo": "art-11-d",
+            "texto": "artículo 11 d"
+          },
+          {
+            "idBoe": "BOE-A-2026-15460",
+            "articulo": "art-3-d",
+            "texto": "artículo 3 d"
+          }
+        ],
+        "art-8": [
+          {
+            "idBoe": "BOE-A-2026-15460",
+            "articulo": "art-2-d",
+            "texto": "artículo 2 d"
+          },
+          {
+            "idBoe": "BOE-A-2026-15460",
+            "articulo": "art-4",
+            "texto": "artículo 4"
+          },
+          {
+            "idBoe": "BOE-A-2026-15460",
+            "articulo": "art-45-y",
+            "texto": "artículo 45 y"
+          },
+          {
+            "idBoe": "BOE-A-2026-15460",
+            "articulo": "art-12-d",
+            "texto": "artículo 12 d"
+          },
+          {
+            "idBoe": "BOE-A-2026-15460",
+            "articulo": "art-15",
+            "texto": "artículo 15"
+          },
+          {
+            "idBoe": "BOE-A-2026-15460",
+            "articulo": "art-42-d",
+            "texto": "artículo 42 d"
+          }
+        ]
+      }
+    },
+    "BOE-A-2024-3792": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-1": [
+          {
+            "idBoe": "BOE-A-2024-3792",
+            "articulo": "art-23",
+            "texto": "artículo 23"
+          }
+        ],
+        "art-10": [
+          {
+            "idBoe": "BOE-A-2024-3792",
+            "articulo": "art-3-d",
+            "texto": "artículo 3 d"
+          },
+          {
+            "idBoe": "BOE-A-2024-3792",
+            "articulo": "art-3",
+            "texto": "artículos 3"
+          }
+        ],
+        "art-11": [
+          {
+            "idBoe": "BOE-A-2024-3792",
+            "articulo": "art-85-d",
+            "texto": "artículo 85 d"
+          },
+          {
+            "idBoe": "BOE-A-2024-3792",
+            "articulo": "art-8-d",
+            "texto": "artículo 8 d"
+          },
+          {
+            "idBoe": "BOE-A-2024-3792",
+            "articulo": "art-9-d",
+            "texto": "artículo 9 d"
+          }
+        ],
+        "art-12": [
+          {
+            "idBoe": "BOE-A-2024-3792",
+            "articulo": "art-63-d",
+            "texto": "artículo 63 d"
+          },
+          {
+            "idBoe": "BOE-A-2024-3792",
+            "articulo": "art-15",
+            "texto": "artículo 15"
+          },
+          {
+            "idBoe": "BOE-A-2024-3792",
+            "articulo": "art-20",
+            "texto": "artículo 20"
+          },
+          {
+            "idBoe": "BOE-A-2024-3792",
+            "articulo": "art-17-a",
+            "texto": "artículos 17 a"
+          },
+          {
+            "idBoe": "BOE-A-2024-3792",
+            "articulo": "art-332-d",
+            "texto": "artículo 332 d"
+          }
+        ],
+        "art-13": [
+          {
+            "idBoe": "BOE-A-2024-3792",
+            "articulo": "art-65-d",
+            "texto": "artículo 65 d"
+          },
+          {
+            "idBoe": "BOE-A-2024-3792",
+            "articulo": "art-5-d",
+            "texto": "artículo 5 d"
+          },
+          {
+            "idBoe": "BOE-A-2024-3792",
+            "articulo": "art-26",
+            "texto": "artículo 26"
+          },
+          {
+            "idBoe": "BOE-A-2024-3792",
+            "articulo": "art-44-d",
+            "texto": "artículo 44 d"
+          },
+          {
+            "idBoe": "BOE-A-2024-3792",
+            "articulo": "art-29-d",
+            "texto": "artículo 29 d"
+          },
+          {
+            "idBoe": "BOE-A-2024-3792",
+            "articulo": "art-44",
+            "texto": "artículos 44"
+          },
+          {
+            "idBoe": "BOE-A-2024-3792",
+            "articulo": "art-10-bis-d",
+            "texto": "artículo 10 bis d"
+          },
+          {
+            "idBoe": "BOE-A-2024-3792",
+            "articulo": "art-50",
+            "texto": "artículo 50"
+          }
+        ],
+        "art-14": [
+          {
+            "idBoe": "BOE-A-2024-3792",
+            "articulo": "art-332-d",
+            "texto": "artículo 332 d"
+          }
+        ],
+        "art-15": [
+          {
+            "idBoe": "BOE-A-2024-3792",
+            "articulo": "art-11-d",
+            "texto": "artículo 11 d"
+          },
+          {
+            "idBoe": "BOE-A-2024-3792",
+            "articulo": "art-103-d",
+            "texto": "artículo 103 d"
+          },
+          {
+            "idBoe": "BOE-A-2024-3792",
+            "articulo": "art-45",
+            "texto": "artículo 45"
+          },
+          {
+            "idBoe": "BOE-A-2024-3792",
+            "articulo": "art-6",
+            "texto": "artículo 6"
+          },
+          {
+            "idBoe": "BOE-A-2024-3792",
+            "articulo": "art-17",
+            "texto": "artículo 17"
+          },
+          {
+            "idBoe": "BOE-A-2024-3792",
+            "articulo": "art-85-d",
+            "texto": "artículo 85 d"
+          },
+          {
+            "idBoe": "BOE-A-2024-3792",
+            "articulo": "art-11",
+            "texto": "artículo 11"
+          },
+          {
+            "idBoe": "BOE-A-2024-3792",
+            "articulo": "art-27",
+            "texto": "artículo 27"
+          },
+          {
+            "idBoe": "BOE-A-2024-3792",
+            "articulo": "art-77-d",
+            "texto": "artículo 77 d"
+          }
+        ],
+        "art-16": [
+          {
+            "idBoe": "BOE-A-2024-3792",
+            "articulo": "art-218-a",
+            "texto": "artículos 218 a"
+          },
+          {
+            "idBoe": "BOE-A-2024-3792",
+            "articulo": "art-323",
+            "texto": "artículo 323"
+          }
+        ],
+        "art-2": [
+          {
+            "idBoe": "BOE-A-2024-3792",
+            "articulo": "art-23",
+            "texto": "artículo 23"
+          }
+        ],
+        "art-20": [
+          {
+            "idBoe": "BOE-A-2024-3792",
+            "articulo": "art-118-d",
+            "texto": "artículo 118 d"
+          },
+          {
+            "idBoe": "BOE-A-2024-3792",
+            "articulo": "art-159-d",
+            "texto": "artículo 159 d"
+          }
+        ],
+        "art-21": [
+          {
+            "idBoe": "BOE-A-2024-3792",
+            "articulo": "art-6",
+            "texto": "artículos 6"
+          }
+        ],
+        "art-3": [
+          {
+            "idBoe": "BOE-A-2024-3792",
+            "articulo": "art-4-e",
+            "texto": "artículo 4 e"
+          }
+        ],
+        "art-8": [
+          {
+            "idBoe": "BOE-A-2024-3792",
+            "articulo": "art-23",
+            "texto": "artículo 23"
+          }
+        ]
+      }
+    },
+    "BOE-A-2005-1843": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-12": [
+          {
+            "idBoe": "BOE-A-2005-1843",
+            "articulo": "art-6",
+            "texto": "artículo 6"
+          }
+        ],
+        "art-13": [
+          {
+            "idBoe": "BOE-A-2005-1843",
+            "articulo": "art-6",
+            "texto": "artículo 6"
+          }
+        ],
+        "art-9": [
+          {
+            "idBoe": "BOE-A-2005-1843",
+            "articulo": "art-2",
+            "texto": "artículo 2"
+          }
+        ]
+      }
+    },
+    "BOE-A-1996-4997": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-3": [
+          {
+            "idBoe": "BOE-A-1996-4997",
+            "articulo": "art-31-y",
+            "texto": "artículos 31 y"
+          },
+          {
+            "idBoe": "BOE-A-1996-4997",
+            "articulo": "art-37-d",
+            "texto": "artículo 37 d"
+          }
+        ],
+        "art-4": [
+          {
+            "idBoe": "BOE-A-1996-4997",
+            "articulo": "art-37",
+            "texto": "artículo 37"
+          },
+          {
+            "idBoe": "BOE-A-1996-4997",
+            "articulo": "art-29-y",
+            "texto": "artículos 29 y"
+          }
+        ],
+        "art-5": [
+          {
+            "idBoe": "BOE-A-1996-4997",
+            "articulo": "art-9",
+            "texto": "artículo 9"
+          }
+        ],
+        "art-6": [
+          {
+            "idBoe": "BOE-A-1996-4997",
+            "articulo": "art-5-d",
+            "texto": "artículo 5 d"
+          }
+        ]
+      }
+    },
+    "BOE-A-2021-18141": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-16": [
+          {
+            "idBoe": "BOE-A-2021-18141",
+            "articulo": "art-16-d",
+            "texto": "artículo 16 d"
+          }
+        ],
+        "art-19": [
+          {
+            "idBoe": "BOE-A-2021-18141",
+            "articulo": "art-31",
+            "texto": "artículo 31"
+          }
+        ],
+        "art-20": [
+          {
+            "idBoe": "BOE-A-2021-18141",
+            "articulo": "art-7-d",
+            "texto": "artículo 7 d"
+          }
+        ],
+        "art-25": [
+          {
+            "idBoe": "BOE-A-2021-18141",
+            "articulo": "art-20",
+            "texto": "artículo 20"
+          }
+        ]
+      }
+    },
+    "BOE-A-2010-13561": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-17": [
+          {
+            "idBoe": "BOE-A-2010-13561",
+            "articulo": "art-16-d",
+            "texto": "artículo 16 d"
+          }
+        ],
+        "art-20": [
+          {
+            "idBoe": "BOE-A-2010-13561",
+            "articulo": "art-31",
+            "texto": "artículo 31"
+          }
+        ],
+        "art-21": [
+          {
+            "idBoe": "BOE-A-2010-13561",
+            "articulo": "art-8-d",
+            "texto": "artículo 8 d"
+          }
+        ]
+      }
+    },
+    "BOE-A-2002-22192": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-4": [
+          {
+            "idBoe": "BOE-A-2002-22192",
+            "articulo": "art-2",
+            "texto": "artículo 2"
+          },
+          {
+            "idBoe": "BOE-A-2002-22192",
+            "articulo": "art-5",
+            "texto": "artículo 5"
+          }
+        ],
+        "art-6": [
+          {
+            "idBoe": "BOE-A-2002-22192",
+            "articulo": "art-57",
+            "texto": "artículo 57"
+          }
+        ],
+        "art-7": [
+          {
+            "idBoe": "BOE-A-2002-22192",
+            "articulo": "art-6-d",
+            "texto": "artículo 6 d"
+          },
+          {
+            "idBoe": "BOE-A-2002-22192",
+            "articulo": "art-46-d",
+            "texto": "artículo 46 d"
+          },
+          {
+            "idBoe": "BOE-A-2002-22192",
+            "articulo": "art-45-d",
+            "texto": "artículo 45 d"
+          }
+        ],
+        "art-8": [
+          {
+            "idBoe": "BOE-A-2002-22192",
+            "articulo": "art-7-y",
+            "texto": "artículo 7 y"
+          }
+        ]
+      }
+    },
+    "BOE-A-2018-13186": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-10": [
+          {
+            "idBoe": "BOE-A-2018-13186",
+            "articulo": "art-2",
+            "texto": "artículos 2"
+          }
+        ],
+        "art-11": [
+          {
+            "idBoe": "BOE-A-2018-13186",
+            "articulo": "art-16-d",
+            "texto": "artículo 16 d"
+          }
+        ],
+        "art-12": [
+          {
+            "idBoe": "BOE-A-2018-13186",
+            "articulo": "art-15-d",
+            "texto": "artículo 15 d"
+          }
+        ],
+        "art-13": [
+          {
+            "idBoe": "BOE-A-2018-13186",
+            "articulo": "art-14",
+            "texto": "artículos 14"
+          },
+          {
+            "idBoe": "BOE-A-2018-13186",
+            "articulo": "art-21-d",
+            "texto": "artículo 21 d"
+          }
+        ],
+        "art-14": [
+          {
+            "idBoe": "BOE-A-2018-13186",
+            "articulo": "art-17-d",
+            "texto": "artículo 17 d"
+          }
+        ],
+        "art-15": [
+          {
+            "idBoe": "BOE-A-2018-13186",
+            "articulo": "art-14-d",
+            "texto": "artículo 14 d"
+          }
+        ],
+        "art-4": [
+          {
+            "idBoe": "BOE-A-2018-13186",
+            "articulo": "art-2",
+            "texto": "artículo 2"
+          }
+        ],
+        "art-5": [
+          {
+            "idBoe": "BOE-A-2018-13186",
+            "articulo": "art-12-d",
+            "texto": "artículo 12 d"
+          }
+        ],
+        "art-7": [
+          {
+            "idBoe": "BOE-A-2018-13186",
+            "articulo": "art-2-d",
+            "texto": "artículo 2 d"
+          }
+        ],
+        "art-8": [
+          {
+            "idBoe": "BOE-A-2018-13186",
+            "articulo": "art-29",
+            "texto": "artículo 29"
+          }
+        ],
+        "art-9": [
+          {
+            "idBoe": "BOE-A-2018-13186",
+            "articulo": "art-3-d",
+            "texto": "artículo 3 d"
+          }
+        ]
+      }
+    },
+    "BOE-A-1992-17363": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-1": [
+          {
+            "idBoe": "BOE-A-1992-17363",
+            "articulo": "art-149",
+            "texto": "artículo 149"
+          }
+        ],
+        "art-17": [
+          {
+            "idBoe": "BOE-A-1992-17363",
+            "articulo": "art-8",
+            "texto": "artículo 8"
+          }
+        ],
+        "art-19": [
+          {
+            "idBoe": "BOE-A-1992-17363",
+            "articulo": "art-8",
+            "texto": "artículo 8"
+          }
+        ],
+        "art-21": [
+          {
+            "idBoe": "BOE-A-1992-17363",
+            "articulo": "art-26-g",
+            "texto": "artículos 26 g"
+          }
+        ],
+        "art-22": [
+          {
+            "idBoe": "BOE-A-1992-17363",
+            "articulo": "art-3-d",
+            "texto": "artículo 3 d"
+          },
+          {
+            "idBoe": "BOE-A-1992-17363",
+            "articulo": "art-3",
+            "texto": "artículo 3"
+          },
+          {
+            "idBoe": "BOE-A-1992-17363",
+            "articulo": "art-21",
+            "texto": "artículo 21"
+          }
+        ],
+        "art-23": [
+          {
+            "idBoe": "BOE-A-1992-17363",
+            "articulo": "art-22",
+            "texto": "artículo 22"
+          }
+        ],
+        "art-28": [
+          {
+            "idBoe": "BOE-A-1992-17363",
+            "articulo": "art-33",
+            "texto": "artículo 33"
+          }
+        ],
+        "art-29": [
+          {
+            "idBoe": "BOE-A-1992-17363",
+            "articulo": "art-5",
+            "texto": "artículo 5"
+          }
+        ],
+        "art-3": [
+          {
+            "idBoe": "BOE-A-1992-17363",
+            "articulo": "art-9",
+            "texto": "artículo 9"
+          },
+          {
+            "idBoe": "BOE-A-1992-17363",
+            "articulo": "art-6",
+            "texto": "artículo 6"
+          }
+        ],
+        "art-30": [
+          {
+            "idBoe": "BOE-A-1992-17363",
+            "articulo": "art-9",
+            "texto": "artículo 9"
+          }
+        ],
+        "art-31": [
+          {
+            "idBoe": "BOE-A-1992-17363",
+            "articulo": "art-22-y",
+            "texto": "artículos 22 y"
+          }
+        ],
+        "art-34": [
+          {
+            "idBoe": "BOE-A-1992-17363",
+            "articulo": "art-30",
+            "texto": "artículo 30"
+          }
+        ],
+        "art-35": [
+          {
+            "idBoe": "BOE-A-1992-17363",
+            "articulo": "art-103-d",
+            "texto": "artículo 103 d"
+          }
+        ],
+        "art-36": [
+          {
+            "idBoe": "BOE-A-1992-17363",
+            "articulo": "art-39-d",
+            "texto": "artículo 39 d"
+          }
+        ],
+        "art-4": [
+          {
+            "idBoe": "BOE-A-1992-17363",
+            "articulo": "art-15-d",
+            "texto": "artículo 15 d"
+          }
+        ],
+        "art-6": [
+          {
+            "idBoe": "BOE-A-1992-17363",
+            "articulo": "art-4",
+            "texto": "artículo 4"
+          }
+        ],
+        "art-8": [
+          {
+            "idBoe": "BOE-A-1992-17363",
+            "articulo": "art-3",
+            "texto": "artículo 3"
+          }
+        ]
+      }
+    },
+    "BOE-A-2003-19801": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-11": [
+          {
+            "idBoe": "BOE-A-2003-19801",
+            "articulo": "art-6-d",
+            "texto": "artículo 6 d"
+          },
+          {
+            "idBoe": "BOE-A-2003-19801",
+            "articulo": "art-8-d",
+            "texto": "artículo 8 d"
+          }
+        ],
+        "art-16": [
+          {
+            "idBoe": "BOE-A-2003-19801",
+            "articulo": "art-59",
+            "texto": "artículos 59"
+          }
+        ],
+        "art-18": [
+          {
+            "idBoe": "BOE-A-2003-19801",
+            "articulo": "art-16",
+            "texto": "artículo 16"
+          }
+        ],
+        "art-21": [
+          {
+            "idBoe": "BOE-A-2003-19801",
+            "articulo": "art-12-d",
+            "texto": "artículo 12 d"
+          }
+        ],
+        "art-22": [
+          {
+            "idBoe": "BOE-A-2003-19801",
+            "articulo": "art-21",
+            "texto": "artículo 21"
+          },
+          {
+            "idBoe": "BOE-A-2003-19801",
+            "articulo": "art-24",
+            "texto": "artículo 24"
+          }
+        ],
+        "art-24": [
+          {
+            "idBoe": "BOE-A-2003-19801",
+            "articulo": "art-16-d",
+            "texto": "artículo 16 d"
+          }
+        ],
+        "art-25": [
+          {
+            "idBoe": "BOE-A-2003-19801",
+            "articulo": "art-17-d",
+            "texto": "artículo 17 d"
+          },
+          {
+            "idBoe": "BOE-A-2003-19801",
+            "articulo": "art-22",
+            "texto": "artículo 22"
+          },
+          {
+            "idBoe": "BOE-A-2003-19801",
+            "articulo": "art-26",
+            "texto": "artículo 26"
+          }
+        ],
+        "art-28": [
+          {
+            "idBoe": "BOE-A-2003-19801",
+            "articulo": "art-12-d",
+            "texto": "artículo 12 d"
+          }
+        ],
+        "art-33": [
+          {
+            "idBoe": "BOE-A-2003-19801",
+            "articulo": "art-47-y",
+            "texto": "artículos 47 y"
+          }
+        ],
+        "art-36": [
+          {
+            "idBoe": "BOE-A-2003-19801",
+            "articulo": "art-40",
+            "texto": "artículo 40"
+          },
+          {
+            "idBoe": "BOE-A-2003-19801",
+            "articulo": "art-27",
+            "texto": "artículo 27"
+          }
+        ],
+        "art-4": [
+          {
+            "idBoe": "BOE-A-2003-19801",
+            "articulo": "art-5",
+            "texto": "artículo 5"
+          }
+        ],
+        "art-41": [
+          {
+            "idBoe": "BOE-A-2003-19801",
+            "articulo": "art-7-y",
+            "texto": "artículos 7 y"
+          }
+        ],
+        "art-43": [
+          {
+            "idBoe": "BOE-A-2003-19801",
+            "articulo": "art-24",
+            "texto": "artículo 24"
+          }
+        ],
+        "art-46": [
+          {
+            "idBoe": "BOE-A-2003-19801",
+            "articulo": "art-7-d",
+            "texto": "artículo 7 d"
+          },
+          {
+            "idBoe": "BOE-A-2003-19801",
+            "articulo": "art-5-d",
+            "texto": "artículo 5 d"
+          }
+        ],
+        "art-47": [
+          {
+            "idBoe": "BOE-A-2003-19801",
+            "articulo": "art-5-d",
+            "texto": "artículo 5 d"
+          }
+        ],
+        "art-48-ter": [
+          {
+            "idBoe": "BOE-A-2003-19801",
+            "articulo": "art-12-d",
+            "texto": "artículo 12 d"
+          }
+        ],
+        "art-49": [
+          {
+            "idBoe": "BOE-A-2003-19801",
+            "articulo": "art-5-d",
+            "texto": "artículo 5 d"
+          }
+        ],
+        "art-9": [
+          {
+            "idBoe": "BOE-A-2003-19801",
+            "articulo": "art-14-d",
+            "texto": "artículo 14 d"
+          }
+        ]
+      }
+    },
+    "BOE-A-2008-745": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-1": [
+          {
+            "idBoe": "BOE-A-2008-745",
+            "articulo": "art-25-d",
+            "texto": "artículo 25 d"
+          },
+          {
+            "idBoe": "BOE-A-2008-745",
+            "articulo": "art-7-d",
+            "texto": "artículo 7 d"
+          },
+          {
+            "idBoe": "BOE-A-2008-745",
+            "articulo": "art-8",
+            "texto": "artículo 8"
+          },
+          {
+            "idBoe": "BOE-A-2008-745",
+            "articulo": "art-27-d",
+            "texto": "artículo 27 d"
+          },
+          {
+            "idBoe": "BOE-A-2008-745",
+            "articulo": "art-9-d",
+            "texto": "artículo 9 d"
+          }
+        ],
+        "art-10": [
+          {
+            "idBoe": "BOE-A-2008-745",
+            "articulo": "art-27",
+            "texto": "artículo 27"
+          }
+        ],
+        "art-11": [
+          {
+            "idBoe": "BOE-A-2008-745",
+            "articulo": "art-27",
+            "texto": "artículo 27"
+          }
+        ],
+        "art-12": [
+          {
+            "idBoe": "BOE-A-2008-745",
+            "articulo": "art-27",
+            "texto": "artículo 27"
+          },
+          {
+            "idBoe": "BOE-A-2008-745",
+            "articulo": "art-35",
+            "texto": "artículo 35"
+          }
+        ],
+        "art-13": [
+          {
+            "idBoe": "BOE-A-2008-745",
+            "articulo": "art-27",
+            "texto": "artículo 27"
+          }
+        ],
+        "art-14": [
+          {
+            "idBoe": "BOE-A-2008-745",
+            "articulo": "art-27",
+            "texto": "artículo 27"
+          }
+        ],
+        "art-15": [
+          {
+            "idBoe": "BOE-A-2008-745",
+            "articulo": "art-2-d",
+            "texto": "artículo 2 d"
+          },
+          {
+            "idBoe": "BOE-A-2008-745",
+            "articulo": "art-27",
+            "texto": "artículo 27"
+          }
+        ],
+        "art-16": [
+          {
+            "idBoe": "BOE-A-2008-745",
+            "articulo": "art-27",
+            "texto": "artículo 27"
+          },
+          {
+            "idBoe": "BOE-A-2008-745",
+            "articulo": "art-27-d",
+            "texto": "artículo 27 d"
+          }
+        ],
+        "art-17": [
+          {
+            "idBoe": "BOE-A-2008-745",
+            "articulo": "art-27",
+            "texto": "artículo 27"
+          }
+        ],
+        "art-2": [
+          {
+            "idBoe": "BOE-A-2008-745",
+            "articulo": "art-16",
+            "texto": "artículo 16"
+          },
+          {
+            "idBoe": "BOE-A-2008-745",
+            "articulo": "art-27-d",
+            "texto": "artículo 27 d"
+          },
+          {
+            "idBoe": "BOE-A-2008-745",
+            "articulo": "art-6-d",
+            "texto": "artículo 6 d"
+          }
+        ],
+        "art-20": [
+          {
+            "idBoe": "BOE-A-2008-745",
+            "articulo": "art-27",
+            "texto": "artículo 27"
+          }
+        ],
+        "art-21": [
+          {
+            "idBoe": "BOE-A-2008-745",
+            "articulo": "art-25",
+            "texto": "artículo 25"
+          },
+          {
+            "idBoe": "BOE-A-2008-745",
+            "articulo": "art-27",
+            "texto": "artículo 27"
+          }
+        ],
+        "art-22": [
+          {
+            "idBoe": "BOE-A-2008-745",
+            "articulo": "art-25-y",
+            "texto": "artículos 25 y"
+          }
+        ],
+        "art-23": [
+          {
+            "idBoe": "BOE-A-2008-745",
+            "articulo": "art-25-y",
+            "texto": "artículos 25 y"
+          }
+        ],
+        "art-24": [
+          {
+            "idBoe": "BOE-A-2008-745",
+            "articulo": "art-25",
+            "texto": "artículo 25"
+          }
+        ],
+        "art-25": [
+          {
+            "idBoe": "BOE-A-2008-745",
+            "articulo": "art-38",
+            "texto": "artículo 38"
+          },
+          {
+            "idBoe": "BOE-A-2008-745",
+            "articulo": "art-43",
+            "texto": "artículo 43"
+          }
+        ],
+        "art-27": [
+          {
+            "idBoe": "BOE-A-2008-745",
+            "articulo": "art-25",
+            "texto": "artículo 25"
+          }
+        ],
+        "art-28": [
+          {
+            "idBoe": "BOE-A-2008-745",
+            "articulo": "art-25",
+            "texto": "artículo 25"
+          },
+          {
+            "idBoe": "BOE-A-2008-745",
+            "articulo": "art-23",
+            "texto": "artículo 23"
+          }
+        ],
+        "art-29": [
+          {
+            "idBoe": "BOE-A-2008-745",
+            "articulo": "art-25",
+            "texto": "artículo 25"
+          }
+        ],
+        "art-3": [
+          {
+            "idBoe": "BOE-A-2008-745",
+            "articulo": "art-27-d",
+            "texto": "artículo 27 d"
+          }
+        ],
+        "art-30": [
+          {
+            "idBoe": "BOE-A-2008-745",
+            "articulo": "art-27",
+            "texto": "artículo 27"
+          }
+        ],
+        "art-31": [
+          {
+            "idBoe": "BOE-A-2008-745",
+            "articulo": "art-27",
+            "texto": "artículo 27"
+          }
+        ],
+        "art-36": [
+          {
+            "idBoe": "BOE-A-2008-745",
+            "articulo": "art-107-y",
+            "texto": "artículos 107 y"
+          },
+          {
+            "idBoe": "BOE-A-2008-745",
+            "articulo": "art-26-d",
+            "texto": "artículo 26 d"
+          },
+          {
+            "idBoe": "BOE-A-2008-745",
+            "articulo": "art-94-d",
+            "texto": "artículo 94 d"
+          },
+          {
+            "idBoe": "BOE-A-2008-745",
+            "articulo": "art-6-d",
+            "texto": "artículo 6 d"
+          },
+          {
+            "idBoe": "BOE-A-2008-745",
+            "articulo": "art-43-a",
+            "texto": "artículos 43 a"
+          },
+          {
+            "idBoe": "BOE-A-2008-745",
+            "articulo": "art-27-d",
+            "texto": "artículo 27 d"
+          },
+          {
+            "idBoe": "BOE-A-2008-745",
+            "articulo": "art-2-d",
+            "texto": "artículo 2 d"
+          },
+          {
+            "idBoe": "BOE-A-2008-745",
+            "articulo": "art-25-d",
+            "texto": "artículo 25 d"
+          },
+          {
+            "idBoe": "BOE-A-2008-745",
+            "articulo": "art-27",
+            "texto": "artículo 27"
+          }
+        ],
+        "art-37": [
+          {
+            "idBoe": "BOE-A-2008-745",
+            "articulo": "art-46-d",
+            "texto": "artículo 46 d"
+          },
+          {
+            "idBoe": "BOE-A-2008-745",
+            "articulo": "art-27-d",
+            "texto": "artículo 27 d"
+          },
+          {
+            "idBoe": "BOE-A-2008-745",
+            "articulo": "art-2-d",
+            "texto": "artículo 2 d"
+          },
+          {
+            "idBoe": "BOE-A-2008-745",
+            "articulo": "art-85-d",
+            "texto": "artículo 85 d"
+          },
+          {
+            "idBoe": "BOE-A-2008-745",
+            "articulo": "art-25-d",
+            "texto": "artículo 25 d"
+          },
+          {
+            "idBoe": "BOE-A-2008-745",
+            "articulo": "art-27",
+            "texto": "artículo 27"
+          }
+        ],
+        "art-38": [
+          {
+            "idBoe": "BOE-A-2008-745",
+            "articulo": "art-15",
+            "texto": "artículo 15"
+          },
+          {
+            "idBoe": "BOE-A-2008-745",
+            "articulo": "art-107-y",
+            "texto": "artículos 107 y"
+          },
+          {
+            "idBoe": "BOE-A-2008-745",
+            "articulo": "art-36-d",
+            "texto": "artículo 36 d"
+          },
+          {
+            "idBoe": "BOE-A-2008-745",
+            "articulo": "art-4-d",
+            "texto": "artículo 4 d"
+          }
+        ],
+        "art-38-bis": [
+          {
+            "idBoe": "BOE-A-2008-745",
+            "articulo": "art-95",
+            "texto": "artículo 95"
+          },
+          {
+            "idBoe": "BOE-A-2008-745",
+            "articulo": "art-20-d",
+            "texto": "artículo 20 d"
+          }
+        ],
+        "art-4": [
+          {
+            "idBoe": "BOE-A-2008-745",
+            "articulo": "art-25-d",
+            "texto": "artículo 25 d"
+          },
+          {
+            "idBoe": "BOE-A-2008-745",
+            "articulo": "art-17",
+            "texto": "artículo 17"
+          },
+          {
+            "idBoe": "BOE-A-2008-745",
+            "articulo": "art-27-d",
+            "texto": "artículo 27 d"
+          },
+          {
+            "idBoe": "BOE-A-2008-745",
+            "articulo": "art-13",
+            "texto": "artículo 13"
+          }
+        ],
+        "art-41": [
+          {
+            "idBoe": "BOE-A-2008-745",
+            "articulo": "art-31-d",
+            "texto": "artículo 31 d"
+          },
+          {
+            "idBoe": "BOE-A-2008-745",
+            "articulo": "art-43-y",
+            "texto": "artículos 43 y"
+          }
+        ],
+        "art-42": [
+          {
+            "idBoe": "BOE-A-2008-745",
+            "articulo": "art-31",
+            "texto": "artículo 31"
+          }
+        ],
+        "art-43": [
+          {
+            "idBoe": "BOE-A-2008-745",
+            "articulo": "art-31",
+            "texto": "artículo 31"
+          }
+        ],
+        "art-44": [
+          {
+            "idBoe": "BOE-A-2008-745",
+            "articulo": "art-31",
+            "texto": "artículo 31"
+          }
+        ],
+        "art-45": [
+          {
+            "idBoe": "BOE-A-2008-745",
+            "articulo": "art-31",
+            "texto": "artículo 31"
+          }
+        ],
+        "art-46": [
+          {
+            "idBoe": "BOE-A-2008-745",
+            "articulo": "art-4-d",
+            "texto": "artículo 4 d"
+          },
+          {
+            "idBoe": "BOE-A-2008-745",
+            "articulo": "art-95-d",
+            "texto": "artículo 95 d"
+          },
+          {
+            "idBoe": "BOE-A-2008-745",
+            "articulo": "art-37",
+            "texto": "artículo 37"
+          }
+        ],
+        "art-47": [
+          {
+            "idBoe": "BOE-A-2008-745",
+            "articulo": "art-30-y",
+            "texto": "artículos 30 y"
+          }
+        ],
+        "art-48": [
+          {
+            "idBoe": "BOE-A-2008-745",
+            "articulo": "art-31-d",
+            "texto": "artículo 31 d"
+          }
+        ],
+        "art-50-bis": [
+          {
+            "idBoe": "BOE-A-2008-745",
+            "articulo": "art-44-d",
+            "texto": "artículo 44 d"
+          }
+        ],
+        "art-52": [
+          {
+            "idBoe": "BOE-A-2008-745",
+            "articulo": "art-41",
+            "texto": "artículo 41"
+          }
+        ],
+        "art-55": [
+          {
+            "idBoe": "BOE-A-2008-745",
+            "articulo": "art-37-d",
+            "texto": "artículo 37 d"
+          },
+          {
+            "idBoe": "BOE-A-2008-745",
+            "articulo": "art-31",
+            "texto": "artículo 31"
+          },
+          {
+            "idBoe": "BOE-A-2008-745",
+            "articulo": "art-66-d",
+            "texto": "artículo 66 d"
+          }
+        ],
+        "art-56": [
+          {
+            "idBoe": "BOE-A-2008-745",
+            "articulo": "art-67",
+            "texto": "artículo 67"
+          },
+          {
+            "idBoe": "BOE-A-2008-745",
+            "articulo": "art-31",
+            "texto": "artículo 31"
+          }
+        ],
+        "art-6": [
+          {
+            "idBoe": "BOE-A-2008-745",
+            "articulo": "art-2-d",
+            "texto": "artículo 2 d"
+          },
+          {
+            "idBoe": "BOE-A-2008-745",
+            "articulo": "art-107-y",
+            "texto": "artículos 107 y"
+          },
+          {
+            "idBoe": "BOE-A-2008-745",
+            "articulo": "art-36-d",
+            "texto": "artículo 36 d"
+          }
+        ],
+        "art-7": [
+          {
+            "idBoe": "BOE-A-2008-745",
+            "articulo": "art-2-d",
+            "texto": "artículo 2 d"
+          },
+          {
+            "idBoe": "BOE-A-2008-745",
+            "articulo": "art-27",
+            "texto": "artículo 27"
+          }
+        ],
+        "art-8": [
+          {
+            "idBoe": "BOE-A-2008-745",
+            "articulo": "art-25-d",
+            "texto": "artículo 25 d"
+          },
+          {
+            "idBoe": "BOE-A-2008-745",
+            "articulo": "art-27",
+            "texto": "artículo 27"
+          }
+        ],
+        "art-9": [
+          {
+            "idBoe": "BOE-A-2008-745",
+            "articulo": "art-25",
+            "texto": "artículos 25"
+          }
+        ]
+      }
+    },
+    "BOE-A-1987-9161": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-14": [
+          {
+            "idBoe": "BOE-A-1987-9161",
+            "articulo": "art-4",
+            "texto": "artículo 4"
+          }
+        ],
+        "art-16": [
+          {
+            "idBoe": "BOE-A-1987-9161",
+            "articulo": "art-12-d",
+            "texto": "artículo 12 d"
+          }
+        ],
+        "art-32": [
+          {
+            "idBoe": "BOE-A-1987-9161",
+            "articulo": "art-8",
+            "texto": "artículo 8"
+          }
+        ],
+        "art-48": [
+          {
+            "idBoe": "BOE-A-1987-9161",
+            "articulo": "art-5",
+            "texto": "artículo 5"
+          }
+        ],
+        "art-49": [
+          {
+            "idBoe": "BOE-A-1987-9161",
+            "articulo": "art-7",
+            "texto": "artículo 7"
+          }
+        ],
+        "art-50": [
+          {
+            "idBoe": "BOE-A-1987-9161",
+            "articulo": "art-5",
+            "texto": "artículo 5"
+          },
+          {
+            "idBoe": "BOE-A-1987-9161",
+            "articulo": "art-7",
+            "texto": "artículo 7"
+          }
+        ],
+        "art-57": [
+          {
+            "idBoe": "BOE-A-1987-9161",
+            "articulo": "art-39-d",
+            "texto": "artículo 39 d"
+          }
+        ],
+        "art-67": [
+          {
+            "idBoe": "BOE-A-1987-9161",
+            "articulo": "art-85-d",
+            "texto": "artículo 85 d"
+          }
+        ],
+        "art-69": [
+          {
+            "idBoe": "BOE-A-1987-9161",
+            "articulo": "art-29-d",
+            "texto": "artículo 29 d"
+          },
+          {
+            "idBoe": "BOE-A-1987-9161",
+            "articulo": "art-10-d",
+            "texto": "artículo 10 d"
+          }
+        ],
+        "art-70": [
+          {
+            "idBoe": "BOE-A-1987-9161",
+            "articulo": "art-9",
+            "texto": "artículo 9"
+          }
+        ],
+        "art-8": [
+          {
+            "idBoe": "BOE-A-1987-9161",
+            "articulo": "art-4",
+            "texto": "artículo 4"
+          }
+        ],
+        "art-81": [
+          {
+            "idBoe": "BOE-A-1987-9161",
+            "articulo": "art-83-d",
+            "texto": "artículo 83 d"
+          }
+        ],
+        "art-82": [
+          {
+            "idBoe": "BOE-A-1987-9161",
+            "articulo": "art-83",
+            "texto": "artículo 83"
+          }
+        ],
+        "art-87": [
+          {
+            "idBoe": "BOE-A-1987-9161",
+            "articulo": "art-9",
+            "texto": "artículo 9"
+          }
+        ],
+        "art-88": [
+          {
+            "idBoe": "BOE-A-1987-9161",
+            "articulo": "art-9",
+            "texto": "artículo 9"
+          }
+        ],
+        "art-9": [
+          {
+            "idBoe": "BOE-A-1987-9161",
+            "articulo": "art-206-d",
+            "texto": "artículos 206 d"
+          }
+        ],
+        "art-90": [
+          {
+            "idBoe": "BOE-A-1987-9161",
+            "articulo": "art-85",
+            "texto": "artículo 85"
+          }
+        ],
+        "art-98": [
+          {
+            "idBoe": "BOE-A-1987-9161",
+            "articulo": "art-13-d",
+            "texto": "artículo 13 d"
+          }
+        ]
+      }
+    },
+    "BOE-A-1991-13211": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-10": [
+          {
+            "idBoe": "BOE-A-1991-13211",
+            "articulo": "art-140-d",
+            "texto": "artículo 140 d"
+          }
+        ],
+        "art-2": [
+          {
+            "idBoe": "BOE-A-1991-13211",
+            "articulo": "art-91-d",
+            "texto": "artículo 91 d"
+          }
+        ]
+      }
+    },
+    "BOE-A-2026-16550": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-1": [
+          {
+            "idBoe": "BOE-A-2026-16550",
+            "articulo": "art-98",
+            "texto": "artículo 98"
+          }
+        ],
+        "art-10": [
+          {
+            "idBoe": "BOE-A-2026-16550",
+            "articulo": "art-77-d",
+            "texto": "artículo 77 d"
+          },
+          {
+            "idBoe": "BOE-A-2026-16550",
+            "articulo": "art-44-d",
+            "texto": "artículo 44 d"
+          }
+        ],
+        "art-11": [
+          {
+            "idBoe": "BOE-A-2026-16550",
+            "articulo": "art-17-d",
+            "texto": "artículo 17 d"
+          },
+          {
+            "idBoe": "BOE-A-2026-16550",
+            "articulo": "art-18-d",
+            "texto": "artículo 18 d"
+          },
+          {
+            "idBoe": "BOE-A-2026-16550",
+            "articulo": "art-44-d",
+            "texto": "artículo 44 d"
+          }
+        ],
+        "art-12": [
+          {
+            "idBoe": "BOE-A-2026-16550",
+            "articulo": "art-90",
+            "texto": "artículo 90"
+          },
+          {
+            "idBoe": "BOE-A-2026-16550",
+            "articulo": "art-44-d",
+            "texto": "artículo 44 d"
+          }
+        ],
+        "art-13": [
+          {
+            "idBoe": "BOE-A-2026-16550",
+            "articulo": "art-3-h",
+            "texto": "artículo 3 h"
+          },
+          {
+            "idBoe": "BOE-A-2026-16550",
+            "articulo": "art-90",
+            "texto": "artículo 90"
+          },
+          {
+            "idBoe": "BOE-A-2026-16550",
+            "articulo": "art-44-d",
+            "texto": "artículo 44 d"
+          }
+        ],
+        "art-15": [
+          {
+            "idBoe": "BOE-A-2026-16550",
+            "articulo": "art-92",
+            "texto": "artículo 92"
+          },
+          {
+            "idBoe": "BOE-A-2026-16550",
+            "articulo": "art-16",
+            "texto": "artículos 16"
+          },
+          {
+            "idBoe": "BOE-A-2026-16550",
+            "articulo": "art-18",
+            "texto": "artículo 18"
+          },
+          {
+            "idBoe": "BOE-A-2026-16550",
+            "articulo": "art-136",
+            "texto": "artículo 136"
+          }
+        ],
+        "art-18": [
+          {
+            "idBoe": "BOE-A-2026-16550",
+            "articulo": "art-85",
+            "texto": "artículo 85"
+          }
+        ],
+        "art-4": [
+          {
+            "idBoe": "BOE-A-2026-16550",
+            "articulo": "art-81-d",
+            "texto": "artículo 81 d"
+          }
+        ],
+        "art-5": [
+          {
+            "idBoe": "BOE-A-2026-16550",
+            "articulo": "art-74-d",
+            "texto": "artículo 74 d"
+          },
+          {
+            "idBoe": "BOE-A-2026-16550",
+            "articulo": "art-6-d",
+            "texto": "artículo 6 d"
+          },
+          {
+            "idBoe": "BOE-A-2026-16550",
+            "articulo": "art-32-d",
+            "texto": "artículo 32 d"
+          },
+          {
+            "idBoe": "BOE-A-2026-16550",
+            "articulo": "art-77-d",
+            "texto": "artículo 77 d"
+          },
+          {
+            "idBoe": "BOE-A-2026-16550",
+            "articulo": "art-77",
+            "texto": "artículo 77"
+          },
+          {
+            "idBoe": "BOE-A-2026-16550",
+            "articulo": "art-17-d",
+            "texto": "artículo 17 d"
+          },
+          {
+            "idBoe": "BOE-A-2026-16550",
+            "articulo": "art-18-d",
+            "texto": "artículo 18 d"
+          },
+          {
+            "idBoe": "BOE-A-2026-16550",
+            "articulo": "art-90",
+            "texto": "artículo 90"
+          },
+          {
+            "idBoe": "BOE-A-2026-16550",
+            "articulo": "art-89",
+            "texto": "artículo 89"
+          }
+        ],
+        "art-7": [
+          {
+            "idBoe": "BOE-A-2026-16550",
+            "articulo": "art-4-d",
+            "texto": "artículo 4 d"
+          },
+          {
+            "idBoe": "BOE-A-2026-16550",
+            "articulo": "art-7-d",
+            "texto": "artículo 7 d"
+          }
+        ],
+        "art-8": [
+          {
+            "idBoe": "BOE-A-2026-16550",
+            "articulo": "art-6",
+            "texto": "artículo 6"
+          },
+          {
+            "idBoe": "BOE-A-2026-16550",
+            "articulo": "art-15",
+            "texto": "artículo 15"
+          }
+        ],
+        "art-9": [
+          {
+            "idBoe": "BOE-A-2026-16550",
+            "articulo": "art-44-d",
+            "texto": "artículo 44 d"
+          }
+        ]
+      }
+    },
+    "BOE-A-2010-13563": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-12": [
+          {
+            "idBoe": "BOE-A-2010-13563",
+            "articulo": "art-16-d",
+            "texto": "artículo 16 d"
+          }
+        ],
+        "art-15": [
+          {
+            "idBoe": "BOE-A-2010-13563",
+            "articulo": "art-31",
+            "texto": "artículo 31"
+          }
+        ],
+        "art-16": [
+          {
+            "idBoe": "BOE-A-2010-13563",
+            "articulo": "art-7-d",
+            "texto": "artículo 7 d"
+          }
+        ],
+        "art-24": [
+          {
+            "idBoe": "BOE-A-2010-13563",
+            "articulo": "art-16",
+            "texto": "artículo 16"
+          }
+        ]
+      }
+    },
+    "BOE-A-2026-16173": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-1": [
+          {
+            "idBoe": "BOE-A-2026-16173",
+            "articulo": "art-2",
+            "texto": "artículo 2"
+          }
+        ],
+        "art-11": [
+          {
+            "idBoe": "BOE-A-2026-16173",
+            "articulo": "art-6-d",
+            "texto": "artículo 6 d"
+          },
+          {
+            "idBoe": "BOE-A-2026-16173",
+            "articulo": "art-9-d",
+            "texto": "artículo 9 d"
+          },
+          {
+            "idBoe": "BOE-A-2026-16173",
+            "articulo": "art-6",
+            "texto": "artículo 6"
+          },
+          {
+            "idBoe": "BOE-A-2026-16173",
+            "articulo": "art-9-o",
+            "texto": "artículo 9 o"
+          }
+        ],
+        "art-14": [
+          {
+            "idBoe": "BOE-A-2026-16173",
+            "articulo": "art-3-s",
+            "texto": "artículo 3 s"
+          }
+        ],
+        "art-3": [
+          {
+            "idBoe": "BOE-A-2026-16173",
+            "articulo": "art-11",
+            "texto": "artículo 11"
+          }
+        ],
+        "art-5": [
+          {
+            "idBoe": "BOE-A-2026-16173",
+            "articulo": "art-8-d",
+            "texto": "artículo 8 d"
+          }
+        ],
+        "art-7": [
+          {
+            "idBoe": "BOE-A-2026-16173",
+            "articulo": "art-15-d",
+            "texto": "artículo 15 d"
+          }
+        ],
+        "art-8": [
+          {
+            "idBoe": "BOE-A-2026-16173",
+            "articulo": "art-7-l",
+            "texto": "artículo 7 l"
+          }
+        ],
+        "art-9": [
+          {
+            "idBoe": "BOE-A-2026-16173",
+            "articulo": "art-11-y",
+            "texto": "artículo 11 y"
+          }
+        ]
+      }
+    },
+    "BOE-A-1889-4763": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-10": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-8",
+            "texto": "artículo 8"
+          }
+        ],
+        "art-1015": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-1005",
+            "texto": "artículo 1005"
+          }
+        ],
+        "art-1022": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-1",
+            "texto": "artículo 1"
+          }
+        ],
+        "art-1030": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-1024-d",
+            "texto": "artículo 1024 d"
+          }
+        ],
+        "art-1056": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-843-y",
+            "texto": "artículo 843 y"
+          },
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-844",
+            "texto": "artículo 844"
+          }
+        ],
+        "art-1096": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-1",
+            "texto": "artículo 1"
+          }
+        ],
+        "art-1123": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-1",
+            "texto": "artículo 1"
+          }
+        ],
+        "art-1124": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-1",
+            "texto": "artículos 1"
+          }
+        ],
+        "art-1143": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-1",
+            "texto": "artículo 1"
+          }
+        ],
+        "art-1183": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-1",
+            "texto": "artículo 1"
+          }
+        ],
+        "art-1271": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-1056",
+            "texto": "artículo 1056"
+          }
+        ],
+        "art-1293": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-1",
+            "texto": "artículo 1"
+          }
+        ],
+        "art-1296": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-1",
+            "texto": "artículo 1"
+          }
+        ],
+        "art-1300": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-1",
+            "texto": "artículo 1"
+          }
+        ],
+        "art-1310": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-1",
+            "texto": "artículo 1"
+          }
+        ],
+        "art-1343": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-855-o",
+            "texto": "artículo 855 o"
+          }
+        ],
+        "art-1347": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-1",
+            "texto": "artículo 1"
+          }
+        ],
+        "art-1357": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-1",
+            "texto": "artículo 1"
+          }
+        ],
+        "art-138": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-141",
+            "texto": "artículo 141"
+          }
+        ],
+        "art-1406": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-1",
+            "texto": "artículo 1"
+          }
+        ],
+        "art-1415": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-1",
+            "texto": "artículos 1"
+          }
+        ],
+        "art-1440": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-1",
+            "texto": "artículos 1"
+          }
+        ],
+        "art-1452": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-1",
+            "texto": "artículos 1"
+          }
+        ],
+        "art-1464": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-1",
+            "texto": "artículo 1"
+          }
+        ],
+        "art-1474": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-1",
+            "texto": "artículo 1"
+          }
+        ],
+        "art-1499": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-1",
+            "texto": "artículo 1"
+          }
+        ],
+        "art-1501": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-1",
+            "texto": "artículo 1"
+          }
+        ],
+        "art-1503": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-1",
+            "texto": "artículo 1"
+          }
+        ],
+        "art-1507": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-1",
+            "texto": "artículo 1"
+          }
+        ],
+        "art-1509": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-1",
+            "texto": "artículo 1"
+          }
+        ],
+        "art-1513": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-404",
+            "texto": "artículo 404"
+          }
+        ],
+        "art-1525": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-1",
+            "texto": "artículos 1"
+          }
+        ],
+        "art-1526": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-1",
+            "texto": "artículos 1"
+          }
+        ],
+        "art-1529": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-1",
+            "texto": "artículo 1"
+          }
+        ],
+        "art-1559": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-1",
+            "texto": "artículo 1"
+          }
+        ],
+        "art-1566": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-1",
+            "texto": "artículos 1"
+          }
+        ],
+        "art-1568": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-1",
+            "texto": "artículos 1"
+          }
+        ],
+        "art-1569": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-1",
+            "texto": "artículos 1"
+          }
+        ],
+        "art-1570": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-1",
+            "texto": "artículos 1"
+          }
+        ],
+        "art-1574": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-1",
+            "texto": "artículo 1"
+          }
+        ],
+        "art-16": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-12-s",
+            "texto": "artículo 12 s"
+          },
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-9-y",
+            "texto": "artículo 9 y"
+          }
+        ],
+        "art-160": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-161",
+            "texto": "artículo 161"
+          },
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-178",
+            "texto": "artículo 178"
+          }
+        ],
+        "art-1601": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-1",
+            "texto": "artículos 1"
+          }
+        ],
+        "art-162": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-158",
+            "texto": "artículo 158"
+          }
+        ],
+        "art-1621": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-1",
+            "texto": "artículo 1"
+          }
+        ],
+        "art-1627": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-1",
+            "texto": "artículo 1"
+          }
+        ],
+        "art-1631": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-1",
+            "texto": "artículo 1"
+          }
+        ],
+        "art-1639": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-1",
+            "texto": "artículo 1"
+          }
+        ],
+        "art-1640": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-1",
+            "texto": "artículo 1"
+          }
+        ],
+        "art-1643": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-1",
+            "texto": "artículo 1"
+          }
+        ],
+        "art-1646": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-1",
+            "texto": "artículo 1"
+          }
+        ],
+        "art-1656": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-1",
+            "texto": "artículo 1"
+          }
+        ],
+        "art-1663": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-1",
+            "texto": "artículo 1"
+          }
+        ],
+        "art-1664": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-1",
+            "texto": "artículos 1"
+          }
+        ],
+        "art-1680": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-1",
+            "texto": "artículo 1"
+          }
+        ],
+        "art-1684": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-1",
+            "texto": "artículo 1"
+          }
+        ],
+        "art-1698": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-1",
+            "texto": "artículo 1"
+          }
+        ],
+        "art-1700": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-1699",
+            "texto": "artículo 1699"
+          },
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-1",
+            "texto": "artículos 1"
+          },
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-1670",
+            "texto": "artículo 1670"
+          }
+        ],
+        "art-1704": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-1",
+            "texto": "artículo 1"
+          }
+        ],
+        "art-1708": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-1",
+            "texto": "artículo 1"
+          }
+        ],
+        "art-172": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-276-y",
+            "texto": "artículos 276 y"
+          }
+        ],
+        "art-175": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-176",
+            "texto": "artículo 176"
+          },
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-179",
+            "texto": "artículo 179"
+          }
+        ],
+        "art-1754": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-1",
+            "texto": "artículo 1"
+          }
+        ],
+        "art-176-bis": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-175-y",
+            "texto": "artículo 175 y"
+          },
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-178",
+            "texto": "artículo 178"
+          }
+        ],
+        "art-177": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-172",
+            "texto": "artículo 172"
+          }
+        ],
+        "art-1770": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-1",
+            "texto": "artículo 1"
+          }
+        ],
+        "art-1772": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-1",
+            "texto": "artículos 1"
+          }
+        ],
+        "art-1794": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-152",
+            "texto": "artículo 152"
+          }
+        ],
+        "art-1795": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-1792",
+            "texto": "artículo 1792"
+          }
+        ],
+        "art-1797": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-157-d",
+            "texto": "artículo 157 d"
+          }
+        ],
+        "art-180": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-177",
+            "texto": "artículo 177"
+          }
+        ],
+        "art-181": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-183",
+            "texto": "artículo 183"
+          }
+        ],
+        "art-1817": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-1",
+            "texto": "artículo 1"
+          }
+        ],
+        "art-1854": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-1",
+            "texto": "artículo 1"
+          }
+        ],
+        "art-186": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-184-d",
+            "texto": "artículo 184 d"
+          }
+        ],
+        "art-1863": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-1",
+            "texto": "artículo 1"
+          }
+        ],
+        "art-1875": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-1",
+            "texto": "artículo 1"
+          }
+        ],
+        "art-1886": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-1",
+            "texto": "artículo 1"
+          }
+        ],
+        "art-1924": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-1",
+            "texto": "artículo 1"
+          }
+        ],
+        "art-1927": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-1",
+            "texto": "artículo 1"
+          }
+        ],
+        "art-1929": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-1",
+            "texto": "artículo 1"
+          }
+        ],
+        "art-1951": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-433",
+            "texto": "artículos 433"
+          }
+        ],
+        "art-1955": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-464-d",
+            "texto": "artículo 464 d"
+          }
+        ],
+        "art-1959": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-539",
+            "texto": "artículo 539"
+          }
+        ],
+        "art-1962": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-1",
+            "texto": "artículo 1"
+          }
+        ],
+        "art-1968": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-1",
+            "texto": "artículo 1"
+          }
+        ],
+        "art-20": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-17-y",
+            "texto": "artículos 17 y"
+          }
+        ],
+        "art-200": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-158-p",
+            "texto": "artículo 158 p"
+          }
+        ],
+        "art-21": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-23",
+            "texto": "artículo 23"
+          }
+        ],
+        "art-23": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-24-y",
+            "texto": "artículo 24 y"
+          }
+        ],
+        "art-235": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-247-y",
+            "texto": "artículos 247 y"
+          }
+        ],
+        "art-237": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-172",
+            "texto": "artículo 172"
+          }
+        ],
+        "art-255": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-249",
+            "texto": "artículo 249"
+          }
+        ],
+        "art-264": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-287",
+            "texto": "artículo 287"
+          }
+        ],
+        "art-269": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-249",
+            "texto": "artículo 249"
+          }
+        ],
+        "art-276": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-272",
+            "texto": "artículo 272"
+          },
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-275",
+            "texto": "artículo 275"
+          }
+        ],
+        "art-361": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-453-y",
+            "texto": "artículos 453 y"
+          }
+        ],
+        "art-365": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-363",
+            "texto": "artículo 363"
+          }
+        ],
+        "art-391": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-1",
+            "texto": "artículos 1"
+          }
+        ],
+        "art-499": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-482",
+            "texto": "artículo 482"
+          }
+        ],
+        "art-506": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-642-y",
+            "texto": "artículos 642 y"
+          }
+        ],
+        "art-52": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-51",
+            "texto": "artículo 51"
+          },
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-65",
+            "texto": "artículo 65"
+          }
+        ],
+        "art-570": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-555-y",
+            "texto": "artículos 555 y"
+          }
+        ],
+        "art-58": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-66",
+            "texto": "artículos 66"
+          }
+        ],
+        "art-584": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-582-n",
+            "texto": "artículo 582 n"
+          }
+        ],
+        "art-585": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-583",
+            "texto": "artículo 583"
+          }
+        ],
+        "art-611": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-612-y",
+            "texto": "artículos 612 y"
+          }
+        ],
+        "art-614": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-351-d",
+            "texto": "artículo 351 d"
+          }
+        ],
+        "art-631": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-633",
+            "texto": "artículo 633"
+          }
+        ],
+        "art-636": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-634",
+            "texto": "artículo 634"
+          }
+        ],
+        "art-640": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-781-d",
+            "texto": "artículo 781 d"
+          }
+        ],
+        "art-651": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-644",
+            "texto": "artículo 644"
+          }
+        ],
+        "art-654": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-636",
+            "texto": "artículo 636"
+          },
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-820-y",
+            "texto": "artículos 820 y"
+          }
+        ],
+        "art-678": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-688",
+            "texto": "artículo 688"
+          }
+        ],
+        "art-681": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-701",
+            "texto": "artículo 701"
+          }
+        ],
+        "art-685": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-700-y",
+            "texto": "artículos 700 y"
+          }
+        ],
+        "art-696": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-686",
+            "texto": "artículo 686"
+          }
+        ],
+        "art-707": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-684",
+            "texto": "artículo 684"
+          },
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-685-y",
+            "texto": "artículos 685 y"
+          }
+        ],
+        "art-709": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-706",
+            "texto": "artículo 706"
+          },
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-707-e",
+            "texto": "artículo 707 e"
+          }
+        ],
+        "art-717": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-706-y",
+            "texto": "artículos 706 y"
+          }
+        ],
+        "art-719": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-716-c",
+            "texto": "artículo 716 c"
+          }
+        ],
+        "art-720": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-718",
+            "texto": "artículo 718"
+          }
+        ],
+        "art-721": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-706-y",
+            "texto": "artículos 706 y"
+          },
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-716",
+            "texto": "artículo 716"
+          }
+        ],
+        "art-722": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-695",
+            "texto": "artículo 695"
+          }
+        ],
+        "art-727": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-718",
+            "texto": "artículo 718"
+          }
+        ],
+        "art-73": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-46-y",
+            "texto": "artículos 46 y"
+          },
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-48",
+            "texto": "artículo 48"
+          }
+        ],
+        "art-731": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-720",
+            "texto": "artículo 720"
+          }
+        ],
+        "art-732": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-688",
+            "texto": "art. 688"
+          }
+        ],
+        "art-733": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-669",
+            "texto": "artículo 669"
+          }
+        ],
+        "art-745": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-30",
+            "texto": "artículo 30"
+          }
+        ],
+        "art-746": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-38",
+            "texto": "artículo 38"
+          }
+        ],
+        "art-754": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-682",
+            "texto": "artículo 682"
+          }
+        ],
+        "art-756": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-142-y",
+            "texto": "artículos 142 y"
+          }
+        ],
+        "art-758": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-756-s",
+            "texto": "artículo 756 s"
+          }
+        ],
+        "art-766": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-761-y",
+            "texto": "artículos 761 y"
+          }
+        ],
+        "art-78": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-73",
+            "texto": "artículo 73"
+          }
+        ],
+        "art-782": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-808",
+            "texto": "artículo 808"
+          }
+        ],
+        "art-785": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-781",
+            "texto": "artículo 781"
+          }
+        ],
+        "art-787": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-781",
+            "texto": "artículo 781"
+          }
+        ],
+        "art-80": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-954-d",
+            "texto": "artículo 954 d"
+          }
+        ],
+        "art-81": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-90-d",
+            "texto": "artículo 90 d"
+          }
+        ],
+        "art-813": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-782-y",
+            "texto": "artículos 782 y"
+          }
+        ],
+        "art-82": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-90",
+            "texto": "artículo 90"
+          }
+        ],
+        "art-822": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-1406-y",
+            "texto": "artículos 1406 y"
+          }
+        ],
+        "art-83": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-82",
+            "texto": "artículo 82"
+          }
+        ],
+        "art-832": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-1",
+            "texto": "artículos 1"
+          }
+        ],
+        "art-835": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-84-d",
+            "texto": "artículo 84 d"
+          }
+        ],
+        "art-84": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-82",
+            "texto": "artículo 82"
+          }
+        ],
+        "art-841": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-1",
+            "texto": "artículo 1"
+          }
+        ],
+        "art-842": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-1",
+            "texto": "artículos 1"
+          }
+        ],
+        "art-853": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-756-c",
+            "texto": "artículo 756 c"
+          }
+        ],
+        "art-854": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-756-c",
+            "texto": "artículo 756 c"
+          },
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-170",
+            "texto": "artículo 170"
+          }
+        ],
+        "art-855": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-756-c",
+            "texto": "artículo 756 c"
+          },
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-170",
+            "texto": "artículo 170"
+          }
+        ],
+        "art-86": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-81",
+            "texto": "artículo 81"
+          }
+        ],
+        "art-869": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-860",
+            "texto": "artículo 860"
+          }
+        ],
+        "art-87": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-82",
+            "texto": "artículo 82"
+          }
+        ],
+        "art-89": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-87",
+            "texto": "artículo 87"
+          }
+        ],
+        "art-9": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-107",
+            "texto": "artículo 107"
+          }
+        ],
+        "art-90": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-81",
+            "texto": "artículos 81"
+          },
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-97-c",
+            "texto": "artículo 97 c"
+          }
+        ],
+        "art-921": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-949-s",
+            "texto": "artículo 949 s"
+          }
+        ],
+        "art-93": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-142-y",
+            "texto": "artículos 142 y"
+          }
+        ],
+        "art-94": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-160",
+            "texto": "artículo 160"
+          }
+        ],
+        "art-942": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-811-y",
+            "texto": "artículos 811 y"
+          }
+        ],
+        "art-957": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-1023",
+            "texto": "artículo 1023"
+          }
+        ],
+        "art-961": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-959",
+            "texto": "artículo 959"
+          }
+        ],
+        "art-963": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-959",
+            "texto": "artículo 959"
+          }
+        ],
+        "art-968": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-811",
+            "texto": "artículo 811"
+          }
+        ],
+        "art-972": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-823",
+            "texto": "artículo 823"
+          }
+        ],
+        "art-973": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-857-y",
+            "texto": "artículo 857 y"
+          },
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-164",
+            "texto": "artículo 164"
+          }
+        ],
+        "art-98": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-97",
+            "texto": "artículo 97"
+          }
+        ],
+        "art-99": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-97-p",
+            "texto": "artículo 97 p"
+          }
+        ],
+        "art-992": [
+          {
+            "idBoe": "BOE-A-1889-4763",
+            "articulo": "art-749",
+            "texto": "artículo 749"
+          }
+        ]
+      }
+    },
+    "BOE-A-1999-15353": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-1": [
+          {
+            "idBoe": "BOE-A-1999-15353",
+            "articulo": "art-1-d",
+            "texto": "artículo 1 d"
+          }
+        ],
+        "art-10": [
+          {
+            "idBoe": "BOE-A-1999-15353",
+            "articulo": "art-6",
+            "texto": "artículo 6"
+          },
+          {
+            "idBoe": "BOE-A-1999-15353",
+            "articulo": "art-11",
+            "texto": "artículo 11"
+          }
+        ],
+        "art-11": [
+          {
+            "idBoe": "BOE-A-1999-15353",
+            "articulo": "art-6-d",
+            "texto": "artículo 6 d"
+          },
+          {
+            "idBoe": "BOE-A-1999-15353",
+            "articulo": "art-9",
+            "texto": "artículo 9"
+          }
+        ],
+        "art-13": [
+          {
+            "idBoe": "BOE-A-1999-15353",
+            "articulo": "art-1",
+            "texto": "artículo 1"
+          }
+        ],
+        "art-15": [
+          {
+            "idBoe": "BOE-A-1999-15353",
+            "articulo": "art-1",
+            "texto": "artículo 1"
+          }
+        ],
+        "art-2": [
+          {
+            "idBoe": "BOE-A-1999-15353",
+            "articulo": "art-4",
+            "texto": "artículo 4"
+          }
+        ],
+        "art-23": [
+          {
+            "idBoe": "BOE-A-1999-15353",
+            "articulo": "art-4",
+            "texto": "artículo 4"
+          }
+        ],
+        "art-24": [
+          {
+            "idBoe": "BOE-A-1999-15353",
+            "articulo": "art-4",
+            "texto": "artículo 4"
+          }
+        ],
+        "art-25": [
+          {
+            "idBoe": "BOE-A-1999-15353",
+            "articulo": "art-5",
+            "texto": "artículo 5"
+          },
+          {
+            "idBoe": "BOE-A-1999-15353",
+            "articulo": "art-57",
+            "texto": "artículo 57"
+          }
+        ],
+        "art-26": [
+          {
+            "idBoe": "BOE-A-1999-15353",
+            "articulo": "art-1",
+            "texto": "artículo 1"
+          },
+          {
+            "idBoe": "BOE-A-1999-15353",
+            "articulo": "art-60",
+            "texto": "artículo 60"
+          }
+        ],
+        "art-27": [
+          {
+            "idBoe": "BOE-A-1999-15353",
+            "articulo": "art-26",
+            "texto": "artículo 26"
+          }
+        ],
+        "art-28": [
+          {
+            "idBoe": "BOE-A-1999-15353",
+            "articulo": "art-57",
+            "texto": "artículo 57"
+          },
+          {
+            "idBoe": "BOE-A-1999-15353",
+            "articulo": "art-25",
+            "texto": "artículo 25"
+          }
+        ],
+        "art-29": [
+          {
+            "idBoe": "BOE-A-1999-15353",
+            "articulo": "art-25",
+            "texto": "artículo 25"
+          }
+        ],
+        "art-3": [
+          {
+            "idBoe": "BOE-A-1999-15353",
+            "articulo": "art-1",
+            "texto": "artículo 1"
+          },
+          {
+            "idBoe": "BOE-A-1999-15353",
+            "articulo": "art-2-d",
+            "texto": "artículo 2 d"
+          }
+        ],
+        "art-30": [
+          {
+            "idBoe": "BOE-A-1999-15353",
+            "articulo": "art-26",
+            "texto": "artículo 26"
+          }
+        ],
+        "art-31": [
+          {
+            "idBoe": "BOE-A-1999-15353",
+            "articulo": "art-4",
+            "texto": "artículo 4"
+          }
+        ],
+        "art-32": [
+          {
+            "idBoe": "BOE-A-1999-15353",
+            "articulo": "art-25",
+            "texto": "artículo 25"
+          }
+        ],
+        "art-33": [
+          {
+            "idBoe": "BOE-A-1999-15353",
+            "articulo": "art-31",
+            "texto": "artículo 31"
+          },
+          {
+            "idBoe": "BOE-A-1999-15353",
+            "articulo": "art-35-y",
+            "texto": "artículo 35 y"
+          }
+        ],
+        "art-35": [
+          {
+            "idBoe": "BOE-A-1999-15353",
+            "articulo": "art-33-p",
+            "texto": "artículo 33 p"
+          }
+        ],
+        "art-36": [
+          {
+            "idBoe": "BOE-A-1999-15353",
+            "articulo": "art-26",
+            "texto": "artículos 26"
+          }
+        ],
+        "art-37": [
+          {
+            "idBoe": "BOE-A-1999-15353",
+            "articulo": "art-42",
+            "texto": "artículo 42"
+          },
+          {
+            "idBoe": "BOE-A-1999-15353",
+            "articulo": "art-7",
+            "texto": "artículos 7"
+          },
+          {
+            "idBoe": "BOE-A-1999-15353",
+            "articulo": "art-25",
+            "texto": "artículo 25"
+          }
+        ],
+        "art-39": [
+          {
+            "idBoe": "BOE-A-1999-15353",
+            "articulo": "art-35",
+            "texto": "artículo 35"
+          },
+          {
+            "idBoe": "BOE-A-1999-15353",
+            "articulo": "art-33-d",
+            "texto": "artículo 33 d"
+          }
+        ],
+        "art-4": [
+          {
+            "idBoe": "BOE-A-1999-15353",
+            "articulo": "art-15-d",
+            "texto": "artículo 15 d"
+          },
+          {
+            "idBoe": "BOE-A-1999-15353",
+            "articulo": "art-3",
+            "texto": "artículo 3"
+          }
+        ],
+        "art-42": [
+          {
+            "idBoe": "BOE-A-1999-15353",
+            "articulo": "art-1",
+            "texto": "artículo 1"
+          },
+          {
+            "idBoe": "BOE-A-1999-15353",
+            "articulo": "art-4",
+            "texto": "artículo 4"
+          }
+        ],
+        "art-5": [
+          {
+            "idBoe": "BOE-A-1999-15353",
+            "articulo": "art-3",
+            "texto": "artículo 3"
+          }
+        ],
+        "art-52": [
+          {
+            "idBoe": "BOE-A-1999-15353",
+            "articulo": "art-6",
+            "texto": "artículo 6"
+          }
+        ],
+        "art-53": [
+          {
+            "idBoe": "BOE-A-1999-15353",
+            "articulo": "art-3-d",
+            "texto": "artículo 3 d"
+          }
+        ],
+        "art-55": [
+          {
+            "idBoe": "BOE-A-1999-15353",
+            "articulo": "art-52-a",
+            "texto": "artículos 52 a"
+          }
+        ],
+        "art-56": [
+          {
+            "idBoe": "BOE-A-1999-15353",
+            "articulo": "art-45-y",
+            "texto": "artículos 45 y"
+          },
+          {
+            "idBoe": "BOE-A-1999-15353",
+            "articulo": "art-6",
+            "texto": "artículo 6"
+          },
+          {
+            "idBoe": "BOE-A-1999-15353",
+            "articulo": "art-39-d",
+            "texto": "artículo 39 d"
+          }
+        ],
+        "art-57": [
+          {
+            "idBoe": "BOE-A-1999-15353",
+            "articulo": "art-4",
+            "texto": "artículo 4"
+          }
+        ],
+        "art-58": [
+          {
+            "idBoe": "BOE-A-1999-15353",
+            "articulo": "art-57",
+            "texto": "artículo 57"
+          }
+        ],
+        "art-59": [
+          {
+            "idBoe": "BOE-A-1999-15353",
+            "articulo": "art-56-a",
+            "texto": "artículos 56 a"
+          },
+          {
+            "idBoe": "BOE-A-1999-15353",
+            "articulo": "art-58-a",
+            "texto": "artículo 58 a"
+          }
+        ],
+        "art-60": [
+          {
+            "idBoe": "BOE-A-1999-15353",
+            "articulo": "art-56",
+            "texto": "artículo 56"
+          }
+        ],
+        "art-63": [
+          {
+            "idBoe": "BOE-A-1999-15353",
+            "articulo": "art-60-a",
+            "texto": "artículos 60 a"
+          },
+          {
+            "idBoe": "BOE-A-1999-15353",
+            "articulo": "art-62-a",
+            "texto": "artículo 62 a"
+          }
+        ],
+        "art-8": [
+          {
+            "idBoe": "BOE-A-1999-15353",
+            "articulo": "art-5-d",
+            "texto": "artículo 5 d"
+          }
+        ],
+        "art-9": [
+          {
+            "idBoe": "BOE-A-1999-15353",
+            "articulo": "art-15",
+            "texto": "artículo 15"
+          }
+        ]
+      }
+    },
+    "BOE-A-2011-5714": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-10": [
+          {
+            "idBoe": "BOE-A-2011-5714",
+            "articulo": "art-50",
+            "texto": "artículo 50"
+          }
+        ],
+        "art-12": [
+          {
+            "idBoe": "BOE-A-2011-5714",
+            "articulo": "art-44-d",
+            "texto": "artículo 44 d"
+          }
+        ],
+        "art-3": [
+          {
+            "idBoe": "BOE-A-2011-5714",
+            "articulo": "art-24",
+            "texto": "artículo 24"
+          }
+        ],
+        "art-5": [
+          {
+            "idBoe": "BOE-A-2011-5714",
+            "articulo": "art-5-d",
+            "texto": "artículo 5 d"
+          }
+        ],
+        "art-9": [
+          {
+            "idBoe": "BOE-A-2011-5714",
+            "articulo": "art-4-d",
+            "texto": "artículo 4 d"
+          }
+        ]
+      }
+    },
+    "BOE-A-2026-18430": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {}
+    },
+    "BOE-A-2006-22080": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-2": [
+          {
+            "idBoe": "BOE-A-2006-22080",
+            "articulo": "art-1",
+            "texto": "artículo 1"
+          }
+        ]
+      }
+    },
+    "BOE-A-2007-21089": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-1": [
+          {
+            "idBoe": "BOE-A-2007-21089",
+            "articulo": "art-87",
+            "texto": "artículo 87"
+          }
+        ],
+        "art-3": [
+          {
+            "idBoe": "BOE-A-2007-21089",
+            "articulo": "art-50",
+            "texto": "artículo 50"
+          }
+        ],
+        "art-8": [
+          {
+            "idBoe": "BOE-A-2007-21089",
+            "articulo": "art-3-d",
+            "texto": "artículo 3 d"
+          }
+        ]
+      }
+    },
+    "BOE-A-2026-18508": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-29": [
+          {
+            "idBoe": "BOE-A-2026-18508",
+            "articulo": "art-29-d",
+            "texto": "artículo 29 d"
+          }
+        ]
+      }
+    },
+    "BOE-A-2007-6239": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-1": [
+          {
+            "idBoe": "BOE-A-2007-6239",
+            "articulo": "art-10-d",
+            "texto": "artículo 10 d"
+          }
+        ],
+        "art-11": [
+          {
+            "idBoe": "BOE-A-2007-6239",
+            "articulo": "art-7-d",
+            "texto": "artículo 7 d"
+          }
+        ]
+      }
+    },
+    "BOE-A-2014-12588": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-17": [
+          {
+            "idBoe": "BOE-A-2014-12588",
+            "articulo": "art-7",
+            "texto": "artículo 7"
+          }
+        ],
+        "art-30": [
+          {
+            "idBoe": "BOE-A-2014-12588",
+            "articulo": "art-16-y",
+            "texto": "artículo 16 y"
+          }
+        ]
+      }
+    },
+    "BOE-A-2007-13409": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-10": [
+          {
+            "idBoe": "BOE-A-2007-13409",
+            "articulo": "art-91",
+            "texto": "artículo 91"
+          },
+          {
+            "idBoe": "BOE-A-2007-13409",
+            "articulo": "art-605",
+            "texto": "artículos 605"
+          }
+        ],
+        "art-11": [
+          {
+            "idBoe": "BOE-A-2007-13409",
+            "articulo": "art-1",
+            "texto": "artículo 1"
+          },
+          {
+            "idBoe": "BOE-A-2007-13409",
+            "articulo": "art-15",
+            "texto": "artículo 15"
+          },
+          {
+            "idBoe": "BOE-A-2007-13409",
+            "articulo": "art-12-d",
+            "texto": "artículo 12 d"
+          },
+          {
+            "idBoe": "BOE-A-2007-13409",
+            "articulo": "art-30-d",
+            "texto": "artículo 30 d"
+          }
+        ],
+        "art-11-bis": [
+          {
+            "idBoe": "BOE-A-2007-13409",
+            "articulo": "art-12-d",
+            "texto": "artículo 12 d"
+          },
+          {
+            "idBoe": "BOE-A-2007-13409",
+            "articulo": "art-11-a",
+            "texto": "artículo 11 a"
+          }
+        ],
+        "art-12": [
+          {
+            "idBoe": "BOE-A-2007-13409",
+            "articulo": "art-11",
+            "texto": "artículo 11"
+          }
+        ],
+        "art-13": [
+          {
+            "idBoe": "BOE-A-2007-13409",
+            "articulo": "art-3-d",
+            "texto": "artículo 3 d"
+          }
+        ],
+        "art-16": [
+          {
+            "idBoe": "BOE-A-2007-13409",
+            "articulo": "art-8-d",
+            "texto": "artículo 8 d"
+          },
+          {
+            "idBoe": "BOE-A-2007-13409",
+            "articulo": "art-11",
+            "texto": "artículo 11"
+          }
+        ],
+        "art-18": [
+          {
+            "idBoe": "BOE-A-2007-13409",
+            "articulo": "art-13-d",
+            "texto": "artículo 13 d"
+          }
+        ],
+        "art-19": [
+          {
+            "idBoe": "BOE-A-2007-13409",
+            "articulo": "art-13-d",
+            "texto": "artículo 13 d"
+          },
+          {
+            "idBoe": "BOE-A-2007-13409",
+            "articulo": "art-21",
+            "texto": "artículo 21"
+          }
+        ],
+        "art-2": [
+          {
+            "idBoe": "BOE-A-2007-13409",
+            "articulo": "art-1",
+            "texto": "artículo 1"
+          },
+          {
+            "idBoe": "BOE-A-2007-13409",
+            "articulo": "art-2-d",
+            "texto": "artículo 2 d"
+          }
+        ],
+        "art-20": [
+          {
+            "idBoe": "BOE-A-2007-13409",
+            "articulo": "art-10-d",
+            "texto": "artículo 10 d"
+          },
+          {
+            "idBoe": "BOE-A-2007-13409",
+            "articulo": "art-21-d",
+            "texto": "artículo 21 d"
+          },
+          {
+            "idBoe": "BOE-A-2007-13409",
+            "articulo": "art-32-a",
+            "texto": "artículos 32 a"
+          }
+        ],
+        "art-22": [
+          {
+            "idBoe": "BOE-A-2007-13409",
+            "articulo": "art-42-d",
+            "texto": "artículo 42 d"
+          }
+        ],
+        "art-23": [
+          {
+            "idBoe": "BOE-A-2007-13409",
+            "articulo": "art-41-d",
+            "texto": "artículo 41 d"
+          }
+        ],
+        "art-25": [
+          {
+            "idBoe": "BOE-A-2007-13409",
+            "articulo": "art-18-d",
+            "texto": "artículo 18 d"
+          }
+        ],
+        "art-30": [
+          {
+            "idBoe": "BOE-A-2007-13409",
+            "articulo": "art-308",
+            "texto": "artículo 308"
+          },
+          {
+            "idBoe": "BOE-A-2007-13409",
+            "articulo": "art-15",
+            "texto": "artículo 15"
+          }
+        ],
+        "art-33": [
+          {
+            "idBoe": "BOE-A-2007-13409",
+            "articulo": "art-228-d",
+            "texto": "artículo 228 d"
+          },
+          {
+            "idBoe": "BOE-A-2007-13409",
+            "articulo": "art-221-d",
+            "texto": "artículo 221 d"
+          },
+          {
+            "idBoe": "BOE-A-2007-13409",
+            "articulo": "art-231-d",
+            "texto": "artículo 231 d"
+          },
+          {
+            "idBoe": "BOE-A-2007-13409",
+            "articulo": "art-212",
+            "texto": "artículos 212"
+          }
+        ],
+        "art-34": [
+          {
+            "idBoe": "BOE-A-2007-13409",
+            "articulo": "art-228-d",
+            "texto": "artículo 228 d"
+          }
+        ],
+        "art-35": [
+          {
+            "idBoe": "BOE-A-2007-13409",
+            "articulo": "art-308",
+            "texto": "artículo 308"
+          }
+        ],
+        "art-36": [
+          {
+            "idBoe": "BOE-A-2007-13409",
+            "articulo": "art-308",
+            "texto": "artículo 308"
+          }
+        ],
+        "art-37": [
+          {
+            "idBoe": "BOE-A-2007-13409",
+            "articulo": "art-325-d",
+            "texto": "artículo 325 d"
+          }
+        ],
+        "art-38": [
+          {
+            "idBoe": "BOE-A-2007-13409",
+            "articulo": "art-308",
+            "texto": "artículo 308"
+          }
+        ],
+        "art-38-bis": [
+          {
+            "idBoe": "BOE-A-2007-13409",
+            "articulo": "art-308",
+            "texto": "artículo 308"
+          }
+        ],
+        "art-38-quater": [
+          {
+            "idBoe": "BOE-A-2007-13409",
+            "articulo": "art-308",
+            "texto": "artículo 308"
+          }
+        ],
+        "art-38-quinquies": [
+          {
+            "idBoe": "BOE-A-2007-13409",
+            "articulo": "art-31-y",
+            "texto": "artículos 31 y"
+          }
+        ],
+        "art-38-ter": [
+          {
+            "idBoe": "BOE-A-2007-13409",
+            "articulo": "art-308",
+            "texto": "artículo 308"
+          }
+        ],
+        "art-39": [
+          {
+            "idBoe": "BOE-A-2007-13409",
+            "articulo": "art-19-d",
+            "texto": "artículo 19 d"
+          },
+          {
+            "idBoe": "BOE-A-2007-13409",
+            "articulo": "art-31-d",
+            "texto": "artículo 31 d"
+          }
+        ],
+        "art-6": [
+          {
+            "idBoe": "BOE-A-2007-13409",
+            "articulo": "art-4",
+            "texto": "artículo 4"
+          },
+          {
+            "idBoe": "BOE-A-2007-13409",
+            "articulo": "art-1258-d",
+            "texto": "artículo 1258 d"
+          }
+        ],
+        "art-8": [
+          {
+            "idBoe": "BOE-A-2007-13409",
+            "articulo": "art-24-d",
+            "texto": "artículo 24 d"
+          },
+          {
+            "idBoe": "BOE-A-2007-13409",
+            "articulo": "art-41",
+            "texto": "artículo 41"
+          }
+        ],
+        "art-9": [
+          {
+            "idBoe": "BOE-A-2007-13409",
+            "articulo": "art-6",
+            "texto": "artículo 6"
+          }
+        ]
+      }
+    },
+    "BOE-A-2022-14630": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-12": [
+          {
+            "idBoe": "BOE-A-2022-14630",
+            "articulo": "art-48-d",
+            "texto": "artículo 48 d"
+          }
+        ],
+        "art-18": [
+          {
+            "idBoe": "BOE-A-2022-14630",
+            "articulo": "art-262-y",
+            "texto": "artículos 262 y"
+          }
+        ],
+        "art-3": [
+          {
+            "idBoe": "BOE-A-2022-14630",
+            "articulo": "art-51",
+            "texto": "artículo 51"
+          }
+        ],
+        "art-33": [
+          {
+            "idBoe": "BOE-A-2022-14630",
+            "articulo": "art-3-d",
+            "texto": "artículo 3 d"
+          },
+          {
+            "idBoe": "BOE-A-2022-14630",
+            "articulo": "art-34",
+            "texto": "artículo 34"
+          },
+          {
+            "idBoe": "BOE-A-2022-14630",
+            "articulo": "art-35",
+            "texto": "artículo 35"
+          }
+        ],
+        "art-34": [
+          {
+            "idBoe": "BOE-A-2022-14630",
+            "articulo": "art-16",
+            "texto": "artículo 16"
+          },
+          {
+            "idBoe": "BOE-A-2022-14630",
+            "articulo": "art-17",
+            "texto": "artículo 17"
+          }
+        ],
+        "art-37": [
+          {
+            "idBoe": "BOE-A-2022-14630",
+            "articulo": "art-3",
+            "texto": "artículo 3"
+          }
+        ],
+        "art-39": [
+          {
+            "idBoe": "BOE-A-2022-14630",
+            "articulo": "art-11-d",
+            "texto": "artículo 11 d"
+          },
+          {
+            "idBoe": "BOE-A-2022-14630",
+            "articulo": "art-41",
+            "texto": "artículo 41"
+          }
+        ],
+        "art-40": [
+          {
+            "idBoe": "BOE-A-2022-14630",
+            "articulo": "art-37",
+            "texto": "artículo 37"
+          }
+        ],
+        "art-41": [
+          {
+            "idBoe": "BOE-A-2022-14630",
+            "articulo": "art-37",
+            "texto": "artículo 37"
+          },
+          {
+            "idBoe": "BOE-A-2022-14630",
+            "articulo": "art-2",
+            "texto": "artículo 2"
+          }
+        ],
+        "art-43": [
+          {
+            "idBoe": "BOE-A-2022-14630",
+            "articulo": "art-50-d",
+            "texto": "artículo 50 d"
+          }
+        ],
+        "art-48": [
+          {
+            "idBoe": "BOE-A-2022-14630",
+            "articulo": "art-363-y",
+            "texto": "artículos 363 y"
+          }
+        ],
+        "art-49": [
+          {
+            "idBoe": "BOE-A-2022-14630",
+            "articulo": "art-35",
+            "texto": "artículo 35"
+          }
+        ],
+        "art-50": [
+          {
+            "idBoe": "BOE-A-2022-14630",
+            "articulo": "art-47-d",
+            "texto": "artículo 47 d"
+          }
+        ],
+        "art-54": [
+          {
+            "idBoe": "BOE-A-2022-14630",
+            "articulo": "art-3",
+            "texto": "artículo 3"
+          }
+        ],
+        "art-56": [
+          {
+            "idBoe": "BOE-A-2022-14630",
+            "articulo": "art-127-bis-d",
+            "texto": "artículo 127 bis d"
+          },
+          {
+            "idBoe": "BOE-A-2022-14630",
+            "articulo": "art-55",
+            "texto": "artículo 55"
+          }
+        ],
+        "art-61": [
+          {
+            "idBoe": "BOE-A-2022-14630",
+            "articulo": "art-60",
+            "texto": "artículo 60"
+          }
+        ]
+      }
+    },
+    "BOE-A-2006-16212": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-11": [
+          {
+            "idBoe": "BOE-A-2006-16212",
+            "articulo": "art-5",
+            "texto": "artículo 5"
+          },
+          {
+            "idBoe": "BOE-A-2006-16212",
+            "articulo": "art-71",
+            "texto": "artículo 71"
+          },
+          {
+            "idBoe": "BOE-A-2006-16212",
+            "articulo": "art-12",
+            "texto": "artículo 12"
+          }
+        ],
+        "art-2": [
+          {
+            "idBoe": "BOE-A-2006-16212",
+            "articulo": "art-3",
+            "texto": "artículo 3"
+          },
+          {
+            "idBoe": "BOE-A-2006-16212",
+            "articulo": "art-83-d",
+            "texto": "artículo 83 d"
+          },
+          {
+            "idBoe": "BOE-A-2006-16212",
+            "articulo": "art-16-d",
+            "texto": "artículo 16 d"
+          }
+        ],
+        "art-4": [
+          {
+            "idBoe": "BOE-A-2006-16212",
+            "articulo": "art-5-d",
+            "texto": "artículo 5 d"
+          }
+        ],
+        "art-5": [
+          {
+            "idBoe": "BOE-A-2006-16212",
+            "articulo": "art-10-d",
+            "texto": "artículo 10 d"
+          }
+        ],
+        "art-7": [
+          {
+            "idBoe": "BOE-A-2006-16212",
+            "articulo": "art-8",
+            "texto": "artículo 8"
+          }
+        ],
+        "art-8": [
+          {
+            "idBoe": "BOE-A-2006-16212",
+            "articulo": "art-7",
+            "texto": "artículo 7"
+          },
+          {
+            "idBoe": "BOE-A-2006-16212",
+            "articulo": "art-9",
+            "texto": "artículo 9"
+          },
+          {
+            "idBoe": "BOE-A-2006-16212",
+            "articulo": "art-5",
+            "texto": "artículo 5"
+          }
+        ],
+        "art-9": [
+          {
+            "idBoe": "BOE-A-2006-16212",
+            "articulo": "art-8",
+            "texto": "artículo 8"
+          },
+          {
+            "idBoe": "BOE-A-2006-16212",
+            "articulo": "art-7",
+            "texto": "artículo 7"
+          }
+        ]
+      }
+    },
+    "BOE-A-2013-3210": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-10": [
+          {
+            "idBoe": "BOE-A-2013-3210",
+            "articulo": "art-8",
+            "texto": "artículo 8"
+          },
+          {
+            "idBoe": "BOE-A-2013-3210",
+            "articulo": "art-6",
+            "texto": "artículo 6"
+          }
+        ],
+        "art-11": [
+          {
+            "idBoe": "BOE-A-2013-3210",
+            "articulo": "art-8",
+            "texto": "artículo 8"
+          },
+          {
+            "idBoe": "BOE-A-2013-3210",
+            "articulo": "art-10",
+            "texto": "artículo 10"
+          },
+          {
+            "idBoe": "BOE-A-2013-3210",
+            "articulo": "art-6",
+            "texto": "artículo 6"
+          }
+        ],
+        "art-12": [
+          {
+            "idBoe": "BOE-A-2013-3210",
+            "articulo": "art-8",
+            "texto": "artículo 8"
+          }
+        ],
+        "art-14": [
+          {
+            "idBoe": "BOE-A-2013-3210",
+            "articulo": "art-6",
+            "texto": "artículo 6"
+          }
+        ],
+        "art-15": [
+          {
+            "idBoe": "BOE-A-2013-3210",
+            "articulo": "art-30-d",
+            "texto": "artículo 30 d"
+          }
+        ],
+        "art-17": [
+          {
+            "idBoe": "BOE-A-2013-3210",
+            "articulo": "art-6-o",
+            "texto": "artículo 6 o"
+          }
+        ],
+        "art-3": [
+          {
+            "idBoe": "BOE-A-2013-3210",
+            "articulo": "art-2",
+            "texto": "artículo 2"
+          }
+        ],
+        "art-4": [
+          {
+            "idBoe": "BOE-A-2013-3210",
+            "articulo": "art-39-d",
+            "texto": "artículo 39 d"
+          },
+          {
+            "idBoe": "BOE-A-2013-3210",
+            "articulo": "art-15",
+            "texto": "artículo 15"
+          },
+          {
+            "idBoe": "BOE-A-2013-3210",
+            "articulo": "art-13-d",
+            "texto": "artículo 13 d"
+          },
+          {
+            "idBoe": "BOE-A-2013-3210",
+            "articulo": "art-2",
+            "texto": "artículo 2"
+          }
+        ],
+        "art-5": [
+          {
+            "idBoe": "BOE-A-2013-3210",
+            "articulo": "art-15-a",
+            "texto": "artículos 15 a"
+          }
+        ],
+        "art-8": [
+          {
+            "idBoe": "BOE-A-2013-3210",
+            "articulo": "art-6",
+            "texto": "artículo 6"
+          }
+        ],
+        "art-9": [
+          {
+            "idBoe": "BOE-A-2013-3210",
+            "articulo": "art-8-a",
+            "texto": "artículo 8 a"
+          }
+        ]
+      }
+    },
+    "BOE-A-2011-14252": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-11": [
+          {
+            "idBoe": "BOE-A-2011-14252",
+            "articulo": "art-12",
+            "texto": "artículo 12"
+          }
+        ],
+        "art-12": [
+          {
+            "idBoe": "BOE-A-2011-14252",
+            "articulo": "art-11",
+            "texto": "artículo 11"
+          },
+          {
+            "idBoe": "BOE-A-2011-14252",
+            "articulo": "art-5",
+            "texto": "artículo 5"
+          }
+        ],
+        "art-13": [
+          {
+            "idBoe": "BOE-A-2011-14252",
+            "articulo": "art-11-y",
+            "texto": "artículo 11 y"
+          }
+        ],
+        "art-14": [
+          {
+            "idBoe": "BOE-A-2011-14252",
+            "articulo": "art-11-y",
+            "texto": "artículo 11 y"
+          }
+        ],
+        "art-15": [
+          {
+            "idBoe": "BOE-A-2011-14252",
+            "articulo": "art-30-d",
+            "texto": "artículo 30 d"
+          }
+        ],
+        "art-18": [
+          {
+            "idBoe": "BOE-A-2011-14252",
+            "articulo": "art-11-y",
+            "texto": "artículo 11 y"
+          },
+          {
+            "idBoe": "BOE-A-2011-14252",
+            "articulo": "art-19-c",
+            "texto": "artículo 19 c"
+          }
+        ],
+        "art-19": [
+          {
+            "idBoe": "BOE-A-2011-14252",
+            "articulo": "art-21-d",
+            "texto": "artículo 21 d"
+          },
+          {
+            "idBoe": "BOE-A-2011-14252",
+            "articulo": "art-17",
+            "texto": "artículo 17"
+          },
+          {
+            "idBoe": "BOE-A-2011-14252",
+            "articulo": "art-11-y",
+            "texto": "artículo 11 y"
+          }
+        ],
+        "art-20": [
+          {
+            "idBoe": "BOE-A-2011-14252",
+            "articulo": "art-5",
+            "texto": "artículo 5"
+          },
+          {
+            "idBoe": "BOE-A-2011-14252",
+            "articulo": "art-11-y",
+            "texto": "artículo 11 y"
+          },
+          {
+            "idBoe": "BOE-A-2011-14252",
+            "articulo": "art-19",
+            "texto": "artículo 19"
+          }
+        ],
+        "art-21": [
+          {
+            "idBoe": "BOE-A-2011-14252",
+            "articulo": "art-19",
+            "texto": "artículo 19"
+          }
+        ],
+        "art-22": [
+          {
+            "idBoe": "BOE-A-2011-14252",
+            "articulo": "art-28",
+            "texto": "artículo 28"
+          }
+        ],
+        "art-23": [
+          {
+            "idBoe": "BOE-A-2011-14252",
+            "articulo": "art-22-d",
+            "texto": "artículo 22 d"
+          }
+        ],
+        "art-24": [
+          {
+            "idBoe": "BOE-A-2011-14252",
+            "articulo": "art-22-d",
+            "texto": "artículo 22 d"
+          }
+        ],
+        "art-25": [
+          {
+            "idBoe": "BOE-A-2011-14252",
+            "articulo": "art-19-y",
+            "texto": "artículo 19 y"
+          },
+          {
+            "idBoe": "BOE-A-2011-14252",
+            "articulo": "art-37",
+            "texto": "artículo 37"
+          }
+        ],
+        "art-26": [
+          {
+            "idBoe": "BOE-A-2011-14252",
+            "articulo": "art-25-e",
+            "texto": "articulo 25 e"
+          }
+        ],
+        "art-27": [
+          {
+            "idBoe": "BOE-A-2011-14252",
+            "articulo": "art-26",
+            "texto": "artículo 26"
+          },
+          {
+            "idBoe": "BOE-A-2011-14252",
+            "articulo": "art-38",
+            "texto": "artículo 38"
+          }
+        ],
+        "art-28": [
+          {
+            "idBoe": "BOE-A-2011-14252",
+            "articulo": "art-25-e",
+            "texto": "artículo 25 e"
+          },
+          {
+            "idBoe": "BOE-A-2011-14252",
+            "articulo": "art-19",
+            "texto": "artículo 19"
+          }
+        ],
+        "art-29": [
+          {
+            "idBoe": "BOE-A-2011-14252",
+            "articulo": "art-25",
+            "texto": "artículo 25"
+          }
+        ],
+        "art-3": [
+          {
+            "idBoe": "BOE-A-2011-14252",
+            "articulo": "art-13-y",
+            "texto": "artículos 13 y"
+          },
+          {
+            "idBoe": "BOE-A-2011-14252",
+            "articulo": "art-2",
+            "texto": "artículo 2"
+          }
+        ],
+        "art-30": [
+          {
+            "idBoe": "BOE-A-2011-14252",
+            "articulo": "art-25",
+            "texto": "artículo 25"
+          },
+          {
+            "idBoe": "BOE-A-2011-14252",
+            "articulo": "art-29",
+            "texto": "artículo 29"
+          }
+        ],
+        "art-32": [
+          {
+            "idBoe": "BOE-A-2011-14252",
+            "articulo": "art-25-o",
+            "texto": "artículo 25 o"
+          }
+        ],
+        "art-33": [
+          {
+            "idBoe": "BOE-A-2011-14252",
+            "articulo": "art-19",
+            "texto": "artículo 19"
+          },
+          {
+            "idBoe": "BOE-A-2011-14252",
+            "articulo": "art-11-y",
+            "texto": "artículo 11 y"
+          }
+        ],
+        "art-35": [
+          {
+            "idBoe": "BOE-A-2011-14252",
+            "articulo": "art-11-y",
+            "texto": "artículo 11 y"
+          },
+          {
+            "idBoe": "BOE-A-2011-14252",
+            "articulo": "art-19",
+            "texto": "artículo 19"
+          }
+        ],
+        "art-38": [
+          {
+            "idBoe": "BOE-A-2011-14252",
+            "articulo": "art-11-y",
+            "texto": "artículo 11 y"
+          },
+          {
+            "idBoe": "BOE-A-2011-14252",
+            "articulo": "art-5-d",
+            "texto": "artículo 5 d"
+          }
+        ],
+        "art-39": [
+          {
+            "idBoe": "BOE-A-2011-14252",
+            "articulo": "art-11",
+            "texto": "artículo 11"
+          },
+          {
+            "idBoe": "BOE-A-2011-14252",
+            "articulo": "art-26",
+            "texto": "artículo 26"
+          },
+          {
+            "idBoe": "BOE-A-2011-14252",
+            "articulo": "art-38-d",
+            "texto": "artículo 38 d"
+          }
+        ],
+        "art-4": [
+          {
+            "idBoe": "BOE-A-2011-14252",
+            "articulo": "art-15-a",
+            "texto": "artículos 15 a"
+          },
+          {
+            "idBoe": "BOE-A-2011-14252",
+            "articulo": "art-35-d",
+            "texto": "artículo 35 d"
+          }
+        ],
+        "art-40": [
+          {
+            "idBoe": "BOE-A-2011-14252",
+            "articulo": "art-20-d",
+            "texto": "artículo 20 d"
+          },
+          {
+            "idBoe": "BOE-A-2011-14252",
+            "articulo": "art-21-d",
+            "texto": "artículo 21 d"
+          },
+          {
+            "idBoe": "BOE-A-2011-14252",
+            "articulo": "art-26-q",
+            "texto": "artículo 26 q"
+          }
+        ],
+        "art-41": [
+          {
+            "idBoe": "BOE-A-2011-14252",
+            "articulo": "art-40",
+            "texto": "artículo 40"
+          },
+          {
+            "idBoe": "BOE-A-2011-14252",
+            "articulo": "art-22-d",
+            "texto": "artículo 22 d"
+          },
+          {
+            "idBoe": "BOE-A-2011-14252",
+            "articulo": "art-19-d",
+            "texto": "artículo 19 d"
+          }
+        ],
+        "art-42": [
+          {
+            "idBoe": "BOE-A-2011-14252",
+            "articulo": "art-40",
+            "texto": "artículo 40"
+          },
+          {
+            "idBoe": "BOE-A-2011-14252",
+            "articulo": "art-15-o",
+            "texto": "artículo 15 o"
+          },
+          {
+            "idBoe": "BOE-A-2011-14252",
+            "articulo": "art-16",
+            "texto": "artículo 16"
+          }
+        ],
+        "art-45": [
+          {
+            "idBoe": "BOE-A-2011-14252",
+            "articulo": "art-17-d",
+            "texto": "artículo 17 d"
+          }
+        ],
+        "art-47": [
+          {
+            "idBoe": "BOE-A-2011-14252",
+            "articulo": "art-11-y",
+            "texto": "artículo 11 y"
+          },
+          {
+            "idBoe": "BOE-A-2011-14252",
+            "articulo": "art-51-y",
+            "texto": "artículos 51 y"
+          },
+          {
+            "idBoe": "BOE-A-2011-14252",
+            "articulo": "art-3-d",
+            "texto": "artículo 3 d"
+          }
+        ],
+        "art-5": [
+          {
+            "idBoe": "BOE-A-2011-14252",
+            "articulo": "art-11-y",
+            "texto": "artículo 11 y"
+          },
+          {
+            "idBoe": "BOE-A-2011-14252",
+            "articulo": "art-20-y",
+            "texto": "artículo 20 y"
+          },
+          {
+            "idBoe": "BOE-A-2011-14252",
+            "articulo": "art-18",
+            "texto": "artículo 18"
+          },
+          {
+            "idBoe": "BOE-A-2011-14252",
+            "articulo": "art-14",
+            "texto": "artículo 14"
+          },
+          {
+            "idBoe": "BOE-A-2011-14252",
+            "articulo": "art-16",
+            "texto": "artículo 16"
+          },
+          {
+            "idBoe": "BOE-A-2011-14252",
+            "articulo": "art-6-d",
+            "texto": "artículo 6 d"
+          }
+        ],
+        "art-6": [
+          {
+            "idBoe": "BOE-A-2011-14252",
+            "articulo": "art-5",
+            "texto": "artículo 5"
+          }
+        ],
+        "art-7": [
+          {
+            "idBoe": "BOE-A-2011-14252",
+            "articulo": "art-5",
+            "texto": "artículo 5"
+          },
+          {
+            "idBoe": "BOE-A-2011-14252",
+            "articulo": "art-11-y",
+            "texto": "artículo 11 y"
+          },
+          {
+            "idBoe": "BOE-A-2011-14252",
+            "articulo": "art-6-d",
+            "texto": "artículo 6 d"
+          }
+        ],
+        "art-8": [
+          {
+            "idBoe": "BOE-A-2011-14252",
+            "articulo": "art-5",
+            "texto": "artículo 5"
+          },
+          {
+            "idBoe": "BOE-A-2011-14252",
+            "articulo": "art-7",
+            "texto": "artículo 7"
+          },
+          {
+            "idBoe": "BOE-A-2011-14252",
+            "articulo": "art-11-y",
+            "texto": "artículo 11 y"
+          },
+          {
+            "idBoe": "BOE-A-2011-14252",
+            "articulo": "art-6-d",
+            "texto": "artículo 6 d"
+          }
+        ],
+        "art-9": [
+          {
+            "idBoe": "BOE-A-2011-14252",
+            "articulo": "art-5",
+            "texto": "artículo 5"
+          }
+        ]
+      }
+    },
+    "BOE-A-2023-11645": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-1": [
+          {
+            "idBoe": "BOE-A-2023-11645",
+            "articulo": "art-210",
+            "texto": "artículo 210"
+          },
+          {
+            "idBoe": "BOE-A-2023-11645",
+            "articulo": "art-205",
+            "texto": "artículo 205"
+          }
+        ],
+        "art-2": [
+          {
+            "idBoe": "BOE-A-2023-11645",
+            "articulo": "art-210",
+            "texto": "artículo 210"
+          },
+          {
+            "idBoe": "BOE-A-2023-11645",
+            "articulo": "art-205",
+            "texto": "artículo 205"
+          },
+          {
+            "idBoe": "BOE-A-2023-11645",
+            "articulo": "art-57-d",
+            "texto": "artículo 57 d"
+          }
+        ],
+        "art-3": [
+          {
+            "idBoe": "BOE-A-2023-11645",
+            "articulo": "art-205",
+            "texto": "artículo 205"
+          },
+          {
+            "idBoe": "BOE-A-2023-11645",
+            "articulo": "art-210",
+            "texto": "artículo 210"
+          },
+          {
+            "idBoe": "BOE-A-2023-11645",
+            "articulo": "art-2",
+            "texto": "artículo 2"
+          }
+        ],
+        "art-4": [
+          {
+            "idBoe": "BOE-A-2023-11645",
+            "articulo": "art-2",
+            "texto": "artículo 2"
+          },
+          {
+            "idBoe": "BOE-A-2023-11645",
+            "articulo": "art-210",
+            "texto": "artículo 210"
+          },
+          {
+            "idBoe": "BOE-A-2023-11645",
+            "articulo": "art-57-d",
+            "texto": "artículo 57 d"
+          }
+        ],
+        "art-5": [
+          {
+            "idBoe": "BOE-A-2023-11645",
+            "articulo": "art-2",
+            "texto": "artículo 2"
+          }
+        ]
+      }
+    },
+    "BOE-A-2018-14803": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-10": [
+          {
+            "idBoe": "BOE-A-2018-14803",
+            "articulo": "art-9-s",
+            "texto": "artículo 9 s"
+          },
+          {
+            "idBoe": "BOE-A-2018-14803",
+            "articulo": "art-71-d",
+            "texto": "artículo 71 d"
+          },
+          {
+            "idBoe": "BOE-A-2018-14803",
+            "articulo": "art-85-bis-y",
+            "texto": "artículos 85 bis y"
+          },
+          {
+            "idBoe": "BOE-A-2018-14803",
+            "articulo": "art-8",
+            "texto": "artículos 8"
+          },
+          {
+            "idBoe": "BOE-A-2018-14803",
+            "articulo": "art-62",
+            "texto": "artículo 62"
+          }
+        ],
+        "art-11": [
+          {
+            "idBoe": "BOE-A-2018-14803",
+            "articulo": "art-7",
+            "texto": "artículo 7"
+          },
+          {
+            "idBoe": "BOE-A-2018-14803",
+            "articulo": "art-6",
+            "texto": "artículo 6"
+          },
+          {
+            "idBoe": "BOE-A-2018-14803",
+            "articulo": "art-33",
+            "texto": "artículo 33"
+          },
+          {
+            "idBoe": "BOE-A-2018-14803",
+            "articulo": "art-157-d",
+            "texto": "artículo 157 d"
+          },
+          {
+            "idBoe": "BOE-A-2018-14803",
+            "articulo": "art-8",
+            "texto": "artículo 8"
+          },
+          {
+            "idBoe": "BOE-A-2018-14803",
+            "articulo": "art-26",
+            "texto": "artículo 26"
+          },
+          {
+            "idBoe": "BOE-A-2018-14803",
+            "articulo": "art-3",
+            "texto": "artículo 3"
+          },
+          {
+            "idBoe": "BOE-A-2018-14803",
+            "articulo": "art-216",
+            "texto": "artículo 216"
+          },
+          {
+            "idBoe": "BOE-A-2018-14803",
+            "articulo": "art-58",
+            "texto": "artículo 58"
+          }
+        ],
+        "art-12": [
+          {
+            "idBoe": "BOE-A-2018-14803",
+            "articulo": "art-62-d",
+            "texto": "artículo 62 d"
+          },
+          {
+            "idBoe": "BOE-A-2018-14803",
+            "articulo": "art-4",
+            "texto": "artículo 4"
+          },
+          {
+            "idBoe": "BOE-A-2018-14803",
+            "articulo": "art-10",
+            "texto": "artículo 10"
+          }
+        ],
+        "art-13": [
+          {
+            "idBoe": "BOE-A-2018-14803",
+            "articulo": "art-216",
+            "texto": "artículo 216"
+          },
+          {
+            "idBoe": "BOE-A-2018-14803",
+            "articulo": "art-58",
+            "texto": "artículo 58"
+          }
+        ],
+        "art-14": [
+          {
+            "idBoe": "BOE-A-2018-14803",
+            "articulo": "art-66",
+            "texto": "artículo 66"
+          },
+          {
+            "idBoe": "BOE-A-2018-14803",
+            "articulo": "art-3",
+            "texto": "artículo 3"
+          },
+          {
+            "idBoe": "BOE-A-2018-14803",
+            "articulo": "art-16-d",
+            "texto": "artículo 16 d"
+          },
+          {
+            "idBoe": "BOE-A-2018-14803",
+            "articulo": "art-15",
+            "texto": "artículo 15"
+          }
+        ],
+        "art-15": [
+          {
+            "idBoe": "BOE-A-2018-14803",
+            "articulo": "art-16-d",
+            "texto": "artículo 16 d"
+          },
+          {
+            "idBoe": "BOE-A-2018-14803",
+            "articulo": "art-14",
+            "texto": "artículo 14"
+          },
+          {
+            "idBoe": "BOE-A-2018-14803",
+            "articulo": "art-9",
+            "texto": "artículo 9"
+          },
+          {
+            "idBoe": "BOE-A-2018-14803",
+            "articulo": "art-19",
+            "texto": "artículo 19"
+          },
+          {
+            "idBoe": "BOE-A-2018-14803",
+            "articulo": "art-8",
+            "texto": "artículo 8"
+          }
+        ],
+        "art-16": [
+          {
+            "idBoe": "BOE-A-2018-14803",
+            "articulo": "art-66-d",
+            "texto": "artículo 66 d"
+          },
+          {
+            "idBoe": "BOE-A-2018-14803",
+            "articulo": "art-5-d",
+            "texto": "artículo 5 d"
+          },
+          {
+            "idBoe": "BOE-A-2018-14803",
+            "articulo": "art-9-d",
+            "texto": "artículo 9 d"
+          },
+          {
+            "idBoe": "BOE-A-2018-14803",
+            "articulo": "art-47-d",
+            "texto": "artículo 47 d"
+          },
+          {
+            "idBoe": "BOE-A-2018-14803",
+            "articulo": "art-25-d",
+            "texto": "artículo 25 d"
+          },
+          {
+            "idBoe": "BOE-A-2018-14803",
+            "articulo": "art-14",
+            "texto": "artículo 14"
+          },
+          {
+            "idBoe": "BOE-A-2018-14803",
+            "articulo": "art-19",
+            "texto": "artículo 19"
+          },
+          {
+            "idBoe": "BOE-A-2018-14803",
+            "articulo": "art-8",
+            "texto": "artículo 8"
+          },
+          {
+            "idBoe": "BOE-A-2018-14803",
+            "articulo": "art-15",
+            "texto": "artículo 15"
+          },
+          {
+            "idBoe": "BOE-A-2018-14803",
+            "articulo": "art-66",
+            "texto": "artículo 66"
+          },
+          {
+            "idBoe": "BOE-A-2018-14803",
+            "articulo": "art-3",
+            "texto": "artículo 3"
+          }
+        ],
+        "art-17": [
+          {
+            "idBoe": "BOE-A-2018-14803",
+            "articulo": "art-66",
+            "texto": "artículo 66"
+          },
+          {
+            "idBoe": "BOE-A-2018-14803",
+            "articulo": "art-6-d",
+            "texto": "artículo 6 d"
+          },
+          {
+            "idBoe": "BOE-A-2018-14803",
+            "articulo": "art-7",
+            "texto": "artículo 7"
+          },
+          {
+            "idBoe": "BOE-A-2018-14803",
+            "articulo": "art-18",
+            "texto": "artículo 18"
+          },
+          {
+            "idBoe": "BOE-A-2018-14803",
+            "articulo": "art-15",
+            "texto": "artículo 15"
+          }
+        ],
+        "art-18": [
+          {
+            "idBoe": "BOE-A-2018-14803",
+            "articulo": "art-65-d",
+            "texto": "artículo 65 d"
+          },
+          {
+            "idBoe": "BOE-A-2018-14803",
+            "articulo": "art-157-r",
+            "texto": "artículo 157 R"
+          },
+          {
+            "idBoe": "BOE-A-2018-14803",
+            "articulo": "art-63",
+            "texto": "artículo 63"
+          },
+          {
+            "idBoe": "BOE-A-2018-14803",
+            "articulo": "art-68-y",
+            "texto": "artículos 68 y"
+          }
+        ],
+        "art-23": [
+          {
+            "idBoe": "BOE-A-2018-14803",
+            "articulo": "art-11-d",
+            "texto": "artículo 11 d"
+          },
+          {
+            "idBoe": "BOE-A-2018-14803",
+            "articulo": "art-12",
+            "texto": "artículo 12"
+          },
+          {
+            "idBoe": "BOE-A-2018-14803",
+            "articulo": "art-9",
+            "texto": "artículo 9"
+          },
+          {
+            "idBoe": "BOE-A-2018-14803",
+            "articulo": "art-8",
+            "texto": "artículo 8"
+          },
+          {
+            "idBoe": "BOE-A-2018-14803",
+            "articulo": "art-19",
+            "texto": "artículo 19"
+          }
+        ],
+        "art-24": [
+          {
+            "idBoe": "BOE-A-2018-14803",
+            "articulo": "art-64",
+            "texto": "artículos 64"
+          }
+        ],
+        "art-25": [
+          {
+            "idBoe": "BOE-A-2018-14803",
+            "articulo": "art-71",
+            "texto": "artículo 71"
+          },
+          {
+            "idBoe": "BOE-A-2018-14803",
+            "articulo": "art-46-d",
+            "texto": "artículo 46 d"
+          },
+          {
+            "idBoe": "BOE-A-2018-14803",
+            "articulo": "art-39",
+            "texto": "artículo 39"
+          }
+        ],
+        "art-26": [
+          {
+            "idBoe": "BOE-A-2018-14803",
+            "articulo": "art-3",
+            "texto": "artículo 3"
+          },
+          {
+            "idBoe": "BOE-A-2018-14803",
+            "articulo": "art-12",
+            "texto": "artículo 12"
+          },
+          {
+            "idBoe": "BOE-A-2018-14803",
+            "articulo": "art-11",
+            "texto": "artículo 11"
+          },
+          {
+            "idBoe": "BOE-A-2018-14803",
+            "articulo": "art-39",
+            "texto": "artículo 39"
+          },
+          {
+            "idBoe": "BOE-A-2018-14803",
+            "articulo": "art-25-q",
+            "texto": "artículo 25 q"
+          },
+          {
+            "idBoe": "BOE-A-2018-14803",
+            "articulo": "art-25",
+            "texto": "artículo 25"
+          }
+        ],
+        "art-27": [
+          {
+            "idBoe": "BOE-A-2018-14803",
+            "articulo": "art-50",
+            "texto": "artículo 50"
+          }
+        ],
+        "art-28": [
+          {
+            "idBoe": "BOE-A-2018-14803",
+            "articulo": "art-8",
+            "texto": "artículo 8"
+          },
+          {
+            "idBoe": "BOE-A-2018-14803",
+            "articulo": "art-17",
+            "texto": "artículo 17"
+          },
+          {
+            "idBoe": "BOE-A-2018-14803",
+            "articulo": "art-22",
+            "texto": "artículo 22"
+          }
+        ],
+        "art-29": [
+          {
+            "idBoe": "BOE-A-2018-14803",
+            "articulo": "art-31",
+            "texto": "artículo 31"
+          }
+        ],
+        "art-3": [
+          {
+            "idBoe": "BOE-A-2018-14803",
+            "articulo": "art-63-d",
+            "texto": "artículo 63 d"
+          },
+          {
+            "idBoe": "BOE-A-2018-14803",
+            "articulo": "art-4",
+            "texto": "artículo 4"
+          },
+          {
+            "idBoe": "BOE-A-2018-14803",
+            "articulo": "art-66-d",
+            "texto": "artículo 66 d"
+          }
+        ],
+        "art-30": [
+          {
+            "idBoe": "BOE-A-2018-14803",
+            "articulo": "art-81-d",
+            "texto": "artículo 81 d"
+          },
+          {
+            "idBoe": "BOE-A-2018-14803",
+            "articulo": "art-81",
+            "texto": "artículo 81"
+          },
+          {
+            "idBoe": "BOE-A-2018-14803",
+            "articulo": "art-5-d",
+            "texto": "artículo 5 d"
+          }
+        ],
+        "art-30-bis": [
+          {
+            "idBoe": "BOE-A-2018-14803",
+            "articulo": "art-30",
+            "texto": "artículo 30"
+          },
+          {
+            "idBoe": "BOE-A-2018-14803",
+            "articulo": "art-31",
+            "texto": "artículo 31"
+          },
+          {
+            "idBoe": "BOE-A-2018-14803",
+            "articulo": "art-81",
+            "texto": "artículo 81"
+          },
+          {
+            "idBoe": "BOE-A-2018-14803",
+            "articulo": "art-31-y",
+            "texto": "artículo 31 y"
+          }
+        ],
+        "art-33": [
+          {
+            "idBoe": "BOE-A-2018-14803",
+            "articulo": "art-30",
+            "texto": "artículos 30"
+          }
+        ],
+        "art-35": [
+          {
+            "idBoe": "BOE-A-2018-14803",
+            "articulo": "art-33",
+            "texto": "artículo 33"
+          },
+          {
+            "idBoe": "BOE-A-2018-14803",
+            "articulo": "art-33-d",
+            "texto": "artículo 33 d"
+          }
+        ],
+        "art-37": [
+          {
+            "idBoe": "BOE-A-2018-14803",
+            "articulo": "art-100",
+            "texto": "artículo 100"
+          },
+          {
+            "idBoe": "BOE-A-2018-14803",
+            "articulo": "art-50-d",
+            "texto": "artículo 50 d"
+          }
+        ],
+        "art-5": [
+          {
+            "idBoe": "BOE-A-2018-14803",
+            "articulo": "art-3-d",
+            "texto": "artículo 3 d"
+          },
+          {
+            "idBoe": "BOE-A-2018-14803",
+            "articulo": "art-64",
+            "texto": "artículos 64"
+          },
+          {
+            "idBoe": "BOE-A-2018-14803",
+            "articulo": "art-71",
+            "texto": "artículo 71"
+          },
+          {
+            "idBoe": "BOE-A-2018-14803",
+            "articulo": "art-31",
+            "texto": "artículo 31"
+          },
+          {
+            "idBoe": "BOE-A-2018-14803",
+            "articulo": "art-39",
+            "texto": "artículo 39"
+          },
+          {
+            "idBoe": "BOE-A-2018-14803",
+            "articulo": "art-3",
+            "texto": "artículo 3"
+          },
+          {
+            "idBoe": "BOE-A-2018-14803",
+            "articulo": "art-4-d",
+            "texto": "artículo 4 d"
+          },
+          {
+            "idBoe": "BOE-A-2018-14803",
+            "articulo": "art-66-d",
+            "texto": "artículo 66 d"
+          }
+        ],
+        "art-6": [
+          {
+            "idBoe": "BOE-A-2018-14803",
+            "articulo": "art-63",
+            "texto": "artículo 63"
+          },
+          {
+            "idBoe": "BOE-A-2018-14803",
+            "articulo": "art-7",
+            "texto": "artículo 7"
+          },
+          {
+            "idBoe": "BOE-A-2018-14803",
+            "articulo": "art-20",
+            "texto": "artículo 20"
+          }
+        ],
+        "art-7": [
+          {
+            "idBoe": "BOE-A-2018-14803",
+            "articulo": "art-65-d",
+            "texto": "artículo 65 d"
+          },
+          {
+            "idBoe": "BOE-A-2018-14803",
+            "articulo": "art-6",
+            "texto": "artículo 6"
+          },
+          {
+            "idBoe": "BOE-A-2018-14803",
+            "articulo": "art-157-d",
+            "texto": "artículo 157 d"
+          },
+          {
+            "idBoe": "BOE-A-2018-14803",
+            "articulo": "art-63",
+            "texto": "artículo 63"
+          },
+          {
+            "idBoe": "BOE-A-2018-14803",
+            "articulo": "art-68-y",
+            "texto": "artículos 68 y"
+          }
+        ],
+        "art-8": [
+          {
+            "idBoe": "BOE-A-2018-14803",
+            "articulo": "art-11",
+            "texto": "artículo 11"
+          },
+          {
+            "idBoe": "BOE-A-2018-14803",
+            "articulo": "art-11-e",
+            "texto": "artículo 11 e"
+          },
+          {
+            "idBoe": "BOE-A-2018-14803",
+            "articulo": "art-15-d",
+            "texto": "artículo 15 d"
+          },
+          {
+            "idBoe": "BOE-A-2018-14803",
+            "articulo": "art-7",
+            "texto": "artículo 7"
+          },
+          {
+            "idBoe": "BOE-A-2018-14803",
+            "articulo": "art-71-d",
+            "texto": "artículo 71 d"
+          },
+          {
+            "idBoe": "BOE-A-2018-14803",
+            "articulo": "art-85-bis-y",
+            "texto": "artículos 85 bis y"
+          }
+        ],
+        "art-9": [
+          {
+            "idBoe": "BOE-A-2018-14803",
+            "articulo": "art-16-d",
+            "texto": "artículo 16 d"
+          },
+          {
+            "idBoe": "BOE-A-2018-14803",
+            "articulo": "art-6-d",
+            "texto": "artículo 6 d"
+          },
+          {
+            "idBoe": "BOE-A-2018-14803",
+            "articulo": "art-8",
+            "texto": "artículo 8"
+          },
+          {
+            "idBoe": "BOE-A-2018-14803",
+            "articulo": "art-6",
+            "texto": "artículo 6"
+          },
+          {
+            "idBoe": "BOE-A-2018-14803",
+            "articulo": "art-7",
+            "texto": "artículo 7"
+          },
+          {
+            "idBoe": "BOE-A-2018-14803",
+            "articulo": "art-216",
+            "texto": "artículo 216"
+          },
+          {
+            "idBoe": "BOE-A-2018-14803",
+            "articulo": "art-58",
+            "texto": "artículo 58"
+          },
+          {
+            "idBoe": "BOE-A-2018-14803",
+            "articulo": "art-10-y",
+            "texto": "artículo 10 y"
+          }
+        ]
+      }
+    },
+    "BOE-A-2011-15936": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-10": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-2",
+            "texto": "artículo 2"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-6-a",
+            "texto": "artículos 6 a"
+          }
+        ],
+        "art-100": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-19-d",
+            "texto": "artículo 19 d"
+          }
+        ],
+        "art-101": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-251",
+            "texto": "artículo 251"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-239-d",
+            "texto": "artículo 239 d"
+          }
+        ],
+        "art-103": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-50-d",
+            "texto": "artículo 50 d"
+          }
+        ],
+        "art-106": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-32-h",
+            "texto": "artículo 32 h"
+          }
+        ],
+        "art-108": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-55-d",
+            "texto": "artículo 55 d"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-238",
+            "texto": "artículo 238"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-55",
+            "texto": "artículo 55"
+          }
+        ],
+        "art-11": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-2",
+            "texto": "artículo 2"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-2-y",
+            "texto": "artículo 2 y"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-7-a",
+            "texto": "artículo 7 a"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-7",
+            "texto": "artículo 7"
+          }
+        ],
+        "art-110": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-56-d",
+            "texto": "artículo 56 d"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-111-y",
+            "texto": "artículos 111 y"
+          }
+        ],
+        "art-111": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-297",
+            "texto": "artículo 297"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-208-d",
+            "texto": "artículo 208 d"
+          }
+        ],
+        "art-112": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-297",
+            "texto": "artículo 297"
+          }
+        ],
+        "art-113": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-297",
+            "texto": "artículo 297"
+          }
+        ],
+        "art-114": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-103",
+            "texto": "artículo 103"
+          }
+        ],
+        "art-115": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-238",
+            "texto": "artículo 238"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-108",
+            "texto": "artículo 108"
+          }
+        ],
+        "art-117": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-59-d",
+            "texto": "artículo 59 d"
+          }
+        ],
+        "art-119": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-116",
+            "texto": "artículo 116"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-83",
+            "texto": "artículo 83"
+          }
+        ],
+        "art-120": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-49",
+            "texto": "artículo 49"
+          }
+        ],
+        "art-122": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-53",
+            "texto": "artículo 53"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-51",
+            "texto": "artículo 51"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-53-d",
+            "texto": "artículo 53 d"
+          }
+        ],
+        "art-124": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-51",
+            "texto": "artículo 51"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-148",
+            "texto": "artículo 148"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-160-d",
+            "texto": "artículo 160 d"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-51-d",
+            "texto": "artículo 51 d"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-75",
+            "texto": "artículo 75"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-123-d",
+            "texto": "artículo 123 d"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-120-a",
+            "texto": "artículos 120 a"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-122",
+            "texto": "artículo 122"
+          }
+        ],
+        "art-125": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-38-d",
+            "texto": "artículo 38 d"
+          }
+        ],
+        "art-127": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-76-d",
+            "texto": "artículo 76 d"
+          }
+        ],
+        "art-128": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-76-d",
+            "texto": "artículo 76 d"
+          }
+        ],
+        "art-13": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-52-d",
+            "texto": "artículo 52 d"
+          }
+        ],
+        "art-132": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-180",
+            "texto": "artículo 180"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-75-y",
+            "texto": "artículo 75 y"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-97",
+            "texto": "artículo 97"
+          }
+        ],
+        "art-138": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-40",
+            "texto": "artículos 40"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-59-d",
+            "texto": "artículo 59 d"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-160",
+            "texto": "artículo 160"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-40-d",
+            "texto": "artículo 40 d"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-41-d",
+            "texto": "artículo 41 d"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-47-d",
+            "texto": "artículo 47 d"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-51-d",
+            "texto": "artículo 51 d"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-40-y",
+            "texto": "artículo 40 y"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-108",
+            "texto": "artículo 108"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-50-d",
+            "texto": "artículo 50 d"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-279",
+            "texto": "artículos 279"
+          }
+        ],
+        "art-138-bis": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-139",
+            "texto": "artículo 139"
+          }
+        ],
+        "art-139": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-180",
+            "texto": "artículo 180"
+          }
+        ],
+        "art-143": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-63-d",
+            "texto": "artículo 63 d"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-82",
+            "texto": "artículo 82"
+          }
+        ],
+        "art-144": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-75",
+            "texto": "artículo 75"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-140",
+            "texto": "artículo 140"
+          }
+        ],
+        "art-146": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-147",
+            "texto": "artículo 147"
+          }
+        ],
+        "art-148": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-47-y",
+            "texto": "artículo 47 y"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-51-d",
+            "texto": "artículo 51 d"
+          }
+        ],
+        "art-149": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-19",
+            "texto": "artículo 19"
+          }
+        ],
+        "art-15": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-61-d",
+            "texto": "artículo 61 d"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-77-d",
+            "texto": "artículo 77 d"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-69-d",
+            "texto": "artículo 69 d"
+          }
+        ],
+        "art-151": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-69-d",
+            "texto": "artículo 69 d"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-70-d",
+            "texto": "artículo 70 d"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-44-d",
+            "texto": "artículo 44 d"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-69-y",
+            "texto": "artículos 69 y"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-73-d",
+            "texto": "artículo 73 d"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-143-a",
+            "texto": "artículos 143 a"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-146-y",
+            "texto": "artículos 146 y"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-110",
+            "texto": "artículo 110"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-123-d",
+            "texto": "artículo 123 d"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-279-a",
+            "texto": "artículos 279 a"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-282-y",
+            "texto": "artículos 282 y"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-209-d",
+            "texto": "artículo 209 d"
+          }
+        ],
+        "art-152": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-195-d",
+            "texto": "artículo 195 d"
+          }
+        ],
+        "art-153": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-40",
+            "texto": "artículo 40"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-41",
+            "texto": "artículo 41"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-47-d",
+            "texto": "artículo 47 d"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-51-d",
+            "texto": "artículo 51 d"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-163-d",
+            "texto": "artículo 163 d"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-124-d",
+            "texto": "artículo 124 d"
+          }
+        ],
+        "art-155": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-6-y",
+            "texto": "artículos 6 y"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-87-d",
+            "texto": "artículo 87 d"
+          }
+        ],
+        "art-156": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-63",
+            "texto": "artículo 63"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-82-d",
+            "texto": "artículo 82 d"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-13-d",
+            "texto": "artículo 13 d"
+          }
+        ],
+        "art-158": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-154",
+            "texto": "artículo 154"
+          }
+        ],
+        "art-163": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-90-d",
+            "texto": "artículo 90 d"
+          }
+        ],
+        "art-166": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-164",
+            "texto": "artículo 164"
+          }
+        ],
+        "art-178": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-184",
+            "texto": "artículo 184"
+          }
+        ],
+        "art-179": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-182-y",
+            "texto": "artículos 182 y"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-81",
+            "texto": "artículo 81"
+          }
+        ],
+        "art-18": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-21",
+            "texto": "artículo 21"
+          }
+        ],
+        "art-181": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-82",
+            "texto": "artículo 82"
+          }
+        ],
+        "art-182": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-183",
+            "texto": "artículo 183"
+          }
+        ],
+        "art-184": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-178",
+            "texto": "artículo 178"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-139",
+            "texto": "artículo 139"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-26",
+            "texto": "artículo 26"
+          }
+        ],
+        "art-185": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-501-d",
+            "texto": "artículo 501 d"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-504-y",
+            "texto": "artículo 504 y"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-507-d",
+            "texto": "artículo 507 d"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-241-d",
+            "texto": "artículo 241 d"
+          }
+        ],
+        "art-191": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-136",
+            "texto": "artículo 136"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-137",
+            "texto": "artículo 137"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-40-d",
+            "texto": "artículo 40 d"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-41-d",
+            "texto": "artículo 41 d"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-47-d",
+            "texto": "artículo 47 d"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-51-d",
+            "texto": "artículo 51 d"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-139",
+            "texto": "artículo 139"
+          }
+        ],
+        "art-195": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-48",
+            "texto": "artículo 48"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-230",
+            "texto": "artículo 230"
+          }
+        ],
+        "art-198": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-53",
+            "texto": "artículo 53"
+          }
+        ],
+        "art-2": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-117-d",
+            "texto": "artículo 117 d"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-47",
+            "texto": "artículo 47"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-47-bis",
+            "texto": "artículo 47 bis"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-51-d",
+            "texto": "artículo 51 d"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-64-y",
+            "texto": "artículos 64 y"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-3",
+            "texto": "artículo 3"
+          }
+        ],
+        "art-202": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-193",
+            "texto": "artículo 193"
+          }
+        ],
+        "art-204": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-75-y",
+            "texto": "artículo 75 y"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-97",
+            "texto": "artículo 97"
+          }
+        ],
+        "art-205": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-9",
+            "texto": "artículo 9"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-151",
+            "texto": "artículo 151"
+          }
+        ],
+        "art-206": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-2-q",
+            "texto": "artículo 2 q"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-51-d",
+            "texto": "artículo 51 d"
+          }
+        ],
+        "art-209": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-211-d",
+            "texto": "artículo 211 d"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-230",
+            "texto": "artículo 230"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-48",
+            "texto": "artículo 48"
+          }
+        ],
+        "art-21": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-81",
+            "texto": "artículo 81"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-32-a",
+            "texto": "artículos 32 a"
+          }
+        ],
+        "art-210": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-53",
+            "texto": "artículo 53"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-207",
+            "texto": "artículo 207"
+          }
+        ],
+        "art-211": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-48",
+            "texto": "artículo 48"
+          }
+        ],
+        "art-215": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-207",
+            "texto": "artículo 207"
+          }
+        ],
+        "art-217": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-75-y",
+            "texto": "artículo 75 y"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-97",
+            "texto": "artículo 97"
+          }
+        ],
+        "art-22": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-18-o",
+            "texto": "artículo 18 o"
+          }
+        ],
+        "art-221": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-53",
+            "texto": "artículo 53"
+          }
+        ],
+        "art-222": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-230",
+            "texto": "artículo 230"
+          }
+        ],
+        "art-223": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-48",
+            "texto": "artículo 48"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-224",
+            "texto": "artículo 224"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-225",
+            "texto": "artículo 225"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-221-y",
+            "texto": "artículo 221 y"
+          }
+        ],
+        "art-224": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-221",
+            "texto": "artículo 221"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-219",
+            "texto": "artículo 219"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-207",
+            "texto": "artículo 207"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-210",
+            "texto": "artículo 210"
+          }
+        ],
+        "art-225-bis": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-221-y",
+            "texto": "artículos 221 y"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-226-y",
+            "texto": "artículos 226 y"
+          }
+        ],
+        "art-226": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-219-n",
+            "texto": "artículo 219 n"
+          }
+        ],
+        "art-23": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-33-d",
+            "texto": "artículo 33 d"
+          }
+        ],
+        "art-231": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-53",
+            "texto": "artículo 53"
+          }
+        ],
+        "art-232": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-32-a",
+            "texto": "artículos 32 a"
+          }
+        ],
+        "art-235": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-75-y",
+            "texto": "artículo 75 y"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-97",
+            "texto": "artículo 97"
+          }
+        ],
+        "art-236": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-510-y",
+            "texto": "artículo 510 y"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-86-d",
+            "texto": "artículo 86 d"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-241-d",
+            "texto": "artículo 241 d"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-185-d",
+            "texto": "artículo 185 d"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-510-d",
+            "texto": "artículo 510 d"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-292-y",
+            "texto": "artículos 292 y"
+          }
+        ],
+        "art-238": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-89",
+            "texto": "artículo 89"
+          }
+        ],
+        "art-239": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-251",
+            "texto": "artículo 251"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-548-d",
+            "texto": "artículo 548 d"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-238",
+            "texto": "artículo 238"
+          }
+        ],
+        "art-240": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-238",
+            "texto": "artículo 238"
+          }
+        ],
+        "art-241": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-75",
+            "texto": "artículo 75"
+          }
+        ],
+        "art-243": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-279",
+            "texto": "artículo 279"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-126-d",
+            "texto": "artículo 126 d"
+          }
+        ],
+        "art-244": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-63",
+            "texto": "artículo 63"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-246",
+            "texto": "artículo 246"
+          }
+        ],
+        "art-247": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-160-p",
+            "texto": "artículo 160 p"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-6-y",
+            "texto": "artículos 6 y"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-87-d",
+            "texto": "artículo 87 d"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-20-d",
+            "texto": "artículo 20 d"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-160-d",
+            "texto": "artículo 160 d"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-238",
+            "texto": "artículo 238"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-160",
+            "texto": "artículo 160"
+          }
+        ],
+        "art-247-bis": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-238",
+            "texto": "artículo 238"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-191",
+            "texto": "artículos 191"
+          }
+        ],
+        "art-247-ter": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-86-bis",
+            "texto": "artículo 86 bis"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-247-bis",
+            "texto": "artículo 247 bis"
+          }
+        ],
+        "art-25": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-28",
+            "texto": "artículo 28"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-30",
+            "texto": "artículo 30"
+          }
+        ],
+        "art-251": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-576-d",
+            "texto": "artículo 576 d"
+          }
+        ],
+        "art-254": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-607-d",
+            "texto": "artículo 607 d"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-256",
+            "texto": "artículo 256"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-241-p",
+            "texto": "artículo 241 p"
+          }
+        ],
+        "art-26": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-25",
+            "texto": "artículo 25"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-32-y",
+            "texto": "artículo 32 y"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-33",
+            "texto": "artículo 33"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-139",
+            "texto": "artículo 139"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-138-bis",
+            "texto": "artículo 138 bis"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-184",
+            "texto": "artículo 184"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-182",
+            "texto": "artículos 182"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-50-d",
+            "texto": "artículo 50 d"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-105-d",
+            "texto": "artículo 105 d"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-140",
+            "texto": "artículo 140"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-25-y",
+            "texto": "artículo 25 y"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-19",
+            "texto": "artículo 19"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-49-d",
+            "texto": "artículo 49 d"
+          }
+        ],
+        "art-276": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-250",
+            "texto": "artículo 250"
+          }
+        ],
+        "art-281": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-56-d",
+            "texto": "artículo 56 d"
+          }
+        ],
+        "art-282": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-284",
+            "texto": "artículo 284"
+          }
+        ],
+        "art-283": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-280-y",
+            "texto": "artículo 280 y"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-281",
+            "texto": "artículo 281"
+          }
+        ],
+        "art-286": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-281",
+            "texto": "artículo 281"
+          }
+        ],
+        "art-287": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-241",
+            "texto": "artículo 241"
+          }
+        ],
+        "art-294": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-230",
+            "texto": "artículo 230"
+          }
+        ],
+        "art-297": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-180",
+            "texto": "artículo 180"
+          }
+        ],
+        "art-3": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-1-d",
+            "texto": "artículo 1 d"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-2",
+            "texto": "artículo 2"
+          }
+        ],
+        "art-302": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-284-l",
+            "texto": "artículo 284 l"
+          }
+        ],
+        "art-303": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-50-d",
+            "texto": "artículo 50 d"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-278-y",
+            "texto": "artículos 278 y"
+          }
+        ],
+        "art-304": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-79",
+            "texto": "artículo 79"
+          }
+        ],
+        "art-31": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-148-s",
+            "texto": "artículo 148 s"
+          }
+        ],
+        "art-32": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-50-d",
+            "texto": "artículo 50 d"
+          }
+        ],
+        "art-33": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-234",
+            "texto": "artículo 234"
+          }
+        ],
+        "art-43": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-50",
+            "texto": "artículos 50"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-139",
+            "texto": "artículo 139"
+          }
+        ],
+        "art-44": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-135-d",
+            "texto": "artículo 135 d"
+          }
+        ],
+        "art-46": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-44",
+            "texto": "artículo 44"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-135-d",
+            "texto": "artículo 135 d"
+          }
+        ],
+        "art-47": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-213-y",
+            "texto": "artículos 213 y"
+          }
+        ],
+        "art-50": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-97",
+            "texto": "artículo 97"
+          }
+        ],
+        "art-55": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-18-d",
+            "texto": "artículo 18 d"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-162-d",
+            "texto": "artículo 162 d"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-155-d",
+            "texto": "artículo 155 d"
+          }
+        ],
+        "art-56": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-57-d",
+            "texto": "artículo 57 d"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-162-d",
+            "texto": "artículo 162 d"
+          }
+        ],
+        "art-57": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-152-y",
+            "texto": "artículos 152 y"
+          }
+        ],
+        "art-59": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-164-d",
+            "texto": "artículo 164 d"
+          }
+        ],
+        "art-6": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-7",
+            "texto": "artículos 7"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-2",
+            "texto": "artículo 2"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-2-d",
+            "texto": "artículo 2 d"
+          }
+        ],
+        "art-60": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-56-d",
+            "texto": "artículo 56 d"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-162-d",
+            "texto": "artículo 162 d"
+          }
+        ],
+        "art-63": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-83-d",
+            "texto": "artículo 83 d"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-13-y",
+            "texto": "artículo 13 y"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-18-d",
+            "texto": "artículo 18 d"
+          }
+        ],
+        "art-64": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-139",
+            "texto": "artículo 139"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-138-bis",
+            "texto": "artículo 138 bis"
+          }
+        ],
+        "art-65": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-83-d",
+            "texto": "artículo 83 d"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-18-d",
+            "texto": "artículo 18 d"
+          }
+        ],
+        "art-68": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-83-d",
+            "texto": "artículo 83 d"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-18-d",
+            "texto": "artículo 18 d"
+          }
+        ],
+        "art-7": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-2-c",
+            "texto": "artículo 2 c"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-124-d",
+            "texto": "artículo 124 d"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-148-d",
+            "texto": "artículo 148 d"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-51-d",
+            "texto": "artículo 51 d"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-151-d",
+            "texto": "artículo 151 d"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-2",
+            "texto": "artículo 2"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-64",
+            "texto": "artículos 64"
+          }
+        ],
+        "art-74": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-456-d",
+            "texto": "artículo 456 d"
+          }
+        ],
+        "art-75": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-456-d",
+            "texto": "artículo 456 d"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-241",
+            "texto": "artículo 241"
+          }
+        ],
+        "art-76": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-256-d",
+            "texto": "artículo 256 d"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-90",
+            "texto": "artículo 90"
+          }
+        ],
+        "art-77": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-90",
+            "texto": "artículo 90"
+          }
+        ],
+        "art-78": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-293-a",
+            "texto": "artículos 293 a"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-298-d",
+            "texto": "artículo 298 d"
+          }
+        ],
+        "art-79": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-721-a",
+            "texto": "artículos 721 a"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-129-a",
+            "texto": "artículos 129 a"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-142-e",
+            "texto": "artículo 142 e"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-195-y",
+            "texto": "artículo 195 y"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-197-d",
+            "texto": "artículo 197 d"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-50-d",
+            "texto": "artículo 50 d"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-180-d",
+            "texto": "artículo 180 d"
+          }
+        ],
+        "art-8": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-2-c",
+            "texto": "artículo 2 c"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-124-d",
+            "texto": "artículo 124 d"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-148-d",
+            "texto": "artículo 148 d"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-51-d",
+            "texto": "artículo 51 d"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-151-d",
+            "texto": "artículo 151 d"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-2",
+            "texto": "artículo 2"
+          }
+        ],
+        "art-80": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-16-d",
+            "texto": "artículo 16 d"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-72",
+            "texto": "artículo 72"
+          }
+        ],
+        "art-81": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-5",
+            "texto": "artículo 5"
+          }
+        ],
+        "art-82": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-182-d",
+            "texto": "artículo 182 d"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-84",
+            "texto": "artículo 84"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-63",
+            "texto": "artículo 63"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-75",
+            "texto": "artículo 75"
+          }
+        ],
+        "art-83": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-188-d",
+            "texto": "artículo 188 d"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-97",
+            "texto": "artículo 97"
+          }
+        ],
+        "art-84": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-82-y",
+            "texto": "artículo 82 y"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-81",
+            "texto": "artículo 81"
+          }
+        ],
+        "art-85": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-191",
+            "texto": "artículo 191"
+          }
+        ],
+        "art-86-bis": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-247-ter",
+            "texto": "artículo 247 ter"
+          }
+        ],
+        "art-87": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-299-d",
+            "texto": "artículo 299 d"
+          }
+        ],
+        "art-89": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-146-y",
+            "texto": "artículos 146 y"
+          }
+        ],
+        "art-9": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-61-d",
+            "texto": "artículo 61 d"
+          }
+        ],
+        "art-91": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-315-d",
+            "texto": "artículo 315 d"
+          }
+        ],
+        "art-97": [
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-75",
+            "texto": "artículo 75"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-83",
+            "texto": "artículo 83"
+          },
+          {
+            "idBoe": "BOE-A-2011-15936",
+            "articulo": "art-66",
+            "texto": "artículo 66"
+          }
+        ]
+      }
+    },
+    "BOE-A-2022-23046": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-1": [
+          {
+            "idBoe": "BOE-A-2022-23046",
+            "articulo": "art-113",
+            "texto": "artículo 113"
+          },
+          {
+            "idBoe": "BOE-A-2022-23046",
+            "articulo": "art-3-y",
+            "texto": "artículos 3 y"
+          },
+          {
+            "idBoe": "BOE-A-2022-23046",
+            "articulo": "art-135-d",
+            "texto": "artículo 135 d"
+          }
+        ],
+        "art-10": [
+          {
+            "idBoe": "BOE-A-2022-23046",
+            "articulo": "art-90",
+            "texto": "artículo 90"
+          }
+        ],
+        "art-11": [
+          {
+            "idBoe": "BOE-A-2022-23046",
+            "articulo": "art-12",
+            "texto": "artículo 12"
+          },
+          {
+            "idBoe": "BOE-A-2022-23046",
+            "articulo": "art-5",
+            "texto": "artículo 5"
+          }
+        ],
+        "art-12": [
+          {
+            "idBoe": "BOE-A-2022-23046",
+            "articulo": "art-10",
+            "texto": "artículo 10"
+          },
+          {
+            "idBoe": "BOE-A-2022-23046",
+            "articulo": "art-2",
+            "texto": "artículo 2"
+          }
+        ],
+        "art-13": [
+          {
+            "idBoe": "BOE-A-2022-23046",
+            "articulo": "art-3-d",
+            "texto": "artículo 3 d"
+          },
+          {
+            "idBoe": "BOE-A-2022-23046",
+            "articulo": "art-82",
+            "texto": "artículo 82"
+          }
+        ],
+        "art-14": [
+          {
+            "idBoe": "BOE-A-2022-23046",
+            "articulo": "art-21-d",
+            "texto": "artículo 21 d"
+          },
+          {
+            "idBoe": "BOE-A-2022-23046",
+            "articulo": "art-115",
+            "texto": "artículo 115"
+          },
+          {
+            "idBoe": "BOE-A-2022-23046",
+            "articulo": "art-32",
+            "texto": "artículos 32"
+          },
+          {
+            "idBoe": "BOE-A-2022-23046",
+            "articulo": "art-44",
+            "texto": "artículo 44"
+          },
+          {
+            "idBoe": "BOE-A-2022-23046",
+            "articulo": "art-58-d",
+            "texto": "artículo 58 d"
+          },
+          {
+            "idBoe": "BOE-A-2022-23046",
+            "articulo": "art-80-d",
+            "texto": "artículo 80 d"
+          }
+        ],
+        "art-15": [
+          {
+            "idBoe": "BOE-A-2022-23046",
+            "articulo": "art-34-d",
+            "texto": "artículo 34 d"
+          }
+        ],
+        "art-17": [
+          {
+            "idBoe": "BOE-A-2022-23046",
+            "articulo": "art-37-d",
+            "texto": "artículo 37 d"
+          },
+          {
+            "idBoe": "BOE-A-2022-23046",
+            "articulo": "art-134-d",
+            "texto": "artículo 134 d"
+          },
+          {
+            "idBoe": "BOE-A-2022-23046",
+            "articulo": "art-59",
+            "texto": "artículo 59"
+          },
+          {
+            "idBoe": "BOE-A-2022-23046",
+            "articulo": "art-16",
+            "texto": "artículo 16"
+          }
+        ],
+        "art-18": [
+          {
+            "idBoe": "BOE-A-2022-23046",
+            "articulo": "art-135-d",
+            "texto": "artículo 135 d"
+          },
+          {
+            "idBoe": "BOE-A-2022-23046",
+            "articulo": "art-41-d",
+            "texto": "artículo 41 d"
+          },
+          {
+            "idBoe": "BOE-A-2022-23046",
+            "articulo": "art-27",
+            "texto": "artículo 27"
+          }
+        ],
+        "art-19": [
+          {
+            "idBoe": "BOE-A-2022-23046",
+            "articulo": "art-55-d",
+            "texto": "artículo 55 d"
+          }
+        ],
+        "art-2": [
+          {
+            "idBoe": "BOE-A-2022-23046",
+            "articulo": "art-123-d",
+            "texto": "artículo 123 d"
+          },
+          {
+            "idBoe": "BOE-A-2022-23046",
+            "articulo": "art-123",
+            "texto": "artículo 123"
+          },
+          {
+            "idBoe": "BOE-A-2022-23046",
+            "articulo": "art-135-d",
+            "texto": "artículo 135 d"
+          },
+          {
+            "idBoe": "BOE-A-2022-23046",
+            "articulo": "art-140-d",
+            "texto": "artículo 140 d"
+          },
+          {
+            "idBoe": "BOE-A-2022-23046",
+            "articulo": "art-3",
+            "texto": "artículo 3"
+          },
+          {
+            "idBoe": "BOE-A-2022-23046",
+            "articulo": "art-124",
+            "texto": "artículo 124"
+          },
+          {
+            "idBoe": "BOE-A-2022-23046",
+            "articulo": "art-10",
+            "texto": "artículo 10"
+          },
+          {
+            "idBoe": "BOE-A-2022-23046",
+            "articulo": "art-119-d",
+            "texto": "artículo 119 d"
+          },
+          {
+            "idBoe": "BOE-A-2022-23046",
+            "articulo": "art-136-d",
+            "texto": "artículo 136 d"
+          },
+          {
+            "idBoe": "BOE-A-2022-23046",
+            "articulo": "art-4",
+            "texto": "artículo 4"
+          },
+          {
+            "idBoe": "BOE-A-2022-23046",
+            "articulo": "art-48",
+            "texto": "artículo 48"
+          }
+        ],
+        "art-22": [
+          {
+            "idBoe": "BOE-A-2022-23046",
+            "articulo": "art-119",
+            "texto": "artículo 119"
+          },
+          {
+            "idBoe": "BOE-A-2022-23046",
+            "articulo": "art-18",
+            "texto": "artículo 18"
+          }
+        ],
+        "art-23": [
+          {
+            "idBoe": "BOE-A-2022-23046",
+            "articulo": "art-49",
+            "texto": "artículo 49"
+          },
+          {
+            "idBoe": "BOE-A-2022-23046",
+            "articulo": "art-98",
+            "texto": "artículos 98"
+          },
+          {
+            "idBoe": "BOE-A-2022-23046",
+            "articulo": "art-44-d",
+            "texto": "artículo 44 d"
+          },
+          {
+            "idBoe": "BOE-A-2022-23046",
+            "articulo": "art-2",
+            "texto": "artículo 2"
+          }
+        ],
+        "art-25": [
+          {
+            "idBoe": "BOE-A-2022-23046",
+            "articulo": "art-62-d",
+            "texto": "artículo 62 d"
+          },
+          {
+            "idBoe": "BOE-A-2022-23046",
+            "articulo": "art-45-d",
+            "texto": "artículo 45 d"
+          }
+        ],
+        "art-27": [
+          {
+            "idBoe": "BOE-A-2022-23046",
+            "articulo": "art-40",
+            "texto": "artículos 40"
+          },
+          {
+            "idBoe": "BOE-A-2022-23046",
+            "articulo": "art-9-y",
+            "texto": "artículo 9 y"
+          },
+          {
+            "idBoe": "BOE-A-2022-23046",
+            "articulo": "art-9",
+            "texto": "artículo 9"
+          },
+          {
+            "idBoe": "BOE-A-2022-23046",
+            "articulo": "art-12",
+            "texto": "artículo 12"
+          },
+          {
+            "idBoe": "BOE-A-2022-23046",
+            "articulo": "art-18",
+            "texto": "artículo 18"
+          }
+        ],
+        "art-28": [
+          {
+            "idBoe": "BOE-A-2022-23046",
+            "articulo": "art-58-d",
+            "texto": "artículo 58 d"
+          },
+          {
+            "idBoe": "BOE-A-2022-23046",
+            "articulo": "art-59",
+            "texto": "artículo 59"
+          },
+          {
+            "idBoe": "BOE-A-2022-23046",
+            "articulo": "art-2",
+            "texto": "artículo 2"
+          }
+        ],
+        "art-3": [
+          {
+            "idBoe": "BOE-A-2022-23046",
+            "articulo": "art-123",
+            "texto": "artículo 123"
+          },
+          {
+            "idBoe": "BOE-A-2022-23046",
+            "articulo": "art-139-d",
+            "texto": "artículo 139 d"
+          },
+          {
+            "idBoe": "BOE-A-2022-23046",
+            "articulo": "art-140-d",
+            "texto": "artículo 140 d"
+          },
+          {
+            "idBoe": "BOE-A-2022-23046",
+            "articulo": "art-9",
+            "texto": "artículo 9"
+          }
+        ],
+        "art-30": [
+          {
+            "idBoe": "BOE-A-2022-23046",
+            "articulo": "art-59",
+            "texto": "artículo 59"
+          }
+        ],
+        "art-31": [
+          {
+            "idBoe": "BOE-A-2022-23046",
+            "articulo": "art-3",
+            "texto": "artículo 3"
+          },
+          {
+            "idBoe": "BOE-A-2022-23046",
+            "articulo": "art-9",
+            "texto": "artículo 9"
+          },
+          {
+            "idBoe": "BOE-A-2022-23046",
+            "articulo": "art-10",
+            "texto": "artículo 10"
+          },
+          {
+            "idBoe": "BOE-A-2022-23046",
+            "articulo": "art-14",
+            "texto": "artículo 14"
+          },
+          {
+            "idBoe": "BOE-A-2022-23046",
+            "articulo": "art-32",
+            "texto": "artículo 32"
+          }
+        ],
+        "art-32": [
+          {
+            "idBoe": "BOE-A-2022-23046",
+            "articulo": "art-30",
+            "texto": "artículo 30"
+          },
+          {
+            "idBoe": "BOE-A-2022-23046",
+            "articulo": "art-31",
+            "texto": "artículo 31"
+          }
+        ],
+        "art-4": [
+          {
+            "idBoe": "BOE-A-2022-23046",
+            "articulo": "art-135-d",
+            "texto": "artículo 135 d"
+          }
+        ],
+        "art-5": [
+          {
+            "idBoe": "BOE-A-2022-23046",
+            "articulo": "art-124-d",
+            "texto": "artículo 124 d"
+          },
+          {
+            "idBoe": "BOE-A-2022-23046",
+            "articulo": "art-106",
+            "texto": "artículo 106"
+          },
+          {
+            "idBoe": "BOE-A-2022-23046",
+            "articulo": "art-124",
+            "texto": "artículo 124"
+          },
+          {
+            "idBoe": "BOE-A-2022-23046",
+            "articulo": "art-106-d",
+            "texto": "artículo 106 d"
+          },
+          {
+            "idBoe": "BOE-A-2022-23046",
+            "articulo": "art-6-y",
+            "texto": "artículos 6 y"
+          }
+        ],
+        "art-6": [
+          {
+            "idBoe": "BOE-A-2022-23046",
+            "articulo": "art-126-d",
+            "texto": "artículo 126 d"
+          },
+          {
+            "idBoe": "BOE-A-2022-23046",
+            "articulo": "art-126",
+            "texto": "artículos 126"
+          }
+        ],
+        "art-7": [
+          {
+            "idBoe": "BOE-A-2022-23046",
+            "articulo": "art-3",
+            "texto": "artículo 3"
+          }
+        ],
+        "art-8": [
+          {
+            "idBoe": "BOE-A-2022-23046",
+            "articulo": "art-8-d",
+            "texto": "artículo 8 d"
+          },
+          {
+            "idBoe": "BOE-A-2022-23046",
+            "articulo": "art-12-d",
+            "texto": "artículo 12 d"
+          }
+        ],
+        "art-9": [
+          {
+            "idBoe": "BOE-A-2022-23046",
+            "articulo": "art-63",
+            "texto": "artículo 63"
+          },
+          {
+            "idBoe": "BOE-A-2022-23046",
+            "articulo": "art-37-d",
+            "texto": "artículo 37 d"
+          }
+        ]
+      }
+    },
+    "BOE-A-1992-24855": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-10": [
+          {
+            "idBoe": "BOE-A-1992-24855",
+            "articulo": "art-27",
+            "texto": "artículo 27"
+          }
+        ],
+        "art-11": [
+          {
+            "idBoe": "BOE-A-1992-24855",
+            "articulo": "art-5-d",
+            "texto": "artículo 5 d"
+          }
+        ],
+        "art-12": [
+          {
+            "idBoe": "BOE-A-1992-24855",
+            "articulo": "art-37",
+            "texto": "artículo 37"
+          }
+        ],
+        "art-2": [
+          {
+            "idBoe": "BOE-A-1992-24855",
+            "articulo": "art-119-d",
+            "texto": "artículo 119 d"
+          }
+        ],
+        "art-3": [
+          {
+            "idBoe": "BOE-A-1992-24855",
+            "articulo": "art-1-d",
+            "texto": "artículo 1 d"
+          }
+        ],
+        "art-4": [
+          {
+            "idBoe": "BOE-A-1992-24855",
+            "articulo": "art-3",
+            "texto": "artículo 3"
+          }
+        ],
+        "art-5": [
+          {
+            "idBoe": "BOE-A-1992-24855",
+            "articulo": "art-1-d",
+            "texto": "artículo 1 d"
+          },
+          {
+            "idBoe": "BOE-A-1992-24855",
+            "articulo": "art-3-d",
+            "texto": "artículo 3 d"
+          }
+        ],
+        "art-7": [
+          {
+            "idBoe": "BOE-A-1992-24855",
+            "articulo": "art-3-y",
+            "texto": "artículo 3 y"
+          },
+          {
+            "idBoe": "BOE-A-1992-24855",
+            "articulo": "art-3",
+            "texto": "artículo 3"
+          }
+        ]
+      }
+    },
+    "BOE-A-2015-12778": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-16": [
+          {
+            "idBoe": "BOE-A-2015-12778",
+            "articulo": "art-16-d",
+            "texto": "artículo 16 d"
+          }
+        ],
+        "art-19": [
+          {
+            "idBoe": "BOE-A-2015-12778",
+            "articulo": "art-18",
+            "texto": "artículo 18"
+          },
+          {
+            "idBoe": "BOE-A-2015-12778",
+            "articulo": "art-31",
+            "texto": "artículo 31"
+          }
+        ]
+      }
+    },
+    "BOE-A-2013-10218": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-12": [
+          {
+            "idBoe": "BOE-A-2013-10218",
+            "articulo": "art-16-d",
+            "texto": "artículo 16 d"
+          }
+        ],
+        "art-15": [
+          {
+            "idBoe": "BOE-A-2013-10218",
+            "articulo": "art-31",
+            "texto": "artículo 31"
+          }
+        ],
+        "art-18": [
+          {
+            "idBoe": "BOE-A-2013-10218",
+            "articulo": "art-3",
+            "texto": "artículo 3"
+          }
+        ]
+      }
+    },
+    "BOE-A-2011-12721": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-13": [
+          {
+            "idBoe": "BOE-A-2011-12721",
+            "articulo": "art-16-d",
+            "texto": "artículo 16 d"
+          }
+        ],
+        "art-16": [
+          {
+            "idBoe": "BOE-A-2011-12721",
+            "articulo": "art-31",
+            "texto": "artículo 31"
+          }
+        ]
+      }
+    },
+    "BOE-A-2015-12777": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-12": [
+          {
+            "idBoe": "BOE-A-2015-12777",
+            "articulo": "art-16-d",
+            "texto": "artículo 16 d"
+          }
+        ],
+        "art-15": [
+          {
+            "idBoe": "BOE-A-2015-12777",
+            "articulo": "art-14",
+            "texto": "artículo 14"
+          },
+          {
+            "idBoe": "BOE-A-2015-12777",
+            "articulo": "art-31",
+            "texto": "artículo 31"
+          }
+        ],
+        "art-18": [
+          {
+            "idBoe": "BOE-A-2015-12777",
+            "articulo": "art-3",
+            "texto": "artículo 3"
+          }
+        ]
+      }
+    },
+    "BOE-A-2010-13564": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-20": [
+          {
+            "idBoe": "BOE-A-2010-13564",
+            "articulo": "art-16-d",
+            "texto": "artículo 16 d"
+          }
+        ],
+        "art-23": [
+          {
+            "idBoe": "BOE-A-2010-13564",
+            "articulo": "art-31",
+            "texto": "artículo 31"
+          }
+        ],
+        "art-24": [
+          {
+            "idBoe": "BOE-A-2010-13564",
+            "articulo": "art-8-d",
+            "texto": "artículo 8 d"
+          }
+        ]
+      }
+    },
+    "BOE-A-2011-12632": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-17": [
+          {
+            "idBoe": "BOE-A-2011-12632",
+            "articulo": "art-16-d",
+            "texto": "artículo 16 d"
+          }
+        ],
+        "art-20": [
+          {
+            "idBoe": "BOE-A-2011-12632",
+            "articulo": "art-31",
+            "texto": "artículo 31"
+          }
+        ],
+        "art-21": [
+          {
+            "idBoe": "BOE-A-2011-12632",
+            "articulo": "art-7-d",
+            "texto": "artículo 7 d"
+          }
+        ]
+      }
+    },
+    "BOE-A-2019-15228": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-10": [
+          {
+            "idBoe": "BOE-A-2019-15228",
+            "articulo": "art-15-d",
+            "texto": "artículo 15 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-15228",
+            "articulo": "art-14-d",
+            "texto": "artículo 14 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-15228",
+            "articulo": "art-69-d",
+            "texto": "artículo 69 d"
+          }
+        ],
+        "art-11": [
+          {
+            "idBoe": "BOE-A-2019-15228",
+            "articulo": "art-14",
+            "texto": "artículo 14"
+          }
+        ],
+        "art-12": [
+          {
+            "idBoe": "BOE-A-2019-15228",
+            "articulo": "art-3",
+            "texto": "artículo 3"
+          }
+        ],
+        "art-13": [
+          {
+            "idBoe": "BOE-A-2019-15228",
+            "articulo": "art-3-d",
+            "texto": "artículo 3 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-15228",
+            "articulo": "art-22-y",
+            "texto": "artículos 22 y"
+          }
+        ],
+        "art-14": [
+          {
+            "idBoe": "BOE-A-2019-15228",
+            "articulo": "art-13-y",
+            "texto": "artículos 13 y"
+          },
+          {
+            "idBoe": "BOE-A-2019-15228",
+            "articulo": "art-13",
+            "texto": "artículo 13"
+          },
+          {
+            "idBoe": "BOE-A-2019-15228",
+            "articulo": "art-12-y",
+            "texto": "artículo 12 y"
+          },
+          {
+            "idBoe": "BOE-A-2019-15228",
+            "articulo": "art-12",
+            "texto": "artículo 12"
+          }
+        ],
+        "art-15": [
+          {
+            "idBoe": "BOE-A-2019-15228",
+            "articulo": "art-28",
+            "texto": "artículo 28"
+          },
+          {
+            "idBoe": "BOE-A-2019-15228",
+            "articulo": "art-13-y",
+            "texto": "artículo 13 y"
+          }
+        ],
+        "art-18": [
+          {
+            "idBoe": "BOE-A-2019-15228",
+            "articulo": "art-20",
+            "texto": "artículo 20"
+          },
+          {
+            "idBoe": "BOE-A-2019-15228",
+            "articulo": "art-21",
+            "texto": "artículo 21"
+          },
+          {
+            "idBoe": "BOE-A-2019-15228",
+            "articulo": "art-19-d",
+            "texto": "artículo 19 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-15228",
+            "articulo": "art-27",
+            "texto": "artículo 27"
+          },
+          {
+            "idBoe": "BOE-A-2019-15228",
+            "articulo": "art-28-y",
+            "texto": "artículo 28 y"
+          },
+          {
+            "idBoe": "BOE-A-2019-15228",
+            "articulo": "art-26",
+            "texto": "artículo 26"
+          },
+          {
+            "idBoe": "BOE-A-2019-15228",
+            "articulo": "art-29",
+            "texto": "artículo 29"
+          },
+          {
+            "idBoe": "BOE-A-2019-15228",
+            "articulo": "art-25",
+            "texto": "artículo 25"
+          }
+        ],
+        "art-2": [
+          {
+            "idBoe": "BOE-A-2019-15228",
+            "articulo": "art-21",
+            "texto": "artículo 21"
+          }
+        ],
+        "art-20": [
+          {
+            "idBoe": "BOE-A-2019-15228",
+            "articulo": "art-21",
+            "texto": "artículo 21"
+          }
+        ],
+        "art-21": [
+          {
+            "idBoe": "BOE-A-2019-15228",
+            "articulo": "art-2-y",
+            "texto": "artículo 2 y"
+          }
+        ],
+        "art-22": [
+          {
+            "idBoe": "BOE-A-2019-15228",
+            "articulo": "art-9",
+            "texto": "artículo 9"
+          }
+        ],
+        "art-23": [
+          {
+            "idBoe": "BOE-A-2019-15228",
+            "articulo": "art-9",
+            "texto": "artículo 9"
+          }
+        ],
+        "art-24": [
+          {
+            "idBoe": "BOE-A-2019-15228",
+            "articulo": "art-21-d",
+            "texto": "artículo 21 d"
+          }
+        ],
+        "art-31": [
+          {
+            "idBoe": "BOE-A-2019-15228",
+            "articulo": "art-14",
+            "texto": "artículo 14"
+          }
+        ],
+        "art-32": [
+          {
+            "idBoe": "BOE-A-2019-15228",
+            "articulo": "art-10",
+            "texto": "artículo 10"
+          }
+        ],
+        "art-9": [
+          {
+            "idBoe": "BOE-A-2019-15228",
+            "articulo": "art-3-d",
+            "texto": "artículo 3 d"
+          }
+        ]
+      }
+    },
+    "BOE-A-2024-11776": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-11": [
+          {
+            "idBoe": "BOE-A-2024-11776",
+            "articulo": "art-637",
+            "texto": "artículo 637"
+          },
+          {
+            "idBoe": "BOE-A-2024-11776",
+            "articulo": "art-666",
+            "texto": "artículo 666"
+          },
+          {
+            "idBoe": "BOE-A-2024-11776",
+            "articulo": "art-786-d",
+            "texto": "artículo 786 d"
+          },
+          {
+            "idBoe": "BOE-A-2024-11776",
+            "articulo": "art-130",
+            "texto": "artículo 130"
+          }
+        ],
+        "art-12": [
+          {
+            "idBoe": "BOE-A-2024-11776",
+            "articulo": "art-102-d",
+            "texto": "artículo 102 d"
+          }
+        ],
+        "art-13": [
+          {
+            "idBoe": "BOE-A-2024-11776",
+            "articulo": "art-45",
+            "texto": "artículos 45"
+          }
+        ],
+        "art-2": [
+          {
+            "idBoe": "BOE-A-2024-11776",
+            "articulo": "art-1",
+            "texto": "artículo 1"
+          },
+          {
+            "idBoe": "BOE-A-2024-11776",
+            "articulo": "art-3-d",
+            "texto": "artículo 3 d"
+          },
+          {
+            "idBoe": "BOE-A-2024-11776",
+            "articulo": "art-2-y",
+            "texto": "artículos 2 y"
+          }
+        ],
+        "art-4": [
+          {
+            "idBoe": "BOE-A-2024-11776",
+            "articulo": "art-163-d",
+            "texto": "artículo 163 d"
+          },
+          {
+            "idBoe": "BOE-A-2024-11776",
+            "articulo": "art-267-d",
+            "texto": "artículo 267 d"
+          },
+          {
+            "idBoe": "BOE-A-2024-11776",
+            "articulo": "art-8",
+            "texto": "artículo 8"
+          }
+        ],
+        "art-5": [
+          {
+            "idBoe": "BOE-A-2024-11776",
+            "articulo": "art-8",
+            "texto": "artículo 8"
+          }
+        ],
+        "art-8": [
+          {
+            "idBoe": "BOE-A-2024-11776",
+            "articulo": "art-1",
+            "texto": "artículo 1"
+          },
+          {
+            "idBoe": "BOE-A-2024-11776",
+            "articulo": "art-47-y",
+            "texto": "artículos 47 y"
+          }
+        ],
+        "art-9": [
+          {
+            "idBoe": "BOE-A-2024-11776",
+            "articulo": "art-11-d",
+            "texto": "artículo 11 d"
+          }
+        ]
+      }
+    },
+    "BOE-A-2024-26931": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-2": [
+          {
+            "idBoe": "BOE-A-2024-26931",
+            "articulo": "art-3",
+            "texto": "artículo 3"
+          }
+        ],
+        "art-4": [
+          {
+            "idBoe": "BOE-A-2024-26931",
+            "articulo": "art-2-d",
+            "texto": "artículo 2 d"
+          },
+          {
+            "idBoe": "BOE-A-2024-26931",
+            "articulo": "art-3-d",
+            "texto": "artículo 3 d"
+          }
+        ],
+        "art-6": [
+          {
+            "idBoe": "BOE-A-2024-26931",
+            "articulo": "art-2",
+            "texto": "artículo 2"
+          },
+          {
+            "idBoe": "BOE-A-2024-26931",
+            "articulo": "art-9",
+            "texto": "artículo 9"
+          }
+        ],
+        "art-7": [
+          {
+            "idBoe": "BOE-A-2024-26931",
+            "articulo": "art-6",
+            "texto": "artículo 6"
+          },
+          {
+            "idBoe": "BOE-A-2024-26931",
+            "articulo": "art-12-d",
+            "texto": "artículo 12 d"
+          },
+          {
+            "idBoe": "BOE-A-2024-26931",
+            "articulo": "art-13-d",
+            "texto": "artículo 13 d"
+          }
+        ]
+      }
+    },
+    "BOE-A-2026-15030": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-17": [
+          {
+            "idBoe": "BOE-A-2026-15030",
+            "articulo": "art-19-y",
+            "texto": "artículo 19 y"
+          },
+          {
+            "idBoe": "BOE-A-2026-15030",
+            "articulo": "art-27",
+            "texto": "artículo 27"
+          }
+        ],
+        "art-19": [
+          {
+            "idBoe": "BOE-A-2026-15030",
+            "articulo": "art-18",
+            "texto": "artículo 18"
+          },
+          {
+            "idBoe": "BOE-A-2026-15030",
+            "articulo": "art-23",
+            "texto": "artículo 23"
+          },
+          {
+            "idBoe": "BOE-A-2026-15030",
+            "articulo": "art-5",
+            "texto": "artículo 5"
+          },
+          {
+            "idBoe": "BOE-A-2026-15030",
+            "articulo": "art-59",
+            "texto": "artículo 59"
+          },
+          {
+            "idBoe": "BOE-A-2026-15030",
+            "articulo": "art-27",
+            "texto": "artículo 27"
+          }
+        ],
+        "art-2": [
+          {
+            "idBoe": "BOE-A-2026-15030",
+            "articulo": "art-3",
+            "texto": "artículo 3"
+          }
+        ],
+        "art-21": [
+          {
+            "idBoe": "BOE-A-2026-15030",
+            "articulo": "art-19",
+            "texto": "artículo 19"
+          }
+        ],
+        "art-22": [
+          {
+            "idBoe": "BOE-A-2026-15030",
+            "articulo": "art-19",
+            "texto": "artículo 19"
+          },
+          {
+            "idBoe": "BOE-A-2026-15030",
+            "articulo": "art-19-e",
+            "texto": "artículo 19 e"
+          }
+        ],
+        "art-27": [
+          {
+            "idBoe": "BOE-A-2026-15030",
+            "articulo": "art-23",
+            "texto": "artículo 23"
+          }
+        ],
+        "art-30": [
+          {
+            "idBoe": "BOE-A-2026-15030",
+            "articulo": "art-2",
+            "texto": "artículo 2"
+          },
+          {
+            "idBoe": "BOE-A-2026-15030",
+            "articulo": "art-23",
+            "texto": "artículo 23"
+          },
+          {
+            "idBoe": "BOE-A-2026-15030",
+            "articulo": "art-59",
+            "texto": "artículo 59"
+          },
+          {
+            "idBoe": "BOE-A-2026-15030",
+            "articulo": "art-64",
+            "texto": "artículo 64"
+          }
+        ],
+        "art-32": [
+          {
+            "idBoe": "BOE-A-2026-15030",
+            "articulo": "art-30",
+            "texto": "artículo 30"
+          },
+          {
+            "idBoe": "BOE-A-2026-15030",
+            "articulo": "art-34",
+            "texto": "artículos 34"
+          },
+          {
+            "idBoe": "BOE-A-2026-15030",
+            "articulo": "art-69",
+            "texto": "artículo 69"
+          }
+        ],
+        "art-33": [
+          {
+            "idBoe": "BOE-A-2026-15030",
+            "articulo": "art-32",
+            "texto": "artículo 32"
+          }
+        ],
+        "art-45": [
+          {
+            "idBoe": "BOE-A-2026-15030",
+            "articulo": "art-68-y",
+            "texto": "artículo 68 y"
+          }
+        ],
+        "art-47": [
+          {
+            "idBoe": "BOE-A-2026-15030",
+            "articulo": "art-32",
+            "texto": "artículo 32"
+          },
+          {
+            "idBoe": "BOE-A-2026-15030",
+            "articulo": "art-49",
+            "texto": "artículo 49"
+          },
+          {
+            "idBoe": "BOE-A-2026-15030",
+            "articulo": "art-51",
+            "texto": "artículo 51"
+          }
+        ],
+        "art-5": [
+          {
+            "idBoe": "BOE-A-2026-15030",
+            "articulo": "art-9",
+            "texto": "artículo 9"
+          },
+          {
+            "idBoe": "BOE-A-2026-15030",
+            "articulo": "art-12-y",
+            "texto": "artículo 12 y"
+          },
+          {
+            "idBoe": "BOE-A-2026-15030",
+            "articulo": "art-8",
+            "texto": "artículo 8"
+          }
+        ],
+        "art-58": [
+          {
+            "idBoe": "BOE-A-2026-15030",
+            "articulo": "art-56-d",
+            "texto": "artículo 56 d"
+          }
+        ],
+        "art-59": [
+          {
+            "idBoe": "BOE-A-2026-15030",
+            "articulo": "art-19-l",
+            "texto": "artículo 19 l"
+          }
+        ],
+        "art-68": [
+          {
+            "idBoe": "BOE-A-2026-15030",
+            "articulo": "art-66-y",
+            "texto": "artículos 66 y"
+          }
+        ],
+        "art-69": [
+          {
+            "idBoe": "BOE-A-2026-15030",
+            "articulo": "art-67",
+            "texto": "artículo 67"
+          }
+        ],
+        "art-8": [
+          {
+            "idBoe": "BOE-A-2026-15030",
+            "articulo": "art-6",
+            "texto": "artículo 6"
+          },
+          {
+            "idBoe": "BOE-A-2026-15030",
+            "articulo": "art-5",
+            "texto": "artículo 5"
+          }
+        ]
+      }
+    },
+    "BOE-A-2001-24965": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-1": [
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-7-q",
+            "texto": "artículo 7 q"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-8",
+            "texto": "artículo 8"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-14-c",
+            "texto": "artículo 14 c"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-31",
+            "texto": "artículo 31"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-46",
+            "texto": "artículo 46"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-55-q",
+            "texto": "artículo 55 q"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-36",
+            "texto": "artículo 36"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-70-e",
+            "texto": "artículo 70 e"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-46-d",
+            "texto": "artículo 46 d"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-80-c",
+            "texto": "artículo 80 c"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-85-d",
+            "texto": "artículo 85 d"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-83-q",
+            "texto": "artículo 83 q"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-83",
+            "texto": "Artículo 83"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-55",
+            "texto": "artículo 55"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-76",
+            "texto": "artículo 76"
+          }
+        ],
+        "art-10": [
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-19-q",
+            "texto": "artículo 19 q"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-14",
+            "texto": "artículo 14"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-17",
+            "texto": "artículo 17"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-20",
+            "texto": "artículo 20"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-22-q",
+            "texto": "artículo 22 q"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-21-bis",
+            "texto": "artículo 21 bis"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-25-q",
+            "texto": "artículo 25 q"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-27",
+            "texto": "artículo 27"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-55",
+            "texto": "artículo 55"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-29",
+            "texto": "artículo 29"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-19-d",
+            "texto": "artículo 19 d"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-25-d",
+            "texto": "artículo 25 d"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-32",
+            "texto": "artículo 32"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-42-q",
+            "texto": "artículo 42 q"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-51",
+            "texto": "artículo 51"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-58-bis",
+            "texto": "artículo 58 bis"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-59",
+            "texto": "artículo 59"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-8",
+            "texto": "artículo 8"
+          }
+        ],
+        "art-100": [
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-18-c",
+            "texto": "artículo 18 c"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-275-bis-d",
+            "texto": "artículo 275 bis d"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-19-bis-c",
+            "texto": "artículo 19 bis c"
+          }
+        ],
+        "art-101": [
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-296-a",
+            "texto": "artículos 296 a"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-313-a",
+            "texto": "artículos 313 a"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-319",
+            "texto": "artículos 319"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-313",
+            "texto": "artículos 313"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-314",
+            "texto": "Artículo 314"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-315",
+            "texto": "Artículo 315"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-316",
+            "texto": "Artículo 316"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-317",
+            "texto": "Artículo 317"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-318",
+            "texto": "Artículo 318"
+          }
+        ],
+        "art-102": [
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-322-a",
+            "texto": "artículo 322 a"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-322",
+            "texto": "artículos 322"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-58-y",
+            "texto": "artículos 58 y"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-323",
+            "texto": "Artículo 323"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-42",
+            "texto": "artículo 42"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-324",
+            "texto": "Artículo 324"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-325",
+            "texto": "Artículo 325"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-326",
+            "texto": "Artículo 326"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-327-p",
+            "texto": "artículo 327 p"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-327",
+            "texto": "Artículo 327"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-38",
+            "texto": "artículo 38"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-34-d",
+            "texto": "artículo 34 d"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-328",
+            "texto": "Artículo 328"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-329",
+            "texto": "Artículo 329"
+          }
+        ],
+        "art-104": [
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-18-d",
+            "texto": "artículo 18 d"
+          }
+        ],
+        "art-105": [
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-275-bis",
+            "texto": "artículo 275 bis"
+          }
+        ],
+        "art-108": [
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-3-d",
+            "texto": "artículos 3 d"
+          }
+        ],
+        "art-11": [
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-65",
+            "texto": "Artículo 65"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-66",
+            "texto": "Artículo 66"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-67",
+            "texto": "Artículo 67"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-55",
+            "texto": "artículo 55"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-10-d",
+            "texto": "artículo 10 d"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-71-d",
+            "texto": "artículo 71 d"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-68",
+            "texto": "Artículo 68"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-9",
+            "texto": "artículo 9"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-69",
+            "texto": "Artículo 69"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-70",
+            "texto": "Artículo 70"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-71",
+            "texto": "Artículo 71"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-72",
+            "texto": "Artículo 72"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-74-d",
+            "texto": "artículo 74 d"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-73",
+            "texto": "Artículo 73"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-14-d",
+            "texto": "artículo 14 d"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-70-d",
+            "texto": "artículo 70 d"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-74",
+            "texto": "Artículo 74"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-75",
+            "texto": "Artículo 75"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-67-d",
+            "texto": "artículo 67 d"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-76",
+            "texto": "Artículo 76"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-33-d",
+            "texto": "artículo 33 d"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-21-d",
+            "texto": "artículo 21 d"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-75-d",
+            "texto": "artículo 75 d"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-77",
+            "texto": "Artículo 77"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-21-bis-d",
+            "texto": "artículo 21 bis d"
+          }
+        ],
+        "art-111-bis": [
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-9-d",
+            "texto": "artículo 9 d"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-10-d",
+            "texto": "artículo 10 d"
+          }
+        ],
+        "art-112": [
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-10",
+            "texto": "artículo 10"
+          }
+        ],
+        "art-114": [
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-79-bis-d",
+            "texto": "artículo 79 bis d"
+          }
+        ],
+        "art-115": [
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-17-bis-a",
+            "texto": "artículo 17 bis a"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-17-bis",
+            "texto": "Artículo 17 bis"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-17-d",
+            "texto": "artículo 17 d"
+          }
+        ],
+        "art-116": [
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-9",
+            "texto": "artículos 9"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-52-d",
+            "texto": "artículo 52 d"
+          }
+        ],
+        "art-12": [
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-32-d",
+            "texto": "artículo 32 d"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-107-d",
+            "texto": "artículo 107 d"
+          }
+        ],
+        "art-13": [
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-3",
+            "texto": "artículo 3"
+          }
+        ],
+        "art-14": [
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-73-q",
+            "texto": "artículo 73 q"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-73-d",
+            "texto": "artículo 73 d"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-27",
+            "texto": "artículo 27"
+          }
+        ],
+        "art-15": [
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-5",
+            "texto": "artículo 5"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-6",
+            "texto": "artículo 6"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-14-d",
+            "texto": "artículo 14 d"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-11",
+            "texto": "artículo 11"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-118-d",
+            "texto": "artículo 118 d"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-6-d",
+            "texto": "artículo 6 d"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-7-d",
+            "texto": "artículo 7 d"
+          }
+        ],
+        "art-17": [
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-75-y",
+            "texto": "artículo 75 y"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-9-d",
+            "texto": "artículo 9 d"
+          }
+        ],
+        "art-18": [
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-17-d",
+            "texto": "artículo 17 d"
+          }
+        ],
+        "art-19": [
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-45-d",
+            "texto": "artículo 45 d"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-42-y",
+            "texto": "artículos 42 y"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-20",
+            "texto": "artículo 20"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-5-d",
+            "texto": "artículo 5 d"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-17-y",
+            "texto": "artículos 17 y"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-17-d",
+            "texto": "artículo 17 d"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-18-d",
+            "texto": "artículo 18 d"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-16",
+            "texto": "artículo 16"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-93-y",
+            "texto": "artículos 93 y"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-93-d",
+            "texto": "artículo 93 d"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-94-d",
+            "texto": "artículo 94 d"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-50-d",
+            "texto": "artículo 50 d"
+          }
+        ],
+        "art-2": [
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-9-q",
+            "texto": "artículo 9 q"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-9",
+            "texto": "Artículo 9"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-22-d",
+            "texto": "artículo 22 d"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-10-q",
+            "texto": "artículo 10 q"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-10",
+            "texto": "Artículo 10"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-11-q",
+            "texto": "artículo 11 q"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-42-d",
+            "texto": "artículo 42 d"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-12-q",
+            "texto": "artículo 12 q"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-12-d",
+            "texto": "artículo 12 d"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-20-bis-d",
+            "texto": "artículo 20 bis d"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-34-d",
+            "texto": "artículo 34 d"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-13",
+            "texto": "artículo 13"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-5",
+            "texto": "artículo 5"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-20-q",
+            "texto": "artículo 20 q"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-16",
+            "texto": "artículo 16"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-23-q",
+            "texto": "artículo 23 q"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-23",
+            "texto": "Artículo 23"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-28",
+            "texto": "artículo 28"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-26-o",
+            "texto": "artículo 26 o"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-127-bis-d",
+            "texto": "artículo 127 bis d"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-33-q",
+            "texto": "artículo 33 q"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-33",
+            "texto": "Artículo 33"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-36",
+            "texto": "artículo 36"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-11",
+            "texto": "artículo 11"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-107-d",
+            "texto": "artículo 107 d"
+          }
+        ],
+        "art-20": [
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-22-d",
+            "texto": "artículo 22 d"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-22",
+            "texto": "artículo 22"
+          }
+        ],
+        "art-21": [
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-33-d",
+            "texto": "artículo 33 d"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-51",
+            "texto": "artículos 51"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-21-d",
+            "texto": "artículo 21 d"
+          }
+        ],
+        "art-22": [
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-9-d",
+            "texto": "artículo 9 d"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-15-d",
+            "texto": "artículo 15 d"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-3",
+            "texto": "artículo 3"
+          }
+        ],
+        "art-23": [
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-117-d",
+            "texto": "artículo 117 d"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-73-d",
+            "texto": "artículo 73 d"
+          }
+        ],
+        "art-24": [
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-36",
+            "texto": "artículo 36"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-38-d",
+            "texto": "artículo 38 d"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-38",
+            "texto": "artículo 38"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-47-d",
+            "texto": "artículo 47 d"
+          }
+        ],
+        "art-25": [
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-12-d",
+            "texto": "artículo 12 d"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-23-d",
+            "texto": "artículo 23 d"
+          }
+        ],
+        "art-26": [
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-9-d",
+            "texto": "artículo 9 d"
+          }
+        ],
+        "art-27": [
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-4",
+            "texto": "artículos 4"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-7",
+            "texto": "Artículo 7"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-10",
+            "texto": "Artículo 10"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-9",
+            "texto": "artículo 9"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-9-bis",
+            "texto": "Artículo 9 bis"
+          }
+        ],
+        "art-28": [
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-42-d",
+            "texto": "artículo 42 d"
+          }
+        ],
+        "art-29": [
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-9-d",
+            "texto": "artículo 9 d"
+          }
+        ],
+        "art-3": [
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-24-d",
+            "texto": "artículo 24 d"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-64-d",
+            "texto": "artículo 64 d"
+          }
+        ],
+        "art-30": [
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-43",
+            "texto": "artículo 43"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-105",
+            "texto": "artículo 105"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-105-q",
+            "texto": "artículo 105 q"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-123",
+            "texto": "artículo 123"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-130",
+            "texto": "artículo 130"
+          }
+        ],
+        "art-32": [
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-5",
+            "texto": "artículo 5"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-4-s",
+            "texto": "artículo 4 s"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-4",
+            "texto": "artículo 4"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-1",
+            "texto": "artículo 1"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-6-s",
+            "texto": "artículo 6 s"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-6",
+            "texto": "artículo 6"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-7",
+            "texto": "artículo 7"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-63-d",
+            "texto": "artículo 63 d"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-8-s",
+            "texto": "artículo 8 s"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-5-d",
+            "texto": "artículo 5 d"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-9",
+            "texto": "artículo 9"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-6-d",
+            "texto": "artículo 6 d"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-7-p",
+            "texto": "artículo 7 p"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-10",
+            "texto": "artículo 10"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-14",
+            "texto": "artículo 14"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-14-y",
+            "texto": "artículo 14 y"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-16",
+            "texto": "artículo 16"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-19",
+            "texto": "artículo 19"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-20",
+            "texto": "artículo 20"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-21",
+            "texto": "artículo 21"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-24",
+            "texto": "artículo 24"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-72-d",
+            "texto": "artículo 72 d"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-26",
+            "texto": "artículo 26"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-35",
+            "texto": "artículo 35"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-36",
+            "texto": "artículo 36"
+          }
+        ],
+        "art-33": [
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-35-d",
+            "texto": "artículo 35 d"
+          }
+        ],
+        "art-34": [
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-47",
+            "texto": "artículo 47"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-25-c",
+            "texto": "artículo 25 c"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-91-d",
+            "texto": "artículo 91 d"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-126-d",
+            "texto": "artículo 126 d"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-123-d",
+            "texto": "artículo 123 d"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-131-bis-d",
+            "texto": "artículo 131 bis d"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-128",
+            "texto": "artículo 128"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-166-d",
+            "texto": "artículo 166 d"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-166",
+            "texto": "Artículo 166"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-12-d",
+            "texto": "artículo 12 d"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-174-d",
+            "texto": "artículo 174 d"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-101-d",
+            "texto": "artículo 101 d"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-175-d",
+            "texto": "artículo 175 d"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-219-d",
+            "texto": "artículo 219 d"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-216-d",
+            "texto": "artículo 216 d"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-215-d",
+            "texto": "artículo 215 d"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-222-d",
+            "texto": "artículo 222 d"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-222",
+            "texto": "Artículo 222"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-208-y",
+            "texto": "artículo 208 y"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-206",
+            "texto": "artículo 206"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-208",
+            "texto": "artículo 208"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-86-d",
+            "texto": "artículo 86 d"
+          }
+        ],
+        "art-35": [
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-21-d",
+            "texto": "artículo 21 d"
+          }
+        ],
+        "art-36": [
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-47",
+            "texto": "artículo 47"
+          }
+        ],
+        "art-37": [
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-101-d",
+            "texto": "artículo 101 d"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-101-s",
+            "texto": "artículo 101 s"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-22-d",
+            "texto": "artículo 22 d"
+          }
+        ],
+        "art-39": [
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-7-d",
+            "texto": "artículo 7 d"
+          }
+        ],
+        "art-4": [
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-24",
+            "texto": "artículo 24"
+          }
+        ],
+        "art-40": [
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-27",
+            "texto": "artículo 27"
+          }
+        ],
+        "art-42": [
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-71-d",
+            "texto": "artículo 71 d"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-71",
+            "texto": "Artículo 71"
+          }
+        ],
+        "art-43": [
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-94-d",
+            "texto": "artículo 94 d"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-48-d",
+            "texto": "artículo 48 d"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-72-d",
+            "texto": "artículo 72 d"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-96-d",
+            "texto": "artículo 96 d"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-96",
+            "texto": "Artículo 96"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-93-d",
+            "texto": "artículo 93 d"
+          }
+        ],
+        "art-47": [
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-29",
+            "texto": "artículo 29"
+          }
+        ],
+        "art-49": [
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-25-d",
+            "texto": "artículo 25 d"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-29",
+            "texto": "artículo 29"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-15",
+            "texto": "artículos 15"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-103-d",
+            "texto": "artículo 103 d"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-2-y",
+            "texto": "artículos 2 y"
+          }
+        ],
+        "art-5": [
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-9-q",
+            "texto": "artículo 9 q"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-101",
+            "texto": "artículos 101"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-99-d",
+            "texto": "artículo 99 d"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-155-d",
+            "texto": "artículo 155 d"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-104-d",
+            "texto": "artículo 104 d"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-34-q",
+            "texto": "artículo 34 q"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-34",
+            "texto": "Artículo 34"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-75",
+            "texto": "artículo 75"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-147-d",
+            "texto": "artículo 147 d"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-9",
+            "texto": "artículo 9"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-79-u",
+            "texto": "artículo 79 u"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-140-bis-d",
+            "texto": "artículo 140 bis d"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-84-q",
+            "texto": "artículo 84 q"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-84",
+            "texto": "Artículo 84"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-70",
+            "texto": "artículos 70"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-68",
+            "texto": "artículo 68"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-21",
+            "texto": "artículos 21"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-26",
+            "texto": "artículo 26"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-87-q",
+            "texto": "artículo 87 q"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-91",
+            "texto": "artículo 91"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-119",
+            "texto": "Artículo 119"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-84-d",
+            "texto": "artículo 84 d"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-106-d",
+            "texto": "artículo 106 d"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-21-d",
+            "texto": "artículo 21 d"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-25-e",
+            "texto": "artículo 25 e"
+          }
+        ],
+        "art-50": [
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-29-d",
+            "texto": "artículo 29 d"
+          }
+        ],
+        "art-52": [
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-64",
+            "texto": "artículo 64"
+          }
+        ],
+        "art-53": [
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-99-d",
+            "texto": "artículo 99 d"
+          }
+        ],
+        "art-54": [
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-5-d",
+            "texto": "artículo 5 d"
+          }
+        ],
+        "art-55": [
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-38-d",
+            "texto": "artículo 38 d"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-59-d",
+            "texto": "artículo 59 d"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-41-d",
+            "texto": "artículo 41 d"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-11",
+            "texto": "artículo 11"
+          }
+        ],
+        "art-57": [
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-25",
+            "texto": "artículo 25"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-38",
+            "texto": "artículo 38"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-63",
+            "texto": "artículo 63"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-83",
+            "texto": "artículo 83"
+          }
+        ],
+        "art-58": [
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-2-d",
+            "texto": "artículo 2 d"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-4",
+            "texto": "artículo 4"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-2",
+            "texto": "artículo 2"
+          }
+        ],
+        "art-59": [
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-6-d",
+            "texto": "artículo 6 d"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-50-d",
+            "texto": "artículo 50 d"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-50",
+            "texto": "Artículo 50"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-11-d",
+            "texto": "artículo 11 d"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-9",
+            "texto": "artículos 9"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-61-d",
+            "texto": "artículo 61 d"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-61",
+            "texto": "artículo 61"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-99",
+            "texto": "artículo 99"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-95-d",
+            "texto": "artículo 95 d"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-95",
+            "texto": "artículo 95"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-129",
+            "texto": "artículo 129"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-130-d",
+            "texto": "artículo 130 d"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-153-d",
+            "texto": "artículo 153 d"
+          }
+        ],
+        "art-6": [
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-14",
+            "texto": "artículo 14"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-31-q",
+            "texto": "artículo 31 q"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-35",
+            "texto": "artículo 35"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-36",
+            "texto": "artículo 36"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-68",
+            "texto": "artículo 68"
+          }
+        ],
+        "art-60": [
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-153-d",
+            "texto": "artículo 153 d"
+          }
+        ],
+        "art-61": [
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-15-d",
+            "texto": "artículo 15 d"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-151-d",
+            "texto": "artículo 151 d"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-187",
+            "texto": "artículo 187"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-198",
+            "texto": "artículo 198"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-196-d",
+            "texto": "artículo 196 d"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-2",
+            "texto": "artículo 2"
+          }
+        ],
+        "art-62": [
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-10-d",
+            "texto": "artículo 10 d"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-10",
+            "texto": "Artículo 10"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-6-o",
+            "texto": "artículo 6 o"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-6-d",
+            "texto": "artículo 6 d"
+          }
+        ],
+        "art-63": [
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-20-d",
+            "texto": "artículo 20 d"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-20",
+            "texto": "Artículo 20"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-50-d",
+            "texto": "artículo 50 d"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-21",
+            "texto": "artículo 21"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-22-d",
+            "texto": "artículo 22 d"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-24-d",
+            "texto": "artículo 24 d"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-57-d",
+            "texto": "artículo 57 d"
+          }
+        ],
+        "art-64": [
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-103-d",
+            "texto": "artículo 103 d"
+          }
+        ],
+        "art-65": [
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-25",
+            "texto": "artículo 25"
+          }
+        ],
+        "art-66": [
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-13-d",
+            "texto": "artículo 13 d"
+          }
+        ],
+        "art-67": [
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-3",
+            "texto": "artículo 3"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-32-d",
+            "texto": "artículo 32 d"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-32",
+            "texto": "artículo 32"
+          }
+        ],
+        "art-68": [
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-38-d",
+            "texto": "artículo 38 d"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-59-d",
+            "texto": "artículo 59 d"
+          }
+        ],
+        "art-69": [
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-113-a",
+            "texto": "Artículos 113 a"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-178",
+            "texto": "Artículo 178"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-3",
+            "texto": "Artículo 3"
+          }
+        ],
+        "art-7": [
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-60-d",
+            "texto": "artículo 60 d"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-60",
+            "texto": "Artículo 60"
+          }
+        ],
+        "art-71": [
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-65-d",
+            "texto": "artículo 65 d"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-26",
+            "texto": "artículos 26"
+          }
+        ],
+        "art-72": [
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-24-bis",
+            "texto": "artículo 24 bis"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-2-d",
+            "texto": "artículo 2 d"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-4-y",
+            "texto": "artículos 4 y"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-14",
+            "texto": "artículo 14"
+          }
+        ],
+        "art-73": [
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-2-d",
+            "texto": "artículo 2 d"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-2",
+            "texto": "Artículo 2"
+          }
+        ],
+        "art-74": [
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-5",
+            "texto": "artículo 5"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-8",
+            "texto": "artículo 8"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-5-d",
+            "texto": "artículo 5 d"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-13-d",
+            "texto": "artículo 13 d"
+          }
+        ],
+        "art-75": [
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-29-d",
+            "texto": "artículo 29 d"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-30-d",
+            "texto": "artículo 30 d"
+          }
+        ],
+        "art-76": [
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-4-d",
+            "texto": "artículo 4 d"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-4",
+            "texto": "Artículo 4"
+          }
+        ],
+        "art-77": [
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-8-d",
+            "texto": "artículo 8 d"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-8",
+            "texto": "Artículo 8"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-10-d",
+            "texto": "artículo 10 d"
+          }
+        ],
+        "art-78": [
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-29-d",
+            "texto": "artículo 29 d"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-53",
+            "texto": "artículo 53"
+          }
+        ],
+        "art-79": [
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-149",
+            "texto": "artículo 149"
+          }
+        ],
+        "art-8": [
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-51-d",
+            "texto": "artículo 51 d"
+          }
+        ],
+        "art-80": [
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-19-d",
+            "texto": "artículo 19 d"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-16-d",
+            "texto": "artículo 16 d"
+          }
+        ],
+        "art-81": [
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-7-d",
+            "texto": "artículo 7 d"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-7",
+            "texto": "Artículo 7"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-32-d",
+            "texto": "artículo 32 d"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-32",
+            "texto": "Artículo 32"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-41",
+            "texto": "artículo 41"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-9",
+            "texto": "art. 9"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-12-o",
+            "texto": "art. 12 o"
+          }
+        ],
+        "art-82": [
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-3-d",
+            "texto": "artículo 3 d"
+          }
+        ],
+        "art-85": [
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-149",
+            "texto": "artículo 149"
+          }
+        ],
+        "art-86": [
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-11-d",
+            "texto": "artículo 11 d"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-54-d",
+            "texto": "artículo 54 d"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-37",
+            "texto": "artículo 37"
+          }
+        ],
+        "art-87": [
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-4-d",
+            "texto": "artículo 4 d"
+          }
+        ],
+        "art-88": [
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-15-d",
+            "texto": "artículo 15 d"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-15",
+            "texto": "Artículo 15"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-19-d",
+            "texto": "artículo 19 d"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-19",
+            "texto": "Artículo 19"
+          }
+        ],
+        "art-90": [
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-5-d",
+            "texto": "artículo 5 d"
+          }
+        ],
+        "art-91": [
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-132-d",
+            "texto": "artículo 132 d"
+          }
+        ],
+        "art-92": [
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-52-d",
+            "texto": "art. 52 d"
+          }
+        ],
+        "art-94": [
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-35-d",
+            "texto": "artículo 35 d"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-35",
+            "texto": "Artículo 35"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-55",
+            "texto": "artículo 55"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-76",
+            "texto": "artículo 76"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-37",
+            "texto": "artículo 37"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-36-d",
+            "texto": "artículo 36 d"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-36",
+            "texto": "Artículo 36"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-45-d",
+            "texto": "artículo 45 d"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-17-y",
+            "texto": "artículos 17 y"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-54-bis",
+            "texto": "Artículo 54 bis"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-3",
+            "texto": "artículo 3"
+          }
+        ],
+        "art-95": [
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-8",
+            "texto": "artículo 8"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-9",
+            "texto": "artículo 9"
+          }
+        ],
+        "art-96": [
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-221-c",
+            "texto": "artículo 221 c"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-222-q",
+            "texto": "artículo 222 q"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-222-c",
+            "texto": "artículo 222 c"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-227-q",
+            "texto": "artículo 227 q"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-227",
+            "texto": "Artículo 227"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-248-q",
+            "texto": "artículo 248 q"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-248",
+            "texto": "Artículo 248"
+          }
+        ],
+        "art-97": [
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-23-d",
+            "texto": "artículo 23 d"
+          },
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-221",
+            "texto": "artículos 221"
+          }
+        ],
+        "art-99": [
+          {
+            "idBoe": "BOE-A-2001-24965",
+            "articulo": "art-5-d",
+            "texto": "artículo 5 d"
+          }
+        ]
+      }
+    },
+    "BOE-A-2026-14113": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "articulo-unico-regimen-aplicable-a-los-contratos-de-relevo-e": [
+          {
+            "idBoe": "BOE-A-2026-14113",
+            "articulo": "art-215",
+            "texto": "artículo 215"
+          }
+        ]
+      }
+    },
+    "BOE-A-2015-8328": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-10": [
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-37",
+            "texto": "artículo 37"
+          }
+        ],
+        "art-102": [
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-11",
+            "texto": "artículo 11"
+          },
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-10",
+            "texto": "artículo 10"
+          }
+        ],
+        "art-105": [
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-120",
+            "texto": "artículo 120"
+          }
+        ],
+        "art-106": [
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-28-y",
+            "texto": "artículos 28 y"
+          }
+        ],
+        "art-107": [
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-104",
+            "texto": "artículo 104"
+          }
+        ],
+        "art-108": [
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-90",
+            "texto": "artículo 90"
+          },
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-104",
+            "texto": "artículo 104"
+          }
+        ],
+        "art-109": [
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-185",
+            "texto": "artículo 185"
+          }
+        ],
+        "art-11": [
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-26",
+            "texto": "artículo 26"
+          }
+        ],
+        "art-115": [
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-111",
+            "texto": "artículo 111"
+          }
+        ],
+        "art-117": [
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-2",
+            "texto": "artículo 2"
+          }
+        ],
+        "art-119": [
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-337-d",
+            "texto": "artículo 337 d"
+          }
+        ],
+        "art-12": [
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-10",
+            "texto": "artículo 10"
+          }
+        ],
+        "art-120": [
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-103",
+            "texto": "artículo 103"
+          },
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-119",
+            "texto": "artículo 119"
+          }
+        ],
+        "art-123": [
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-256",
+            "texto": "artículo 256"
+          }
+        ],
+        "art-128": [
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-63",
+            "texto": "artículo 63"
+          }
+        ],
+        "art-129": [
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-733",
+            "texto": "artículo 733"
+          }
+        ],
+        "art-131": [
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-730",
+            "texto": "artículo 730"
+          },
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-744-d",
+            "texto": "artículo 744 d"
+          },
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-712-y",
+            "texto": "artículo 712 y"
+          }
+        ],
+        "art-132": [
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-733",
+            "texto": "artículos 733"
+          }
+        ],
+        "art-134": [
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-21",
+            "texto": "artículo 21"
+          }
+        ],
+        "art-135": [
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-517",
+            "texto": "artículo 517"
+          }
+        ],
+        "art-136": [
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-43-d",
+            "texto": "artículo 43 d"
+          }
+        ],
+        "art-137": [
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-4-y",
+            "texto": "artículos 4 y"
+          }
+        ],
+        "art-139": [
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-6",
+            "texto": "artículo 6"
+          }
+        ],
+        "art-140": [
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-139",
+            "texto": "artículo 139"
+          }
+        ],
+        "art-141": [
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-23",
+            "texto": "artículo 23"
+          },
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-22",
+            "texto": "artículo 22"
+          },
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-24",
+            "texto": "artículo 24"
+          }
+        ],
+        "art-142": [
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-33",
+            "texto": "artículo 33"
+          }
+        ],
+        "art-145": [
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-144",
+            "texto": "artículo 144"
+          },
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-42",
+            "texto": "artículo 42"
+          }
+        ],
+        "art-146": [
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-102-d",
+            "texto": "artículo 102 d"
+          },
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-149-d",
+            "texto": "artículo 149 d"
+          }
+        ],
+        "art-148": [
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-36",
+            "texto": "artículo 36"
+          }
+        ],
+        "art-149": [
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-137-a",
+            "texto": "artículos 137 a"
+          },
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-11",
+            "texto": "artículo 11"
+          },
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-10-y",
+            "texto": "artículos 10 y"
+          }
+        ],
+        "art-152": [
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-22",
+            "texto": "artículo 22"
+          },
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-34-y",
+            "texto": "artículo 34 y"
+          },
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-14-d",
+            "texto": "artículo 14 d"
+          }
+        ],
+        "art-154": [
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-93-d",
+            "texto": "artículo 93 d"
+          }
+        ],
+        "art-156": [
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-155-o",
+            "texto": "artículo 155 o"
+          }
+        ],
+        "art-158": [
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-135",
+            "texto": "artículo 135"
+          },
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-90",
+            "texto": "artículo 90"
+          },
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-14",
+            "texto": "artículo 14"
+          },
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-154",
+            "texto": "artículo 154"
+          }
+        ],
+        "art-16": [
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-15",
+            "texto": "artículo 15"
+          }
+        ],
+        "art-161": [
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-141",
+            "texto": "artículo 141"
+          }
+        ],
+        "art-162": [
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-2-d",
+            "texto": "artículo 2 d"
+          }
+        ],
+        "art-163": [
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-2",
+            "texto": "artículo 2"
+          }
+        ],
+        "art-164": [
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-111-n",
+            "texto": "artículo 111 n"
+          }
+        ],
+        "art-167": [
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-2",
+            "texto": "artículo 2"
+          }
+        ],
+        "art-168": [
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-11-d",
+            "texto": "artículo 11 d"
+          }
+        ],
+        "art-169": [
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-22-o",
+            "texto": "artículo 22 o"
+          },
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-39",
+            "texto": "artículo 39"
+          },
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-19-o",
+            "texto": "artículo 19 o"
+          },
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-34-d",
+            "texto": "artículo 34 d"
+          }
+        ],
+        "art-17": [
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-16",
+            "texto": "artículo 16"
+          }
+        ],
+        "art-170": [
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-21-d",
+            "texto": "artículo 21 d"
+          },
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-67-d",
+            "texto": "artículo 67 d"
+          },
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-154",
+            "texto": "artículo 154"
+          }
+        ],
+        "art-171": [
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-25",
+            "texto": "artículos 25"
+          },
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-12",
+            "texto": "artículo 12"
+          }
+        ],
+        "art-175": [
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-7",
+            "texto": "artículo 7"
+          }
+        ],
+        "art-176": [
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-175",
+            "texto": "artículo 175"
+          }
+        ],
+        "art-179": [
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-176-y",
+            "texto": "artículos 176 y"
+          },
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-178",
+            "texto": "artículo 178"
+          },
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-180",
+            "texto": "artículo 180"
+          },
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-17",
+            "texto": "artículo 17"
+          }
+        ],
+        "art-18": [
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-15-y",
+            "texto": "artículos 15 y"
+          },
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-17",
+            "texto": "artículo 17"
+          }
+        ],
+        "art-181": [
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-22-d",
+            "texto": "artículo 22 d"
+          }
+        ],
+        "art-184": [
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-182",
+            "texto": "artículo 182"
+          },
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-185",
+            "texto": "artículo 185"
+          }
+        ],
+        "art-2": [
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-1",
+            "texto": "artículo 1"
+          }
+        ],
+        "art-21": [
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-13-d",
+            "texto": "artículo 13 d"
+          },
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-18",
+            "texto": "artículo 18"
+          },
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-83-d",
+            "texto": "artículo 83 d"
+          },
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-64-d",
+            "texto": "artículo 64 d"
+          }
+        ],
+        "art-22": [
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-38",
+            "texto": "artículo 38"
+          }
+        ],
+        "art-23": [
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-24",
+            "texto": "artículo 24"
+          }
+        ],
+        "art-24": [
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-31-d",
+            "texto": "artículo 31 d"
+          }
+        ],
+        "art-27": [
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-7-d",
+            "texto": "artículo 7 d"
+          }
+        ],
+        "art-29": [
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-6",
+            "texto": "artículo 6"
+          }
+        ],
+        "art-30": [
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-4-d",
+            "texto": "artículo 4 d"
+          },
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-6",
+            "texto": "artículos 6"
+          }
+        ],
+        "art-32": [
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-22-h",
+            "texto": "artículo 22 h"
+          }
+        ],
+        "art-33": [
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-34",
+            "texto": "artículo 34"
+          }
+        ],
+        "art-35": [
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-4",
+            "texto": "artículos 4"
+          }
+        ],
+        "art-36": [
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-6",
+            "texto": "artículo 6"
+          },
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-26",
+            "texto": "artículo 26"
+          }
+        ],
+        "art-39": [
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-48",
+            "texto": "artículo 48"
+          }
+        ],
+        "art-43": [
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-104-r",
+            "texto": "artículo 104 r"
+          }
+        ],
+        "art-44": [
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-48",
+            "texto": "artículo 48"
+          }
+        ],
+        "art-48": [
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-43",
+            "texto": "artículo 43"
+          }
+        ],
+        "art-51": [
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-39",
+            "texto": "artículo 39"
+          },
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-35-y",
+            "texto": "artículos 35 y"
+          }
+        ],
+        "art-53": [
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-185",
+            "texto": "artículo 185"
+          },
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-30-l",
+            "texto": "artículo 30 l"
+          },
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-43",
+            "texto": "artículos 43"
+          }
+        ],
+        "art-54": [
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-102-d",
+            "texto": "artículo 102 d"
+          }
+        ],
+        "art-55": [
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-11",
+            "texto": "artículo 11"
+          },
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-51-c",
+            "texto": "artículo 51 c"
+          }
+        ],
+        "art-56": [
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-27-s",
+            "texto": "artículo 27 s"
+          }
+        ],
+        "art-59": [
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-5",
+            "texto": "artículo 5"
+          }
+        ],
+        "art-6": [
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-5",
+            "texto": "artículo 5"
+          }
+        ],
+        "art-61": [
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-27-d",
+            "texto": "artículo 27 d"
+          }
+        ],
+        "art-62": [
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-59",
+            "texto": "artículo 59"
+          },
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-14-d",
+            "texto": "artículo 14 d"
+          }
+        ],
+        "art-74": [
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-90-l",
+            "texto": "artículo 90 l"
+          }
+        ],
+        "art-75": [
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-74",
+            "texto": "artículo 74"
+          }
+        ],
+        "art-79": [
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-13",
+            "texto": "artículo 13"
+          },
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-82",
+            "texto": "artículo 82"
+          }
+        ],
+        "art-8": [
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-6",
+            "texto": "artículo 6"
+          }
+        ],
+        "art-82": [
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-101-d",
+            "texto": "artículo 101 d"
+          }
+        ],
+        "art-85": [
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-104",
+            "texto": "artículo 104"
+          }
+        ],
+        "art-88": [
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-12",
+            "texto": "artículo 12"
+          },
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-184",
+            "texto": "artículo 184"
+          }
+        ],
+        "art-92": [
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-90-p",
+            "texto": "artículo 90 p"
+          }
+        ],
+        "art-93": [
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-97",
+            "texto": "artículo 97"
+          }
+        ],
+        "art-94": [
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-98-y",
+            "texto": "artículos 98 y"
+          }
+        ],
+        "art-95": [
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-97",
+            "texto": "artículo 97"
+          }
+        ],
+        "art-96": [
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-16-d",
+            "texto": "artículo 16 d"
+          },
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-13-d",
+            "texto": "artículo 13 d"
+          },
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-2-d",
+            "texto": "artículo 2 d"
+          }
+        ],
+        "art-97": [
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-96",
+            "texto": "artículo 96"
+          },
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-9",
+            "texto": "artículo 9"
+          },
+          {
+            "idBoe": "BOE-A-2015-8328",
+            "articulo": "art-91",
+            "texto": "artículo 91"
+          }
+        ]
+      }
     }
   },
-  "totalNormasIndexadas": 582
+  "totalNormasIndexadas": 632
 };

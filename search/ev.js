@@ -2635,6 +2635,36 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-19",
       "Artículo 19. Instalaciones existentes que se incorporen"
+    ],
+    [
+      "BOE-A-2024-3792",
+      "title1",
+      "art-3",
+      "Artículo 3. Secretaría General de Financiación Autonómi"
+    ],
+    [
+      "BOE-A-2010-13561",
+      "title3",
+      "art-8",
+      "Artículo 8. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2010-13561",
+      "title3",
+      "art-12",
+      "Artículo 12. Competencias profesionales, personales y s"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title16",
+      "art-396",
+      "Artículo 396."
+    ],
+    [
+      "BOE-A-2010-13564",
+      "title3",
+      "art-8",
+      "Artículo 8. Competencias profesionales, personales y so"
     ]
   ],
   "evacuaciones": [
@@ -4903,6 +4933,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-144",
       "Artículo 144. Provisión de desviaciones en las operacio"
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title12",
+      "art-123",
+      "Artículo 123. Petición de las diligencias."
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title12",
+      "art-129",
+      "Artículo 129. Fianzas."
     ]
   ],
   "eventos": [
@@ -5793,6 +5835,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-14",
       "Artículo 14. Dirección de prevención, estudios y estadí"
+    ],
+    [
+      "BOE-A-2021-18141",
+      "title3",
+      "art-7",
+      "Artículo 7. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2021-18141",
+      "title3",
+      "art-10",
+      "Artículo 10. Competencia general del ciclo final de gra"
     ]
   ],
   "evitara": [
@@ -5927,6 +5981,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-37",
       "Artículo 37. Publicidad de incidentes y situaciones de "
+    ],
+    [
+      "BOE-A-2007-6239",
+      "title3",
+      "art-13",
+      "Artículo 13. Accesibilidad del contenido y estructura d"
+    ],
+    [
+      "BOE-A-2022-14630",
+      "title7",
+      "art-48",
+      "Artículo 48. Práctica forense disponible, accesible y e"
     ]
   ],
   "evaluara": [
@@ -6697,6 +6763,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-15",
       "Artículo 15. Control de ejecución de los planes de inve"
+    ],
+    [
+      "BOE-A-2022-14630",
+      "title3",
+      "art-17",
+      "Artículo 17. Partidos políticos y organizaciones social"
+    ],
+    [
+      "BOE-A-2011-14252",
+      "title4",
+      "art-19",
+      "Artículo 19. Examen CE de tipo."
     ]
   ],
   "evitando": [
@@ -7287,6 +7365,60 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-5",
       "Artículo 5. Las Comisiones Ministeriales de Administrac"
+    ],
+    [
+      "BOE-A-2026-16550",
+      "title2",
+      "art-3",
+      "Artículo 3. Autonomía."
+    ],
+    [
+      "BOE-A-2026-16550",
+      "title7",
+      "art-24",
+      "Artículo 24. Accesibilidad y lenguaje claro, inclusivo "
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title16",
+      "art-402",
+      "Artículo 402."
+    ],
+    [
+      "BOE-A-2007-6239",
+      "title2",
+      "art-7",
+      "Artículo 7. Señalización interior accesible."
+    ],
+    [
+      "BOE-A-2022-14630",
+      "title6",
+      "art-43",
+      "Artículo 43. Actuación policial especializada."
+    ],
+    [
+      "BOE-A-2006-16212",
+      "title1",
+      "art-4",
+      "Artículo 4. Personal y centros autorizados."
+    ],
+    [
+      "BOE-A-2011-14252",
+      "title5",
+      "art-33",
+      "Artículo 33. Obligaciones operativas de los organismos "
+    ],
+    [
+      "BOE-A-2022-23046",
+      "title2",
+      "art-2",
+      "Artículo 2. Autoridad de gestión del Plan Estratégico."
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-4",
+      "Artículo 4. Refrigerantes."
     ]
   ],
   "eventuales": [
@@ -7955,6 +8087,48 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-6",
       "Artículo 6. Instrucción."
+    ],
+    [
+      "BOE-A-2024-3792",
+      "title1",
+      "art-24",
+      "Artículo 24. Dirección General del Plan y del Mecanismo"
+    ],
+    [
+      "BOE-A-2026-16550",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title2",
+      "art-17",
+      "Artículo 17. Legitimación."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title11",
+      "art-197",
+      "Artículo 197. Traslado a las otras partes."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title12",
+      "art-211",
+      "Artículo 211. Traslado a las otras partes."
+    ],
+    [
+      "BOE-A-2026-15030",
+      "title3",
+      "art-11",
+      "Artículo 11. Sello distintivo."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-95",
+      "Artículo 95. Modificación de la Ley 42/1998, de 15 de d"
     ]
   ],
   "eventualidades": [
@@ -8157,6 +8331,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title8",
       "art-33-2",
       "Artículo 33. Eventos que precisan autorización."
+    ],
+    [
+      "BOE-A-2026-16173",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-750",
+      "Artículo 750."
     ]
   ],
   "evaluado": [
@@ -8399,6 +8585,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title13",
       "art-119",
       "Artículo 119. Efectos de la evaluación del desempeño."
+    ],
+    [
+      "BOE-A-2024-3792",
+      "title1",
+      "art-23",
+      "Artículo 23. Dirección General de Fondos Europeos."
     ]
   ],
   "evaluativo": [
@@ -9425,6 +9617,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title12",
       "art-114",
       "Artículo 114. Sistemas y procesos de selección."
+    ],
+    [
+      "BOE-A-2022-14630",
+      "title4",
+      "art-32",
+      "Artículo 32. Medidas relativas a la evaluación, verific"
+    ],
+    [
+      "BOE-A-2022-14630",
+      "title8",
+      "art-53",
+      "Artículo 53. Indemnización."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title6",
+      "art-75",
+      "Artículo 75. Deberes procesales de las partes."
     ]
   ],
   "evidencia": [
@@ -9721,6 +9931,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-84",
       "Artículo 84. Normas de calidad estadística de los model"
+    ],
+    [
+      "BOE-A-2014-12588",
+      "title5",
+      "art-21",
+      "Artículo 21. La gestión de los parques nacionales."
     ]
   ],
   "evaluaran": [
@@ -11367,6 +11583,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title13",
       "art-119",
       "Artículo 119. Efectos de la evaluación del desempeño."
+    ],
+    [
+      "BOE-A-2022-23046",
+      "title5",
+      "art-18",
+      "Artículo 18. Examen bienal del rendimiento."
     ]
   ],
   "evita": [
@@ -11505,6 +11727,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-31",
       "Artículo 31. Información sobre solvencia de las empresa"
+    ],
+    [
+      "BOE-A-2017-12663",
+      "title2",
+      "art-4",
+      "Artículo 4. Requisitos específicos y cálculo para la lí"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1045",
+      "Artículo 1045."
+    ],
+    [
+      "BOE-A-2011-14252",
+      "title5",
+      "art-34",
+      "Artículo 34. Obligación de información de los organismo"
     ]
   ],
   "evaluarse": [
@@ -11585,6 +11825,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-128",
       "Artículo 128. Mercado de PYME en expansión."
+    ],
+    [
+      "BOE-A-2011-14252",
+      "title5",
+      "art-25",
+      "Artículo 25. Requisitos de los organismos notificados."
     ]
   ],
   "evacuar": [
@@ -11773,6 +12019,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title14",
       "art-127",
       "Artículo 127. Nombramiento, duración del nombramiento y"
+    ],
+    [
+      "BOE-A-2026-15030",
+      "title8",
+      "art-60",
+      "Artículo 60. Funciones de la Comisión Nacional de Deont"
     ]
   ],
   "evaluadas": [
@@ -12317,6 +12569,72 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-35",
       "Artículo 35. Bajas definitivas."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title5",
+      "art-56",
+      "Artículo 56."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title9",
+      "art-186",
+      "Artículo 186."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title26",
+      "art-1118",
+      "Artículo 1118."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title27",
+      "art-1281",
+      "Artículo 1281."
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title2",
+      "art-7",
+      "Artículo 7. Divulgaciones inocuas."
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title2",
+      "art-8",
+      "Artículo 8. Actividad inventiva."
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title4",
+      "art-15",
+      "Artículo 15. Invenciones pertenecientes al empresario."
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title5",
+      "art-49",
+      "Artículo 49. Rectificación de errores."
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title6",
+      "art-59",
+      "Artículo 59. Prohibición de explotación directa de la i"
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title6",
+      "art-60",
+      "Artículo 60. Prohibición de explotación indirecta de la"
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title13",
+      "art-140",
+      "Artículo 140. Actividad inventiva."
     ]
   ],
   "evaporada": [
@@ -12325,6 +12643,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title8",
       "art-91",
       "Artículo 91. Tipos impositivos reducidos."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación de las Leyes 20/1991, de 7 de"
     ]
   ],
   "evaluados": [
@@ -12609,6 +12933,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-96",
       "Artículo 96. Libros y registros contables de las entida"
+    ],
+    [
+      "BOE-A-2013-3210",
+      "title4",
+      "art-17",
+      "Artículo 17. Presunción de conformidad."
+    ],
+    [
+      "BOE-A-2011-14252",
+      "title5",
+      "art-25",
+      "Artículo 25. Requisitos de los organismos notificados."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title3",
+      "art-57",
+      "Artículo 57. Modificación de la Ley 42/1999, de 25 de n"
     ]
   ],
   "evitarla": [
@@ -12923,6 +13265,42 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title10",
       "art-124",
       "Artículo 124. Tipos de expedientes de autorización de o"
+    ],
+    [
+      "BOE-A-2008-745",
+      "title3",
+      "art-11",
+      "Artículo 11. Inversiones que contribuyen a la mejora y "
+    ],
+    [
+      "BOE-A-2007-6239",
+      "title2",
+      "art-5",
+      "Artículo 5. Acceso a las Oficinas."
+    ],
+    [
+      "BOE-A-2022-14630",
+      "title3",
+      "art-12",
+      "Artículo 12. Prevención y sensibilización en el ámbito "
+    ],
+    [
+      "BOE-A-2022-14630",
+      "title3",
+      "art-13",
+      "Artículo 13. Prevención y sensibilización en la Adminis"
+    ],
+    [
+      "BOE-A-2022-14630",
+      "title3",
+      "art-15",
+      "Artículo 15. Prevención y sensibilización en institucio"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
     ]
   ],
   "evitarse": [
@@ -13027,6 +13405,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-36",
       "Artículo 36. Posición del delegado de protección de dat"
+    ],
+    [
+      "BOE-A-2014-12588",
+      "title2",
+      "art-13",
+      "Artículo 13. Declaración del estado de emergencia por c"
     ]
   ],
   "evaluarle": [
@@ -13443,6 +13827,48 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-34",
       "Artículo 34. Funciones del tribunal evaluador de la pru"
+    ],
+    [
+      "BOE-A-2021-18141",
+      "title5",
+      "art-24",
+      "Artículo 24. Composición y perfil del tribunal de la pr"
+    ],
+    [
+      "BOE-A-2021-18141",
+      "title5",
+      "art-25",
+      "Artículo 25. Funciones del tribunal evaluador de la pru"
+    ],
+    [
+      "BOE-A-2010-13561",
+      "title5",
+      "art-26",
+      "Artículo 26. Funciones del tribunal evaluador de la pru"
+    ],
+    [
+      "BOE-A-2010-13563",
+      "title5",
+      "art-21",
+      "Artículo 21. Funciones del tribunal evaluador de la pru"
+    ],
+    [
+      "BOE-A-2010-13564",
+      "title5",
+      "art-29",
+      "Artículo 29. Funciones del tribunal evaluador de la pru"
+    ],
+    [
+      "BOE-A-2011-12632",
+      "title5",
+      "art-25",
+      "Artículo 25. Composición y perfil del tribunal de la pr"
+    ],
+    [
+      "BOE-A-2011-12632",
+      "title5",
+      "art-26",
+      "Artículo 26. Funciones del tribunal evaluador de la pru"
     ]
   ],
   "evitable": [
@@ -13759,6 +14185,42 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-33",
       "Artículo 33. Toma de muestras de mercancías comercializ"
+    ],
+    [
+      "BOE-A-1992-17363",
+      "title1",
+      "art-4",
+      "Artículo 4. Libertad de establecimiento."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title9",
+      "art-194",
+      "Artículo 194."
+    ],
+    [
+      "BOE-A-1999-15353",
+      "title1",
+      "art-19",
+      "Artículo 19. Condiciones de crédito y financiación en l"
+    ],
+    [
+      "BOE-A-2022-14630",
+      "title7",
+      "art-48",
+      "Artículo 48. Práctica forense disponible, accesible y e"
+    ],
+    [
+      "BOE-A-2006-16212",
+      "title1",
+      "art-7",
+      "Artículo 7. Actualización de la cartera de servicios co"
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-10",
+      "Artículo 10. Empresas frigoristas."
     ]
   ],
   "evolucionar": [
@@ -13785,6 +14247,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-16",
       "Artículo 16. La Dirección de Administración Digital."
+    ],
+    [
+      "BOE-A-2014-12588",
+      "title2",
+      "art-6",
+      "Artículo 6. Requerimientos territoriales."
     ]
   ],
   "evidencien": [
@@ -13937,6 +14405,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-52",
       "Artículo 52. Principios aplicables al sistema de gobier"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title7",
+      "art-82",
+      "Artículo 82. Señalamiento de los actos de conciliación "
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-124",
+      "Artículo 124. Despidos colectivos por causas económicas"
     ]
   ],
   "evacuen": [
@@ -14397,6 +14877,72 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-34",
       "Artículo 34. Funciones del tribunal evaluador de la pru"
+    ],
+    [
+      "BOE-A-2021-18141",
+      "title5",
+      "art-24",
+      "Artículo 24. Composición y perfil del tribunal de la pr"
+    ],
+    [
+      "BOE-A-2010-13561",
+      "title5",
+      "art-25",
+      "Artículo 25. Composición y perfil del tribunal de la pr"
+    ],
+    [
+      "BOE-A-2010-13561",
+      "title5",
+      "art-26",
+      "Artículo 26. Funciones del tribunal evaluador de la pru"
+    ],
+    [
+      "BOE-A-2010-13563",
+      "title5",
+      "art-20",
+      "Artículo 20. Composición y perfil del tribunal de la pr"
+    ],
+    [
+      "BOE-A-2010-13563",
+      "title5",
+      "art-21",
+      "Artículo 21. Funciones del tribunal evaluador de la pru"
+    ],
+    [
+      "BOE-A-2006-16212",
+      "title1",
+      "art-7",
+      "Artículo 7. Actualización de la cartera de servicios co"
+    ],
+    [
+      "BOE-A-2006-16212",
+      "title1",
+      "art-8",
+      "Artículo 8. Procedimiento de actualización de la carter"
+    ],
+    [
+      "BOE-A-2010-13564",
+      "title5",
+      "art-28",
+      "Artículo 28. Composición y perfil del tribunal de la pr"
+    ],
+    [
+      "BOE-A-2010-13564",
+      "title5",
+      "art-29",
+      "Artículo 29. Funciones del tribunal evaluador de la pru"
+    ],
+    [
+      "BOE-A-2011-12632",
+      "title5",
+      "art-25",
+      "Artículo 25. Composición y perfil del tribunal de la pr"
+    ],
+    [
+      "BOE-A-2011-12632",
+      "title5",
+      "art-26",
+      "Artículo 26. Funciones del tribunal evaluador de la pru"
     ]
   ],
   "evaluarlos": [
@@ -14477,6 +15023,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title6",
       "art-142",
       "Artículo 142. Señalización circunstancial, elementos de"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title38",
+      "art-1809",
+      "Artículo 1809."
     ]
   ],
   "evaluando": [
@@ -14599,6 +15151,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-14",
       "Artículo 14. Dirección de prevención, estudios y estadí"
+    ],
+    [
+      "BOE-A-2026-16550",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2014-12588",
+      "title6",
+      "art-28",
+      "Artículo 28. El Comité Científico de parques nacionales"
     ]
   ],
   "evacue": [
@@ -14835,6 +15399,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-25",
       "Artículo 25. Funciones del tribunal evaluador de la pru"
+    ],
+    [
+      "BOE-A-2006-16212",
+      "title1",
+      "art-8",
+      "Artículo 8. Procedimiento de actualización de la carter"
     ]
   ],
   "evocaciones": [
@@ -14899,6 +15469,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-133",
       "Artículo 133. Tablas de mortalidad, de supervivencia, d"
+    ],
+    [
+      "BOE-A-2014-12588",
+      "title2",
+      "art-6",
+      "Artículo 6. Requerimientos territoriales."
     ]
   ],
   "evitaran": [
@@ -15021,6 +15597,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-28",
       "Artículo 28. Análisis, ensayo o diagnóstico."
+    ],
+    [
+      "BOE-A-2007-6239",
+      "title2",
+      "art-5",
+      "Artículo 5. Acceso a las Oficinas."
     ]
   ],
   "eventualidad": [
@@ -15125,6 +15707,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title6",
       "art-115",
       "Artículo 115. Conflictos de interés."
+    ],
+    [
+      "BOE-A-2011-14252",
+      "title3",
+      "art-11",
+      "Artículo 11. Requisitos esenciales de seguridad."
     ]
   ],
   "evacuada": [
@@ -15247,6 +15835,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-120",
       "Artículo 120. Peculiaridades de las bases técnicas de l"
+    ],
+    [
+      "BOE-A-2003-19801",
+      "title2",
+      "art-9",
+      "Artículo 9. Obligaciones de los profesores."
     ]
   ],
   "evitarlas": [
@@ -15295,6 +15889,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title33",
+      "art-1690",
+      "Artículo 1690."
     ]
   ],
   "evadir": [
@@ -15359,6 +15959,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-14252",
+      "title5",
+      "art-25",
+      "Artículo 25. Requisitos de los organismos notificados."
     ]
   ],
   "evisceracion": [
@@ -15393,6 +15999,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-8",
       "Artículo 8. Dirección General de Cartera Básica de Serv"
+    ],
+    [
+      "BOE-A-2006-16212",
+      "title1",
+      "art-7",
+      "Artículo 7. Actualización de la cartera de servicios co"
     ]
   ],
   "evaporacion": [
@@ -15465,6 +16077,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title8",
+      "art-158",
+      "Artículo 158."
     ]
   ],
   "evaluan": [
@@ -15549,6 +16167,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-103",
+      "Artículo 103. Consultas vinculantes."
     ]
   ],
   "evaluarlas": [
@@ -15733,6 +16357,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-21",
       "Artículo 21. Actualización de la cartera de servicios d"
+    ],
+    [
+      "BOE-A-2006-16212",
+      "title1",
+      "art-5",
+      "Artículo 5. Criterios y requisitos."
     ]
   ],
   "evisceren": [
@@ -15823,6 +16453,166 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-116",
       "Artículo 116. Porcentajes de pérdidas admisibles en los"
+    ]
+  ],
+  "eviccion": [
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-638",
+      "Artículo 638."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-860",
+      "Artículo 860."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-869",
+      "Artículo 869."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1069",
+      "Artículo 1069."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1070",
+      "Artículo 1070."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1071",
+      "Artículo 1071."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1340",
+      "Artículo 1340."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title29",
+      "art-1475",
+      "Artículo 1475."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title29",
+      "art-1476",
+      "Artículo 1476."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title29",
+      "art-1477",
+      "Artículo 1477."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title29",
+      "art-1478",
+      "Artículo 1478."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title29",
+      "art-1479",
+      "Artículo 1479."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title29",
+      "art-1481",
+      "Artículo 1481."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title29",
+      "art-1482",
+      "Artículo 1482."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title29",
+      "art-1532",
+      "Artículo 1532."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title30",
+      "art-1540",
+      "Artículo 1540."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title32",
+      "art-1643",
+      "Artículo 1643."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title33",
+      "art-1681",
+      "Artículo 1681."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title39",
+      "art-1849",
+      "Artículo 1849."
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title8",
+      "art-85",
+      "Artículo 85. Responsabilidad del transmitente y del lic"
+    ]
+  ],
+  "evidenciando": [
+    [
+      "BOE-A-2011-15936",
+      "title13",
+      "art-224",
+      "Artículo 224. Contenido del escrito de interposición de"
+    ]
+  ],
+  "evaporador": [
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-6",
+      "Artículo 6. Clasificación de los sistemas de refrigerac"
+    ]
+  ],
+  "evaporativos": [
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-13",
+      "Artículo 13. Obligaciones de las empresas frigoristas."
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-15",
+      "Artículo 15. Responsabilidad de la empresa frigorista."
+    ]
+  ],
+  "evaporativo": [
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-13",
+      "Artículo 13. Obligaciones de las empresas frigoristas."
     ]
   ]
 };

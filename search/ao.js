@@ -80,5 +80,91 @@ window.BOE_SEARCH_SHARDS["ao"] = {
       "art-20",
       "Artículo 20. Control parlamentario."
     ]
+  ],
+  "aop": [
+    [
+      "BOE-A-2017-12663",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-12663",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-12663",
+      "title2",
+      "art-2-bis",
+      "Artículo 2 bis. Líneas de ayudas."
+    ],
+    [
+      "BOE-A-2017-12663",
+      "title2",
+      "art-4",
+      "Artículo 4. Requisitos específicos y cálculo para la lí"
+    ],
+    [
+      "BOE-A-2017-12663",
+      "title2",
+      "art-5",
+      "Artículo 5. Normas en materia de subcontratación de pla"
+    ],
+    [
+      "BOE-A-2017-12663",
+      "title2",
+      "art-6",
+      "Artículo 6. Requisitos específicos y gastos elegibles p"
+    ],
+    [
+      "BOE-A-2017-12663",
+      "title3",
+      "art-9",
+      "Artículo 9. Líneas de ayudas gestionadas por el Ministe"
+    ],
+    [
+      "BOE-A-2017-12663",
+      "title3",
+      "art-23",
+      "Artículo 23. Solicitudes."
+    ],
+    [
+      "BOE-A-2017-12663",
+      "title3",
+      "art-24",
+      "Artículo 24. Criterios de valoración."
+    ],
+    [
+      "BOE-A-2017-12663",
+      "title3",
+      "art-26",
+      "Artículo 26. Cálculo de la cuantía de la ayuda."
+    ],
+    [
+      "BOE-A-2017-12663",
+      "title3",
+      "art-27",
+      "Artículo 27. Beneficiarios de las ayudas por la utiliza"
+    ],
+    [
+      "BOE-A-2017-12663",
+      "title3",
+      "art-32",
+      "Artículo 32. Cálculo de la cuantía de la ayuda."
+    ],
+    [
+      "BOE-A-2017-12663",
+      "title3",
+      "art-33",
+      "Artículo 33. Beneficiarios de las ayudas a la consolida"
+    ],
+    [
+      "BOE-A-2017-12663",
+      "title3",
+      "art-38",
+      "Artículo 38. Cálculo de la cuantía de la ayuda."
+    ]
   ]
 };

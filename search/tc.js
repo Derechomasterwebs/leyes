@@ -36,5 +36,13 @@ window.BOE_SEARCH_SHARDS["tc"] = {
       "art-44",
       "Artículo 44. Previsiones relativas a la actualización d"
     ]
+  ],
+  "tcp": [
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-20",
+      "Artículo 20. Tasa por prestación de servicios y realiza"
+    ]
   ]
 };

@@ -1,0 +1,12 @@
+// Fragmento de índice invertido (rv).
+window.BOE_SEARCH_SHARDS = window.BOE_SEARCH_SHARDS || {};
+window.BOE_SEARCH_SHARDS["rv"] = {
+  "rvsm": [
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-20",
+      "Artículo 20. Tasa por prestación de servicios y realiza"
+    ]
+  ]
+};

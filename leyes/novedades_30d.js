@@ -1,9 +1,9 @@
 // Notificaciones de cambios normativos (últimos 30 días y vacatio legis próxima).
 window.BOE_NOVEDADES_30D = {
-  "generado": "2026-12-05T01:32:38.666143+00:00",
+  "generado": "2026-12-05T02:03:11.528481+00:00",
   "desde": "2026-11-05",
   "hasta": "2026-12-05",
-  "total": 83,
+  "total": 88,
   "items": [
     {
       "idBoe": "BOE-A-2026-24928",
@@ -54,6 +54,18 @@ window.BOE_NOVEDADES_30D = {
       "indiceScript": "leyes/BOE-A-2026-18509/indice.js"
     },
     {
+      "idBoe": "BOE-A-2026-15460",
+      "titulo": "Real Decreto 592/2026, de 15 de julio, por el que se regula el régimen jurídico de las entidades del Tercer Sector de Acción Social colaboradoras con la Administración General del Estado.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "tipo": "proxima_entrada_vigor",
+      "fecha": "2027-01-02",
+      "totalArticulos": 23,
+      "modificados": 0,
+      "cambios": [],
+      "indiceScript": "leyes/BOE-A-2026-15460/indice.js"
+    },
+    {
       "idBoe": "BOE-A-2023-16889",
       "titulo": "Real Decreto 659/2023, de 18 de julio, por el que se desarrolla la ordenación del Sistema de Formación Profesional.",
       "rango": "Real Decreto",
@@ -88,6 +100,18 @@ window.BOE_NOVEDADES_30D = {
       "modificados": 0,
       "cambios": [],
       "indiceScript": "leyes/BOE-A-2017-1679/indice.js"
+    },
+    {
+      "idBoe": "BOE-A-2011-5714",
+      "titulo": "Real Decreto 422/2011, de 25 de marzo, por el que se aprueba el Reglamento sobre las condiciones básicas para la participación de las personas con discapacidad en la vida política y en los procesos electorales.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "tipo": "proxima_entrada_vigor",
+      "fecha": "2027-01-02",
+      "totalArticulos": 15,
+      "modificados": 0,
+      "cambios": [],
+      "indiceScript": "leyes/BOE-A-2011-5714/indice.js"
     },
     {
       "idBoe": "BOE-A-2011-2705",
@@ -138,6 +162,30 @@ window.BOE_NOVEDADES_30D = {
       "indiceScript": "leyes/BOE-A-2008-3526/indice.js"
     },
     {
+      "idBoe": "BOE-A-2007-6239",
+      "titulo": "Real Decreto 366/2007, de 16 de marzo, por el que se establecen las condiciones de accesibilidad y no discriminación de las personas con discapacidad en sus relaciones con la Administración General del Estado.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "tipo": "proxima_entrada_vigor",
+      "fecha": "2027-01-02",
+      "totalArticulos": 14,
+      "modificados": 0,
+      "cambios": [],
+      "indiceScript": "leyes/BOE-A-2007-6239/indice.js"
+    },
+    {
+      "idBoe": "BOE-A-2007-21089",
+      "titulo": "Real Decreto 1612/2007, de 7 de diciembre, por el que se regula un procedimiento de voto accesible que facilita a las personas con discapacidad visual el ejercicio del derecho de sufragio.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "tipo": "proxima_entrada_vigor",
+      "fecha": "2027-01-02",
+      "totalArticulos": 10,
+      "modificados": 0,
+      "cambios": [],
+      "indiceScript": "leyes/BOE-A-2007-21089/indice.js"
+    },
+    {
       "idBoe": "BOE-A-2007-19744",
       "titulo": "Ley 34/2007, de 15 de noviembre, de calidad del aire y protección de la atmósfera.",
       "rango": "Ley",
@@ -148,6 +196,18 @@ window.BOE_NOVEDADES_30D = {
       "modificados": 0,
       "cambios": [],
       "indiceScript": "leyes/BOE-A-2007-19744/indice.js"
+    },
+    {
+      "idBoe": "BOE-A-2006-22080",
+      "titulo": "Real Decreto 1414/2006, de 1 de diciembre, por el que se determina la consideración de persona con discapacidad a los efectos de la Ley 51/2003, de 2 de diciembre, de Igualdad de oportunidades, no discriminación y accesibilidad universal de las personas con discapacidad.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "tipo": "proxima_entrada_vigor",
+      "fecha": "2027-01-02",
+      "totalArticulos": 2,
+      "modificados": 0,
+      "cambios": [],
+      "indiceScript": "leyes/BOE-A-2006-22080/indice.js"
     },
     {
       "idBoe": "BOE-A-2005-21534",

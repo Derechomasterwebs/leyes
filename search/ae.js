@@ -853,6 +853,24 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
       "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-22",
+      "Artículo 22. Tasa de aproximación."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-28",
+      "Artículo 28. Tasa de seguridad aeroportuaria."
     ]
   ],
   "aerea": [
@@ -1925,6 +1943,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
       "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-27",
+      "Artículo 27. Modificación de la tarifa H de la tasa por"
     ]
   ],
   "aereas": [
@@ -2239,6 +2263,18 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
       "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-22",
+      "Artículo 22. Tasa de aproximación."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title4",
+      "art-67",
+      "Artículo 67. Régimen Jurídico de la Sociedad Estatal pa"
     ]
   ],
   "aeronaves": [
@@ -3075,6 +3111,66 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
       "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
+    ],
+    [
+      "BOE-A-2008-745",
+      "title4",
+      "art-17",
+      "Artículo 17. Inversiones en aeronaves que contribuyen a"
+    ],
+    [
+      "BOE-A-2008-745",
+      "title7",
+      "art-50-bis",
+      "Artículo 50 bis. Aeronaves que contribuyen a mejorar la"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title1",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title1",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-20",
+      "Artículo 20. Tasa por prestación de servicios y realiza"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-22",
+      "Artículo 22. Tasa de aproximación."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-27",
+      "Artículo 27. Modificación de la tarifa H de la tasa por"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title4",
+      "art-67",
+      "Artículo 67. Régimen Jurídico de la Sociedad Estatal pa"
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title6",
+      "art-61",
+      "Artículo 61. Límites generales y agotamiento del derech"
     ]
   ],
   "aeropuerto": [
@@ -3473,6 +3569,30 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
       "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-22",
+      "Artículo 22. Tasa de aproximación."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-27",
+      "Artículo 27. Modificación de la tarifa H de la tasa por"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-28",
+      "Artículo 28. Tasa de seguridad aeroportuaria."
     ]
   ],
   "aeroportuarios": [
@@ -3685,6 +3805,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
       "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-27",
+      "Artículo 27. Modificación de la tarifa H de la tasa por"
     ]
   ],
   "aeroportuarias": [
@@ -3993,6 +4119,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
       "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title4",
+      "art-67",
+      "Artículo 67. Régimen Jurídico de la Sociedad Estatal pa"
     ]
   ],
   "aespj": [
@@ -4801,6 +4933,54 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "articulo-tres-modificacion-del-real-decreto-ley-15-2014-de-1",
       "Artículo tres. Modificación del Real Decreto-ley 15/201"
+    ],
+    [
+      "BOE-A-2008-745",
+      "title6",
+      "art-36",
+      "Artículo 36. Ayudas de Estado."
+    ],
+    [
+      "BOE-A-2008-745",
+      "title7",
+      "art-50-bis",
+      "Artículo 50 bis. Aeronaves que contribuyen a mejorar la"
+    ],
+    [
+      "BOE-A-2007-13409",
+      "title5",
+      "art-36",
+      "Artículo 36. Trabajadores autónomos de Ceuta y Melilla."
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-20",
+      "Artículo 20. Tasa por prestación de servicios y realiza"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-22",
+      "Artículo 22. Tasa de aproximación."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title4",
+      "art-67",
+      "Artículo 67. Régimen Jurídico de la Sociedad Estatal pa"
     ]
   ],
   "aeroportuaria": [
@@ -5055,6 +5235,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title3",
       "art-8",
       "Artículo 8. Objeto de la Agencia Estatal de Seguridad A"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-28",
+      "Artículo 28. Tasa de seguridad aeroportuaria."
     ]
   ],
   "aeronave": [
@@ -5297,6 +5483,42 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title2",
       "art-101",
       "Artículo 101. Avituallamiento a aeronaves."
+    ],
+    [
+      "BOE-A-2008-745",
+      "title4",
+      "art-17",
+      "Artículo 17. Inversiones en aeronaves que contribuyen a"
+    ],
+    [
+      "BOE-A-2008-745",
+      "title7",
+      "art-50-bis",
+      "Artículo 50 bis. Aeronaves que contribuyen a mejorar la"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title5",
+      "art-52",
+      "Artículo 52."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title9",
+      "art-194",
+      "Artículo 194."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-22",
+      "Artículo 22. Tasa de aproximación."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-27",
+      "Artículo 27. Modificación de la tarifa H de la tasa por"
     ]
   ],
   "aereos": [
@@ -5605,6 +5827,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
       "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title4",
+      "art-67",
+      "Artículo 67. Régimen Jurídico de la Sociedad Estatal pa"
     ]
   ],
   "aeronautica": [
@@ -5841,6 +6069,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title7",
       "art-45",
       "Artículo 45. Financiación."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title4",
+      "art-67",
+      "Artículo 67. Régimen Jurídico de la Sociedad Estatal pa"
     ]
   ],
   "aerodromo": [
@@ -6185,6 +6419,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-6",
       "Artículo 6. Dirección General de Infraestructura."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title4",
+      "art-67",
+      "Artículo 67. Régimen Jurídico de la Sociedad Estatal pa"
     ]
   ],
   "aeroespaciales": [
@@ -7059,6 +7299,18 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title2",
       "art-14",
       "Artículo 14. Imputación temporal."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 40/1998, de 9 de dic"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-83",
+      "Artículo 83. Ayuda estatal directa para el primer acces"
     ]
   ],
   "aevm": [
@@ -7641,6 +7893,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title3",
       "art-9",
       "Artículo 9. Competencias."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title4",
+      "art-67",
+      "Artículo 67. Régimen Jurídico de la Sociedad Estatal pa"
     ]
   ],
   "aeronautico": [
@@ -7763,6 +8021,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title2",
       "art-21",
       "Artículo 21. Escala de suboficiales."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title4",
+      "art-67",
+      "Artículo 67. Régimen Jurídico de la Sociedad Estatal pa"
     ]
   ],
   "aeronavegabilidad": [
@@ -7801,6 +8065,24 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-4-bis",
       "Artículo 4 bis. Dirección General de Armamento y Materi"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-22",
+      "Artículo 22. Tasa de aproximación."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-27",
+      "Artículo 27. Modificación de la tarifa H de la tasa por"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title4",
+      "art-67",
+      "Artículo 67. Régimen Jurídico de la Sociedad Estatal pa"
     ]
   ],
   "aeroclubes": [
@@ -7883,6 +8165,102 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-6",
       "Artículo 6. Solicitud de inscripción en el Registro Esp"
+    ],
+    [
+      "BOE-A-2013-3210",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2013-3210",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2013-3210",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2013-3210",
+      "title1",
+      "art-4",
+      "Artículo 4. Autoridades de vigilancia del mercado."
+    ],
+    [
+      "BOE-A-2013-3210",
+      "title1",
+      "art-5",
+      "Artículo 5. Vigilancia del mercado."
+    ],
+    [
+      "BOE-A-2013-3210",
+      "title2",
+      "art-6",
+      "Artículo 6. Medidas de prevención."
+    ],
+    [
+      "BOE-A-2013-3210",
+      "title2",
+      "art-7",
+      "Artículo 7. Solicitud de concesión, prórroga o revocaci"
+    ],
+    [
+      "BOE-A-2013-3210",
+      "title3",
+      "art-8",
+      "Artículo 8. Obligaciones de los fabricantes."
+    ],
+    [
+      "BOE-A-2013-3210",
+      "title3",
+      "art-9",
+      "Artículo 9. Obligaciones de los representantes autoriza"
+    ],
+    [
+      "BOE-A-2013-3210",
+      "title3",
+      "art-10",
+      "Artículo 10. Obligaciones de los importadores."
+    ],
+    [
+      "BOE-A-2013-3210",
+      "title3",
+      "art-11",
+      "Artículo 11. Obligaciones de los distribuidores."
+    ],
+    [
+      "BOE-A-2013-3210",
+      "title3",
+      "art-12",
+      "Artículo 12. Casos en los que las obligaciones de los f"
+    ],
+    [
+      "BOE-A-2013-3210",
+      "title3",
+      "art-13",
+      "Artículo 13. Identificación de los agentes económicos."
+    ],
+    [
+      "BOE-A-2013-3210",
+      "title4",
+      "art-14",
+      "Artículo 14. Declaración UE de conformidad."
+    ],
+    [
+      "BOE-A-2013-3210",
+      "title4",
+      "art-16",
+      "Artículo 16. Reglas y condiciones para la colocación de"
+    ],
+    [
+      "BOE-A-2013-3210",
+      "title4",
+      "art-17",
+      "Artículo 17. Presunción de conformidad."
     ]
   ],
   "aecid": [
@@ -8019,6 +8397,14 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title2",
       "art-22",
       "Artículo 22. Escala de tropa."
+    ]
+  ],
+  "aelc": [
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-30",
+      "Artículo 30. Normas."
     ]
   ]
 };

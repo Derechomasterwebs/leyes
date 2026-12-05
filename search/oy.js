@@ -103,6 +103,18 @@ window.BOE_SEARCH_SHARDS["oy"] = {
       "title2",
       "articulo-diecisiete",
       "Artículo diecisiete."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-130",
+      "Artículo 130. Litisconsorcio pasivo necesario."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-142",
+      "Artículo 142. Documentación en procesos por accidente d"
     ]
   ],
   "oyente": [

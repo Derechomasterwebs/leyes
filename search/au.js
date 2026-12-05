@@ -15237,6 +15237,54 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-169",
       "Artículo 169. Desarrollo de las actuaciones inspectoras"
+    ],
+    [
+      "BOE-A-2024-3792",
+      "title1",
+      "art-11",
+      "Artículo 11. Intervención General de la Administración "
+    ],
+    [
+      "BOE-A-1987-9161",
+      "title3",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title8",
+      "art-154",
+      "Artículo 154."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title10",
+      "art-227",
+      "Artículo 227."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title18",
+      "art-441",
+      "Artículo 441."
+    ],
+    [
+      "BOE-A-1999-15353",
+      "title2",
+      "art-44",
+      "Artículo 44. Inspección."
+    ],
+    [
+      "BOE-A-2014-12588",
+      "title2",
+      "art-13",
+      "Artículo 13. Declaración del estado de emergencia por c"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title2",
+      "art-43",
+      "Artículo 43. Modificación de la Ley 13/1996, de 30 de d"
     ]
   ],
   "autorizados": [
@@ -18407,6 +18455,84 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title7",
       "art-82",
       "Artículo 82. Sobre las condiciones y licencias de reuti"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title1",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title15",
+      "art-383",
+      "Artículo 383."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title17",
+      "art-428",
+      "Artículo 428."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-692",
+      "Artículo 692."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title41",
+      "art-1887",
+      "Artículo 1887."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title42",
+      "art-1922",
+      "Artículo 1922."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title42",
+      "art-1923",
+      "Artículo 1923."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title1",
+      "art-11",
+      "Artículo 11. Competencia territorial de las Salas de lo"
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-19",
+      "Artículo 19. Requisitos mínimos de las instalaciones."
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title4",
+      "art-15",
+      "Artículo 15. Invenciones pertenecientes al empresario."
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title4",
+      "art-16",
+      "Artículo 16. Invenciones pertenecientes al empleado o p"
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title4",
+      "art-21",
+      "Artículo 21. Invenciones realizadas por el personal inv"
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title12",
+      "art-120",
+      "Artículo 120. Nulidad de la patente del actor."
     ]
   ],
   "auxilios": [
@@ -18685,6 +18811,42 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-22",
       "Artículo 22. Estructura del ciclo inicial de grado medi"
+    ],
+    [
+      "BOE-A-2021-18141",
+      "title4",
+      "art-13",
+      "Artículo 13. Estructura de los ciclos inicial y final d"
+    ],
+    [
+      "BOE-A-2010-13561",
+      "title4",
+      "art-14",
+      "Artículo 14. Estructura de los ciclos inicial y final d"
+    ],
+    [
+      "BOE-A-2003-19801",
+      "title2",
+      "art-46",
+      "Artículo 46. Obtención del certificado de aptitud de pr"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title7",
+      "art-143",
+      "Artículo 143."
+    ],
+    [
+      "BOE-A-2010-13564",
+      "title4",
+      "art-17",
+      "Artículo 17. Estructura de los ciclos inicial de grado "
+    ],
+    [
+      "BOE-A-2011-12632",
+      "title4",
+      "art-14",
+      "Artículo 14. Estructura de los ciclos inicial y final d"
     ]
   ],
   "autonomo": [
@@ -20667,6 +20829,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-88",
       "Artículo 88. Orientación, emprendimiento, acompañamient"
+    ],
+    [
+      "BOE-A-2026-16550",
+      "title3",
+      "art-12",
+      "Artículo 12. La Subdirección General para la Igualdad e"
     ]
   ],
   "autonomicos": [
@@ -22155,6 +22323,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-56-bis",
       "Artículo 56 bis. Desalcoholización parcial de productos"
+    ],
+    [
+      "BOE-A-1992-17363",
+      "title1",
+      "art-4",
+      "Artículo 4. Libertad de establecimiento."
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-10",
+      "Artículo 10. Empresas frigoristas."
+    ],
+    [
+      "BOE-A-2024-26931",
+      "title1",
+      "art-7",
+      "Artículo 7. Ventanilla Única Digital de Arrendamientos."
     ]
   ],
   "auditoria": [
@@ -25013,6 +25199,42 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-80",
       "Artículo 80. Documentos en formato no electrónico."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title5",
+      "art-55",
+      "Artículo 55."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title6",
+      "art-117",
+      "Artículo 117."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title6",
+      "art-125",
+      "Artículo 125."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-633",
+      "Artículo 633."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-102",
+      "Artículo 102. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title5",
+      "art-23",
+      "Artículo 23. Requisitos de la solicitud."
     ]
   ],
   "autos": [
@@ -25819,6 +26041,102 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-7",
       "Artículo 7. Extensión temporal."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title1",
+      "art-14",
+      "Artículo 14. Tramitación de las cuestiones de competenc"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title4",
+      "art-47",
+      "Artículo 47. Custodia del expediente y acceso al mismo."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title4",
+      "art-48",
+      "Artículo 48. Entrega de los autos."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title4",
+      "art-49",
+      "Artículo 49. Clases de resoluciones."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title4",
+      "art-51",
+      "Artículo 51. Autos orales."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title4",
+      "art-56",
+      "Artículo 56. Comunicaciones fuera de la oficina judicia"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title7",
+      "art-88",
+      "Artículo 88. Diligencias finales."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title7",
+      "art-89",
+      "Artículo 89. Documentación del acto de juicio."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title7",
+      "art-90",
+      "Artículo 90. Preparación y admisibilidad de los medios "
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title7",
+      "art-101",
+      "Artículo 101. Proceso monitorio."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-119",
+      "Artículo 119. Cómputo del tiempo."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-142",
+      "Artículo 142. Documentación en procesos por accidente d"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-143",
+      "Artículo 143. Remisión del expediente administrativo."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title10",
+      "art-186",
+      "Artículo 186. Recurso de reposición."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title10",
+      "art-187",
+      "Artículo 187. Tramitación."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title11",
+      "art-190",
+      "Artículo 190. Competencia."
     ]
   ],
   "auto": [
@@ -29375,6 +29693,30 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-50",
       "Artículo 50. Evaluación y auditorías de seguridad viari"
+    ],
+    [
+      "BOE-A-2024-3792",
+      "title1",
+      "art-11",
+      "Artículo 11. Intervención General de la Administración "
+    ],
+    [
+      "BOE-A-2003-19801",
+      "title2",
+      "art-43",
+      "Artículo 43. Actividades de control: Inspecciones y aud"
+    ],
+    [
+      "BOE-A-2022-23046",
+      "title3",
+      "art-12",
+      "Artículo 12. Organismo coordinador de organismos de cer"
+    ],
+    [
+      "BOE-A-2022-23046",
+      "title6",
+      "art-25",
+      "Artículo 25. Lucha contra el fraude y conflicto de inte"
     ]
   ],
   "automaticos": [
@@ -29533,6 +29875,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-114",
       "Artículo 114. Adición de marcadores."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title27",
+      "art-1262",
+      "Artículo 1262."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
     ]
   ],
   "audiovisual": [
@@ -30635,6 +30989,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-60",
       "Artículo 60. Regla general de identificación y firma."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-111-bis",
+      "Artículo 111 bis. Utilización por registradores de sist"
     ]
   ],
   "aulas": [
@@ -31843,6 +32203,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title8",
       "articulo-ciento-doce-incumplimiento-de-la-obligacion-de-remi",
       "Artículo ciento doce. Incumplimiento de la obligación d"
+    ],
+    [
+      "BOE-A-2007-6239",
+      "title2",
+      "art-5",
+      "Artículo 5. Acceso a las Oficinas."
+    ],
+    [
+      "BOE-A-2011-14252",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "auxiliar": [
@@ -32619,6 +32991,42 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-11",
       "Artículo 11. Entorno profesional, laboral y deportivo d"
+    ],
+    [
+      "BOE-A-2026-15460",
+      "title2",
+      "art-3",
+      "Artículo 3. Actuaciones de las entidades del Tercer Sec"
+    ],
+    [
+      "BOE-A-2010-13561",
+      "title3",
+      "art-10",
+      "Artículo 10. Entorno profesional, laboral y deportivo d"
+    ],
+    [
+      "BOE-A-2026-16173",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2026-16173",
+      "title1",
+      "art-7",
+      "Artículo 7. Duración y modalidades del contrato de trab"
+    ],
+    [
+      "BOE-A-2011-12632",
+      "title3",
+      "art-13",
+      "Artículo 13. Entorno profesional, laboral y deportivo d"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title3",
+      "art-49",
+      "Artículo 49. Creación de los Cuerpos Técnicos del Minis"
     ]
   ],
   "ausencias": [
@@ -32765,6 +33173,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-99",
       "Artículo 99. Destinos."
+    ],
+    [
+      "BOE-A-2022-14630",
+      "title5",
+      "art-38",
+      "Artículo 38. Derechos laborales y de Seguridad Social."
+    ],
+    [
+      "BOE-A-2022-14630",
+      "title5",
+      "art-40",
+      "Artículo 40. Derechos de las funcionarias públicas."
     ]
   ],
   "ausentarse": [
@@ -33051,6 +33471,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-47",
       "Artículo 47. Expediente judicial electrónico."
+    ],
+    [
+      "BOE-A-2003-19801",
+      "title2",
+      "art-49",
+      "Artículo 49. Órgano competente para llevar y gestionar "
     ]
   ],
   "automaticamente": [
@@ -34063,6 +34489,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-40",
       "Artículo 40. Documento original y copias electrónicas."
+    ],
+    [
+      "BOE-A-2002-22192",
+      "title1",
+      "art-7",
+      "Artículo 7. Eliminación de documentos."
     ]
   ],
   "audioconferencias": [
@@ -34877,6 +35309,66 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-68",
       "Artículo 68. Entornos remotos de trabajo."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-693",
+      "Artículo 693."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-742",
+      "Artículo 742."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title7",
+      "art-89",
+      "Artículo 89. Documentación del acto de juicio."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title16",
+      "art-247",
+      "Artículo 247. Ejecución en conflictos colectivos."
+    ],
+    [
+      "BOE-A-2026-15030",
+      "title4",
+      "art-31",
+      "Artículo 31. Reuniones."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title4",
+      "art-68",
+      "Artículo 68. Modificaciones de la Ley 30/1992, de Régim"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-108",
+      "Artículo 108. Adecuación a los principios rectores de l"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-115",
+      "Artículo 115. Modificación de la Ley de 28 de mayo de 1"
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title14",
+      "art-154",
+      "Artículo 154. Derechos conferidos por la solicitud de p"
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title14",
+      "art-169",
+      "Artículo 169. Tramitación de la solicitud internacional"
     ]
   ],
   "automatizada": [
@@ -35179,6 +35671,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title8",
       "art-100",
       "Artículo 100. Protección de datos en los documentos jud"
+    ],
+    [
+      "BOE-A-2003-19801",
+      "title2",
+      "art-50",
+      "Artículo 50. Finalidad de los Registros."
     ]
   ],
   "auditadas": [
@@ -35421,6 +35919,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-31",
       "Artículo 31. Cuentas anuales."
+    ],
+    [
+      "BOE-A-2026-15460",
+      "title4",
+      "art-10",
+      "Artículo 10. Documentación acreditativa de los requisit"
+    ],
+    [
+      "BOE-A-2026-15030",
+      "title2",
+      "art-2",
+      "Artículo 2. Fines y funciones."
+    ],
+    [
+      "BOE-A-2026-15030",
+      "title10",
+      "art-72",
+      "Artículo 72. Auditoría de las cuentas anuales del Insti"
     ]
   ],
   "autoricen": [
@@ -35867,6 +36383,42 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-7",
       "Artículo 7. Límite máximo de inversión anual en la red "
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-467",
+      "Artículo 467."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-733",
+      "Artículo 733."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-742",
+      "Artículo 742."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title26",
+      "art-1124",
+      "Artículo 1124."
+    ],
+    [
+      "BOE-A-1999-15353",
+      "title2",
+      "art-33",
+      "Artículo 33. Clasificación de expendedurías."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title2",
+      "art-20",
+      "Artículo 20. Representación por los sindicatos."
     ]
   ],
   "autorice": [
@@ -36953,6 +37505,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-118",
       "Artículo 118. Cascos y otros elementos de protección."
+    ],
+    [
+      "BOE-A-2003-19801",
+      "title2",
+      "art-16",
+      "Artículo 16. Requisitos de los vehículos."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación de las Leyes 20/1991, de 7 de"
     ]
   ],
   "autentico": [
@@ -37021,6 +37585,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title7",
       "art-56",
       "Artículo 56."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title1",
+      "art-9",
+      "Artículo 9."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-98",
+      "Artículo 98. Juicio de suficiencia de la representación"
     ]
   ],
   "autentican": [
@@ -37671,6 +38247,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-197",
       "Artículo 197. Régimen de grupos con gestión centralizad"
+    ],
+    [
+      "BOE-A-2003-19801",
+      "title2",
+      "art-32",
+      "Artículo 32. Modificación de la autorización de ejercic"
+    ],
+    [
+      "BOE-A-1999-15353",
+      "title1",
+      "art-18",
+      "Artículo 18. Distribución de labores."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-150",
+      "Artículo 150. Admisión de la demanda y tramitación."
     ]
   ],
   "autogobierno": [
@@ -38385,6 +38979,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-66",
       "Artículo 66. La emisión de los actos de juicio y vistas"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title7",
+      "art-82",
+      "Artículo 82. Señalamiento de los actos de conciliación "
     ]
   ],
   "autorizante": [
@@ -38579,6 +39179,72 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-114",
       "Artículo 114. Procedimiento de autorización de la escis"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title5",
+      "art-62",
+      "Artículo 62."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title12",
+      "art-255",
+      "Artículo 255."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title12",
+      "art-260",
+      "Artículo 260."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-681",
+      "Artículo 681."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-711",
+      "Artículo 711."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-712",
+      "Artículo 712."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-98",
+      "Artículo 98. Juicio de suficiencia de la representación"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-99",
+      "Artículo 99. Incorporación como anexo a la matriz de la"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-102",
+      "Artículo 102. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-112",
+      "Artículo 112. Presentación de títulos por vía telemátic"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-115",
+      "Artículo 115. Modificación de la Ley de 28 de mayo de 1"
     ]
   ],
   "auditados": [
@@ -39405,6 +40071,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-14",
       "Artículo 14. Dirección de prevención, estudios y estadí"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title29",
+      "art-1475",
+      "Artículo 1475."
     ]
   ],
   "auditor": [
@@ -39851,6 +40523,60 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-214",
       "Artículo 214. Funciones de colaboración del Consorcio d"
+    ],
+    [
+      "BOE-A-2017-12663",
+      "title3",
+      "art-17",
+      "Artículo 17. Gastos subvencionables y justificación de "
+    ],
+    [
+      "BOE-A-2017-12663",
+      "title3",
+      "art-25",
+      "Artículo 25. Gastos subvencionables y acreditación."
+    ],
+    [
+      "BOE-A-2017-12663",
+      "title3",
+      "art-31",
+      "Artículo 31. Gastos subvencionables y acreditación."
+    ],
+    [
+      "BOE-A-2026-15460",
+      "title4",
+      "art-8",
+      "Artículo 8. Requisitos."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-720",
+      "Artículo 720."
+    ],
+    [
+      "BOE-A-2026-15030",
+      "title3",
+      "art-5",
+      "Artículo 5. Clases de miembros. Otras formas de partici"
+    ],
+    [
+      "BOE-A-2026-15030",
+      "title3",
+      "art-6",
+      "Artículo 6. Miembros auditores de cuentas."
+    ],
+    [
+      "BOE-A-2026-15030",
+      "title3",
+      "art-7",
+      "Artículo 7. Miembros de honor."
+    ],
+    [
+      "BOE-A-2026-15030",
+      "title3",
+      "art-8",
+      "Artículo 8. Ingreso."
     ]
   ],
   "auditar": [
@@ -40365,6 +41091,30 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-123",
       "Artículo 123. Información en los contratos de seguro of"
+    ],
+    [
+      "BOE-A-2003-19801",
+      "title2",
+      "art-46",
+      "Artículo 46. Obtención del certificado de aptitud de pr"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title1",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación de las Leyes 20/1991, de 7 de"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-26",
+      "Artículo 26."
     ]
   ],
   "aumentos": [
@@ -41089,6 +41839,84 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-164",
       "Artículo 164. Supervisión de funciones y actividades ex"
+    ],
+    [
+      "BOE-A-2026-15030",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza y origen."
+    ],
+    [
+      "BOE-A-2026-15030",
+      "title2",
+      "art-2",
+      "Artículo 2. Fines y funciones."
+    ],
+    [
+      "BOE-A-2026-15030",
+      "title3",
+      "art-5",
+      "Artículo 5. Clases de miembros. Otras formas de partici"
+    ],
+    [
+      "BOE-A-2026-15030",
+      "title3",
+      "art-6",
+      "Artículo 6. Miembros auditores de cuentas."
+    ],
+    [
+      "BOE-A-2026-15030",
+      "title3",
+      "art-8",
+      "Artículo 8. Ingreso."
+    ],
+    [
+      "BOE-A-2026-15030",
+      "title3",
+      "art-12",
+      "Artículo 12. Pérdida de la condición de miembro."
+    ],
+    [
+      "BOE-A-2026-15030",
+      "title4",
+      "art-17",
+      "Artículo 17. Adopción de acuerdos. Mesa de la Asamblea."
+    ],
+    [
+      "BOE-A-2026-15030",
+      "title4",
+      "art-29",
+      "Artículo 29. Composición."
+    ],
+    [
+      "BOE-A-2026-15030",
+      "title6",
+      "art-48",
+      "Artículo 48. Candidaturas. Presentación y proclamación."
+    ],
+    [
+      "BOE-A-2026-15030",
+      "title6",
+      "art-49",
+      "Artículo 49. Mesa electoral."
+    ],
+    [
+      "BOE-A-2026-15030",
+      "title6",
+      "art-50",
+      "Artículo 50. Votación."
+    ],
+    [
+      "BOE-A-2026-15030",
+      "title8",
+      "art-59",
+      "Artículo 59. Composición de la Comisión Nacional de Deo"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title3",
+      "art-49",
+      "Artículo 49. Creación de los Cuerpos Técnicos del Minis"
     ]
   ],
   "autora": [
@@ -41115,6 +41943,30 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-84",
       "Artículo 84. Criterios de graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title3",
+      "art-25",
+      "Artículo 25. Requisitos de la acumulación objetiva y su"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-151",
+      "Artículo 151. Tramitación."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-167",
+      "Artículo 167. Legitimación."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title12",
+      "art-205",
+      "Artículo 205. Competencia y tramitación."
     ]
   ],
   "autores": [
@@ -41393,6 +42245,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-33",
       "Artículo 33. Proyectos de construcción."
+    ],
+    [
+      "BOE-A-2026-15030",
+      "title3",
+      "art-5",
+      "Artículo 5. Clases de miembros. Otras formas de partici"
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title4",
+      "art-21",
+      "Artículo 21. Invenciones realizadas por el personal inv"
     ]
   ],
   "auxilie": [
@@ -41753,6 +42617,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title10",
       "art-124",
       "Artículo 124. Tipos de expedientes de autorización de o"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-78",
+      "Artículo 78. Modificación de la Ley 8/1972, de 10 de ma"
     ]
   ],
   "autoconsumo": [
@@ -42415,6 +43291,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
       "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
+    ],
+    [
+      "BOE-A-2008-745",
+      "title3",
+      "art-11",
+      "Artículo 11. Inversiones que contribuyen a la mejora y "
+    ],
+    [
+      "BOE-A-2018-14803",
+      "title2",
+      "art-5",
+      "Artículo 5. Superficies exentas del régimen de autoriza"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de la Ley 37/1992, de 28 de di"
     ]
   ],
   "autoconsumos": [
@@ -42623,6 +43517,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-41",
       "Artículo 41. Régimen especial de establecimiento de suc"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title2",
+      "art-43",
+      "Artículo 43. Modificación de la Ley 13/1996, de 30 de d"
     ]
   ],
   "audio": [
@@ -42721,6 +43621,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-13",
       "Artículo 13. Datos del servicio objeto de inscripción."
+    ],
+    [
+      "BOE-A-2011-5714",
+      "title3",
+      "art-10",
+      "Artículo 10. Accesibilidad a la información electoral d"
     ]
   ],
   "autoliquidaciones": [
@@ -43281,6 +44187,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-147-bis",
       "Artículo 147 bis. Autoliquidaciones rectificativas."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 40/1998, de 9 de dic"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-110",
+      "Artículo 110. Utilización de la firma electrónica en el"
     ]
   ],
   "autoturismos": [
@@ -43301,6 +44219,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-67",
       "Artículo 67. Modificación de la Ley 20/1991, de 7 de ju"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación de las Leyes 20/1991, de 7 de"
     ]
   ],
   "audible": [
@@ -43321,6 +44245,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-22",
       "Artículo 22. Información básica que deberá figurar en l"
+    ],
+    [
+      "BOE-A-2007-6239",
+      "title2",
+      "art-7",
+      "Artículo 7. Señalización interior accesible."
     ]
   ],
   "autotaxis": [
@@ -43371,6 +44301,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-25",
       "Artículo 25. Ayuda extraordinaria y temporal para sufra"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación de las Leyes 20/1991, de 7 de"
     ]
   ],
   "auditorios": [
@@ -43477,6 +44413,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
       "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
+    ],
+    [
+      "BOE-A-1999-15353",
+      "title2",
+      "art-39",
+      "Artículo 39. Cambio de emplazamiento de expendedurías."
+    ],
+    [
+      "BOE-A-2026-15030",
+      "title10",
+      "art-67",
+      "Artículo 67. Recursos extraordinarios del Instituto."
     ]
   ],
   "autorizarla": [
@@ -43635,6 +44583,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-25",
       "Artículo 25. Informaciones adicionales en los controles"
+    ],
+    [
+      "BOE-A-2002-22192",
+      "title1",
+      "art-6",
+      "Artículo 6. Resolución administrativa."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title26",
+      "art-1181",
+      "Artículo 1181."
     ]
   ],
   "autorizaran": [
@@ -43979,6 +44939,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title10",
       "art-124",
       "Artículo 124. Tipos de expedientes de autorización de o"
+    ],
+    [
+      "BOE-A-1999-15353",
+      "title1",
+      "art-19",
+      "Artículo 19. Condiciones de crédito y financiación en l"
+    ],
+    [
+      "BOE-A-2022-23046",
+      "title3",
+      "art-8",
+      "Artículo 8. Autoridades competentes para la autorizació"
     ]
   ],
   "autorizo": [
@@ -44113,6 +45085,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-133",
       "Artículo 133. Reciclado y destrucción."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title26",
+      "art-1221",
+      "Artículo 1221."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
     ]
   ],
   "ausentado": [
@@ -44357,6 +45341,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-32",
       "Artículo 32. Requisitos."
+    ],
+    [
+      "BOE-A-1992-17363",
+      "title3",
+      "art-19",
+      "Artículo 19. Infraestructura de la calidad."
+    ],
+    [
+      "BOE-A-2026-15030",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza y origen."
     ]
   ],
   "autocar": [
@@ -44427,6 +45423,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-86",
       "Artículo 86."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title8",
+      "art-158",
+      "Artículo 158."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-109",
+      "Artículo 109. Régimen especial de la firma electrónica "
     ]
   ],
   "auditiva": [
@@ -44645,6 +45653,36 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 27/2007, de 23 de oc"
+    ],
+    [
+      "BOE-A-2026-16550",
+      "title7",
+      "art-25",
+      "Artículo 25. Atención a mujeres y grupos de mujeres con"
+    ],
+    [
+      "BOE-A-2011-5714",
+      "title3",
+      "art-4",
+      "Artículo 4. Mesas electorales, apoyos complementarios e"
+    ],
+    [
+      "BOE-A-2011-5714",
+      "title3",
+      "art-10",
+      "Artículo 10. Accesibilidad a la información electoral d"
+    ],
+    [
+      "BOE-A-2007-6239",
+      "title2",
+      "art-7",
+      "Artículo 7. Señalización interior accesible."
+    ],
+    [
+      "BOE-A-2007-6239",
+      "title2",
+      "art-9",
+      "Artículo 9. Sistemas interactivos de información."
     ]
   ],
   "aumentandose": [
@@ -44765,6 +45803,126 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-171",
       "Artículo 171. Diligencias."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title3",
+      "art-34",
+      "Artículo 34."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title9",
+      "art-182",
+      "Artículo 182."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title9",
+      "art-183",
+      "Artículo 183."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title9",
+      "art-184",
+      "Artículo 184."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title9",
+      "art-185",
+      "Artículo 185."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title9",
+      "art-186",
+      "Artículo 186."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title9",
+      "art-187",
+      "Artículo 187."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title9",
+      "art-188",
+      "Artículo 188."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title9",
+      "art-189",
+      "Artículo 189."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title9",
+      "art-191",
+      "Artículo 191."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title9",
+      "art-192",
+      "Artículo 192."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title9",
+      "art-193",
+      "Artículo 193."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title9",
+      "art-195",
+      "Artículo 195."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title9",
+      "art-196",
+      "Artículo 196."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title9",
+      "art-197",
+      "Artículo 197."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-804",
+      "Artículo 804."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-903",
+      "Artículo 903."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title26",
+      "art-1176",
+      "Artículo 1176."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1393",
+      "Artículo 1393."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title43",
+      "art-1958",
+      "Artículo 1958."
     ]
   ],
   "autorizare": [
@@ -45127,6 +46285,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-14",
       "Artículo 14. Autorización de los costes de personal de "
+    ],
+    [
+      "BOE-A-2022-23046",
+      "title3",
+      "art-10",
+      "Artículo 10. Organismo de coordinación de organismos pa"
     ]
   ],
   "auditada": [
@@ -45255,6 +46419,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-32",
       "Artículo 32. Verificación del cumplimiento de las carac"
+    ],
+    [
+      "BOE-A-2003-19801",
+      "title2",
+      "art-43",
+      "Artículo 43. Actividades de control: Inspecciones y aud"
     ]
   ],
   "aumentando": [
@@ -45327,6 +46497,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title8",
       "art-148",
       "Artículo 148. Relaciones valoradas."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title7",
+      "art-147",
+      "Artículo 147."
     ]
   ],
   "autoevaluacion": [
@@ -45419,6 +46595,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-67",
       "Artículo 67. Aplicación del proceso de autoevaluación d"
+    ],
+    [
+      "BOE-A-2026-16550",
+      "title2",
+      "art-4",
+      "Artículo 4. Principios de actuación."
     ]
   ],
   "autosuficiencia": [
@@ -45595,6 +46777,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title12",
       "art-113",
       "Artículo 113. Acceso al empleo público de personas con "
+    ],
+    [
+      "BOE-A-2007-6239",
+      "title2",
+      "art-6",
+      "Artículo 6. Recepción en las Oficinas de Atención al Ci"
+    ],
+    [
+      "BOE-A-2007-6239",
+      "title2",
+      "art-7",
+      "Artículo 7. Señalización interior accesible."
+    ],
+    [
+      "BOE-A-2007-6239",
+      "title2",
+      "art-8",
+      "Artículo 8. Configuración de los puestos de atención."
     ]
   ],
   "auditora": [
@@ -46059,6 +47259,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
       "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-524",
+      "Artículo 524."
     ]
   ],
   "auna": [
@@ -46067,6 +47273,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-74",
       "Artículo 74"
+    ],
+    [
+      "BOE-A-2026-15030",
+      "title4",
+      "art-28",
+      "Artículo 28. Definición."
     ]
   ],
   "autorizaron": [
@@ -46199,6 +47411,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-55",
       "Artículo 55. Ajuste por casamiento de flujos de la estr"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title4",
+      "art-62",
+      "Artículo 62. Modificación de la Ley 26/1999, de 9 de ju"
     ]
   ],
   "autoliquidar": [
@@ -46559,6 +47777,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-141",
       "Artículo 141. Aplicación del tipo impositivo reducido."
+    ],
+    [
+      "BOE-A-2026-15460",
+      "title4",
+      "art-8",
+      "Artículo 8. Requisitos."
     ]
   ],
   "autoconsumidos": [
@@ -46749,6 +47973,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title7",
       "art-82",
       "Artículo 82. Responsables."
+    ],
+    [
+      "BOE-A-2024-11776",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito objetivo."
     ]
   ],
   "autoliquidada": [
@@ -46989,6 +48219,36 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "articulo-dieciocho",
       "Artículo dieciocho."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title9",
+      "art-198",
+      "Artículo 198."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title27",
+      "art-1291",
+      "Artículo 1291."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title27",
+      "art-1299",
+      "Artículo 1299."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title43",
+      "art-1957",
+      "Artículo 1957."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title43",
+      "art-1959",
+      "Artículo 1959."
     ]
   ],
   "autoproductores": [
@@ -47191,6 +48451,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-5",
       "Artículo 5. Autorización del plan de restauración."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-707",
+      "Artículo 707."
     ]
   ],
   "autoseguimiento": [
@@ -47305,6 +48571,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-58",
       "Artículo 58. Préstamos del Estado al Instituto de Crédi"
+    ],
+    [
+      "BOE-A-2018-14803",
+      "title2",
+      "art-25",
+      "Artículo 25. Penalizaciones y recuperación de costes."
     ]
   ],
   "autenticos": [
@@ -47663,6 +48935,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-14",
       "Artículo 14. Dirección General de Servicios."
+    ],
+    [
+      "BOE-A-2014-12588",
+      "title2",
+      "art-13",
+      "Artículo 13. Declaración del estado de emergencia por c"
     ]
   ],
   "autoestima": [
@@ -47843,6 +49121,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-54",
       "Artículo 54. Comunicación edictal electrónica."
+    ],
+    [
+      "BOE-A-1996-4997",
+      "title1",
+      "art-3",
+      "Artículo 3. La información particular."
     ]
   ],
   "autocontratacion": [
@@ -48035,6 +49319,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-28",
       "Artículo 28. Acuerdos de corregulación."
+    ],
+    [
+      "BOE-A-2022-14630",
+      "title3",
+      "art-10",
+      "Artículo 10. Medidas de prevención en el ámbito digital"
+    ],
+    [
+      "BOE-A-2022-14630",
+      "title3",
+      "art-11",
+      "Artículo 11. Prevención y sensibilización en el ámbito "
     ]
   ],
   "autoctonos": [
@@ -48227,6 +49523,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-7",
       "Artículo 7. Diplomados sanitarios."
+    ],
+    [
+      "BOE-A-2026-16173",
+      "title2",
+      "art-11",
+      "Artículo 11. Trabajo de personas menores de edad."
+    ],
+    [
+      "BOE-A-2007-6239",
+      "title2",
+      "art-7",
+      "Artículo 7. Señalización interior accesible."
+    ],
+    [
+      "BOE-A-2007-6239",
+      "title2",
+      "art-8",
+      "Artículo 8. Configuración de los puestos de atención."
     ]
   ],
   "autosuficiente": [
@@ -48249,6 +49563,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-168",
       "Artículo 168. Ámbito de la auditoría de cuentas anuales"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title4",
+      "art-59",
+      "Artículo 59. Modificación del texto refundido de la Ley"
     ]
   ],
   "automatizadas": [
@@ -48489,6 +49809,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-57",
       "Artículo 57. Ajuste por volatilidad de la estructura te"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title31",
+      "art-1593",
+      "Artículo 1593."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title32",
+      "art-1652",
+      "Artículo 1652."
     ]
   ],
   "autoliquidando": [
@@ -48675,6 +50007,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "articulo-treinta-y-cuatro",
       "Artículo treinta y cuatro."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-26",
+      "Artículo 26."
     ]
   ],
   "auditables": [
@@ -48867,6 +50205,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-70",
       "Artículo 70. Expediente Administrativo."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-143",
+      "Artículo 143. Remisión del expediente administrativo."
     ]
   ],
   "aune": [
@@ -48919,6 +50263,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-16",
       "Artículo 16. Funciones de la persona conciliadora."
+    ],
+    [
+      "BOE-A-1999-15353",
+      "title2",
+      "art-28",
+      "Artículo 28. Derechos de los expendedores."
     ]
   ],
   "auxiliarlas": [
@@ -49329,6 +50679,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-76",
+      "Artículo 76. Modificación de la Ley 34/1998, de 7 de oc"
     ]
   ],
   "auricular": [
@@ -49619,6 +50975,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones, concepto y clases de carreter"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-92",
+      "Artículo 92. Declaración de urgente ocupación de determ"
     ]
   ],
   "audiciones": [
@@ -49867,6 +51229,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 51/2003, de 2 de dic"
+    ],
+    [
+      "BOE-A-2022-14630",
+      "title5",
+      "art-34",
+      "Artículo 34. Derecho a la información."
     ]
   ],
   "automovilistas": [
@@ -49935,6 +51303,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-21",
       "Artículo 21. Actualización de la cartera de servicios d"
+    ],
+    [
+      "BOE-A-2006-16212",
+      "title1",
+      "art-5",
+      "Artículo 5. Criterios y requisitos."
     ]
   ],
   "autorizables": [
@@ -50309,6 +51683,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-118",
       "Artículo 118. Prohibiciones de uso."
+    ],
+    [
+      "BOE-A-2003-19801",
+      "title2",
+      "art-18",
+      "Artículo 18. Vehículos aportados por los interesados."
     ]
   ],
   "automovilistico": [
@@ -50449,6 +51829,96 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-35",
       "Artículo 35. Principio general de orientación al dato."
+    ]
+  ],
+  "autocuratela": [
+    [
+      "BOE-A-1889-4763",
+      "title12",
+      "art-273",
+      "Artículo 273."
+    ]
+  ],
+  "audifonos": [
+    [
+      "BOE-A-2007-6239",
+      "title2",
+      "art-7",
+      "Artículo 7. Señalización interior accesible."
+    ]
+  ],
+  "audibles": [
+    [
+      "BOE-A-2007-6239",
+      "title2",
+      "art-7",
+      "Artículo 7. Señalización interior accesible."
+    ]
+  ],
+  "autosalvamento": [
+    [
+      "BOE-A-2011-12632",
+      "title2",
+      "art-4",
+      "Artículo 4. Especializaciones del título de Técnico Dep"
+    ]
+  ],
+  "automantenedoras": [
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-10",
+      "Artículo 10. Empresas frigoristas."
+    ]
+  ],
+  "automantenedora": [
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-10",
+      "Artículo 10. Empresas frigoristas."
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-17",
+      "Artículo 17. Titulares de las instalaciones frigorífica"
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-18",
+      "Artículo 18. Obligaciones de los titulares de las insta"
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-21",
+      "Artículo 21. Comunicación de instalaciones"
+    ]
+  ],
+  "ausin": [
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
+    ]
+  ],
+  "autorreproducible": [
+    [
+      "BOE-A-2015-8328",
+      "title2",
+      "art-4",
+      "Artículo 4. Invenciones patentables."
+    ]
+  ],
+  "autorizandole": [
+    [
+      "BOE-A-2015-8328",
+      "title11",
+      "art-115",
+      "Artículo 115. Solicitudes en el extranjero."
     ]
   ]
 };

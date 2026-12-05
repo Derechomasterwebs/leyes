@@ -16,5 +16,13 @@ window.BOE_SEARCH_SHARDS["ft"] = {
       "art-116",
       "Artículo 116. Porcentajes de pérdidas admisibles en los"
     ]
+  ],
+  "ftj": [
+    [
+      "BOE-A-2024-3792",
+      "title1",
+      "art-23",
+      "Artículo 23. Dirección General de Fondos Europeos."
+    ]
   ]
 };

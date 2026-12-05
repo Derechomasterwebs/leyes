@@ -56,5 +56,13 @@ window.BOE_SEARCH_SHARDS["wi"] = {
       "art-21",
       "Artículo 21. Manteca de palma."
     ]
+  ],
+  "wild": [
+    [
+      "BOE-A-2001-24965",
+      "title4",
+      "art-69",
+      "Artículo 69. Modificación de la disposición adicional v"
+    ]
   ]
 };

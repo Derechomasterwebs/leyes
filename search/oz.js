@@ -73,6 +73,12 @@ window.BOE_SEARCH_SHARDS["oz"] = {
       "title1",
       "art-8",
       "Artículo 8. Prácticas prohibidas."
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-15",
+      "Artículo 15. Responsabilidad de la empresa frigorista."
     ]
   ]
 };

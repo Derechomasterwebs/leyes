@@ -2295,6 +2295,30 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-82",
       "Artículo 82. Declaración de trabajo."
+    ],
+    [
+      "BOE-A-2017-12663",
+      "title2",
+      "art-5",
+      "Artículo 5. Normas en materia de subcontratación de pla"
+    ],
+    [
+      "BOE-A-1987-9161",
+      "title7",
+      "art-72",
+      "Artículo 72."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title32",
+      "art-1630",
+      "Artículo 1630."
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title11",
+      "art-111",
+      "Artículo 111. Sujeción al régimen de secreto."
     ]
   ],
   "legales": [
@@ -8057,6 +8081,168 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-101",
       "Artículo 101. Lesiones permanentes no invalidantes."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title14",
+      "art-333-bis",
+      "Artículo 333 bis."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1074",
+      "Artículo 1074."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1075",
+      "Artículo 1075."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1076",
+      "Artículo 1076."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1078",
+      "Artículo 1078."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1079",
+      "Artículo 1079."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title27",
+      "art-1291",
+      "Artículo 1291."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title27",
+      "art-1293",
+      "Artículo 1293."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title27",
+      "art-1295",
+      "Artículo 1295."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title27",
+      "art-1300",
+      "Artículo 1300."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title29",
+      "art-1484",
+      "Artículo 1484."
+    ],
+    [
+      "BOE-A-2007-13409",
+      "title4",
+      "art-26",
+      "Artículo 26. Acción protectora."
+    ],
+    [
+      "BOE-A-2011-14252",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencia territorial de los Juzgados de"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title1",
+      "art-11",
+      "Artículo 11. Competencia territorial de las Salas de lo"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title3",
+      "art-26",
+      "Artículo 26. Supuestos especiales de acumulación de acc"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title5",
+      "art-70",
+      "Artículo 70. Excepciones al agotamiento de la vía admin"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title7",
+      "art-84",
+      "Artículo 84. Celebración del acto de conciliación."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-140",
+      "Artículo 140. Tramitación. Impugnación de altas médicas"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-177",
+      "Artículo 177. Legitimación."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-178",
+      "Artículo 178. No acumulación con acciones de otra natur"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-179",
+      "Artículo 179. Tramitación."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-182",
+      "Artículo 182. Sentencia."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-183",
+      "Artículo 183. Indemnizaciones."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-184",
+      "Artículo 184. Demandas de ejercicio necesario a través "
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title14",
+      "art-235",
+      "Artículo 235. Imposición de costas y convenio transacci"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title16",
+      "art-246",
+      "Artículo 246. Transacción en la ejecución."
     ]
   ],
   "legislativo": [
@@ -10199,6 +10385,30 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-9",
       "Artículo 9. Etiquetado."
+    ],
+    [
+      "BOE-A-2013-3210",
+      "title4",
+      "art-16",
+      "Artículo 16. Reglas y condiciones para la colocación de"
+    ],
+    [
+      "BOE-A-2011-14252",
+      "title3",
+      "art-12",
+      "Artículo 12. Advertencias."
+    ],
+    [
+      "BOE-A-2011-14252",
+      "title3",
+      "art-16",
+      "Artículo 16. Reglas y condiciones para la colocación de"
+    ],
+    [
+      "BOE-A-2024-26931",
+      "title1",
+      "art-7",
+      "Artículo 7. Ventanilla Única Digital de Arrendamientos."
     ]
   ],
   "legitimo": [
@@ -10867,6 +11077,138 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-60",
       "Artículo 60. Regla general de identificación y firma."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title5",
+      "art-74",
+      "Artículo 74."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title6",
+      "art-131",
+      "Artículo 131."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title18",
+      "art-455",
+      "Artículo 455."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title18",
+      "art-457",
+      "Artículo 457."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-491",
+      "Artículo 491."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-805",
+      "Artículo 805."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-853",
+      "Artículo 853."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-854",
+      "Artículo 854."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title29",
+      "art-1518",
+      "Artículo 1518."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title41",
+      "art-1899",
+      "Artículo 1899."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title2",
+      "art-17",
+      "Artículo 17. Legitimación."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title4",
+      "art-47",
+      "Artículo 47. Custodia del expediente y acceso al mismo."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title4",
+      "art-54",
+      "Artículo 54. Tiempo de la comunicación."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-127",
+      "Artículo 127. Supuestos, legitimación y plazo."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-131",
+      "Artículo 131. Legitimación de sindicatos y empresario."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-143",
+      "Artículo 143. Remisión del expediente administrativo."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-173",
+      "Artículo 173. Legitimación."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-177",
+      "Artículo 177. Legitimación."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title13",
+      "art-219",
+      "Artículo 219. Finalidad del recurso. Legitimación del M"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title16",
+      "art-240",
+      "Artículo 240. Partes y sujetos de la ejecución."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-110",
+      "Artículo 110. Utilización de la firma electrónica en el"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-115",
+      "Artículo 115. Modificación de la Ley de 28 de mayo de 1"
     ]
   ],
   "levante": [
@@ -11477,6 +11819,36 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title8",
       "art-36",
       "Artículo 36. Accesibilidad y lenguaje sencillo y no sex"
+    ],
+    [
+      "BOE-A-1992-17363",
+      "title3",
+      "art-8",
+      "Artículo 8. Conceptos."
+    ],
+    [
+      "BOE-A-2026-16550",
+      "title3",
+      "art-11",
+      "Artículo 11. La Subdirección General de Programas."
+    ],
+    [
+      "BOE-A-2026-16550",
+      "title7",
+      "art-24",
+      "Artículo 24. Accesibilidad y lenguaje claro, inclusivo "
+    ],
+    [
+      "BOE-A-2026-16550",
+      "title7",
+      "art-25",
+      "Artículo 25. Atención a mujeres y grupos de mujeres con"
+    ],
+    [
+      "BOE-A-2007-6239",
+      "title3",
+      "art-13",
+      "Artículo 13. Accesibilidad del contenido y estructura d"
     ]
   ],
   "lectivos": [
@@ -11509,6 +11881,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-10",
       "Artículo 10. Calendario escolar."
+    ],
+    [
+      "BOE-A-2026-16173",
+      "title2",
+      "art-11",
+      "Artículo 11. Trabajo de personas menores de edad."
     ]
   ],
   "lectiva": [
@@ -11891,6 +12269,72 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-18",
       "Artículo 18. Legitimación registral."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title12",
+      "art-258",
+      "Artículo 258."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title12",
+      "art-283",
+      "Artículo 283."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title2",
+      "art-17",
+      "Artículo 17. Legitimación."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-124",
+      "Artículo 124. Despidos colectivos por causas económicas"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-151",
+      "Artículo 151. Tramitación."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-177",
+      "Artículo 177. Legitimación."
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title3",
+      "art-11",
+      "Artículo 11. Solicitud de patente por persona no legiti"
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title3",
+      "art-12",
+      "Artículo 12. Reivindicación de titularidad."
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title3",
+      "art-13",
+      "Artículo 13. Efectos del cambio de titularidad."
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title10",
+      "art-103",
+      "Artículo 103. Ejercicio de la acción de nulidad."
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title12",
+      "art-123",
+      "Artículo 123. Petición de las diligencias."
     ]
   ],
   "lesiona": [
@@ -11923,6 +12367,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-46",
       "Artículo 46. Indicación de notificaciones y publicacion"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-163",
+      "Artículo 163. Iniciación."
     ]
   ],
   "lesionados": [
@@ -11961,6 +12411,36 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title12",
       "art-43",
       "Artículo 43. Defensoría Universitaria."
+    ],
+    [
+      "BOE-A-2007-13409",
+      "title2",
+      "art-6",
+      "Artículo 6. Derecho a la no discriminación y garantía d"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-163",
+      "Artículo 163. Iniciación."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-164",
+      "Artículo 164. Requisitos de la comunicación de oficio."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-177",
+      "Artículo 177. Legitimación."
+    ],
+    [
+      "BOE-A-2026-15030",
+      "title3",
+      "art-9",
+      "Artículo 9. Derechos de los miembros."
     ]
   ],
   "legitimados": [
@@ -12545,6 +13025,90 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "articulo-dieciocho",
       "Artículo dieciocho."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title8",
+      "art-178",
+      "Artículo 178."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title10",
+      "art-222",
+      "Artículo 222."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title2",
+      "art-17",
+      "Artículo 17. Legitimación."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-124",
+      "Artículo 124. Despidos colectivos por causas económicas"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-151",
+      "Artículo 151. Tramitación."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-154",
+      "Artículo 154. Legitimación activa."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-163",
+      "Artículo 163. Iniciación."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-165",
+      "Artículo 165. Legitimación."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-172",
+      "Artículo 172. Impugnación de la resolución administrati"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-173",
+      "Artículo 173. Legitimación."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title16",
+      "art-247",
+      "Artículo 247. Ejecución en conflictos colectivos."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title16",
+      "art-253",
+      "Artículo 253. Intervención en la ejecución del Fondo de"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-102",
+      "Artículo 102. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title12",
+      "art-117",
+      "Artículo 117. Legitimación para el ejercicio de las acc"
     ]
   ],
   "lectura": [
@@ -13393,6 +13957,42 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title8",
       "art-36",
       "Artículo 36. Accesibilidad y lenguaje sencillo y no sex"
+    ],
+    [
+      "BOE-A-2026-16550",
+      "title7",
+      "art-24",
+      "Artículo 24. Accesibilidad y lenguaje claro, inclusivo "
+    ],
+    [
+      "BOE-A-2026-16550",
+      "title7",
+      "art-25",
+      "Artículo 25. Atención a mujeres y grupos de mujeres con"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-695",
+      "Artículo 695."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-699",
+      "Artículo 699."
+    ],
+    [
+      "BOE-A-2007-6239",
+      "title2",
+      "art-8",
+      "Artículo 8. Configuración de los puestos de atención."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-113",
+      "Artículo 113. Testimonios, certificaciones y almacenami"
     ]
   ],
   "levantara": [
@@ -13899,6 +14499,30 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-3",
       "Artículo 3. Junta Consultiva de Seguros y Fondos de Pen"
+    ],
+    [
+      "BOE-A-2003-19801",
+      "title2",
+      "art-43",
+      "Artículo 43. Actividades de control: Inspecciones y aud"
+    ],
+    [
+      "BOE-A-1987-9161",
+      "title7",
+      "art-77",
+      "Artículo 77."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title16",
+      "art-244",
+      "Artículo 244. Supuestos de suspensión y aplazamiento de"
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title3",
+      "art-11",
+      "Artículo 11. Solicitud de patente por persona no legiti"
     ]
   ],
   "legitimidad": [
@@ -14033,6 +14657,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-88",
       "Artículo 88. Cumplimiento de la misión."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title29",
+      "art-1529",
+      "Artículo 1529."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title29",
+      "art-1532",
+      "Artículo 1532."
     ]
   ],
   "legitimacion": [
@@ -14845,6 +15481,96 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-89",
       "Artículo 89. Legitimación."
+    ],
+    [
+      "BOE-A-1996-4997",
+      "title1",
+      "art-2",
+      "Artículo 2. La información general."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title5",
+      "art-91",
+      "Artículo 91."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title2",
+      "art-17",
+      "Artículo 17. Legitimación."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title7",
+      "art-76",
+      "Artículo 76. Solicitud de actos preparatorios y diligen"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-127",
+      "Artículo 127. Supuestos, legitimación y plazo."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-129",
+      "Artículo 129. Legitimación pasiva."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-131",
+      "Artículo 131. Legitimación de sindicatos y empresario."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-133",
+      "Artículo 133. Denegación del registro de actas. Compete"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-141",
+      "Artículo 141. Legitimación de las Entidades gestoras y "
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-151",
+      "Artículo 151. Tramitación."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-154",
+      "Artículo 154. Legitimación activa."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-156",
+      "Artículo 156. Intento de conciliación o de mediación."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-165",
+      "Artículo 165. Legitimación."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-167",
+      "Artículo 167. Legitimación."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-173",
+      "Artículo 173. Legitimación."
     ]
   ],
   "legitimadas": [
@@ -15129,6 +15855,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-89",
       "Artículo 89. Legitimación."
+    ],
+    [
+      "BOE-A-1991-13211",
+      "title1",
+      "art-10",
+      "Art. 10. Inscripción del nombramiento."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-165",
+      "Artículo 165. Legitimación."
     ]
   ],
   "legitima": [
@@ -15503,6 +16241,252 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-35",
       "Artículo 35. Principio general de orientación al dato."
+    ],
+    [
+      "BOE-A-2026-16550",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title1",
+      "art-16",
+      "Artículo 16."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title5",
+      "art-101",
+      "Artículo 101."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title7",
+      "art-144",
+      "Artículo 144."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title15",
+      "art-352",
+      "Artículo 352."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-655",
+      "Artículo 655."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-658",
+      "Artículo 658."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-761",
+      "Artículo 761."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-782",
+      "Artículo 782."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-806",
+      "Artículo 806."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-808",
+      "Artículo 808."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-809",
+      "Artículo 809."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-810",
+      "Artículo 810."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-813",
+      "Artículo 813."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-814",
+      "Artículo 814."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-815",
+      "Artículo 815."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-816",
+      "Artículo 816."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-817",
+      "Artículo 817."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-818",
+      "Artículo 818."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-819",
+      "Artículo 819."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-820",
+      "Artículo 820."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-821",
+      "Artículo 821."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-823",
+      "Artículo 823."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-829",
+      "Artículo 829."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-831",
+      "Artículo 831."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-851",
+      "Artículo 851."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-857",
+      "Artículo 857."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-863",
+      "Artículo 863."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-886",
+      "Artículo 886."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-900",
+      "Artículo 900."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-912",
+      "Artículo 912."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-985",
+      "Artículo 985."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1038",
+      "Artículo 1038."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1042",
+      "Artículo 1042."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1056",
+      "Artículo 1056."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1070",
+      "Artículo 1070."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1075",
+      "Artículo 1075."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title33",
+      "art-1692",
+      "Artículo 1692."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title36",
+      "art-1787",
+      "Artículo 1787."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-152",
+      "Artículo 152. Adopción de medidas cautelares."
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title8",
+      "art-88",
+      "Artículo 88. Ofrecimiento de licencias de pleno derecho"
     ]
   ],
   "lealtad": [
@@ -15883,6 +16867,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title10",
       "art-105",
       "Artículo 105. Objeto, ámbito y principios de actuación."
+    ],
+    [
+      "BOE-A-2026-15030",
+      "title5",
+      "art-40",
+      "Artículo 40. Principios rectores."
     ]
   ],
   "legislativas": [
@@ -16611,6 +17601,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title7",
       "art-33",
       "Artículo 33. Colaboración."
+    ],
+    [
+      "BOE-A-2024-3792",
+      "title1",
+      "art-23",
+      "Artículo 23. Dirección General de Fondos Europeos."
+    ],
+    [
+      "BOE-A-2007-21089",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "legislativos": [
@@ -16811,6 +17813,36 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-13",
       "Artículo 13. Secretaría General Técnica-Secretariado de"
+    ],
+    [
+      "BOE-A-2024-3792",
+      "title1",
+      "art-11",
+      "Artículo 11. Intervención General de la Administración "
+    ],
+    [
+      "BOE-A-2024-3792",
+      "title1",
+      "art-13",
+      "Artículo 13. Secretaría General Técnica."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title1",
+      "art-12",
+      "Artículo 12."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title1",
+      "art-3",
+      "Artículo 3. Materias excluidas."
     ]
   ],
   "legislador": [
@@ -17373,6 +18405,36 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-101",
       "Artículo 101. Lesiones permanentes no invalidantes."
+    ],
+    [
+      "BOE-A-1992-17363",
+      "title3",
+      "art-9",
+      "Artículo 9. Objeto de la seguridad."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-756",
+      "Artículo 756."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-180",
+      "Artículo 180. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2024-11776",
+      "title1",
+      "art-2",
+      "Artículo 2. Exclusiones."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title2",
+      "art-43",
+      "Artículo 43. Modificación de la Ley 13/1996, de 30 de d"
     ]
   ],
   "lesividad": [
@@ -17549,6 +18611,84 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-8",
       "Artículo 8. Secretaría General Técnica."
+    ],
+    [
+      "BOE-A-2024-3792",
+      "title1",
+      "art-13",
+      "Artículo 13. Secretaría General Técnica."
+    ],
+    [
+      "BOE-A-2003-19801",
+      "title2",
+      "art-33",
+      "Artículo 33. Declaración de nulidad o lesividad."
+    ],
+    [
+      "BOE-A-2003-19801",
+      "title2",
+      "art-34",
+      "Artículo 34. Procedimiento para la declaración de nulid"
+    ],
+    [
+      "BOE-A-2003-19801",
+      "title2",
+      "art-37",
+      "Artículo 37. Suspensión cautelar e intervención inmedia"
+    ],
+    [
+      "BOE-A-2003-19801",
+      "title2",
+      "art-48-ter",
+      "Artículo 48 ter. Autorización de ejercicio del profesor"
+    ],
+    [
+      "BOE-A-2003-19801",
+      "title2",
+      "art-50",
+      "Artículo 50. Finalidad de los Registros."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title5",
+      "art-65",
+      "Artículo 65. Efectos de la solicitud de conciliación o "
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title5",
+      "art-67",
+      "Artículo 67. Impugnación del acuerdo de conciliación o "
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title7",
+      "art-84",
+      "Artículo 84. Celebración del acto de conciliación."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-151",
+      "Artículo 151. Tramitación."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-164",
+      "Artículo 164. Requisitos de la comunicación de oficio."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-165",
+      "Artículo 165. Legitimación."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title14",
+      "art-235",
+      "Artículo 235. Imposición de costas y convenio transacci"
     ]
   ],
   "legados": [
@@ -17791,6 +18931,150 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title7",
       "art-45",
       "Artículo 45. Financiación."
+    ],
+    [
+      "BOE-A-1987-9161",
+      "title5",
+      "art-56",
+      "Artículo 56."
+    ],
+    [
+      "BOE-A-1987-9161",
+      "title7",
+      "art-67",
+      "Artículo 67."
+    ],
+    [
+      "BOE-A-2026-16550",
+      "title5",
+      "art-16",
+      "Artículo 16. Régimen económico y patrimonial."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title9",
+      "art-196",
+      "Artículo 196."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-672",
+      "Artículo 672."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-814",
+      "Artículo 814."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-845",
+      "Artículo 845."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-851",
+      "Artículo 851."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-858",
+      "Artículo 858."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-874",
+      "Artículo 874."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-879",
+      "Artículo 879."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-881",
+      "Artículo 881."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-886",
+      "Artículo 886."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-887",
+      "Artículo 887."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-890",
+      "Artículo 890."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-891",
+      "Artículo 891."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-902",
+      "Artículo 902."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-903",
+      "Artículo 903."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1024",
+      "Artículo 1024."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1025",
+      "Artículo 1025."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1027",
+      "Artículo 1027."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1029",
+      "Artículo 1029."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1030",
+      "Artículo 1030."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1031",
+      "Artículo 1031."
     ]
   ],
   "lesivas": [
@@ -19417,6 +20701,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-13",
       "Artículo 13. Secretaría General Técnica-Secretariado de"
+    ],
+    [
+      "BOE-A-1992-17363",
+      "title3",
+      "art-12",
+      "Artículo 12. Reglamentos de Seguridad."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title31",
+      "art-1568",
+      "Artículo 1568."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-32",
+      "Artículo 32. Modificación de la Ley 8/1987, de 8 de jun"
     ]
   ],
   "legislatura": [
@@ -20105,6 +21407,126 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-8",
       "Artículo 8. Principios rectores."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title9",
+      "art-186",
+      "Artículo 186."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title9",
+      "art-188",
+      "Artículo 188."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title9",
+      "art-198",
+      "Artículo 198."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title18",
+      "art-443",
+      "Artículo 443."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-626",
+      "Artículo 626."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-764",
+      "Artículo 764."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-783",
+      "Artículo 783."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-958",
+      "Artículo 958."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-967",
+      "Artículo 967."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-986",
+      "Artículo 986."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-993",
+      "Artículo 993."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title43",
+      "art-1931",
+      "Artículo 1931."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title43",
+      "art-1932",
+      "Artículo 1932."
+    ],
+    [
+      "BOE-A-2014-12588",
+      "title2",
+      "art-10",
+      "Artículo 10. Contenido de la declaración."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title2",
+      "art-16",
+      "Artículo 16. Capacidad procesal y representación."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-151",
+      "Artículo 151. Tramitación."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-177",
+      "Artículo 177. Legitimación."
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title6",
+      "art-61",
+      "Artículo 61. Límites generales y agotamiento del derech"
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title6",
+      "art-69",
+      "Artículo 69. Alcance de la protección en las patentes d"
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title7",
+      "art-73",
+      "Artículo 73. Exhibición de documentos para el cálculo d"
     ]
   ],
   "levantan": [
@@ -20199,6 +21621,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-17",
       "Artículo 17. Información de carácter suplementario para"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title1",
+      "art-16",
+      "Artículo 16."
+    ],
+    [
+      "BOE-A-2007-13409",
+      "title2",
+      "art-3",
+      "Artículo 3. Fuentes del régimen profesional."
     ]
   ],
   "leve": [
@@ -20897,6 +22331,48 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-26",
       "Artículo 26. Sanciones."
+    ],
+    [
+      "BOE-A-1992-17363",
+      "title5",
+      "art-31",
+      "Artículo 31. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-1999-15353",
+      "title3",
+      "art-54",
+      "Artículo 54. Infracciones leves."
+    ],
+    [
+      "BOE-A-1999-15353",
+      "title3",
+      "art-64",
+      "Artículo 64. Infracciones leves de sujetos no autorizad"
+    ],
+    [
+      "BOE-A-2026-15030",
+      "title9",
+      "art-61",
+      "Artículo 61. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-2026-15030",
+      "title9",
+      "art-62",
+      "Artículo 62. Sanciones."
+    ],
+    [
+      "BOE-A-2026-15030",
+      "title9",
+      "art-63",
+      "Artículo 63. Prescripción de las infracciones y de las "
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-101",
+      "Artículo 101. Modificación del texto refundido de la Le"
     ]
   ],
   "levantamiento": [
@@ -21319,6 +22795,60 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-173",
       "Artículo 173. Terminación de las actuaciones inspectora"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title8",
+      "art-155",
+      "Artículo 155."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title8",
+      "art-165",
+      "Artículo 165."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1318",
+      "Artículo 1318."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1439",
+      "Artículo 1439."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title16",
+      "art-260",
+      "Artículo 260. Tercería de dominio."
+    ],
+    [
+      "BOE-A-2022-23046",
+      "title7",
+      "art-27",
+      "Artículo 27. Suspensiones de pagos."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-20",
+      "Artículo 20. Tasa por prestación de servicios y realiza"
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title10",
+      "art-109",
+      "Artículo 109. Caducidad por falta de pago en tiempo opo"
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title12",
+      "art-131",
+      "Artículo 131. Levantamiento de las medidas cautelares."
     ]
   ],
   "legalizados": [
@@ -21411,6 +22941,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title8",
       "art-83",
       "Artículo 83. Zonas de protección de la carretera."
+    ],
+    [
+      "BOE-A-2026-15460",
+      "title4",
+      "art-10",
+      "Artículo 10. Documentación acreditativa de los requisit"
     ]
   ],
   "lege": [
@@ -21457,6 +22993,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-7",
       "Artículo 7. Actuaciones de transformación urbanística y"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title20",
+      "art-577",
+      "Artículo 577."
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title11",
+      "art-111",
+      "Artículo 111. Sujeción al régimen de secreto."
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title11",
+      "art-112",
+      "Artículo 112. Tramitación."
     ]
   ],
   "levantarse": [
@@ -21561,6 +23115,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-96",
       "Artículo 96. Barreras, semibarreras y semáforos."
+    ],
+    [
+      "BOE-A-2002-22192",
+      "title1",
+      "art-7",
+      "Artículo 7. Eliminación de documentos."
     ]
   ],
   "levantandose": [
@@ -21613,6 +23173,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-39",
       "Art. 39."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title20",
+      "art-604",
+      "Artículo 604."
     ]
   ],
   "legitimado": [
@@ -21903,6 +23469,42 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-14",
       "Artículo 14. Requerimiento previo."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title8",
+      "art-172",
+      "Artículo 172."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title2",
+      "art-17",
+      "Artículo 17. Legitimación."
+    ],
+    [
+      "BOE-A-2022-23046",
+      "title8",
+      "art-32",
+      "Artículo 32. Funciones del organismo que ejecute el IFG"
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title3",
+      "art-10",
+      "Artículo 10. Derecho a la patente."
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title8",
+      "art-89",
+      "Artículo 89. Obtención de licencias de pleno derecho."
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title12",
+      "art-117",
+      "Artículo 117. Legitimación para el ejercicio de las acc"
     ]
   ],
   "leyendas": [
@@ -22009,6 +23611,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-8",
       "Artículo 8. Requisitos de programación de los menús par"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación de las Leyes 20/1991, de 7 de"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
     ]
   ],
   "leche": [
@@ -22443,6 +24057,30 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-39",
       "Artículo 39. Confirmación de la enfermedad."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-526",
+      "Artículo 526."
+    ],
+    [
+      "BOE-A-2022-23046",
+      "title5",
+      "art-21",
+      "Artículo 21. Procedimiento del almacenamiento público."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación de las Leyes 20/1991, de 7 de"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
     ]
   ],
   "legibilidad": [
@@ -22499,6 +24137,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-49",
       "Artículo 49. Caracteres, dimensiones y otros requisitos"
+    ],
+    [
+      "BOE-A-2022-23046",
+      "title3",
+      "art-9",
+      "Artículo 9. Organismos pagadores."
     ]
   ],
   "lectora": [
@@ -23575,6 +25219,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-80",
       "Artículo 80. Documentos en formato no electrónico."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title5",
+      "art-52",
+      "Artículo 52."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title5",
+      "art-53",
+      "Artículo 53."
     ]
   ],
   "lejania": [
@@ -25679,6 +27335,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title8",
       "art-87",
       "Artículo 87. Consejo Consultivo para la Transformación "
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title7",
+      "art-82",
+      "Artículo 82. Señalamiento de los actos de conciliación "
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title15",
+      "art-236",
+      "Artículo 236. Revisión y error judicial, competencia y "
     ]
   ],
   "leera": [
@@ -25705,6 +27373,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title7",
       "art-59",
       "Artículo 59."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-695",
+      "Artículo 695."
     ]
   ],
   "legitimas": [
@@ -25785,6 +27459,60 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title1",
+      "art-9",
+      "Artículo 9."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title9",
+      "art-198",
+      "Artículo 198."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-814",
+      "Artículo 814."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-822",
+      "Artículo 822."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-831",
+      "Artículo 831."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-981",
+      "Artículo 981."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1035",
+      "Artículo 1035."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1037",
+      "Artículo 1037."
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title9",
+      "art-92",
+      "Artículo 92. Licencias obligatorias por falta o insufic"
     ]
   ],
   "lesionen": [
@@ -25865,6 +27593,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title12",
       "art-118",
       "Artículo 118. Acción de cesación."
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title7",
+      "art-70",
+      "Artículo 70. Defensa del derecho."
     ]
   ],
   "legitime": [
@@ -25971,6 +27705,258 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-4",
       "Artículo 4. Dirección General de Agenda Urbana y Arquit"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title8",
+      "art-166",
+      "Artículo 166."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title14",
+      "art-347",
+      "Artículo 347."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-508",
+      "Artículo 508."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-668",
+      "Artículo 668."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-682",
+      "Artículo 682."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-758",
+      "Artículo 758."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-762",
+      "Artículo 762."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-767",
+      "Artículo 767."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-797",
+      "Artículo 797."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-798",
+      "Artículo 798."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-805",
+      "Artículo 805."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-820",
+      "Artículo 820."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-821",
+      "Artículo 821."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-822",
+      "Artículo 822."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-828",
+      "Artículo 828."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-858",
+      "Artículo 858."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-859",
+      "Artículo 859."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-860",
+      "Artículo 860."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-861",
+      "Artículo 861."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-862",
+      "Artículo 862."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-863",
+      "Artículo 863."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-864",
+      "Artículo 864."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-865",
+      "Artículo 865."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-866",
+      "Artículo 866."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-869",
+      "Artículo 869."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-870",
+      "Artículo 870."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-871",
+      "Artículo 871."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-872",
+      "Artículo 872."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-873",
+      "Artículo 873."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-875",
+      "Artículo 875."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-878",
+      "Artículo 878."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-879",
+      "Artículo 879."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-882",
+      "Artículo 882."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-884",
+      "Artículo 884."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-888",
+      "Artículo 888."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-889",
+      "Artículo 889."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-890",
+      "Artículo 890."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1380",
+      "Artículo 1380."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1418",
+      "Artículo 1418."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1419",
+      "Artículo 1419."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title33",
+      "art-1674",
+      "Artículo 1674."
+    ],
+    [
+      "BOE-A-2014-12588",
+      "title3",
+      "art-15",
+      "Artículo 15. Objetivos."
     ]
   ],
   "lectivo": [
@@ -26033,6 +28019,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title7",
       "art-77",
       "Artículo 77. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2026-16173",
+      "title2",
+      "art-11",
+      "Artículo 11. Trabajo de personas menores de edad."
     ]
   ],
   "lesionan": [
@@ -26205,6 +28197,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "articulo-noventa-y-cinco",
       "Artículo noventa y cinco"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-707",
+      "Artículo 707."
     ]
   ],
   "leido": [
@@ -26433,6 +28431,150 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title7",
       "art-68",
       "Artículo 68."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title9",
+      "art-196",
+      "Artículo 196."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-655",
+      "Artículo 655."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-670",
+      "Artículo 670."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-682",
+      "Artículo 682."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-740",
+      "Artículo 740."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-789",
+      "Artículo 789."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-791",
+      "Artículo 791."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-802",
+      "Artículo 802."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-821",
+      "Artículo 821."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-858",
+      "Artículo 858."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-891",
+      "Artículo 891."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-906",
+      "Artículo 906."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-914-bis",
+      "Artículo 914 bis."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-987",
+      "Artículo 987."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1014",
+      "Artículo 1014."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1017",
+      "Artículo 1017."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1025",
+      "Artículo 1025."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1026",
+      "Artículo 1026."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1029",
+      "Artículo 1029."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1030",
+      "Artículo 1030."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1031",
+      "Artículo 1031."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1032",
+      "Artículo 1032."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1034",
+      "Artículo 1034."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1057",
+      "Artículo 1057."
     ]
   ],
   "leasing": [
@@ -26551,6 +28693,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2018-14803",
+      "title2",
+      "art-8",
+      "Artículo 8. Criterios de admisibilidad."
+    ],
+    [
+      "BOE-A-1992-24855",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "lechos": [
@@ -26591,6 +28745,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title10",
       "art-161",
       "Artículo 161"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title20",
+      "art-577",
+      "Artículo 577."
     ]
   ],
   "legalizacion": [
@@ -26991,6 +29151,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title7",
       "art-93",
       "Artículo 93. Fondo de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
     ]
   ],
   "lesivos": [
@@ -27167,6 +29333,42 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-40",
       "Artículo 40. Derechos de las asociaciones profesionales"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title9",
+      "art-181",
+      "Artículo 181."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title17",
+      "art-415",
+      "Artículo 415."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title20",
+      "art-570",
+      "Artículo 570."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-627",
+      "Artículo 627."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title40",
+      "art-1868",
+      "Artículo 1868."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title42",
+      "art-1926",
+      "Artículo 1926."
     ]
   ],
   "legitiman": [
@@ -27225,6 +29427,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-5",
       "Artículo 5. Dirección General para la Igualdad real y e"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title2",
+      "art-17",
+      "Artículo 17. Legitimación."
     ]
   ],
   "legatario": [
@@ -27263,6 +29471,222 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-14",
       "Artículo 14. Obligaciones relativas a la contabilidad d"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-660",
+      "Artículo 660."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-690",
+      "Artículo 690."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-713",
+      "Artículo 713."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-758",
+      "Artículo 758."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-759",
+      "Artículo 759."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-767",
+      "Artículo 767."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-768",
+      "Artículo 768."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-792",
+      "Artículo 792."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-794",
+      "Artículo 794."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-795",
+      "Artículo 795."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-798",
+      "Artículo 798."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-799",
+      "Artículo 799."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-800",
+      "Artículo 800."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-801",
+      "Artículo 801."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-820",
+      "Artículo 820."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-821",
+      "Artículo 821."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-844",
+      "Artículo 844."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-861",
+      "Artículo 861."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-863",
+      "Artículo 863."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-864",
+      "Artículo 864."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-866",
+      "Artículo 866."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-867",
+      "Artículo 867."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-868",
+      "Artículo 868."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-870",
+      "Artículo 870."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-876",
+      "Artículo 876."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-877",
+      "Artículo 877."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-878",
+      "Artículo 878."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-879",
+      "Artículo 879."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-880",
+      "Artículo 880."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-881",
+      "Artículo 881."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-882",
+      "Artículo 882."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-884",
+      "Artículo 884."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-885",
+      "Artículo 885."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-888",
+      "Artículo 888."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-889",
+      "Artículo 889."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-890",
+      "Artículo 890."
     ]
   ],
   "leidas": [
@@ -27629,6 +30053,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-35",
       "Artículo 35. Deducción por actividades de investigación"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
     ]
   ],
   "lecto": [
@@ -27637,6 +30067,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-13",
       "Artículo 13. Objetivos."
+    ],
+    [
+      "BOE-A-2007-21089",
+      "title1",
+      "art-3",
+      "Artículo 3. Comunicación de la utilización del procedim"
     ]
   ],
   "lesivo": [
@@ -27663,6 +30099,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "articulo-tercero",
       "Artículo tercero."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title7",
+      "art-96",
+      "Artículo 96. Carga de la prueba en casos de discriminac"
     ]
   ],
   "lecciones": [
@@ -27787,6 +30229,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "articulo-ciento-seis",
       "Artículo ciento seis"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title5",
+      "art-58",
+      "Artículo 58."
     ]
   ],
   "legitimara": [
@@ -27801,6 +30249,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title10",
       "art-128",
       "Artículo 128. Terminación del procedimiento."
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title1",
+      "art-2",
+      "Artículo 2. Registro de Patentes."
     ]
   ],
   "lejano": [
@@ -27883,6 +30337,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-21",
       "Artículo 21. Modalidades de control."
+    ],
+    [
+      "BOE-A-2017-12663",
+      "title2",
+      "art-5",
+      "Artículo 5. Normas en materia de subcontratación de pla"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title20",
+      "art-581",
+      "Artículo 581."
     ]
   ],
   "leader": [
@@ -28071,6 +30537,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "articulo-decimo-modificacion-de-la-ley-de-procedimiento-labo",
       "Artículo décimo. Modificación de la Ley de Procedimient"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-150",
+      "Artículo 150. Admisión de la demanda y tramitación."
     ]
   ],
   "lena": [
@@ -28361,6 +30833,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-297",
       "Artículo 297 (1)."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-92",
+      "Artículo 92. Declaración de urgente ocupación de determ"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
     ]
   ],
   "levantados": [
@@ -28427,6 +30911,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title19",
       "art-51-2",
       "Artículo 51. Organización y procedimiento para hacer ef"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
     ]
   ],
   "lechon": [
@@ -28517,6 +31007,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "articulo-sesenta-y-siete",
       "Artículo sesenta y siete"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-511",
+      "Artículo 511."
     ]
   ],
   "lema": [
@@ -28551,6 +31047,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-117",
       "Artículo 117. Cinturones de seguridad y sistemas de ret"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
     ]
   ],
   "legionella": [
@@ -28585,6 +31087,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-10",
       "Artículo 10. Medidas sobre instalaciones y organización"
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-13",
+      "Artículo 13. Obligaciones de las empresas frigoristas."
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-15",
+      "Artículo 15. Responsabilidad de la empresa frigorista."
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-20",
+      "Artículo 20. Diseño y ejecución de las Instalaciones fr"
     ]
   ],
   "leanse": [
@@ -28607,6 +31127,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-14",
       "Artículo 14. Entorno, instalaciones y condiciones para "
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
     ]
   ],
   "lejias": [
@@ -28805,6 +31331,30 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-36",
       "Artículo 36. Protección contra las lesiones."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-831",
+      "Artículo 831."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-165",
+      "Artículo 165. Legitimación."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-177",
+      "Artículo 177. Legitimación."
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title7",
+      "art-71",
+      "Artículo 71. Acciones civiles."
     ]
   ],
   "legitimaban": [
@@ -28851,6 +31401,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-17-ter",
       "Artículo 17 ter."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-695",
+      "Artículo 695."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-708",
+      "Artículo 708."
     ]
   ],
   "lean": [
@@ -29339,6 +31901,204 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-41",
       "Artículo 41. Normas generales."
+    ]
+  ],
+  "legitimarios": [
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-777",
+      "Artículo 777."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-808",
+      "Artículo 808."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-822",
+      "Artículo 822."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-824",
+      "Artículo 824."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-841",
+      "Artículo 841."
+    ]
+  ],
+  "legarse": [
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-793",
+      "Artículo 793."
+    ]
+  ],
+  "legitimario": [
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-822",
+      "Artículo 822."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1056",
+      "Artículo 1056."
+    ]
+  ],
+  "legarla": [
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-861",
+      "Artículo 861."
+    ]
+  ],
+  "legaba": [
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-862",
+      "Artículo 862."
+    ]
+  ],
+  "legada": [
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-863",
+      "Artículo 863."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-864",
+      "Artículo 864."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-867",
+      "Artículo 867."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-868",
+      "Artículo 868."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-869",
+      "Artículo 869."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-878",
+      "Artículo 878."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-879",
+      "Artículo 879."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-880",
+      "Artículo 880."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-882",
+      "Artículo 882."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-883",
+      "Artículo 883."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-885",
+      "Artículo 885."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-886",
+      "Artículo 886."
+    ]
+  ],
+  "lega": [
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-864",
+      "Artículo 864."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-908",
+      "Artículo 908."
+    ]
+  ],
+  "legare": [
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-867",
+      "Artículo 867."
+    ]
+  ],
+  "lechugas": [
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ]
+  ],
+  "lechago": [
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-92",
+      "Artículo 92. Declaración de urgente ocupación de determ"
+    ]
+  ],
+  "ledanca": [
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
+    ]
+  ],
+  "leiva": [
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
     ]
   ]
 };

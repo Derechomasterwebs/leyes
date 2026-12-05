@@ -2011,6 +2011,30 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title3",
       "art-74",
       "Artículo 74. Exenciones de responsabilidad."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1079",
+      "Artículo 1079."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title11",
+      "art-199",
+      "Artículo 199. Subsanación."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title12",
+      "art-213",
+      "Artículo 213. Decisión sobre la admisión del recurso."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title13",
+      "art-225",
+      "Artículo 225. Decisión sobre la admisión del recurso."
     ]
   ],
   "omitir": [
@@ -2291,6 +2315,48 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title1",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-772",
+      "Artículo 772."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1322",
+      "Artículo 1322."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title12",
+      "art-210",
+      "Artículo 210. Interposición del recurso."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title4",
+      "art-59",
+      "Artículo 59. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-98",
+      "Artículo 98. Juicio de suficiencia de la representación"
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title5",
+      "art-53",
+      "Artículo 53. Restablecimiento de derechos."
     ]
   ],
   "omitida": [
@@ -2311,6 +2377,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title5",
       "art-153",
       "Artículo 153. Control de presentación de declaraciones,"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-182",
+      "Artículo 182. Sentencia."
     ]
   ],
   "omite": [
@@ -2549,6 +2621,18 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title5",
       "art-26",
       "Artículo 26. Procedimiento de elaboración de normas con"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-140",
+      "Artículo 140. Tramitación. Impugnación de altas médicas"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-151",
+      "Artículo 151. Tramitación."
     ]
   ],
   "omfn": [
@@ -2597,6 +2681,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones y competencias."
+    ],
+    [
+      "BOE-A-1999-15353",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen jurídico de la fabricación de labor"
     ]
   ],
   "omitira": [
@@ -2677,6 +2767,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title4",
       "art-40",
       "Artículo 40. Notificación."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title5",
+      "art-69",
+      "Artículo 69. Agotamiento de la vía administrativa previ"
     ]
   ],
   "omitirlos": [

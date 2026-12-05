@@ -2111,6 +2111,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title8",
       "art-96",
       "Artículo 96. Zona de limitación a la edificabilidad."
+    ],
+    [
+      "BOE-A-2014-12588",
+      "title4",
+      "art-20",
+      "Artículo 20. Los Planes Rectores de Uso y Gestión."
     ]
   ],
   "zonificaran": [
@@ -3023,6 +3029,14 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title2",
       "art-4",
       "Artículo 4. Normas generales de vigilancia de las zoono"
+    ]
+  ],
+  "zorita": [
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
     ]
   ]
 };

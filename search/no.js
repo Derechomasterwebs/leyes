@@ -823,6 +823,36 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title8",
       "art-92",
       "Artículo 92. Cooperación jurídica internacional y comun"
+    ],
+    [
+      "BOE-A-2024-3792",
+      "title1",
+      "art-13",
+      "Artículo 13. Secretaría General Técnica."
+    ],
+    [
+      "BOE-A-2014-12588",
+      "title3",
+      "art-14",
+      "Artículo 14. Caracterización."
+    ],
+    [
+      "BOE-A-2022-23046",
+      "title7",
+      "art-26",
+      "Artículo 26. Reducciones de pagos y correcciones financ"
+    ],
+    [
+      "BOE-A-2026-15030",
+      "title10",
+      "art-70",
+      "Artículo 70. Formulación de las cuentas anuales."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title3",
+      "art-49",
+      "Artículo 49. Creación de los Cuerpos Técnicos del Minis"
     ]
   ],
   "notificada": [
@@ -3229,6 +3259,60 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-7",
       "Artículo 7. El Centro de Sistemas y Tecnologías de la I"
+    ],
+    [
+      "BOE-A-2024-3792",
+      "title1",
+      "art-6",
+      "Artículo 6. Dirección General del Catastro."
+    ],
+    [
+      "BOE-A-1992-17363",
+      "title3",
+      "art-8",
+      "Artículo 8. Conceptos."
+    ],
+    [
+      "BOE-A-1992-17363",
+      "title3",
+      "art-19",
+      "Artículo 19. Infraestructura de la calidad."
+    ],
+    [
+      "BOE-A-1992-17363",
+      "title3",
+      "art-20",
+      "Artículo 20. Promoción de la calidad industrial."
+    ],
+    [
+      "BOE-A-1999-15353",
+      "title1",
+      "art-19",
+      "Artículo 19. Condiciones de crédito y financiación en l"
+    ],
+    [
+      "BOE-A-2013-3210",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-14252",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-14252",
+      "title5",
+      "art-25",
+      "Artículo 25. Requisitos de los organismos notificados."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
     ]
   ],
   "normas": [
@@ -8193,6 +8277,72 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-7",
       "Artículo 7. Vocales."
+    ],
+    [
+      "BOE-A-1987-9161",
+      "title7",
+      "art-72",
+      "Artículo 72."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title8",
+      "art-163",
+      "Artículo 163."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title9",
+      "art-181",
+      "Artículo 181."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title10",
+      "art-235",
+      "Artículo 235."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title12",
+      "art-276",
+      "Artículo 276."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title12",
+      "art-283",
+      "Artículo 283."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title12",
+      "art-295",
+      "Artículo 295."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title12",
+      "art-296",
+      "Artículo 296."
+    ],
+    [
+      "BOE-A-2014-12588",
+      "title6",
+      "art-26",
+      "Artículo 26. Las Comisiones de Coordinación."
+    ],
+    [
+      "BOE-A-2014-12588",
+      "title6",
+      "art-28",
+      "Artículo 28. El Comité Científico de parques nacionales"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title14",
+      "art-231",
+      "Artículo 231. Nombramiento de letrado o graduado social"
     ]
   ],
   "notificara": [
@@ -10377,6 +10527,60 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title9",
       "art-103",
       "Artículo 103. Modificación de la Ley 1/2000, de 7 de en"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-20",
+      "Artículo 20. Tasa por prestación de servicios y realiza"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title2",
+      "art-44",
+      "Artículo 44. Modificación de la Ley 14/2000, de 29 de d"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title3",
+      "art-51",
+      "Artículo 51. Prórroga de la disposición transitoria nov"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title3",
+      "art-55",
+      "Artículo 55. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title4",
+      "art-59",
+      "Artículo 59. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title4",
+      "art-61",
+      "Artículo 61. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title4",
+      "art-69",
+      "Artículo 69. Modificación de la disposición adicional v"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-93",
+      "Artículo 93. Modificación de la Ley 10/1998, de 21 de a"
     ]
   ],
   "normativas": [
@@ -11473,6 +11677,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-187",
       "Artículo 187. Inclusión de la participación proporciona"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-879",
+      "Artículo 879."
     ]
   ],
   "notorio": [
@@ -11589,6 +11799,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-5",
       "Artículo 5. Alcance temporal de esta autorización."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title5",
+      "art-60",
+      "Artículo 60."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title7",
+      "art-85",
+      "Artículo 85. Celebración del juicio."
     ]
   ],
   "normalidad": [
@@ -13533,6 +13755,36 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title1",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title9",
+      "art-185",
+      "Artículo 185."
+    ],
+    [
+      "BOE-A-2022-23046",
+      "title4",
+      "art-13",
+      "Artículo 13. Anticipo de fondos a los organismos pagado"
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-20",
+      "Artículo 20. Diseño y ejecución de las Instalaciones fr"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
     ]
   ],
   "norma": [
@@ -15055,6 +15307,42 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-127",
       "Artículo 127. Publicidad."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title20",
+      "art-570",
+      "Artículo 570."
+    ],
+    [
+      "BOE-A-1999-15353",
+      "title1",
+      "art-11",
+      "Artículo 11. Actividades promocionales."
+    ],
+    [
+      "BOE-A-2018-14803",
+      "title4",
+      "art-37",
+      "Artículo 37. Información sobre la mención de una varied"
+    ],
+    [
+      "BOE-A-2026-15030",
+      "title6",
+      "art-51",
+      "Artículo 51. Escrutinio. Proclamación de los resultados"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-14",
+      "Artículo 14. Modificación del artículo 73 de la Ley 11/"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title4",
+      "art-70",
+      "Artículo 70. Modificación de la disposición adicional d"
     ]
   ],
   "notificaran": [
@@ -15777,6 +16065,60 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-17",
       "Artículo 17. Publicidad del contenido de los planes de "
+    ],
+    [
+      "BOE-A-2017-12663",
+      "title3",
+      "art-12",
+      "Artículo 12. Procedimiento de concesión, notificaciones"
+    ],
+    [
+      "BOE-A-2017-12663",
+      "title3",
+      "art-14",
+      "Artículo 14. Ordenación, instrucción, evaluación y reso"
+    ],
+    [
+      "BOE-A-1991-13211",
+      "title1",
+      "art-4",
+      "Art. 4.º Notificación de la agrupación"
+    ],
+    [
+      "BOE-A-2011-14252",
+      "title7",
+      "art-46",
+      "Artículo 46. Motivación de las medidas."
+    ],
+    [
+      "BOE-A-2018-14803",
+      "title2",
+      "art-9",
+      "Artículo 9. Presentación de solicitudes."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title4",
+      "art-54",
+      "Artículo 54. Tiempo de la comunicación."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title16",
+      "art-252",
+      "Artículo 252. Notificación a los representantes de los "
+    ],
+    [
+      "BOE-A-2022-23046",
+      "title2",
+      "art-3",
+      "Artículo 3. Autoridades regionales de gestión."
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title5",
+      "art-33",
+      "Artículo 33. Establecimiento de fecha de presentación y"
     ]
   ],
   "notificandoselo": [
@@ -17067,6 +17409,72 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title8",
       "art-87",
       "Artículo 87. Consejo Consultivo para la Transformación "
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1057",
+      "Artículo 1057."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-100",
+      "Artículo 100. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-101",
+      "Artículo 101. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-102",
+      "Artículo 102. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-103",
+      "Artículo 103. Consultas vinculantes."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-104",
+      "Artículo 104. Adición de cinco nuevos apartados 4, 5, 6"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-105",
+      "Artículo 105. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-107",
+      "Artículo 107. Implantación obligatoria de sistemas tele"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-108",
+      "Artículo 108. Adecuación a los principios rectores de l"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-112",
+      "Artículo 112. Presentación de títulos por vía telemátic"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-115",
+      "Artículo 115. Modificación de la Ley de 28 de mayo de 1"
     ]
   ],
   "notario": [
@@ -17933,6 +18341,42 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-114",
       "Artículo 114. Procedimiento de autorización de la escis"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title5",
+      "art-51",
+      "Artículo 51."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title5",
+      "art-52",
+      "Artículo 52."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title5",
+      "art-53",
+      "Artículo 53."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title5",
+      "art-55",
+      "Artículo 55."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title5",
+      "art-56",
+      "Artículo 56."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title5",
+      "art-57",
+      "Artículo 57."
     ]
   ],
   "nombrados": [
@@ -19353,6 +19797,96 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-7",
       "Artículo 7. Dirección General de Seguridad Jurídica y F"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title43",
+      "art-1967",
+      "Artículo 1967."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-21",
+      "Artículo 21. Tasas por Inscripción y de Acreditación Ca"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title2",
+      "art-41",
+      "Artículo 41. Actualización del Régimen de Seguridad Soc"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-96",
+      "Artículo 96. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-103",
+      "Artículo 103. Consultas vinculantes."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-106",
+      "Artículo 106. Objeto de la presente sección."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-107",
+      "Artículo 107. Implantación obligatoria de sistemas tele"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-108",
+      "Artículo 108. Adecuación a los principios rectores de l"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-109",
+      "Artículo 109. Régimen especial de la firma electrónica "
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-110",
+      "Artículo 110. Utilización de la firma electrónica en el"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-111",
+      "Artículo 111. Formalización de negocios jurídicos a dis"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-111-ter",
+      "Artículo 111 ter. Interoperabilidad de los sistemas de "
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-113",
+      "Artículo 113. Testimonios, certificaciones y almacenami"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-114",
+      "Artículo 114. Constatación fehaciente de hechos relacio"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-115",
+      "Artículo 115. Modificación de la Ley de 28 de mayo de 1"
     ]
   ],
   "notarial": [
@@ -19931,6 +20465,156 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-36",
       "Artículo 36. Autorización de sucursales de entidades as"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title10",
+      "art-201",
+      "Artículo 201."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title10",
+      "art-203",
+      "Artículo 203."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title10",
+      "art-204",
+      "Artículo 204."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title10",
+      "art-213",
+      "Artículo 213."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title10",
+      "art-218",
+      "Artículo 218."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title12",
+      "art-257",
+      "Artículo 257."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-689",
+      "Artículo 689."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-691",
+      "Artículo 691."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-704",
+      "Artículo 704."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-712",
+      "Artículo 712."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-714",
+      "Artículo 714."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-718",
+      "Artículo 718."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-753",
+      "Artículo 753."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1014",
+      "Artículo 1014."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1020",
+      "Artículo 1020."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1024",
+      "Artículo 1024."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title26",
+      "art-1178",
+      "Artículo 1178."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title26",
+      "art-1217",
+      "Artículo 1217."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title29",
+      "art-1504",
+      "Artículo 1504."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title14",
+      "art-231",
+      "Artículo 231. Nombramiento de letrado o graduado social"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-98",
+      "Artículo 98. Juicio de suficiencia de la representación"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-107",
+      "Artículo 107. Implantación obligatoria de sistemas tele"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-109",
+      "Artículo 109. Régimen especial de la firma electrónica "
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-113",
+      "Artículo 113. Testimonios, certificaciones y almacenami"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-115",
+      "Artículo 115. Modificación de la Ley de 28 de mayo de 1"
     ]
   ],
   "noticia": [
@@ -20161,6 +20845,54 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-13",
       "Artículo 13. Dirección de atención a víctimas de discri"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title8",
+      "art-174",
+      "Artículo 174."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-511",
+      "Artículo 511."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-646",
+      "Artículo 646."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-736",
+      "Artículo 736."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-898",
+      "Artículo 898."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1009",
+      "Artículo 1009."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title39",
+      "art-1840",
+      "Artículo 1840."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title39",
+      "art-1842",
+      "Artículo 1842."
     ]
   ],
   "notaria": [
@@ -20301,6 +21033,48 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title8",
       "art-91",
       "Artículo 91. Notarías y Registros de la Propiedad, Bien"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title5",
+      "art-52",
+      "Artículo 52."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title5",
+      "art-53",
+      "Artículo 53."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title5",
+      "art-57",
+      "Artículo 57."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title5",
+      "art-58",
+      "Artículo 58."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title5",
+      "art-73",
+      "Artículo 73."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-108",
+      "Artículo 108. Adecuación a los principios rectores de l"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-109",
+      "Artículo 109. Régimen especial de la firma electrónica "
     ]
   ],
   "notificar": [
@@ -23167,6 +23941,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-51",
       "Artículo 51. Clases de servicios sociales."
+    ],
+    [
+      "BOE-A-2026-16173",
+      "title2",
+      "art-11",
+      "Artículo 11. Trabajo de personas menores de edad."
+    ],
+    [
+      "BOE-A-1992-24855",
+      "title1",
+      "art-12",
+      "Artículo 12."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-25",
+      "Artículo 25. Tasas por los Servicios de Inspección y Co"
     ]
   ],
   "noche": [
@@ -23403,6 +24195,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title6",
       "art-148",
       "Artículo 148. Señalización de tramos con obras o tareas"
+    ],
+    [
+      "BOE-A-2024-26931",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "normalmente": [
@@ -23831,6 +24629,30 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-30",
       "Artículo 30. Condiciones generales de la autorización."
+    ],
+    [
+      "BOE-A-1999-15353",
+      "title3",
+      "art-57",
+      "Artículo 57. Infracciones graves."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-6",
+      "Artículo 6. Sustitución de los umbrales fijados en ecus"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-15",
+      "Artículo 15. Modificación de la Ley 16/1979, de 2 de oc"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title3",
+      "art-57",
+      "Artículo 57. Modificación de la Ley 42/1999, de 25 de n"
     ]
   ],
   "notificadas": [
@@ -24283,6 +25105,36 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-10",
       "Artículo 10. Transparencia."
+    ],
+    [
+      "BOE-A-2008-745",
+      "title7",
+      "art-48",
+      "Artículo 48. Modificación y disolución de Entidades de "
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title2",
+      "art-23",
+      "Artículo 23. Intervención del Fondo de Garantía Salaria"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-141",
+      "Artículo 141. Legitimación de las Entidades gestoras y "
+    ],
+    [
+      "BOE-A-2022-23046",
+      "title5",
+      "art-17",
+      "Artículo 17. Sistema de reporte a efectos del informe a"
+    ],
+    [
+      "BOE-A-2022-23046",
+      "title5",
+      "art-22",
+      "Artículo 22. Coordinación de las solicitudes de modific"
     ]
   ],
   "normalizada": [
@@ -24579,6 +25431,72 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-2",
       "Artículo 2. Identificación de los títulos de Técnico De"
+    ],
+    [
+      "BOE-A-2021-18141",
+      "title2",
+      "art-2",
+      "Artículo 2. Identificación del título de Técnico Deport"
+    ],
+    [
+      "BOE-A-2010-13561",
+      "title2",
+      "art-3",
+      "Artículo 3. Identificación del título de Técnico Deport"
+    ],
+    [
+      "BOE-A-2010-13563",
+      "title2",
+      "art-2",
+      "Artículo 2. Identificación del título de Técnico Deport"
+    ],
+    [
+      "BOE-A-2007-21089",
+      "title1",
+      "art-4",
+      "Artículo 4. Procedimiento y documentación para el voto "
+    ],
+    [
+      "BOE-A-2007-21089",
+      "title1",
+      "art-5",
+      "Artículo 5. Especialidades de las Elecciones a Cortes G"
+    ],
+    [
+      "BOE-A-2015-12778",
+      "title2",
+      "art-2",
+      "Artículo 2. Identificación de los títulos de Técnico De"
+    ],
+    [
+      "BOE-A-2013-10218",
+      "title2",
+      "art-2",
+      "Artículo 2. Identificación del título de Técnico Deport"
+    ],
+    [
+      "BOE-A-2011-12721",
+      "title2",
+      "art-2",
+      "Artículo 2. Identificación del título de Técnico Deport"
+    ],
+    [
+      "BOE-A-2015-12777",
+      "title2",
+      "art-2",
+      "Artículo 2. Identificación del título de Técnico Deport"
+    ],
+    [
+      "BOE-A-2010-13564",
+      "title2",
+      "art-2",
+      "Artículo 2. Identificación de los títulos de Técnico De"
+    ],
+    [
+      "BOE-A-2011-12632",
+      "title2",
+      "art-2",
+      "Artículo 2. Identificación del título de Técnico Deport"
     ]
   ],
   "notifique": [
@@ -25205,6 +26123,78 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-102",
       "Artículo 102. Cesión de cartera de entidades que operen"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title29",
+      "art-1482",
+      "Artículo 1482."
+    ],
+    [
+      "BOE-A-2013-3210",
+      "title2",
+      "art-6",
+      "Artículo 6. Medidas de prevención."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title4",
+      "art-48",
+      "Artículo 48. Entrega de los autos."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title5",
+      "art-71",
+      "Artículo 71. Reclamación administrativa previa en mater"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-124",
+      "Artículo 124. Despidos colectivos por causas económicas"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title11",
+      "art-195",
+      "Artículo 195. Interposición del recurso."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title14",
+      "art-232",
+      "Artículo 232. Designación de letrado de oficio."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title16",
+      "art-278",
+      "Artículo 278. Readmisión del trabajador."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title2",
+      "art-42",
+      "Artículo 42. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title5",
+      "art-50",
+      "Artículo 50. Suspensión de los procedimientos."
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title9",
+      "art-96",
+      "Artículo 96. Licencias obligatorias para la fabricación"
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title12",
+      "art-124",
+      "Artículo 124. Práctica de las diligencias."
     ]
   ],
   "nombrar": [
@@ -26005,6 +26995,108 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "articulo-catorce",
       "Artículo catorce."
+    ],
+    [
+      "BOE-A-2017-12663",
+      "title2",
+      "art-5",
+      "Artículo 5. Normas en materia de subcontratación de pla"
+    ],
+    [
+      "BOE-A-1987-9161",
+      "title7",
+      "art-73",
+      "Artículo 73."
+    ],
+    [
+      "BOE-A-1991-13211",
+      "title1",
+      "art-6",
+      "Art. 6.º Nombramiento de suplentes."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title8",
+      "art-167",
+      "Artículo 167."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title9",
+      "art-181",
+      "Artículo 181."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title10",
+      "art-217",
+      "Artículo 217."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title10",
+      "art-219",
+      "Artículo 219."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title12",
+      "art-275",
+      "Artículo 275."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title12",
+      "art-279",
+      "Artículo 279."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title16",
+      "art-398",
+      "Artículo 398."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-775",
+      "Artículo 775."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-892",
+      "Artículo 892."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-961",
+      "Artículo 961."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1057",
+      "Artículo 1057."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title34",
+      "art-1721",
+      "Artículo 1721."
+    ],
+    [
+      "BOE-A-2026-15030",
+      "title4",
+      "art-29",
+      "Artículo 29. Composición."
+    ],
+    [
+      "BOE-A-2026-15030",
+      "title4",
+      "art-30",
+      "Artículo 30. Competencias."
     ]
   ],
   "normalizado": [
@@ -26499,6 +27591,48 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title8",
       "art-100",
       "Artículo 100. Protección de datos en los documentos jud"
+    ],
+    [
+      "BOE-A-2026-15460",
+      "title4",
+      "art-9",
+      "Artículo 9. Presentación y contenido de la solicitud."
+    ],
+    [
+      "BOE-A-2008-745",
+      "title7",
+      "art-47",
+      "Artículo 47. Procedimientos de autorización previa e in"
+    ],
+    [
+      "BOE-A-2007-21089",
+      "title1",
+      "art-4",
+      "Artículo 4. Procedimiento y documentación para el voto "
+    ],
+    [
+      "BOE-A-2007-21089",
+      "title1",
+      "art-5",
+      "Artículo 5. Especialidades de las Elecciones a Cortes G"
+    ],
+    [
+      "BOE-A-2007-6239",
+      "title2",
+      "art-9",
+      "Artículo 9. Sistemas interactivos de información."
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title5",
+      "art-45",
+      "Artículo 45. Solicitudes."
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title9",
+      "art-98",
+      "Artículo 98. Solicitud de la licencia."
     ]
   ],
   "nominativamente": [
@@ -27711,6 +28845,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title10",
       "art-127",
       "Artículo 127. Tramitación de las solicitudes de autoriz"
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-19",
+      "Artículo 19. Requisitos mínimos de las instalaciones."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-12",
+      "Artículo 12. Otras modificaciones."
     ]
   ],
   "nombraran": [
@@ -27833,6 +28979,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-19",
       "Artículo 19. Sistema de auditorías internas."
+    ],
+    [
+      "BOE-A-1991-13211",
+      "title1",
+      "art-5",
+      "Art. 5.º Nombramiento por el sistema proporcional."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-803",
+      "Artículo 803."
+    ],
+    [
+      "BOE-A-2022-23046",
+      "title2",
+      "art-4",
+      "Artículo 4. Órgano de coordinación del Plan Estratégico"
     ]
   ],
   "nominativas": [
@@ -28335,6 +29499,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-12",
       "Artículo 12. Nomenclatura y Catálogo."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
     ]
   ],
   "normativos": [
@@ -28955,6 +30125,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2024-3792",
+      "title1",
+      "art-13",
+      "Artículo 13. Secretaría General Técnica."
+    ],
+    [
+      "BOE-A-2024-3792",
+      "title1",
+      "art-24",
+      "Artículo 24. Dirección General del Plan y del Mecanismo"
+    ],
+    [
+      "BOE-A-2026-16550",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones."
     ]
   ],
   "novecientos": [
@@ -29367,6 +30555,48 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title6",
       "art-43",
       "Artículo 43. Medidas en el ámbito notarial."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title5",
+      "art-82",
+      "Artículo 82."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title5",
+      "art-87",
+      "Artículo 87."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title13",
+      "art-300",
+      "Artículo 300."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-734",
+      "Artículo 734."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-107",
+      "Artículo 107. Implantación obligatoria de sistemas tele"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-108",
+      "Artículo 108. Adecuación a los principios rectores de l"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-110",
+      "Artículo 110. Utilización de la firma electrónica en el"
     ]
   ],
   "nombrarle": [
@@ -29485,6 +30715,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title8",
       "art-91",
       "Artículo 91. Notarías y Registros de la Propiedad, Bien"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-108",
+      "Artículo 108. Adecuación a los principios rectores de l"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-109",
+      "Artículo 109. Régimen especial de la firma electrónica "
     ]
   ],
   "nombren": [
@@ -29523,6 +30765,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-33",
       "Artículo 33. Sustitución del órgano de administración y"
+    ],
+    [
+      "BOE-A-2022-23046",
+      "title2",
+      "art-4",
+      "Artículo 4. Órgano de coordinación del Plan Estratégico"
     ]
   ],
   "nota": [
@@ -31279,6 +32527,48 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-13",
       "Artículo 13. Límite máximo de inversión anual en la red"
+    ],
+    [
+      "BOE-A-1991-13211",
+      "title1",
+      "art-2",
+      "Art. 2.º Titulares del derecho."
+    ],
+    [
+      "BOE-A-1991-13211",
+      "title1",
+      "art-4",
+      "Art. 4.º Notificación de la agrupación"
+    ],
+    [
+      "BOE-A-1991-13211",
+      "title1",
+      "art-5",
+      "Art. 5.º Nombramiento por el sistema proporcional."
+    ],
+    [
+      "BOE-A-1991-13211",
+      "title1",
+      "art-8",
+      "Art. 8.º Relación de las acciones agrupadas."
+    ],
+    [
+      "BOE-A-2013-3210",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-32",
+      "Artículo 32. Modificación de la Ley 8/1987, de 8 de jun"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-85",
+      "Artículo 85. Integración en el Cuerpo de Profesores de "
     ]
   ],
   "notificarse": [
@@ -31959,6 +33249,36 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title8",
       "art-88",
       "Artículo 88. Deslinde."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-633",
+      "Artículo 633."
+    ],
+    [
+      "BOE-A-1999-15353",
+      "title2",
+      "art-40",
+      "Artículo 40. Modificaciones en las autorizaciones de ve"
+    ],
+    [
+      "BOE-A-2011-14252",
+      "title6",
+      "art-41",
+      "Artículo 41. Intercambio de información: sistema comuni"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title7",
+      "art-81",
+      "Artículo 81. Admisión de la demanda."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-102",
+      "Artículo 102. Modificación del texto refundido de la Le"
     ]
   ],
   "nominativos": [
@@ -32099,6 +33419,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-6",
       "Artículo 6. Disposición de fondos."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-494",
+      "Artículo 494."
     ]
   ],
   "notablemente": [
@@ -32155,6 +33481,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title7",
       "art-230",
       "Artículo 230. Liquidación de entidades insolventes."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title23",
+      "art-615",
+      "Artículo 615."
     ]
   ],
   "notificarlo": [
@@ -32355,6 +33687,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title7",
       "art-222",
       "Artículo 222. Vencimiento anticipado de los contratos d"
+    ],
+    [
+      "BOE-A-2008-745",
+      "title7",
+      "art-48",
+      "Artículo 48. Modificación y disolución de Entidades de "
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-29",
+      "Artículo 29. Accidentes."
     ]
   ],
   "normalizados": [
@@ -32723,6 +34067,48 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-33",
       "Artículo 33. Inicio del procedimiento por medios electr"
+    ],
+    [
+      "BOE-A-2026-15460",
+      "title4",
+      "art-11",
+      "Artículo 11. Memoria de actividades."
+    ],
+    [
+      "BOE-A-1992-17363",
+      "title3",
+      "art-20",
+      "Artículo 20. Promoción de la calidad industrial."
+    ],
+    [
+      "BOE-A-2007-21089",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2007-6239",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-19",
+      "Artículo 19. Modificación de la Ley 34/1998, de 7 de oc"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-30",
+      "Artículo 30. Modificación de la Ley 230/1963, de 28 de "
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title9",
+      "art-96",
+      "Artículo 96. Licencias obligatorias para la fabricación"
     ]
   ],
   "normalizadas": [
@@ -32803,6 +34189,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title11",
       "art-111",
       "Artículo 111. Infracciones en materia de medicamentos."
+    ],
+    [
+      "BOE-A-2007-21089",
+      "title1",
+      "art-4",
+      "Artículo 4. Procedimiento y documentación para el voto "
     ]
   ],
   "nominados": [
@@ -32913,6 +34305,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-58",
       "Artículo 58. Tramitación de los procedimientos afectado"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title7",
+      "art-97",
+      "Artículo 97. Forma de la sentencia."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-160",
+      "Artículo 160. Celebración del juicio y sentencia."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-181",
+      "Artículo 181. Conciliación y juicio."
     ]
   ],
   "notoriamente": [
@@ -33107,6 +34517,36 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-35",
       "Artículo 35. Ejecución."
+    ],
+    [
+      "BOE-A-2003-19801",
+      "title2",
+      "art-37",
+      "Artículo 37. Suspensión cautelar e intervención inmedia"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title34",
+      "art-1721",
+      "Artículo 1721."
+    ],
+    [
+      "BOE-A-2014-12588",
+      "title2",
+      "art-6",
+      "Artículo 6. Requerimientos territoriales."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title2",
+      "art-43",
+      "Artículo 43. Modificación de la Ley 13/1996, de 30 de d"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-102",
+      "Artículo 102. Modificación del texto refundido de la Le"
     ]
   ],
   "notifican": [
@@ -33239,6 +34679,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-4",
       "Artículo 4. Red de transporte de energía eléctrica."
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-24",
+      "Artículo 24. Modificación de instalaciones."
     ]
   ],
   "notificados": [
@@ -33595,6 +35041,60 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-28",
       "Artículo 28. Admisión de los sistemas de firma e identi"
+    ],
+    [
+      "BOE-A-2011-14252",
+      "title5",
+      "art-22",
+      "Artículo 22. Autoridades notificantes."
+    ],
+    [
+      "BOE-A-2011-14252",
+      "title5",
+      "art-24",
+      "Artículo 24. Obligación de información."
+    ],
+    [
+      "BOE-A-2011-14252",
+      "title5",
+      "art-25",
+      "Artículo 25. Requisitos de los organismos notificados."
+    ],
+    [
+      "BOE-A-2011-14252",
+      "title5",
+      "art-28",
+      "Artículo 28. Filiales y subcontratación de organismos n"
+    ],
+    [
+      "BOE-A-2011-14252",
+      "title5",
+      "art-31",
+      "Artículo 31. Números de identificación y listas de orga"
+    ],
+    [
+      "BOE-A-2011-14252",
+      "title5",
+      "art-33",
+      "Artículo 33. Obligaciones operativas de los organismos "
+    ],
+    [
+      "BOE-A-2011-14252",
+      "title5",
+      "art-34",
+      "Artículo 34. Obligación de información de los organismo"
+    ],
+    [
+      "BOE-A-2011-14252",
+      "title5",
+      "art-37",
+      "Artículo 37. Coordinación de los organismos notificados"
+    ],
+    [
+      "BOE-A-2022-23046",
+      "title5",
+      "art-17",
+      "Artículo 17. Sistema de reporte a efectos del informe a"
     ]
   ],
   "notifiquen": [
@@ -33893,6 +35393,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title6",
       "art-109",
       "Artículo 109. Situación de servicios especiales."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-22",
+      "Artículo 22. Tasa de aproximación."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-92",
+      "Artículo 92. Declaración de urgente ocupación de determ"
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title11",
+      "art-111",
+      "Artículo 111. Sujeción al régimen de secreto."
     ]
   ],
   "noches": [
@@ -33907,6 +35425,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title14",
       "art-161",
       "Artículo 161. Responsabilidad por la ejecución del viaj"
+    ],
+    [
+      "BOE-A-2024-26931",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "notas": [
@@ -34377,6 +35901,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title8",
       "art-88",
       "Artículo 88. Deslinde."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title7",
+      "art-85",
+      "Artículo 85. Celebración del juicio."
+    ],
+    [
+      "BOE-A-2024-11776",
+      "title2",
+      "art-6",
+      "Artículo 6. Efectos sobre los empleados públicos."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-110",
+      "Artículo 110. Utilización de la firma electrónica en el"
     ]
   ],
   "nominativo": [
@@ -34797,6 +36339,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-138",
       "Artículo 138. Inscripción en el Registro Territorial."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-96",
+      "Artículo 96. Modificación del texto refundido de la Ley"
     ]
   ],
   "nonies": [
@@ -35199,6 +36747,42 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "articulo-noveno",
       "Artículo noveno."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title9",
+      "art-181",
+      "Artículo 181."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title12",
+      "art-278",
+      "Artículo 278."
+    ],
+    [
+      "BOE-A-2007-13409",
+      "title5",
+      "art-35",
+      "Artículo 35. Bonificaciones por altas de familiares col"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title7",
+      "art-86",
+      "Artículo 86. Prejudicialidad penal y social."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-119",
+      "Artículo 119. Cómputo del tiempo."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title11",
+      "art-191",
+      "Artículo 191. Ámbito de aplicación."
     ]
   ],
   "nombrarse": [
@@ -35503,6 +37087,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-20",
       "Artículo 20. Clases de personal."
+    ],
+    [
+      "BOE-A-1987-9161",
+      "title7",
+      "art-70",
+      "Artículo 70."
     ]
   ],
   "noticias": [
@@ -35637,6 +37227,36 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title9",
       "art-88",
       "Artículo 88. Sistemas de información para apoyo a la pr"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title9",
+      "art-181",
+      "Artículo 181."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title9",
+      "art-183",
+      "Artículo 183."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title9",
+      "art-193",
+      "Artículo 193."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title9",
+      "art-194",
+      "Artículo 194."
+    ],
+    [
+      "BOE-A-1999-15353",
+      "title2",
+      "art-29",
+      "Artículo 29. Obligaciones de los expendedores."
     ]
   ],
   "nombro": [
@@ -35947,6 +37567,30 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-8",
       "Artículo 8. La Presidencia."
+    ],
+    [
+      "BOE-A-2026-16550",
+      "title3",
+      "art-7",
+      "Artículo 7. La Presidencia."
+    ],
+    [
+      "BOE-A-2026-16173",
+      "title2",
+      "art-11",
+      "Artículo 11. Trabajo de personas menores de edad."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title12",
+      "art-279",
+      "Artículo 279."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-773",
+      "Artículo 773."
     ]
   ],
   "nombrarlos": [
@@ -35993,6 +37637,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title7",
       "art-224",
       "Artículo 224. Documentación a remitir a la Dirección Ge"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title12",
+      "art-276",
+      "Artículo 276."
     ]
   ],
   "notorios": [
@@ -36091,6 +37741,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-2",
       "Artículo 2. Nombramiento."
+    ],
+    [
+      "BOE-A-2024-3792",
+      "title1",
+      "art-19",
+      "Artículo 19. Persona titular de la Delegación de Econom"
     ]
   ],
   "nominas": [
@@ -36299,6 +37955,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-2002-22192",
+      "title1",
+      "art-5",
+      "Artículo 5. Dictamen de la Comisión Superior Calificado"
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title8",
+      "art-80",
+      "Artículo 80. Cotitularidad."
     ]
   ],
   "nomenclator": [
@@ -36483,6 +38151,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title7",
       "art-150",
       "Artículo 150. Revocación de autorizaciones."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title11",
+      "art-200",
+      "Artículo 200. Inadmisión del recurso."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title12",
+      "art-213",
+      "Artículo 213. Decisión sobre la admisión del recurso."
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title11",
+      "art-111",
+      "Artículo 111. Sujeción al régimen de secreto."
     ]
   ],
   "notificarla": [
@@ -36527,6 +38213,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title10",
       "art-130",
       "Artículo 130. Modificación, suspensión o revocación de "
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title2",
+      "art-34",
+      "Artículo 34. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title5",
+      "art-44",
+      "Artículo 44. Recursos."
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title13",
+      "art-146",
+      "Artículo 146. Recursos."
     ]
   ],
   "nocivos": [
@@ -36847,6 +38551,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-37",
       "Artículo 37. Publicidad de incidentes y situaciones de "
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title8",
+      "art-161",
+      "Artículo 161."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title41",
+      "art-1908",
+      "Artículo 1908."
     ]
   ],
   "notifica": [
@@ -36945,6 +38661,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-de-contratos-de-las-ad",
       "Artículo único. Modificación de la Ley de Contratos de "
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-24",
+      "Artículo 24. Modificación de instalaciones."
     ]
   ],
   "notificante": [
@@ -37025,6 +38747,48 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-16",
       "Artículo 16. Programa plurianual de controles oficiales"
+    ],
+    [
+      "BOE-A-2011-14252",
+      "title5",
+      "art-22",
+      "Artículo 22. Autoridades notificantes."
+    ],
+    [
+      "BOE-A-2011-14252",
+      "title5",
+      "art-28",
+      "Artículo 28. Filiales y subcontratación de organismos n"
+    ],
+    [
+      "BOE-A-2011-14252",
+      "title5",
+      "art-29",
+      "Artículo 29. Solicitud de notificación."
+    ],
+    [
+      "BOE-A-2011-14252",
+      "title5",
+      "art-30",
+      "Artículo 30. Procedimiento de notificación."
+    ],
+    [
+      "BOE-A-2011-14252",
+      "title5",
+      "art-32",
+      "Artículo 32. Cambios en la notificación."
+    ],
+    [
+      "BOE-A-2011-14252",
+      "title5",
+      "art-34",
+      "Artículo 34. Obligación de información de los organismo"
+    ],
+    [
+      "BOE-A-2011-14252",
+      "title5",
+      "art-36",
+      "Artículo 36. Intercambio de experiencia."
     ]
   ],
   "noalcanzara": [
@@ -37203,6 +38967,54 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-36",
       "Artículo 36. Concesión de las moratorias."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title26",
+      "art-1143",
+      "Artículo 1143."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title26",
+      "art-1156",
+      "Artículo 1156."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title26",
+      "art-1205",
+      "Artículo 1205."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title26",
+      "art-1207",
+      "Artículo 1207."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title26",
+      "art-1208",
+      "Artículo 1208."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title26",
+      "art-1224",
+      "Artículo 1224."
+    ],
+    [
+      "BOE-A-1999-15353",
+      "title2",
+      "art-33",
+      "Artículo 33. Clasificación de expendedurías."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title16",
+      "art-246",
+      "Artículo 246. Transacción en la ejecución."
     ]
   ],
   "notoriedad": [
@@ -37537,6 +39349,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title7",
       "art-427",
       "Artículo 427."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title29",
+      "art-1481",
+      "Artículo 1481."
     ]
   ],
   "notarialmente": [
@@ -37653,6 +39471,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "articulo-tercero-modificacion-de-la-ley-1-2000-de-7-de-enero",
       "Artículo tercero. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-1991-13211",
+      "title1",
+      "art-10",
+      "Art. 10. Inscripción del nombramiento."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title9",
+      "art-196",
+      "Artículo 196."
     ]
   ],
   "notificase": [
@@ -37673,6 +39503,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-24",
       "Artículo 24. Silencio administrativo en procedimientos "
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title4",
+      "art-50",
+      "Artículo 50. Sentencias orales."
     ]
   ],
   "notar": [
@@ -37799,6 +39635,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title8",
       "art-107",
       "Artículo 107. Afección de la publicidad y carteles info"
+    ],
+    [
+      "BOE-A-2010-13561",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones previas."
     ]
   ],
   "novedosos": [
@@ -38067,6 +39909,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-16",
       "Artículo 16. Operaciones de carga y descarga."
+    ],
+    [
+      "BOE-A-1992-17363",
+      "title3",
+      "art-11",
+      "Artículo 11. Instalaciones y actividades peligrosas y c"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title20",
+      "art-590",
+      "Artículo 590."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title4",
+      "art-62",
+      "Artículo 62. Modificación de la Ley 26/1999, de 9 de ju"
     ]
   ],
   "novedad": [
@@ -38105,6 +39965,60 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "articulo-veintisiete",
       "Artículo veintisiete."
+    ],
+    [
+      "BOE-A-2008-745",
+      "title3",
+      "art-8",
+      "Artículo 8. Inversiones iniciales consistentes en estab"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title8",
+      "art-174",
+      "Artículo 174."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title31",
+      "art-1559",
+      "Artículo 1559."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title33",
+      "art-1695",
+      "Artículo 1695."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title2",
+      "art-6",
+      "Artículo 6. Novedad."
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title13",
+      "art-139",
+      "Artículo 139. Estado de la técnica."
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title13",
+      "art-142",
+      "Artículo 142. Asignación de fecha de presentación y exa"
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title13",
+      "art-144",
+      "Artículo 144. Oposiciones a la solicitud."
     ]
   ],
   "novedosas": [
@@ -38161,6 +40075,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-14",
       "Artículo 14. Aceptación de la propuesta."
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title8",
+      "art-89",
+      "Artículo 89. Obtención de licencias de pleno derecho."
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title12",
+      "art-117",
+      "Artículo 117. Legitimación para el ejercicio de las acc"
     ]
   ],
   "nominaciones": [
@@ -38463,6 +40389,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title18",
       "art-48-4",
       "Artículo 48. Principales determinaciones de los program"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
     ]
   ],
   "nomenclaturas": [
@@ -38593,6 +40525,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-17",
       "Artículo 17. Responsabilidad por las infracciones."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-670",
+      "Artículo 670."
     ]
   ],
   "novedosa": [
@@ -38601,6 +40539,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-16212",
+      "title1",
+      "art-7",
+      "Artículo 7. Actualización de la cartera de servicios co"
     ]
   ],
   "notada": [
@@ -38655,6 +40599,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-82",
       "Artículo 82. Trámite de audiencia."
+    ],
+    [
+      "BOE-A-2022-23046",
+      "title5",
+      "art-21",
+      "Artículo 21. Procedimiento del almacenamiento público."
     ]
   ],
   "normalicen": [
@@ -38681,6 +40631,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title8",
       "art-130",
       "Artículo 130. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2022-14630",
+      "title3",
+      "art-11",
+      "Artículo 11. Prevención y sensibilización en el ámbito "
     ]
   ],
   "noia": [
@@ -38813,6 +40769,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title7",
       "art-80",
       "Artículo 80."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title34",
+      "art-1721",
+      "Artículo 1721."
     ]
   ],
   "notificables": [
@@ -38837,6 +40799,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-8",
       "Art. 8.º"
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title5",
+      "art-51",
+      "Artículo 51. Cambio de modalidad."
     ]
   ],
   "nocividad": [
@@ -39157,6 +41125,78 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-157",
       "Artículo 157. Obligaciones derivadas de la gestión sepa"
+    ]
+  ],
+  "nobles": [
+    [
+      "BOE-A-1987-9161",
+      "title2",
+      "art-5",
+      "Artículo 5.º"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ]
+  ],
+  "normalizadamente": [
+    [
+      "BOE-A-2007-6239",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios y acciones de la Administración "
+    ]
+  ],
+  "notificantes": [
+    [
+      "BOE-A-2011-14252",
+      "title5",
+      "art-22",
+      "Artículo 22. Autoridades notificantes."
+    ],
+    [
+      "BOE-A-2011-14252",
+      "title5",
+      "art-23",
+      "Artículo 23. Requisitos relativos a las autoridades not"
+    ],
+    [
+      "BOE-A-2011-14252",
+      "title5",
+      "art-32",
+      "Artículo 32. Cambios en la notificación."
+    ],
+    [
+      "BOE-A-2011-14252",
+      "title5",
+      "art-36",
+      "Artículo 36. Intercambio de experiencia."
+    ]
+  ],
+  "noah": [
+    [
+      "BOE-A-2018-14803",
+      "title4",
+      "art-30",
+      "Artículo 30. Variedades de uva de vinificación y portai"
+    ]
+  ],
+  "noquis": [
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ]
+  ],
+  "noruega": [
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-28",
+      "Artículo 28. Tasa de seguridad aeroportuaria."
     ]
   ]
 };

@@ -3305,6 +3305,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title7",
       "art-82",
       "Artículo 82. Sobre las condiciones y licencias de reuti"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title42",
+      "art-1922",
+      "Artículo 1922."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title42",
+      "art-1923",
+      "Artículo 1923."
     ]
   ],
   "boletines": [
@@ -3571,6 +3583,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-122",
       "Artículo 122. Deber general de información a facilitar "
+    ],
+    [
+      "BOE-A-1992-24855",
+      "title1",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "bolsa": [
@@ -3795,6 +3813,24 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title4",
       "articulo-setenta-y-siete",
       "Artículo setenta y siete."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title18",
+      "art-464",
+      "Artículo 464."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title29",
+      "art-1448",
+      "Artículo 1448."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title43",
+      "art-1955",
+      "Artículo 1955."
     ]
   ],
   "bolsas": [
@@ -4307,6 +4343,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-19",
       "Artículo 19. Régimen general de la circulación."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
     ]
   ],
   "bonificacion": [
@@ -5047,6 +5089,108 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "articulo-cuatro-pagos-fraccionados-de-las-entidades-inscrita",
       "Artículo cuatro. Pagos fraccionados de las entidades in"
+    ],
+    [
+      "BOE-A-2008-745",
+      "title6",
+      "art-37",
+      "Artículo 37. Cómputo de las ayudas a efectos de su acum"
+    ],
+    [
+      "BOE-A-1999-15353",
+      "title3",
+      "art-60",
+      "Artículo 60. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-13409",
+      "title2",
+      "art-11",
+      "Artículo 11. Concepto y ámbito subjetivo."
+    ],
+    [
+      "BOE-A-2007-13409",
+      "title5",
+      "art-30",
+      "Artículo 30. Bonificación a los trabajadores por cuenta"
+    ],
+    [
+      "BOE-A-2007-13409",
+      "title5",
+      "art-35",
+      "Artículo 35. Bonificaciones por altas de familiares col"
+    ],
+    [
+      "BOE-A-2007-13409",
+      "title5",
+      "art-36",
+      "Artículo 36. Trabajadores autónomos de Ceuta y Melilla."
+    ],
+    [
+      "BOE-A-2007-13409",
+      "title5",
+      "art-37",
+      "Artículo 37. Bonificación de cuotas en favor de determi"
+    ],
+    [
+      "BOE-A-2007-13409",
+      "title5",
+      "art-38",
+      "Artículo 38. Bonificación de cuotas para trabajadores a"
+    ],
+    [
+      "BOE-A-2007-13409",
+      "title5",
+      "art-38-bis",
+      "Artículo 38 bis. Bonificación a las trabajadoras autóno"
+    ],
+    [
+      "BOE-A-2007-13409",
+      "title5",
+      "art-38-quater",
+      "Artículo 38 quater. Bonificación en la cotización por c"
+    ],
+    [
+      "BOE-A-2007-13409",
+      "title5",
+      "art-38-quinquies",
+      "Artículo 38 quinquies. Bonificación de cuotas en favor "
+    ],
+    [
+      "BOE-A-2022-14630",
+      "title5",
+      "art-38",
+      "Artículo 38. Derechos laborales y de Seguridad Social."
+    ],
+    [
+      "BOE-A-2022-23046",
+      "title8",
+      "art-31",
+      "Artículo 31. Funciones de las autoridades regionales de"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-15",
+      "Artículo 15. Modificación de la Ley 16/1979, de 2 de oc"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-27",
+      "Artículo 27. Modificación de la tarifa H de la tasa por"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-28",
+      "Artículo 28. Tasa de seguridad aeroportuaria."
     ]
   ],
   "bono": [
@@ -5527,6 +5671,24 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-97",
       "Artículo 97. Circulación."
+    ],
+    [
+      "BOE-A-2010-13561",
+      "title3",
+      "art-8",
+      "Artículo 8. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-27",
+      "Artículo 27. Almacenamientos permitidos en sala de máqu"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
     ]
   ],
   "borja": [
@@ -5555,6 +5717,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title4",
       "art-53",
       "Artículo 53. Requisitos para la obtención y el mantenim"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
     ]
   ],
   "borradores": [
@@ -5795,6 +5963,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title4",
       "art-57",
       "Artículo 57. Actuaciones asistidas."
+    ],
+    [
+      "BOE-A-2026-16550",
+      "title3",
+      "art-11",
+      "Artículo 11. La Subdirección General de Programas."
     ]
   ],
   "bonificara": [
@@ -6179,6 +6353,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title4",
       "art-103",
       "Artículo 103. Gestión tributaria del impuesto."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-28",
+      "Artículo 28. Tasa de seguridad aeroportuaria."
     ]
   ],
   "bombones": [
@@ -6627,6 +6807,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title10",
       "art-124",
       "Artículo 124. Tipos de expedientes de autorización de o"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-72",
+      "Artículo 72. Modificación de la Ley 46/1998, de 17 de d"
     ]
   ],
   "bombas": [
@@ -6749,6 +6935,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title5",
       "art-24",
       "Artículo 24. Toma de muestras."
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-8",
+      "Artículo 8. Clasificación de las instalaciones frigoríf"
     ]
   ],
   "boquillas": [
@@ -6807,6 +6999,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "articulo-cuatro-pagos-fraccionados-de-las-entidades-inscrita",
       "Artículo cuatro. Pagos fraccionados de las entidades in"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-27",
+      "Artículo 27. Modificación de la tarifa H de la tasa por"
     ]
   ],
   "boca": [
@@ -7209,6 +7407,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title4",
       "art-32",
       "Artículo 32. Movimiento y reposición."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
     ]
   ],
   "bonn": [
@@ -7671,6 +7875,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-14",
       "Artículo 14. Sistemas diseñados para su empleo en fondo"
+    ],
+    [
+      "BOE-A-2026-16173",
+      "title1",
+      "art-10",
+      "Artículo 10. Desplazamientos y giras."
     ]
   ],
   "bochas": [
@@ -7769,6 +7979,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title4",
       "art-68",
       "Artículo 68 (1)."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
     ]
   ],
   "bocoyes": [
@@ -8121,6 +8337,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-24",
+      "Artículo 24. Tasas fiscales."
     ]
   ],
   "bocadillos": [
@@ -8377,6 +8599,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title5",
       "art-24",
       "Artículo 24. Toma de muestras."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
     ]
   ],
   "boro": [
@@ -8463,6 +8691,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title25",
       "art-11-5",
       "Artículo 11. Normas complementarias para el mantenimien"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
     ]
   ],
   "bos": [
@@ -8593,6 +8827,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title8",
       "art-22-2",
       "Artículo 22. Señalización de itinerarios."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-742",
+      "Artículo 742."
     ]
   ],
   "bolivia": [
@@ -8609,6 +8849,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-19",
       "Artículo 19. Régimen general de la circulación."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
     ]
   ],
   "bocetos": [
@@ -8633,6 +8879,66 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-6",
       "Artículo 6. Especializaciones de los títulos de Técnico"
+    ],
+    [
+      "BOE-A-2015-12778",
+      "title2",
+      "art-4",
+      "Artículo 4. Especializaciones de los títulos de Técnico"
+    ]
+  ],
+  "bodas": [
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-974",
+      "Artículo 974."
+    ]
+  ],
+  "boda": [
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1044",
+      "Artículo 1044."
+    ]
+  ],
+  "botones": [
+    [
+      "BOE-A-1999-15353",
+      "title1",
+      "art-10",
+      "Artículo 10. Publicidad y promoción de labores del taba"
+    ],
+    [
+      "BOE-A-2007-6239",
+      "title2",
+      "art-9",
+      "Artículo 9. Sistemas interactivos de información."
+    ]
+  ],
+  "bobinas": [
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ]
+  ],
+  "bobinado": [
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ]
+  ],
+  "borbollon": [
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
     ]
   ]
 };

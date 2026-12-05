@@ -739,6 +739,66 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title2",
       "art-8",
       "Artículo 8. Programas de erradicación."
+    ],
+    [
+      "BOE-A-2026-15460",
+      "title4",
+      "art-8",
+      "Artículo 8. Requisitos."
+    ],
+    [
+      "BOE-A-2026-16550",
+      "title2",
+      "art-3",
+      "Artículo 3. Autonomía."
+    ],
+    [
+      "BOE-A-2014-12588",
+      "title4",
+      "art-20",
+      "Artículo 20. Los Planes Rectores de Uso y Gestión."
+    ],
+    [
+      "BOE-A-2022-14630",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2022-14630",
+      "title2",
+      "art-5",
+      "Artículo 5. Órgano responsable."
+    ],
+    [
+      "BOE-A-2022-14630",
+      "title3",
+      "art-19",
+      "Artículo 19. Detección y respuesta en el ámbito educati"
+    ],
+    [
+      "BOE-A-2022-14630",
+      "title4",
+      "art-26",
+      "Artículo 26. Formación de las Fuerzas y Cuerpos de Segu"
+    ],
+    [
+      "BOE-A-2022-14630",
+      "title4",
+      "art-32",
+      "Artículo 32. Medidas relativas a la evaluación, verific"
+    ],
+    [
+      "BOE-A-2022-14630",
+      "title9",
+      "art-58",
+      "Artículo 58. Estructura institucional."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 40/1998, de 9 de dic"
     ]
   ],
   "errores": [
@@ -1503,6 +1563,72 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title1",
       "art-6",
       "Artículo 6. Instrucción."
+    ],
+    [
+      "BOE-A-2018-13186",
+      "title3",
+      "art-8",
+      "Artículo 8. Subsanación de las declaraciones y causas d"
+    ],
+    [
+      "BOE-A-1992-17363",
+      "title1",
+      "art-4",
+      "Artículo 4. Libertad de establecimiento."
+    ],
+    [
+      "BOE-A-2003-19801",
+      "title2",
+      "art-46",
+      "Artículo 46. Obtención del certificado de aptitud de pr"
+    ],
+    [
+      "BOE-A-2018-14803",
+      "title2",
+      "art-11",
+      "Artículo 11. Autorizaciones de nueva plantación."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title2",
+      "art-17",
+      "Artículo 17. Legitimación."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-146",
+      "Artículo 146. Revisión de actos declarativos de derecho"
+    ],
+    [
+      "BOE-A-2022-23046",
+      "title3",
+      "art-9",
+      "Artículo 9. Organismos pagadores."
+    ],
+    [
+      "BOE-A-2022-23046",
+      "title5",
+      "art-16",
+      "Artículo 16. Procedimiento de liquidación financiera."
+    ],
+    [
+      "BOE-A-2022-23046",
+      "title7",
+      "art-26",
+      "Artículo 26. Reducciones de pagos y correcciones financ"
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title5",
+      "art-48",
+      "Artículo 48. Modificaciones."
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title5",
+      "art-49",
+      "Artículo 49. Rectificación de errores."
     ]
   ],
   "error": [
@@ -2321,6 +2447,90 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title5",
       "art-96",
       "Artículo 96. Declaración y revisión de la gran invalide"
+    ],
+    [
+      "BOE-A-2018-13186",
+      "title3",
+      "art-8",
+      "Artículo 8. Subsanación de las declaraciones y causas d"
+    ],
+    [
+      "BOE-A-2003-19801",
+      "title2",
+      "art-21",
+      "Artículo 21. Solicitud de la autorización de apertura y"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title1",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title5",
+      "art-73",
+      "Artículo 73."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title5",
+      "art-76",
+      "Artículo 76."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title6",
+      "art-141",
+      "Artículo 141."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-773",
+      "Artículo 773."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title27",
+      "art-1265",
+      "Artículo 1265."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title27",
+      "art-1266",
+      "Artículo 1266."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title27",
+      "art-1301",
+      "Artículo 1301."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title27",
+      "art-1302",
+      "Artículo 1302."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title38",
+      "art-1817",
+      "Artículo 1817."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title41",
+      "art-1895",
+      "Artículo 1895."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title41",
+      "art-1900",
+      "Artículo 1900."
     ]
   ],
   "erosion": [
@@ -2589,6 +2799,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title2",
       "art-10",
       "Artículo 10. Notificación de presencia de plagas y medi"
+    ],
+    [
+      "BOE-A-2022-14630",
+      "title3",
+      "art-9",
+      "Artículo 9. Campañas institucionales de prevención e in"
     ]
   ],
   "eran": [
@@ -2899,6 +3115,24 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title4",
       "art-57",
       "Artículo 57. Responsabilidad por infracciones."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title5",
+      "art-96",
+      "Artículo 96."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1320",
+      "Artículo 1320."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title15",
+      "art-236",
+      "Artículo 236. Revisión y error judicial, competencia y "
     ]
   ],
   "eruptivos": [
@@ -3017,6 +3251,84 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title2",
       "art-7",
       "Artículo 7. Reconocimiento de las asociaciones."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title9",
+      "art-190",
+      "Artículo 190."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-797",
+      "Artículo 797."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-861",
+      "Artículo 861."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-862",
+      "Artículo 862."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-878",
+      "Artículo 878."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-898",
+      "Artículo 898."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title30",
+      "art-1539",
+      "Artículo 1539."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title33",
+      "art-1684",
+      "Artículo 1684."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title34",
+      "art-1721",
+      "Artículo 1721."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title39",
+      "art-1841",
+      "Artículo 1841."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title41",
+      "art-1900",
+      "Artículo 1900."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title43",
+      "art-1950",
+      "Artículo 1950."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-103",
+      "Artículo 103. Presentación de la demanda por despido."
     ]
   ],
   "erasmus": [
@@ -3163,6 +3475,18 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title6",
       "art-137",
       "Artículo 137. Revisión de los mecanismos de vigilancia "
+    ],
+    [
+      "BOE-A-1996-4997",
+      "title1",
+      "art-4",
+      "Artículo 4. Las funciones de atención al ciudadano."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-103",
+      "Artículo 103. Presentación de la demanda por despido."
     ]
   ],
   "erha": [

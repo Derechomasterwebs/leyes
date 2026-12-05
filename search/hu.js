@@ -8829,6 +8829,36 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-42",
       "Artículo 42. Exclusiones."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito del orden jurisdiccional social."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title1",
+      "art-3",
+      "Artículo 3. Materias excluidas."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title5",
+      "art-68",
+      "Artículo 68. Ejecutividad del acuerdo de conciliación o"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-177",
+      "Artículo 177. Legitimación."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-180",
+      "Artículo 180. Medidas cautelares."
     ]
   ],
   "huespedes": [
@@ -8837,6 +8867,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-28-2005-de-26-de-dicie",
       "Artículo único. Modificación de la Ley 28/2005, de 26 d"
+    ],
+    [
+      "BOE-A-2024-26931",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "humo": [
@@ -8973,6 +9009,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title7",
       "art-104",
       "Artículo 104. Inmovilización del vehículo."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title16",
+      "art-396",
+      "Artículo 396."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title41",
+      "art-1908",
+      "Artículo 1908."
     ]
   ],
   "humanitaria": [
@@ -9235,6 +9283,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-7",
       "Artículo 7. Faltas graves."
+    ],
+    [
+      "BOE-A-1987-9161",
+      "title2",
+      "art-5",
+      "Artículo 5.º"
     ]
   ],
   "humanitarias": [
@@ -9527,6 +9581,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación de las Leyes 20/1991, de 7 de"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
     ]
   ],
   "humanidades": [
@@ -9743,6 +9809,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title6",
       "art-114",
       "Artículo 114. Medios y métodos de combate."
+    ],
+    [
+      "BOE-A-2024-11776",
+      "title1",
+      "art-2",
+      "Artículo 2. Exclusiones."
     ]
   ],
   "humanidad": [
@@ -9893,6 +9965,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-9",
       "Artículo 9. Demarcaciones de los Juzgados Togados Milit"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-92",
+      "Artículo 92. Declaración de urgente ocupación de determ"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
     ]
   ],
   "humedales": [
@@ -10663,6 +10747,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-46",
       "Artículo 46. Limitaciones para el reconocimiento de los"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title8",
+      "art-176",
+      "Artículo 176."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title3",
+      "art-55",
+      "Artículo 55. Modificación del texto refundido de la Ley"
     ]
   ],
   "huerfanas": [
@@ -10797,6 +10893,24 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "articulo-cuarenta-y-dos",
       "Artículo cuarenta y dos"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1080",
+      "Artículo 1080."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title29",
+      "art-1519",
+      "Artículo 1519."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title41",
+      "art-1901",
+      "Artículo 1901."
     ]
   ],
   "huecos": [
@@ -10859,6 +10973,24 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title22",
       "art-44-2",
       "Artículo 44. Medidas y normas a cumplir por las actuaci"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title20",
+      "art-573",
+      "Artículo 573."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title20",
+      "art-581",
+      "Artículo 581."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title20",
+      "art-583",
+      "Artículo 583."
     ]
   ],
   "hungria": [
@@ -10905,6 +11037,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title7",
       "art-111",
       "Artículo 111. Responsables subsidiarios del pago de mul"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title43",
+      "art-1962",
+      "Artículo 1962."
     ]
   ],
   "huelva": [
@@ -10991,6 +11129,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-6",
       "Artículo 6. De los presupuestos de los Entes referidos "
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-79",
+      "Artículo 79. Modificación de la Ley 27/1992, de 24 de n"
     ]
   ],
   "huella": [
@@ -11219,6 +11363,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title33",
       "art-11-9",
       "Artículo 11. Dotaciones y demanda de abastecimiento."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title20",
+      "art-559",
+      "Artículo 559."
     ]
   ],
   "hunda": [
@@ -11235,6 +11385,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "art-4",
       "Artículo 4. Partes de los productos de la pesca."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
     ]
   ],
   "hubs": [
@@ -11263,6 +11419,24 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-17",
       "Artículo 17. Objetivos del plan de gestión de residuos "
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title20",
+      "art-580",
+      "Artículo 580."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title20",
+      "art-581",
+      "Artículo 581."
+    ],
+    [
+      "BOE-A-2007-6239",
+      "title2",
+      "art-5",
+      "Artículo 5. Acceso a las Oficinas."
     ]
   ],
   "hules": [
@@ -11293,6 +11467,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-1",
       "Artículo 1. Ampliación de la plantilla orgánica del Min"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
     ]
   ],
   "hurones": [
@@ -11565,6 +11745,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title15",
       "art-25-11",
       "Artículo 25. Sistema Vinalopó-Alacantí."
+    ],
+    [
+      "BOE-A-1987-9161",
+      "title2",
+      "art-4",
+      "Artículo 4.º"
     ]
   ],
   "huso": [
@@ -11619,6 +11805,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-9",
       "Artículo 9. Laboratorios oficiales y Laboratorios nacio"
+    ],
+    [
+      "BOE-A-2024-26931",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "huellas": [
@@ -11627,6 +11819,38 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title5",
       "art-129",
       "Artículo 129. Obligación de auxilio."
+    ]
+  ],
+  "hurtada": [
+    [
+      "BOE-A-1889-4763",
+      "title36",
+      "art-1771",
+      "Artículo 1771."
+    ]
+  ],
+  "hurtaron": [
+    [
+      "BOE-A-1889-4763",
+      "title43",
+      "art-1956",
+      "Artículo 1956."
+    ]
+  ],
+  "hurtadas": [
+    [
+      "BOE-A-1889-4763",
+      "title43",
+      "art-1956",
+      "Artículo 1956."
+    ]
+  ],
+  "humillar": [
+    [
+      "BOE-A-2024-11776",
+      "title1",
+      "art-2",
+      "Artículo 2. Exclusiones."
     ]
   ]
 };

@@ -235,6 +235,12 @@ window.BOE_SEARCH_SHARDS["st"] = {
       "title3",
       "art-19",
       "Artículo 19. Adquisiciones y disponibilidad excepcional"
+    ],
+    [
+      "BOE-A-1999-15353",
+      "title2",
+      "art-42",
+      "Artículo 42. Abastecimiento de labores y efectos."
     ]
   ],
   "statu": [
@@ -615,6 +621,14 @@ window.BOE_SEARCH_SHARDS["st"] = {
       "title7",
       "art-98",
       "Artículo 98. Infracciones."
+    ]
+  ],
+  "streaming": [
+    [
+      "BOE-A-2026-16173",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ]
 };

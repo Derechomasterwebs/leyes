@@ -1377,6 +1377,54 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-1",
       "Artículo 1."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title3",
+      "art-37",
+      "Artículo 37."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title4",
+      "art-41",
+      "Artículo 41."
+    ],
+    [
+      "BOE-A-2006-16212",
+      "title1",
+      "art-9",
+      "Artículo 9. Comisión de prestaciones, aseguramiento y f"
+    ],
+    [
+      "BOE-A-2011-14252",
+      "title6",
+      "art-38",
+      "Artículo 38. Impugnación de normas armonizadas."
+    ],
+    [
+      "BOE-A-2018-14803",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-14803",
+      "title2",
+      "art-12",
+      "Artículo 12. Creación de condiciones artificiales."
+    ],
+    [
+      "BOE-A-2018-14803",
+      "title3",
+      "art-28",
+      "Artículo 28. Registro vitícola."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title4",
+      "art-45",
+      "Artículo 45. Plazo y lugar de presentación de escritos."
     ]
   ],
   "criterios": [
@@ -2755,6 +2803,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title14",
       "art-125",
       "Artículo 125. Régimen jurídico del personal directivo p"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-32",
+      "Artículo 32. Modificación de la Ley 8/1987, de 8 de jun"
     ]
   ],
   "creacion": [
@@ -4061,6 +4115,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-1",
       "Artículo 1. Naturaleza, régimen jurídico y sede."
+    ],
+    [
+      "BOE-A-2006-16212",
+      "title1",
+      "art-8",
+      "Artículo 8. Procedimiento de actualización de la carter"
+    ],
+    [
+      "BOE-A-2006-16212",
+      "title1",
+      "art-9",
+      "Artículo 9. Comisión de prestaciones, aseguramiento y f"
     ]
   ],
   "creditos": [
@@ -6161,6 +6227,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-34",
       "Artículo 34. Recompensas, cruces y medallas."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-79",
+      "Artículo 79. Modificación de la Ley 27/1992, de 24 de n"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
     ]
   ],
   "crean": [
@@ -6499,6 +6577,42 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-6",
       "Artículo 6. Instrucción."
+    ],
+    [
+      "BOE-A-2017-12663",
+      "title3",
+      "art-14",
+      "Artículo 14. Ordenación, instrucción, evaluación y reso"
+    ],
+    [
+      "BOE-A-2024-3792",
+      "title1",
+      "art-12",
+      "Artículo 12. Subsecretaría de Hacienda."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-906",
+      "Artículo 906."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title36",
+      "art-1763",
+      "Artículo 1763."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-20",
+      "Artículo 20. Tasa por prestación de servicios y realiza"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title3",
+      "art-47",
+      "Artículo 47. Creación de Escalas de técnicos especialis"
     ]
   ],
   "crudo": [
@@ -7057,6 +7171,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title10",
       "art-124",
       "Artículo 124. Tipos de expedientes de autorización de o"
+    ],
+    [
+      "BOE-A-2018-14803",
+      "title4",
+      "art-30",
+      "Artículo 30. Variedades de uva de vinificación y portai"
+    ],
+    [
+      "BOE-A-2026-15030",
+      "title6",
+      "art-50",
+      "Artículo 50. Votación."
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title2",
+      "art-5",
+      "Artículo 5. Excepciones a la patentabilidad."
     ]
   ],
   "cruces": [
@@ -7925,6 +8057,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-9",
       "Artículo 9. Secretaría General Técnica."
+    ],
+    [
+      "BOE-A-2010-13563",
+      "title3",
+      "art-8",
+      "Artículo 8. Entorno profesional, laboral y deportivo de"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title31",
+      "art-1579",
+      "Artículo 1579."
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title6",
+      "art-62",
+      "Artículo 62. Excepciones del ganadero y del agricultor."
     ]
   ],
   "critico": [
@@ -8077,6 +8227,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title10",
       "art-83",
       "Artículo 83. Derecho a la educación digital."
+    ],
+    [
+      "BOE-A-2022-14630",
+      "title3",
+      "art-7",
+      "Artículo 7. Prevención y sensibilización en el ámbito e"
     ]
   ],
   "criticos": [
@@ -8549,6 +8705,36 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-6",
       "Artículo 6. Derechos y deberes de los y las profesional"
+    ],
+    [
+      "BOE-A-2005-1843",
+      "title1",
+      "art-6",
+      "Artículo 6. Consejeros."
+    ],
+    [
+      "BOE-A-2018-14803",
+      "title2",
+      "art-24",
+      "Artículo 24. Transferencias de autorizaciones de planta"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title13",
+      "art-228",
+      "Artículo 228. Sentencia."
+    ],
+    [
+      "BOE-A-1992-24855",
+      "title1",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title3",
+      "art-47",
+      "Artículo 47. Creación de Escalas de técnicos especialis"
     ]
   ],
   "crediticia": [
@@ -9079,6 +9265,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-70",
       "Artículo 70. Cálculo del capital de solvencia obligator"
+    ],
+    [
+      "BOE-A-2022-23046",
+      "title8",
+      "art-32",
+      "Artículo 32. Funciones del organismo que ejecute el IFG"
     ]
   ],
   "criterio": [
@@ -10815,6 +11007,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-114",
       "Artículo 114. Procedimiento de autorización de la escis"
+    ],
+    [
+      "BOE-A-2018-14803",
+      "title3",
+      "art-29",
+      "Artículo 29. Controles."
+    ],
+    [
+      "BOE-A-2026-15030",
+      "title4",
+      "art-39",
+      "Artículo 39. Dirección General."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title3",
+      "art-47",
+      "Artículo 47. Creación de Escalas de técnicos especialis"
     ]
   ],
   "cree": [
@@ -10991,6 +11201,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-39",
       "Artículo 39. Normas generales."
+    ],
+    [
+      "BOE-A-2018-14803",
+      "title2",
+      "art-24",
+      "Artículo 24. Transferencias de autorizaciones de planta"
     ]
   ],
   "creados": [
@@ -11401,6 +11617,42 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title7",
       "art-33",
       "Artículo 33. Colaboración."
+    ],
+    [
+      "BOE-A-2008-745",
+      "title7",
+      "art-44",
+      "Artículo 44. Cómputo para la creación de empleo."
+    ],
+    [
+      "BOE-A-2022-23046",
+      "title4",
+      "art-14",
+      "Artículo 14. Comunicaciones financieras."
+    ],
+    [
+      "BOE-A-2022-23046",
+      "title8",
+      "art-28",
+      "Artículo 28. Instrumentos Financieros."
+    ],
+    [
+      "BOE-A-2026-15030",
+      "title3",
+      "art-5",
+      "Artículo 5. Clases de miembros. Otras formas de partici"
+    ],
+    [
+      "BOE-A-2026-15030",
+      "title10",
+      "art-66",
+      "Artículo 66. Recursos ordinarios del Instituto."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title3",
+      "art-49",
+      "Artículo 49. Creación de los Cuerpos Técnicos del Minis"
     ]
   ],
   "criminal": [
@@ -11901,6 +12153,60 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-6",
       "Artículo 6. Funcionamiento."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title8",
+      "art-170",
+      "Artículo 170."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-674",
+      "Artículo 674."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-713",
+      "Artículo 713."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title40",
+      "art-1862",
+      "Artículo 1862."
+    ],
+    [
+      "BOE-A-2022-14630",
+      "title3",
+      "art-18",
+      "Artículo 18. Responsabilidad institucional de detección"
+    ],
+    [
+      "BOE-A-2022-14630",
+      "title7",
+      "art-48",
+      "Artículo 48. Práctica forense disponible, accesible y e"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title7",
+      "art-86",
+      "Artículo 86. Prejudicialidad penal y social."
+    ],
+    [
+      "BOE-A-2024-11776",
+      "title3",
+      "art-11",
+      "Artículo 11. Procedimiento en el ámbito penal."
+    ],
+    [
+      "BOE-A-2024-11776",
+      "title3",
+      "art-16",
+      "Artículo 16. Recursos."
     ]
   ],
   "crueles": [
@@ -12247,6 +12553,30 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-15",
       "Artículo 15. Dirección General de Libertad Religiosa."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title12",
+      "art-249",
+      "Artículo 249."
+    ],
+    [
+      "BOE-A-2022-14630",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores."
+    ],
+    [
+      "BOE-A-2022-14630",
+      "title3",
+      "art-9",
+      "Artículo 9. Campañas institucionales de prevención e in"
+    ],
+    [
+      "BOE-A-2024-11776",
+      "title1",
+      "art-2",
+      "Artículo 2. Exclusiones."
     ]
   ],
   "creatividad": [
@@ -13699,6 +14029,30 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-36",
       "Artículo 36. Disposiciones generales."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title31",
+      "art-1586",
+      "Artículo 1586."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title31",
+      "art-1587",
+      "Artículo 1587."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title36",
+      "art-1784",
+      "Artículo 1784."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title43",
+      "art-1967",
+      "Artículo 1967."
     ]
   ],
   "crudos": [
@@ -14569,6 +14923,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-11",
       "Artículo 11. Planes de acción departamentales para la t"
+    ],
+    [
+      "BOE-A-2022-14630",
+      "title5",
+      "art-33",
+      "Artículo 33. El derecho a la asistencia integral especi"
+    ],
+    [
+      "BOE-A-2022-14630",
+      "title5",
+      "art-34",
+      "Artículo 34. Derecho a la información."
+    ],
+    [
+      "BOE-A-2022-14630",
+      "title5",
+      "art-35",
+      "Artículo 35. Servicios de asistencia integral especiali"
     ]
   ],
   "credencial": [
@@ -14843,6 +15215,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "articulo-noventa-y-cuatro",
       "Artículo noventa y cuatro."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title3",
+      "art-38",
+      "Artículo 38"
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title8",
+      "art-80",
+      "Artículo 80. Cotitularidad."
     ]
   ],
   "crucen": [
@@ -15695,6 +16079,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-11776",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito objetivo."
     ]
   ],
   "crecidas": [
@@ -15769,6 +16159,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-4",
       "Artículo 4. Condiciones generales de almacenamiento de "
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title15",
+      "art-367",
+      "Artículo 367."
     ]
   ],
   "croquis": [
@@ -16043,6 +16439,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "articulo-setenta",
       "Artículo setenta."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title14",
+      "art-334",
+      "Artículo 334."
     ]
   ],
   "crie": [
@@ -16239,6 +16641,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-13",
       "Artículo 13. Gastos deducibles de los rendimientos del "
+    ],
+    [
+      "BOE-A-2007-6239",
+      "title2",
+      "art-5",
+      "Artículo 5. Acceso a las Oficinas."
+    ],
+    [
+      "BOE-A-2007-6239",
+      "title2",
+      "art-7",
+      "Artículo 7. Señalización interior accesible."
     ]
   ],
   "criar": [
@@ -16509,6 +16923,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-13561",
+      "title3",
+      "art-12",
+      "Artículo 12. Competencias profesionales, personales y s"
+    ],
+    [
+      "BOE-A-2026-15030",
+      "title4",
+      "art-19",
+      "Artículo 19. Competencias."
     ]
   ],
   "creativa": [
@@ -16773,6 +17199,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title6",
       "art-69",
       "Artículo 69. Deducción por inversiones en producciones "
+    ],
+    [
+      "BOE-A-2008-745",
+      "title4",
+      "art-18",
+      "Artículo 18. Inversiones en largometrajes y cortometraj"
     ]
   ],
   "cruzamientos": [
@@ -16793,6 +17225,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title10",
       "art-124",
       "Artículo 124. Tipos de expedientes de autorización de o"
+    ],
+    [
+      "BOE-A-2018-14803",
+      "title4",
+      "art-30",
+      "Artículo 30. Variedades de uva de vinificación y portai"
     ]
   ],
   "crianza": [
@@ -17703,6 +18141,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-4",
       "Artículo 4. Especializaciones de los títulos Técnico De"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-26",
+      "Artículo 26."
     ]
   ],
   "creo": [
@@ -17735,6 +18179,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title7",
       "art-52",
       "Artículo 52. Deber de colaboración."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title4",
+      "art-68",
+      "Artículo 68. Modificaciones de la Ley 30/1992, de Régim"
     ]
   ],
   "cronico": [
@@ -18059,6 +18509,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-51",
       "Artículo 51. Derogación parcial de la Reglamentación Té"
+    ],
+    [
+      "BOE-A-2011-14252",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "cronometros": [
@@ -18187,6 +18643,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "articulo-setenta",
       "Artículo setenta."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title15",
+      "art-357",
+      "Artículo 357."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-499",
+      "Artículo 499."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-526",
+      "Artículo 526."
     ]
   ],
   "criadora": [
@@ -18259,6 +18733,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-31",
       "Artículo 31. Incautaciones de bienes y sanciones económ"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title43",
+      "art-1950",
+      "Artículo 1950."
     ]
   ],
   "criador": [
@@ -18305,6 +18785,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-55",
       "Artículo 55. Venta de animales de compañía."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title23",
+      "art-613",
+      "Artículo 613."
     ]
   ],
   "credibilidad": [
@@ -19007,6 +19493,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title31",
+      "art-1584",
+      "Artículo 1584."
     ]
   ],
   "crc": [
@@ -19099,6 +19591,110 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-40",
       "Artículo 40. Documento original y copias electrónicas."
+    ]
+  ],
+  "cristo": [
+    [
+      "BOE-A-1987-9161",
+      "title2",
+      "art-4",
+      "Artículo 4.º"
+    ]
+  ],
+  "crezcan": [
+    [
+      "BOE-A-1889-4763",
+      "title23",
+      "art-617",
+      "Artículo 617."
+    ]
+  ],
+  "creia": [
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-646",
+      "Artículo 646."
+    ]
+  ],
+  "criaturas": [
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-745",
+      "Artículo 745."
+    ]
+  ],
+  "criatura": [
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-960",
+      "Artículo 960."
+    ]
+  ],
+  "creyo": [
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1081",
+      "Artículo 1081."
+    ]
+  ],
+  "creido": [
+    [
+      "BOE-A-1889-4763",
+      "title31",
+      "art-1584",
+      "Artículo 1584."
+    ]
+  ],
+  "cruzo": [
+    [
+      "BOE-A-1889-4763",
+      "title37",
+      "art-1801",
+      "Artículo 1801."
+    ]
+  ],
+  "creyendo": [
+    [
+      "BOE-A-1889-4763",
+      "title41",
+      "art-1899",
+      "Artículo 1899."
+    ]
+  ],
+  "cromatico": [
+    [
+      "BOE-A-2007-6239",
+      "title2",
+      "art-5",
+      "Artículo 5. Acceso a las Oficinas."
+    ]
+  ],
+  "cronometrador": [
+    [
+      "BOE-A-2011-12632",
+      "title3",
+      "art-9",
+      "Artículo 9. Entorno profesional, laboral y deportivo de"
+    ]
+  ],
+  "crepe": [
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ]
+  ],
+  "cristianos": [
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-79",
+      "Artículo 79. Modificación de la Ley 27/1992, de 24 de n"
     ]
   ]
 };

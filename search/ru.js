@@ -1367,6 +1367,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title2",
       "art-2",
       "Artículo 2. Identificación de los títulos de Técnico De"
+    ],
+    [
+      "BOE-A-1999-15353",
+      "title1",
+      "art-18",
+      "Artículo 18. Distribución de labores."
+    ],
+    [
+      "BOE-A-1999-15353",
+      "title1",
+      "art-19",
+      "Artículo 19. Condiciones de crédito y financiación en l"
     ]
   ],
   "ruct": [
@@ -1563,6 +1575,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-7",
       "Artículo 7. Vocales."
+    ],
+    [
+      "BOE-A-2005-1843",
+      "title1",
+      "art-6",
+      "Artículo 6. Consejeros."
     ]
   ],
   "rubrica": [
@@ -1751,6 +1769,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title9",
       "art-103",
       "Artículo 103. Modificación de la Ley 1/2000, de 7 de en"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-101",
+      "Artículo 101. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-102",
+      "Artículo 102. Modificación del texto refundido de la Le"
     ]
   ],
   "rurales": [
@@ -2293,6 +2323,48 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title9",
       "art-116",
       "Artículo 116. Tramos urbanos."
+    ],
+    [
+      "BOE-A-2026-16550",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2026-16550",
+      "title3",
+      "art-10",
+      "Artículo 10. La Subdirección General de Estudios, Estad"
+    ],
+    [
+      "BOE-A-2026-16550",
+      "title7",
+      "art-24",
+      "Artículo 24. Accesibilidad y lenguaje claro, inclusivo "
+    ],
+    [
+      "BOE-A-1999-15353",
+      "title2",
+      "art-33",
+      "Artículo 33. Clasificación de expendedurías."
+    ],
+    [
+      "BOE-A-2022-14630",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores."
+    ],
+    [
+      "BOE-A-2022-14630",
+      "title5",
+      "art-35",
+      "Artículo 35. Servicios de asistencia integral especiali"
+    ],
+    [
+      "BOE-A-2022-23046",
+      "title2",
+      "art-5",
+      "Artículo 5. Comités de seguimiento."
     ]
   ],
   "rustico": [
@@ -2337,6 +2409,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-20",
       "Artículo 20. Cómputo de los ingresos y patrimonio."
+    ],
+    [
+      "BOE-A-2024-3792",
+      "title1",
+      "art-6",
+      "Artículo 6. Dirección General del Catastro."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title31",
+      "art-1577",
+      "Artículo 1577."
     ]
   ],
   "ruina": [
@@ -2453,6 +2537,36 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title8",
       "art-97",
       "Artículo 97. Paralización de obras o suspensión de usos"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title15",
+      "art-389",
+      "Artículo 389."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title31",
+      "art-1591",
+      "Artículo 1591."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title36",
+      "art-1781",
+      "Artículo 1781."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title41",
+      "art-1907",
+      "Artículo 1907."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title4",
+      "art-61",
+      "Artículo 61. Modificación del texto refundido de la Ley"
     ]
   ],
   "ruptura": [
@@ -2533,6 +2647,30 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-de-contratos-de-las-ad",
       "Artículo único. Modificación de la Ley de Contratos de "
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title8",
+      "art-175",
+      "Artículo 175."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title8",
+      "art-177",
+      "Artículo 177."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-107",
+      "Artículo 107. Implantación obligatoria de sistemas tele"
     ]
   ],
   "ruinosas": [
@@ -2675,6 +2813,24 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title9",
       "art-98",
       "Artículo 98. Bases y tipos de cotización a la Seguridad"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-503",
+      "Artículo 503."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title29",
+      "art-1523",
+      "Artículo 1523."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-21",
+      "Artículo 21. Tasas por Inscripción y de Acreditación Ca"
     ]
   ],
   "rusticos": [
@@ -2893,6 +3049,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-12",
       "Artículo 12. Beneficios fiscales."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title20",
+      "art-572",
+      "Artículo 572."
     ]
   ],
   "ruedas": [
@@ -3141,6 +3303,42 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title4",
       "art-40",
       "Artículo 40. Prohibiciones."
+    ],
+    [
+      "BOE-A-2021-18141",
+      "title4",
+      "art-13",
+      "Artículo 13. Estructura de los ciclos inicial y final d"
+    ],
+    [
+      "BOE-A-2007-6239",
+      "title2",
+      "art-6",
+      "Artículo 6. Recepción en las Oficinas de Atención al Ci"
+    ],
+    [
+      "BOE-A-2007-6239",
+      "title2",
+      "art-8",
+      "Artículo 8. Configuración de los puestos de atención."
+    ],
+    [
+      "BOE-A-2013-3210",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-12777",
+      "title2",
+      "art-4",
+      "Artículo 4. Especializaciones del título de Técnico Dep"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-26",
+      "Artículo 26."
     ]
   ],
   "rubi": [
@@ -3205,6 +3403,24 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title4",
       "art-7",
       "Art. 7.º"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-695",
+      "Artículo 695."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-706",
+      "Artículo 706."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-707",
+      "Artículo 707."
     ]
   ],
   "rubricado": [
@@ -3471,6 +3687,36 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title2",
       "art-14",
       "Artículo 14."
+    ],
+    [
+      "BOE-A-1987-9161",
+      "title3",
+      "art-14",
+      "Artículo 14."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-480",
+      "Artículo 480."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title43",
+      "art-1966",
+      "Artículo 1966."
+    ],
+    [
+      "BOE-A-2014-12588",
+      "title2",
+      "art-7",
+      "Artículo 7. Efectos jurídicos ligados a la declaración."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-21",
+      "Artículo 21. Tasas por Inscripción y de Acreditación Ca"
     ]
   ],
   "ruinas": [
@@ -3559,6 +3805,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title4",
       "art-25",
       "Artículo 25. Ayuda extraordinaria y temporal para sufra"
+    ],
+    [
+      "BOE-A-2017-12663",
+      "title2",
+      "art-6",
+      "Artículo 6. Requisitos específicos y gastos elegibles p"
     ]
   ],
   "ruidos": [
@@ -3717,6 +3969,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title2",
       "art-2",
       "Artículo 2. Presupuesto objetivo."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title15",
+      "art-389",
+      "Artículo 389."
     ]
   ],
   "rusia": [
@@ -3817,6 +4075,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title7",
       "art-62",
       "Artículo 62."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-115",
+      "Artículo 115. Modificación de la Ley de 28 de mayo de 1"
     ]
   ],
   "ruinoso": [
@@ -3899,6 +4163,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title6",
       "art-35",
       "Artículo 35. Deducción por actividades de investigación"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
     ]
   ],
   "rutinarios": [
@@ -3913,6 +4183,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title2",
       "art-35",
       "Artículo 35. Planificación de los tiempos de trabajo y "
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
     ]
   ],
   "rumbo": [
@@ -4173,6 +4449,22 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title4",
       "art-172",
       "Artículo 172. Formalización del acta de inspección."
+    ]
+  ],
+  "rugosas": [
+    [
+      "BOE-A-2007-6239",
+      "title2",
+      "art-7",
+      "Artículo 7. Señalización interior accesible."
+    ]
+  ],
+  "rutinario": [
+    [
+      "BOE-A-2001-24965",
+      "title3",
+      "art-47",
+      "Artículo 47. Creación de Escalas de técnicos especialis"
     ]
   ]
 };

@@ -383,6 +383,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-de-contratos-de-las-ad",
       "Artículo único. Modificación de la Ley de Contratos de "
+    ],
+    [
+      "BOE-A-2011-14252",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "giros": [
@@ -991,6 +997,24 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title5",
       "art-50",
       "Artículo 50. Placas de matrícula, distintivos y documen"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación de las Leyes 20/1991, de 7 de"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title15",
+      "art-175",
+      "Artículo 175. Capacidad y representación."
     ]
   ],
   "ginecologicas": [
@@ -1021,6 +1045,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title4",
       "art-30",
       "Artículo 30. Políticas públicas y protocolos."
+    ],
+    [
+      "BOE-A-2022-14630",
+      "title7",
+      "art-48",
+      "Artículo 48. Práctica forense disponible, accesible y e"
     ]
   ],
   "ginetas": [
@@ -1105,6 +1135,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title1",
       "art-9",
       "Artículo 9. Demarcaciones de los Juzgados Togados Milit"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-22",
+      "Artículo 22. Tasa de aproximación."
     ]
   ],
   "giran": [
@@ -1133,6 +1169,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title2",
       "art-9",
       "Artículo 9. Requisitos sobre técnicas culinarias aplica"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
     ]
   ],
   "gijon": [
@@ -1213,6 +1255,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title1",
       "art-6",
       "Artículo 6. De los presupuestos de los Entes referidos "
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-79",
+      "Artículo 79. Modificación de la Ley 27/1992, de 24 de n"
     ]
   ],
   "gibraltar": [
@@ -1297,6 +1345,18 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title9",
       "art-40",
       "Artículo 40. Cambio de uso y cambio de actividad en el "
+    ],
+    [
+      "BOE-A-2011-12632",
+      "title3",
+      "art-9",
+      "Artículo 9. Entorno profesional, laboral y deportivo de"
+    ],
+    [
+      "BOE-A-2011-12632",
+      "title3",
+      "art-13",
+      "Artículo 13. Entorno profesional, laboral y deportivo d"
     ]
   ],
   "gimnasia": [
@@ -1327,6 +1387,36 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title4",
       "art-87",
       "Artículo 87. Prohibiciones."
+    ]
+  ],
+  "giras": [
+    [
+      "BOE-A-2026-16173",
+      "title1",
+      "art-10",
+      "Artículo 10. Desplazamientos y giras."
+    ]
+  ],
+  "gin": [
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación de las Leyes 20/1991, de 7 de"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ]
+  ],
+  "gif": [
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-29",
+      "Artículo 29. Tasa de seguridad del transporte ferroviar"
     ]
   ]
 };

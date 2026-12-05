@@ -186,5 +186,13 @@ window.BOE_SEARCH_SHARDS["pc"] = {
       "art-11",
       "Artículo 11. Medidas de control en las partidas present"
     ]
+  ],
+  "pct": [
+    [
+      "BOE-A-2015-8328",
+      "title2",
+      "art-6",
+      "Artículo 6. Novedad."
+    ]
   ]
 };

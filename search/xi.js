@@ -229,6 +229,42 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title6",
       "art-35",
       "Artículo 35. Requisitos de titulación del profesorado e"
+    ],
+    [
+      "BOE-A-2021-18141",
+      "title7",
+      "art-29",
+      "Artículo 29. Convalidación de estas enseñanzas."
+    ],
+    [
+      "BOE-A-2010-13561",
+      "title7",
+      "art-31",
+      "Artículo 31. Exención del módulo de formación práctica."
+    ],
+    [
+      "BOE-A-2018-14803",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-13564",
+      "title7",
+      "art-33",
+      "Artículo 33. Convalidación de estas enseñanzas."
+    ],
+    [
+      "BOE-A-2011-12632",
+      "title7",
+      "art-31",
+      "Artículo 31. Exención del módulo de formación práctica."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-101",
+      "Artículo 101. Modificación del texto refundido de la Le"
     ]
   ],
   "xiv": [
@@ -429,6 +465,24 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title9",
       "art-101",
       "Artículo 101. Modificación de la Ley de Enjuiciamiento "
+    ],
+    [
+      "BOE-A-2010-13564",
+      "title7",
+      "art-35",
+      "Artículo 35. Correspondencia formativa de los módulos d"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-102",
+      "Artículo 102. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title14",
+      "art-167",
+      "Artículo 167. Actuación de la Oficina Española de Paten"
     ]
   ],
   "xiii": [
@@ -599,6 +653,48 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title6",
       "art-35",
       "Artículo 35. Requisitos de titulación del profesorado e"
+    ],
+    [
+      "BOE-A-2021-18141",
+      "title7",
+      "art-30",
+      "Artículo 30. Exención del módulo de formación práctica."
+    ],
+    [
+      "BOE-A-2010-13561",
+      "title7",
+      "art-32",
+      "Artículo 32. Correspondencia formativa de los módulos d"
+    ],
+    [
+      "BOE-A-2010-13564",
+      "title7",
+      "art-34",
+      "Artículo 34. Exención del módulo de formación práctica."
+    ],
+    [
+      "BOE-A-2011-12632",
+      "title7",
+      "art-32",
+      "Artículo 32. Correspondencia formativa de los módulos d"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-101",
+      "Artículo 101. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title14",
+      "art-167",
+      "Artículo 167. Actuación de la Oficina Española de Paten"
     ]
   ],
   "xiphias": [
@@ -633,6 +729,12 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title2",
       "art-3",
       "Artículo 3. La colección."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
     ]
   ],
   "xinzo": [

@@ -3989,6 +3989,108 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title7",
       "art-230",
       "Artículo 230. Liquidación de entidades insolventes."
+    ],
+    [
+      "BOE-A-2017-12663",
+      "title3",
+      "art-27",
+      "Artículo 27. Beneficiarios de las ayudas por la utiliza"
+    ],
+    [
+      "BOE-A-2017-12663",
+      "title3",
+      "art-33",
+      "Artículo 33. Beneficiarios de las ayudas a la consolida"
+    ],
+    [
+      "BOE-A-1992-17363",
+      "title3",
+      "art-20",
+      "Artículo 20. Promoción de la calidad industrial."
+    ],
+    [
+      "BOE-A-2026-16173",
+      "title1",
+      "art-7",
+      "Artículo 7. Duración y modalidades del contrato de trab"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-473",
+      "Artículo 473."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-497",
+      "Artículo 497."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-500",
+      "Artículo 500."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-812",
+      "Artículo 812."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-970",
+      "Artículo 970."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title40",
+      "art-1859",
+      "Artículo 1859."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title40",
+      "art-1860",
+      "Artículo 1860."
+    ],
+    [
+      "BOE-A-2013-3210",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-13",
+      "Artículo 13. Obligaciones de las empresas frigoristas."
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title8",
+      "art-80",
+      "Artículo 80. Cotitularidad."
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title8",
+      "art-86",
+      "Artículo 86. Responsabilidad frente a terceros."
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title12",
+      "art-120",
+      "Artículo 120. Nulidad de la patente del actor."
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title12",
+      "art-123",
+      "Artículo 123. Petición de las diligencias."
     ]
   ],
   "datos": [
@@ -7481,6 +7583,48 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-3",
       "Artículo 3. Especialidades fundamentales."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title7",
+      "art-152",
+      "Artículo 152."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title8",
+      "art-172-bis",
+      "Artículo 172 bis."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-648",
+      "Artículo 648."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-855",
+      "Artículo 855."
+    ],
+    [
+      "BOE-A-2022-14630",
+      "title5",
+      "art-40",
+      "Artículo 40. Derechos de las funcionarias públicas."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title9",
+      "art-99",
+      "Artículo 99. Tramitación y resolución."
     ]
   ],
   "darse": [
@@ -8125,6 +8269,96 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-17",
       "Artículo 17. Cómputo de las participaciones significati"
+    ],
+    [
+      "BOE-A-2026-15460",
+      "title7",
+      "art-23",
+      "Artículo 23. Plan de Actuaciones."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title7",
+      "art-143",
+      "Artículo 143."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title20",
+      "art-565",
+      "Artículo 565."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-797",
+      "Artículo 797."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title32",
+      "art-1656",
+      "Artículo 1656."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title34",
+      "art-1710",
+      "Artículo 1710."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title39",
+      "art-1854",
+      "Artículo 1854."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title40",
+      "art-1864",
+      "Artículo 1864."
+    ],
+    [
+      "BOE-A-2014-12588",
+      "title8",
+      "art-32",
+      "Artículo 32. Acciones para el desarrollo territorial so"
+    ],
+    [
+      "BOE-A-2007-13409",
+      "title5",
+      "art-39",
+      "Artículo 39. Pago único de la prestación por cese de ac"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title7",
+      "art-88",
+      "Artículo 88. Diligencias finales."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title14",
+      "art-233",
+      "Artículo 233. Admisión de documentos nuevos."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-32",
+      "Artículo 32. Modificación de la Ley 8/1987, de 8 de jun"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-88",
+      "Artículo 88. Modificación de la Ley 13/1986, de 14 de a"
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title8",
+      "art-82",
+      "Artículo 82. Principios generales."
     ]
   ],
   "dado": [
@@ -9281,6 +9515,48 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title5",
       "art-175",
       "Artículo 175. Asunción de la función de supervisor de g"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title27",
+      "art-1305",
+      "Artículo 1305."
+    ],
+    [
+      "BOE-A-1999-15353",
+      "title3",
+      "art-49",
+      "Artículo 49. Competencia para la imposición de sancione"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title4",
+      "art-50",
+      "Artículo 50. Sentencias orales."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title11",
+      "art-200",
+      "Artículo 200. Inadmisión del recurso."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title12",
+      "art-213",
+      "Artículo 213. Decisión sobre la admisión del recurso."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title13",
+      "art-225",
+      "Artículo 225. Decisión sobre la admisión del recurso."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title16",
+      "art-272",
+      "Artículo 272. Traslado de la propuesta de distribución."
     ]
   ],
   "dada": [
@@ -10039,6 +10315,90 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-17",
       "Artículo 17. Acuerdo de inicio."
+    ],
+    [
+      "BOE-A-2024-3792",
+      "title1",
+      "art-15",
+      "Artículo 15. Inspección General."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-507",
+      "Artículo 507."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-514",
+      "Artículo 514."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title29",
+      "art-1446",
+      "Artículo 1446."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title40",
+      "art-1867",
+      "Artículo 1867."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title40",
+      "art-1869",
+      "Artículo 1869."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title40",
+      "art-1870",
+      "Artículo 1870."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title40",
+      "art-1885",
+      "Artículo 1885."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title42",
+      "art-1926",
+      "Artículo 1926."
+    ],
+    [
+      "BOE-A-2018-14803",
+      "title2",
+      "art-8",
+      "Artículo 8. Criterios de admisibilidad."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title7",
+      "art-82",
+      "Artículo 82. Señalamiento de los actos de conciliación "
+    ],
+    [
+      "BOE-A-2026-15030",
+      "title2",
+      "art-2",
+      "Artículo 2. Fines y funciones."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title2",
+      "art-43",
+      "Artículo 43. Modificación de la Ley 13/1996, de 30 de d"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-75",
+      "Artículo 75. Reforma del régimen jurídico de la Confede"
     ]
   ],
   "darle": [
@@ -10137,6 +10497,54 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-33",
       "Artículo 33. Entidades reaseguradoras domiciliadas en o"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-501",
+      "Artículo 501."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title20",
+      "art-577",
+      "Artículo 577."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title32",
+      "art-1630",
+      "Artículo 1630."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title32",
+      "art-1656",
+      "Artículo 1656."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title34",
+      "art-1725",
+      "Artículo 1725."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title4",
+      "art-57",
+      "Artículo 57. Reglas subsidiarias para las comunicacione"
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title5",
+      "art-57",
+      "Artículo 57. Obligación de facilitar información a terc"
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title12",
+      "art-124",
+      "Artículo 124. Práctica de las diligencias."
     ]
   ],
   "danoso": [
@@ -10187,6 +10595,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "articulo-decimoquinto-modificacion-de-la-ley-1-2000-de-7-de-",
       "Artículo decimoquinto. Modificación de la Ley 1/2000, d"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title5",
+      "art-90",
+      "Artículo 90."
     ]
   ],
   "danza": [
@@ -10483,6 +10897,24 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title6",
       "art-53",
       "Artículo 53. Sistema de información sanitaria del Siste"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title20",
+      "art-587",
+      "Artículo 587."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-785",
+      "Artículo 785."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title13",
+      "art-225-bis",
+      "Artículo 225 bis. Suspensión de recursos de casación pe"
     ]
   ],
   "dandosele": [
@@ -10837,6 +11269,66 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-89",
       "Artículo 89. Normas sobre inversiones de las entidades "
+    ],
+    [
+      "BOE-A-2017-12663",
+      "title3",
+      "art-21",
+      "Artículo 21. Beneficiarios de las ayudas a los planes d"
+    ],
+    [
+      "BOE-A-2017-12663",
+      "title3",
+      "art-23",
+      "Artículo 23. Solicitudes."
+    ],
+    [
+      "BOE-A-2003-19801",
+      "title2",
+      "art-16",
+      "Artículo 16. Requisitos de los vehículos."
+    ],
+    [
+      "BOE-A-2003-19801",
+      "title2",
+      "art-17",
+      "Artículo 17. Agrupaciones para la utilización compartid"
+    ],
+    [
+      "BOE-A-2003-19801",
+      "title2",
+      "art-18",
+      "Artículo 18. Vehículos aportados por los interesados."
+    ],
+    [
+      "BOE-A-2003-19801",
+      "title2",
+      "art-19",
+      "Artículo 19. Material didáctico."
+    ],
+    [
+      "BOE-A-2003-19801",
+      "title2",
+      "art-23",
+      "Artículo 23. Alcance de la autorización de apertura."
+    ],
+    [
+      "BOE-A-2003-19801",
+      "title2",
+      "art-24",
+      "Artículo 24. Modificación de la autorización de apertur"
+    ],
+    [
+      "BOE-A-2007-13409",
+      "title5",
+      "art-35",
+      "Artículo 35. Bonificaciones por altas de familiares col"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
     ]
   ],
   "darles": [
@@ -10893,6 +11385,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-7",
       "Artículo 7. Faltas graves."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-907",
+      "Artículo 907."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-956",
+      "Artículo 956."
     ]
   ],
   "dacion": [
@@ -10985,6 +11489,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "articulo-sesenta-y-cinco",
       "Artículo sesenta y cinco."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title29",
+      "art-1521",
+      "Artículo 1521."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title16",
+      "art-259",
+      "Artículo 259. Adopción de la traba."
     ]
   ],
   "danosa": [
@@ -11011,6 +11527,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "articulo-veintisiete",
       "Artículo veintisiete."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title31",
+      "art-1559",
+      "Artículo 1559."
     ]
   ],
   "danosas": [
@@ -11031,6 +11553,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "articulo-septimo",
       "Artículo séptimo."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title8",
+      "art-158",
+      "Artículo 158."
     ]
   ],
   "dane": [
@@ -11673,6 +12201,30 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "articulo-doce",
       "Artículo doce."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title2",
+      "art-23",
+      "Artículo 23. Intervención del Fondo de Garantía Salaria"
+    ],
+    [
+      "BOE-A-2022-23046",
+      "title5",
+      "art-21",
+      "Artículo 21. Procedimiento del almacenamiento público."
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title5",
+      "art-40",
+      "Artículo 40. Tramitación y resolución."
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title13",
+      "art-145",
+      "Artículo 145. Procedimiento y resolución."
     ]
   ],
   "danen": [
@@ -12203,6 +12755,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-10",
       "Artículo 10. Autocontrol y trazabilidad."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title20",
+      "art-577",
+      "Artículo 577."
     ]
   ],
   "davis": [
@@ -12273,6 +12831,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-24",
       "Artículo 24. Daños en las viviendas."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title2",
+      "art-43",
+      "Artículo 43. Modificación de la Ley 13/1996, de 30 de d"
     ]
   ],
   "dactilologico": [
@@ -12289,6 +12853,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title7",
       "art-66",
       "Artículo 66."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-841",
+      "Artículo 841."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1057",
+      "Artículo 1057."
     ]
   ],
   "darsena": [
@@ -12297,6 +12873,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title7",
       "art-94",
       "Artículo 94. Patrón Profesional de Instalaciones y Dárs"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-79",
+      "Artículo 79. Modificación de la Ley 27/1992, de 24 de n"
     ]
   ],
   "daimiel": [
@@ -12311,6 +12893,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title29",
       "art-16-6",
       "Artículo 16. Perímetros de protección."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-90",
+      "Artículo 90. Modificación del Real Decreto-ley 8/1995, "
     ]
   ],
   "datum": [
@@ -12341,6 +12929,24 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title4",
       "art-63",
       "Art. 63."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title7",
+      "art-145",
+      "Artículo 145."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title7",
+      "art-152",
+      "Artículo 152."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title9",
+      "art-186",
+      "Artículo 186."
     ]
   ],
   "datado": [
@@ -12381,6 +12987,96 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-12",
       "Artículo 12. Depósitos de recepción."
+    ]
+  ],
+  "dafo": [
+    [
+      "BOE-A-2017-12663",
+      "title3",
+      "art-24",
+      "Artículo 24. Criterios de valoración."
+    ]
+  ],
+  "danosos": [
+    [
+      "BOE-A-1889-4763",
+      "title5",
+      "art-90",
+      "Artículo 90."
+    ]
+  ],
+  "dativos": [
+    [
+      "BOE-A-1889-4763",
+      "title9",
+      "art-185",
+      "Artículo 185."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title9",
+      "art-198",
+      "Artículo 198."
+    ]
+  ],
+  "dativa": [
+    [
+      "BOE-A-1889-4763",
+      "title9",
+      "art-187",
+      "Artículo 187."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title9",
+      "art-188",
+      "Artículo 188."
+    ]
+  ],
+  "dativas": [
+    [
+      "BOE-A-1889-4763",
+      "title9",
+      "art-198",
+      "Artículo 198."
+    ]
+  ],
+  "darla": [
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-494",
+      "Artículo 494."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-885",
+      "Artículo 885."
+    ]
+  ],
+  "dadiva": [
+    [
+      "BOE-A-1999-15353",
+      "title1",
+      "art-11",
+      "Artículo 11. Actividades promocionales."
+    ]
+  ],
+  "daci": [
+    [
+      "BOE-A-2022-23046",
+      "title6",
+      "art-25",
+      "Artículo 25. Lucha contra el fraude y conflicto de inte"
+    ]
+  ],
+  "danubio": [
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
     ]
   ]
 };

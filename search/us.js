@@ -3657,6 +3657,48 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title6",
       "art-70",
       "Artículo 70. Registro judicial electrónico."
+    ],
+    [
+      "BOE-A-2026-15460",
+      "title4",
+      "art-11",
+      "Artículo 11. Memoria de actividades."
+    ],
+    [
+      "BOE-A-2007-6239",
+      "title2",
+      "art-6",
+      "Artículo 6. Recepción en las Oficinas de Atención al Ci"
+    ],
+    [
+      "BOE-A-2007-6239",
+      "title2",
+      "art-7",
+      "Artículo 7. Señalización interior accesible."
+    ],
+    [
+      "BOE-A-2007-6239",
+      "title2",
+      "art-8",
+      "Artículo 8. Configuración de los puestos de atención."
+    ],
+    [
+      "BOE-A-2022-14630",
+      "title3",
+      "art-8",
+      "Artículo 8. Prevención y sensibilización en el ámbito s"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title2",
+      "art-17",
+      "Artículo 17. Legitimación."
+    ],
+    [
+      "BOE-A-2024-26931",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "usar": [
@@ -4091,6 +4133,132 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title7",
       "art-84",
       "Artículo 84. Sobre la interoperabilidad de los datos ab"
+    ],
+    [
+      "BOE-A-2026-15460",
+      "title3",
+      "art-5",
+      "Artículo 5. Derechos de las entidades del Tercer Sector"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title17",
+      "art-414",
+      "Artículo 414."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title18",
+      "art-443",
+      "Artículo 443."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-482",
+      "Artículo 482."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title20",
+      "art-535",
+      "Artículo 535."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title20",
+      "art-546",
+      "Artículo 546."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title20",
+      "art-558",
+      "Artículo 558."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title20",
+      "art-579",
+      "Artículo 579."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-821",
+      "Artículo 821."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1056",
+      "Artículo 1056."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title29",
+      "art-1499",
+      "Artículo 1499."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title29",
+      "art-1522",
+      "Artículo 1522."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title29",
+      "art-1535",
+      "Artículo 1535."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title30",
+      "art-1540",
+      "Artículo 1540."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title31",
+      "art-1555",
+      "Artículo 1555."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title31",
+      "art-1572",
+      "Artículo 1572."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title33",
+      "art-1684",
+      "Artículo 1684."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title36",
+      "art-1768",
+      "Artículo 1768."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title40",
+      "art-1870",
+      "Artículo 1870."
+    ],
+    [
+      "BOE-A-2018-14803",
+      "title4",
+      "art-37",
+      "Artículo 37. Información sobre la mención de una varied"
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-18",
+      "Artículo 18. Obligaciones de los titulares de las insta"
     ]
   ],
   "usadas": [
@@ -4177,6 +4345,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title6",
       "art-87",
       "Artículo 87. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
     ]
   ],
   "usados": [
@@ -4563,6 +4737,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
       "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
     ]
   ],
   "usuario": [
@@ -5569,6 +5755,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-5",
       "Artículo 5. Grupos y tipos de productos fertilizantes."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title20",
+      "art-546",
+      "Artículo 546."
     ]
   ],
   "usando": [
@@ -5807,6 +5999,384 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-17",
       "Artículo 17. Cómputo de las participaciones significati"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title1",
+      "art-16",
+      "Artículo 16."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title5",
+      "art-99",
+      "Artículo 99."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-467",
+      "Artículo 467."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-468",
+      "Artículo 468."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-469",
+      "Artículo 469."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-470",
+      "Artículo 470."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-472",
+      "Artículo 472."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-473",
+      "Artículo 473."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-474",
+      "Artículo 474."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-475",
+      "Artículo 475."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-476",
+      "Artículo 476."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-477",
+      "Artículo 477."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-480",
+      "Artículo 480."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-481",
+      "Artículo 481."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-482",
+      "Artículo 482."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-486",
+      "Artículo 486."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-487",
+      "Artículo 487."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-489",
+      "Artículo 489."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-490",
+      "Artículo 490."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-492",
+      "Artículo 492."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-493",
+      "Artículo 493."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-494",
+      "Artículo 494."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-495",
+      "Artículo 495."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-496",
+      "Artículo 496."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-497",
+      "Artículo 497."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-498",
+      "Artículo 498."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-499",
+      "Artículo 499."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-500",
+      "Artículo 500."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-502",
+      "Artículo 502."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-503",
+      "Artículo 503."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-504",
+      "Artículo 504."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-505",
+      "Artículo 505."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-506",
+      "Artículo 506."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-507",
+      "Artículo 507."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-510",
+      "Artículo 510."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-512",
+      "Artículo 512."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-513",
+      "Artículo 513."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-514",
+      "Artículo 514."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-515",
+      "Artículo 515."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-516",
+      "Artículo 516."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-517",
+      "Artículo 517."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-518",
+      "Artículo 518."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-519",
+      "Artículo 519."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-520",
+      "Artículo 520."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-521",
+      "Artículo 521."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-522",
+      "Artículo 522."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-528",
+      "Artículo 528."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-529",
+      "Artículo 529."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title20",
+      "art-595",
+      "Artículo 595."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-634",
+      "Artículo 634."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-640",
+      "Artículo 640."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-787",
+      "Artículo 787."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-793",
+      "Artículo 793."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-813",
+      "Artículo 813."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-820",
+      "Artículo 820."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-834",
+      "Artículo 834."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-837",
+      "Artículo 837."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-838",
+      "Artículo 838."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-839",
+      "Artículo 839."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-840",
+      "Artículo 840."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-868",
+      "Artículo 868."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1349",
+      "Artículo 1349."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title33",
+      "art-1675",
+      "Artículo 1675."
     ]
   ],
   "usualmente": [
@@ -5897,6 +6467,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title11",
       "art-109",
       "Artículo 109. Las relaciones de puestos de trabajo."
+    ],
+    [
+      "BOE-A-2007-6239",
+      "title2",
+      "art-7",
+      "Artículo 7. Señalización interior accesible."
     ]
   ],
   "usuaria": [
@@ -6159,6 +6735,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title3",
       "art-151",
       "Artículo 151. Módulo de riesgo de suscripción del segur"
+    ],
+    [
+      "BOE-A-2011-14252",
+      "title5",
+      "art-25",
+      "Artículo 25. Requisitos de los organismos notificados."
     ]
   ],
   "usufructuario": [
@@ -6239,6 +6821,312 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title8",
       "art-93",
       "Artículo 93. Uso de la zona de servidumbre por el Minis"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-470",
+      "Artículo 470."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-471",
+      "Artículo 471."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-472",
+      "Artículo 472."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-473",
+      "Artículo 473."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-474",
+      "Artículo 474."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-476",
+      "Artículo 476."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-477",
+      "Artículo 477."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-478",
+      "Artículo 478."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-479",
+      "Artículo 479."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-480",
+      "Artículo 480."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-481",
+      "Artículo 481."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-482",
+      "Artículo 482."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-483",
+      "Artículo 483."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-484",
+      "Artículo 484."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-485",
+      "Artículo 485."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-486",
+      "Artículo 486."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-487",
+      "Artículo 487."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-488",
+      "Artículo 488."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-489",
+      "Artículo 489."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-490",
+      "Artículo 490."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-491",
+      "Artículo 491."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-493",
+      "Artículo 493."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-494",
+      "Artículo 494."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-495",
+      "Artículo 495."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-496",
+      "Artículo 496."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-497",
+      "Artículo 497."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-498",
+      "Artículo 498."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-499",
+      "Artículo 499."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-500",
+      "Artículo 500."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-501",
+      "Artículo 501."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-502",
+      "Artículo 502."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-503",
+      "Artículo 503."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-504",
+      "Artículo 504."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-505",
+      "Artículo 505."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-506",
+      "Artículo 506."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-507",
+      "Artículo 507."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-508",
+      "Artículo 508."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-509",
+      "Artículo 509."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-510",
+      "Artículo 510."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-511",
+      "Artículo 511."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-512",
+      "Artículo 512."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-513",
+      "Artículo 513."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-517",
+      "Artículo 517."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-518",
+      "Artículo 518."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-519",
+      "Artículo 519."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-520",
+      "Artículo 520."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-522",
+      "Artículo 522."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-527",
+      "Artículo 527."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title20",
+      "art-595",
+      "Artículo 595."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title26",
+      "art-1122",
+      "Artículo 1122."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title31",
+      "art-1573",
+      "Artículo 1573."
     ]
   ],
   "usufructos": [
@@ -6291,6 +7179,24 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title20",
+      "art-532",
+      "Artículo 532."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title29",
+      "art-1523",
+      "Artículo 1523."
+    ],
+    [
+      "BOE-A-2007-6239",
+      "title2",
+      "art-7",
+      "Artículo 7. Señalización interior accesible."
     ]
   ],
   "usado": [
@@ -6407,6 +7313,24 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-4",
       "Artículo 4. Financiación."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title17",
+      "art-409",
+      "Artículo 409."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-668",
+      "Artículo 668."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-973",
+      "Artículo 973."
     ]
   ],
   "usual": [
@@ -6517,6 +7441,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title5",
       "art-28",
       "Artículo 28. Características de sostenibilidad y de red"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title14",
+      "art-346",
+      "Artículo 346."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title35",
+      "art-1740",
+      "Artículo 1740."
     ]
   ],
   "usa": [
@@ -6543,6 +7479,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title3",
       "art-54-ter",
       "Artículo 54 ter. Obligación de información de determina"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title15",
+      "art-365",
+      "Artículo 365."
     ]
   ],
   "usara": [
@@ -6581,6 +7523,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title6",
       "art-149",
       "Artículo 149. Uso de señales en obra y otras actuacione"
+    ],
+    [
+      "BOE-A-2007-6239",
+      "title2",
+      "art-7",
+      "Artículo 7. Señalización interior accesible."
     ]
   ],
   "usurarios": [
@@ -6603,6 +7551,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title8",
       "art-37",
       "Artículo 37. Atención a personas con discapacidad."
+    ],
+    [
+      "BOE-A-2026-16550",
+      "title7",
+      "art-24",
+      "Artículo 24. Accesibilidad y lenguaje claro, inclusivo "
     ]
   ],
   "usada": [
@@ -6659,6 +7613,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title4",
       "art-76",
       "Art. 76. Emergencias. Clase 6.1."
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title2",
+      "art-6",
+      "Artículo 6. Novedad."
     ]
   ],
   "usb": [
@@ -6763,6 +7723,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title8",
       "art-94",
       "Artículo 94. Uso de la zona de servidumbre por sus titu"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-492",
+      "Artículo 492."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-987",
+      "Artículo 987."
     ]
   ],
   "usufructuarias": [
@@ -6803,6 +7775,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title4",
       "art-141",
       "Artículo 141. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-492",
+      "Artículo 492."
     ]
   ],
   "usarlo": [
@@ -6849,6 +7827,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title8",
       "art-88",
       "Artículo 88. Deslinde."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title31",
+      "art-1559",
+      "Artículo 1559."
+    ],
+    [
+      "BOE-A-2024-11776",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito objetivo."
     ]
   ],
   "usurpados": [
@@ -6879,6 +7869,94 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title18",
       "art-60-4",
       "Artículo 60. La recuperación de los costes de las medid"
+    ]
+  ],
+  "usufructuados": [
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-471",
+      "Artículo 471."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-478",
+      "Artículo 478."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-510",
+      "Artículo 510."
+    ]
+  ],
+  "usufructuada": [
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-479",
+      "Artículo 479."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-480",
+      "Artículo 480."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-503",
+      "Artículo 503."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-519",
+      "Artículo 519."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-520",
+      "Artículo 520."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-522",
+      "Artículo 522."
+    ]
+  ],
+  "usufructuadas": [
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-485",
+      "Artículo 485."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-498",
+      "Artículo 498."
+    ]
+  ],
+  "usufructuado": [
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-507",
+      "Artículo 507."
+    ]
+  ],
+  "usare": [
+    [
+      "BOE-A-1889-4763",
+      "title31",
+      "art-1571",
+      "Artículo 1571."
     ]
   ]
 };

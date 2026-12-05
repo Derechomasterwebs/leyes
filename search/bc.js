@@ -228,5 +228,53 @@ window.BOE_SEARCH_SHARDS["bc"] = {
       "art-20",
       "Artículo 20. Requisito de acceso específico al ciclo in"
     ]
+  ],
+  "bcbc303": [
+    [
+      "BOE-A-2015-12777",
+      "title4",
+      "art-9",
+      "Artículo 9. Estructura de ciclo de grado superior de ba"
+    ]
+  ],
+  "bcbc302": [
+    [
+      "BOE-A-2015-12777",
+      "title4",
+      "art-9",
+      "Artículo 9. Estructura de ciclo de grado superior de ba"
+    ]
+  ],
+  "bcbc306": [
+    [
+      "BOE-A-2015-12777",
+      "title4",
+      "art-9",
+      "Artículo 9. Estructura de ciclo de grado superior de ba"
+    ]
+  ],
+  "bcbc304": [
+    [
+      "BOE-A-2015-12777",
+      "title4",
+      "art-9",
+      "Artículo 9. Estructura de ciclo de grado superior de ba"
+    ]
+  ],
+  "bcbc305": [
+    [
+      "BOE-A-2015-12777",
+      "title4",
+      "art-9",
+      "Artículo 9. Estructura de ciclo de grado superior de ba"
+    ]
+  ],
+  "bcbc301": [
+    [
+      "BOE-A-2015-12777",
+      "title4",
+      "art-9",
+      "Artículo 9. Estructura de ciclo de grado superior de ba"
+    ]
   ]
 };

@@ -6381,6 +6381,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-121",
       "Artículo 121. Efectos de la estimación de la reclamació"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title12",
+      "art-210",
+      "Artículo 210. Interposición del recurso."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title13",
+      "art-224",
+      "Artículo 224. Contenido del escrito de interposición de"
     ]
   ],
   "quedara": [
@@ -8329,6 +8341,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-15",
       "Artículo 15. Limitaciones al ejercicio de actividades p"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title18",
+      "art-452",
+      "Artículo 452."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-914-bis",
+      "Artículo 914 bis."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title29",
+      "art-1513",
+      "Artículo 1513."
     ]
   ],
   "quality": [
@@ -8793,6 +8823,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-21",
       "Artículo 21."
+    ],
+    [
+      "BOE-A-1987-9161",
+      "title7",
+      "art-75",
+      "Artículo 75."
+    ],
+    [
+      "BOE-A-2026-15030",
+      "title4",
+      "art-32",
+      "Artículo 32. Adopción de acuerdos."
     ]
   ],
   "quejas": [
@@ -9389,6 +9431,54 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title8",
       "art-36",
       "Artículo 36. Accesibilidad y lenguaje sencillo y no sex"
+    ],
+    [
+      "BOE-A-2024-3792",
+      "title1",
+      "art-15",
+      "Artículo 15. Inspección General."
+    ],
+    [
+      "BOE-A-1996-4997",
+      "title1",
+      "art-4",
+      "Artículo 4. Las funciones de atención al ciudadano."
+    ],
+    [
+      "BOE-A-2026-16550",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2026-16550",
+      "title3",
+      "art-13",
+      "Artículo 13. La Subdirección General para la Asistencia"
+    ],
+    [
+      "BOE-A-2026-16550",
+      "title4",
+      "art-15",
+      "Artículo 15. Plan anual de actuación, memoria anual y c"
+    ],
+    [
+      "BOE-A-2026-16550",
+      "title7",
+      "art-24",
+      "Artículo 24. Accesibilidad y lenguaje claro, inclusivo "
+    ],
+    [
+      "BOE-A-2026-15030",
+      "title2",
+      "art-2",
+      "Artículo 2. Fines y funciones."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title4",
+      "art-67",
+      "Artículo 67. Régimen Jurídico de la Sociedad Estatal pa"
     ]
   ],
   "quater": [
@@ -10941,6 +11031,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title9",
       "art-103",
       "Artículo 103. Modificación de la Ley 1/2000, de 7 de en"
+    ],
+    [
+      "BOE-A-2007-13409",
+      "title5",
+      "art-38-quinquies",
+      "Artículo 38 quinquies. Bonificación de cuotas en favor "
     ]
   ],
   "quimicas": [
@@ -11387,6 +11483,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-115",
       "Artículo 115. Contabilidad reglamentaria."
+    ],
+    [
+      "BOE-A-2011-14252",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-14252",
+      "title3",
+      "art-11",
+      "Artículo 11. Requisitos esenciales de seguridad."
     ]
   ],
   "quioscos": [
@@ -11401,6 +11509,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-20",
       "Artículo 20. Hecho imponible."
+    ],
+    [
+      "BOE-A-1999-15353",
+      "title2",
+      "art-25",
+      "Artículo 25. Autorizaciones de venta con recargo."
     ]
   ],
   "quintas": [
@@ -11735,6 +11849,54 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-12",
       "Artículo 12. Datos y actos del prestador objeto de insc"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title10",
+      "art-189",
+      "Artículo 189. Recurso de queja."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title11",
+      "art-195",
+      "Artículo 195. Interposición del recurso."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title12",
+      "art-209",
+      "Artículo 209. Resolución sobre la preparación del recur"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title12",
+      "art-210",
+      "Artículo 210. Interposición del recurso."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title13",
+      "art-222",
+      "Artículo 222. Resolución sobre la preparación del recur"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title13",
+      "art-223",
+      "Artículo 223. Interposición del recurso."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title14",
+      "art-230",
+      "Artículo 230. Consignación de cantidad."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-102",
+      "Artículo 102. Modificación del texto refundido de la Le"
     ]
   ],
   "quinto": [
@@ -12547,6 +12709,66 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-138",
       "Artículo 138. Inscripción en el Registro Territorial."
+    ],
+    [
+      "BOE-A-2008-745",
+      "title4",
+      "art-27",
+      "Artículo 27. Consecuencias derivadas de la afectación s"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-681",
+      "Artículo 681."
+    ],
+    [
+      "BOE-A-2018-14803",
+      "title2",
+      "art-15",
+      "Artículo 15. Lugar y plazo de presentación de solicitud"
+    ],
+    [
+      "BOE-A-2018-14803",
+      "title2",
+      "art-16",
+      "Artículo 16. Autorizaciones para replantación anticipad"
+    ],
+    [
+      "BOE-A-2018-14803",
+      "title2",
+      "art-23",
+      "Artículo 23. Modificación de la localización de la supe"
+    ],
+    [
+      "BOE-A-2022-23046",
+      "title5",
+      "art-20",
+      "Artículo 20. Procedimiento de conciliación."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-19",
+      "Artículo 19. Modificación de la Ley 34/1998, de 7 de oc"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-20",
+      "Artículo 20. Tasa por prestación de servicios y realiza"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title3",
+      "art-49",
+      "Artículo 49. Creación de los Cuerpos Técnicos del Minis"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-87",
+      "Artículo 87. Modificación del Real Decreto-ley 7/2000, "
     ]
   ],
   "quinquenalmente": [
@@ -12665,6 +12887,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-10",
       "Artículo 10. Funciones de la Presidencia."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-23",
+      "Artículo 23. Tasas exigibles por los servicios y activi"
     ]
   ],
   "quintos": [
@@ -12841,6 +13069,36 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title7",
       "art-48",
       "Artículo 48. La Presidencia de la Agencia Española de P"
+    ],
+    [
+      "BOE-A-1992-17363",
+      "title3",
+      "art-17",
+      "Artículo 17. Entidades de Acreditación."
+    ],
+    [
+      "BOE-A-2026-15030",
+      "title4",
+      "art-32",
+      "Artículo 32. Adopción de acuerdos."
+    ],
+    [
+      "BOE-A-2026-15030",
+      "title4",
+      "art-34",
+      "Artículo 34. Comisión Ejecutiva."
+    ],
+    [
+      "BOE-A-2026-15030",
+      "title6",
+      "art-47",
+      "Artículo 47. Convocatoria."
+    ],
+    [
+      "BOE-A-2026-15030",
+      "title10",
+      "art-69",
+      "Artículo 69. Financiación de las actividades de las Org"
     ]
   ],
   "quieran": [
@@ -13113,6 +13371,30 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-45",
       "Artículo 45. Aportación de documentos en las actuacione"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-774",
+      "Artículo 774."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title29",
+      "art-1522",
+      "Artículo 1522."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title16",
+      "art-247",
+      "Artículo 247. Ejecución en conflictos colectivos."
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-9",
+      "Artículo 9. Profesionales habilitados."
     ]
   ],
   "quebrantos": [
@@ -13967,6 +14249,84 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-22",
       "Artículo 22. Resolución del procedimiento."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title3",
+      "art-35",
+      "Artículo 35."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-959",
+      "Artículo 959."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1084",
+      "Artículo 1084."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title26",
+      "art-1128",
+      "Artículo 1128."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title26",
+      "art-1136",
+      "Artículo 1136."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title7",
+      "art-87",
+      "Artículo 87. Práctica de la prueba en el acto de juicio"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-138",
+      "Artículo 138. Tramitación."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-162",
+      "Artículo 162. Archivo de actuaciones."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title16",
+      "art-239",
+      "Artículo 239. Solicitud de ejecución."
+    ],
+    [
+      "BOE-A-2010-13564",
+      "title5",
+      "art-26",
+      "Artículo 26. Requisitos de acceso de los deportistas de"
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-18",
+      "Artículo 18. Obligaciones de los titulares de las insta"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title3",
+      "art-53",
+      "Artículo 53. Modificación de la Ley 7/1985, de 2 de abr"
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title5",
+      "art-48",
+      "Artículo 48. Modificaciones."
     ]
   ],
   "quincuagesima": [
@@ -14151,6 +14511,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-72",
       "Artículo 72. Liquidación a los concesionarios de servic"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title43",
+      "art-1971",
+      "Artículo 1971."
     ]
   ],
   "quirofano": [
@@ -14233,6 +14599,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-105",
       "Artículo 105. Proyectos piloto relativos a biocarburant"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
     ]
   ],
   "quimicos": [
@@ -14763,6 +15135,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-116",
       "Artículo 116. Porcentajes de pérdidas admisibles en los"
+    ],
+    [
+      "BOE-A-2011-14252",
+      "title4",
+      "art-17",
+      "Artículo 17. Evaluaciones de la seguridad."
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-27",
+      "Artículo 27. Almacenamientos permitidos en sala de máqu"
     ]
   ],
   "quesos": [
@@ -14777,6 +15161,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-117",
       "Artículo 117."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación de las Leyes 20/1991, de 7 de"
     ]
   ],
   "quinque": [
@@ -14809,6 +15199,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title10",
       "art-51-ter",
       "Artículo 51 ter. Renuncia a la exención."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
     ]
   ],
   "quinientas": [
@@ -15161,6 +15557,48 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title14",
       "art-127",
       "Artículo 127. Nombramiento, duración del nombramiento y"
+    ],
+    [
+      "BOE-A-2024-3792",
+      "title1",
+      "art-20",
+      "Artículo 20. Desconcentración de funciones."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-828",
+      "Artículo 828."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title4",
+      "art-56",
+      "Artículo 56. Comunicaciones fuera de la oficina judicia"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title7",
+      "art-95",
+      "Artículo 95. Informes de expertos."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title12",
+      "art-213",
+      "Artículo 213. Decisión sobre la admisión del recurso."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title13",
+      "art-225",
+      "Artículo 225. Decisión sobre la admisión del recurso."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title14",
+      "art-235",
+      "Artículo 235. Imposición de costas y convenio transacci"
     ]
   ],
   "quaterdecies": [
@@ -15417,6 +15855,72 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title8",
       "art-84",
       "Artículo 84. Arista exterior de la explanación."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title18",
+      "art-452",
+      "Artículo 452."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title20",
+      "art-544",
+      "Artículo 544."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title20",
+      "art-557",
+      "Artículo 557."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title20",
+      "art-577",
+      "Artículo 577."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-888",
+      "Artículo 888."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-890",
+      "Artículo 890."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1014",
+      "Artículo 1014."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1056",
+      "Artículo 1056."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title26",
+      "art-1228",
+      "Artículo 1228."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title26",
+      "art-1229",
+      "Artículo 1229."
+    ],
+    [
+      "BOE-A-2018-14803",
+      "title2",
+      "art-5",
+      "Artículo 5. Superficies exentas del régimen de autoriza"
     ]
   ],
   "quisiera": [
@@ -15467,6 +15971,30 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-17",
       "Artículo 17. Requisitos para la realización de ensayos "
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title20",
+      "art-576",
+      "Artículo 576."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-905",
+      "Artículo 905."
+    ],
+    [
+      "BOE-A-2018-14803",
+      "title2",
+      "art-7",
+      "Artículo 7. Recomendaciones sobre limitaciones a nuevas"
+    ],
+    [
+      "BOE-A-2018-14803",
+      "title2",
+      "art-18",
+      "Artículo 18. Recomendaciones sobre restricciones a la r"
     ]
   ],
   "querella": [
@@ -15637,6 +16165,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-6",
       "Artículo 6. Contenido material del derecho."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title7",
+      "art-86",
+      "Artículo 86. Prejudicialidad penal y social."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-119",
+      "Artículo 119. Cómputo del tiempo."
     ]
   ],
   "quebrantamiento": [
@@ -15789,6 +16329,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-55",
       "Artículo 55. Infracciones graves."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title14",
+      "art-334",
+      "Artículo 334."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title12",
+      "art-207",
+      "Artículo 207. Motivos del recurso de casación."
     ]
   ],
   "quebrantado": [
@@ -15857,6 +16409,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "articulo-ochenta-y-tres",
       "Artículo ochenta y tres."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-818",
+      "Artículo 818."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-934",
+      "Artículo 934."
     ]
   ],
   "quorums": [
@@ -16259,6 +16823,30 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
       "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-4",
+      "Artículo 4. Refrigerantes."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación de las Leyes 20/1991, de 7 de"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title9",
+      "art-93",
+      "Artículo 93. Licencias obligatorias por dependencia."
     ]
   ],
   "quimico": [
@@ -16627,6 +17215,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-121",
       "Artículo 121. Expedientes de infracción."
+    ],
+    [
+      "BOE-A-2011-14252",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "quiebra": [
@@ -16815,6 +17409,42 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title7",
       "art-86",
       "Artículo 86. Anticipos de los Ayuntamientos por desfase"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title32",
+      "art-1660",
+      "Artículo 1660."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title39",
+      "art-1831",
+      "Artículo 1831."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title39",
+      "art-1843",
+      "Artículo 1843."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title39",
+      "art-1844",
+      "Artículo 1844."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-74",
+      "Artículo 74. Régimen de distribución entre los Fondos d"
     ]
   ],
   "quieres": [
@@ -17039,6 +17669,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-10",
       "Artículo 10. Funciones de las Comunidades Autónomas."
+    ],
+    [
+      "BOE-A-2026-15030",
+      "title10",
+      "art-68",
+      "Artículo 68. Elaboración del presupuesto del Instituto."
     ]
   ],
   "quirurgicos": [
@@ -17157,6 +17793,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-25",
       "Artículo 25. Garantías de tiempo."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title2",
+      "art-43",
+      "Artículo 43. Modificación de la Ley 13/1996, de 30 de d"
     ]
   ],
   "queriendo": [
@@ -17331,6 +17973,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-11",
       "Artículo 11. Depósitos fiscales."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-19",
+      "Artículo 19. Modificación de la Ley 34/1998, de 7 de oc"
     ]
   ],
   "quad": [
@@ -17403,6 +18051,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-333",
       "Artículo 333."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-495",
+      "Artículo 495."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-517",
+      "Artículo 517."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title29",
+      "art-1447",
+      "Artículo 1447."
     ]
   ],
   "querido": [
@@ -17423,6 +18089,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-29-1994-de-24-de-nov",
       "Artículo primero. Modificación de la Ley 29/1994, de 24"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1070",
+      "Artículo 1070."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title26",
+      "art-1118",
+      "Artículo 1118."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title26",
+      "art-1128",
+      "Artículo 1128."
     ]
   ],
   "quedare": [
@@ -17491,6 +18175,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "articulo-cuarenta-y-seis",
       "Artículo cuarenta y seis."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title20",
+      "art-567",
+      "Artículo 567."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title2",
+      "art-43",
+      "Artículo 43. Modificación de la Ley 13/1996, de 30 de d"
     ]
   ],
   "quita": [
@@ -17583,6 +18279,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-de-contratos-de-las-ad",
       "Artículo único. Modificación de la Ley de Contratos de "
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title26",
+      "art-1146",
+      "Artículo 1146."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
     ]
   ],
   "quebrantare": [
@@ -17715,6 +18423,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-7-bis",
       "Artículo 7 bis. Respeto al derecho a la familia, al hog"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-821",
+      "Artículo 821."
     ]
   ],
   "quemador": [
@@ -17783,6 +18497,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-13",
       "Artículo 13. Prestación de atención especializada."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title2",
+      "art-5",
+      "Artículo 5. Excepciones a la patentabilidad."
     ]
   ],
   "quedaria": [
@@ -17839,6 +18565,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-de-enjuiciamiento-cr",
       "Artículo segundo. Modificación de la Ley de Enjuiciamie"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-922",
+      "Artículo 922."
     ]
   ],
   "querellante": [
@@ -17983,6 +18715,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title7",
       "art-90",
       "Artículo 90. Participación de las Comunidades Autónomas"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title32",
+      "art-1611",
+      "Artículo 1611."
     ]
   ],
   "quedasen": [
@@ -18015,6 +18753,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title7",
       "art-224",
       "Artículo 224. Documentación a remitir a la Dirección Ge"
+    ],
+    [
+      "BOE-A-2026-15030",
+      "title4",
+      "art-29",
+      "Artículo 29. Composición."
     ]
   ],
   "queso": [
@@ -18047,6 +18791,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-39",
       "Artículo 39. Confirmación de la enfermedad."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
     ]
   ],
   "quebranten": [
@@ -18099,6 +18849,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-240",
       "Artículo 240. Del abandono y venta de géneros en zona f"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title15",
+      "art-383",
+      "Artículo 383."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title18",
+      "art-455",
+      "Artículo 455."
     ]
   ],
   "quincenales": [
@@ -18157,6 +18919,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-14",
       "Artículo 14. Modificaciones del orden del escalafón."
+    ],
+    [
+      "BOE-A-2026-15030",
+      "title3",
+      "art-13",
+      "Artículo 13. Miembros fundadores."
     ]
   ],
   "quehaceres": [
@@ -18173,6 +18941,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title9",
       "art-44",
       "Artículo 44. Autorización de fondeo de buques tanque u "
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-25",
+      "Artículo 25. Tasas por los Servicios de Inspección y Co"
     ]
   ],
   "quincuagesimo": [
@@ -18201,6 +18975,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-9",
       "Artículo 9. Control."
+    ],
+    [
+      "BOE-A-2022-23046",
+      "title4",
+      "art-13",
+      "Artículo 13. Anticipo de fondos a los organismos pagado"
     ]
   ],
   "queipo": [
@@ -18331,6 +19111,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-87",
       "Art. 87. Emergencias."
+    ],
+    [
+      "BOE-A-1992-17363",
+      "title3",
+      "art-9",
+      "Artículo 9. Objeto de la seguridad."
     ]
   ],
   "quitarle": [
@@ -18415,6 +19201,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-15",
       "Artículo 15. Régimen de los medios de identificación."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
     ]
   ],
   "queserias": [
@@ -18477,6 +19269,38 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-12",
       "Artículo 12."
+    ]
+  ],
+  "quebrantados": [
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-742",
+      "Artículo 742."
+    ]
+  ],
+  "quiso": [
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-984",
+      "Artículo 984."
+    ]
+  ],
+  "quebranta": [
+    [
+      "BOE-A-2011-15936",
+      "title13",
+      "art-228",
+      "Artículo 228. Sentencia."
+    ]
+  ],
+  "quebrar": [
+    [
+      "BOE-A-2024-11776",
+      "title1",
+      "art-2",
+      "Artículo 2. Exclusiones."
     ]
   ]
 };

@@ -121,6 +121,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-6",
       "Artículo 6. Programa de Control Oficial de la Producció"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
     ]
   ],
   "frecuencias": [
@@ -399,6 +405,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-6",
       "Artículo 6. Objetivo de los programas de selección gené"
+    ],
+    [
+      "BOE-A-2007-6239",
+      "title2",
+      "art-7",
+      "Artículo 7. Señalización interior accesible."
     ]
   ],
   "frente": [
@@ -1599,6 +1611,24 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2017-12663",
+      "title3",
+      "art-28",
+      "Artículo 28. Requisitos para optar a la ayuda."
+    ],
+    [
+      "BOE-A-2017-12663",
+      "title3",
+      "art-30",
+      "Artículo 30. Criterios de valoración."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
     ]
   ],
   "frondosas": [
@@ -2263,6 +2293,30 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title13",
       "art-122",
       "Artículo 122. Carrera horizontal."
+    ],
+    [
+      "BOE-A-2008-745",
+      "title4",
+      "art-28",
+      "Artículo 28. Valor del suelo."
+    ],
+    [
+      "BOE-A-2023-11645",
+      "title1",
+      "art-3",
+      "Artículo 3. Reglas de determinación de la opción mixta "
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-27",
+      "Artículo 27. Modificación de la tarifa H de la tasa por"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-29",
+      "Artículo 29. Tasa de seguridad del transporte ferroviar"
     ]
   ],
   "frescos": [
@@ -2361,6 +2415,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
     ]
   ],
   "frontera": [
@@ -3877,6 +3937,60 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-37",
       "Artículo 37. Publicidad de incidentes y situaciones de "
+    ],
+    [
+      "BOE-A-2024-3792",
+      "title1",
+      "art-11",
+      "Artículo 11. Intervención General de la Administración "
+    ],
+    [
+      "BOE-A-2024-3792",
+      "title1",
+      "art-24",
+      "Artículo 24. Dirección General del Plan y del Mecanismo"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title1",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title1",
+      "art-12",
+      "Artículo 12."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title2",
+      "art-25",
+      "Artículo 25."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title16",
+      "art-403",
+      "Artículo 403."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title23",
+      "art-613",
+      "Artículo 613."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-643",
+      "Artículo 643."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-673",
+      "Artículo 673."
     ]
   ],
   "fracciones": [
@@ -4083,6 +4197,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-8",
       "Artículo 8. Suspensión de los plazos para los obligados"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
     ]
   ],
   "fraccionada": [
@@ -4461,6 +4581,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title15",
       "art-20-11",
       "Artículo 20. Sistema Turia."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
     ]
   ],
   "fraudulentos": [
@@ -4789,6 +4915,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
       "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
+    ],
+    [
+      "BOE-A-2008-745",
+      "title7",
+      "art-46",
+      "Artículo 46. Procedimientos de información y colaboraci"
     ]
   ],
   "fronterizos": [
@@ -4959,6 +5091,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2014-12588",
+      "title5",
+      "art-21",
+      "Artículo 21. La gestión de los parques nacionales."
     ]
   ],
   "fraudulentas": [
@@ -5021,6 +5159,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title8",
       "art-139",
       "Artículo 139. Infracciones del personal al servicio de "
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title27",
+      "art-1297",
+      "Artículo 1297."
     ]
   ],
   "fraudes": [
@@ -5149,6 +5293,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-21",
       "Artículo 21. Acreditación de los requisitos."
+    ],
+    [
+      "BOE-A-2026-15460",
+      "title4",
+      "art-8",
+      "Artículo 8. Requisitos."
     ]
   ],
   "frecuencia": [
@@ -6125,6 +6275,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-18",
       "Art. 18. Atraques especialmente habilitados."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title8",
+      "art-158",
+      "Artículo 158."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-32",
+      "Artículo 32. Modificación de la Ley 8/1987, de 8 de jun"
     ]
   ],
   "fraccionadas": [
@@ -6285,6 +6447,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title7",
       "art-41",
       "Artículo 41. Sistema de garantías de origen para gases "
+    ],
+    [
+      "BOE-A-2026-15030",
+      "title10",
+      "art-66",
+      "Artículo 66. Recursos ordinarios del Instituto."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 40/1998, de 9 de dic"
     ]
   ],
   "frecuentes": [
@@ -6981,6 +7155,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-90",
       "Artículo 90. Porcentajes de pérdidas."
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-9",
+      "Artículo 9. Profesionales habilitados."
     ]
   ],
   "fronteriza": [
@@ -7333,6 +7513,24 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-4",
       "Artículo 4. Exenciones en el marco de las relaciones in"
+    ],
+    [
+      "BOE-A-2024-3792",
+      "title1",
+      "art-12",
+      "Artículo 12. Subsecretaría de Hacienda."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-79",
+      "Artículo 79. Modificación de la Ley 27/1992, de 24 de n"
     ]
   ],
   "frutos": [
@@ -7731,6 +7929,474 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-7",
       "Artículo 7. Dirección General de Seguridad Jurídica y F"
+    ],
+    [
+      "BOE-A-1987-9161",
+      "title3",
+      "art-14",
+      "Artículo 14."
+    ],
+    [
+      "BOE-A-1987-9161",
+      "title7",
+      "art-89",
+      "Artículo 89."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title8",
+      "art-164",
+      "Artículo 164."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title8",
+      "art-165",
+      "Artículo 165."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title9",
+      "art-186",
+      "Artículo 186."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title9",
+      "art-187",
+      "Artículo 187."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title9",
+      "art-197",
+      "Artículo 197."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title10",
+      "art-229",
+      "Artículo 229."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title14",
+      "art-334",
+      "Artículo 334."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title15",
+      "art-354",
+      "Artículo 354."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title15",
+      "art-355",
+      "Artículo 355."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title15",
+      "art-356",
+      "Artículo 356."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title15",
+      "art-357",
+      "Artículo 357."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title16",
+      "art-399",
+      "Artículo 399."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title18",
+      "art-451",
+      "Artículo 451."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title18",
+      "art-452",
+      "Artículo 452."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title18",
+      "art-455",
+      "Artículo 455."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-469",
+      "Artículo 469."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-471",
+      "Artículo 471."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-472",
+      "Artículo 472."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-474",
+      "Artículo 474."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-475",
+      "Artículo 475."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-486",
+      "Artículo 486."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-490",
+      "Artículo 490."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-504",
+      "Artículo 504."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-524",
+      "Artículo 524."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-527",
+      "Artículo 527."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-651",
+      "Artículo 651."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-654",
+      "Artículo 654."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-760",
+      "Artículo 760."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-797",
+      "Artículo 797."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-800",
+      "Artículo 800."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-847",
+      "Artículo 847."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-882",
+      "Artículo 882."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-884",
+      "Artículo 884."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1049",
+      "Artículo 1049."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1063",
+      "Artículo 1063."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title26",
+      "art-1095",
+      "Artículo 1095."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title26",
+      "art-1120",
+      "Artículo 1120."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title26",
+      "art-1126",
+      "Artículo 1126."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title27",
+      "art-1295",
+      "Artículo 1295."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title27",
+      "art-1303",
+      "Artículo 1303."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title27",
+      "art-1307",
+      "Artículo 1307."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1347",
+      "Artículo 1347."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1349",
+      "Artículo 1349."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1381",
+      "Artículo 1381."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1408",
+      "Artículo 1408."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1439",
+      "Artículo 1439."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title29",
+      "art-1468",
+      "Artículo 1468."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title29",
+      "art-1478",
+      "Artículo 1478."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title29",
+      "art-1519",
+      "Artículo 1519."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title29",
+      "art-1533",
+      "Artículo 1533."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title31",
+      "art-1571",
+      "Artículo 1571."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title31",
+      "art-1575",
+      "Artículo 1575."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title31",
+      "art-1576",
+      "Artículo 1576."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title31",
+      "art-1577",
+      "Artículo 1577."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title31",
+      "art-1578",
+      "Artículo 1578."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title32",
+      "art-1611",
+      "Artículo 1611."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title32",
+      "art-1613",
+      "Artículo 1613."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title32",
+      "art-1614",
+      "Artículo 1614."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title32",
+      "art-1624",
+      "Artículo 1624."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title32",
+      "art-1630",
+      "Artículo 1630."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title32",
+      "art-1634",
+      "Artículo 1634."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title32",
+      "art-1656",
+      "Artículo 1656."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title32",
+      "art-1657",
+      "Artículo 1657."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title33",
+      "art-1674",
+      "Artículo 1674."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title33",
+      "art-1678",
+      "Artículo 1678."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title33",
+      "art-1687",
+      "Artículo 1687."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title33",
+      "art-1708",
+      "Artículo 1708."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title35",
+      "art-1741",
+      "Artículo 1741."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title40",
+      "art-1877",
+      "Artículo 1877."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title40",
+      "art-1881",
+      "Artículo 1881."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title40",
+      "art-1882",
+      "Artículo 1882."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title40",
+      "art-1885",
+      "Artículo 1885."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title41",
+      "art-1896",
+      "Artículo 1896."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title42",
+      "art-1922",
+      "Artículo 1922."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title42",
+      "art-1926",
+      "Artículo 1926."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
     ]
   ],
   "fragmentacion": [
@@ -8149,6 +8815,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-2",
       "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación de las Leyes 20/1991, de 7 de"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
     ]
   ],
   "franqueados": [
@@ -8197,6 +8875,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-62",
       "Articulo 62 (1)."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
     ]
   ],
   "frigorifico": [
@@ -8229,6 +8913,24 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-6",
       "Art. 6.º Almacenamiento, transporte y distribución."
+    ],
+    [
+      "BOE-A-1999-15353",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen jurídico de la fabricación de labor"
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-15",
+      "Artículo 15. Responsabilidad de la empresa frigorista."
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-20",
+      "Artículo 20. Diseño y ejecución de las Instalaciones fr"
     ]
   ],
   "franco": [
@@ -8435,6 +9137,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-41",
       "Artículo 41. Supresión de títulos nobiliarios."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
     ]
   ],
   "frances": [
@@ -8853,6 +9561,30 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title7",
       "art-30",
       "Artículo 30. Medidas de control."
+    ],
+    [
+      "BOE-A-2017-12663",
+      "title2",
+      "art-3",
+      "Artículo 3. Requisitos generales de los beneficiarios y"
+    ],
+    [
+      "BOE-A-2017-12663",
+      "title3",
+      "art-10",
+      "Artículo 10. Financiación y elegibilidad."
+    ],
+    [
+      "BOE-A-2017-12663",
+      "title3",
+      "art-17",
+      "Artículo 17. Gastos subvencionables y justificación de "
+    ],
+    [
+      "BOE-A-2022-23046",
+      "title2",
+      "art-2",
+      "Artículo 2. Autoridad de gestión del Plan Estratégico."
     ]
   ],
   "fronterizo": [
@@ -9145,6 +9877,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title8",
       "art-139",
       "Artículo 139. Infracciones del personal al servicio de "
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1425",
+      "Artículo 1425."
     ]
   ],
   "fronterizas": [
@@ -9491,6 +10229,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-41",
       "Artículo 41. Comisión Nacional de Coordinación del Cont"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-147",
+      "Artículo 147. Impugnación de prestaciones por desempleo"
     ]
   ],
   "fraccionados": [
@@ -9769,6 +10513,36 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "articulo-cuatro-pagos-fraccionados-de-las-entidades-inscrita",
       "Artículo cuatro. Pagos fraccionados de las entidades in"
+    ],
+    [
+      "BOE-A-2017-12663",
+      "title2",
+      "art-4",
+      "Artículo 4. Requisitos específicos y cálculo para la lí"
+    ],
+    [
+      "BOE-A-2017-12663",
+      "title3",
+      "art-16",
+      "Artículo 16. Pago y anticipos."
+    ],
+    [
+      "BOE-A-2017-12663",
+      "title3",
+      "art-17",
+      "Artículo 17. Gastos subvencionables y justificación de "
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 40/1998, de 9 de dic"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
     ]
   ],
   "frustrado": [
@@ -10697,6 +11471,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title8",
       "art-107",
       "Artículo 107. Afección de la publicidad y carteles info"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-19",
+      "Artículo 19. Modificación de la Ley 34/1998, de 7 de oc"
     ]
   ],
   "francisco": [
@@ -10967,6 +11747,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title8",
       "art-97",
       "Artículo 97. Objeto y contenido de las inspecciones en "
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1397",
+      "Artículo 1397."
+    ],
+    [
+      "BOE-A-2022-23046",
+      "title6",
+      "art-25",
+      "Artículo 25. Lucha contra el fraude y conflicto de inte"
     ]
   ],
   "fracaso": [
@@ -11083,6 +11875,48 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-5",
       "Art. 5.º Temperaturas y tolerancias."
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-8",
+      "Artículo 8. Clasificación de las instalaciones frigoríf"
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-11",
+      "Artículo 11. Ámbito de actuación de las empresas frigor"
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-13",
+      "Artículo 13. Obligaciones de las empresas frigoristas."
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-21",
+      "Artículo 21. Comunicación de instalaciones"
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-22",
+      "Artículo 22. Mantenimiento."
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-28",
+      "Artículo 28. Señalizaciones."
     ]
   ],
   "frigorificas": [
@@ -11121,6 +11955,114 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-6",
       "Art. 6.º Almacenamiento, transporte y distribución."
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title1",
+      "articulo-unico-aprobacion-del-reglamento-de-seguridad-para-i",
+      "Artículo único. Aprobación del Reglamento de seguridad "
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-7",
+      "Artículo 7. Clasificación de los locales según su acces"
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-8",
+      "Artículo 8. Clasificación de las instalaciones frigoríf"
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-9",
+      "Artículo 9. Profesionales habilitados."
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-10",
+      "Artículo 10. Empresas frigoristas."
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-11",
+      "Artículo 11. Ámbito de actuación de las empresas frigor"
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-12",
+      "Artículo 12. Requisitos de las empresas frigoristas."
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-13",
+      "Artículo 13. Obligaciones de las empresas frigoristas."
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-14",
+      "Artículo 14. Obligaciones específicas de las empresas i"
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-15",
+      "Artículo 15. Responsabilidad de la empresa frigorista."
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-17",
+      "Artículo 17. Titulares de las instalaciones frigorífica"
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-18",
+      "Artículo 18. Obligaciones de los titulares de las insta"
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-20",
+      "Artículo 20. Diseño y ejecución de las Instalaciones fr"
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-21",
+      "Artículo 21. Comunicación de instalaciones"
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-22",
+      "Artículo 22. Mantenimiento."
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-23",
+      "Artículo 23. Reparación de instalaciones."
     ]
   ],
   "frenado": [
@@ -11259,6 +12201,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-10",
       "Artículo 10. Contenido de las etiquetas y de los docume"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-983",
+      "Artículo 983."
     ]
   ],
   "frenar": [
@@ -11383,6 +12331,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-117",
       "Artículo 117. Cinturones de seguridad y sistemas de ret"
+    ],
+    [
+      "BOE-A-1999-15353",
+      "title2",
+      "art-38-bis",
+      "Artículo 38 bis. Régimen de las Máquinas Expendedoras."
     ]
   ],
   "fruto": [
@@ -11457,6 +12411,24 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
       "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title29",
+      "art-1501",
+      "Artículo 1501."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title4",
+      "art-15",
+      "Artículo 15. Invenciones pertenecientes al empresario."
     ]
   ],
   "fracturacion": [
@@ -11981,6 +12953,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-2",
       "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
     ]
   ],
   "frustracion": [
@@ -12041,6 +13019,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-33",
       "Artículo 33. Áreas Marinas Protegidas."
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-20",
+      "Artículo 20. Diseño y ejecución de las Instalaciones fr"
     ]
   ],
   "franquicias": [
@@ -12127,6 +13111,54 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title43",
       "art-20-12",
       "Artículo 20. Dispositivos de franqueo para peces en azu"
+    ],
+    [
+      "BOE-A-1999-15353",
+      "title2",
+      "art-24",
+      "Artículo 24. Estatuto concesional."
+    ],
+    [
+      "BOE-A-1999-15353",
+      "title2",
+      "art-26",
+      "Artículo 26. Condiciones para ser concesionario."
+    ],
+    [
+      "BOE-A-1999-15353",
+      "title2",
+      "art-28",
+      "Artículo 28. Derechos de los expendedores."
+    ],
+    [
+      "BOE-A-1999-15353",
+      "title2",
+      "art-31",
+      "Artículo 31. Productos comercializados, márgenes y comi"
+    ],
+    [
+      "BOE-A-1999-15353",
+      "title2",
+      "art-34",
+      "Artículo 34. Extensiones transitorias de expendedurías."
+    ],
+    [
+      "BOE-A-1999-15353",
+      "title2",
+      "art-42",
+      "Artículo 42. Abastecimiento de labores y efectos."
+    ],
+    [
+      "BOE-A-1999-15353",
+      "title2",
+      "art-43",
+      "Artículo 43. Faltas y averías."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-81",
+      "Artículo 81. Modificación de la Ley 24/1998, de 13 de j"
     ]
   ],
   "fregeneda": [
@@ -12201,6 +13233,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-10",
       "Artículo 10. Contenido de las etiquetas y de los docume"
+    ],
+    [
+      "BOE-A-2026-15030",
+      "title6",
+      "art-51",
+      "Artículo 51. Escrutinio. Proclamación de los resultados"
     ]
   ],
   "freila": [
@@ -12345,6 +13383,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-11",
       "Artículo 11. Requisitos para el suministro de alimentos"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
     ]
   ],
   "freir": [
@@ -12753,6 +13797,60 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-52",
       "Artículo 52."
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-8",
+      "Artículo 8. Clasificación de las instalaciones frigoríf"
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-13",
+      "Artículo 13. Obligaciones de las empresas frigoristas."
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-15",
+      "Artículo 15. Responsabilidad de la empresa frigorista."
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-18",
+      "Artículo 18. Obligaciones de los titulares de las insta"
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-21",
+      "Artículo 21. Comunicación de instalaciones"
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-24",
+      "Artículo 24. Modificación de instalaciones."
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-25",
+      "Artículo 25. Fin de vida y desmantelamiento de la insta"
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-27",
+      "Artículo 27. Almacenamientos permitidos en sala de máqu"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-25",
+      "Artículo 25. Tasas por los Servicios de Inspección y Co"
     ]
   ],
   "fritas": [
@@ -12839,6 +13937,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-92",
       "Artículo 92. Colocación del vehículo."
+    ],
+    [
+      "BOE-A-2003-19801",
+      "title2",
+      "art-16",
+      "Artículo 16. Requisitos de los vehículos."
     ]
   ],
   "franquearlas": [
@@ -12895,6 +13999,202 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-14",
       "Artículo 14. Planes de inversión de transporte y autori"
+    ]
+  ],
+  "fraguas": [
+    [
+      "BOE-A-1889-4763",
+      "title20",
+      "art-590",
+      "Artículo 590."
+    ]
+  ],
+  "fragmentada": [
+    [
+      "BOE-A-2014-12588",
+      "title2",
+      "art-6",
+      "Artículo 6. Requerimientos territoriales."
+    ]
+  ],
+  "fragancias": [
+    [
+      "BOE-A-2011-14252",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "frigorista": [
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-9",
+      "Artículo 9. Profesionales habilitados."
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-10",
+      "Artículo 10. Empresas frigoristas."
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-11",
+      "Artículo 11. Ámbito de actuación de las empresas frigor"
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-12",
+      "Artículo 12. Requisitos de las empresas frigoristas."
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-13",
+      "Artículo 13. Obligaciones de las empresas frigoristas."
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-15",
+      "Artículo 15. Responsabilidad de la empresa frigorista."
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-17",
+      "Artículo 17. Titulares de las instalaciones frigorífica"
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-18",
+      "Artículo 18. Obligaciones de los titulares de las insta"
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-20",
+      "Artículo 20. Diseño y ejecución de las Instalaciones fr"
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-21",
+      "Artículo 21. Comunicación de instalaciones"
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-25",
+      "Artículo 25. Fin de vida y desmantelamiento de la insta"
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-26",
+      "Artículo 26. Controles periódicos."
+    ]
+  ],
+  "frigoristas": [
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-10",
+      "Artículo 10. Empresas frigoristas."
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-11",
+      "Artículo 11. Ámbito de actuación de las empresas frigor"
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-12",
+      "Artículo 12. Requisitos de las empresas frigoristas."
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-13",
+      "Artículo 13. Obligaciones de las empresas frigoristas."
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-20",
+      "Artículo 20. Diseño y ejecución de las Instalaciones fr"
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-21",
+      "Artículo 21. Comunicación de instalaciones"
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-22",
+      "Artículo 22. Mantenimiento."
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-23",
+      "Artículo 23. Reparación de instalaciones."
+    ]
+  ],
+  "frontones": [
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-24",
+      "Artículo 24. Tasas fiscales."
+    ]
+  ],
+  "francobordo": [
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-25",
+      "Artículo 25. Tasas por los Servicios de Inspección y Co"
+    ]
+  ],
+  "fraccione": [
+    [
+      "BOE-A-2001-24965",
+      "title4",
+      "art-59",
+      "Artículo 59. Modificación del texto refundido de la Ley"
+    ]
+  ],
+  "franquear": [
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-81",
+      "Artículo 81. Modificación de la Ley 24/1998, de 13 de j"
+    ]
+  ],
+  "frigiliana": [
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
+    ]
+  ],
+  "francoli": [
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
     ]
   ]
 };

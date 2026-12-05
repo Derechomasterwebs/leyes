@@ -3003,6 +3003,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-16",
       "Artículo 16. Contenido y formato detallado de los plane"
+    ],
+    [
+      "BOE-A-2014-12588",
+      "title8",
+      "art-33",
+      "Artículo 33. Integración de usos y actividades locales."
+    ],
+    [
+      "BOE-A-2022-23046",
+      "title8",
+      "art-28",
+      "Artículo 28. Instrumentos Financieros."
     ]
   ],
   "agente": [
@@ -8553,6 +8565,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title11",
       "art-110",
       "Artículo 110. Estructuración de puestos."
+    ],
+    [
+      "BOE-A-1991-13211",
+      "title1",
+      "art-2",
+      "Art. 2.º Titulares del derecho."
     ]
   ],
   "agroalimentaria": [
@@ -8915,6 +8933,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-14",
       "Artículo 14. Seguimiento de las ayudas."
+    ],
+    [
+      "BOE-A-2022-23046",
+      "title2",
+      "art-2",
+      "Artículo 2. Autoridad de gestión del Plan Estratégico."
+    ],
+    [
+      "BOE-A-2022-23046",
+      "title2",
+      "art-5",
+      "Artículo 5. Comités de seguimiento."
     ]
   ],
   "agropecuaria": [
@@ -8947,6 +8977,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title15",
       "art-19-7",
       "Artículo 19. Dotaciones y medidas para garantizar la de"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title15",
+      "art-355",
+      "Artículo 355."
+    ],
+    [
+      "BOE-A-2018-14803",
+      "title2",
+      "art-8",
+      "Artículo 8. Criterios de admisibilidad."
     ]
   ],
   "agregados": [
@@ -9835,6 +9877,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
       "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
+    ],
+    [
+      "BOE-A-2022-23046",
+      "title2",
+      "art-5",
+      "Artículo 5. Comités de seguimiento."
     ]
   ],
   "agrarias": [
@@ -10883,6 +10931,36 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title7",
       "art-41",
       "Artículo 41. Promoción del empleo de suelo de carácter "
+    ],
+    [
+      "BOE-A-2017-12663",
+      "title2",
+      "art-2-bis",
+      "Artículo 2 bis. Líneas de ayudas."
+    ],
+    [
+      "BOE-A-2017-12663",
+      "title2",
+      "art-6",
+      "Artículo 6. Requisitos específicos y gastos elegibles p"
+    ],
+    [
+      "BOE-A-2017-12663",
+      "title3",
+      "art-9",
+      "Artículo 9. Líneas de ayudas gestionadas por el Ministe"
+    ],
+    [
+      "BOE-A-2017-12663",
+      "title3",
+      "art-33",
+      "Artículo 33. Beneficiarios de las ayudas a la consolida"
+    ],
+    [
+      "BOE-A-2022-23046",
+      "title2",
+      "art-5",
+      "Artículo 5. Comités de seguimiento."
     ]
   ],
   "agricola": [
@@ -12005,6 +12083,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title12",
       "art-115",
       "Artículo 115. Órganos de selección."
+    ],
+    [
+      "BOE-A-2007-13409",
+      "title2",
+      "art-18",
+      "Artículo 18. Procedimientos no jurisdiccionales de solu"
+    ],
+    [
+      "BOE-A-2026-15030",
+      "title4",
+      "art-34",
+      "Artículo 34. Comisión Ejecutiva."
     ]
   ],
   "agrupen": [
@@ -12235,6 +12325,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-26",
       "Artículo 26. Marcas fiscales."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title4",
+      "art-68",
+      "Artículo 68. Modificaciones de la Ley 30/1992, de Régim"
     ]
   ],
   "agoten": [
@@ -12333,6 +12429,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-6",
       "Artículo 6. Vigencia del PLAN REINICIA AUTO + y plazos "
+    ],
+    [
+      "BOE-A-1987-9161",
+      "title7",
+      "art-79",
+      "Artículo 79."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title7",
+      "art-85",
+      "Artículo 85. Celebración del juicio."
     ]
   ],
   "agrupaciones": [
@@ -13339,6 +13447,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-42",
       "Artículo 42. Procedimiento de autorización de sucursale"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title5",
+      "art-69",
+      "Artículo 69. Agotamiento de la vía administrativa previ"
+    ],
+    [
+      "BOE-A-2026-15030",
+      "title9",
+      "art-64",
+      "Artículo 64. Procedimiento disciplinario."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-101",
+      "Artículo 101. Modificación del texto refundido de la Le"
     ]
   ],
   "agrupacion": [
@@ -14489,6 +14615,36 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-11",
       "Artículo 11. Plazos para iniciar y resolver el procedim"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title5",
+      "art-69",
+      "Artículo 69. Agotamiento de la vía administrativa previ"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-140",
+      "Artículo 140. Tramitación. Impugnación de altas médicas"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title14",
+      "art-230",
+      "Artículo 230. Consignación de cantidad."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title15",
+      "art-236",
+      "Artículo 236. Revisión y error judicial, competencia y "
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title4",
+      "art-62",
+      "Artículo 62. Modificación de la Ley 26/1999, de 9 de ju"
     ]
   ],
   "agota": [
@@ -14719,6 +14875,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-7",
       "Artículo 7. Resolución."
+    ],
+    [
+      "BOE-A-2017-12663",
+      "title3",
+      "art-14",
+      "Artículo 14. Ordenación, instrucción, evaluación y reso"
     ]
   ],
   "agrupadas": [
@@ -14871,6 +15033,48 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-9",
       "Artículo 9. Control de ejecución de los planes de inver"
+    ],
+    [
+      "BOE-A-2003-19801",
+      "title2",
+      "art-17",
+      "Artículo 17. Agrupaciones para la utilización compartid"
+    ],
+    [
+      "BOE-A-1991-13211",
+      "title1",
+      "art-4",
+      "Art. 4.º Notificación de la agrupación"
+    ],
+    [
+      "BOE-A-1991-13211",
+      "title1",
+      "art-5",
+      "Art. 5.º Nombramiento por el sistema proporcional."
+    ],
+    [
+      "BOE-A-1991-13211",
+      "title1",
+      "art-8",
+      "Art. 8.º Relación de las acciones agrupadas."
+    ],
+    [
+      "BOE-A-1991-13211",
+      "title1",
+      "art-9",
+      "Art. 9.º Constancia de la agrupación."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title7",
+      "art-82",
+      "Artículo 82. Señalamiento de los actos de conciliación "
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-32",
+      "Artículo 32. Modificación de la Ley 8/1987, de 8 de jun"
     ]
   ],
   "agregada": [
@@ -15341,6 +15545,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-26",
       "Artículo 26. Deber de información estadística relativa "
+    ],
+    [
+      "BOE-A-1992-17363",
+      "title2",
+      "art-5",
+      "Artículo 5. Programas de promoción industrial."
+    ],
+    [
+      "BOE-A-2022-23046",
+      "title2",
+      "art-2",
+      "Artículo 2. Autoridad de gestión del Plan Estratégico."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-32",
+      "Artículo 32. Modificación de la Ley 8/1987, de 8 de jun"
     ]
   ],
   "agrupando": [
@@ -15633,6 +15855,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-186",
       "Artículo 186. Método de deducción y agregación."
+    ],
+    [
+      "BOE-A-2008-745",
+      "title6",
+      "art-37",
+      "Artículo 37. Cómputo de las ayudas a efectos de su acum"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-32",
+      "Artículo 32. Modificación de la Ley 8/1987, de 8 de jun"
     ]
   ],
   "agravamiento": [
@@ -16033,6 +16267,72 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-22",
       "Artículo 22. Estructura del ciclo inicial de grado medi"
+    ],
+    [
+      "BOE-A-2021-18141",
+      "title4",
+      "art-13",
+      "Artículo 13. Estructura de los ciclos inicial y final d"
+    ],
+    [
+      "BOE-A-2010-13561",
+      "title4",
+      "art-14",
+      "Artículo 14. Estructura de los ciclos inicial y final d"
+    ],
+    [
+      "BOE-A-1991-13211",
+      "title1",
+      "art-5",
+      "Art. 5.º Nombramiento por el sistema proporcional."
+    ],
+    [
+      "BOE-A-1991-13211",
+      "title1",
+      "art-6",
+      "Art. 6.º Nombramiento de suplentes."
+    ],
+    [
+      "BOE-A-2010-13563",
+      "title4",
+      "art-9",
+      "Artículo 9. Estructura de ciclo de grado superior en hí"
+    ],
+    [
+      "BOE-A-2015-12778",
+      "title4",
+      "art-13",
+      "Artículo 13. Estructura de los ciclos de grado superior"
+    ],
+    [
+      "BOE-A-2013-10218",
+      "title4",
+      "art-9",
+      "Artículo 9. Estructura del ciclo de grado superior de a"
+    ],
+    [
+      "BOE-A-2011-12721",
+      "title4",
+      "art-10",
+      "Artículo 10. Estructura de ciclo de grado superior en s"
+    ],
+    [
+      "BOE-A-2015-12777",
+      "title4",
+      "art-9",
+      "Artículo 9. Estructura de ciclo de grado superior de ba"
+    ],
+    [
+      "BOE-A-2010-13564",
+      "title4",
+      "art-17",
+      "Artículo 17. Estructura de los ciclos inicial de grado "
+    ],
+    [
+      "BOE-A-2011-12632",
+      "title4",
+      "art-14",
+      "Artículo 14. Estructura de los ciclos inicial y final d"
     ]
   ],
   "agiles": [
@@ -16269,6 +16569,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-6",
       "Artículo 6. Régimen de personal."
+    ],
+    [
+      "BOE-A-1991-13211",
+      "title1",
+      "art-4",
+      "Art. 4.º Notificación de la agrupación"
+    ],
+    [
+      "BOE-A-2026-15030",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza y origen."
     ]
   ],
   "agenda": [
@@ -18623,6 +18935,60 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-9",
       "Artículo 9. Pago y verificaciones posteriores."
+    ],
+    [
+      "BOE-A-2007-13409",
+      "title5",
+      "art-37",
+      "Artículo 37. Bonificación de cuotas en favor de determi"
+    ],
+    [
+      "BOE-A-2018-14803",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-14803",
+      "title2",
+      "art-8",
+      "Artículo 8. Criterios de admisibilidad."
+    ],
+    [
+      "BOE-A-2018-14803",
+      "title2",
+      "art-12",
+      "Artículo 12. Creación de condiciones artificiales."
+    ],
+    [
+      "BOE-A-2018-14803",
+      "title2",
+      "art-15",
+      "Artículo 15. Lugar y plazo de presentación de solicitud"
+    ],
+    [
+      "BOE-A-2018-14803",
+      "title2",
+      "art-16",
+      "Artículo 16. Autorizaciones para replantación anticipad"
+    ],
+    [
+      "BOE-A-2018-14803",
+      "title2",
+      "art-23",
+      "Artículo 23. Modificación de la localización de la supe"
+    ],
+    [
+      "BOE-A-2018-14803",
+      "title3",
+      "art-28",
+      "Artículo 28. Registro vitícola."
+    ],
+    [
+      "BOE-A-2022-23046",
+      "title2",
+      "art-5",
+      "Artículo 5. Comités de seguimiento."
     ]
   ],
   "aguamarina": [
@@ -19087,6 +19453,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
       "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
+    ],
+    [
+      "BOE-A-2018-14803",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2018-14803",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-14803",
+      "title2",
+      "art-8",
+      "Artículo 8. Criterios de admisibilidad."
     ]
   ],
   "agotadas": [
@@ -19151,6 +19535,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title43",
+      "art-1968",
+      "Artículo 1968."
     ]
   ],
   "agresor": [
@@ -19297,6 +19687,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-15",
       "Artículo 15. Control de ejecución de los planes de inve"
+    ],
+    [
+      "BOE-A-2018-14803",
+      "title2",
+      "art-11",
+      "Artículo 11. Autorizaciones de nueva plantación."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title5",
+      "art-72",
+      "Artículo 72. Vinculación respecto a la reclamación admi"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title7",
+      "art-85",
+      "Artículo 85. Celebración del juicio."
     ]
   ],
   "agresion": [
@@ -19377,6 +19785,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title6",
       "art-101",
       "Artículo 101. Provisión de destinos."
+    ],
+    [
+      "BOE-A-1987-9161",
+      "title3",
+      "art-26",
+      "Artículo 26."
     ]
   ],
   "agrupado": [
@@ -19949,6 +20363,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-96",
       "Artículo 96. Libros y registros contables de las entida"
+    ],
+    [
+      "BOE-A-1996-4997",
+      "title1",
+      "art-3",
+      "Artículo 3. La información particular."
     ]
   ],
   "agotamiento": [
@@ -20221,6 +20641,60 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-89",
       "Artículo 89. Extinción del derecho al subsidio."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title5",
+      "art-64",
+      "Artículo 64. Excepciones a la conciliación o mediación "
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title5",
+      "art-69",
+      "Artículo 69. Agotamiento de la vía administrativa previ"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title5",
+      "art-70",
+      "Artículo 70. Excepciones al agotamiento de la vía admin"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title7",
+      "art-80",
+      "Artículo 80. Forma y contenido de la demanda."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-117",
+      "Artículo 117. Requisito del agotamiento de la vía admin"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-140",
+      "Artículo 140. Tramitación. Impugnación de altas médicas"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-151",
+      "Artículo 151. Tramitación."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title2",
+      "art-34",
+      "Artículo 34. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title6",
+      "art-61",
+      "Artículo 61. Límites generales y agotamiento del derech"
     ]
   ],
   "agrarios": [
@@ -21533,6 +22007,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title7",
       "art-119",
       "Artículo 119. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title5",
+      "art-70",
+      "Artículo 70. Excepciones al agotamiento de la vía admin"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-124",
+      "Artículo 124. Despidos colectivos por causas económicas"
     ]
   ],
   "agricultora": [
@@ -21705,6 +22191,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-4",
       "Artículo 4. Obligaciones de los agricultores."
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title6",
+      "art-62",
+      "Artículo 62. Excepciones del ganadero y del agricultor."
     ]
   ],
   "agroturismo": [
@@ -21807,6 +22299,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-98",
       "Artículo 98. Diligencias."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-756",
+      "Artículo 756."
     ]
   ],
   "agregue": [
@@ -22151,6 +22649,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title43",
       "art-36-10",
       "Artículo 36. Titularidad de autorizaciones de vertidos."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación de las Leyes 20/1991, de 7 de"
     ]
   ],
   "agilizarlos": [
@@ -22577,6 +23081,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-28",
       "Artículo 28. Línea de ayudas directas a empresas ferrov"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-101",
+      "Artículo 101. Modificación del texto refundido de la Le"
     ]
   ],
   "agotasen": [
@@ -22651,6 +23161,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-4",
       "Artículo 4. Dirección General de Agenda Urbana y Arquit"
+    ],
+    [
+      "BOE-A-2024-3792",
+      "title1",
+      "art-6",
+      "Artículo 6. Dirección General del Catastro."
     ]
   ],
   "agregando": [
@@ -22705,6 +23221,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-71",
       "Artículo 71. Reducción del precio de los títulos multiv"
+    ],
+    [
+      "BOE-A-2024-3792",
+      "title1",
+      "art-15",
+      "Artículo 15. Inspección General."
     ]
   ],
   "agresoras": [
@@ -22769,6 +23291,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-28",
       "Artículo 28. Instrumentos financieros que confieran der"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-818",
+      "Artículo 818."
     ]
   ],
   "agropecuarias": [
@@ -22811,6 +23339,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-3",
       "Artículo 3. Características, compatibilidad y concurren"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title4",
+      "art-53",
+      "Artículo 53. Indicación del lugar de las comunicaciones"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title5",
+      "art-71",
+      "Artículo 71. Reclamación administrativa previa en mater"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-140",
+      "Artículo 140. Tramitación. Impugnación de altas médicas"
     ]
   ],
   "agotase": [
@@ -23009,6 +23555,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-97",
       "Artículo 97. Circulación."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación de las Leyes 20/1991, de 7 de"
     ]
   ],
   "aguada": [
@@ -23049,6 +23601,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-100",
       "Artículo 100. Devolución del impuesto."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
     ]
   ],
   "aguarras": [
@@ -23175,6 +23733,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title8",
       "art-130",
       "Artículo 130. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2026-15030",
+      "title4",
+      "art-19",
+      "Artículo 19. Competencias."
     ]
   ],
   "aglutina": [
@@ -23695,6 +24259,78 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-13",
       "Artículo 13. Límite máximo de inversión anual en la red"
+    ]
+  ],
+  "agrupandolos": [
+    [
+      "BOE-A-1987-9161",
+      "title3",
+      "art-12",
+      "Artículo 12."
+    ]
+  ],
+  "agravandola": [
+    [
+      "BOE-A-1889-4763",
+      "title20",
+      "art-535",
+      "Artículo 535."
+    ]
+  ],
+  "agresores": [
+    [
+      "BOE-A-2022-14630",
+      "title4",
+      "art-23",
+      "Artículo 23. Garantía de especialización profesional a "
+    ]
+  ],
+  "agroclimaticas": [
+    [
+      "BOE-A-2018-14803",
+      "title4",
+      "art-30-bis",
+      "Artículo 30 bis. Modalidades de clasificación de varied"
+    ]
+  ],
+  "agravio": [
+    [
+      "BOE-A-2024-11776",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito objetivo."
+    ]
+  ],
+  "agrios": [
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ]
+  ],
+  "agrega": [
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-82",
+      "Artículo 82. Modificación de la Ley 38/1999, de 5 de no"
+    ]
+  ],
+  "agustin": [
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
+    ]
+  ],
+  "aguilar": [
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
     ]
   ]
 };

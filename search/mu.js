@@ -295,6 +295,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title8",
       "art-133",
       "Art. 133. Personal de empresas portuarias."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
     ]
   ],
   "municipal": [
@@ -2917,6 +2923,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-211",
       "Artículo 211. Grupos mutuales."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title2",
+      "art-34",
+      "Artículo 34. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title4",
+      "art-59",
+      "Artículo 59. Modificación del texto refundido de la Ley"
     ]
   ],
   "multa": [
@@ -8541,6 +8565,30 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones mínimas que deben reunir las ex"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title15",
+      "art-388",
+      "Artículo 388."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-483",
+      "Artículo 483."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-484",
+      "Artículo 484."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-812",
+      "Artículo 812."
     ]
   ],
   "muladares": [
@@ -8647,6 +8695,42 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-7",
       "Artículo 7. Efectos de la inclusión de una especie en e"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title3",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title9",
+      "art-197",
+      "Artículo 197."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-644",
+      "Artículo 644."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-646",
+      "Artículo 646."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-796",
+      "Artículo 796."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-810",
+      "Artículo 810."
     ]
   ],
   "muestreo": [
@@ -9069,6 +9153,36 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-30",
       "Artículo 30. Revisión documental en el marco del contro"
+    ],
+    [
+      "BOE-A-2002-22192",
+      "title1",
+      "art-4",
+      "Artículo 4. Iniciación del procedimiento."
+    ],
+    [
+      "BOE-A-2002-22192",
+      "title1",
+      "art-6",
+      "Artículo 6. Resolución administrativa."
+    ],
+    [
+      "BOE-A-2002-22192",
+      "title1",
+      "art-7",
+      "Artículo 7. Eliminación de documentos."
+    ],
+    [
+      "BOE-A-1992-17363",
+      "title3",
+      "art-14",
+      "Artículo 14. Control Administrativo."
+    ],
+    [
+      "BOE-A-2011-14252",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligaciones de los importadores."
     ]
   ],
   "muestre": [
@@ -9257,6 +9371,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-157",
       "Artículo 157. Obligaciones derivadas de la gestión sepa"
+    ],
+    [
+      "BOE-A-1999-15353",
+      "title1",
+      "art-10",
+      "Artículo 10. Publicidad y promoción de labores del taba"
+    ],
+    [
+      "BOE-A-2024-26931",
+      "title1",
+      "art-6",
+      "Artículo 6. Obligaciones de las plataformas en línea de"
     ]
   ],
   "multidisciplinar": [
@@ -9475,6 +9601,42 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title7",
       "art-26",
       "Artículo 26. Comisión Nacional del Programa Integral Co"
+    ],
+    [
+      "BOE-A-2010-13563",
+      "title3",
+      "art-7",
+      "Artículo 7. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2015-12778",
+      "title3",
+      "art-7",
+      "Artículo 7. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2015-12778",
+      "title3",
+      "art-11",
+      "Artículo 11. Competencias profesionales, personales y s"
+    ],
+    [
+      "BOE-A-2013-10218",
+      "title3",
+      "art-7",
+      "Artículo 7. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2011-12721",
+      "title3",
+      "art-7",
+      "Artículo 7. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2015-12777",
+      "title3",
+      "art-7",
+      "Artículo 7. Competencias profesionales, personales y so"
     ]
   ],
   "multilingues": [
@@ -9617,6 +9779,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-157",
       "Artículo 157. Obligaciones derivadas de la gestión sepa"
+    ],
+    [
+      "BOE-A-2018-14803",
+      "title4",
+      "art-30-bis",
+      "Artículo 30 bis. Modalidades de clasificación de varied"
     ]
   ],
   "multidisciplinares": [
@@ -9679,6 +9847,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-51",
       "Artículo 51. Redes de investigación cooperativa."
+    ],
+    [
+      "BOE-A-2022-14630",
+      "title4",
+      "art-29",
+      "Artículo 29. Formación en el ámbito forense."
     ]
   ],
   "mundial": [
@@ -10275,6 +10449,30 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title8",
       "art-44",
       "Artículo 44. Ayudas destinadas a recuperar el entorno s"
+    ],
+    [
+      "BOE-A-2014-12588",
+      "title9",
+      "art-34",
+      "Artículo 34. Presencia internacional."
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title5",
+      "art-30",
+      "Artículo 30. Prioridad."
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title9",
+      "art-90",
+      "Artículo 90. Obligación de explotar."
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title14",
+      "art-174",
+      "Artículo 174. La Oficina Española como Administración d"
     ]
   ],
   "musicales": [
@@ -10421,6 +10619,48 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
       "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
+    ],
+    [
+      "BOE-A-2026-16173",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2026-16173",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2026-16173",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2026-16173",
+      "title1",
+      "art-9",
+      "Artículo 9. Protección efectiva frente a la violencia y"
+    ],
+    [
+      "BOE-A-2026-16173",
+      "title2",
+      "art-11",
+      "Artículo 11. Trabajo de personas menores de edad."
+    ],
+    [
+      "BOE-A-2026-16173",
+      "title2",
+      "art-12",
+      "Artículo 12. Derechos y obligaciones."
+    ],
+    [
+      "BOE-A-2026-16173",
+      "title2",
+      "art-16",
+      "Artículo 16. Jornada de trabajo."
     ]
   ],
   "mutuo": [
@@ -11209,6 +11449,84 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-211",
       "Artículo 211. Grupos mutuales."
+    ],
+    [
+      "BOE-A-2026-16173",
+      "title2",
+      "art-17",
+      "Artículo 17. Descansos, fiestas y vacaciones."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title5",
+      "art-82",
+      "Artículo 82."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title5",
+      "art-87",
+      "Artículo 87."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title5",
+      "art-95",
+      "Artículo 95."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title8",
+      "art-154",
+      "Artículo 154."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-839",
+      "Artículo 839."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1393",
+      "Artículo 1393."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title42",
+      "art-1923",
+      "Artículo 1923."
+    ],
+    [
+      "BOE-A-2007-13409",
+      "title2",
+      "art-15",
+      "Artículo 15. Extinción contractual."
+    ],
+    [
+      "BOE-A-2007-13409",
+      "title2",
+      "art-16",
+      "Artículo 16. Interrupciones justificadas de la activida"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title16",
+      "art-244",
+      "Artículo 244. Supuestos de suspensión y aplazamiento de"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-23",
+      "Artículo 23. Tasas exigibles por los servicios y activi"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title4",
+      "art-61",
+      "Artículo 61. Modificación del texto refundido de la Ley"
     ]
   ],
   "multiplicar": [
@@ -11907,6 +12225,54 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-130",
       "Artículo 130. Provisión de primas."
+    ],
+    [
+      "BOE-A-2008-745",
+      "title6",
+      "art-37",
+      "Artículo 37. Cómputo de las ayudas a efectos de su acum"
+    ],
+    [
+      "BOE-A-2007-13409",
+      "title5",
+      "art-30",
+      "Artículo 30. Bonificación a los trabajadores por cuenta"
+    ],
+    [
+      "BOE-A-2007-13409",
+      "title5",
+      "art-38",
+      "Artículo 38. Bonificación de cuotas para trabajadores a"
+    ],
+    [
+      "BOE-A-2007-13409",
+      "title5",
+      "art-38-bis",
+      "Artículo 38 bis. Bonificación a las trabajadoras autóno"
+    ],
+    [
+      "BOE-A-2007-13409",
+      "title5",
+      "art-38-quater",
+      "Artículo 38 quater. Bonificación en la cotización por c"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-14",
+      "Artículo 14. Modificación del artículo 73 de la Ley 11/"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-29",
+      "Artículo 29. Tasa de seguridad del transporte ferroviar"
     ]
   ],
   "multiples": [
@@ -12449,6 +12815,42 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-112",
       "Artículo 112. Beneficiarios del subsidio."
+    ],
+    [
+      "BOE-A-2022-14630",
+      "title4",
+      "art-27",
+      "Artículo 27. Formación en las Carreras Judicial y Fisca"
+    ],
+    [
+      "BOE-A-2022-14630",
+      "title4",
+      "art-28",
+      "Artículo 28. Formación en el ámbito de la abogacía."
+    ],
+    [
+      "BOE-A-2022-14630",
+      "title4",
+      "art-29",
+      "Artículo 29. Formación en el ámbito forense."
+    ],
+    [
+      "BOE-A-2022-14630",
+      "title4",
+      "art-30",
+      "Artículo 30. Formación en el ámbito penitenciario y otr"
+    ],
+    [
+      "BOE-A-2018-14803",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title5",
+      "art-31",
+      "Artículo 31. Reivindicación de la prioridad."
     ]
   ],
   "multiple": [
@@ -12721,6 +13123,42 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-2",
       "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2026-16550",
+      "title3",
+      "art-11",
+      "Artículo 11. La Subdirección General de Programas."
+    ],
+    [
+      "BOE-A-1999-15353",
+      "title2",
+      "art-34",
+      "Artículo 34. Extensiones transitorias de expendedurías."
+    ],
+    [
+      "BOE-A-2022-14630",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores."
+    ],
+    [
+      "BOE-A-2022-14630",
+      "title2",
+      "art-6",
+      "Artículo 6. Fomento de la investigación en materia de v"
+    ],
+    [
+      "BOE-A-2022-14630",
+      "title7",
+      "art-47",
+      "Artículo 47. Unidades de valoración forense integral."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación de las Leyes 20/1991, de 7 de"
     ]
   ],
   "muerte": [
@@ -14099,6 +14537,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title7",
       "art-229",
       "Artículo 229. Liquidación de entidades solventes."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 40/1998, de 9 de dic"
     ]
   ],
   "mujer": [
@@ -16589,6 +17033,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-4",
       "Artículo 4. Dirección General de Estrategia e Innovació"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-22",
+      "Artículo 22. Tasa de aproximación."
     ]
   ],
   "multimodal": [
@@ -17693,6 +18143,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title10",
       "art-126",
       "Artículo 126. Documentación a acompañar a la solicitud."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title16",
+      "art-396",
+      "Artículo 396."
     ]
   ],
   "multilaterales": [
@@ -18571,6 +19027,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-18",
       "Artículo 18. Control y gestión de valores y activos fin"
+    ],
+    [
+      "BOE-A-2014-12588",
+      "title7",
+      "art-30",
+      "Artículo 30. Cooperación financiera."
+    ],
+    [
+      "BOE-A-2022-14630",
+      "title3",
+      "art-13",
+      "Artículo 13. Prevención y sensibilización en la Adminis"
     ]
   ],
   "mutualidades": [
@@ -19215,6 +19683,48 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-211",
       "Artículo 211. Grupos mutuales."
+    ],
+    [
+      "BOE-A-2006-16212",
+      "title1",
+      "art-9",
+      "Artículo 9. Comisión de prestaciones, aseguramiento y f"
+    ],
+    [
+      "BOE-A-2006-16212",
+      "title1",
+      "art-12",
+      "Artículo 12. Sistema de información sobre cartera de se"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito del orden jurisdiccional social."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencia territorial de los Juzgados de"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 40/1998, de 9 de dic"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-71",
+      "Artículo 71. Modificación de la Ley 30/1995, de 8 de no"
     ]
   ],
   "mutuamente": [
@@ -19445,6 +19955,36 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title7",
       "art-58",
       "Artículo 58. Cooperación institucional."
+    ],
+    [
+      "BOE-A-2008-745",
+      "title7",
+      "art-46",
+      "Artículo 46. Procedimientos de información y colaboraci"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title5",
+      "art-67",
+      "Artículo 67."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title5",
+      "art-68",
+      "Artículo 68."
+    ],
+    [
+      "BOE-A-2014-12588",
+      "title7",
+      "art-30",
+      "Artículo 30. Cooperación financiera."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title3",
+      "art-30",
+      "Artículo 30. Procesos acumulables."
     ]
   ],
   "mutua": [
@@ -20691,6 +21231,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-22",
       "Artículo 22. Escala de tropa."
+    ],
+    [
+      "BOE-A-2026-16173",
+      "title1",
+      "art-7",
+      "Artículo 7. Duración y modalidades del contrato de trab"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-85",
+      "Artículo 85. Integración en el Cuerpo de Profesores de "
     ]
   ],
   "multilateralidad": [
@@ -21043,6 +21595,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-32",
       "Artículo 32. Procedimiento de autorización y sus modifi"
+    ],
+    [
+      "BOE-A-2010-13563",
+      "title5",
+      "art-18",
+      "Artículo 18. Exención de la superación de la prueba de "
+    ],
+    [
+      "BOE-A-2010-13564",
+      "title5",
+      "art-26",
+      "Artículo 26. Requisitos de acceso de los deportistas de"
     ]
   ],
   "multiplex": [
@@ -21209,6 +21773,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-113",
       "Artículo 113. Cuantía del subsidio."
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "mutual": [
@@ -22497,6 +23067,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title7",
       "art-41",
       "Artículo 41. Sistema de garantías de origen para gases "
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title2",
+      "art-34",
+      "Artículo 34. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "multimedia": [
@@ -22907,6 +23483,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-101",
       "Artículo 101. Lesiones permanentes no invalidantes."
+    ],
+    [
+      "BOE-A-2022-14630",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-14630",
+      "title3",
+      "art-13",
+      "Artículo 13. Prevención y sensibilización en la Adminis"
+    ],
+    [
+      "BOE-A-2022-14630",
+      "title3",
+      "art-22",
+      "Artículo 22. Detección de casos de mutilación genital f"
     ]
   ],
   "mutualismo": [
@@ -23191,6 +23785,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title8",
       "art-141",
       "Artículo 141. Recursos y prescripción."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title42",
+      "art-1924",
+      "Artículo 1924."
     ]
   ],
   "multisectoriales": [
@@ -23609,6 +24209,30 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title9",
       "art-98",
       "Artículo 98. Bases y tipos de cotización a la Seguridad"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-22",
+      "Artículo 22. Tasa de aproximación."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-79",
+      "Artículo 79. Modificación de la Ley 27/1992, de 24 de n"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-92",
+      "Artículo 92. Declaración de urgente ocupación de determ"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
     ]
   ],
   "musical": [
@@ -23671,6 +24295,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
       "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
+    ],
+    [
+      "BOE-A-2026-16173",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "municipalizacion": [
@@ -24521,6 +25151,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-212",
       "Artículo 212. Situaciones adversas excepcionales y cont"
+    ],
+    [
+      "BOE-A-2014-12588",
+      "title3",
+      "art-15",
+      "Artículo 15. Objetivos."
+    ],
+    [
+      "BOE-A-2022-23046",
+      "title5",
+      "art-19",
+      "Artículo 19. Investigaciones de las instituciones de la"
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title5",
+      "art-56",
+      "Artículo 56. Accesibilidad de la materia biológica."
     ]
   ],
   "multimodalidad": [
@@ -24673,6 +25321,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-11",
       "Artículo 11. Competencias."
+    ],
+    [
+      "BOE-A-1987-9161",
+      "title7",
+      "art-66",
+      "Artículo 66."
     ]
   ],
   "mueble": [
@@ -24813,6 +25467,90 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title7",
       "art-74",
       "Artículo 74."
+    ],
+    [
+      "BOE-A-1992-17363",
+      "title3",
+      "art-8",
+      "Artículo 8. Conceptos."
+    ],
+    [
+      "BOE-A-1987-9161",
+      "title3",
+      "art-41",
+      "Artículo 41."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title18",
+      "art-461",
+      "Artículo 461."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title18",
+      "art-464",
+      "Artículo 464."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-486",
+      "Artículo 486."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title23",
+      "art-615",
+      "Artículo 615."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-632",
+      "Artículo 632."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-682",
+      "Artículo 682."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-875",
+      "Artículo 875."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title29",
+      "art-1473",
+      "Artículo 1473."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title31",
+      "art-1600",
+      "Artículo 1600."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title42",
+      "art-1926",
+      "Artículo 1926."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title43",
+      "art-1955",
+      "Artículo 1955."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
     ]
   ],
   "mutualista": [
@@ -25145,6 +25883,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-124",
       "Artículo 124. Deber particular de información en los se"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 40/1998, de 9 de dic"
     ]
   ],
   "mugeju": [
@@ -25201,6 +25945,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title9",
       "art-99",
       "Artículo 99. Cotización a las Mutualidades Generales de"
+    ],
+    [
+      "BOE-A-2006-16212",
+      "title1",
+      "art-9",
+      "Artículo 9. Comisión de prestaciones, aseguramiento y f"
     ]
   ],
   "mutilaciones": [
@@ -25367,6 +26117,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title9",
       "art-99",
       "Artículo 99. Cotización a las Mutualidades Generales de"
+    ],
+    [
+      "BOE-A-2006-16212",
+      "title1",
+      "art-9",
+      "Artículo 9. Comisión de prestaciones, aseguramiento y f"
     ]
   ],
   "multiplicara": [
@@ -25507,6 +26263,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-150",
       "Artículo 150. Módulo de riesgo de suscripción del segur"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-19",
+      "Artículo 19. Modificación de la Ley 34/1998, de 7 de oc"
     ]
   ],
   "mueran": [
@@ -25521,6 +26283,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-21",
       "Artículo 21. Indemnizaciones."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-499",
+      "Artículo 499."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-774",
+      "Artículo 774."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-775",
+      "Artículo 775."
     ]
   ],
   "multiplicada": [
@@ -25787,6 +26567,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-67",
       "Artículo 67. Fijación del colchón contra riesgos sistém"
+    ],
+    [
+      "BOE-A-1999-15353",
+      "title2",
+      "art-25",
+      "Artículo 25. Autorizaciones de venta con recargo."
     ]
   ],
   "mutagenicas": [
@@ -26299,6 +27085,36 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-6",
       "Artículo 6. Calificación sanitaria."
+    ],
+    [
+      "BOE-A-2017-12663",
+      "title3",
+      "art-32",
+      "Artículo 32. Cálculo de la cuantía de la ayuda."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title41",
+      "art-1906",
+      "Artículo 1906."
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title6",
+      "art-59",
+      "Artículo 59. Prohibición de explotación directa de la i"
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title6",
+      "art-61",
+      "Artículo 61. Límites generales y agotamiento del derech"
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title6",
+      "art-62",
+      "Artículo 62. Excepciones del ganadero y del agricultor."
     ]
   ],
   "multiplicados": [
@@ -27209,6 +28025,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-7",
       "Artículo 7. El Centro de Sistemas y Tecnologías de la I"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title7",
+      "art-85",
+      "Artículo 85. Celebración del juicio."
     ]
   ],
   "multiculturales": [
@@ -27327,6 +28149,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-4",
       "Artículo 4. Integración de los Impuestos sobre Sociedad"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
     ]
   ],
   "mutilados": [
@@ -27955,6 +28783,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-5",
       "Artículo 5. Ayudas directas al sector apícola."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title3",
+      "art-33",
+      "Artículo 33."
     ]
   ],
   "multidivisa": [
@@ -28385,6 +29219,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title8",
       "art-122",
       "Artículo 122. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2017-12663",
+      "title3",
+      "art-32",
+      "Artículo 32. Cálculo de la cuantía de la ayuda."
     ]
   ],
   "muchas": [
@@ -28413,6 +29253,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title8",
       "art-130",
       "Artículo 130. Definición y ámbito del servicio portuari"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title20",
+      "art-590",
+      "Artículo 590."
     ]
   ],
   "multiplicativa": [
@@ -28435,6 +29281,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-139",
       "Artículo 139 (3). Muestrarios conteniendo mercancías de"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
     ]
   ],
   "muestrarios": [
@@ -28519,6 +29371,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-81",
       "Artículo 81. Uso inapropiado de los acuerdos de garantí"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title15",
+      "art-378",
+      "Artículo 378."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1062",
+      "Artículo 1062."
     ]
   ],
   "multicultural": [
@@ -28659,6 +29523,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-46",
       "Artículo 46."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-889",
+      "Artículo 889."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title29",
+      "art-1497",
+      "Artículo 1497."
     ]
   ],
   "mular": [
@@ -28713,6 +29589,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
       "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
+    ],
+    [
+      "BOE-A-2013-3210",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "mutacion": [
@@ -29023,6 +29905,36 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-766",
+      "Artículo 766."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-882",
+      "Artículo 882."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-912",
+      "Artículo 912."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1055",
+      "Artículo 1055."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title37",
+      "art-1806",
+      "Artículo 1806."
     ]
   ],
   "multiculturalidad": [
@@ -29255,6 +30167,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-129",
       "Artículo 129. Obligación de auxilio."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title37",
+      "art-1804",
+      "Artículo 1804."
     ]
   ],
   "muda": [
@@ -29545,6 +30463,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-141",
       "Artículo 141. Provisión de gastos internos de liquidaci"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-101",
+      "Artículo 101. Modificación del texto refundido de la Le"
     ]
   ],
   "multinivel": [
@@ -29609,6 +30533,42 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-5",
       "Artículo 5. Medidas de control en colmenas."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-516",
+      "Artículo 516."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-759",
+      "Artículo 759."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-784",
+      "Artículo 784."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-816",
+      "Artículo 816."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-880",
+      "Artículo 880."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-982",
+      "Artículo 982."
     ]
   ],
   "multidisciplinaria": [
@@ -29633,6 +30593,118 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-7",
       "Artículo 7. Unidades de Tecnologías de la Información y"
+    ]
+  ],
+  "murallas": [
+    [
+      "BOE-A-1889-4763",
+      "title14",
+      "art-339",
+      "Artículo 339."
+    ]
+  ],
+  "muriere": [
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-639",
+      "Artículo 639."
+    ]
+  ],
+  "mueren": [
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-814",
+      "Artículo 814."
+    ]
+  ],
+  "mugrones": [
+    [
+      "BOE-A-1889-4763",
+      "title32",
+      "art-1656",
+      "Artículo 1656."
+    ]
+  ],
+  "muletas": [
+    [
+      "BOE-A-2007-6239",
+      "title2",
+      "art-8",
+      "Artículo 8. Configuración de los puestos de atención."
+    ]
+  ],
+  "musulmanes": [
+    [
+      "BOE-A-1992-24855",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-1992-24855",
+      "title1",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-1992-24855",
+      "title1",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-1992-24855",
+      "title1",
+      "art-12",
+      "Artículo 12."
+    ],
+    [
+      "BOE-A-1992-24855",
+      "title1",
+      "art-14",
+      "Artículo 14."
+    ]
+  ],
+  "muharram": [
+    [
+      "BOE-A-1992-24855",
+      "title1",
+      "art-12",
+      "Artículo 12."
+    ]
+  ],
+  "musel": [
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-79",
+      "Artículo 79. Modificación de la Ley 27/1992, de 24 de n"
+    ]
+  ],
+  "muga": [
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
+    ]
+  ],
+  "multiplicaciones": [
+    [
+      "BOE-A-2015-8328",
+      "title6",
+      "art-61",
+      "Artículo 61. Límites generales y agotamiento del derech"
+    ]
+  ],
+  "munich": [
+    [
+      "BOE-A-2015-8328",
+      "title14",
+      "art-151",
+      "Artículo 151. Ámbito de aplicación."
     ]
   ]
 };

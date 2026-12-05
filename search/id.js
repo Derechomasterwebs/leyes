@@ -2165,6 +2165,30 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title14",
       "art-127",
       "Artículo 127. Nombramiento, duración del nombramiento y"
+    ],
+    [
+      "BOE-A-2007-13409",
+      "title4",
+      "art-26",
+      "Artículo 26. Acción protectora."
+    ],
+    [
+      "BOE-A-2011-14252",
+      "title6",
+      "art-39",
+      "Artículo 39. Cláusula de salvaguardia."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-158",
+      "Artículo 158. Iniciación por la autoridad laboral."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title16",
+      "art-241",
+      "Artículo 241. Tutela ejecutiva."
     ]
   ],
   "identicas": [
@@ -2473,6 +2497,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-69",
       "Artículo 69. Configuración del capital de solvencia obl"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title3",
+      "art-28",
+      "Artículo 28. Acumulación de procesos seguidos ante el m"
+    ],
+    [
+      "BOE-A-2026-15030",
+      "title6",
+      "art-50",
+      "Artículo 50. Votación."
     ]
   ],
   "identificara": [
@@ -2901,6 +2937,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-23",
       "Artículo 23. Solicitud de autorización judicial para la"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-685",
+      "Artículo 685."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-151",
+      "Artículo 151. Tramitación."
     ]
   ],
   "identificados": [
@@ -3743,6 +3791,42 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-11",
       "Artículo 11. Asientos registrales y hoja electrónica re"
+    ],
+    [
+      "BOE-A-2026-15460",
+      "title7",
+      "art-23",
+      "Artículo 23. Plan de Actuaciones."
+    ],
+    [
+      "BOE-A-2003-19801",
+      "title2",
+      "art-17",
+      "Artículo 17. Agrupaciones para la utilización compartid"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title9",
+      "art-194",
+      "Artículo 194."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title18",
+      "art-465",
+      "Artículo 465."
+    ],
+    [
+      "BOE-A-2007-21089",
+      "title1",
+      "art-5",
+      "Artículo 5. Especialidades de las Elecciones a Cortes G"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title11",
+      "art-196",
+      "Artículo 196. Escrito de interposición."
     ]
   ],
   "identificaran": [
@@ -4201,6 +4285,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-96",
       "Artículo 96. Libros y registros contables de las entida"
+    ],
+    [
+      "BOE-A-2011-14252",
+      "title2",
+      "art-10",
+      "Artículo 10. Identificación de los agentes económicos."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title4",
+      "art-60",
+      "Artículo 60. Habilitación a la Administración General d"
     ]
   ],
   "identificar": [
@@ -5657,6 +5753,78 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title12",
       "art-112",
       "Artículo 112. Principios rectores de acceso al empleo p"
+    ],
+    [
+      "BOE-A-2021-18141",
+      "title2",
+      "art-2",
+      "Artículo 2. Identificación del título de Técnico Deport"
+    ],
+    [
+      "BOE-A-2010-13561",
+      "title2",
+      "art-3",
+      "Artículo 3. Identificación del título de Técnico Deport"
+    ],
+    [
+      "BOE-A-2010-13563",
+      "title2",
+      "art-2",
+      "Artículo 2. Identificación del título de Técnico Deport"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-696",
+      "Artículo 696."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-707",
+      "Artículo 707."
+    ],
+    [
+      "BOE-A-2015-12778",
+      "title2",
+      "art-2",
+      "Artículo 2. Identificación de los títulos de Técnico De"
+    ],
+    [
+      "BOE-A-2013-10218",
+      "title2",
+      "art-2",
+      "Artículo 2. Identificación del título de Técnico Deport"
+    ],
+    [
+      "BOE-A-2011-12721",
+      "title2",
+      "art-2",
+      "Artículo 2. Identificación del título de Técnico Deport"
+    ],
+    [
+      "BOE-A-2015-12777",
+      "title2",
+      "art-2",
+      "Artículo 2. Identificación del título de Técnico Deport"
+    ],
+    [
+      "BOE-A-2010-13564",
+      "title2",
+      "art-2",
+      "Artículo 2. Identificación de los títulos de Técnico De"
+    ],
+    [
+      "BOE-A-2011-12632",
+      "title2",
+      "art-2",
+      "Artículo 2. Identificación del título de Técnico Deport"
+    ],
+    [
+      "BOE-A-2026-15030",
+      "title6",
+      "art-50",
+      "Artículo 50. Votación."
     ]
   ],
   "identificadas": [
@@ -6289,6 +6457,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-22",
       "Artículo 22. Resolución del procedimiento."
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-30",
+      "Artículo 30. Normas."
     ]
   ],
   "identidad": [
@@ -7469,6 +7643,24 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title5",
       "art-60",
       "Artículo 60. Regla general de identificación y firma."
+    ],
+    [
+      "BOE-A-2018-13186",
+      "title4",
+      "art-12",
+      "Artículo 12. Procedimiento para presentar las declaraci"
+    ],
+    [
+      "BOE-A-2014-12588",
+      "title3",
+      "art-16",
+      "Artículo 16. Funciones de la Administración General del"
+    ],
+    [
+      "BOE-A-2014-12588",
+      "title7",
+      "art-30",
+      "Artículo 30. Cooperación financiera."
     ]
   ],
   "idioma": [
@@ -7915,6 +8107,60 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-13",
       "Artículo 13. Datos del servicio objeto de inscripción."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-681",
+      "Artículo 681."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-688",
+      "Artículo 688."
+    ],
+    [
+      "BOE-A-2022-14630",
+      "title3",
+      "art-9",
+      "Artículo 9. Campañas institucionales de prevención e in"
+    ],
+    [
+      "BOE-A-2022-14630",
+      "title5",
+      "art-35",
+      "Artículo 35. Servicios de asistencia integral especiali"
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title5",
+      "art-24",
+      "Artículo 24. Fecha de presentación."
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title5",
+      "art-31",
+      "Artículo 31. Reivindicación de la prioridad."
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title14",
+      "art-152",
+      "Artículo 152. Presentación de solicitudes de patente eu"
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title14",
+      "art-170",
+      "Artículo 170. Publicación de la solicitud internacional"
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title14",
+      "art-172",
+      "Artículo 172. Efectos de una patente concedida sobre la"
     ]
   ],
   "identico": [
@@ -8349,6 +8595,42 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-42",
       "Artículo 42. Tramitación de la información pública."
+    ],
+    [
+      "BOE-A-1991-13211",
+      "title1",
+      "art-5",
+      "Art. 5.º Nombramiento por el sistema proporcional."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title3",
+      "art-25",
+      "Artículo 25. Requisitos de la acumulación objetiva y su"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title7",
+      "art-86-bis",
+      "Artículo 86 bis. Procedimiento testigo."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title7",
+      "art-101",
+      "Artículo 101. Proceso monitorio."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-160",
+      "Artículo 160. Celebración del juicio y sentencia."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-102",
+      "Artículo 102. Modificación del texto refundido de la Le"
     ]
   ],
   "identificativos": [
@@ -8897,6 +9179,72 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-6",
       "Artículo 6. Instrucción."
+    ],
+    [
+      "BOE-A-2018-13186",
+      "title3",
+      "art-8",
+      "Artículo 8. Subsanación de las declaraciones y causas d"
+    ],
+    [
+      "BOE-A-1999-15353",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen jurídico de la fabricación de labor"
+    ],
+    [
+      "BOE-A-1999-15353",
+      "title1",
+      "art-10",
+      "Artículo 10. Publicidad y promoción de labores del taba"
+    ],
+    [
+      "BOE-A-1999-15353",
+      "title3",
+      "art-57",
+      "Artículo 57. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-15353",
+      "title3",
+      "art-61",
+      "Artículo 61. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-12588",
+      "title6",
+      "art-26",
+      "Artículo 26. Las Comisiones de Coordinación."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-149",
+      "Artículo 149. Requisitos de la demanda."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title13",
+      "art-221",
+      "Artículo 221. Forma y contenido del escrito de preparac"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title16",
+      "art-239",
+      "Artículo 239. Solicitud de ejecución."
+    ],
+    [
+      "BOE-A-2022-23046",
+      "title5",
+      "art-17",
+      "Artículo 17. Sistema de reporte a efectos del informe a"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-98",
+      "Artículo 98. Juicio de suficiencia de la representación"
     ]
   ],
   "identificativo": [
@@ -9067,6 +9415,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-38",
       "Artículo 38. Responsabilidad por incumplimientos."
+    ],
+    [
+      "BOE-A-1999-15353",
+      "title2",
+      "art-38",
+      "Artículo 38. Instalaciones."
     ]
   ],
   "ideas": [
@@ -9599,6 +9953,24 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title5",
       "art-60",
       "Artículo 60. Regla general de identificación y firma."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-686",
+      "Artículo 686."
+    ],
+    [
+      "BOE-A-2022-23046",
+      "title5",
+      "art-19",
+      "Artículo 19. Investigaciones de las instituciones de la"
+    ],
+    [
+      "BOE-A-2026-15030",
+      "title3",
+      "art-9",
+      "Artículo 9. Derechos de los miembros."
     ]
   ],
   "idoneos": [
@@ -9865,6 +10237,48 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-29",
       "Artículo 29. Identificación de los ciudadanos y ciudada"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title8",
+      "art-176",
+      "Artículo 176."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-697",
+      "Artículo 697."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-700",
+      "Artículo 700."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-707",
+      "Artículo 707."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-716",
+      "Artículo 716."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-722",
+      "Artículo 722."
+    ],
+    [
+      "BOE-A-2024-11776",
+      "title1",
+      "art-2",
+      "Artículo 2. Exclusiones."
     ]
   ],
   "identica": [
@@ -10437,6 +10851,66 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-127",
       "Artículo 127. Publicidad."
+    ],
+    [
+      "BOE-A-1999-15353",
+      "title2",
+      "art-46",
+      "Artículo 46. Ejercicio del derecho a la transmisión de "
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title3",
+      "art-26",
+      "Artículo 26. Supuestos especiales de acumulación de acc"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-178",
+      "Artículo 178. No acumulación con acciones de otra natur"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title13",
+      "art-219",
+      "Artículo 219. Finalidad del recurso. Legitimación del M"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title16",
+      "art-247-bis",
+      "Artículo 247 bis. Extensión de efectos."
+    ],
+    [
+      "BOE-A-2024-11776",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito objetivo."
+    ],
+    [
+      "BOE-A-2024-11776",
+      "title2",
+      "art-4",
+      "Artículo 4. Efectos sobre la responsabilidad penal."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 40/1998, de 9 de dic"
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title2",
+      "art-5",
+      "Artículo 5. Excepciones a la patentabilidad."
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title6",
+      "art-59",
+      "Artículo 59. Prohibición de explotación directa de la i"
     ]
   ],
   "identificada": [
@@ -10679,6 +11153,36 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-57",
       "Artículo 57. Responsabilidad por infracciones."
+    ],
+    [
+      "BOE-A-2026-15460",
+      "title7",
+      "art-23",
+      "Artículo 23. Plan de Actuaciones."
+    ],
+    [
+      "BOE-A-2018-13186",
+      "title4",
+      "art-10",
+      "Artículo 10. Objeto y publicidad del Registro de Activi"
+    ],
+    [
+      "BOE-A-2007-21089",
+      "title1",
+      "art-5",
+      "Artículo 5. Especialidades de las Elecciones a Cortes G"
+    ],
+    [
+      "BOE-A-2022-23046",
+      "title5",
+      "art-19",
+      "Artículo 19. Investigaciones de las instituciones de la"
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title7",
+      "art-72",
+      "Artículo 72. Presupuestos de la indemnización de daños "
     ]
   ],
   "identificativa": [
@@ -10855,6 +11359,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-138",
       "Artículo 138. Inscripción en el Registro Territorial."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-98",
+      "Artículo 98. Juicio de suficiencia de la representación"
     ]
   ],
   "idoneo": [
@@ -11025,6 +11535,30 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-48",
       "Artículo 48. Régimen de intervención."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title10",
+      "art-214",
+      "Artículo 214."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title12",
+      "art-295",
+      "Artículo 295."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title4",
+      "art-56",
+      "Artículo 56. Comunicaciones fuera de la oficina judicia"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title5",
+      "art-66",
+      "Artículo 66. Consecuencias de la no asistencia al acto "
     ]
   ],
   "ideologicas": [
@@ -11409,6 +11943,42 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title7",
       "art-83",
       "Artículo 83. Datos automáticamente procesables."
+    ],
+    [
+      "BOE-A-2003-19801",
+      "title2",
+      "art-14",
+      "Artículo 14. Terrenos."
+    ],
+    [
+      "BOE-A-2003-19801",
+      "title2",
+      "art-21",
+      "Artículo 21. Solicitud de la autorización de apertura y"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title8",
+      "art-154",
+      "Artículo 154."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title8",
+      "art-176-bis",
+      "Artículo 176 bis."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-142",
+      "Artículo 142. Documentación en procesos por accidente d"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title13",
+      "art-219",
+      "Artículo 219. Finalidad del recurso. Legitimación del M"
     ]
   ],
   "identifique": [
@@ -11777,6 +12347,42 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-14",
       "Artículo 14. Requerimiento previo."
+    ],
+    [
+      "BOE-A-2003-19801",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligaciones del personal directivo."
+    ],
+    [
+      "BOE-A-2003-19801",
+      "title2",
+      "art-9",
+      "Artículo 9. Obligaciones de los profesores."
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-12",
+      "Artículo 12. Requisitos de las empresas frigoristas."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-78",
+      "Artículo 78. Modificación de la Ley 8/1972, de 10 de ma"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-114",
+      "Artículo 114. Constatación fehaciente de hechos relacio"
+    ],
+    [
+      "BOE-A-2026-14113",
+      "title1",
+      "articulo-unico-regimen-aplicable-a-los-contratos-de-relevo-e",
+      "Artículo único. Régimen aplicable a los contratos de re"
     ]
   ],
   "identificable": [
@@ -11899,6 +12505,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title5",
       "art-181",
       "Artículo 181. Informe sobre la situación financiera y d"
+    ],
+    [
+      "BOE-A-2007-6239",
+      "title2",
+      "art-4",
+      "Artículo 4. Ubicación de las Oficinas de Atención al Ci"
     ]
   ],
   "idiomas": [
@@ -12171,6 +12783,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-13",
       "Artículo 13. Datos del servicio objeto de inscripción."
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title14",
+      "art-152",
+      "Artículo 152. Presentación de solicitudes de patente eu"
     ]
   ],
   "idea": [
@@ -12253,6 +12871,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-19",
       "Artículo 19. Renovación."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title13",
+      "art-224",
+      "Artículo 224. Contenido del escrito de interposición de"
     ]
   ],
   "identificadores": [
@@ -12345,6 +12969,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title13",
       "art-123",
       "Artículo 123. Cuantía y particularidades que afectan al"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-100",
+      "Artículo 100. Modificación del texto refundido de la Le"
     ]
   ],
   "identificador": [
@@ -12539,6 +13169,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-30",
       "Artículo 30. Procedimiento a seguir al inicio de la cir"
+    ],
+    [
+      "BOE-A-2014-12588",
+      "title8",
+      "art-33",
+      "Artículo 33. Integración de usos y actividades locales."
     ]
   ],
   "identificables": [
@@ -13225,6 +13861,36 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-14",
       "Artículo 14. Dirección de prevención, estudios y estadí"
+    ],
+    [
+      "BOE-A-2010-13561",
+      "title3",
+      "art-8",
+      "Artículo 8. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title11",
+      "art-200",
+      "Artículo 200. Inadmisión del recurso."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-30",
+      "Artículo 30. Modificación de la Ley 230/1963, de 28 de "
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title4",
+      "art-68",
+      "Artículo 68. Modificaciones de la Ley 30/1992, de Régim"
     ]
   ],
   "identifica": [
@@ -13593,6 +14259,36 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title5",
       "art-108",
       "Artículo 108. Remuneración variable."
+    ],
+    [
+      "BOE-A-2026-15460",
+      "title4",
+      "art-8",
+      "Artículo 8. Requisitos."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title5",
+      "art-103",
+      "Artículo 103."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title12",
+      "art-276",
+      "Artículo 276."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title16",
+      "art-253",
+      "Artículo 253. Intervención en la ejecución del Fondo de"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title16",
+      "art-261",
+      "Artículo 261. Tasación de los bienes embargados."
     ]
   ],
   "ideales": [
@@ -13871,6 +14567,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios rectores y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-14630",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores."
+    ],
+    [
+      "BOE-A-2022-14630",
+      "title5",
+      "art-34",
+      "Artículo 34. Derecho a la información."
     ]
   ],
   "ideologica": [
@@ -14019,6 +14727,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "articulo-cincuenta-y-siete",
       "Artículo cincuenta y siete."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title7",
+      "art-80",
+      "Artículo 80. Forma y contenido de la demanda."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title7",
+      "art-89",
+      "Artículo 89. Documentación del acto de juicio."
     ]
   ],
   "ideacion": [
@@ -14263,6 +14983,14 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-60",
       "Artículo 60. Nuevas actuaciones en relación con el cost"
+    ]
+  ],
+  "idu": [
+    [
+      "BOE-A-1992-24855",
+      "title1",
+      "art-12",
+      "Artículo 12."
     ]
   ]
 };

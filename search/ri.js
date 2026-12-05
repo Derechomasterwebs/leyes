@@ -151,6 +151,24 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title24",
       "art-20-4",
       "Artículo 20. Perímetros de protección."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title15",
+      "art-368",
+      "Artículo 368."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title23",
+      "art-617",
+      "Artículo 617."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
     ]
   ],
   "rias": [
@@ -263,6 +281,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-6",
       "Artículo 6. De los presupuestos de los Entes referidos "
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-79",
+      "Artículo 79. Modificación de la Ley 27/1992, de 24 de n"
     ]
   ],
   "rios": [
@@ -709,6 +733,54 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-22",
       "Artículo 22. Competencias profesionales, personales y s"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title14",
+      "art-339",
+      "Artículo 339."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title15",
+      "art-366",
+      "Artículo 366."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title15",
+      "art-370",
+      "Artículo 370."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title15",
+      "art-371",
+      "Artículo 371."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title15",
+      "art-373",
+      "Artículo 373."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title17",
+      "art-407",
+      "Artículo 407."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title20",
+      "art-553",
+      "Artículo 553."
+    ],
+    [
+      "BOE-A-2011-12632",
+      "title3",
+      "art-13",
+      "Artículo 13. Entorno profesional, laboral y deportivo d"
     ]
   ],
   "riesgo": [
@@ -1771,6 +1843,30 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title4",
       "art-21",
       "Artículo 21. Registros."
+    ],
+    [
+      "BOE-A-2024-3792",
+      "title1",
+      "art-17",
+      "Artículo 17. Administración territorial de Economía y H"
+    ],
+    [
+      "BOE-A-2018-13186",
+      "title4",
+      "art-10",
+      "Artículo 10. Objeto y publicidad del Registro de Activi"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-19",
+      "Artículo 19. Modificación de la Ley 34/1998, de 7 de oc"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-22",
+      "Artículo 22. Tasa de aproximación."
     ]
   ],
   "rinones": [
@@ -2833,6 +2929,42 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title7",
       "art-81",
       "Artículo 81. Del Portal de datos de la Administración d"
+    ],
+    [
+      "BOE-A-2026-16550",
+      "title2",
+      "art-4",
+      "Artículo 4. Principios de actuación."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title34",
+      "art-1726",
+      "Artículo 1726."
+    ],
+    [
+      "BOE-A-2011-14252",
+      "title5",
+      "art-33",
+      "Artículo 33. Obligaciones operativas de los organismos "
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title12",
+      "art-210",
+      "Artículo 210. Interposición del recurso."
+    ],
+    [
+      "BOE-A-2022-23046",
+      "title4",
+      "art-13",
+      "Artículo 13. Anticipo de fondos a los organismos pagado"
+    ],
+    [
+      "BOE-A-2022-23046",
+      "title4",
+      "art-14",
+      "Artículo 14. Comunicaciones financieras."
     ]
   ],
   "ritmo": [
@@ -2961,6 +3093,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-15",
       "Artículo 15. Calificación de utilidad pública de la luc"
+    ],
+    [
+      "BOE-A-2010-13561",
+      "title3",
+      "art-8",
+      "Artículo 8. Competencias profesionales, personales y so"
     ]
   ],
   "rigen": [
@@ -3653,6 +3791,30 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title6",
       "art-217",
       "Artículo 217. Intervención en la liquidación."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title14",
+      "art-342",
+      "Artículo 342."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title26",
+      "art-1187",
+      "Artículo 1187."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1337",
+      "Artículo 1337."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title12",
+      "art-207",
+      "Artículo 207. Motivos del recurso de casación."
     ]
   ],
   "rige": [
@@ -4231,6 +4393,72 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-126",
       "Artículo 126. Deber particular de información en los se"
+    ],
+    [
+      "BOE-A-1992-17363",
+      "title3",
+      "art-19",
+      "Artículo 19. Infraestructura de la calidad."
+    ],
+    [
+      "BOE-A-1987-9161",
+      "title2",
+      "art-1",
+      "Artículo 1.º"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title16",
+      "art-396",
+      "Artículo 396."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title17",
+      "art-412",
+      "Artículo 412."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title23",
+      "art-610",
+      "Artículo 610."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-919",
+      "Artículo 919."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-979",
+      "Artículo 979."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title33",
+      "art-1708",
+      "Artículo 1708."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title43",
+      "art-1974",
+      "Artículo 1974."
+    ],
+    [
+      "BOE-A-2026-15030",
+      "title2",
+      "art-2",
+      "Artículo 2. Fines y funciones."
+    ],
+    [
+      "BOE-A-2026-15030",
+      "title2",
+      "art-4",
+      "Artículo 4. Régimen jurídico y ámbito territorial."
     ]
   ],
   "rijan": [
@@ -4509,6 +4737,24 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-14",
       "Artículo 14. Dirección de prevención, estudios y estadí"
+    ],
+    [
+      "BOE-A-2026-16550",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title4",
+      "art-67",
+      "Artículo 67. Régimen Jurídico de la Sociedad Estatal pa"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-101",
+      "Artículo 101. Modificación del texto refundido de la Le"
     ]
   ],
   "riego": [
@@ -5069,6 +5315,24 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
       "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title20",
+      "art-562",
+      "Artículo 562."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-92",
+      "Artículo 92. Declaración de urgente ocupación de determ"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
     ]
   ],
   "rinde": [
@@ -5277,6 +5541,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title7",
       "art-76",
       "Artículo 76. Localización y servicios."
+    ],
+    [
+      "BOE-A-2026-16550",
+      "title5",
+      "art-16",
+      "Artículo 16. Régimen económico y patrimonial."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title1",
+      "art-9",
+      "Artículo 9."
     ]
   ],
   "rite": [
@@ -5321,6 +5597,60 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-9",
       "Artículo 9. Empresas habilitadas."
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-9",
+      "Artículo 9. Profesionales habilitados."
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-10",
+      "Artículo 10. Empresas frigoristas."
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-11",
+      "Artículo 11. Ámbito de actuación de las empresas frigor"
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-13",
+      "Artículo 13. Obligaciones de las empresas frigoristas."
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-14",
+      "Artículo 14. Obligaciones específicas de las empresas i"
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-20",
+      "Artículo 20. Diseño y ejecución de las Instalaciones fr"
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-21",
+      "Artículo 21. Comunicación de instalaciones"
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-22",
+      "Artículo 22. Mantenimiento."
     ]
   ],
   "riegos": [
@@ -5803,6 +6133,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-84",
       "Artículo 84. Prevenciones generales en la fabricación d"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title14",
+      "art-339",
+      "Artículo 339."
     ]
   ],
   "riadas": [
@@ -5919,6 +6255,30 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title22",
       "art-44-2",
       "Artículo 44. Medidas y normas a cumplir por las actuaci"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title14",
+      "art-339",
+      "Artículo 339."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title15",
+      "art-366",
+      "Artículo 366."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title20",
+      "art-553",
+      "Artículo 553."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title20",
+      "art-554",
+      "Artículo 554."
     ]
   ],
   "rio": [
@@ -6455,6 +6815,54 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title6",
       "art-146",
       "Artículo 146. Señales de indicación. Objeto y tipos."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title14",
+      "art-334",
+      "Artículo 334."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title15",
+      "art-368",
+      "Artículo 368."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title15",
+      "art-372",
+      "Artículo 372."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title15",
+      "art-373",
+      "Artículo 373."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title15",
+      "art-374",
+      "Artículo 374."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title20",
+      "art-554",
+      "Artículo 554."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-92",
+      "Artículo 92. Declaración de urgente ocupación de determ"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
     ]
   ],
   "riberenos": [
@@ -6487,6 +6895,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title31",
       "art-59-2",
       "Artículo 59. Medidas relativas al control de la expansi"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title15",
+      "art-370",
+      "Artículo 370."
     ]
   ],
   "rigurosos": [
@@ -6555,6 +6969,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title43",
       "art-33-12",
       "Artículo 33. Criterios para el diseño de las instalacio"
+    ],
+    [
+      "BOE-A-2026-15030",
+      "title7",
+      "art-54",
+      "Artículo 54. Turno para las actuaciones profesionales s"
     ]
   ],
   "rieles": [
@@ -6733,6 +7153,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-4",
       "Artículo 4. Principios generales."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title34",
+      "art-1713",
+      "Artículo 1713."
     ]
   ],
   "ritmos": [
@@ -6851,6 +7277,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-8",
       "Artículo 8."
+    ],
+    [
+      "BOE-A-1992-24855",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-1992-24855",
+      "title1",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "riia": [
@@ -6921,6 +7359,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-22",
       "Artículo 22. Reglas de difusión de comunicaciones comer"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 40/1998, de 9 de dic"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-24",
+      "Artículo 24. Tasas fiscales."
     ]
   ],
   "rinda": [
@@ -6935,6 +7385,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title5",
       "art-48",
       "Artículo 48. Justificación anual de la subvención."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title12",
+      "art-265",
+      "Artículo 265."
     ]
   ],
   "ribadeo": [
@@ -7125,6 +7581,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title7",
       "art-89",
       "Artículo 89. Porcentajes definitivos de participación d"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
     ]
   ],
   "rico": [
@@ -7343,6 +7805,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-4",
       "Artículo 4. Criterios de sostenibilidad aplicables a la"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-964",
+      "Artículo 964."
     ]
   ],
   "ricas": [
@@ -7435,6 +7903,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title15",
       "art-14-4",
       "Artículo 14. Otras reservas."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
     ]
   ],
   "riegue": [
@@ -7451,6 +7925,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title15",
       "art-12-7",
       "Artículo 12. Orden de preferencia entre diferentes usos"
+    ],
+    [
+      "BOE-A-1987-9161",
+      "title2",
+      "art-4",
+      "Artículo 4.º"
     ]
   ],
   "ribarroja": [
@@ -7467,6 +7947,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title15",
       "art-25-11",
       "Artículo 25. Sistema Vinalopó-Alacantí."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
     ]
   ],
   "riberena": [
@@ -7549,6 +8035,46 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title5",
       "art-67",
       "Artículo 67. Hecho imponible y cuantías."
+    ]
+  ],
+  "rito": [
+    [
+      "BOE-A-1992-24855",
+      "title1",
+      "art-9",
+      "Artículo 9."
+    ]
+  ],
+  "rizado": [
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ]
+  ],
+  "ripia": [
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ]
+  ],
+  "rizadas": [
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ]
+  ],
+  "rialb": [
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-92",
+      "Artículo 92. Declaración de urgente ocupación de determ"
     ]
   ]
 };

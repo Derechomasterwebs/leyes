@@ -113,6 +113,12 @@ window.BOE_SEARCH_SHARDS["ze"] = {
       "title22",
       "art-36-3",
       "Artículo 36. Medidas relativas a los usos del agua, del"
+    ],
+    [
+      "BOE-A-2008-745",
+      "title7",
+      "art-41",
+      "Artículo 41. Constitución de entidades ZEC con anterior"
     ]
   ],
   "zee": [

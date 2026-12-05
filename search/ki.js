@@ -79,6 +79,12 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title2",
       "art-61",
       "Artículo 61. Porcentajes de pérdidas."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
     ]
   ],
   "kilogramos": [
@@ -897,6 +903,12 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title2",
       "art-116",
       "Artículo 116. Porcentajes de pérdidas admisibles en los"
+    ],
+    [
+      "BOE-A-1999-15353",
+      "title2",
+      "art-42",
+      "Artículo 42. Abastecimiento de labores y efectos."
     ]
   ],
   "kioto": [
@@ -1053,6 +1065,18 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title7",
       "art-83",
       "Artículo 83. Subvenciones a las Entidades locales por s"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-14",
+      "Artículo 14. Modificación del artículo 73 de la Ley 11/"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-80",
+      "Artículo 80. Modificación de la Ley 16/1987, de 30 de j"
     ]
   ],
   "kilotoneladas": [
@@ -1107,6 +1131,12 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title11",
       "art-58",
       "Artículo 58. Cuantías."
+    ],
+    [
+      "BOE-A-1999-15353",
+      "title1",
+      "art-11",
+      "Artículo 11. Actividades promocionales."
     ]
   ],
   "kindelan": [
@@ -1131,6 +1161,12 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title2",
       "art-4",
       "Artículo 4. Especializaciones de los títulos Técnico De"
+    ],
+    [
+      "BOE-A-2010-13564",
+      "title2",
+      "art-5",
+      "Artículo 5. Especializaciones de los títulos de Técnico"
     ]
   ],
   "kirchner": [
@@ -1167,6 +1203,30 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title2",
       "art-116",
       "Artículo 116. Porcentajes de pérdidas admisibles en los"
+    ]
+  ],
+  "kilometraje": [
+    [
+      "BOE-A-2003-19801",
+      "title2",
+      "art-40",
+      "Artículo 40. Fichas del alumno."
+    ]
+  ],
+  "kit": [
+    [
+      "BOE-A-2011-14252",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "kilohercio": [
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-14",
+      "Artículo 14. Modificación del artículo 73 de la Ley 11/"
     ]
   ]
 };

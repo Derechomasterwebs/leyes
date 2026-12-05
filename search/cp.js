@@ -134,5 +134,49 @@ window.BOE_SEARCH_SHARDS["cp"] = {
       "art-3",
       "Artículo 3. Definiciones."
     ]
+  ],
+  "cpe": [
+    [
+      "BOE-A-2015-8328",
+      "title14",
+      "art-151",
+      "Artículo 151. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title14",
+      "art-152",
+      "Artículo 152. Presentación de solicitudes de patente eu"
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title14",
+      "art-153",
+      "Artículo 153. Valor de la solicitud de patente europea "
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title14",
+      "art-154",
+      "Artículo 154. Derechos conferidos por la solicitud de p"
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title14",
+      "art-158",
+      "Artículo 158. Transformación de la solicitud de patente"
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title14",
+      "art-159",
+      "Artículo 159. Transformación de la solicitud de patente"
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title14",
+      "art-161",
+      "Artículo 161. Anualidades."
+    ]
   ]
 };

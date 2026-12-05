@@ -45,6 +45,18 @@ window.BOE_SEARCH_SHARDS["ye"] = {
       "title3",
       "art-43",
       "Artículo 43. Garantía financiera o equivalente para el "
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-476",
+      "Artículo 476."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
     ]
   ],
   "yendo": [
@@ -89,6 +101,12 @@ window.BOE_SEARCH_SHARDS["ye"] = {
       "title26",
       "art-11-12",
       "Artículo 11. Asignación y reserva de recursos."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-92",
+      "Artículo 92. Declaración de urgente ocupación de determ"
     ]
   ],
   "yegua": [
@@ -97,6 +115,22 @@ window.BOE_SEARCH_SHARDS["ye"] = {
       "title2",
       "art-16",
       "Artículo 16. Plazos de identificación."
+    ]
+  ],
+  "yermo": [
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-515",
+      "Artículo 515."
+    ]
+  ],
+  "yerba": [
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
     ]
   ]
 };

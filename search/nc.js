@@ -104,5 +104,13 @@ window.BOE_SEARCH_SHARDS["nc"] = {
       "art-25-2",
       "Artículo 25. Vertidos procedentes de industrias y de zo"
     ]
+  ],
+  "nc22": [
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación de las Leyes 20/1991, de 7 de"
+    ]
   ]
 };

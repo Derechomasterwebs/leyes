@@ -30,5 +30,13 @@ window.BOE_SEARCH_SHARDS["rg"] = {
       "art-97",
       "Artículo 97. Circulación."
     ]
+  ],
+  "rgseaa": [
+    [
+      "BOE-A-2017-12663",
+      "title3",
+      "art-28",
+      "Artículo 28. Requisitos para optar a la ayuda."
+    ]
   ]
 };

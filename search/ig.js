@@ -3813,6 +3813,24 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title1",
       "art-15",
       "Artículo 15. Dirección General de Libertad Religiosa."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title5",
+      "art-60",
+      "Artículo 60."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-746",
+      "Artículo 746."
+    ],
+    [
+      "BOE-A-1992-24855",
+      "title1",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "iguale": [
@@ -4101,6 +4119,54 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title1",
       "art-15",
       "Artículo 15. Dirección General de Libertad Religiosa."
+    ],
+    [
+      "BOE-A-1987-9161",
+      "title2",
+      "art-4",
+      "Artículo 4.º"
+    ],
+    [
+      "BOE-A-1987-9161",
+      "title2",
+      "art-5",
+      "Artículo 5.º"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title3",
+      "art-38",
+      "Artículo 38"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title5",
+      "art-60",
+      "Artículo 60."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title5",
+      "art-63",
+      "Artículo 63."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-747",
+      "Artículo 747."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-752",
+      "Artículo 752."
+    ],
+    [
+      "BOE-A-2007-13409",
+      "title5",
+      "art-38-ter",
+      "Artículo 38 ter. Reducciones en la cotización a la Segu"
     ]
   ],
   "ignorancia": [
@@ -4121,6 +4187,36 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title2",
       "art-6",
       "Artículo 6. La seguridad como un proceso integral."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title1",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-705",
+      "Artículo 705."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-715",
+      "Artículo 715."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title29",
+      "art-1495",
+      "Artículo 1495."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title38",
+      "art-1819",
+      "Artículo 1819."
     ]
   ],
   "igualitaria": [
@@ -4265,6 +4361,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title5",
       "art-113",
       "Art. 113. Emergencias."
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-28",
+      "Artículo 28. Señalizaciones."
     ]
   ],
   "igualacion": [
@@ -4313,6 +4415,18 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title1",
       "articulo-decimoquinto-modificacion-de-la-ley-1-2000-de-7-de-",
       "Artículo decimoquinto. Modificación de la Ley 1/2000, d"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title1",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title15",
+      "art-352",
+      "Artículo 352."
     ]
   ],
   "iguala": [
@@ -4373,6 +4487,30 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title26",
       "art-747",
       "Artículo 747. Cumplimiento a favor del deudor."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-796",
+      "Artículo 796."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-862",
+      "Artículo 862."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title26",
+      "art-1126",
+      "Artículo 1126."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title36",
+      "art-1778",
+      "Artículo 1778."
     ]
   ],
   "ignorase": [
@@ -4423,6 +4561,24 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title7",
       "art-67",
       "Artículo 67."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title9",
+      "art-183",
+      "Artículo 183."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-712",
+      "Artículo 712."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title29",
+      "art-1485",
+      "Artículo 1485."
     ]
   ],
   "ignore": [
@@ -4479,6 +4635,36 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title7",
       "art-226",
       "Artículo 226. Información a los acreedores."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title6",
+      "art-136",
+      "Artículo 136."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title18",
+      "art-461",
+      "Artículo 461."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title26",
+      "art-1125",
+      "Artículo 1125."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title26",
+      "art-1158",
+      "Artículo 1158."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title4",
+      "art-59",
+      "Artículo 59. Comunicación edictal."
     ]
   ],
   "ignorarse": [
@@ -4635,6 +4821,18 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title26",
       "art-747",
       "Artículo 747. Cumplimiento a favor del deudor."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title34",
+      "art-1738",
+      "Artículo 1738."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title39",
+      "art-1842",
+      "Artículo 1842."
     ]
   ],
   "ignorare": [
@@ -4923,6 +5121,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title3",
       "art-18",
       "Artículo 18."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title26",
+      "art-1113",
+      "Artículo 1113."
     ]
   ],
   "igf": [
@@ -4955,6 +5159,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title3",
       "art-33",
       "Art. 33."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
     ]
   ],
   "ignorandose": [
@@ -4963,6 +5173,108 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title7",
       "art-218",
       "Artículo 218. Falta de efectiva actividad y abandono de"
+    ]
+  ],
+  "igae": [
+    [
+      "BOE-A-2024-3792",
+      "title1",
+      "art-11",
+      "Artículo 11. Intervención General de la Administración "
+    ],
+    [
+      "BOE-A-2024-3792",
+      "title1",
+      "art-24",
+      "Artículo 24. Dirección General del Plan y del Mecanismo"
+    ]
+  ],
+  "ignora": [
+    [
+      "BOE-A-1889-4763",
+      "title18",
+      "art-433",
+      "Artículo 433."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title18",
+      "art-435",
+      "Artículo 435."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title26",
+      "art-1122",
+      "Artículo 1122."
+    ]
+  ],
+  "igualados": [
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1048",
+      "Artículo 1048."
+    ]
+  ],
+  "ignorandolo": [
+    [
+      "BOE-A-1889-4763",
+      "title26",
+      "art-1159",
+      "Artículo 1159."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title39",
+      "art-1823",
+      "Artículo 1823."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title39",
+      "art-1838",
+      "Artículo 1838."
+    ]
+  ],
+  "ignorarla": [
+    [
+      "BOE-A-1889-4763",
+      "title27",
+      "art-1262",
+      "Artículo 1262."
+    ]
+  ],
+  "ignorara": [
+    [
+      "BOE-A-1889-4763",
+      "title29",
+      "art-1485",
+      "Artículo 1485."
+    ]
+  ],
+  "ignorar": [
+    [
+      "BOE-A-1889-4763",
+      "title38",
+      "art-1819",
+      "Artículo 1819."
+    ]
+  ],
+  "igic": [
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación de las Leyes 20/1991, de 7 de"
+    ]
+  ],
+  "igea": [
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
     ]
   ]
 };

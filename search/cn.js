@@ -1406,5 +1406,21 @@ window.BOE_SEARCH_SHARDS["cn"] = {
       "art-9",
       "Artículo 9. Uso, cesión, privacidad y seguridad de los "
     ]
+  ],
+  "cnam": [
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-72",
+      "Artículo 72. Modificación de la Ley 46/1998, de 17 de d"
+    ]
+  ],
+  "cna": [
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-72",
+      "Artículo 72. Modificación de la Ley 46/1998, de 17 de d"
+    ]
   ]
 };

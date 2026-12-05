@@ -3449,6 +3449,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-208",
       "Artículo 208. Determinación por la Comisión Europea de "
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title2",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "dotacion": [
@@ -5465,6 +5471,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-de-contratos-de-las-ad",
       "Artículo único. Modificación de la Ley de Contratos de "
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title20",
+      "art-544",
+      "Artículo 544."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-87",
+      "Artículo 87. Modificación del Real Decreto-ley 7/2000, "
     ]
   ],
   "documentos": [
@@ -7215,6 +7239,60 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title13",
       "art-122",
       "Artículo 122. Carrera horizontal."
+    ],
+    [
+      "BOE-A-2021-18141",
+      "title6",
+      "art-26",
+      "Artículo 26. Requisitos de titulación del profesorado e"
+    ],
+    [
+      "BOE-A-2010-13561",
+      "title6",
+      "art-27",
+      "Artículo 27. Los requisitos de titulación del profesora"
+    ],
+    [
+      "BOE-A-2010-13563",
+      "title6",
+      "art-22",
+      "Artículo 22. Los requisitos de titulación del profesora"
+    ],
+    [
+      "BOE-A-2015-12778",
+      "title6",
+      "art-20",
+      "Artículo 20. Requisitos de titulación del profesorado e"
+    ],
+    [
+      "BOE-A-2013-10218",
+      "title6",
+      "art-16",
+      "Artículo 16. Requisitos de titulación del profesorado e"
+    ],
+    [
+      "BOE-A-2011-12721",
+      "title6",
+      "art-18",
+      "Artículo 18. Requisitos de titulación del profesorado e"
+    ],
+    [
+      "BOE-A-2015-12777",
+      "title6",
+      "art-16",
+      "Artículo 16. Requisitos de titulación del profesorado e"
+    ],
+    [
+      "BOE-A-2010-13564",
+      "title6",
+      "art-30",
+      "Artículo 30. Requisitos de titulación del profesorado e"
+    ],
+    [
+      "BOE-A-2011-12632",
+      "title6",
+      "art-27",
+      "Artículo 27. Requisitos de titulación del profesorado e"
     ]
   ],
   "donados": [
@@ -7259,6 +7337,72 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-45",
       "Artículo 45. Solicitudes de las prestaciones económicas"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title8",
+      "art-165",
+      "Artículo 165."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-492",
+      "Artículo 492."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-633",
+      "Artículo 633."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-639",
+      "Artículo 639."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-645",
+      "Artículo 645."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-647",
+      "Artículo 647."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-812",
+      "Artículo 812."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1048",
+      "Artículo 1048."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1339",
+      "Artículo 1339."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1353",
+      "Artículo 1353."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1419",
+      "Artículo 1419."
     ]
   ],
   "donaciones": [
@@ -7879,6 +8023,186 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-35",
       "Artículo 35. Régimen económico."
+    ],
+    [
+      "BOE-A-2024-3792",
+      "title1",
+      "art-5",
+      "Artículo 5. Dirección General de Tributos."
+    ],
+    [
+      "BOE-A-1987-9161",
+      "title2",
+      "art-4",
+      "Artículo 4.º"
+    ],
+    [
+      "BOE-A-1987-9161",
+      "title5",
+      "art-56",
+      "Artículo 56."
+    ],
+    [
+      "BOE-A-1987-9161",
+      "title7",
+      "art-67",
+      "Artículo 67."
+    ],
+    [
+      "BOE-A-1987-9161",
+      "title7",
+      "art-82",
+      "Artículo 82."
+    ],
+    [
+      "BOE-A-2026-16550",
+      "title5",
+      "art-16",
+      "Artículo 16. Régimen económico y patrimonial."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title1",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-506",
+      "Artículo 506."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-620",
+      "Artículo 620."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-621",
+      "Artículo 621."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-622",
+      "Artículo 622."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-625",
+      "Artículo 625."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-626",
+      "Artículo 626."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-627",
+      "Artículo 627."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-628",
+      "Artículo 628."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-637",
+      "Artículo 637."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-654",
+      "Artículo 654."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-655",
+      "Artículo 655."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-656",
+      "Artículo 656."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-818",
+      "Artículo 818."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-819",
+      "Artículo 819."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-820",
+      "Artículo 820."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1040",
+      "Artículo 1040."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title26",
+      "art-1187",
+      "Artículo 1187."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1336",
+      "Artículo 1336."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1337",
+      "Artículo 1337."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1338",
+      "Artículo 1338."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1342",
+      "Artículo 1342."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1343",
+      "Artículo 1343."
+    ],
+    [
+      "BOE-A-2026-15030",
+      "title10",
+      "art-67",
+      "Artículo 67. Recursos extraordinarios del Instituto."
     ]
   ],
   "donacion": [
@@ -8157,6 +8481,246 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-11",
       "Artículo 11. Agente Financiero y costes de gestión."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title14",
+      "art-347",
+      "Artículo 347."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title22",
+      "art-609",
+      "Artículo 609."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-618",
+      "Artículo 618."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-619",
+      "Artículo 619."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-623",
+      "Artículo 623."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-624",
+      "Artículo 624."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-629",
+      "Artículo 629."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-630",
+      "Artículo 630."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-631",
+      "Artículo 631."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-632",
+      "Artículo 632."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-633",
+      "Artículo 633."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-634",
+      "Artículo 634."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-635",
+      "Artículo 635."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-636",
+      "Artículo 636."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-637",
+      "Artículo 637."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-638",
+      "Artículo 638."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-641",
+      "Artículo 641."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-642",
+      "Artículo 642."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-643",
+      "Artículo 643."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-644",
+      "Artículo 644."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-645",
+      "Artículo 645."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-647",
+      "Artículo 647."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-648",
+      "Artículo 648."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-649",
+      "Artículo 649."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-650",
+      "Artículo 650."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-651",
+      "Artículo 651."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-655",
+      "Artículo 655."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-822",
+      "Artículo 822."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-825",
+      "Artículo 825."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-968",
+      "Artículo 968."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1035",
+      "Artículo 1035."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1036",
+      "Artículo 1036."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1045",
+      "Artículo 1045."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1046",
+      "Artículo 1046."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title26",
+      "art-1187",
+      "Artículo 1187."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1343",
+      "Artículo 1343."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1418",
+      "Artículo 1418."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1419",
+      "Artículo 1419."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title33",
+      "art-1674",
+      "Artículo 1674."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title33",
+      "art-1677",
+      "Artículo 1677."
     ]
   ],
   "dolo": [
@@ -8585,6 +9149,162 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "articulo-ochenta-y-nueve",
       "Artículo ochenta y nueve."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title8",
+      "art-168",
+      "Artículo 168."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title18",
+      "art-457",
+      "Artículo 457."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-481",
+      "Artículo 481."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-673",
+      "Artículo 673."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-674",
+      "Artículo 674."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-713",
+      "Artículo 713."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1033",
+      "Artículo 1033."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1080",
+      "Artículo 1080."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title26",
+      "art-1101",
+      "Artículo 1101."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title26",
+      "art-1102",
+      "Artículo 1102."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title26",
+      "art-1107",
+      "Artículo 1107."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title27",
+      "art-1265",
+      "Artículo 1265."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title27",
+      "art-1269",
+      "Artículo 1269."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title27",
+      "art-1270",
+      "Artículo 1270."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title27",
+      "art-1301",
+      "Artículo 1301."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title27",
+      "art-1302",
+      "Artículo 1302."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title27",
+      "art-1314",
+      "Artículo 1314."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1366",
+      "Artículo 1366."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title34",
+      "art-1726",
+      "Artículo 1726."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title37",
+      "art-1798",
+      "Artículo 1798."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title38",
+      "art-1817",
+      "Artículo 1817."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title41",
+      "art-1904",
+      "Artículo 1904."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-124",
+      "Artículo 124. Despidos colectivos por causas económicas"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-148",
+      "Artículo 148. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2026-15030",
+      "title9",
+      "art-61",
+      "Artículo 61. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-101",
+      "Artículo 101. Modificación del texto refundido de la Le"
     ]
   ],
   "documento": [
@@ -10053,6 +10773,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "articulo-doscientos-veintisiete-subvencion-de-gastos-elector",
       "Artículo doscientos veintisiete. Subvención de gastos e"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title4",
+      "art-48",
+      "Artículo 48. Entrega de los autos."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title4",
+      "art-57",
+      "Artículo 57. Reglas subsidiarias para las comunicacione"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title14",
+      "art-235",
+      "Artículo 235. Imposición de costas y convenio transacci"
     ]
   ],
   "domicilio": [
@@ -11185,6 +11923,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
       "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title2",
+      "art-34",
+      "Artículo 34. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "dotaran": [
@@ -11881,6 +12631,72 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-29",
       "Artículo 29. Requisitos de acceso específicos a los cic"
+    ],
+    [
+      "BOE-A-2021-18141",
+      "title3",
+      "art-7",
+      "Artículo 7. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2021-18141",
+      "title5",
+      "art-20",
+      "Artículo 20. Requisito de acceso específico al ciclo in"
+    ],
+    [
+      "BOE-A-2010-13561",
+      "title3",
+      "art-8",
+      "Artículo 8. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2010-13561",
+      "title5",
+      "art-21",
+      "Artículo 21. Requisito de acceso específico al ciclo in"
+    ],
+    [
+      "BOE-A-2010-13563",
+      "title3",
+      "art-7",
+      "Artículo 7. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2010-13563",
+      "title5",
+      "art-16",
+      "Artículo 16. Requisitos de acceso específicos al ciclo "
+    ],
+    [
+      "BOE-A-2010-13564",
+      "title3",
+      "art-8",
+      "Artículo 8. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2010-13564",
+      "title5",
+      "art-24",
+      "Artículo 24. Requisitos de acceso específicos al ciclo "
+    ],
+    [
+      "BOE-A-2011-12632",
+      "title3",
+      "art-7",
+      "Artículo 7. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2011-12632",
+      "title3",
+      "art-11",
+      "Artículo 11. Competencias profesionales, personales y s"
+    ],
+    [
+      "BOE-A-2011-12632",
+      "title5",
+      "art-21",
+      "Artículo 21. Requisitos de acceso específicos al ciclo "
     ]
   ],
   "doctor": [
@@ -12171,6 +12987,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-51",
       "Artículo 51. Sistema de centros universitarios de la de"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title3",
+      "art-46",
+      "Artículo 46. Integración de personal laboral del Centro"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title4",
+      "art-66",
+      "Artículo 66. Instituto Astrofísico de Canarias."
     ]
   ],
   "doctora": [
@@ -15273,6 +16101,30 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-40",
       "Artículo 40. Carriles reversibles."
+    ],
+    [
+      "BOE-A-2003-19801",
+      "title2",
+      "art-9",
+      "Artículo 9. Obligaciones de los profesores."
+    ],
+    [
+      "BOE-A-2003-19801",
+      "title2",
+      "art-16",
+      "Artículo 16. Requisitos de los vehículos."
+    ],
+    [
+      "BOE-A-2003-19801",
+      "title2",
+      "art-48",
+      "Artículo 48. Profesores de formación vial en prácticas."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title3",
+      "art-31",
+      "Artículo 31."
     ]
   ],
   "documental": [
@@ -16621,6 +17473,36 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-88",
       "Artículo 88. Documentación de los modelos internos."
+    ],
+    [
+      "BOE-A-2003-19801",
+      "title2",
+      "art-17",
+      "Artículo 17. Agrupaciones para la utilización compartid"
+    ],
+    [
+      "BOE-A-2003-19801",
+      "title2",
+      "art-26",
+      "Artículo 26. Extinción."
+    ],
+    [
+      "BOE-A-2003-19801",
+      "title2",
+      "art-36",
+      "Artículo 36. Procedimiento para la declaración de la pé"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title16",
+      "art-239",
+      "Artículo 239. Solicitud de ejecución."
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-15",
+      "Artículo 15. Responsabilidad de la empresa frigorista."
     ]
   ],
   "documentara": [
@@ -16839,6 +17721,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-110",
       "Artículo 110. Avituallamiento de gasóleo a embarcacione"
+    ],
+    [
+      "BOE-A-2002-22192",
+      "title1",
+      "art-8",
+      "Artículo 8. Documentos del expediente de eliminación."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title4",
+      "art-58",
+      "Artículo 58. Contenido de las cédulas."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title16",
+      "art-247",
+      "Artículo 247. Ejecución en conflictos colectivos."
     ]
   ],
   "domingos": [
@@ -16955,6 +17855,30 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-12",
       "Artículo 12. Obligación de información del pago de la f"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title23",
+      "art-615",
+      "Artículo 615."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title5",
+      "art-65",
+      "Artículo 65. Efectos de la solicitud de conciliación o "
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title5",
+      "art-67",
+      "Artículo 67. Impugnación del acuerdo de conciliación o "
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-103",
+      "Artículo 103. Presentación de la demanda por despido."
     ]
   ],
   "domingo": [
@@ -17513,6 +18437,42 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-118",
       "Artículo 118. Prohibiciones de uso."
+    ],
+    [
+      "BOE-A-2003-19801",
+      "title2",
+      "art-16",
+      "Artículo 16. Requisitos de los vehículos."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title14",
+      "art-333-bis",
+      "Artículo 333 bis."
+    ],
+    [
+      "BOE-A-2007-6239",
+      "title2",
+      "art-8",
+      "Artículo 8. Configuración de los puestos de atención."
+    ],
+    [
+      "BOE-A-2007-6239",
+      "title2",
+      "art-9",
+      "Artículo 9. Sistemas interactivos de información."
+    ],
+    [
+      "BOE-A-2026-15030",
+      "title2",
+      "art-3",
+      "Artículo 3. Actividad de los miembros."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title3",
+      "art-54",
+      "Artículo 54. Modificación del apartado 2 del artículo 5"
     ]
   ],
   "dotadas": [
@@ -17719,6 +18679,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
       "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
+    ],
+    [
+      "BOE-A-1996-4997",
+      "title1",
+      "art-3",
+      "Artículo 3. La información particular."
     ]
   ],
   "dota": [
@@ -17999,6 +18965,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title6",
       "art-26",
       "Artículo 26. Recursos económicos."
+    ],
+    [
+      "BOE-A-2007-6239",
+      "title2",
+      "art-6",
+      "Artículo 6. Recepción en las Oficinas de Atención al Ci"
     ]
   ],
   "dolor": [
@@ -18061,6 +19033,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-21",
       "Artículo 21. Actualización de la cartera de servicios d"
+    ],
+    [
+      "BOE-A-2006-16212",
+      "title1",
+      "art-5",
+      "Artículo 5. Criterios y requisitos."
+    ],
+    [
+      "BOE-A-2006-16212",
+      "title1",
+      "art-7",
+      "Artículo 7. Actualización de la cartera de servicios co"
     ]
   ],
   "domestico": [
@@ -18273,6 +19257,30 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title31",
+      "art-1584",
+      "Artículo 1584."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title42",
+      "art-1924",
+      "Artículo 1924."
+    ],
+    [
+      "BOE-A-2011-14252",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
     ]
   ],
   "doctrina": [
@@ -18389,6 +19397,84 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-16",
       "Artículo 16. Abogacía General del Estado."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-182",
+      "Artículo 182. Sentencia."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title11",
+      "art-200",
+      "Artículo 200. Inadmisión del recurso."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title12",
+      "art-210",
+      "Artículo 210. Interposición del recurso."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title13",
+      "art-218",
+      "Artículo 218. Sentencias recurribles."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title13",
+      "art-219",
+      "Artículo 219. Finalidad del recurso. Legitimación del M"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title13",
+      "art-221",
+      "Artículo 221. Forma y contenido del escrito de preparac"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title13",
+      "art-224",
+      "Artículo 224. Contenido del escrito de interposición de"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title13",
+      "art-228",
+      "Artículo 228. Sentencia."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title14",
+      "art-229",
+      "Artículo 229. Depósito para recurrir."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title14",
+      "art-231",
+      "Artículo 231. Nombramiento de letrado o graduado social"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title16",
+      "art-247-bis",
+      "Artículo 247 bis. Extensión de efectos."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title16",
+      "art-247-ter",
+      "Artículo 247 ter. Extensión de efectos en caso de proce"
     ]
   ],
   "documentales": [
@@ -18853,6 +19939,78 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-37",
       "Artículo 37. Estatutos."
+    ],
+    [
+      "BOE-A-1996-4997",
+      "title2",
+      "art-5",
+      "Artículo 5. Unidades departamentales de información adm"
+    ],
+    [
+      "BOE-A-2002-22192",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2002-22192",
+      "title1",
+      "art-2",
+      "Artículo 2. Régimen de la eliminación de documentos y, "
+    ],
+    [
+      "BOE-A-2002-22192",
+      "title1",
+      "art-4",
+      "Artículo 4. Iniciación del procedimiento."
+    ],
+    [
+      "BOE-A-2002-22192",
+      "title1",
+      "art-7",
+      "Artículo 7. Eliminación de documentos."
+    ],
+    [
+      "BOE-A-1987-9161",
+      "title7",
+      "art-82",
+      "Artículo 82."
+    ],
+    [
+      "BOE-A-2011-14252",
+      "title5",
+      "art-29",
+      "Artículo 29. Solicitud de notificación."
+    ],
+    [
+      "BOE-A-2011-14252",
+      "title5",
+      "art-30",
+      "Artículo 30. Procedimiento de notificación."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title7",
+      "art-87",
+      "Artículo 87. Práctica de la prueba en el acto de juicio"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title11",
+      "art-193",
+      "Artículo 193. Objeto del recurso de suplicación."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title4",
+      "art-64",
+      "Artículo 64. Modificación de la Ley 31/1990, de 27 de d"
     ]
   ],
   "doblaje": [
@@ -18891,6 +20049,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-33",
       "Artículo 33. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2026-16173",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "dotarse": [
@@ -19189,6 +20353,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title6",
       "art-217",
       "Artículo 217. Intervención en la liquidación."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title4",
+      "art-58",
+      "Artículo 58. Contenido de las cédulas."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title16",
+      "art-267",
+      "Artículo 267. Formalización de la adjudicación de biene"
     ]
   ],
   "domiciliado": [
@@ -19581,6 +20757,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-105",
       "Artículo 105. Cesión de cartera de entidades reasegurad"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-81",
+      "Artículo 81. Modificación de la Ley 24/1998, de 13 de j"
     ]
   ],
   "domiciliados": [
@@ -20509,6 +21691,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-16",
       "Artículo 16. Actuaciones previas de comprobación."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title7",
+      "art-84",
+      "Artículo 84. Celebración del acto de conciliación."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title7",
+      "art-89",
+      "Artículo 89. Documentación del acto de juicio."
     ]
   ],
   "doloso": [
@@ -20835,6 +22029,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-8",
       "Artículo 8. La Presidencia."
+    ],
+    [
+      "BOE-A-1992-17363",
+      "title5",
+      "art-31",
+      "Artículo 31. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-146",
+      "Artículo 146. Revisión de actos declarativos de derecho"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-101",
+      "Artículo 101. Modificación del texto refundido de la Le"
     ]
   ],
   "dominadas": [
@@ -21403,6 +22615,30 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-11",
       "Artículo 11."
+    ],
+    [
+      "BOE-A-2024-3792",
+      "title1",
+      "art-5",
+      "Artículo 5. Dirección General de Tributos."
+    ],
+    [
+      "BOE-A-2008-745",
+      "title6",
+      "art-37",
+      "Artículo 37. Cómputo de las ayudas a efectos de su acum"
+    ],
+    [
+      "BOE-A-1999-15353",
+      "title2",
+      "art-43",
+      "Artículo 43. Faltas y averías."
+    ],
+    [
+      "BOE-A-1992-24855",
+      "title1",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "documentarse": [
@@ -21869,6 +23105,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-14",
       "Artículo 14. Dirección de prevención, estudios y estadí"
+    ],
+    [
+      "BOE-A-2024-3792",
+      "title1",
+      "art-2",
+      "Artículo 2. Secretaría de Estado de Hacienda."
+    ],
+    [
+      "BOE-A-2008-745",
+      "title2",
+      "art-3",
+      "Artículo 3. Aplicación de la reserva para inversiones p"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-111-bis",
+      "Artículo 111 bis. Utilización por registradores de sist"
     ]
   ],
   "documentado": [
@@ -22317,6 +23571,42 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-21",
       "Artículo 21. Fase de prueba, propuesta de resolución y "
+    ],
+    [
+      "BOE-A-2017-12663",
+      "title3",
+      "art-25",
+      "Artículo 25. Gastos subvencionables y acreditación."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title4",
+      "art-50",
+      "Artículo 50. Sentencias orales."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title7",
+      "art-84",
+      "Artículo 84. Celebración del acto de conciliación."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title16",
+      "art-247",
+      "Artículo 247. Ejecución en conflictos colectivos."
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-18",
+      "Artículo 18. Obligaciones de los titulares de las insta"
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-21",
+      "Artículo 21. Comunicación de instalaciones"
     ]
   ],
   "dolosa": [
@@ -22445,6 +23735,30 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "articulo-setenta-y-seis",
       "Artículo setenta y seis."
+    ],
+    [
+      "BOE-A-1992-17363",
+      "title5",
+      "art-31",
+      "Artículo 31. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title5",
+      "art-47",
+      "Artículo 47."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title5",
+      "art-48",
+      "Artículo 48."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de la Ley 37/1992, de 28 de di"
     ]
   ],
   "dotandola": [
@@ -22601,6 +23915,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title6",
       "art-67",
       "Artículo 67. Otra documentación."
+    ],
+    [
+      "BOE-A-1999-15353",
+      "title2",
+      "art-25",
+      "Artículo 25. Autorizaciones de venta con recargo."
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title5",
+      "art-38",
+      "Artículo 38. Observaciones de terceros."
     ]
   ],
   "donativos": [
@@ -22702,6 +24028,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
     ],
     [
       "BOE-A-1992-24853",
+      "title1",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-1992-24855",
       "title1",
       "art-11",
       "Artículo 11."
@@ -23315,6 +24647,102 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-187",
       "Artículo 187. Inclusión de la participación proporciona"
+    ],
+    [
+      "BOE-A-2017-12663",
+      "title2",
+      "art-5",
+      "Artículo 5. Normas en materia de subcontratación de pla"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title20",
+      "art-530",
+      "Artículo 530."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title20",
+      "art-535",
+      "Artículo 535."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title20",
+      "art-538",
+      "Artículo 538."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title20",
+      "art-543",
+      "Artículo 543."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title20",
+      "art-545",
+      "Artículo 545."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title20",
+      "art-546",
+      "Artículo 546."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title20",
+      "art-548",
+      "Artículo 548."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title20",
+      "art-561",
+      "Artículo 561."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title20",
+      "art-564",
+      "Artículo 564."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title20",
+      "art-565",
+      "Artículo 565."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title20",
+      "art-566",
+      "Artículo 566."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title20",
+      "art-587",
+      "Artículo 587."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title20",
+      "art-598",
+      "Artículo 598."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title20",
+      "art-599",
+      "Artículo 599."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
     ]
   ],
   "donante": [
@@ -23425,6 +24853,180 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación de la Ley 30/1979, de 27 de oc"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title1",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-492",
+      "Artículo 492."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-619",
+      "Artículo 619."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-620",
+      "Artículo 620."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-623",
+      "Artículo 623."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-629",
+      "Artículo 629."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-633",
+      "Artículo 633."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-634",
+      "Artículo 634."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-635",
+      "Artículo 635."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-637",
+      "Artículo 637."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-638",
+      "Artículo 638."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-639",
+      "Artículo 639."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-641",
+      "Artículo 641."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-642",
+      "Artículo 642."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-643",
+      "Artículo 643."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-644",
+      "Artículo 644."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-645",
+      "Artículo 645."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-646",
+      "Artículo 646."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-647",
+      "Artículo 647."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-648",
+      "Artículo 648."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-650",
+      "Artículo 650."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-652",
+      "Artículo 652."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-653",
+      "Artículo 653."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-654",
+      "Artículo 654."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-655",
+      "Artículo 655."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-825",
+      "Artículo 825."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1036",
+      "Artículo 1036."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1339",
+      "Artículo 1339."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1353",
+      "Artículo 1353."
     ]
   ],
   "domestica": [
@@ -23517,6 +25119,42 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title5",
+      "art-83",
+      "Artículo 83."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title5",
+      "art-92",
+      "Artículo 92."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title5",
+      "art-94",
+      "Artículo 94."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title5",
+      "art-102",
+      "Artículo 102."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1365",
+      "Artículo 1365."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1440",
+      "Artículo 1440."
     ]
   ],
   "domicilios": [
@@ -23711,6 +25349,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-6",
       "Artículo 6. Publicidad formal y protección de datos de "
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title7",
+      "art-80",
+      "Artículo 80. Forma y contenido de la demanda."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title7",
+      "art-101",
+      "Artículo 101. Proceso monitorio."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title8",
+      "art-149",
+      "Artículo 149. Requisitos de la demanda."
     ]
   ],
   "doctrinal": [
@@ -24071,6 +25727,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-29",
       "Artículo 29. Identificación de los ciudadanos y ciudada"
+    ],
+    [
+      "BOE-A-2007-6239",
+      "title2",
+      "art-8",
+      "Artículo 8. Configuración de los puestos de atención."
+    ],
+    [
+      "BOE-A-2014-12588",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "dora": [
@@ -24569,6 +26237,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-82",
       "Artículo 82. Declaración de trabajo."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title5",
+      "art-94-bis",
+      "Artículo 94 bis."
     ]
   ],
   "dominada": [
@@ -24717,6 +26391,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-12",
       "Artículo 12."
+    ],
+    [
+      "BOE-A-2024-11776",
+      "title1",
+      "art-2",
+      "Artículo 2. Exclusiones."
+    ],
+    [
+      "BOE-A-2026-15030",
+      "title9",
+      "art-61",
+      "Artículo 61. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title15",
+      "art-177",
+      "Artículo 177. Acceso a la profesión de Agente de la Pro"
     ]
   ],
   "domesticos": [
@@ -25127,6 +26819,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-3",
       "Artículo 3. Ayudas destinadas a paliar daños personales"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title18",
+      "art-465",
+      "Artículo 465."
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "domino": [
@@ -25167,6 +26871,126 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-32",
       "Artículo 32. Alcance de la cesión y puntos de conexión "
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-619",
+      "Artículo 619."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-623",
+      "Artículo 623."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-630",
+      "Artículo 630."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-633",
+      "Artículo 633."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-638",
+      "Artículo 638."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-639",
+      "Artículo 639."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-642",
+      "Artículo 642."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-643",
+      "Artículo 643."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-645",
+      "Artículo 645."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-647",
+      "Artículo 647."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-648",
+      "Artículo 648."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-650",
+      "Artículo 650."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-651",
+      "Artículo 651."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-653",
+      "Artículo 653."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-654",
+      "Artículo 654."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-812",
+      "Artículo 812."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1036",
+      "Artículo 1036."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1045",
+      "Artículo 1045."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1047",
+      "Artículo 1047."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1343",
+      "Artículo 1343."
     ]
   ],
   "donativo": [
@@ -25255,6 +27079,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-4",
       "Artículo 4. Aportaciones, donaciones, operaciones asimi"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-619",
+      "Artículo 619."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1039",
+      "Artículo 1039."
     ]
   ],
   "donataria": [
@@ -25587,6 +27423,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-13-bis",
       "Artículo 13 bis. Atención integral y comunitaria en mat"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title4",
+      "art-49",
+      "Artículo 49. Clases de resoluciones."
     ]
   ],
   "dondequiera": [
@@ -26057,6 +27899,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title5",
+      "art-68",
+      "Artículo 68."
     ]
   ],
   "donantes": [
@@ -26193,6 +28041,30 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-115",
       "Artículo 115. Liquidación definitiva."
+    ],
+    [
+      "BOE-A-2008-745",
+      "title6",
+      "art-37",
+      "Artículo 37. Cómputo de las ayudas a efectos de su acum"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1035",
+      "Artículo 1035."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1046",
+      "Artículo 1046."
+    ],
+    [
+      "BOE-A-2026-15030",
+      "title3",
+      "art-10",
+      "Artículo 10. Deberes de los miembros."
     ]
   ],
   "dor": [
@@ -26377,6 +28249,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-97",
       "Artículo 97. Prerrogativas, tratamiento y distinciones."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
     ]
   ],
   "dotantes": [
@@ -26419,6 +28297,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-86",
       "Artículo 86. Créditos gestionados por las comunidades a"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title4",
+      "art-59",
+      "Artículo 59. Modificación del texto refundido de la Ley"
     ]
   ],
   "doceavas": [
@@ -26533,6 +28417,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2018-14803",
+      "title2",
+      "art-7",
+      "Artículo 7. Recomendaciones sobre limitaciones a nuevas"
+    ],
+    [
+      "BOE-A-2018-14803",
+      "title2",
+      "art-8",
+      "Artículo 8. Criterios de admisibilidad."
+    ],
+    [
+      "BOE-A-2018-14803",
+      "title2",
+      "art-18",
+      "Artículo 18. Recomendaciones sobre restricciones a la r"
     ]
   ],
   "doceava": [
@@ -26595,6 +28497,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-104",
       "Artículo 104. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-19",
+      "Artículo 19. Modificación de la Ley 34/1998, de 7 de oc"
     ]
   ],
   "donadas": [
@@ -26609,6 +28517,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-4",
       "Artículo 4. Aportaciones, donaciones, operaciones asimi"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-638",
+      "Artículo 638."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1045",
+      "Artículo 1045."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1363",
+      "Artículo 1363."
     ]
   ],
   "domain": [
@@ -27007,6 +28933,36 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-28",
       "Artículo 28. Análisis, ensayo o diagnóstico."
+    ],
+    [
+      "BOE-A-2018-14803",
+      "title2",
+      "art-7",
+      "Artículo 7. Recomendaciones sobre limitaciones a nuevas"
+    ],
+    [
+      "BOE-A-2018-14803",
+      "title2",
+      "art-8",
+      "Artículo 8. Criterios de admisibilidad."
+    ],
+    [
+      "BOE-A-2018-14803",
+      "title2",
+      "art-9",
+      "Artículo 9. Presentación de solicitudes."
+    ],
+    [
+      "BOE-A-2018-14803",
+      "title2",
+      "art-11",
+      "Artículo 11. Autorizaciones de nueva plantación."
+    ],
+    [
+      "BOE-A-2018-14803",
+      "title2",
+      "art-18",
+      "Artículo 18. Recomendaciones sobre restricciones a la r"
     ]
   ],
   "doctorales": [
@@ -27077,6 +29033,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-24",
       "Artículo 24. Ejecución subsidiaria de la resolución."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title32",
+      "art-1611",
+      "Artículo 1611."
     ]
   ],
   "dorso": [
@@ -27115,6 +29077,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-86",
       "Artículo 86. Obligaciones de su conductor."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title26",
+      "art-1229",
+      "Artículo 1229."
     ]
   ],
   "documentaciones": [
@@ -27201,6 +29169,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "articulo-ciento-dos",
       "Artículo ciento dos."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-713",
+      "Artículo 713."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1390",
+      "Artículo 1390."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title4",
+      "art-62",
+      "Artículo 62. Modificación de la Ley 26/1999, de 9 de ju"
     ]
   ],
   "dominacion": [
@@ -27515,6 +29501,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-46",
       "Artículo 46. Medicamentos de origen humano."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-632",
+      "Artículo 632."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1040",
+      "Artículo 1040."
     ]
   ],
   "dolores": [
@@ -27753,6 +29751,42 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-34",
       "Artículo 34. Convalidación de estas enseñanzas."
+    ],
+    [
+      "BOE-A-2010-13563",
+      "title2",
+      "art-4",
+      "Artículo 4. Especializaciones del título de Técnico Dep"
+    ],
+    [
+      "BOE-A-2010-13563",
+      "title3",
+      "art-7",
+      "Artículo 7. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2010-13563",
+      "title5",
+      "art-14",
+      "Artículo 14. Requisitos generales de acceso al ciclo de"
+    ],
+    [
+      "BOE-A-2010-13563",
+      "title5",
+      "art-15",
+      "Artículo 15. Requisitos de acceso al ciclo de grado sup"
+    ],
+    [
+      "BOE-A-2010-13563",
+      "title5",
+      "art-16",
+      "Artículo 16. Requisitos de acceso específicos al ciclo "
+    ],
+    [
+      "BOE-A-2010-13563",
+      "title5",
+      "art-18",
+      "Artículo 18. Exención de la superación de la prueba de "
     ]
   ],
   "dotandolos": [
@@ -27777,6 +29811,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title6",
       "art-87",
       "Artículo 87. Acciones distinguidas."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-788",
+      "Artículo 788."
     ]
   ],
   "dosimetricos": [
@@ -27941,6 +29981,114 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-73",
       "Artículo 73. Alcohol desnaturalizado. Normas generales."
+    ]
+  ],
+  "doto": [
+    [
+      "BOE-A-2008-745",
+      "title6",
+      "art-37",
+      "Artículo 37. Cómputo de las ayudas a efectos de su acum"
+    ]
+  ],
+  "doncellas": [
+    [
+      "BOE-A-1987-9161",
+      "title2",
+      "art-5",
+      "Artículo 5.º"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-788",
+      "Artículo 788."
+    ]
+  ],
+  "domesticados": [
+    [
+      "BOE-A-1889-4763",
+      "title18",
+      "art-465",
+      "Artículo 465."
+    ]
+  ],
+  "donar": [
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-640",
+      "Artículo 640."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title32",
+      "art-1635",
+      "Artículo 1635."
+    ]
+  ],
+  "donador": [
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-641",
+      "Artículo 641."
+    ]
+  ],
+  "donatarios": [
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-655",
+      "Artículo 655."
+    ]
+  ],
+  "dona": [
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-1000",
+      "Artículo 1000."
+    ]
+  ],
+  "donarse": [
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1341",
+      "Artículo 1341."
+    ]
+  ],
+  "dotarla": [
+    [
+      "BOE-A-2011-15936",
+      "title16",
+      "art-263",
+      "Artículo 263. Procedimientos para la liquidación de los"
+    ]
+  ],
+  "documentando": [
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-21",
+      "Artículo 21. Comunicación de instalaciones"
+    ]
+  ],
+  "doctrinales": [
+    [
+      "BOE-A-2026-15030",
+      "title2",
+      "art-2",
+      "Artículo 2. Fines y funciones."
+    ]
+  ],
+  "doseles": [
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
     ]
   ]
 };

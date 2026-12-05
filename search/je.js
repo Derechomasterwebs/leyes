@@ -1281,6 +1281,18 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title10",
       "art-105",
       "Artículo 105. Objeto, ámbito y principios de actuación."
+    ],
+    [
+      "BOE-A-2026-16550",
+      "title3",
+      "art-7",
+      "Artículo 7. La Presidencia."
+    ],
+    [
+      "BOE-A-2026-16550",
+      "title3",
+      "art-8",
+      "Artículo 8. El Consejo Rector."
     ]
   ],
   "jerarquica": [
@@ -1735,6 +1747,18 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title3",
       "art-13",
       "Artículo 13. Funciones."
+    ],
+    [
+      "BOE-A-1987-9161",
+      "title7",
+      "art-70",
+      "Artículo 70."
+    ],
+    [
+      "BOE-A-1987-9161",
+      "title7",
+      "art-80",
+      "Artículo 80."
     ]
   ],
   "jerarquico": [
@@ -2085,6 +2109,18 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title1",
       "art-6",
       "Artículo 6. Reglas de comportamiento del militar."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title1",
+      "art-9",
+      "Artículo 9. Sala de lo Social del Tribunal Supremo."
+    ],
+    [
+      "BOE-A-2022-23046",
+      "title6",
+      "art-25",
+      "Artículo 25. Lucha contra el fraude y conflicto de inte"
     ]
   ],
   "jefatura": [
@@ -4169,6 +4205,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title6",
       "art-82",
       "Artículo 82. Armonización de la normativa del Impuesto "
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación de las Leyes 20/1991, de 7 de"
     ]
   ],
   "jefaturas": [
@@ -4339,6 +4381,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title8",
       "art-2-2",
       "Artículo 2. Tramitación de las solicitudes de autorizac"
+    ],
+    [
+      "BOE-A-2003-19801",
+      "title2",
+      "art-35",
+      "Artículo 35. Pérdida de vigencia."
     ]
   ],
   "jerez": [
@@ -4413,6 +4461,18 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title1",
       "art-1",
       "Artículo 1. Ampliación de la plantilla orgánica del Min"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-22",
+      "Artículo 22. Tasa de aproximación."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-92",
+      "Artículo 92. Declaración de urgente ocupación de determ"
     ]
   ],
   "jerarquizados": [
@@ -4525,6 +4585,14 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title1",
       "art-2",
       "Artículo 2. Fuerzas Armadas."
+    ]
+  ],
+  "jeronimo": [
+    [
+      "BOE-A-1987-9161",
+      "title7",
+      "art-80",
+      "Artículo 80."
     ]
   ]
 };

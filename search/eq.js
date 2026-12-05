@@ -853,6 +853,54 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-26",
       "Artículo 26. Espacios y equipamientos deportivos."
+    ],
+    [
+      "BOE-A-2021-18141",
+      "title4",
+      "art-17",
+      "Artículo 17. Espacios y equipamientos deportivos."
+    ],
+    [
+      "BOE-A-2010-13561",
+      "title4",
+      "art-18",
+      "Artículo 18. Espacios y equipamientos deportivos."
+    ],
+    [
+      "BOE-A-2010-13563",
+      "title4",
+      "art-13",
+      "Artículo 13. Espacios y equipamientos deportivos."
+    ],
+    [
+      "BOE-A-2015-12778",
+      "title4",
+      "art-17",
+      "Artículo 17. Espacios y equipamientos deportivos."
+    ],
+    [
+      "BOE-A-2013-10218",
+      "title4",
+      "art-13",
+      "Artículo 13. Espacios y equipamientos deportivos."
+    ],
+    [
+      "BOE-A-2011-12721",
+      "title4",
+      "art-14",
+      "Artículo 14. Espacios y equipamientos deportivos."
+    ],
+    [
+      "BOE-A-2015-12777",
+      "title4",
+      "art-13",
+      "Artículo 13. Espacios y equipamientos deportivos."
+    ],
+    [
+      "BOE-A-2010-13564",
+      "title4",
+      "art-21",
+      "Artículo 21. Espacios y equipamientos deportivos."
     ]
   ],
   "equivalente": [
@@ -3867,6 +3915,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-39",
       "Artículo 39. Procedimiento de acceso a documentación."
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title5",
+      "art-23",
+      "Artículo 23. Requisitos de la solicitud."
     ]
   ],
   "equivalencia": [
@@ -4963,6 +5017,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-4",
       "Artículo 4. Servicios electrónicos de la Administración"
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-19",
+      "Artículo 19. Requisitos mínimos de las instalaciones."
     ]
   ],
   "equidad": [
@@ -5763,6 +5823,54 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-22",
       "Artículo 22. Acceso a la formación especializada."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title8",
+      "art-165",
+      "Artículo 165."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title33",
+      "art-1690",
+      "Artículo 1690."
+    ],
+    [
+      "BOE-A-2022-14630",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores."
+    ],
+    [
+      "BOE-A-2006-16212",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la norma."
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title8",
+      "art-80",
+      "Artículo 80. Cotitularidad."
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title8",
+      "art-86",
+      "Artículo 86. Responsabilidad frente a terceros."
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title10",
+      "art-104",
+      "Artículo 104. Efectos de la declaración de nulidad."
     ]
   ],
   "equivaldran": [
@@ -5901,6 +6009,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-26",
       "Artículo 26. Emisión de créditos de electricidad renova"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title18",
+      "art-464",
+      "Artículo 464."
     ]
   ],
   "eqar": [
@@ -7005,6 +7119,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
       "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
+    ],
+    [
+      "BOE-A-1992-17363",
+      "title3",
+      "art-19",
+      "Artículo 19. Infraestructura de la calidad."
     ]
   ],
   "equivalentes": [
@@ -8035,6 +8155,24 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-172",
       "Artículo 172. Formalización del acta de inspección."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title29",
+      "art-1462",
+      "Artículo 1462."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title2",
+      "art-19",
+      "Artículo 19. Presentación de la demanda y pluralidad de"
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title5",
+      "art-39",
+      "Artículo 39. Examen sustantivo."
     ]
   ],
   "equipajes": [
@@ -8283,6 +8421,30 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title6",
       "art-77",
       "Artículo 77. Exenciones en las operaciones asimiladas a"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-26",
+      "Artículo 26."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-27",
+      "Artículo 27. Modificación de la tarifa H de la tasa por"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-29",
+      "Artículo 29. Tasa de seguridad del transporte ferroviar"
     ]
   ],
   "equipamiento": [
@@ -9113,6 +9275,42 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title10",
       "art-124",
       "Artículo 124. Tipos de expedientes de autorización de o"
+    ],
+    [
+      "BOE-A-2017-12663",
+      "title2",
+      "art-6",
+      "Artículo 6. Requisitos específicos y gastos elegibles p"
+    ],
+    [
+      "BOE-A-1992-17363",
+      "title3",
+      "art-12",
+      "Artículo 12. Reglamentos de Seguridad."
+    ],
+    [
+      "BOE-A-2008-745",
+      "title4",
+      "art-23",
+      "Artículo 23. Delimitación de zonas comerciales y de áre"
+    ],
+    [
+      "BOE-A-2024-26931",
+      "title1",
+      "art-4",
+      "Artículo 4. Servicios de alquiler de alojamientos de co"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación de las Leyes 20/1991, de 7 de"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title4",
+      "art-67",
+      "Artículo 67. Régimen Jurídico de la Sociedad Estatal pa"
     ]
   ],
   "equilibrado": [
@@ -9331,6 +9529,24 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title10",
       "art-97",
       "Artículo 97. Políticas de impulso de los derechos digit"
+    ],
+    [
+      "BOE-A-2022-23046",
+      "title2",
+      "art-6",
+      "Artículo 6. Red Nacional de la PAC."
+    ],
+    [
+      "BOE-A-2015-12777",
+      "title3",
+      "art-7",
+      "Artículo 7. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title3",
+      "art-49",
+      "Artículo 49. Creación de los Cuerpos Técnicos del Minis"
     ]
   ],
   "equilibrio": [
@@ -10659,6 +10875,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title9",
       "art-50",
       "Artículo 50. Subvención para financiar prestaciones bás"
+    ],
+    [
+      "BOE-A-2022-14630",
+      "title5",
+      "art-35",
+      "Artículo 35. Servicios de asistencia integral especiali"
     ]
   ],
   "equiparada": [
@@ -10767,6 +10989,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-100",
       "Artículo 100. Alumbrado de largo alcance o carretera."
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-15",
+      "Artículo 15. Responsabilidad de la empresa frigorista."
     ]
   ],
   "equivalent": [
@@ -12039,6 +12267,24 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-48",
       "Artículo 48. Ejercicio de las actividades profesionales"
+    ],
+    [
+      "BOE-A-2007-13409",
+      "title2",
+      "art-18",
+      "Artículo 18. Procedimientos no jurisdiccionales de solu"
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title5",
+      "art-68",
+      "Artículo 68. Ejecutividad del acuerdo de conciliación o"
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title15",
+      "art-177",
+      "Artículo 177. Acceso a la profesión de Agente de la Pro"
     ]
   ],
   "equiparadas": [
@@ -12099,6 +12345,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-215",
       "Artículo 215. Jubilación parcial."
+    ],
+    [
+      "BOE-A-2023-11645",
+      "title1",
+      "art-3",
+      "Artículo 3. Reglas de determinación de la opción mixta "
     ]
   ],
   "equipaje": [
@@ -12327,6 +12579,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-21",
       "Artículo 21. Homologación y características técnicas."
+    ],
+    [
+      "BOE-A-2011-14252",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "equipar": [
@@ -12469,6 +12727,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-16",
       "Artículo 16. Advertencias sanitarias combinadas de los "
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title15",
+      "art-370",
+      "Artículo 370."
     ]
   ],
   "equivocada": [
@@ -12705,6 +12969,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title5",
       "art-65",
       "Artículo 65. Nacimiento y efectividad del derecho de as"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title5",
+      "art-96",
+      "Artículo 96."
     ]
   ],
   "equino": [
@@ -13083,6 +13353,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title5",
       "art-82",
       "Artículo 82."
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title12",
+      "art-207",
+      "Artículo 207. Motivos del recurso de casación."
     ]
   ],
   "equivocaciones": [
@@ -13233,6 +13509,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title6",
       "art-122",
       "Artículo 122. Incentivos en relación con el análisis."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title8",
+      "art-155",
+      "Artículo 155."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title26",
+      "art-1154",
+      "Artículo 1154."
     ]
   ],
   "equitacion": [
@@ -13295,6 +13583,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title5",
       "art-25",
       "Artículo 25. Requisitos de acceso específicos al ciclo "
+    ],
+    [
+      "BOE-A-2010-13563",
+      "title2",
+      "art-4",
+      "Artículo 4. Especializaciones del título de Técnico Dep"
+    ],
+    [
+      "BOE-A-2010-13563",
+      "title3",
+      "art-8",
+      "Artículo 8. Entorno profesional, laboral y deportivo de"
     ]
   ],
   "equipa": [
@@ -13501,6 +13801,14 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title7",
       "art-33",
       "Artículo 33. Colaboración."
+    ]
+  ],
+  "equipacion": [
+    [
+      "BOE-A-2010-13561",
+      "title3",
+      "art-8",
+      "Artículo 8. Competencias profesionales, personales y so"
     ]
   ]
 };

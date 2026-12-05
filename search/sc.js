@@ -365,6 +365,18 @@ window.BOE_SEARCH_SHARDS["sc"] = {
       "title3",
       "art-11",
       "Artículo 11. Competencias profesionales, personales y s"
+    ],
+    [
+      "BOE-A-2015-12777",
+      "title2",
+      "art-4",
+      "Artículo 4. Especializaciones del título de Técnico Dep"
+    ],
+    [
+      "BOE-A-2015-12777",
+      "title3",
+      "art-7",
+      "Artículo 7. Competencias profesionales, personales y so"
     ]
   ],
   "scrofa": [
@@ -387,6 +399,34 @@ window.BOE_SEARCH_SHARDS["sc"] = {
       "title3",
       "art-9",
       "Artículo 9. Uso de machos reproductores inscritos en li"
+    ]
+  ],
+  "scoreboard": [
+    [
+      "BOE-A-2024-3792",
+      "title1",
+      "art-24",
+      "Artículo 24. Dirección General del Plan y del Mecanismo"
+    ]
+  ],
+  "scia": [
+    [
+      "BOE-A-2022-23046",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y definiciones."
+    ],
+    [
+      "BOE-A-2022-23046",
+      "title2",
+      "art-5",
+      "Artículo 5. Comités de seguimiento."
+    ],
+    [
+      "BOE-A-2022-23046",
+      "title2",
+      "art-7",
+      "Artículo 7. Órgano de coordinación del Sistema de Conoc"
     ]
   ]
 };

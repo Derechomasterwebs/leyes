@@ -142,5 +142,13 @@ window.BOE_SEARCH_SHARDS["mt"] = {
       "art-58",
       "Artículo 58. Cuantías."
     ]
+  ],
+  "mts": [
+    [
+      "BOE-A-2010-13564",
+      "title3",
+      "art-12",
+      "Artículo 12. Competencias profesionales, personales y s"
+    ]
   ]
 };

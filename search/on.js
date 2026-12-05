@@ -637,6 +637,48 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title9",
       "art-104",
       "Artículo 104. Modificación de la Ley 36/2011, de 10 de "
+    ],
+    [
+      "BOE-A-2011-15936",
+      "title5",
+      "art-71",
+      "Artículo 71. Reclamación administrativa previa en mater"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 40/1998, de 9 de dic"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación de las Leyes 20/1991, de 7 de"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-32",
+      "Artículo 32. Modificación de la Ley 8/1987, de 8 de jun"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title2",
+      "art-34",
+      "Artículo 34. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "onerosos": [
@@ -669,6 +711,18 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title2",
       "art-21",
       "Artículo 21. Adquisiciones a título gratuito."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-890",
+      "Artículo 890."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title27",
+      "art-1274",
+      "Artículo 1274."
     ]
   ],
   "oneroso": [
@@ -1163,6 +1217,162 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title2",
       "art-17",
       "Artículo 17. Cómputo de las participaciones significati"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title1",
+      "art-16",
+      "Artículo 16."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title7",
+      "art-151",
+      "Artículo 151."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title10",
+      "art-226",
+      "Artículo 226."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title12",
+      "art-251",
+      "Artículo 251."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title18",
+      "art-460",
+      "Artículo 460."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title20",
+      "art-558",
+      "Artículo 558."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-755",
+      "Artículo 755."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-827",
+      "Artículo 827."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-878",
+      "Artículo 878."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-890",
+      "Artículo 890."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title27",
+      "art-1289",
+      "Artículo 1289."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title27",
+      "art-1297",
+      "Artículo 1297."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1347",
+      "Artículo 1347."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1355",
+      "Artículo 1355."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1377",
+      "Artículo 1377."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title28",
+      "art-1434",
+      "Artículo 1434."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title32",
+      "art-1617",
+      "Artículo 1617."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title32",
+      "art-1644",
+      "Artículo 1644."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title32",
+      "art-1656",
+      "Artículo 1656."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title33",
+      "art-1684",
+      "Artículo 1684."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title39",
+      "art-1823",
+      "Artículo 1823."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title39",
+      "art-1826",
+      "Artículo 1826."
+    ],
+    [
+      "BOE-A-2014-12588",
+      "title2",
+      "art-7",
+      "Artículo 7. Efectos jurídicos ligados a la declaración."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title8",
+      "art-85",
+      "Artículo 85. Responsabilidad del transmitente y del lic"
     ]
   ],
   "onerosas": [
@@ -1321,6 +1531,18 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title1",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-626",
+      "Artículo 626."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-13",
+      "Artículo 13. Modificación de la Ley 8/1991, de 25 de ma"
     ]
   ],
   "onzas": [
@@ -1463,6 +1685,48 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title3",
       "art-10",
       "Artículo 10. Rentas exentas de tributación."
+    ],
+    [
+      "BOE-A-2026-15460",
+      "title2",
+      "art-3",
+      "Artículo 3. Actuaciones de las entidades del Tercer Sec"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-622",
+      "Artículo 622."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title24",
+      "art-638",
+      "Artículo 638."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-825",
+      "Artículo 825."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-889",
+      "Artículo 889."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title26",
+      "art-1174",
+      "Artículo 1174."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
     ]
   ],
   "onomastica": [
@@ -1883,6 +2147,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title4",
       "art-38",
       "Artículo 38. Organizaciones No Gubernamentales para el "
+    ],
+    [
+      "BOE-A-2026-15460",
+      "title4",
+      "art-8",
+      "Artículo 8. Requisitos."
     ]
   ],
   "onoro": [

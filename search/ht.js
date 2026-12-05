@@ -139,6 +139,12 @@ window.BOE_SEARCH_SHARDS["ht"] = {
       "title1",
       "art-7",
       "Artículo 7. Resolución."
+    ],
+    [
+      "BOE-A-2017-12663",
+      "title3",
+      "art-13",
+      "Artículo 13. Forma y plazo de presentación de solicitud"
     ]
   ],
   "http": [
@@ -195,6 +201,12 @@ window.BOE_SEARCH_SHARDS["ht"] = {
       "title31",
       "art-40-7",
       "Artículo 40. Medidas relativas a la protección de las a"
+    ],
+    [
+      "BOE-A-2017-12663",
+      "title3",
+      "art-12",
+      "Artículo 12. Procedimiento de concesión, notificaciones"
     ]
   ],
   "htm": [

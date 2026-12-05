@@ -103,6 +103,12 @@ window.BOE_SEARCH_SHARDS["yo"] = {
       "title1",
       "art-53",
       "Artículo 53. Derogación parcial de la Norma de Calidad "
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
     ]
   ],
   "yodo": [

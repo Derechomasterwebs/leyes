@@ -32,5 +32,21 @@ window.BOE_SEARCH_SHARDS["sh"] = {
       "art-106",
       "Art. 106. Trasvase entre buques abarloados."
     ]
+  ],
+  "shawwal": [
+    [
+      "BOE-A-1992-24855",
+      "title1",
+      "art-12",
+      "Artículo 12."
+    ]
+  ],
+  "sherry": [
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-79",
+      "Artículo 79. Modificación de la Ley 27/1992, de 24 de n"
+    ]
   ]
 };

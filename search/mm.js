@@ -40,5 +40,13 @@ window.BOE_SEARCH_SHARDS["mm"] = {
       "art-18",
       "Artículo 18. Control del gasto."
     ]
+  ],
+  "mmsi": [
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-25",
+      "Artículo 25. Tasas por los Servicios de Inspección y Co"
+    ]
   ]
 };

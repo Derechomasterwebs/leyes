@@ -461,6 +461,12 @@ window.BOE_SEARCH_SHARDS["ei"] = {
       "title1",
       "art-7",
       "Artículo 7. Ampliación de la plantilla orgánica del Min"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-79",
+      "Artículo 79. Modificación de la Ley 27/1992, de 24 de n"
     ]
   ],
   "einecs": [
@@ -491,6 +497,14 @@ window.BOE_SEARCH_SHARDS["ei"] = {
       "title3",
       "art-43",
       "Artículo 43. Empresas para la inclusión laboral de las "
+    ]
+  ],
+  "eiapp": [
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-25",
+      "Artículo 25. Tasas por los Servicios de Inspección y Co"
     ]
   ]
 };

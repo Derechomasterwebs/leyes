@@ -651,6 +651,18 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title3",
       "art-89",
       "Artículo 89. Normas sobre inversiones de las entidades "
+    ],
+    [
+      "BOE-A-2022-14630",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
     ]
   ],
   "global": [
@@ -2099,6 +2111,20 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title4",
       "art-37",
       "Artículo 37. Prohibiciones."
+    ]
+  ],
+  "globo": [
+    [
+      "BOE-A-1889-4763",
+      "title29",
+      "art-1532",
+      "Artículo 1532."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-20",
+      "Artículo 20. Tasa por prestación de servicios y realiza"
     ]
   ]
 };

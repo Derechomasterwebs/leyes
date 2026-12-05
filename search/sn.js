@@ -126,5 +126,13 @@ window.BOE_SEARCH_SHARDS["sn"] = {
       "art-87",
       "Artículo 87. Tasa por reserva del dominio público radio"
     ]
+  ],
+  "snl": [
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-25",
+      "Artículo 25. Tasas por los Servicios de Inspección y Co"
+    ]
   ]
 };

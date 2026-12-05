@@ -95,6 +95,18 @@ window.BOE_SEARCH_SHARDS["oe"] = {
       "title1",
       "art-9",
       "Artículo 9. Subsecretaría de Industria y Turismo."
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title5",
+      "art-32",
+      "Artículo 32. Recepción de la solicitud y remisión a la "
+    ],
+    [
+      "BOE-A-2015-8328",
+      "title14",
+      "art-161",
+      "Artículo 161. Anualidades."
     ]
   ],
   "oece": [

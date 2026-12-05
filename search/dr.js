@@ -73,6 +73,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title2",
       "art-104",
       "Artículo 104. Operaciones de dragado."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
     ]
   ],
   "drogas": [
@@ -649,6 +655,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title10",
       "art-126",
       "Artículo 126. Documentación a acompañar a la solicitud."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
     ]
   ],
   "dragados": [
@@ -737,6 +749,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title4",
       "art-33",
       "Artículo 33. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2026-16173",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "dramatico": [
@@ -981,6 +999,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title2",
       "art-6",
       "Artículo 6. Especializaciones de los títulos de Técnico"
+    ],
+    [
+      "BOE-A-2015-12778",
+      "title2",
+      "art-4",
+      "Artículo 4. Especializaciones de los títulos de Técnico"
     ]
   ]
 };

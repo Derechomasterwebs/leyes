@@ -49,6 +49,18 @@ window.BOE_SEARCH_SHARDS["xx"] = {
       "title10",
       "art-105",
       "Artículo 105. Objeto, ámbito y principios de actuación."
+    ],
+    [
+      "BOE-A-2018-14803",
+      "title4",
+      "art-35",
+      "Artículo 35. Deber de colaboración."
+    ],
+    [
+      "BOE-A-2018-14803",
+      "title4",
+      "art-37",
+      "Artículo 37. Información sobre la mención de una varied"
     ]
   ],
   "xxii": [
@@ -63,6 +75,12 @@ window.BOE_SEARCH_SHARDS["xx"] = {
       "title4",
       "articulo-setenta-y-dos",
       "Artículo setenta y dos"
+    ],
+    [
+      "BOE-A-2018-14803",
+      "title3",
+      "art-28",
+      "Artículo 28. Registro vitícola."
     ]
   ],
   "xxiii": [
@@ -77,6 +95,12 @@ window.BOE_SEARCH_SHARDS["xx"] = {
       "title2",
       "art-62",
       "Artículo 62. Presentación de solicitudes de ayuda."
+    ],
+    [
+      "BOE-A-2024-11776",
+      "title1",
+      "art-2",
+      "Artículo 2. Exclusiones."
     ]
   ],
   "xxiv": [
@@ -109,6 +133,12 @@ window.BOE_SEARCH_SHARDS["xx"] = {
       "title4",
       "art-129",
       "Artículo 129. Límites a las posiciones y controles de l"
+    ],
+    [
+      "BOE-A-2024-11776",
+      "title1",
+      "art-2",
+      "Artículo 2. Exclusiones."
     ]
   ],
   "xxvi": [
@@ -131,6 +161,12 @@ window.BOE_SEARCH_SHARDS["xx"] = {
       "title2",
       "art-72",
       "Artículo 72. Informes."
+    ],
+    [
+      "BOE-A-2024-11776",
+      "title1",
+      "art-2",
+      "Artículo 2. Exclusiones."
     ]
   ],
   "xxvii": [

@@ -64,5 +64,21 @@ window.BOE_SEARCH_SHARDS["yu"] = {
       "art-3",
       "Artículo 3. Definiciones."
     ]
+  ],
+  "yuste": [
+    [
+      "BOE-A-1987-9161",
+      "title7",
+      "art-80",
+      "Artículo 80."
+    ]
+  ],
+  "yunta": [
+    [
+      "BOE-A-1889-4763",
+      "title29",
+      "art-1491",
+      "Artículo 1491."
+    ]
   ]
 };

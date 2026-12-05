@@ -8,5 +8,13 @@ window.BOE_SEARCH_SHARDS["ke"] = {
       "art-44",
       "Artículo 44. Definición y clasificación."
     ]
+  ],
+  "kefir": [
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-11",
+      "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ]
   ]
 };

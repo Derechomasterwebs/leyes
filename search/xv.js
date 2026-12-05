@@ -85,6 +85,24 @@ window.BOE_SEARCH_SHARDS["xv"] = {
       "title7",
       "art-40",
       "Artículo 40. Correspondencia formativa de los módulos d"
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title26",
+      "art-1175",
+      "Artículo 1175."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
     ]
   ],
   "xvi": [
@@ -141,6 +159,18 @@ window.BOE_SEARCH_SHARDS["xv"] = {
       "title7",
       "art-39",
       "Artículo 39. Exención del módulo de formación práctica."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title12",
+      "art-299",
+      "Artículo 299."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title26",
+      "art-1093",
+      "Artículo 1093."
     ]
   ],
   "xviii": [
@@ -173,6 +203,18 @@ window.BOE_SEARCH_SHARDS["xv"] = {
       "title7",
       "art-42",
       "Artículo 42. Exención del módulo de formación práctica."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title32",
+      "art-1620",
+      "Artículo 1620."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title5",
+      "art-116",
+      "Artículo 116. Declaración de interés general de determi"
     ]
   ]
 };

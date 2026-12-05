@@ -261,6 +261,36 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title5",
       "art-26",
       "Artículo 26. Medidas específicas que deben cumplir los "
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title18",
+      "art-459",
+      "Artículo 459."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-749",
+      "Artículo 749."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-961",
+      "Artículo 961."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title26",
+      "art-1100",
+      "Artículo 1100."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title43",
+      "art-1960",
+      "Artículo 1960."
     ]
   ],
   "epidemiologica": [
@@ -847,6 +877,30 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title2",
       "art-116",
       "Artículo 116. Porcentajes de pérdidas admisibles en los"
+    ],
+    [
+      "BOE-A-2024-3792",
+      "title1",
+      "art-11",
+      "Artículo 11. Intervención General de la Administración "
+    ],
+    [
+      "BOE-A-1987-9161",
+      "title3",
+      "art-12",
+      "Artículo 12."
+    ],
+    [
+      "BOE-A-1987-9161",
+      "title3",
+      "art-16",
+      "Artículo 16."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-23",
+      "Artículo 23. Tasas exigibles por los servicios y activi"
     ]
   ],
   "epigrafe": [
@@ -1503,6 +1557,18 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title5",
       "art-146",
       "Artículo 146. Inscripción en el Registro territorial."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-7",
+      "Artículo 7. Impuesto sobre las Labores del Tabaco."
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-23",
+      "Artículo 23. Tasas exigibles por los servicios y activi"
     ]
   ],
   "epocas": [
@@ -1535,6 +1601,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title2",
       "art-6",
       "Artículo 6. Varroosis."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title19",
+      "art-485",
+      "Artículo 485."
     ]
   ],
   "epidemiologicas": [
@@ -2107,6 +2179,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title2",
       "art-60",
       "Artículo 60. Contabilidad reglamentaria."
+    ],
+    [
+      "BOE-A-2019-15228",
+      "title2",
+      "art-18",
+      "Artículo 18. Obligaciones de los titulares de las insta"
     ]
   ],
   "epidemias": [
@@ -2133,6 +2211,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title3",
       "art-73",
       "Artículo 73. Módulo de riesgo de suscripción del seguro"
+    ],
+    [
+      "BOE-A-2001-24965",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 40/1998, de 9 de dic"
     ]
   ],
   "epitome": [
@@ -2149,6 +2233,18 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title3",
       "art-17-ter",
       "Artículo 17 ter."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-701",
+      "Artículo 701."
+    ],
+    [
+      "BOE-A-1889-4763",
+      "title25",
+      "art-703",
+      "Artículo 703."
     ]
   ],
   "epep102": [
