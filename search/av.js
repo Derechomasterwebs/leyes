@@ -225,6 +225,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-2015-11545",
+      "title2",
+      "art-15",
+      "Artículo 15. Procesos relativos a la explotación o carg"
     ]
   ],
   "avales": [
@@ -2637,6 +2643,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title9",
       "art-38",
       "Artículo 38. Normas de buena práctica clínica."
+    ],
+    [
+      "BOE-A-2015-11122",
+      "title2",
+      "art-6",
+      "Artículo 6. Tramitación del DUE para el cese de activid"
     ]
   ],
   "aviso": [
@@ -4035,6 +4047,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-9607",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-general-de-la-ley",
+      "Artículo único. Modificación del Reglamento general de "
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
     ]
   ],
   "avalados": [
@@ -4193,6 +4217,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-5",
       "Artículo 5. Ayuda de la Unión para el suministro y la d"
+    ],
+    [
+      "BOE-A-2015-9607",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-general-de-la-ley",
+      "Artículo único. Modificación del Reglamento general de "
     ]
   ],
   "avanza": [
@@ -4547,6 +4577,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title5",
       "art-51",
       "Artículo 51. Avales para garantizar valores de renta fi"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title5",
+      "art-52",
+      "Artículo 52. Avales para garantizar valores de renta fi"
     ]
   ],
   "avanzadas": [
@@ -4935,6 +4971,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-27",
       "Artículo 27. Cancelación y devolución de garantías medi"
+    ],
+    [
+      "BOE-A-2015-10727",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
+      "Artículo único. Modificación de la Ley 1/2000, de 7 de "
     ]
   ],
   "avances": [
@@ -5747,6 +5789,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-25",
       "Artículo 25. Obligaciones generales de los beneficiario"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title7",
+      "art-104",
+      "Artículo 104. Subvenciones a las Entidades locales por "
     ]
   ],
   "averias": [
@@ -6277,6 +6325,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title10",
       "art-174",
       "Artículo 174. Normas generales."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title10",
+      "art-191",
+      "Artículo 191. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2015-11426",
+      "title10",
+      "art-43",
+      "Artículo 43. Documentación necesaria para la renovación"
     ]
   ],
   "aviones": [
@@ -6629,6 +6689,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title10",
       "art-176",
       "Artículo 176. Vehículos."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title10",
+      "art-193",
+      "Artículo 193. Vehículos."
     ]
   ],
   "aviacion": [
@@ -7905,6 +7971,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-8",
       "Artículo 8. Niveles de Capacitación (NC)."
+    ],
+    [
+      "BOE-A-2015-11071",
+      "title1",
+      "art-1",
+      "Artículo 1. Concepto de «sociedad laboral»."
+    ],
+    [
+      "BOE-A-2015-10725",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
+      "Artículo único. Modificación de la Ley de Enjuiciamient"
     ]
   ],
   "avanzar": [
@@ -8599,6 +8677,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
       "Artículo único. Modificación de la Ley Orgánica 3/2013,"
+    ],
+    [
+      "BOE-A-2015-10725",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
+      "Artículo único. Modificación de la Ley de Enjuiciamient"
     ]
   ],
   "avenidas": [
@@ -9545,6 +9629,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-8",
       "Artículo 8. Publicidad de la calificación por edades."
+    ],
+    [
+      "BOE-A-2015-11983",
+      "title3",
+      "art-15",
+      "Artículo 15. Personal docente."
     ]
   ],
   "avanzados": [
@@ -9811,6 +9901,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2015-12999",
+      "title1",
+      "art-6",
+      "Artículo 6. Formas de identificación y autenticación."
     ]
   ],
   "avisar": [
@@ -10291,6 +10387,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
       "Artículo único. Modificación de la Ley Orgánica 3/2013,"
+    ],
+    [
+      "BOE-A-2015-10725",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
+      "Artículo único. Modificación de la Ley de Enjuiciamient"
+    ],
+    [
+      "BOE-A-2015-10727",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
+      "Artículo único. Modificación de la Ley 1/2000, de 7 de "
     ]
   ],
   "averiguar": [
@@ -10473,6 +10581,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title6",
       "art-17",
       "Artículo 17. Investigación de incendios."
+    ],
+    [
+      "BOE-A-2015-10727",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
+      "Artículo único. Modificación de la Ley 1/2000, de 7 de "
     ]
   ],
   "avalistas": [
@@ -10773,6 +10887,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-209",
       "Artículo 209. Circunstancias de la primera inscripción "
+    ],
+    [
+      "BOE-A-2015-10727",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
+      "Artículo único. Modificación de la Ley 1/2000, de 7 de "
     ]
   ],
   "avaluos": [
@@ -11191,6 +11311,24 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
       "Artículo único. Modificación de la Ley Orgánica 3/2013,"
+    ],
+    [
+      "BOE-A-2015-12999",
+      "title4",
+      "art-25",
+      "Artículo 25. Mensajes de texto."
+    ],
+    [
+      "BOE-A-2015-11268",
+      "title1",
+      "art-6",
+      "Artículo 6. Autoridades competentes."
+    ],
+    [
+      "BOE-A-2015-11268",
+      "title1",
+      "art-16",
+      "Artículo 16. Consulta pública y participación en la tom"
     ]
   ],
   "avisado": [
@@ -11789,6 +11927,30 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title9",
+      "art-158",
+      "Artículo 158. Medidas de seguridad."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title10",
+      "art-175",
+      "Artículo 175. Paradas."
+    ],
+    [
+      "BOE-A-2015-11545",
+      "title2",
+      "art-15",
+      "Artículo 15. Procesos relativos a la explotación o carg"
+    ],
+    [
+      "BOE-A-2015-11426",
+      "title10",
+      "art-42",
+      "Artículo 42. Vigencia del certificado de aeronavegabili"
     ]
   ],
   "avanzaran": [
@@ -12585,6 +12747,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-12",
       "Artículo 12. Ordenación, instrucción y resolución."
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2015-8146",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
     ]
   ],
   "avocarlas": [
@@ -12797,6 +12971,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-3",
       "Artículo 3. Trazabilidad, exactitud e incertidumbre de "
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title5",
+      "art-51",
+      "Artículo 51. Importe de los Avales del Estado."
     ]
   ],
   "avise": [
@@ -13637,6 +13817,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title6",
       "art-68",
       "Artículo 68. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title6",
+      "art-78",
+      "Artículo 78. Coeficientes correctores de aplicación a l"
     ]
   ],
   "avod": [
@@ -14169,6 +14355,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-40",
       "Artículo 40. Creación, modificación o supresión de cent"
+    ],
+    [
+      "BOE-A-2015-8643",
+      "title2",
+      "art-6",
+      "Artículo 6. Inscripción de Iglesias, Confesiones y Comu"
     ]
   ],
   "avancen": [
@@ -14527,6 +14719,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title10",
+      "art-167",
+      "Artículo 167. Normas generales."
     ]
   ],
   "avocarse": [
@@ -14535,6 +14733,14 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-20",
       "Artículo 20. Competencias de la Junta de Gobierno."
+    ]
+  ],
+  "avisadas": [
+    [
+      "BOE-A-2015-12999",
+      "title2",
+      "art-12",
+      "Artículo 12. Disponibilidad de los sistemas electrónico"
     ]
   ]
 };

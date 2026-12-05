@@ -301,6 +301,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title2",
       "art-10",
       "Artículo 10. Contenido de los planes de ordenación del "
+    ],
+    [
+      "BOE-A-2015-12893",
+      "title3",
+      "art-14",
+      "Artículo 14. Calles de rodaje."
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
     ]
   ],
   "rural": [
@@ -2471,6 +2483,30 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title2",
       "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
       "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2015-10725",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
+      "Artículo único. Modificación de la Ley de Enjuiciamient"
+    ],
+    [
+      "BOE-A-2015-10726",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
+      "Artículo único. Modificación de la Ley de Enjuiciamient"
+    ],
+    [
+      "BOE-A-2015-10727",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
+      "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2015-8222",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
+      "Artículo primero. Modificación de la Ley Orgánica 1/199"
     ]
   ],
   "rurales": [
@@ -4519,6 +4555,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title7",
       "art-82",
       "Artículo 82. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title7",
+      "art-91",
+      "Artículo 91. Participación de los municipios en los tri"
     ]
   ],
   "ruedas": [
@@ -5155,6 +5197,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "articulo-segundo-modificacion-del-codigo-civil",
       "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2015-8564",
+      "title2",
+      "art-31",
+      "Artículo 31. Descripción de las diligencias de obtenció"
     ]
   ],
   "rubricado": [
@@ -5507,6 +5555,24 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title2",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title2",
+      "art-8",
+      "Artículo 8. Categorización."
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
     ]
   ],
   "rumores": [
@@ -5769,6 +5835,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title4",
       "art-11",
       "Artículo 11. Otros umbrales indicativos."
+    ],
+    [
+      "BOE-A-2015-7455",
+      "title4",
+      "art-11",
+      "Artículo 11. Umbrales indicativos de patrimonio familia"
     ]
   ],
   "ruinas": [
@@ -6021,6 +6093,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
       "Artículo único. Modificación de la Ley 21/2013, de 9 de"
+    ],
+    [
+      "BOE-A-2015-8146",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
     ]
   ],
   "rumania": [
@@ -6479,6 +6557,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-11",
       "Artículo 11. Comunicación de operaciones en pozos."
+    ],
+    [
+      "BOE-A-2015-11268",
+      "title1",
+      "art-21",
+      "Artículo 21. Inspecciones."
     ]
   ],
   "rutinarios": [
@@ -6747,6 +6831,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title11",
       "art-49",
       "Artículo 49. Medidas de seguridad."
+    ],
+    [
+      "BOE-A-2015-11268",
+      "title1",
+      "art-21",
+      "Artículo 21. Inspecciones."
     ]
   ],
   "rubricadas": [

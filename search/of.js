@@ -6167,6 +6167,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
       "Artículo único. Modificación de la Ley Orgánica 3/2013,"
+    ],
+    [
+      "BOE-A-2015-10726",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
+      "Artículo único. Modificación de la Ley de Enjuiciamient"
     ]
   ],
   "oficiales": [
@@ -9559,6 +9565,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-36",
       "Artículo 36. Procedimiento en el caso de instrumentos d"
+    ],
+    [
+      "BOE-A-2015-11431",
+      "title4",
+      "art-29",
+      "Artículo 29. Itinerario individual y personalizado de e"
     ]
   ],
   "ofertados": [
@@ -9975,6 +9987,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-22",
       "Artículo 22. Primer destino."
+    ],
+    [
+      "BOE-A-2015-11725",
+      "title2",
+      "art-6",
+      "Artículo 6. Productos estándar de contratación de capac"
+    ],
+    [
+      "BOE-A-2015-11431",
+      "title5",
+      "art-33",
+      "Artículo 33. Agencias de colocación."
     ]
   ],
   "oficina": [
@@ -11629,6 +11653,30 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-36",
       "Artículo 36. La colegiación y el ejercicio profesional "
+    ],
+    [
+      "BOE-A-2015-12052",
+      "title1",
+      "art-3",
+      "Artículo 3. Objeto de las inversiones."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title6",
+      "art-75",
+      "Artículo 75. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2015-11545",
+      "title7",
+      "art-44",
+      "Artículo 44. Facilidades, privilegios e inmunidades par"
+    ],
+    [
+      "BOE-A-2015-11545",
+      "title7",
+      "art-45",
+      "Artículo 45. Delegaciones de Estados invitados a la con"
     ]
   ],
   "ofertan": [
@@ -12355,6 +12403,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title7",
       "art-95",
       "Artículo 95. Subvenciones a las Entidades locales por s"
+    ],
+    [
+      "BOE-A-2015-11983",
+      "title1",
+      "art-9",
+      "Artículo 9. Criterios de admisión a la oferta formativa"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title7",
+      "art-104",
+      "Artículo 104. Subvenciones a las Entidades locales por "
     ]
   ],
   "ofertada": [
@@ -12513,6 +12573,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title6",
       "art-81",
       "Artículo 81. Servicio activo."
+    ],
+    [
+      "BOE-A-2015-11725",
+      "title3",
+      "art-25",
+      "Artículo 25. Características generales de las ofertas."
+    ],
+    [
+      "BOE-A-2015-11725",
+      "title5",
+      "art-50",
+      "Artículo 50. Fase de valoración económica de las oferta"
+    ],
+    [
+      "BOE-A-2015-11725",
+      "title5",
+      "art-55",
+      "Artículo 55. Retribución anual."
     ]
   ],
   "ofertar": [
@@ -12803,6 +12881,30 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2015-11725",
+      "title2",
+      "art-5",
+      "Artículo 5. Plataforma telemática única de solicitud y "
+    ],
+    [
+      "BOE-A-2015-11725",
+      "title2",
+      "art-6",
+      "Artículo 6. Productos estándar de contratación de capac"
+    ],
+    [
+      "BOE-A-2015-11725",
+      "title2",
+      "art-8",
+      "Artículo 8. Procedimiento de asignación de capacidad."
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
     ]
   ],
   "ofrecido": [
@@ -13405,6 +13507,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-9",
       "Artículo 9. Requisitos que deben reunir las enfermeras "
+    ],
+    [
+      "BOE-A-2015-12055",
+      "title1",
+      "art-3",
+      "Artículo 3. Gestión y devolución de los depósitos const"
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title7",
+      "art-71",
+      "Artículo 71."
+    ],
+    [
+      "BOE-A-2015-10727",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
+      "Artículo único. Modificación de la Ley 1/2000, de 7 de "
     ]
   ],
   "ofensas": [
@@ -15447,6 +15567,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-8",
       "Artículo 8. Publicidad de la calificación por edades."
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title4",
+      "art-21",
+      "Artículo 21. Empleo de matrices y taxones de la biota a"
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title4",
+      "art-23",
+      "Artículo 23. Aplicación de las normas de calidad ambien"
     ]
   ],
   "oferentes": [
@@ -16045,6 +16177,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-4",
       "Artículo 4. Consentimiento informado."
+    ],
+    [
+      "BOE-A-2015-12047",
+      "title3",
+      "art-6",
+      "Artículo 6. Pruebas relativas al grado de integración e"
     ]
   ],
   "ofertado": [
@@ -16335,6 +16473,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-20",
       "Artículo 20. Presentación de documentación."
+    ],
+    [
+      "BOE-A-2015-11725",
+      "title3",
+      "art-25",
+      "Artículo 25. Características generales de las ofertas."
     ]
   ],
   "ofreceran": [
@@ -16685,6 +16829,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title11",
       "art-71",
       "Artículo 71. Página web y ventanilla única."
+    ],
+    [
+      "BOE-A-2015-11071",
+      "title1",
+      "art-11",
+      "Artículo 11. Derecho de suscripción preferente."
     ]
   ],
   "ofreciera": [
@@ -17255,6 +17405,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-49",
       "Artículo 49. Solicitudes de devolución por operaciones "
+    ],
+    [
+      "BOE-A-2015-11071",
+      "title1",
+      "art-16",
+      "Artículo 16. Separación y exclusión de socios."
     ]
   ],
   "oficinales": [
@@ -17487,6 +17643,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-19",
       "Artículo 19. Oferta de Empleo Público u otro instrument"
+    ],
+    [
+      "BOE-A-2015-11725",
+      "title2",
+      "art-8",
+      "Artículo 8. Procedimiento de asignación de capacidad."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title3",
+      "art-20",
+      "Artículo 20. Oferta de Empleo Público u otro instrument"
     ]
   ],
   "ofendida": [
@@ -17937,6 +18105,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "articulo-sexto",
       "Artículo sexto."
+    ],
+    [
+      "BOE-A-2015-10725",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
+      "Artículo único. Modificación de la Ley de Enjuiciamient"
+    ],
+    [
+      "BOE-A-2015-10726",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
+      "Artículo único. Modificación de la Ley de Enjuiciamient"
     ]
   ],
   "ofensivas": [
@@ -18079,6 +18259,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-19",
       "Artículo 19. Oferta de Empleo Público u otro instrument"
+    ],
+    [
+      "BOE-A-2015-11725",
+      "title2",
+      "art-8",
+      "Artículo 8. Procedimiento de asignación de capacidad."
     ]
   ],
   "oficios": [
@@ -18381,6 +18567,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-9",
       "Artículo 9. Certificación de los datos inscritos."
+    ],
+    [
+      "BOE-A-2015-12999",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-10727",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
+      "Artículo único. Modificación de la Ley 1/2000, de 7 de "
     ]
   ],
   "ofimaticos": [
@@ -19393,6 +19591,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-11268",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "ofertantes": [
@@ -19655,6 +19859,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-26",
       "Artículo 26. Decisión en relación con el conflicto de j"
+    ],
+    [
+      "BOE-A-2015-10726",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
+      "Artículo único. Modificación de la Ley de Enjuiciamient"
     ]
   ],
   "offices": [
@@ -20407,6 +20617,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-28",
       "Artículo 28. Inversiones reales."
+    ],
+    [
+      "BOE-A-2015-11725",
+      "title5",
+      "art-50",
+      "Artículo 50. Fase de valoración económica de las oferta"
     ]
   ],
   "ofimatico": [
@@ -20439,6 +20655,30 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-32",
       "Artículo 32. Extinción de la responsabilidad disciplina"
+    ]
+  ],
+  "ofendiere": [
+    [
+      "BOE-A-2015-11070",
+      "title4",
+      "art-36",
+      "Artículo 36."
+    ]
+  ],
+  "ofendieren": [
+    [
+      "BOE-A-2015-11070",
+      "title5",
+      "art-38",
+      "Artículo 38."
+    ]
+  ],
+  "ofioliticos": [
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
     ]
   ]
 };

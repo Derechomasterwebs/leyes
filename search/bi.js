@@ -2435,6 +2435,66 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-6",
       "Artículo 6. Evaluación de los riesgos."
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title3",
+      "art-10",
+      "Artículo 10. Elementos de calidad para la clasificación"
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title3",
+      "art-11",
+      "Artículo 11. Elementos de calidad para la clasificación"
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title3",
+      "art-12",
+      "Artículo 12. Elementos de calidad para la clasificación"
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title3",
+      "art-13",
+      "Artículo 13. Elementos de calidad para la clasificación"
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title3",
+      "art-14",
+      "Artículo 14. Condiciones de referencia, límites de clas"
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title3",
+      "art-15",
+      "Artículo 15. Procedimiento para la evaluación del estad"
+    ],
+    [
+      "BOE-A-2015-8146",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
     ]
   ],
   "bilateral": [
@@ -3325,6 +3385,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-9",
       "Artículo 9. Régimen general."
+    ],
+    [
+      "BOE-A-2015-11545",
+      "title6",
+      "art-35",
+      "Artículo 35. Inmunidad de las organizaciones internacio"
     ]
   ],
   "biodiversidad": [
@@ -4781,6 +4847,36 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-6",
       "Artículo 6. Requisitos generales y contenido de los pro"
+    ],
+    [
+      "BOE-A-2015-12052",
+      "title1",
+      "art-6",
+      "Artículo 6. Requisitos de los proyectos de inversión."
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title3",
+      "art-11",
+      "Artículo 11. Elementos de calidad para la clasificación"
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title3",
+      "art-12",
+      "Artículo 12. Elementos de calidad para la clasificación"
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title3",
+      "art-13",
+      "Artículo 13. Elementos de calidad para la clasificación"
+    ],
+    [
+      "BOE-A-2015-8146",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
     ]
   ],
   "biologica": [
@@ -5329,6 +5425,24 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
       "Artículo único. Modificación de la Ley Orgánica 3/2013,"
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title3",
+      "art-15",
+      "Artículo 15. Procedimiento para la evaluación del estad"
+    ],
+    [
+      "BOE-A-2015-8146",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
     ]
   ],
   "bilaterales": [
@@ -6219,6 +6333,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-9",
       "Artículo 9. Plazos de la acción de restitución."
+    ],
+    [
+      "BOE-A-2015-12568",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2015-11725",
+      "title2",
+      "art-10",
+      "Artículo 10. Mercado secundario de capacidad."
     ]
   ],
   "biologicas": [
@@ -6797,6 +6923,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-20",
       "Artículo 20. Aspectos de un ensayo clínico que requiere"
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "billete": [
@@ -9831,6 +9969,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-9607",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-general-de-la-ley",
+      "Artículo único. Modificación del Reglamento general de "
     ]
   ],
   "biotica": [
@@ -12099,6 +12243,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
     ]
   ],
   "bim": [
@@ -12873,6 +13023,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-3",
       "Artículo 3. Requisitos generales."
+    ],
+    [
+      "BOE-A-2015-12052",
+      "title1",
+      "art-6",
+      "Artículo 6. Requisitos de los proyectos de inversión."
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
     ]
   ],
   "bibliografia": [
@@ -13171,6 +13333,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-36",
       "Artículo 36. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title4",
+      "art-37",
+      "Artículo 37. Determinación inicial de las pensiones del"
     ]
   ],
   "bicentenario": [
@@ -13523,6 +13691,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title7",
       "art-95",
       "Artículo 95. Subvenciones a las Entidades locales por s"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title7",
+      "art-104",
+      "Artículo 104. Subvenciones a las Entidades locales por "
     ]
   ],
   "bioetanol": [
@@ -13911,6 +14085,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-6",
       "Artículo 6. Requisitos generales y contenido de los pro"
+    ],
+    [
+      "BOE-A-2015-12052",
+      "title1",
+      "art-6",
+      "Artículo 6. Requisitos de los proyectos de inversión."
     ]
   ],
   "biodegradable": [
@@ -14067,6 +14247,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-1",
       "Artículo 1."
+    ],
+    [
+      "BOE-A-2015-9607",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-general-de-la-ley",
+      "Artículo único. Modificación del Reglamento general de "
     ]
   ],
   "biocombustible": [
@@ -14581,6 +14767,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-11725",
+      "title2",
+      "art-2",
+      "Artículo 2. Instalaciones incluidas en el régimen de ac"
     ]
   ],
   "biodegradacion": [
@@ -17017,6 +17209,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-19",
       "Artículo 19. Incumplimiento de las obligaciones y condi"
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
     ]
   ],
   "bilbao": [
@@ -17277,6 +17475,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title6",
       "art-72",
       "Artículo 72. Canon por utilización de las instalaciones"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title6",
+      "art-78",
+      "Artículo 78. Coeficientes correctores de aplicación a l"
     ]
   ],
   "bibliometricos": [
@@ -17767,6 +17971,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-1-bis",
       "Artículo 1 bis. Definiciones."
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "bioacumule": [
@@ -17871,6 +18081,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-9",
       "Artículo 9. Inscripción, actualización y baja en el reg"
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
     ]
   ],
   "bioquimica": [
@@ -17915,6 +18131,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
     ]
   ],
   "bioticos": [
@@ -17941,6 +18163,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
     ]
   ],
   "bioticas": [
@@ -17955,6 +18183,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-7",
       "Artículo 7. Actos sujetos a inscripción de la Sección b"
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
     ]
   ],
   "biogeneticas": [
@@ -18311,6 +18545,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title7",
       "art-95",
       "Artículo 95. Subvenciones a las Entidades locales por s"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title7",
+      "art-104",
+      "Artículo 104. Subvenciones a las Entidades locales por "
     ]
   ],
   "biosimilar": [
@@ -18483,6 +18723,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-3",
       "Artículo 3. Normas de emisión."
+    ],
+    [
+      "BOE-A-2015-11268",
+      "title1",
+      "art-4",
+      "Artículo 4. Evaluación de peligros de accidente grave p"
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "bioquimicas": [
@@ -18721,6 +18973,66 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title3",
+      "art-16",
+      "Artículo 16. Especificaciones técnicas para el seguimie"
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title3",
+      "art-19",
+      "Artículo 19. Especificaciones técnicas para el seguimie"
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title4",
+      "art-20",
+      "Artículo 20. Aplicación de las normas de calidad ambien"
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title4",
+      "art-21",
+      "Artículo 21. Empleo de matrices y taxones de la biota a"
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title4",
+      "art-22",
+      "Artículo 22. Empleo de matrices complementarias."
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title4",
+      "art-23",
+      "Artículo 23. Aplicación de las normas de calidad ambien"
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title4",
+      "art-24",
+      "Artículo 24. Análisis de tendencias a largo plazo en se"
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title4",
+      "art-27",
+      "Artículo 27. Elaboración del inventario de emisiones, v"
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title4",
+      "art-29",
+      "Artículo 29. Superación de las normas de calidad ambien"
     ]
   ],
   "biera": [

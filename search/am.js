@@ -8021,6 +8021,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-53",
       "Artículo 53. La Asamblea. Composición."
+    ],
+    [
+      "BOE-A-2015-11431",
+      "title5",
+      "art-40",
+      "Artículo 40. Sistema de formación profesional para el e"
     ]
   ],
   "ambientales": [
@@ -10493,6 +10499,48 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title4",
+      "art-68",
+      "Artículo 68. Autorización de depósitos de productos ter"
+    ],
+    [
+      "BOE-A-2015-11426",
+      "title4",
+      "art-9",
+      "Artículo 9. Solicitud de la expedición del certificado "
+    ],
+    [
+      "BOE-A-2015-11426",
+      "title6",
+      "art-25",
+      "Artículo 25. Directivas de Aeronavegabilidad."
+    ],
+    [
+      "BOE-A-2015-11426",
+      "title6",
+      "art-28",
+      "Artículo 28. Mantenimiento de la aeronavegabilidad y re"
+    ],
+    [
+      "BOE-A-2015-11426",
+      "title8",
+      "art-34",
+      "Artículo 34. Requisitos para la expedición de un certif"
+    ],
+    [
+      "BOE-A-2015-11426",
+      "title9",
+      "art-37",
+      "Artículo 37. Documentación exigida para el refrendo del"
+    ],
+    [
+      "BOE-A-2015-8146",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
     ]
   ],
   "ampliar": [
@@ -12375,6 +12423,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-11",
       "Artículo 11. De las ampliaciones e incorporaciones de c"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title1",
+      "art-12",
+      "Artículo 12. De las ampliaciones e incorporaciones de c"
     ]
   ],
   "ampare": [
@@ -12575,6 +12629,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-62",
       "Artículo 62. Procedimiento de designación."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title3",
+      "art-32",
+      "Artículo 32. Inspecciones de los talleres."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title4",
+      "art-88",
+      "Artículo 88. Inspecciones de los depósitos."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title9",
+      "art-152",
+      "Artículo 152. Solicitud de autorización de tránsito de "
     ]
   ],
   "ampliaciones": [
@@ -13845,6 +13917,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-13",
       "Artículo 13."
+    ],
+    [
+      "BOE-A-2015-12052",
+      "title1",
+      "art-14",
+      "Artículo 14. Modificación de los proyectos de inversión"
+    ],
+    [
+      "BOE-A-2015-11725",
+      "title5",
+      "art-54",
+      "Artículo 54. Ámbito de aplicación."
     ]
   ],
   "amarillo": [
@@ -14003,6 +14087,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-19",
       "Artículo 19. Naturaleza."
+    ],
+    [
+      "BOE-A-2015-11729",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
     ]
   ],
   "ampara": [
@@ -14287,6 +14377,48 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-9",
       "Artículo 9. Indemnización por daños y perjuicios."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title10",
+      "art-172",
+      "Artículo 172. Guía de circulación."
+    ],
+    [
+      "BOE-A-2015-11426",
+      "title9",
+      "art-36",
+      "Artículo 36. Refrendo del certificado de conformidad."
+    ],
+    [
+      "BOE-A-2015-11426",
+      "title10",
+      "art-39",
+      "Artículo 39. Certificado de aeronavegabilidad."
+    ],
+    [
+      "BOE-A-2015-11426",
+      "title10",
+      "art-41",
+      "Artículo 41. Documentación necesaria para la expedición"
+    ],
+    [
+      "BOE-A-2015-11426",
+      "title10",
+      "art-46",
+      "Artículo 46. Certificado de aeronavegabilidad restringi"
+    ],
+    [
+      "BOE-A-2015-11426",
+      "title10",
+      "art-48",
+      "Artículo 48. Certificado de aeronavegabilidad para expo"
+    ],
+    [
+      "BOE-A-2015-8222",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
+      "Artículo primero. Modificación de la Ley Orgánica 1/199"
     ]
   ],
   "ampliarse": [
@@ -14925,6 +15057,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-17",
       "Artículo 17. Instrumentos testigo."
+    ],
+    [
+      "BOE-A-2015-10143",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
+      "Artículo único. Modificación de la Ley 58/2003, de 17 d"
     ]
   ],
   "amortizacion": [
@@ -17255,6 +17393,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "articulo-tercero-modificacion-del-real-decreto-1159-2010-de-",
       "Artículo tercero. Modificación del Real Decreto 1159/20"
+    ],
+    [
+      "BOE-A-2015-12399",
+      "title1",
+      "art-5",
+      "Artículo 5. Información a suministrar."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title5",
+      "art-49",
+      "Artículo 49. Información de la evolución de la Deuda de"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title6",
+      "art-62",
+      "Artículo 62. Reducción de las rentas procedentes de det"
     ]
   ],
   "ampliada": [
@@ -18575,6 +18731,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title6",
       "art-149",
       "Artículo 149. Sistemas comunes de información para la p"
+    ],
+    [
+      "BOE-A-2015-10143",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
+      "Artículo único. Modificación de la Ley 58/2003, de 17 d"
     ]
   ],
   "amplia": [
@@ -19249,6 +19411,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-7",
       "Artículo 7. Composición."
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
     ]
   ],
   "amplie": [
@@ -19389,6 +19557,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-50",
       "Artículo 50. Incorporación, modificación y bajas de dat"
+    ],
+    [
+      "BOE-A-2015-10143",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
+      "Artículo único. Modificación de la Ley 58/2003, de 17 d"
+    ],
+    [
+      "BOE-A-2015-8643",
+      "title4",
+      "art-31",
+      "Artículo 31. Certificaciones."
     ]
   ],
   "amortizada": [
@@ -20185,6 +20365,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title10",
       "art-151",
       "Artículo 151. Documentación exigida."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title10",
+      "art-170",
+      "Artículo 170. Documentación exigida."
+    ],
+    [
+      "BOE-A-2015-11426",
+      "title7",
+      "art-29",
+      "Artículo 29. Solicitud de la revisión del certificado d"
     ]
   ],
   "amparara": [
@@ -21311,6 +21503,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-13",
       "Artículo 13. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2015-8146",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
     ]
   ],
   "amojonamiento": [
@@ -21397,6 +21601,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-242-ter",
       "Artículo 242 ter. Efectos de la aprobación del deslinde"
+    ],
+    [
+      "BOE-A-2015-8146",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
     ]
   ],
   "amarres": [
@@ -21629,6 +21839,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title8",
       "art-106",
       "Artículo 106. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title6",
+      "art-127",
+      "Artículo 127. Venta al público de artículos pirotécnico"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title8",
+      "art-115",
+      "Artículo 115. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "amenazada": [
@@ -21697,6 +21919,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "articulo-quinto-modificacion-del-real-decreto-ley-9-2014-de-",
       "Artículo quinto. Modificación del Real Decreto-ley 9/20"
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
     ]
   ],
   "amplian": [
@@ -22811,6 +23039,30 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-62",
       "Artículo 62. Procedimiento de designación."
+    ],
+    [
+      "BOE-A-2015-11426",
+      "title2",
+      "art-2",
+      "Artículo 2. Clases de certificados."
+    ],
+    [
+      "BOE-A-2015-11426",
+      "title8",
+      "art-34",
+      "Artículo 34. Requisitos para la expedición de un certif"
+    ],
+    [
+      "BOE-A-2015-11426",
+      "title10",
+      "art-39",
+      "Artículo 39. Certificado de aeronavegabilidad."
+    ],
+    [
+      "BOE-A-2015-8647",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "amortizadas": [
@@ -22921,6 +23173,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "articulo-sexto-modificacion-del-texto-refundido-de-la-ley-de",
       "Artículo sexto. Modificación del Texto Refundido de la "
+    ],
+    [
+      "BOE-A-2015-11071",
+      "title1",
+      "art-12",
+      "Artículo 12. Adquisición por la sociedad laboral de sus"
+    ],
+    [
+      "BOE-A-2015-11071",
+      "title1",
+      "art-16",
+      "Artículo 16. Separación y exclusión de socios."
     ]
   ],
   "amparadas": [
@@ -23379,6 +23643,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title7",
       "art-33",
       "Artículo 33. Tasas."
+    ],
+    [
+      "BOE-A-2015-11426",
+      "title10",
+      "art-45",
+      "Artículo 45. Certificado de aeronavegabilidad provision"
     ]
   ],
   "amplios": [
@@ -23501,6 +23771,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-13",
       "Artículo 13. Catálogo de explosivos."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title2",
+      "art-10",
+      "Artículo 10. Catálogo."
     ]
   ],
   "ambulatorio": [
@@ -23637,6 +23913,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title13",
       "art-217",
       "Artículo 217. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2015-10143",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
+      "Artículo único. Modificación de la Ley 58/2003, de 17 d"
     ]
   ],
   "amistoso": [
@@ -23711,6 +23993,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-21",
       "Artículo 21. Requisitos relativos a la resolución y su "
+    ],
+    [
+      "BOE-A-2015-10143",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
+      "Artículo único. Modificación de la Ley 58/2003, de 17 d"
     ]
   ],
   "ambulantes": [
@@ -24063,6 +24351,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title3",
+      "art-23",
+      "Artículo 23. Retribuciones de los funcionarios del Esta"
+    ],
+    [
+      "BOE-A-2015-11426",
+      "title8",
+      "art-33",
+      "Artículo 33. Determinación de las bases de certificació"
     ]
   ],
   "amenace": [
@@ -24149,6 +24449,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-48",
       "Artículo 48. Tormentas."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title3",
+      "art-47",
+      "Artículo 47. Tormentas."
     ]
   ],
   "amigo": [
@@ -25203,6 +25509,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-11",
       "Artículo 11. Criterios objetivos de otorgamiento y pond"
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
     ]
   ],
   "america": [
@@ -25355,6 +25667,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "articulo-segundo-modificacion-del-real-decreto-1460-2009-de-",
       "Artículo segundo. Modificación del Real Decreto 1460/20"
+    ],
+    [
+      "BOE-A-2015-10143",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
+      "Artículo único. Modificación de la Ley 58/2003, de 17 d"
     ]
   ],
   "amperios": [
@@ -25627,6 +25945,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-2",
       "Artículo 2. Entidades beneficiaras y requisitos."
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "amistosas": [
@@ -26765,6 +27089,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-11",
       "Artículo 11. Justificación del destino del alcohol obte"
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title10",
+      "art-172",
+      "Artículo 172. Guía de circulación."
     ]
   ],
   "amigable": [
@@ -27327,6 +27657,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
       "Artículo único. Modificación de la Ley 21/2013, de 9 de"
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
     ]
   ],
   "amplificacion": [
@@ -27475,6 +27811,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-2",
       "Artículo 2. Destino de los fondos."
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
     ]
   ],
   "amarillas": [
@@ -27923,6 +28265,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-4",
       "Artículo 4. Aceites vegetales comestibles."
+    ],
+    [
+      "BOE-A-2015-11164",
+      "title1",
+      "art-4",
+      "Artículo 4. Medidas y accesorios de la bandera de Españ"
     ]
   ],
   "amnistiables": [
@@ -28383,6 +28731,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title33",
       "art-490",
       "Artículo 490."
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title5",
+      "art-43",
+      "Artículo 43."
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title5",
+      "art-48",
+      "Artículo 48."
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title6",
+      "art-50",
+      "Artículo 50."
     ]
   ],
   "amigables": [
@@ -28739,6 +29105,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title33",
       "art-504",
       "Artículo 504."
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title5",
+      "art-38",
+      "Artículo 38."
     ]
   ],
   "amenazara": [

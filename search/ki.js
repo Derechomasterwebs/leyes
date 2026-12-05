@@ -801,6 +801,60 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title1",
       "art-5",
       "Artículo 5. Precintado de la patata de siembra."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title3",
+      "art-56",
+      "Artículo 56. Cantidades máximas permitidas."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title4",
+      "art-64",
+      "Artículo 64. Almacenes superficiales y semienterrados."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title4",
+      "art-65",
+      "Artículo 65. Almacenes subterráneos."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title4",
+      "art-103",
+      "Artículo 103. Almacenamiento en armerías, empresas de s"
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title4",
+      "art-105",
+      "Artículo 105. Artículos pirotécnicos de las categorías "
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title6",
+      "art-127",
+      "Artículo 127. Venta al público de artículos pirotécnico"
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title8",
+      "art-141",
+      "Artículo 141. Artículos pirotécnicos de las categorías "
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title10",
+      "art-167",
+      "Artículo 167. Normas generales."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title10",
+      "art-173",
+      "Artículo 173. Regulación."
     ]
   ],
   "kilovatio": [
@@ -1423,6 +1477,36 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title4",
       "art-63",
       "Artículo 63. Solicitudes."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title3",
+      "art-25",
+      "Artículo 25. Solicitud de autorización de establecimien"
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title3",
+      "art-29",
+      "Artículo 29. Modificaciones."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title4",
+      "art-69",
+      "Artículo 69. Solicitudes."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title6",
+      "art-75",
+      "Artículo 75. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title7",
+      "art-104",
+      "Artículo 104. Subvenciones a las Entidades locales por "
     ]
   ],
   "kilogramo": [
@@ -1599,6 +1683,18 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación de la Ley 38/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title4",
+      "art-104",
+      "Artículo 104. Carga y recarga de cartuchería por partic"
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title10",
+      "art-167",
+      "Artículo 167. Normas generales."
     ]
   ],
   "kioto": [
@@ -1947,6 +2043,30 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title1",
       "art-4",
       "Artículo 4. Conceptos subvencionables."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title3",
+      "art-25",
+      "Artículo 25. Solicitud de autorización de establecimien"
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title3",
+      "art-29",
+      "Artículo 29. Modificaciones."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title4",
+      "art-69",
+      "Artículo 69. Solicitudes."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title6",
+      "art-75",
+      "Artículo 75. Tasa por reserva del dominio público radio"
     ]
   ],
   "kilotoneladas": [

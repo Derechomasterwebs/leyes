@@ -841,6 +841,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title3",
       "art-27",
       "Artículo 27. Traslado de fábricas."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title3",
+      "art-28",
+      "Artículo 28. Traslado de talleres."
+    ],
+    [
+      "BOE-A-2015-8643",
+      "title2",
+      "art-12",
+      "Artículo 12. Solicitud de inscripción."
     ]
   ],
   "vulnera": [
@@ -1745,6 +1757,24 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
       "Artículo único. Modificación de la Ley Orgánica 3/2013,"
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title11",
+      "art-195",
+      "Artículo 195. Infracciones leves."
+    ],
+    [
+      "BOE-A-2015-11429",
+      "title3",
+      "art-23",
+      "Artículo 23. Límites de las denominaciones."
+    ],
+    [
+      "BOE-A-2015-8564",
+      "title6",
+      "art-41",
+      "Artículo 41. Ámbito de aplicación."
     ]
   ],
   "vulneraciones": [
@@ -3257,6 +3287,48 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title3",
       "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-g",
       "Artículo cuarto. Modificación del texto refundido de la"
+    ],
+    [
+      "BOE-A-2015-12893",
+      "title1",
+      "art-4",
+      "Artículo 4. Clasificación de los aeródromos de uso rest"
+    ],
+    [
+      "BOE-A-2015-12893",
+      "title3",
+      "art-19",
+      "Artículo 19. Servicios y procedimientos de aeródromo."
+    ],
+    [
+      "BOE-A-2015-11426",
+      "title2",
+      "art-2",
+      "Artículo 2. Clases de certificados."
+    ],
+    [
+      "BOE-A-2015-11426",
+      "title9",
+      "art-37",
+      "Artículo 37. Documentación exigida para el refrendo del"
+    ],
+    [
+      "BOE-A-2015-11426",
+      "title10",
+      "art-46",
+      "Artículo 46. Certificado de aeronavegabilidad restringi"
+    ],
+    [
+      "BOE-A-2015-11426",
+      "title10",
+      "art-47",
+      "Artículo 47. Certificado de aeronavegabilidad para expe"
+    ],
+    [
+      "BOE-A-2015-11426",
+      "title10",
+      "art-48",
+      "Artículo 48. Certificado de aeronavegabilidad para expo"
     ]
   ],
   "vuelo": [
@@ -4631,6 +4703,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title7",
       "art-95",
       "Artículo 95. Subvenciones a las Entidades locales por s"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title7",
+      "art-104",
+      "Artículo 104. Subvenciones a las Entidades locales por "
     ]
   ],
   "vulnerabilidad": [
@@ -5973,6 +6051,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title1",
       "articulo-sexto",
       "Artículo sexto."
+    ],
+    [
+      "BOE-A-2015-12893",
+      "title3",
+      "art-13",
+      "Artículo 13. Zonas de protección."
     ]
   ],
   "vulnerable": [
@@ -6497,6 +6581,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title3",
       "art-33",
       "Artículo 33. La Oficina de Información y Asistencia a l"
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
     ]
   ],
   "vui": [
@@ -6961,6 +7051,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title4",
       "art-63",
       "Artículo 63. Conservación ex situ de material biológico"
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
     ]
   ],
   "vulgares": [
@@ -7171,6 +7267,22 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title1",
       "art-3",
       "Artículo 3. Concepto de semillas, plantas de vivero y v"
+    ]
+  ],
+  "vulnerare": [
+    [
+      "BOE-A-2015-11070",
+      "title4",
+      "art-29",
+      "Artículo 29."
+    ]
+  ],
+  "vulcanismo": [
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
     ]
   ]
 };

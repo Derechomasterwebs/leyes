@@ -12075,6 +12075,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title33",
       "art-18-6",
       "Artículo 18. Clasificación."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title6",
+      "art-128",
+      "Artículo 128. Establecimientos permanentes."
     ]
   ],
   "efectuara": [
@@ -17639,6 +17645,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title1",
       "art-6",
       "Artículo 6. Requisitos específicos de la subvención adi"
+    ],
+    [
+      "BOE-A-2015-10727",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
+      "Artículo único. Modificación de la Ley 1/2000, de 7 de "
     ]
   ],
   "efectue": [
@@ -18723,6 +18735,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title1",
       "art-2",
       "Artículo 2. Cotización en supuestos de pluriactividad d"
+    ],
+    [
+      "BOE-A-2015-12055",
+      "title1",
+      "art-2",
+      "Artículo 2. Procedimiento para la constitución telemáti"
     ]
   ],
   "efectuadas": [
@@ -23219,6 +23237,18 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title2",
       "art-5",
       "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2015-8146",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
     ]
   ],
   "eficientes": [
@@ -24099,6 +24129,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title3",
       "art-34",
       "Artículo 34. La red de coordinación."
+    ],
+    [
+      "BOE-A-2015-11725",
+      "title3",
+      "art-21",
+      "Artículo 21. Funciones del Operador del Mercado."
     ]
   ],
   "efectuarlas": [
@@ -24549,6 +24585,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title4",
       "art-50",
       "Artículo 50. Incorporación, modificación y bajas de dat"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title7",
+      "art-110",
+      "Artículo 110. Retenciones a practicar a las Entidades l"
     ]
   ],
   "efluente": [
@@ -24635,6 +24677,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title5",
       "art-23",
       "Artículo 23. Descarga de aguas sucias."
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "efluentes": [
@@ -24955,6 +25003,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title5",
       "art-34",
       "Artículo 34. Operador del sistema."
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title2",
+      "art-5",
+      "Artículo 5. Programa de control de vigilancia."
     ]
   ],
   "efe": [
@@ -25219,6 +25273,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title7",
       "art-82",
       "Artículo 82. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title7",
+      "art-91",
+      "Artículo 91. Participación de los municipios en los tri"
     ]
   ],
   "efp": [

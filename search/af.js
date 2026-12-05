@@ -2333,6 +2333,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-21",
       "Artículo 21. Censura, moción de confianza y cese de la "
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title7",
+      "art-75",
+      "Artículo 75."
     ]
   ],
   "afectos": [
@@ -11847,6 +11853,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-5",
       "Artículo 5. Plan estratégico."
+    ],
+    [
+      "BOE-A-2015-9607",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-general-de-la-ley",
+      "Artículo único. Modificación del Reglamento general de "
     ]
   ],
   "afinidad": [
@@ -16951,6 +16963,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title10",
       "art-175",
       "Artículo 175. Zona de carga y descarga."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title10",
+      "art-192",
+      "Artículo 192. Zona de carga y descarga."
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title7",
+      "art-76",
+      "Artículo 76."
     ]
   ],
   "afectaran": [
@@ -17457,6 +17481,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-23",
       "Artículo 23. Normas generales de las evaluaciones para "
+    ],
+    [
+      "BOE-A-2015-8564",
+      "title1",
+      "art-4",
+      "Artículo 4. Comunicaciones judiciales directas."
     ]
   ],
   "afectiva": [
@@ -18743,6 +18773,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-30",
       "Artículo 30. Evaluación individual de las víctimas a fi"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title4",
+      "art-45",
+      "Artículo 45. Determinación inicial y revalorización de "
     ]
   ],
   "afluencia": [
@@ -19441,6 +19477,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title9",
       "art-39",
       "Artículo 39. Promotor."
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title7",
+      "art-54",
+      "Artículo 54."
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title4",
+      "art-25",
+      "Artículo 25. Lista de observación."
     ]
   ],
   "afirmativos": [
@@ -21141,6 +21189,24 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-64",
       "Artículo 64. Modificaciones en depósitos."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title3",
+      "art-29",
+      "Artículo 29. Modificaciones."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title4",
+      "art-70",
+      "Artículo 70. Modificaciones materiales."
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
     ]
   ],
   "afectarla": [
@@ -21875,6 +21941,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title6",
       "art-65",
       "Artículo 65. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title6",
+      "art-75",
+      "Artículo 75. Tasa por reserva del dominio público radio"
     ]
   ],
   "afianzar": [
@@ -22261,6 +22333,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-7",
       "Artículo 7. Objetivos."
+    ],
+    [
+      "BOE-A-2015-8222",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
+      "Artículo primero. Modificación de la Ley Orgánica 1/199"
     ]
   ],
   "afianzando": [
@@ -23617,6 +23695,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-12",
       "Artículo 12. Declaración UE de conformidad."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title2",
+      "art-19",
+      "Artículo 19. Marcado CE."
     ]
   ],
   "afirmando": [
@@ -23871,6 +23955,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-3",
       "Artículo 3. Trazabilidad, exactitud e incertidumbre de "
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "africano": [
@@ -23965,6 +24055,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-76",
       "Artículo 76. Polvorines de productos terminados y de co"
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title4",
+      "art-83",
+      "Artículo 83. Almacenes de productos terminados."
     ]
   ],
   "afrontamiento": [
@@ -23973,6 +24069,14 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-22",
       "Artículo 22. La asistencia psicológica."
+    ]
+  ],
+  "afectandolas": [
+    [
+      "BOE-A-2015-10927",
+      "title4",
+      "art-11",
+      "Artículo 11. Requisitos de medida de las instalaciones "
     ]
   ]
 };

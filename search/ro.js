@@ -791,6 +791,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title8",
       "art-5-4",
       "Artículo 5. Inhabilitación para el servicio."
+    ],
+    [
+      "BOE-A-2015-11729",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
     ]
   ],
   "rotacion": [
@@ -1319,6 +1325,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title40",
       "art-20-7",
       "Artículo 20. Recipientes de almacenamiento."
+    ],
+    [
+      "BOE-A-2015-11729",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
     ]
   ],
   "rojas": [
@@ -1515,6 +1527,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-8",
       "Artículo 8. Nombramiento, sustitución y cese de titular"
+    ],
+    [
+      "BOE-A-2015-12568",
+      "title1",
+      "art-2-bis",
+      "Artículo 2 bis. Comisión Paritaria."
     ]
   ],
   "robos": [
@@ -1895,6 +1913,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-52",
       "Artículo 52. Cerramiento y vigilancia de las fábricas."
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title8",
+      "art-82",
+      "Artículo 82."
     ]
   ],
   "rodio": [
@@ -2999,6 +3023,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-11",
       "Artículo 11. Aportaciones."
+    ],
+    [
+      "BOE-A-2015-12893",
+      "title3",
+      "art-14",
+      "Artículo 14. Calles de rodaje."
     ]
   ],
   "rogado": [
@@ -3195,6 +3225,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title7",
       "art-27",
       "Artículo 27. Escudo."
+    ],
+    [
+      "BOE-A-2015-12893",
+      "title3",
+      "art-14",
+      "Artículo 14. Calles de rodaje."
     ]
   ],
   "rodeada": [
@@ -3215,6 +3251,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title12",
       "art-9-3",
       "Artículo 9. Cubetos de retención."
+    ],
+    [
+      "BOE-A-2015-12893",
+      "title3",
+      "art-13",
+      "Artículo 13. Zonas de protección."
     ]
   ],
   "rotulos": [
@@ -4095,6 +4137,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-31",
       "Artículo 31. Documentación."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title2",
+      "art-20",
+      "Artículo 20. Artículos pirotécnicos con una finalidad e"
     ]
   ],
   "rotaciones": [
@@ -4271,6 +4319,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title6",
       "art-399",
       "Artículo 399. Signos de la denominación."
+    ],
+    [
+      "BOE-A-2015-11429",
+      "title3",
+      "art-22",
+      "Artículo 22. Requisitos de las denominaciones."
     ]
   ],
   "rodeara": [
@@ -4369,6 +4423,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title8",
       "art-126",
       "Artículo 126. Minas de Almadén y Arrayanes."
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2015-8146",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
     ]
   ],
   "roj": [
@@ -5371,6 +5437,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title9",
       "art-16",
       "Artículo 16. Comercio exterior."
+    ],
+    [
+      "BOE-A-2015-12051",
+      "title1",
+      "art-5",
+      "Artículo 5. Gastos subvencionables y límites."
     ]
   ],
   "rombo": [
@@ -5451,6 +5523,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-4",
       "Artículo 4. Producción de patata de siembra."
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
     ]
   ],
   "romfea": [
@@ -5487,6 +5565,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-22",
       "Artículo 22. Dirección General de Españoles en el Exter"
+    ],
+    [
+      "BOE-A-2015-8564",
+      "title2",
+      "art-5",
+      "Artículo 5. Ámbito de aplicación."
     ]
   ],
   "rodaduras": [
@@ -5897,6 +5981,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-11",
       "Artículo 11. Aportaciones."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title2",
+      "art-21",
+      "Artículo 21. Otras excepciones para fabricantes, import"
+    ],
+    [
+      "BOE-A-2015-11426",
+      "title4",
+      "art-12",
+      "Artículo 12. Demostración de cumplimiento de las bases "
     ]
   ],
   "roce": [
@@ -6363,6 +6459,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-21",
       "Artículo 21. De las personas sujetas a la jurisdicción "
+    ],
+    [
+      "BOE-A-2015-8564",
+      "title2",
+      "art-32",
+      "Artículo 32. Práctica en España de la prueba solicitada"
     ]
   ],
   "robe": [
@@ -6751,6 +6853,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title8",
       "art-9-4",
       "Artículo 9. Modelos y tipologías de los precintos."
+    ],
+    [
+      "BOE-A-2015-12893",
+      "title3",
+      "art-13",
+      "Artículo 13. Zonas de protección."
+    ],
+    [
+      "BOE-A-2015-12893",
+      "title3",
+      "art-14",
+      "Artículo 14. Calles de rodaje."
     ]
   ],
   "rostochiensis": [
@@ -6767,6 +6881,14 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-4",
       "Artículo 4. Producción de patata de siembra."
+    ]
+  ],
+  "rotores": [
+    [
+      "BOE-A-2015-11426",
+      "title4",
+      "art-16",
+      "Artículo 16. Modificaciones que requieren un nuevo cert"
     ]
   ]
 };

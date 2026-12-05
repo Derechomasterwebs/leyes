@@ -9831,6 +9831,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2015-12893",
+      "title6",
+      "art-31",
+      "Artículo 31. Publicación de Información Aeronáutica."
     ]
   ],
   "planeamiento": [
@@ -17093,6 +17099,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
       "Artículo único. Modificación de la Ley Orgánica 3/2013,"
+    ],
+    [
+      "BOE-A-2015-12051",
+      "title1",
+      "art-16",
+      "Artículo 16. Obligaciones de los beneficiarios."
+    ],
+    [
+      "BOE-A-2015-11725",
+      "title4",
+      "art-37",
+      "Artículo 37. Solución de conflictos."
+    ],
+    [
+      "BOE-A-2015-8146",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
     ]
   ],
   "plurianuales": [
@@ -18815,6 +18839,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-26",
       "Artículo 26. Fase de acogida-orientación."
+    ],
+    [
+      "BOE-A-2015-8564",
+      "title6",
+      "art-44",
+      "Artículo 44. Reconocimiento."
     ]
   ],
   "planteara": [
@@ -19269,6 +19299,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2015-10143",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
+      "Artículo único. Modificación de la Ley 58/2003, de 17 d"
     ]
   ],
   "plantearse": [
@@ -19637,6 +19673,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-7",
       "Artículo 7. Contenido del registro."
+    ],
+    [
+      "BOE-A-2015-10143",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
+      "Artículo único. Modificación de la Ley 58/2003, de 17 d"
+    ],
+    [
+      "BOE-A-2015-10304",
+      "title3",
+      "art-10",
+      "Artículo 10. Atribución de competencia por las comunida"
     ]
   ],
   "planteamiento": [
@@ -20137,6 +20185,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-11",
       "Artículo 11. Criterios de evaluación."
+    ],
+    [
+      "BOE-A-2015-10143",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
+      "Artículo único. Modificación de la Ley 58/2003, de 17 d"
     ]
   ],
   "planteada": [
@@ -20535,6 +20589,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-27",
       "Artículo 27. Criterios de evaluación de las solicitudes"
+    ],
+    [
+      "BOE-A-2015-10726",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
+      "Artículo único. Modificación de la Ley de Enjuiciamient"
+    ],
+    [
+      "BOE-A-2015-10143",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
+      "Artículo único. Modificación de la Ley 58/2003, de 17 d"
+    ],
+    [
+      "BOE-A-2015-10304",
+      "title4",
+      "art-28",
+      "Artículo 28. Remisión del expediente."
     ]
   ],
   "pluralidad": [
@@ -21401,6 +21473,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-32",
       "Artículo 32. La Comisión de Calificación."
+    ],
+    [
+      "BOE-A-2015-10491",
+      "title3",
+      "art-10",
+      "Artículo 10. Vocales."
     ]
   ],
   "plantear": [
@@ -22183,6 +22261,30 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-34",
       "Artículo 34. Requisitos generales."
+    ],
+    [
+      "BOE-A-2015-11725",
+      "title2",
+      "art-11",
+      "Artículo 11. Contratos de acceso a las instalaciones."
+    ],
+    [
+      "BOE-A-2015-10143",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
+      "Artículo único. Modificación de la Ley 58/2003, de 17 d"
+    ],
+    [
+      "BOE-A-2015-8222",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
+      "Artículo primero. Modificación de la Ley Orgánica 1/199"
+    ],
+    [
+      "BOE-A-2015-8564",
+      "title6",
+      "art-45",
+      "Artículo 45. Resoluciones extranjeras susceptibles de m"
     ]
   ],
   "pluriprovinciales": [
@@ -22289,6 +22391,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-3",
       "Artículo 3. Aguas afectadas por la contaminación por ni"
+    ],
+    [
+      "BOE-A-2015-11983",
+      "title2",
+      "art-11",
+      "Artículo 11. Proyecto de gestión del CESED."
     ]
   ],
   "plenipotenciario": [
@@ -22705,6 +22813,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-38",
       "Artículo 38. Del Vicedecano."
+    ],
+    [
+      "BOE-A-2015-12999",
+      "title3",
+      "art-19",
+      "Artículo 19. Sustituciones y autorizaciones de los prof"
     ]
   ],
   "plenaria": [
@@ -23671,6 +23785,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "articulo-unico",
       "Artículo único."
+    ],
+    [
+      "BOE-A-2015-12047",
+      "title3",
+      "art-6",
+      "Artículo 6. Pruebas relativas al grado de integración e"
     ]
   ],
   "plen": [
@@ -26315,6 +26435,36 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-38",
       "Artículo 38. Instrumentos de medida que presentan un ri"
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title2",
+      "art-5",
+      "Artículo 5. Obligaciones de los agentes económicos."
+    ],
+    [
+      "BOE-A-2015-11545",
+      "title2",
+      "art-15",
+      "Artículo 15. Procesos relativos a la explotación o carg"
+    ],
+    [
+      "BOE-A-2015-10491",
+      "title3",
+      "art-9",
+      "Artículo 9. Presidentes de Sección."
+    ],
+    [
+      "BOE-A-2015-10143",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
+      "Artículo único. Modificación de la Ley 58/2003, de 17 d"
+    ],
+    [
+      "BOE-A-2015-10304",
+      "title4",
+      "art-36",
+      "Artículo 36. Ejecución de las resoluciones."
     ]
   ],
   "plurales": [
@@ -26751,6 +26901,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title12",
       "art-54",
       "Artículo 54. Procedimiento en el caso de productos que "
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title7",
+      "art-138",
+      "Artículo 138. Seguridad del producto."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title7",
+      "art-139",
+      "Artículo 139. Productos conformes que presentan un ries"
+    ],
+    [
+      "BOE-A-2015-10143",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
+      "Artículo único. Modificación de la Ley 58/2003, de 17 d"
     ]
   ],
   "planos": [
@@ -27775,6 +27943,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-59",
       "Artículo 59. Exención en operaciones interiores."
+    ],
+    [
+      "BOE-A-2015-11729",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
     ]
   ],
   "platino": [
@@ -28061,6 +28235,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title8",
       "art-9-4",
       "Artículo 9. Modelos y tipologías de los precintos."
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
     ]
   ],
   "plasticos": [
@@ -29729,6 +29909,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title2",
+      "art-6",
+      "Artículo 6. Programa de control operativo."
     ]
   ],
   "plantacion": [
@@ -30259,6 +30445,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-4",
       "Artículo 4. Producción de patata de siembra."
+    ],
+    [
+      "BOE-A-2015-8146",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
     ]
   ],
   "plantaciones": [
@@ -31035,6 +31227,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-47",
       "Artículo 47. Seguridad de las instalaciones."
+    ],
+    [
+      "BOE-A-2015-8146",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
     ]
   ],
   "plantas": [
@@ -32173,6 +32371,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-42",
       "Artículo 42. Reconocimiento de complementos por mínimos"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title4",
+      "art-43",
+      "Artículo 43. Reconocimiento de complementos por mínimos"
     ]
   ],
   "planchas": [
@@ -32979,6 +33183,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
       "Artículo único. Modificación de la Ley Orgánica 3/2013,"
+    ],
+    [
+      "BOE-A-2015-12999",
+      "title2",
+      "art-12",
+      "Artículo 12. Disponibilidad de los sistemas electrónico"
+    ],
+    [
+      "BOE-A-2015-10727",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
+      "Artículo único. Modificación de la Ley 1/2000, de 7 de "
     ]
   ],
   "pluripatologias": [
@@ -33789,6 +34005,42 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title8",
       "art-1-4",
       "Artículo 1. Marcados de conformidad."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title3",
+      "art-46",
+      "Artículo 46. Personal, señalización y locales de trabaj"
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title3",
+      "art-58",
+      "Artículo 58. Personal y edificios del taller."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title4",
+      "art-84",
+      "Artículo 84. Señalización."
+    ],
+    [
+      "BOE-A-2015-12052",
+      "title1",
+      "art-8",
+      "Artículo 8. Inversiones y gastos subvencionables."
+    ],
+    [
+      "BOE-A-2015-12052",
+      "title1",
+      "art-11",
+      "Artículo 11. Documentación que acompañe a la solicitud."
+    ],
+    [
+      "BOE-A-2015-11164",
+      "title1",
+      "art-4",
+      "Artículo 4. Medidas y accesorios de la bandera de Españ"
     ]
   ],
   "pleito": [
@@ -34325,6 +34577,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-20",
       "Artículo 20. Publicidad."
+    ],
+    [
+      "BOE-A-2015-10727",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
+      "Artículo único. Modificación de la Ley 1/2000, de 7 de "
     ]
   ],
   "plano": [
@@ -35587,6 +35845,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-7",
       "Artículo 7. Objetivos."
+    ],
+    [
+      "BOE-A-2015-10725",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
+      "Artículo único. Modificación de la Ley de Enjuiciamient"
     ]
   ],
   "plenarias": [
@@ -36399,6 +36663,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-8",
       "Artículo 8. Comercialización."
+    ],
+    [
+      "BOE-A-2015-8146",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
     ]
   ],
   "plasmara": [
@@ -37197,6 +37467,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title8",
       "art-106",
       "Artículo 106. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title8",
+      "art-115",
+      "Artículo 115. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "platano": [
@@ -38281,6 +38557,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-24",
       "Artículo 24. Funcionamiento de los colegios de supervis"
+    ],
+    [
+      "BOE-A-2015-12999",
+      "title2",
+      "art-12",
+      "Artículo 12. Disponibilidad de los sistemas electrónico"
     ]
   ],
   "plantada": [
@@ -38893,6 +39175,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-18",
       "Artículo 18. Planes anuales de supervisión."
+    ],
+    [
+      "BOE-A-2015-12052",
+      "title1",
+      "art-16",
+      "Artículo 16. Solicitudes de pago y documentación a pres"
     ]
   ],
   "pleamar": [
@@ -38973,6 +39261,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-109",
       "Artículo 109."
+    ],
+    [
+      "BOE-A-2015-10304",
+      "title4",
+      "art-36",
+      "Artículo 36. Ejecución de las resoluciones."
     ]
   ],
   "pliegue": [
@@ -39985,6 +40279,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-9",
       "Artículo 9. Plan Sanitario frente a Legionella (PSL)."
+    ],
+    [
+      "BOE-A-2015-11268",
+      "title1",
+      "art-21",
+      "Artículo 21. Inspecciones."
+    ],
+    [
+      "BOE-A-2015-8146",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
     ]
   ],
   "plasencia": [
@@ -40357,6 +40663,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-11",
       "Artículo 11. Estrategias de conservación de especies am"
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
     ]
   ],
   "pluvial": [
@@ -41133,6 +41445,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-1",
       "Artículo 1."
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
     ]
   ],
   "plagiar": [
@@ -41225,6 +41543,30 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title12",
       "art-53",
       "Artículo 53. Informe anual de seguridad y otros informe"
+    ]
+  ],
+  "plasmarla": [
+    [
+      "BOE-A-2015-11268",
+      "title1",
+      "art-8",
+      "Artículo 8. Política de prevención de accidentes graves"
+    ]
+  ],
+  "pleistoceno": [
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ]
+  ],
+  "planctonicas": [
+    [
+      "BOE-A-2015-9806",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ]
 };

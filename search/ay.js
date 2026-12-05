@@ -4417,6 +4417,18 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title3",
       "art-27",
       "Artículo 27. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-2015-12999",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title3",
+      "art-28",
+      "Artículo 28. Retribuciones de los miembros de las Carre"
     ]
   ],
   "ayudarse": [
@@ -4581,6 +4593,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title4",
       "art-11",
       "Artículo 11. Reparación de ecosistemas dañados."
+    ],
+    [
+      "BOE-A-2015-11426",
+      "title4",
+      "art-9",
+      "Artículo 9. Solicitud de la expedición del certificado "
     ]
   ],
   "ayude": [
@@ -4679,6 +4697,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
       "Artículo único. Modificación de la Ley Orgánica 3/2013,"
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title8",
+      "art-85",
+      "Artículo 85."
     ]
   ],
   "ayudara": [

@@ -581,6 +581,24 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title5",
       "art-57",
       "Artículo 57. Reembolsos del Estado al Instituto de Créd"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title5",
+      "art-55",
+      "Artículo 55. Fondo de Cooperación para la Promoción del"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title5",
+      "art-57",
+      "Artículo 57. Fondo para la Internacionalización de la e"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title5",
+      "art-58",
+      "Artículo 58. Reembolsos del Estado al Instituto de Créd"
     ]
   ],
   "icom": [
@@ -1063,6 +1081,30 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title7",
       "art-86",
       "Artículo 86. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title7",
+      "art-86",
+      "Artículo 86. Cesión de la recaudación líquida del Impue"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title7",
+      "art-87",
+      "Artículo 87. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title7",
+      "art-94",
+      "Artículo 94. Cesión de la recaudación líquida del Impue"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title7",
+      "art-95",
+      "Artículo 95. Cesión de la recaudación líquida por Impue"
     ]
   ],
   "icei": [
@@ -1775,6 +1817,34 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title9",
       "art-38",
       "Artículo 38. Normas de buena práctica clínica."
+    ]
+  ],
+  "icnofosiles": [
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ]
+  ],
+  "ictiologica": [
+    [
+      "BOE-A-2015-9806",
+      "title3",
+      "art-10",
+      "Artículo 10. Elementos de calidad para la clasificación"
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title3",
+      "art-11",
+      "Artículo 11. Elementos de calidad para la clasificación"
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title3",
+      "art-12",
+      "Artículo 12. Elementos de calidad para la clasificación"
     ]
   ]
 };

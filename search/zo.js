@@ -1979,6 +1979,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title1",
       "art-5",
       "Artículo 5. Requisitos mínimos para la autorización."
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
     ]
   ],
   "zoologia": [
@@ -3613,6 +3619,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
     ]
   ],
   "zocalo": [

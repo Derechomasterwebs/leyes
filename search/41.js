@@ -320,5 +320,13 @@ window.BOE_SEARCH_SHARDS["41"] = {
       "art-6",
       "Artículo 6. Financiación, gastos subvencionables, límit"
     ]
+  ],
+  "413a": [
+    [
+      "BOE-A-2015-12051",
+      "title1",
+      "art-15",
+      "Artículo 15. Financiación de las subvenciones."
+    ]
   ]
 };

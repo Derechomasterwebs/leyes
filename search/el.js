@@ -19225,6 +19225,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title10",
       "art-44",
       "Artículo 44. Disposiciones generales en materia de insp"
+    ],
+    [
+      "BOE-A-2015-12999",
+      "title1",
+      "art-3",
+      "Artículo 3. Presentaciones, comunicaciones y notificaci"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title7",
+      "art-104",
+      "Artículo 104. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2015-8643",
+      "title3",
+      "art-27",
+      "Artículo 27. Fichas registrales."
     ]
   ],
   "elaborada": [
@@ -25083,6 +25101,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title8",
       "art-34",
       "Artículo 34. Fabricación e importación de los medicamen"
+    ],
+    [
+      "BOE-A-2015-11268",
+      "title1",
+      "art-10",
+      "Artículo 10. Informe de seguridad."
     ]
   ],
   "elegir": [
@@ -27949,6 +27973,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-10",
       "Artículo 10. Contraseña y registro de centros técnicos."
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
     ]
   ],
   "electoral": [
@@ -33925,6 +33955,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title16",
       "art-5-6",
       "Artículo 5. Características generales de los almacenes."
+    ],
+    [
+      "BOE-A-2015-9607",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-general-de-la-ley",
+      "Artículo único. Modificación del Reglamento general de "
     ]
   ],
   "elabora": [
@@ -35045,6 +35081,30 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-4",
       "Artículo 4. Producción de patata de siembra."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title6",
+      "art-75",
+      "Artículo 75. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2015-10636",
+      "title1",
+      "art-4",
+      "Artículo 4. Determinación del fondo de reserva."
+    ],
+    [
+      "BOE-A-2015-10491",
+      "title4",
+      "art-29",
+      "Artículo 29. Publicidad de las propuestas normativas e "
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
     ]
   ],
   "elegira": [
@@ -35599,6 +35659,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title44",
       "art-20-8",
       "Artículo 20. Generalidades."
+    ],
+    [
+      "BOE-A-2015-8469",
+      "title2",
+      "art-6",
+      "Artículo 6. Modificación del Real Decreto-ley 20/2012, "
     ]
   ],
   "els": [
@@ -35717,6 +35783,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-19",
       "Artículo 19. Capital y fondos propios."
+    ],
+    [
+      "BOE-A-2015-12999",
+      "title4",
+      "art-23",
+      "Artículo 23. Comunicación y notificación mediante corre"
     ]
   ],
   "eligen": [
@@ -37893,6 +37965,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-5",
       "Artículo 5. Condiciones para ser elegible."
+    ],
+    [
+      "BOE-A-2015-12052",
+      "title1",
+      "art-6",
+      "Artículo 6. Requisitos de los proyectos de inversión."
     ]
   ],
   "elevaran": [
@@ -40145,6 +40223,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-12",
       "Artículo 12. Segunda fase de evaluación de las solicitu"
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
     ]
   ],
   "elementales": [
@@ -45949,6 +46033,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-4",
       "Artículo 4. Producción de patata de siembra."
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
     ]
   ],
   "elevaciones": [
@@ -46273,6 +46363,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-42",
       "Artículo 42. Obligaciones de los sistemas de responsabi"
+    ],
+    [
+      "BOE-A-2015-10143",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
+      "Artículo único. Modificación de la Ley 58/2003, de 17 d"
     ]
   ],
   "elegibilidad": [
@@ -46779,6 +46875,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-9",
       "Artículo 9. Toma de posesión, duración de los cargos y "
+    ],
+    [
+      "BOE-A-2015-12051",
+      "title1",
+      "art-12",
+      "Artículo 12. Justificación de los gastos y pago de las "
+    ],
+    [
+      "BOE-A-2015-12052",
+      "title1",
+      "art-14",
+      "Artículo 14. Modificación de los proyectos de inversión"
     ]
   ],
   "elusion": [
@@ -47239,6 +47347,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-12",
       "Artículo 12. Responsabilidades específicas del especial"
+    ],
+    [
+      "BOE-A-2015-10927",
+      "title4",
+      "art-11",
+      "Artículo 11. Requisitos de medida de las instalaciones "
+    ],
+    [
+      "BOE-A-2015-10491",
+      "title3",
+      "art-11",
+      "Artículo 11. Derechos y facultades de los vocales."
+    ],
+    [
+      "BOE-A-2015-9607",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-general-de-la-ley",
+      "Artículo único. Modificación del Reglamento general de "
     ]
   ],
   "eliminarse": [
@@ -47405,6 +47531,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title7",
       "art-105",
       "Artículo 105. Fondos de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title7",
+      "art-114",
+      "Artículo 114. Fondos de Compensación Interterritorial."
     ]
   ],
   "elcano": [
@@ -51201,6 +51333,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-12",
       "Artículo 12. Ordenación, instrucción y resolución."
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
     ]
   ],
   "eleva": [
@@ -52085,6 +52223,14 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-12",
       "Artículo 12. Control de calidad y remisión a los intere"
+    ]
+  ],
+  "electrotecnicas": [
+    [
+      "BOE-A-2015-9462",
+      "title1",
+      "art-2",
+      "Artículo 2. Títulos de Técnico Básico que se establecen"
     ]
   ]
 };

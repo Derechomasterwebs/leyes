@@ -235,6 +235,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title2",
       "art-5",
       "Artículo 5. Certificado de nacionalidad española."
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
     ]
   ],
   "epoca": [
@@ -1519,6 +1525,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación de la Ley 38/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title6",
+      "art-75",
+      "Artículo 75. Tasa por reserva del dominio público radio"
     ]
   ],
   "epigrafe": [
@@ -2525,6 +2537,18 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title1",
       "art-5",
       "Artículo 5. Condiciones de complementariedad y compatib"
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2015-8146",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
     ]
   ],
   "epidemiologicas": [

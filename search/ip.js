@@ -745,6 +745,12 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title7",
       "art-79",
       "Artículo 79. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title7",
+      "art-88",
+      "Artículo 88. Cesión de la recaudación líquida por Impue"
     ]
   ],
   "ipp": [
@@ -801,6 +807,12 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title7",
       "art-87",
       "Artículo 87. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title7",
+      "art-96",
+      "Artículo 96. Cesión de la recaudación líquida por Impue"
     ]
   ],
   "ipsi": [
@@ -839,6 +851,12 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title7",
       "art-97",
       "Artículo 97. Otras compensaciones y subvenciones a las "
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title7",
+      "art-106",
+      "Artículo 106. Otras compensaciones y subvenciones a las"
     ]
   ],
   "ipcmedio": [

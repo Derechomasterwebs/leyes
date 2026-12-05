@@ -307,6 +307,12 @@ window.BOE_SEARCH_SHARDS["eb"] = {
       "title32",
       "art-13-6",
       "Artículo 13. Distancias entre instalaciones."
+    ],
+    [
+      "BOE-A-2015-11268",
+      "title1",
+      "art-4",
+      "Artículo 4. Evaluación de peligros de accidente grave p"
     ]
   ],
   "ebanisteria": [

@@ -47,6 +47,12 @@ window.BOE_SEARCH_SHARDS["sh"] = {
       "title3",
       "art-22",
       "Artículo 22. Países, territorios o jurisdicciones de ri"
+    ],
+    [
+      "BOE-A-2015-11268",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "ship": [

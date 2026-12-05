@@ -123,6 +123,18 @@ window.BOE_SEARCH_SHARDS["tf"] = {
       "title1",
       "art-3",
       "Artículo 3. Obligación de declarar."
+    ],
+    [
+      "BOE-A-2015-12052",
+      "title1",
+      "art-3",
+      "Artículo 3. Objeto de las inversiones."
+    ],
+    [
+      "BOE-A-2015-12052",
+      "title1",
+      "art-6",
+      "Artículo 6. Requisitos de los proyectos de inversión."
     ]
   ],
   "tfts": [

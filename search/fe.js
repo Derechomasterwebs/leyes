@@ -3779,6 +3779,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-3",
       "Artículo 3. La Delegación del Gobierno para la Violenci"
+    ],
+    [
+      "BOE-A-2015-11431",
+      "title2",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "fermentacion": [
@@ -4033,6 +4039,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-4",
       "Artículo 4. Prácticas prohibidas."
+    ],
+    [
+      "BOE-A-2015-8647",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "febrero": [
@@ -6639,6 +6651,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2015-11268",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
     ]
   ],
   "fechadas": [
@@ -11171,6 +11195,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-5",
       "Artículo 5. Requisitos esenciales."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title2",
+      "art-20",
+      "Artículo 20. Artículos pirotécnicos con una finalidad e"
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title5",
+      "art-114",
+      "Artículo 114. Datos que deben figurar en el artículo, e"
     ]
   ],
   "ferrocarriles": [
@@ -11701,6 +11737,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title6",
+      "art-75",
+      "Artículo 75. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2015-9607",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-general-de-la-ley",
+      "Artículo único. Modificación del Reglamento general de "
     ]
   ],
   "fedatarios": [
@@ -12049,6 +12097,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-8",
       "Artículo 8. Celebración de contratos."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title2",
+      "art-20",
+      "Artículo 20. Artículos pirotécnicos con una finalidad e"
     ]
   ],
   "ferroviarios": [
@@ -12945,6 +12999,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title6",
       "art-73",
       "Artículo 73. Comprobación de datos relativos a la activ"
+    ],
+    [
+      "BOE-A-2015-11268",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "ferrocarril": [
@@ -14389,6 +14449,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-30",
       "Artículo 30. Acuerdo entre el Reino de España, la Repúb"
+    ],
+    [
+      "BOE-A-2015-11545",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "fecundado": [
@@ -15597,6 +15663,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title7",
       "art-86",
       "Artículo 86. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title7",
+      "art-87",
+      "Artículo 87. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title7",
+      "art-95",
+      "Artículo 95. Cesión de la recaudación líquida por Impue"
     ]
   ],
   "feto": [
@@ -16311,6 +16389,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
       "Artículo único. Modificación de la Ley Orgánica 3/2013,"
+    ],
+    [
+      "BOE-A-2015-11429",
+      "title4",
+      "art-57",
+      "Artículo 57. Requisitos de la solicitud."
+    ],
+    [
+      "BOE-A-2015-8643",
+      "title2",
+      "art-15",
+      "Artículo 15. Solicitud de adhesión de entidades religio"
     ]
   ],
   "federativos": [
@@ -16499,6 +16589,24 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-4",
       "Artículo 4. Clasificación de los y las deportistas a lo"
+    ],
+    [
+      "BOE-A-2015-11983",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2015-11983",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2015-11983",
+      "title2",
+      "art-10",
+      "Artículo 10. Proyecto funcional."
     ]
   ],
   "federados": [
@@ -16975,6 +17083,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-13",
       "Artículo 13. Régimen de fiscalización e intervención li"
+    ],
+    [
+      "BOE-A-2015-10727",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
+      "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2015-8643",
+      "title2",
+      "art-5",
+      "Artículo 5. Solicitud de inscripción."
     ]
   ],
   "festivo": [
@@ -17279,6 +17399,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title20",
       "art-354",
       "Artículo 354."
+    ],
+    [
+      "BOE-A-2015-9607",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-general-de-la-ley",
+      "Artículo único. Modificación del Reglamento general de "
     ]
   ],
   "ferrea": [
@@ -17879,6 +18005,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-30",
       "Artículo 30. Recompensas, cruces, medallas y pensiones "
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title3",
+      "art-31",
+      "Artículo 31. Recompensas, cruces, medallas y pensiones "
     ]
   ],
   "feminista": [
@@ -19487,6 +19619,36 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-5",
       "Artículo 5. Requisitos específicos de la subvención adi"
+    ],
+    [
+      "BOE-A-2015-12052",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2015-12052",
+      "title1",
+      "art-11",
+      "Artículo 11. Documentación que acompañe a la solicitud."
+    ],
+    [
+      "BOE-A-2015-12052",
+      "title1",
+      "art-15",
+      "Artículo 15. Obligaciones de los beneficiarios."
+    ],
+    [
+      "BOE-A-2015-12052",
+      "title1",
+      "art-17",
+      "Artículo 17. Financiación."
+    ],
+    [
+      "BOE-A-2015-12052",
+      "title1",
+      "art-23",
+      "Artículo 23. Publicidad."
     ]
   ],
   "feaga": [
@@ -20387,6 +20549,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-18",
       "Artículo 18. Menciones relativas a la fermentación o en"
+    ],
+    [
+      "BOE-A-2015-8647",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "feromona": [
@@ -20543,6 +20711,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title6",
       "art-68",
       "Artículo 68. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title6",
+      "art-78",
+      "Artículo 78. Coeficientes correctores de aplicación a l"
     ]
   ],
   "fecharla": [
@@ -20631,6 +20805,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-19",
       "Artículo 19. Festivales y filmotecas."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title2",
+      "art-21",
+      "Artículo 21. Otras excepciones para fabricantes, import"
     ]
   ],
   "fechando": [
@@ -20821,6 +21001,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-14",
       "Artículo 14. Infracciones."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title4",
+      "art-105",
+      "Artículo 105. Artículos pirotécnicos de las categorías "
     ]
   ],
   "festividad": [

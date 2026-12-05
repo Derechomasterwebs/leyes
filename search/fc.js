@@ -361,6 +361,12 @@ window.BOE_SEARCH_SHARDS["fc"] = {
       "title3",
       "art-10",
       "Artículo 10. Período de recuperación de la inversión de"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title2",
+      "art-14",
+      "Artículo 14. Módulo económico de distribución de fondos"
     ]
   ],
   "fcas": [
@@ -417,6 +423,12 @@ window.BOE_SEARCH_SHARDS["fc"] = {
       "title5",
       "art-55",
       "Artículo 55. Fondo de Cooperación para Agua y Saneamien"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title5",
+      "art-56",
+      "Artículo 56. Fondo de Cooperación para Agua y Saneamien"
     ]
   ],
   "fcv": [

@@ -4843,6 +4843,18 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title1",
       "art-4",
       "Artículo 4. Composición."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title4",
+      "art-100",
+      "Artículo 100. Medidas de seguridad ciudadana."
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos para el control adicional de las"
     ]
   ],
   "ubica": [
@@ -5939,6 +5951,18 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title3",
       "art-33",
       "Artículo 33. Frecuencia de las inspecciones."
+    ],
+    [
+      "BOE-A-2015-11725",
+      "title2",
+      "art-8",
+      "Artículo 8. Procedimiento de asignación de capacidad."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title6",
+      "art-75",
+      "Artículo 75. Tasa por reserva del dominio público radio"
     ]
   ],
   "ubicarla": [
@@ -6731,6 +6755,54 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title3",
       "art-17",
       "Artículo 17. Instrumentos testigo."
+    ],
+    [
+      "BOE-A-2015-12055",
+      "title1",
+      "art-2",
+      "Artículo 2. Procedimiento para la constitución telemáti"
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title3",
+      "art-33",
+      "Artículo 33. Frecuencia de las inspecciones."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title3",
+      "art-48",
+      "Artículo 48. Comunicación de accidentes."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title3",
+      "art-57",
+      "Artículo 57. Dirección del taller."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title4",
+      "art-86",
+      "Artículo 86. Comunicación de accidentes."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title4",
+      "art-89",
+      "Artículo 89. Frecuencia de las inspecciones."
+    ],
+    [
+      "BOE-A-2015-11725",
+      "title2",
+      "art-7",
+      "Artículo 7. Contratación del acceso al Punto Virtual de"
+    ],
+    [
+      "BOE-A-2015-11725",
+      "title3",
+      "art-14",
+      "Artículo 14. Productos negociados en el Mercado Organiz"
     ]
   ],
   "ubicaran": [

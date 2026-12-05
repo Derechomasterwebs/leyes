@@ -1413,6 +1413,36 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title17",
       "art-2-13",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-12568",
+      "title2",
+      "art-9",
+      "Artículo 9. Requisitos y criterios para la designación "
+    ],
+    [
+      "BOE-A-2015-11545",
+      "title3",
+      "art-26",
+      "Artículo 26. Reciprocidad en la aplicación de la inmuni"
+    ],
+    [
+      "BOE-A-2015-11545",
+      "title3",
+      "art-27",
+      "Artículo 27. Renuncia a la inmunidad del Jefe de Estado"
+    ],
+    [
+      "BOE-A-2015-10727",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
+      "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2015-8469",
+      "title2",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 20/2007, de 11 de ju"
     ]
   ],
   "oceanografia": [
@@ -1571,6 +1601,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-47",
       "Artículo 47. Operaciones de crédito autorizadas a organ"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title5",
+      "art-48",
+      "Artículo 48. Operaciones de crédito autorizadas a organ"
     ]
   ],
   "ocasionados": [
@@ -4465,6 +4501,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-13-bis",
       "Artículo 13 bis. Extensión de normas de organizaciones "
+    ],
+    [
+      "BOE-A-2015-10726",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
+      "Artículo único. Modificación de la Ley de Enjuiciamient"
     ]
   ],
   "ocasion": [
@@ -5897,6 +5939,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 24/2013, de 26 de di"
+    ],
+    [
+      "BOE-A-2015-8146",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
     ]
   ],
   "ocupada": [
@@ -6999,6 +7047,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title9",
+      "art-158",
+      "Artículo 158. Medidas de seguridad."
+    ],
+    [
+      "BOE-A-2015-11268",
+      "title1",
+      "art-4",
+      "Artículo 4. Evaluación de peligros de accidente grave p"
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
     ]
   ],
   "ocupabilidad": [
@@ -7067,6 +7133,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-11431",
+      "title2",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2015-11431",
+      "title5",
+      "art-42",
+      "Artículo 42. Cooperación y colaboración entre los servi"
     ]
   ],
   "ocupacional": [
@@ -8163,6 +8241,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2015-11431",
+      "title3",
+      "art-18",
+      "Artículo 18. Competencias."
+    ],
+    [
+      "BOE-A-2015-8146",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
     ]
   ],
   "ocupadas": [
@@ -8699,6 +8789,42 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-19",
       "Artículo 19. Oferta de Empleo Público u otro instrument"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title3",
+      "art-20",
+      "Artículo 20. Oferta de Empleo Público u otro instrument"
+    ],
+    [
+      "BOE-A-2015-11431",
+      "title3",
+      "art-18",
+      "Artículo 18. Competencias."
+    ],
+    [
+      "BOE-A-2015-11431",
+      "title4",
+      "art-26",
+      "Artículo 26. Personas y empresas usuarias de los servic"
+    ],
+    [
+      "BOE-A-2015-11431",
+      "title4",
+      "art-27",
+      "Artículo 27. Cartera Común de Servicios del Sistema Nac"
+    ],
+    [
+      "BOE-A-2015-11431",
+      "title5",
+      "art-36",
+      "Artículo 36. Concepto de las políticas activas de emple"
+    ],
+    [
+      "BOE-A-2015-11431",
+      "title5",
+      "art-37",
+      "Artículo 37. Principios generales de las políticas acti"
     ]
   ],
   "octies": [
@@ -8947,6 +9073,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo tercero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2015-10725",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
+      "Artículo único. Modificación de la Ley de Enjuiciamient"
     ]
   ],
   "ocupados": [
@@ -9687,6 +9819,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-59",
       "Artículo 59. Polvorines subterráneos."
+    ],
+    [
+      "BOE-A-2015-11431",
+      "title5",
+      "art-40",
+      "Artículo 40. Sistema de formación profesional para el e"
     ]
   ],
   "ocasional": [
@@ -11017,6 +11155,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-10",
       "Artículo 10. Carácter y composición."
+    ],
+    [
+      "BOE-A-2015-12568",
+      "title4",
+      "art-15",
+      "Artículo 15. Personal laboral."
     ]
   ],
   "ocupe": [
@@ -13437,6 +13581,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-22",
       "Artículo 22. Retribuciones de los funcionarios del Esta"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title3",
+      "art-23",
+      "Artículo 23. Retribuciones de los funcionarios del Esta"
     ]
   ],
   "ocurra": [
@@ -14392,6 +14542,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
     ],
     [
       "BOE-A-2016-6846",
+      "title4",
+      "art-8",
+      "Artículo 8. Umbrales de renta familiar."
+    ],
+    [
+      "BOE-A-2015-7455",
+      "title3",
+      "art-7",
+      "Artículo 7. Estudios comprendidos."
+    ],
+    [
+      "BOE-A-2015-7455",
       "title4",
       "art-8",
       "Artículo 8. Umbrales de renta familiar."
@@ -16929,6 +17091,42 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-21",
       "Artículo 21. Obligaciones de los importadores en materi"
+    ],
+    [
+      "BOE-A-2015-11268",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-11268",
+      "title1",
+      "art-4",
+      "Artículo 4. Evaluación de peligros de accidente grave p"
+    ],
+    [
+      "BOE-A-2015-10143",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
+      "Artículo único. Modificación de la Ley 58/2003, de 17 d"
+    ],
+    [
+      "BOE-A-2015-10304",
+      "title4",
+      "art-27",
+      "Artículo 27. Forma de constituir las garantías."
+    ],
+    [
+      "BOE-A-2015-8146",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2015-8222",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
+      "Artículo primero. Modificación de la Ley Orgánica 1/199"
     ]
   ],
   "ocurridas": [
@@ -20173,6 +20371,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-8222",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
     ]
   ],
   "ocde": [
@@ -20511,6 +20715,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-5",
       "Artículo 5. Actuaciones susceptibles de ayuda y caracte"
+    ],
+    [
+      "BOE-A-2015-12568",
+      "title3",
+      "art-12",
+      "Artículo 12. Los Consejeros de Empleo y Seguridad Socia"
     ]
   ],
   "ocurrencia": [
@@ -21059,6 +21269,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title8",
       "art-118",
       "Artículo 118. Consumidores de explosivos."
+    ],
+    [
+      "BOE-A-2015-12893",
+      "title2",
+      "art-10",
+      "Artículo 10. Limitaciones de uso y operación."
+    ],
+    [
+      "BOE-A-2015-10725",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
+      "Artículo único. Modificación de la Ley de Enjuiciamient"
     ]
   ],
   "octiesdecies": [
@@ -23645,6 +23867,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "articulo-septimo-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo séptimo. Modificación del texto refundido de l"
+    ],
+    [
+      "BOE-A-2015-11268",
+      "title1",
+      "art-6",
+      "Artículo 6. Autoridades competentes."
     ]
   ],
   "ocean": [
@@ -24223,6 +24451,30 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title12",
       "art-52",
       "Artículo 52. Intercambio de información sobre ensayos c"
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title3",
+      "art-48",
+      "Artículo 48. Comunicación de accidentes."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title3",
+      "art-57",
+      "Artículo 57. Dirección del taller."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title4",
+      "art-86",
+      "Artículo 86. Comunicación de accidentes."
+    ],
+    [
+      "BOE-A-2015-11268",
+      "title1",
+      "art-6",
+      "Artículo 6. Autoridades competentes."
     ]
   ],
   "octanaje": [
@@ -24907,6 +25159,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title12",
       "art-62",
       "Artículo 62. Relaciones con los clientes y las clientas"
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title5",
+      "art-39",
+      "Artículo 39."
     ]
   ],
   "ocvv": [
@@ -24967,6 +25225,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-28",
       "Artículo 28. Infracciones."
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title7",
+      "art-67",
+      "Artículo 67."
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title7",
+      "art-68",
+      "Artículo 68."
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title7",
+      "art-75",
+      "Artículo 75."
     ]
   ],
   "ocurriera": [
@@ -25549,6 +25825,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-5",
       "Artículo 5. Beneficios fiscales."
+    ],
+    [
+      "BOE-A-2015-11268",
+      "title1",
+      "art-19",
+      "Artículo 19. Información que el órgano competente de la"
     ]
   ],
   "ocupandose": [
@@ -26057,6 +26339,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-15",
       "Artículo 15. Del Marco estratégico de la Infraestructur"
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
     ]
   ],
   "oceanico": [
@@ -26323,6 +26611,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title8",
+      "art-85",
+      "Artículo 85."
     ]
   ],
   "ocasionare": [
@@ -26367,6 +26661,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-108",
       "Artículo 108."
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title7",
+      "art-62",
+      "Artículo 62."
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title7",
+      "art-73",
+      "Artículo 73."
     ]
   ],
   "ocm": [

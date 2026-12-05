@@ -3343,6 +3343,12 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title1",
       "art-13",
       "Artículo 13. Solicitud de subvención."
+    ],
+    [
+      "BOE-A-2015-12051",
+      "title1",
+      "art-9",
+      "Artículo 9. Criterios de otorgamiento y ponderación."
     ]
   ],
   "joyas": [

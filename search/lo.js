@@ -2515,6 +2515,24 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title6",
       "art-18",
       "Artículo 18. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-12052",
+      "title1",
+      "art-8",
+      "Artículo 8. Inversiones y gastos subvencionables."
+    ],
+    [
+      "BOE-A-2015-12052",
+      "title1",
+      "art-11",
+      "Artículo 11. Documentación que acompañe a la solicitud."
+    ],
+    [
+      "BOE-A-2015-11426",
+      "title3",
+      "art-6",
+      "Artículo 6. Representantes de aeronavegabilidad."
     ]
   ],
   "localizada": [
@@ -6507,6 +6525,24 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-6",
       "Artículo 6. Ensayos de pre y postcontrol."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title5",
+      "art-114",
+      "Artículo 114. Datos que deben figurar en el artículo, e"
+    ],
+    [
+      "BOE-A-2015-10727",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
+      "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2015-10304",
+      "title4",
+      "art-21",
+      "Artículo 21. Efectos de la interposición."
     ]
   ],
   "lonchas": [
@@ -7007,6 +7043,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title8",
       "art-9-4",
       "Artículo 9. Modelos y tipologías de los precintos."
+    ],
+    [
+      "BOE-A-2015-10725",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
+      "Artículo único. Modificación de la Ley de Enjuiciamient"
     ]
   ],
   "logicos": [
@@ -7147,6 +7189,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title9",
       "art-2-5",
       "Artículo 2. Términos y definiciones."
+    ],
+    [
+      "BOE-A-2015-12052",
+      "title1",
+      "art-8",
+      "Artículo 8. Inversiones y gastos subvencionables."
     ]
   ],
   "logico": [
@@ -9213,6 +9261,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-2",
       "Artículo 2. Funciones del Consejo General."
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
     ]
   ],
   "logistico": [
@@ -10129,6 +10183,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-3",
       "Artículo 3. Beneficiarios."
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
     ]
   ],
   "logra": [
@@ -10489,6 +10549,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "articulo-segundo-modificacion-de-la-ley-38-2015-de-29-de-sep",
       "Artículo segundo. Modificación de la Ley 38/2015, de 29"
+    ],
+    [
+      "BOE-A-2015-11268",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "logren": [
@@ -11737,6 +11803,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-16",
       "Artículo 16. Información para el público."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title6",
+      "art-75",
+      "Artículo 75. Tasa por reserva del dominio público radio"
     ]
   ],
   "localicen": [
@@ -13469,6 +13541,42 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-5",
       "Artículo 5. Precintado de la patata de siembra."
+    ],
+    [
+      "BOE-A-2015-12893",
+      "title3",
+      "art-13",
+      "Artículo 13. Zonas de protección."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title10",
+      "art-173",
+      "Artículo 173. Regulación."
+    ],
+    [
+      "BOE-A-2015-11725",
+      "title5",
+      "art-41",
+      "Artículo 41. Convocatoria del procedimiento de concurre"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title6",
+      "art-75",
+      "Artículo 75. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title7",
+      "art-104",
+      "Artículo 104. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2015-11164",
+      "title1",
+      "art-4",
+      "Artículo 4. Medidas y accesorios de la bandera de Españ"
     ]
   ],
   "logrados": [
@@ -14361,6 +14469,30 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-4",
       "Artículo 4. El procedimiento de búsqueda diligente."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title7",
+      "art-138",
+      "Artículo 138. Seguridad del producto."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title7",
+      "art-140",
+      "Artículo 140. Seguridad del producto."
+    ],
+    [
+      "BOE-A-2015-10725",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
+      "Artículo único. Modificación de la Ley de Enjuiciamient"
+    ],
+    [
+      "BOE-A-2015-10726",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
+      "Artículo único. Modificación de la Ley de Enjuiciamient"
     ]
   ],
   "logo": [
@@ -14585,6 +14717,24 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-15",
       "Artículo 15. Instrucción y resolución."
+    ],
+    [
+      "BOE-A-2015-12051",
+      "title1",
+      "art-11",
+      "Artículo 11. Resolución."
+    ],
+    [
+      "BOE-A-2015-12051",
+      "title1",
+      "art-16",
+      "Artículo 16. Obligaciones de los beneficiarios."
+    ],
+    [
+      "BOE-A-2015-12052",
+      "title1",
+      "art-13",
+      "Artículo 13. Resolución."
     ]
   ],
   "logos": [
@@ -14843,6 +14993,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title6",
       "art-86",
       "Artículo 86. Prestaciones Patrimoniales de carácter púb"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title6",
+      "art-80",
+      "Artículo 80. Prestaciones patrimoniales de carácter púb"
     ]
   ],
   "longitudes": [
@@ -14953,6 +15109,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title8",
       "art-9-4",
       "Artículo 9. Modelos y tipologías de los precintos."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title6",
+      "art-75",
+      "Artículo 75. Tasa por reserva del dominio público radio"
     ]
   ],
   "localmente": [

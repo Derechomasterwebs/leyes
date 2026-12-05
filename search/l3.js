@@ -62,5 +62,13 @@ window.BOE_SEARCH_SHARDS["l3"] = {
       "art-6",
       "Artículo 6. Cuantía de las ayudas."
     ]
+  ],
+  "l352": [
+    [
+      "BOE-A-2015-12051",
+      "title1",
+      "art-10",
+      "Artículo 10. Ordenación e instrucción del procedimiento"
+    ]
   ]
 };

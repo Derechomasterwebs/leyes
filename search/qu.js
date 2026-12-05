@@ -6465,6 +6465,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title7",
       "art-111",
       "Artículo 111."
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title4",
+      "art-24",
+      "Artículo 24."
     ]
   ],
   "quedara": [
@@ -8503,6 +8509,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-22",
       "Artículo 22. Revocación, renuncia y caducidad de la aut"
+    ],
+    [
+      "BOE-A-2015-10725",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
+      "Artículo único. Modificación de la Ley de Enjuiciamient"
     ]
   ],
   "quality": [
@@ -8517,6 +8529,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-58",
       "Artículo 58. Garantía de la calidad de las enseñanzas a"
+    ],
+    [
+      "BOE-A-2015-11426",
+      "title9",
+      "art-36",
+      "Artículo 36. Refrendo del certificado de conformidad."
     ]
   ],
   "quirurgica": [
@@ -9405,6 +9423,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-6",
       "Artículo 6. Normas de funcionamiento."
+    ],
+    [
+      "BOE-A-2015-11071",
+      "title1",
+      "art-11",
+      "Artículo 11. Derecho de suscripción preferente."
+    ],
+    [
+      "BOE-A-2015-8643",
+      "title2",
+      "art-12",
+      "Artículo 12. Solicitud de inscripción."
+    ],
+    [
+      "BOE-A-2015-8643",
+      "title2",
+      "art-20",
+      "Artículo 20. Procedimiento de cancelación solicitada po"
     ]
   ],
   "quejas": [
@@ -12923,6 +12959,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-4",
       "Artículo 4. Trazabilidad y certificación de los materia"
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-11268",
+      "title1",
+      "art-4",
+      "Artículo 4. Evaluación de peligros de accidente grave p"
     ]
   ],
   "quioscos": [
@@ -13137,6 +13185,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title9",
       "art-44",
       "Artículo 44. Procedimiento."
+    ],
+    [
+      "BOE-A-2015-8146",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
     ]
   ],
   "queja": [
@@ -19193,6 +19247,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-4",
       "Artículo 4. Conceptos subvencionables."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title7",
+      "art-110",
+      "Artículo 110. Retenciones a practicar a las Entidades l"
+    ],
+    [
+      "BOE-A-2015-10143",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
+      "Artículo único. Modificación de la Ley 58/2003, de 17 d"
     ]
   ],
   "quaterdecies": [
@@ -19839,6 +19905,30 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
       "Artículo único. Modificación de la Ley Orgánica 3/2013,"
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title2",
+      "art-19",
+      "Artículo 19. Marcado CE."
+    ],
+    [
+      "BOE-A-2015-12052",
+      "title1",
+      "art-11",
+      "Artículo 11. Documentación que acompañe a la solicitud."
+    ],
+    [
+      "BOE-A-2015-10727",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
+      "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2015-8564",
+      "title6",
+      "art-54",
+      "Artículo 54. Proceso."
     ]
   ],
   "quisiera": [
@@ -20395,6 +20485,36 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2015-11545",
+      "title2",
+      "art-6",
+      "Artículo 6. Consentimiento tácito."
+    ],
+    [
+      "BOE-A-2015-11545",
+      "title6",
+      "art-37",
+      "Artículo 37. Consentimiento de las organizaciones inter"
+    ],
+    [
+      "BOE-A-2015-11545",
+      "title8",
+      "art-49",
+      "Artículo 49. Apreciación de oficio de la inmunidad por "
+    ],
+    [
+      "BOE-A-2015-10725",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
+      "Artículo único. Modificación de la Ley de Enjuiciamient"
+    ],
+    [
+      "BOE-A-2015-10143",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
+      "Artículo único. Modificación de la Ley 58/2003, de 17 d"
     ]
   ],
   "quebrantamiento": [
@@ -20769,6 +20889,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-44",
       "Artículo 44. Requisitos para la concesión de permisos o"
+    ],
+    [
+      "BOE-A-2015-10726",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
+      "Artículo único. Modificación de la Ley de Enjuiciamient"
     ]
   ],
   "quebrantado": [
@@ -21111,6 +21237,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificaciones en la Ley 20/1990, de 19 de "
+    ],
+    [
+      "BOE-A-2015-8469",
+      "title2",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 35/2006, de 28 de no"
     ]
   ],
   "quimica": [
@@ -22345,6 +22477,102 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title13",
       "art-16-2",
       "Artículo 16. Riesgo de polimerización."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title3",
+      "art-42",
+      "Artículo 42. Obligaciones relativas a los depósitos int"
+    ],
+    [
+      "BOE-A-2015-11268",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-11268",
+      "title1",
+      "art-6",
+      "Artículo 6. Autoridades competentes."
+    ],
+    [
+      "BOE-A-2015-11268",
+      "title1",
+      "art-10",
+      "Artículo 10. Informe de seguridad."
+    ],
+    [
+      "BOE-A-2015-11268",
+      "title1",
+      "art-11",
+      "Artículo 11. Modificación de una instalación, estableci"
+    ],
+    [
+      "BOE-A-2015-11268",
+      "title1",
+      "art-15",
+      "Artículo 15. Información al público."
+    ],
+    [
+      "BOE-A-2015-11268",
+      "title1",
+      "art-19",
+      "Artículo 19. Información que el órgano competente de la"
+    ],
+    [
+      "BOE-A-2015-11268",
+      "title1",
+      "art-21",
+      "Artículo 21. Inspecciones."
+    ],
+    [
+      "BOE-A-2015-11268",
+      "title1",
+      "art-22",
+      "Artículo 22. Intercambios y sistema de información."
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title3",
+      "art-9",
+      "Artículo 9. Disposiciones generales sobre la evaluación"
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title3",
+      "art-16",
+      "Artículo 16. Especificaciones técnicas para el seguimie"
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title3",
+      "art-17",
+      "Artículo 17. Normas de calidad ambiental para la clasif"
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title3",
+      "art-18",
+      "Artículo 18. Procedimiento para la evaluación del estad"
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title3",
+      "art-19",
+      "Artículo 19. Especificaciones técnicas para el seguimie"
     ]
   ],
   "quiebra": [
@@ -22653,6 +22881,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title7",
       "art-30",
       "Artículo 30. Investigaciones clínicas realizadas para d"
+    ],
+    [
+      "BOE-A-2015-12055",
+      "title1",
+      "art-3",
+      "Artículo 3. Gestión y devolución de los depósitos const"
+    ],
+    [
+      "BOE-A-2015-12052",
+      "title1",
+      "art-15",
+      "Artículo 15. Obligaciones de los beneficiarios."
     ]
   ],
   "quieres": [
@@ -22911,6 +23151,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title7",
       "art-82",
       "Artículo 82. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title7",
+      "art-91",
+      "Artículo 91. Participación de los municipios en los tri"
     ]
   ],
   "quincena": [
@@ -23039,6 +23285,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title8",
       "art-30",
       "Artículo 30. Presupuesto del Consejo General."
+    ],
+    [
+      "BOE-A-2015-12055",
+      "title1",
+      "art-3",
+      "Artículo 3. Gestión y devolución de los depósitos const"
     ]
   ],
   "quirurgicos": [
@@ -23569,6 +23821,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-60",
       "Artículo 60. Tramitación y resolución."
+    ],
+    [
+      "BOE-A-2015-8643",
+      "title2",
+      "art-14",
+      "Artículo 14. Inscripción de la identidad de los titular"
     ]
   ],
   "quisiere": [
@@ -23761,6 +24019,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-81",
       "Artículo 81. Archivero-Bibliotecario."
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title7",
+      "art-58",
+      "Artículo 58."
     ]
   ],
   "quita": [
@@ -24043,6 +24307,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-4",
       "Artículo 4. Producción de patata de siembra."
+    ],
+    [
+      "BOE-A-2015-8146",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
     ]
   ],
   "quieren": [
@@ -25063,6 +25333,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-12",
       "Artículo 12. Liquidación definitiva."
+    ],
+    [
+      "BOE-A-2015-9607",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-general-de-la-ley",
+      "Artículo único. Modificación del Reglamento general de "
     ]
   ],
   "quedasen": [
@@ -26061,6 +26337,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-11",
       "Artículo 11. Actuaciones de restauración forestal y med"
+    ],
+    [
+      "BOE-A-2015-8146",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
     ]
   ],
   "quemas": [
@@ -26543,6 +26825,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-54",
       "Artículo 54. Normas relativas al desarrollo de la activ"
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title3",
+      "art-52",
+      "Artículo 52. Normas relativas al desarrollo de la activ"
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title3",
+      "art-61",
+      "Artículo 61. Normas relativas al desarrollo de la activ"
     ]
   ],
   "quebrada": [
@@ -26559,6 +26853,22 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-4",
       "Artículo 4. Producción de patata de siembra."
+    ]
+  ],
+  "quedandoles": [
+    [
+      "BOE-A-2015-12054",
+      "title3",
+      "art-54",
+      "Artículo 54. Aprovisionamiento."
+    ]
+  ],
+  "quietas": [
+    [
+      "BOE-A-2015-9806",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ]
 };

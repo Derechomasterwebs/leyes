@@ -13009,6 +13009,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-17",
       "Artículo 17. Régimen de control de participaciones sign"
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "notorio": [
@@ -13215,6 +13221,60 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-47",
       "Artículo 47. Calificación de las infracciones."
+    ],
+    [
+      "BOE-A-2015-8642",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2015-8642",
+      "title2",
+      "art-3",
+      "Artículo 3. Requisitos."
+    ],
+    [
+      "BOE-A-2015-8642",
+      "title2",
+      "art-4",
+      "Artículo 4. Procedimiento de declaración de notorio arr"
+    ],
+    [
+      "BOE-A-2015-8642",
+      "title2",
+      "art-5",
+      "Artículo 5. Resolución."
+    ],
+    [
+      "BOE-A-2015-8642",
+      "title2",
+      "art-6",
+      "Artículo 6. Alcance de la declaración de notorio arraig"
+    ],
+    [
+      "BOE-A-2015-8642",
+      "title3",
+      "art-7",
+      "Artículo 7. Supuestos de pérdida."
+    ],
+    [
+      "BOE-A-2015-8642",
+      "title3",
+      "art-8",
+      "Artículo 8. Procedimiento para la pérdida de notorio ar"
+    ],
+    [
+      "BOE-A-2015-8642",
+      "title3",
+      "art-9",
+      "Artículo 9. Resolución."
+    ],
+    [
+      "BOE-A-2015-8642",
+      "title3",
+      "art-10",
+      "Artículo 10. Alcance de la pérdida de notorio arraigo."
     ]
   ],
   "normalidad": [
@@ -19929,6 +19989,42 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "articulo-segundo-modificacion-de-la-ley-10-2010-de-28-de-abr",
       "Artículo segundo. Modificación de la Ley 10/2010, de 28"
+    ],
+    [
+      "BOE-A-2015-12047",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto y competencia."
+    ],
+    [
+      "BOE-A-2015-12047",
+      "title2",
+      "art-3",
+      "Artículo 3. Naturaleza electrónica del procedimiento."
+    ],
+    [
+      "BOE-A-2015-12047",
+      "title3",
+      "art-5",
+      "Artículo 5. Requisitos y documentación."
+    ],
+    [
+      "BOE-A-2015-12047",
+      "title3",
+      "art-8",
+      "Artículo 8. Informes."
+    ],
+    [
+      "BOE-A-2015-12047",
+      "title3",
+      "art-11",
+      "Artículo 11. Propuesta y resolución."
+    ],
+    [
+      "BOE-A-2015-12047",
+      "title3",
+      "art-12",
+      "Artículo 12. Eficacia de la resolución."
     ]
   ],
   "notario": [
@@ -22617,6 +22713,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-40",
       "Artículo 40. Modalidades y régimen jurídico de los depó"
+    ],
+    [
+      "BOE-A-2015-12999",
+      "title1",
+      "art-4",
+      "Artículo 4. Derecho de los ciudadanos a elegir y obliga"
+    ],
+    [
+      "BOE-A-2015-10727",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
+      "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2015-8564",
+      "title4",
+      "art-35",
+      "Artículo 35. De las solicitudes de información de Derec"
     ]
   ],
   "notarial": [
@@ -23947,6 +24061,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-36",
       "Artículo 36. Procedimiento en el caso de instrumentos d"
+    ],
+    [
+      "BOE-A-2015-11268",
+      "title1",
+      "art-6",
+      "Artículo 6. Autoridades competentes."
+    ],
+    [
+      "BOE-A-2015-11268",
+      "title1",
+      "art-19",
+      "Artículo 19. Información que el órgano competente de la"
+    ],
+    [
+      "BOE-A-2015-10726",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
+      "Artículo único. Modificación de la Ley de Enjuiciamient"
     ]
   ],
   "notaria": [
@@ -27193,6 +27325,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-18",
       "Artículo 18. Infracciones de las normas de convivencia."
+    ],
+    [
+      "BOE-A-2015-12893",
+      "title2",
+      "art-10",
+      "Artículo 10. Limitaciones de uso y operación."
     ]
   ],
   "noche": [
@@ -27483,6 +27621,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title28",
       "art-13-4",
       "Artículo 13. Instalaciones de seguridad."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title10",
+      "art-167",
+      "Artículo 167. Normas generales."
     ]
   ],
   "normalmente": [
@@ -28259,6 +28403,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title7",
       "art-14-3",
       "Artículo 14. Otros procesamientos de datos para conclui"
+    ],
+    [
+      "BOE-A-2015-9607",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-general-de-la-ley",
+      "Artículo único. Modificación del Reglamento general de "
+    ],
+    [
+      "BOE-A-2015-10143",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
+      "Artículo único. Modificación de la Ley 58/2003, de 17 d"
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "notificadas": [
@@ -29119,6 +29281,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-13",
       "Artículo 13. Acreditación de los Comités de Ética de la"
+    ],
+    [
+      "BOE-A-2015-10727",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
+      "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2015-8222",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
+      "Artículo primero. Modificación de la Ley Orgánica 1/199"
     ]
   ],
   "normalizada": [
@@ -29703,6 +29883,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title20",
       "art-2-16",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title8",
+      "art-115",
+      "Artículo 115. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2015-11268",
+      "title1",
+      "art-19",
+      "Artículo 19. Información que el órgano competente de la"
     ]
   ],
   "notifique": [
@@ -33885,6 +34077,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-29",
       "Artículo 29. Prohibición de ingresos atípicos."
+    ],
+    [
+      "BOE-A-2015-11725",
+      "title3",
+      "art-21",
+      "Artículo 21. Funciones del Operador del Mercado."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title3",
+      "art-30",
+      "Artículo 30. Prohibición de ingresos atípicos."
     ]
   ],
   "nombraran": [
@@ -34633,6 +34837,36 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-5",
       "Artículo 5. Requisitos específicos de la subvención adi"
+    ],
+    [
+      "BOE-A-2015-12051",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos para obtener la condición de ben"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title1",
+      "art-9",
+      "Artículo 9. Créditos vinculantes."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title7",
+      "art-106",
+      "Artículo 106. Otras compensaciones y subvenciones a las"
+    ],
+    [
+      "BOE-A-2015-11071",
+      "title1",
+      "art-2",
+      "Artículo 2. Competencia administrativa."
+    ],
+    [
+      "BOE-A-2015-11071",
+      "title1",
+      "art-5",
+      "Artículo 5. Capital social. Clases de acciones y partic"
     ]
   ],
   "nomenclatura": [
@@ -36831,6 +37065,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-13",
       "Artículo 13. Formalización en escritura pública."
+    ],
+    [
+      "BOE-A-2015-12055",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-12055",
+      "title1",
+      "art-3",
+      "Artículo 3. Gestión y devolución de los depósitos const"
+    ],
+    [
+      "BOE-A-2015-8146",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
     ]
   ],
   "nombrarle": [
@@ -41285,6 +41537,42 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-4",
       "Artículo 4. Potestades administrativas y relaciones por"
+    ],
+    [
+      "BOE-A-2015-12893",
+      "title5",
+      "art-26",
+      "Artículo 26. Iniciación del procedimiento previo a la a"
+    ],
+    [
+      "BOE-A-2015-11725",
+      "title2",
+      "art-11",
+      "Artículo 11. Contratos de acceso a las instalaciones."
+    ],
+    [
+      "BOE-A-2015-11725",
+      "title3",
+      "art-14",
+      "Artículo 14. Productos negociados en el Mercado Organiz"
+    ],
+    [
+      "BOE-A-2015-11268",
+      "title1",
+      "art-19",
+      "Artículo 19. Información que el órgano competente de la"
+    ],
+    [
+      "BOE-A-2015-10727",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
+      "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2015-10143",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
+      "Artículo único. Modificación de la Ley 58/2003, de 17 d"
     ]
   ],
   "normalizadas": [
@@ -41521,6 +41809,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title8",
       "art-106",
       "Artículo 106. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title8",
+      "art-115",
+      "Artículo 115. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "nominados": [
@@ -41805,6 +42099,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-17",
       "Artículo 17. Modificación de las condiciones de ejecuci"
+    ],
+    [
+      "BOE-A-2015-11725",
+      "title5",
+      "art-48",
+      "Artículo 48. Fase de concurso."
+    ],
+    [
+      "BOE-A-2015-11725",
+      "title5",
+      "art-50",
+      "Artículo 50. Fase de valoración económica de las oferta"
     ]
   ],
   "notoriamente": [
@@ -42143,6 +42449,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title11",
       "art-187",
       "Artículo 187. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title11",
+      "art-205",
+      "Artículo 205. Medidas cautelares."
     ]
   ],
   "notifican": [
@@ -43991,6 +44303,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del límite de altura de sobrev"
+    ],
+    [
+      "BOE-A-2015-11545",
+      "title5",
+      "art-33",
+      "Artículo 33. Estatuto de las Fuerzas Armadas visitantes"
     ]
   ],
   "noches": [
@@ -46455,6 +46773,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-43",
       "Artículo 43. Comisión Permanente."
+    ],
+    [
+      "BOE-A-2015-11429",
+      "title3",
+      "art-23",
+      "Artículo 23. Límites de las denominaciones."
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
     ]
   ],
   "nombrarse": [
@@ -47197,6 +47527,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-32",
       "Artículo 32. La Comisión de Calificación."
+    ],
+    [
+      "BOE-A-2015-10491",
+      "title3",
+      "art-10",
+      "Artículo 10. Vocales."
     ]
   ],
   "noticias": [
@@ -47553,6 +47889,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-51",
       "Artículo 51. Situaciones administrativas en la condició"
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title4",
+      "art-24",
+      "Artículo 24."
     ]
   ],
   "nombro": [
@@ -48939,6 +49281,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-18",
       "Artículo 18. Bases y coordinación de la planificación g"
+    ],
+    [
+      "BOE-A-2015-12051",
+      "title1",
+      "art-12",
+      "Artículo 12. Justificación de los gastos y pago de las "
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title3",
+      "art-19",
+      "Artículo 19. Bases y coordinación de la planificación g"
     ]
   ],
   "notificandolo": [
@@ -49115,6 +49469,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-17",
       "Artículo 17. Procedimiento de catalogación de explosivo"
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title2",
+      "art-14",
+      "Artículo 14. Procedimiento de catalogación de artículos"
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
     ]
   ],
   "nomenclator": [
@@ -49563,6 +49929,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
       "Artículo único. Modificación de la Ley 21/2013, de 9 de"
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
     ]
   ],
   "notificarla": [
@@ -50125,6 +50497,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-7",
       "Artículo 7. Controles oficiales."
+    ],
+    [
+      "BOE-A-2015-8146",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
     ]
   ],
   "notifica": [
@@ -50687,6 +51065,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-23",
       "Artículo 23. Parte I del informe de evaluación."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "noalcanzara": [
@@ -51283,6 +51667,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title6",
       "art-62",
       "Artículo 62. Escala por transmisiones y rehabilitacione"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title6",
+      "art-71",
+      "Artículo 71. Escala por transmisiones y rehabilitacione"
     ]
   ],
   "novaciones": [
@@ -51653,6 +52043,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-13",
       "Artículo 13. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title2",
+      "art-14",
+      "Artículo 14. Módulo económico de distribución de fondos"
     ]
   ],
   "notifico": [
@@ -51709,6 +52105,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title6",
       "art-9-2",
       "Artículo 9. Módulo D: Conformidad con el tipo basada en"
+    ],
+    [
+      "BOE-A-2015-12047",
+      "title3",
+      "art-10",
+      "Artículo 10. Subsanación y mejora de la solicitud."
     ]
   ],
   "notarialmente": [
@@ -51939,6 +52341,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-13",
       "Artículo 13. Composición del Patronato."
+    ],
+    [
+      "BOE-A-2015-11071",
+      "title1",
+      "art-9",
+      "Artículo 9. Transmisión de acciones y participaciones e"
     ]
   ],
   "notificase": [
@@ -52087,6 +52495,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-14",
       "Artículo 14. El Consejo Científico Técnico."
+    ],
+    [
+      "BOE-A-2015-11725",
+      "title2",
+      "art-10",
+      "Artículo 10. Mercado secundario de capacidad."
     ]
   ],
   "nominar": [
@@ -53825,6 +54239,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title8",
       "art-106",
       "Artículo 106. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title8",
+      "art-115",
+      "Artículo 115. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "noia": [
@@ -54249,6 +54669,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title6",
       "art-118",
       "Artículo 118."
+    ],
+    [
+      "BOE-A-2015-10725",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
+      "Artículo único. Modificación de la Ley de Enjuiciamient"
     ]
   ],
   "notificador": [

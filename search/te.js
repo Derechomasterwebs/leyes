@@ -18725,6 +18725,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-33",
       "Artículo 33. La Oficina de Información y Asistencia a l"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title4",
+      "art-39",
+      "Artículo 39. Limitación del señalamiento inicial de las"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title4",
+      "art-41",
+      "Artículo 41. Pensiones no revalorizables."
+    ],
+    [
+      "BOE-A-2015-10725",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
+      "Artículo único. Modificación de la Ley de Enjuiciamient"
     ]
   ],
   "termino": [
@@ -26659,6 +26677,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
       "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2015-10725",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
+      "Artículo único. Modificación de la Ley de Enjuiciamient"
+    ],
+    [
+      "BOE-A-2015-10727",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
+      "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2015-8564",
+      "title1",
+      "art-4",
+      "Artículo 4. Comunicaciones judiciales directas."
     ]
   ],
   "terminacion": [
@@ -28277,6 +28313,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-8",
       "Artículo 8. Requisitos para el ejercicio de la activida"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title4",
+      "art-42",
+      "Artículo 42. Limitación del importe de la revalorizació"
     ]
   ],
   "testigos": [
@@ -29331,6 +29373,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-4",
       "Artículo 4. Composición de la Comisión de Coordinación."
+    ],
+    [
+      "BOE-A-2015-11431",
+      "title2",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "terrorismo": [
@@ -30679,6 +30727,42 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-65",
       "Artículo 65. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title6",
+      "art-75",
+      "Artículo 75. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2015-11431",
+      "title3",
+      "art-10",
+      "Artículo 10. Estrategia Española de Activación para el "
+    ],
+    [
+      "BOE-A-2015-11431",
+      "title3",
+      "art-18",
+      "Artículo 18. Competencias."
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title2",
+      "art-5",
+      "Artículo 5. Programa de control de vigilancia."
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title4",
+      "art-24",
+      "Artículo 24. Análisis de tendencias a largo plazo en se"
     ]
   ],
   "ter": [
@@ -33861,6 +33945,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "articulo-quinto-modificacion-del-real-decreto-ley-9-2014-de-",
       "Artículo quinto. Modificación del Real Decreto-ley 9/20"
+    ],
+    [
+      "BOE-A-2015-11729",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-2015-11431",
+      "title5",
+      "art-40",
+      "Artículo 40. Sistema de formación profesional para el e"
     ]
   ],
   "tendones": [
@@ -36705,6 +36801,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-7",
       "Artículo 7. Evaluación previa."
+    ],
+    [
+      "BOE-A-2015-10725",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
+      "Artículo único. Modificación de la Ley de Enjuiciamient"
     ]
   ],
   "test": [
@@ -37693,6 +37795,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title10",
       "art-168",
       "Artículo 168. Normas generales."
+    ],
+    [
+      "BOE-A-2015-11268",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-10725",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
+      "Artículo único. Modificación de la Ley de Enjuiciamient"
     ]
   ],
   "telematicos": [
@@ -39505,6 +39619,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-16",
       "Artículo 16. Justificación del pago."
+    ],
+    [
+      "BOE-A-2015-11725",
+      "title2",
+      "art-10",
+      "Artículo 10. Mercado secundario de capacidad."
+    ],
+    [
+      "BOE-A-2015-11429",
+      "title3",
+      "art-9",
+      "Artículo 9. Fichero de denominaciones de asociaciones."
+    ],
+    [
+      "BOE-A-2015-10727",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
+      "Artículo único. Modificación de la Ley 1/2000, de 7 de "
     ]
   ],
   "temporalidad": [
@@ -39669,6 +39801,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones del Órgano de coordinación del Si"
+    ],
+    [
+      "BOE-A-2015-12999",
+      "title2",
+      "art-11",
+      "Artículo 11. Comunicaciones y notificaciones por canale"
     ]
   ],
   "teoricas": [
@@ -51023,6 +51161,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-6",
       "Artículo 6. Tramitación del procedimiento iniciado de o"
+    ],
+    [
+      "BOE-A-2015-8222",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
+      "Artículo primero. Modificación de la Ley Orgánica 1/199"
+    ],
+    [
+      "BOE-A-2015-8469",
+      "title2",
+      "art-8",
+      "Artículo 8. Mínimo exento de cotización a la Seguridad "
     ]
   ],
   "testigo": [
@@ -51727,6 +51877,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title8",
       "art-9-4",
       "Artículo 9. Modelos y tipologías de los precintos."
+    ],
+    [
+      "BOE-A-2015-11545",
+      "title2",
+      "art-7",
+      "Artículo 7. Comportamientos que no constituyen consenti"
+    ],
+    [
+      "BOE-A-2015-11545",
+      "title6",
+      "art-38",
+      "Artículo 38. Comportamientos que no constituyen consent"
+    ],
+    [
+      "BOE-A-2015-8564",
+      "title2",
+      "art-31",
+      "Artículo 31. Descripción de las diligencias de obtenció"
     ]
   ],
   "tenerla": [
@@ -55065,6 +55233,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-45",
       "Artículo 45. Las comunicaciones orales, escritas o tele"
+    ],
+    [
+      "BOE-A-2015-10725",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
+      "Artículo único. Modificación de la Ley de Enjuiciamient"
+    ],
+    [
+      "BOE-A-2015-9607",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-general-de-la-ley",
+      "Artículo único. Modificación del Reglamento general de "
     ]
   ],
   "terminando": [
@@ -55747,6 +55927,54 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "articulo-unico-normas-sobre-determinacion-y-revalorizacion-d",
       "Artículo único. Normas sobre determinación y revaloriza"
+    ],
+    [
+      "BOE-A-2015-10727",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
+      "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2015-10491",
+      "title2",
+      "art-1",
+      "Artículo 1. Concepto."
+    ],
+    [
+      "BOE-A-2015-10491",
+      "title2",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2015-10491",
+      "title4",
+      "art-17",
+      "Artículo 17. Comisión Permanente."
+    ],
+    [
+      "BOE-A-2015-10491",
+      "title4",
+      "art-18",
+      "Artículo 18. Atribuciones de la Comisión Permanente."
+    ],
+    [
+      "BOE-A-2015-10491",
+      "title4",
+      "art-21",
+      "Artículo 21. Secciones especiales."
+    ],
+    [
+      "BOE-A-2015-8564",
+      "title4",
+      "art-35",
+      "Artículo 35. De las solicitudes de información de Derec"
+    ],
+    [
+      "BOE-A-2015-8564",
+      "title4",
+      "art-36",
+      "Artículo 36. De las solicitudes de información de Derec"
     ]
   ],
   "termales": [
@@ -59955,6 +60183,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-14",
       "Artículo 14. Estructura de los ciclos inicial y final d"
+    ],
+    [
+      "BOE-A-2015-11983",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "telefonia": [
@@ -60287,6 +60521,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-65",
       "Artículo 65. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title6",
+      "art-75",
+      "Artículo 75. Tasa por reserva del dominio público radio"
     ]
   ],
   "tenerse": [
@@ -61523,6 +61763,36 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-19",
       "Artículo 19. Intercambio de información y transparencia"
+    ],
+    [
+      "BOE-A-2015-12047",
+      "title2",
+      "art-3",
+      "Artículo 3. Naturaleza electrónica del procedimiento."
+    ],
+    [
+      "BOE-A-2015-12047",
+      "title3",
+      "art-7",
+      "Artículo 7. Convenios de habilitación para la presentac"
+    ],
+    [
+      "BOE-A-2015-10725",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
+      "Artículo único. Modificación de la Ley de Enjuiciamient"
+    ],
+    [
+      "BOE-A-2015-10727",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
+      "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2015-9607",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-general-de-la-ley",
+      "Artículo único. Modificación del Reglamento general de "
     ]
   ],
   "telematicamente": [
@@ -61957,6 +62227,36 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-7",
       "Artículo 7. Vigencia del programa y plazos para la pres"
+    ],
+    [
+      "BOE-A-2015-12047",
+      "title3",
+      "art-4",
+      "Artículo 4. Iniciación del procedimiento."
+    ],
+    [
+      "BOE-A-2015-12047",
+      "title3",
+      "art-9",
+      "Artículo 9. Especialidades del procedimiento para el pe"
+    ],
+    [
+      "BOE-A-2015-12047",
+      "title3",
+      "art-10",
+      "Artículo 10. Subsanación y mejora de la solicitud."
+    ],
+    [
+      "BOE-A-2015-12047",
+      "title3",
+      "art-11",
+      "Artículo 11. Propuesta y resolución."
+    ],
+    [
+      "BOE-A-2015-10727",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
+      "Artículo único. Modificación de la Ley 1/2000, de 7 de "
     ]
   ],
   "tendencia": [
@@ -62097,6 +62397,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-65",
       "Artículo 65. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title6",
+      "art-75",
+      "Artículo 75. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title5",
+      "art-42",
+      "Artículo 42."
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title4",
+      "art-24",
+      "Artículo 24. Análisis de tendencias a largo plazo en se"
     ]
   ],
   "tendranla": [
@@ -62925,6 +63243,168 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-6",
       "Artículo 6. Características de los productos terminados"
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title3",
+      "art-22",
+      "Artículo 22. Talleres de fabricación de artículos pirot"
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title3",
+      "art-26",
+      "Artículo 26. Autorizaciones de establecimiento de talle"
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title3",
+      "art-42",
+      "Artículo 42. Obligaciones relativas a los depósitos int"
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title3",
+      "art-53",
+      "Artículo 53. Obligaciones relativas a los depósitos."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title3",
+      "art-56",
+      "Artículo 56. Cantidades máximas permitidas."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title4",
+      "art-62",
+      "Artículo 62. Depósitos."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title4",
+      "art-63",
+      "Artículo 63. Almacenes."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title4",
+      "art-64",
+      "Artículo 64. Almacenes superficiales y semienterrados."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title4",
+      "art-68",
+      "Artículo 68. Autorización de depósitos de productos ter"
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title4",
+      "art-69",
+      "Artículo 69. Solicitudes."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title4",
+      "art-70",
+      "Artículo 70. Modificaciones materiales."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title4",
+      "art-71",
+      "Artículo 71. Modificaciones sustanciales."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title4",
+      "art-72",
+      "Artículo 72. Utilización de los depósitos de productos "
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title4",
+      "art-73",
+      "Artículo 73. Autorización de un depósito de productos t"
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title4",
+      "art-83",
+      "Artículo 83. Almacenes de productos terminados."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title4",
+      "art-88",
+      "Artículo 88. Inspecciones de los depósitos."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title4",
+      "art-89",
+      "Artículo 89. Frecuencia de las inspecciones."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title4",
+      "art-93",
+      "Artículo 93. Cerramiento y vigilancia de los depósitos."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title4",
+      "art-95",
+      "Artículo 95. Inspecciones en materia de seguridad ciuda"
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title6",
+      "art-118",
+      "Artículo 118. Titulares de un depósito de productos ter"
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title6",
+      "art-119",
+      "Artículo 119. Comprobación de las condiciones de venta "
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title6",
+      "art-122",
+      "Artículo 122. Comercialización de artículos pirotécnico"
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title6",
+      "art-129",
+      "Artículo 129. Establecimientos temporales."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title9",
+      "art-146",
+      "Artículo 146. Registro oficial de importadores."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title11",
+      "art-198",
+      "Artículo 198. Inspección y sanciones."
+    ],
+    [
+      "BOE-A-2015-8643",
+      "title4",
+      "art-30",
+      "Artículo 30. Publicidad del Registro."
     ]
   ],
   "tendrian": [
@@ -64185,6 +64665,30 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-10",
       "Artículo 10. Obligación de resolución de reclamaciones "
+    ],
+    [
+      "BOE-A-2015-10727",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
+      "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2015-10143",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
+      "Artículo único. Modificación de la Ley 58/2003, de 17 d"
+    ],
+    [
+      "BOE-A-2015-10304",
+      "title4",
+      "art-24",
+      "Artículo 24. Casos especiales de legitimación."
+    ],
+    [
+      "BOE-A-2015-10304",
+      "title4",
+      "art-31",
+      "Artículo 31. Resolución."
     ]
   ],
   "telefono": [
@@ -67305,6 +67809,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title4",
+      "art-87",
+      "Artículo 87. Transporte en el interior del depósito."
     ]
   ],
   "tenedores": [
@@ -68449,6 +68959,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title7",
       "art-57",
       "Artículo 57. Servicios generales del Colegio."
+    ],
+    [
+      "BOE-A-2015-10725",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
+      "Artículo único. Modificación de la Ley de Enjuiciamient"
     ]
   ],
   "ted": [
@@ -69153,6 +69669,30 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-7",
       "Artículo 7. Requisitos para el ejercicio de la activida"
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title3",
+      "art-10",
+      "Artículo 10. Elementos de calidad para la clasificación"
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title3",
+      "art-11",
+      "Artículo 11. Elementos de calidad para la clasificación"
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title3",
+      "art-12",
+      "Artículo 12. Elementos de calidad para la clasificación"
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title3",
+      "art-13",
+      "Artículo 13. Elementos de calidad para la clasificación"
     ]
   ],
   "terapeuticas": [
@@ -69717,6 +70257,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title19",
       "art-2-15",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title8",
+      "art-115",
+      "Artículo 115. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "tema": [
@@ -70717,6 +71263,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-13",
       "Artículo 13. Promoción de la eficiencia energética en l"
+    ],
+    [
+      "BOE-A-2015-12052",
+      "title1",
+      "art-6",
+      "Artículo 6. Requisitos de los proyectos de inversión."
     ]
   ],
   "termico": [
@@ -71313,6 +71865,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title15",
       "art-2-11",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-11268",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "tesorero": [
@@ -71919,6 +72477,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-14",
       "Artículo 14. Derechos y obligaciones de los alumnos."
+    ],
+    [
+      "BOE-A-2015-12999",
+      "title4",
+      "art-25",
+      "Artículo 25. Mensajes de texto."
     ]
   ],
   "teleasistencia": [
@@ -72127,6 +72691,48 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-60",
       "Artículo 60. Tipos impositivos reducidos."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title2",
+      "art-5",
+      "Artículo 5. Obligaciones de los agentes económicos."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title2",
+      "art-8",
+      "Artículo 8. Categorización."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title5",
+      "art-114",
+      "Artículo 114. Datos que deben figurar en el artículo, e"
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title6",
+      "art-121",
+      "Artículo 121. Edades mínimas para la comercialización d"
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title6",
+      "art-122",
+      "Artículo 122. Comercialización de artículos pirotécnico"
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title9",
+      "art-160",
+      "Artículo 160. Libre circulación."
     ]
   ],
   "tervicies": [
@@ -73479,6 +74085,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-11",
       "Artículo 11. Aplicación de medidas restrictivas de la n"
+    ],
+    [
+      "BOE-A-2015-9607",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-general-de-la-ley",
+      "Artículo único. Modificación del Reglamento general de "
     ]
   ],
   "terminal": [
@@ -73961,6 +74573,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title10",
       "art-168",
       "Artículo 168. Normas generales."
+    ],
+    [
+      "BOE-A-2015-10725",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
+      "Artículo único. Modificación de la Ley de Enjuiciamient"
     ]
   ],
   "teu": [
@@ -75849,6 +76467,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
       "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2015-10727",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
+      "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2015-8146",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
     ]
   ],
   "temporero": [
@@ -76757,6 +77387,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
       "Artículo único. Modificación de la Ley Orgánica 3/2013,"
+    ],
+    [
+      "BOE-A-2015-11164",
+      "title1",
+      "art-4",
+      "Artículo 4. Medidas y accesorios de la bandera de Españ"
+    ],
+    [
+      "BOE-A-2015-10143",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
+      "Artículo único. Modificación de la Ley 58/2003, de 17 d"
     ]
   ],
   "tenerlos": [
@@ -76909,6 +77551,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title7",
       "art-95",
       "Artículo 95. Subvenciones a las Entidades locales por s"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title7",
+      "art-104",
+      "Artículo 104. Subvenciones a las Entidades locales por "
     ]
   ],
   "ternas": [
@@ -77805,6 +78453,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-18",
       "Artículo 18. Condiciones para el ascenso."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title3",
+      "art-28",
+      "Artículo 28. Retribuciones de los miembros de las Carre"
     ]
   ],
   "telepresencia": [
@@ -78701,6 +79355,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-27",
       "Artículo 27. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title3",
+      "art-28",
+      "Artículo 28. Retribuciones de los miembros de las Carre"
     ]
   ],
   "teruel": [
@@ -79133,6 +79793,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-65",
       "Artículo 65. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title6",
+      "art-75",
+      "Artículo 75. Tasa por reserva del dominio público radio"
     ]
   ],
   "tendencial": [
@@ -79675,6 +80341,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-6",
       "Artículo 6. La Delegación del Gobierno para el Plan Nac"
+    ],
+    [
+      "BOE-A-2015-11268",
+      "title1",
+      "art-13",
+      "Artículo 13. Planes de emergencia exterior."
+    ],
+    [
+      "BOE-A-2015-11268",
+      "title1",
+      "art-16",
+      "Artículo 16. Consulta pública y participación en la tom"
     ]
   ],
   "teledeteccion": [
@@ -80303,6 +80981,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-59",
       "Artículo 59. Patrimonio propio no comprometido."
+    ],
+    [
+      "BOE-A-2015-10636",
+      "title1",
+      "art-5",
+      "Artículo 5. Forma de constitución del fondo de reserva."
     ]
   ],
   "tematicas": [
@@ -80545,6 +81229,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-14-bis",
       "Artículo 14 bis. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2015-8146",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
     ]
   ],
   "tenian": [
@@ -81149,6 +81839,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-18",
       "Artículo 18. Base de cálculo. Determinación de la cuant"
+    ],
+    [
+      "BOE-A-2015-10727",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
+      "Artículo único. Modificación de la Ley 1/2000, de 7 de "
     ]
   ],
   "tercerias": [
@@ -81389,6 +82085,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title23",
       "art-579-bis",
       "Artículo 579 bis. Utilización de la información obtenid"
+    ],
+    [
+      "BOE-A-2015-10725",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
+      "Artículo único. Modificación de la Ley de Enjuiciamient"
     ]
   ],
   "terapeuticos": [
@@ -82307,6 +83009,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2015-11725",
+      "title5",
+      "art-50",
+      "Artículo 50. Fase de valoración económica de las oferta"
+    ],
+    [
+      "BOE-A-2015-11725",
+      "title5",
+      "art-51",
+      "Artículo 51. Declaración de procedimiento desierto."
     ]
   ],
   "terapeutica": [
@@ -83029,6 +83743,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-10",
       "Artículo 10. Contenido de los planes de ordenación del "
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
     ]
   ],
   "tendria": [
@@ -83769,6 +84489,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title44",
       "art-20-8",
       "Artículo 20. Generalidades."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "termotratamientos": [
@@ -84805,6 +85531,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-48",
       "Artículo 48. Cuantía de las tasas."
+    ],
+    [
+      "BOE-A-2015-10727",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
+      "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2015-8564",
+      "title6",
+      "art-59",
+      "Artículo 59. Inscripción de resoluciones judiciales ext"
     ]
   ],
   "testifical": [
@@ -85081,6 +85819,30 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title7",
       "art-117",
       "Artículo 117."
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title7",
+      "art-51",
+      "Artículo 51."
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title7",
+      "art-52",
+      "Artículo 52."
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title7",
+      "art-53",
+      "Artículo 53."
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title7",
+      "art-54",
+      "Artículo 54."
     ]
   ],
   "temer": [
@@ -85179,6 +85941,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-96",
       "Artículo 96. Objeto del incidente y supuestos en que pr"
+    ],
+    [
+      "BOE-A-2015-10725",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
+      "Artículo único. Modificación de la Ley de Enjuiciamient"
     ]
   ],
   "testimoniarlos": [
@@ -87007,6 +87775,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-16",
       "Artículo 16. Normas generales de funcionamiento de los "
+    ],
+    [
+      "BOE-A-2015-10725",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
+      "Artículo único. Modificación de la Ley de Enjuiciamient"
     ]
   ],
   "telegestion": [
@@ -87063,6 +87837,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-5",
       "Artículo 5. Condiciones generales de aplicación de las "
+    ],
+    [
+      "BOE-A-2015-10927",
+      "title4",
+      "art-12",
+      "Artículo 12. Requisitos particulares de medida de las i"
+    ],
+    [
+      "BOE-A-2015-10927",
+      "title4",
+      "art-13",
+      "Artículo 13. Requisitos particulares de medida de las i"
     ]
   ],
   "tech": [
@@ -87233,6 +88019,30 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-65",
       "Artículo 65. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2015-11725",
+      "title2",
+      "art-9",
+      "Artículo 9. Contratación de capacidad de salida desde e"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title6",
+      "art-75",
+      "Artículo 75. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2015-10927",
+      "title4",
+      "art-12",
+      "Artículo 12. Requisitos particulares de medida de las i"
+    ],
+    [
+      "BOE-A-2015-10927",
+      "title4",
+      "art-13",
+      "Artículo 13. Requisitos particulares de medida de las i"
     ]
   ],
   "testadas": [
@@ -88393,6 +89203,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title12",
       "art-63",
       "Artículo 63. Relaciones con otros colegiados y colegiad"
+    ],
+    [
+      "BOE-A-2015-11725",
+      "title3",
+      "art-21",
+      "Artículo 21. Funciones del Operador del Mercado."
     ]
   ],
   "termicos": [
@@ -89015,6 +89831,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-68",
       "Artículo 68. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title6",
+      "art-78",
+      "Artículo 78. Coeficientes correctores de aplicación a l"
     ]
   ],
   "termia": [
@@ -89175,6 +89997,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-31",
       "Artículo 31. Comunicación del ingreso a terceras person"
+    ],
+    [
+      "BOE-A-2015-10725",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
+      "Artículo único. Modificación de la Ley de Enjuiciamient"
     ]
   ],
   "temprano": [
@@ -89901,6 +90729,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-65",
       "Artículo 65. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title6",
+      "art-75",
+      "Artículo 75. Tasa por reserva del dominio público radio"
     ]
   ],
   "teleproceso": [
@@ -90827,6 +91661,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title23",
       "art-579",
       "Artículo 579. De la correspondencia escrita o telegráfi"
+    ],
+    [
+      "BOE-A-2015-10725",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
+      "Artículo único. Modificación de la Ley de Enjuiciamient"
     ]
   ],
   "tejados": [
@@ -90907,6 +91747,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title7",
       "art-142",
       "Artículo 142."
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title5",
+      "art-44",
+      "Artículo 44."
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title7",
+      "art-74",
+      "Artículo 74."
     ]
   ],
   "templos": [
@@ -91435,6 +92287,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-47",
       "Artículo 47. Seguridad de las instalaciones."
+    ],
+    [
+      "BOE-A-2015-11164",
+      "title1",
+      "art-4",
+      "Artículo 4. Medidas y accesorios de la bandera de Españ"
     ]
   ],
   "tejiendo": [
@@ -92501,6 +93359,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-65",
       "Artículo 65. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title6",
+      "art-75",
+      "Artículo 75. Tasa por reserva del dominio público radio"
     ]
   ],
   "telemandos": [
@@ -92563,6 +93427,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-65",
       "Artículo 65. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title6",
+      "art-75",
+      "Artículo 75. Tasa por reserva del dominio público radio"
     ]
   ],
   "temporanea": [
@@ -92649,6 +93519,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-10",
       "Artículo 10. Zonas y períodos permitidos de navegación."
+    ],
+    [
+      "BOE-A-2015-11725",
+      "title5",
+      "art-50",
+      "Artículo 50. Fase de valoración económica de las oferta"
     ]
   ],
   "telecopia": [
@@ -93937,6 +94813,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-47",
       "Artículo 47. Operaciones de crédito autorizadas a organ"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title5",
+      "art-48",
+      "Artículo 48. Operaciones de crédito autorizadas a organ"
+    ],
+    [
+      "BOE-A-2015-11426",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "termobatido": [
@@ -95197,6 +96085,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
       "Artículo único. Modificación de la Ley Orgánica 3/2013,"
+    ],
+    [
+      "BOE-A-2015-8564",
+      "title2",
+      "art-31",
+      "Artículo 31. Descripción de las diligencias de obtenció"
     ]
   ],
   "terminologicos": [
@@ -95711,6 +96605,22 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title8",
       "art-6-4",
       "Artículo 6. Identificaciones."
+    ]
+  ],
+  "terciopelo": [
+    [
+      "BOE-A-2015-11729",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
+    ]
+  ],
+  "teologicas": [
+    [
+      "BOE-A-2015-8643",
+      "title1",
+      "art-2",
+      "Artículo 2. Entidades inscribibles."
     ]
   ]
 };

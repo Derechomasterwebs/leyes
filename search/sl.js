@@ -62,5 +62,13 @@ window.BOE_SEARCH_SHARDS["sl"] = {
       "art-13",
       "Artículo 13. Estructura de los ciclos de grado superior"
     ]
+  ],
+  "sll": [
+    [
+      "BOE-A-2015-11071",
+      "title1",
+      "art-3",
+      "Artículo 3. Denominación social."
+    ]
   ]
 };

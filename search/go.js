@@ -3665,6 +3665,24 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-5",
       "Artículo 5. El Pleno."
+    ],
+    [
+      "BOE-A-2015-13250",
+      "title2",
+      "art-8",
+      "Artículo 8. El pleno y sus funciones."
+    ],
+    [
+      "BOE-A-2015-13250",
+      "title3",
+      "art-10",
+      "Artículo 10. Reuniones del pleno."
+    ],
+    [
+      "BOE-A-2015-13250",
+      "title3",
+      "art-12",
+      "Artículo 12. Plazo de emisión de los informes."
     ]
   ],
   "goce": [
@@ -4773,6 +4791,24 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
       "Artículo único. Modificación de la Ley Orgánica 3/2013,"
+    ],
+    [
+      "BOE-A-2015-11545",
+      "title6",
+      "art-36",
+      "Artículo 36. Personal propio de las organizaciones inte"
+    ],
+    [
+      "BOE-A-2015-11545",
+      "title7",
+      "art-45",
+      "Artículo 45. Delegaciones de Estados invitados a la con"
+    ],
+    [
+      "BOE-A-2015-11071",
+      "title1",
+      "art-4",
+      "Artículo 4. Registro administrativo de Sociedades Labor"
     ]
   ],
   "gozan": [
@@ -5291,6 +5327,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title2",
       "art-2",
       "Artículo 2. Naturaleza de los Colegios."
+    ],
+    [
+      "BOE-A-2015-11545",
+      "title8",
+      "art-51",
+      "Artículo 51. Proceso incoado contra Estados u organizac"
     ]
   ],
   "goza": [
@@ -5545,6 +5587,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title8",
       "art-49",
       "Artículo 49. Comité de Deontología. Composición y compe"
+    ],
+    [
+      "BOE-A-2015-10491",
+      "title2",
+      "art-4",
+      "Artículo 4. Sede y tratamiento."
     ]
   ],
   "gocen": [
@@ -6057,6 +6105,54 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title4",
       "art-87",
       "Artículo 87. Controles de entrada y salida"
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title3",
+      "art-51",
+      "Artículo 51. Controles de entrada y salida."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title3",
+      "art-60",
+      "Artículo 60. Controles de entrada y salida."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title4",
+      "art-94",
+      "Artículo 94. Controles de entrada y salida y normas rel"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title6",
+      "art-68",
+      "Artículo 68. Exenciones de las prestaciones de servicio"
+    ],
+    [
+      "BOE-A-2015-11545",
+      "title3",
+      "art-27",
+      "Artículo 27. Renuncia a la inmunidad del Jefe de Estado"
+    ],
+    [
+      "BOE-A-2015-11545",
+      "title4",
+      "art-32",
+      "Artículo 32. Consentimiento del Estado extranjero al ej"
+    ],
+    [
+      "BOE-A-2015-11545",
+      "title8",
+      "art-49",
+      "Artículo 49. Apreciación de oficio de la inmunidad por "
+    ],
+    [
+      "BOE-A-2015-8564",
+      "title2",
+      "art-18",
+      "Artículo 18. Gastos, costas y asistencia jurídica gratu"
     ]
   ],
   "gob": [
@@ -6749,6 +6845,36 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-7",
       "Artículo 7. Iniciación del procedimiento."
+    ],
+    [
+      "BOE-A-2015-12051",
+      "title1",
+      "art-8",
+      "Artículo 8. Solicitud y documentación."
+    ],
+    [
+      "BOE-A-2015-12051",
+      "title1",
+      "art-12",
+      "Artículo 12. Justificación de los gastos y pago de las "
+    ],
+    [
+      "BOE-A-2015-12052",
+      "title1",
+      "art-10",
+      "Artículo 10. Presentación de solicitudes de ayuda."
+    ],
+    [
+      "BOE-A-2015-12052",
+      "title1",
+      "art-14",
+      "Artículo 14. Modificación de los proyectos de inversión"
+    ],
+    [
+      "BOE-A-2015-12052",
+      "title1",
+      "art-16",
+      "Artículo 16. Solicitudes de pago y documentación a pres"
     ]
   ],
   "goya": [
@@ -7660,6 +7786,18 @@ window.BOE_SEARCH_SHARDS["go"] = {
     ],
     [
       "BOE-A-2016-6846",
+      "title2",
+      "art-6",
+      "Artículo 6. Cuantías adicionales."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title6",
+      "art-80",
+      "Artículo 80. Prestaciones patrimoniales de carácter púb"
+    ],
+    [
+      "BOE-A-2015-7455",
       "title2",
       "art-6",
       "Artículo 6. Cuantías adicionales."
@@ -8723,6 +8861,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title10",
       "art-171",
       "Artículo 171. Competencias en transporte fluvial y emba"
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title10",
+      "art-188",
+      "Artículo 188. Competencias en transporte fluvial y emba"
     ]
   ],
   "gotas": [
@@ -9019,6 +9163,14 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-3",
       "Artículo 3. Exclusiones."
+    ]
+  ],
+  "goverment": [
+    [
+      "BOE-A-2015-11426",
+      "title9",
+      "art-36",
+      "Artículo 36. Refrendo del certificado de conformidad."
     ]
   ]
 };

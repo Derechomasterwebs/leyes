@@ -231,6 +231,12 @@ window.BOE_SEARCH_SHARDS["za"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title6",
+      "art-80",
+      "Artículo 80. Prestaciones patrimoniales de carácter púb"
     ]
   ],
   "zanjas": [

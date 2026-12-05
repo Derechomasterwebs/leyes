@@ -3827,6 +3827,24 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title3",
+      "art-35",
+      "Artículo 35. Prescripciones obligatorias y observacione"
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title4",
+      "art-91",
+      "Artículo 91. Prescripciones obligatorias y observacione"
+    ],
+    [
+      "BOE-A-2015-11431",
+      "title4",
+      "art-30",
+      "Artículo 30. Colectivos prioritarios."
     ]
   ],
   "ajena": [
@@ -5517,6 +5535,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title2",
       "art-9-bis",
       "Artículo 9 bis. Reconocimiento de las organizaciones in"
+    ],
+    [
+      "BOE-A-2015-11431",
+      "title5",
+      "art-36",
+      "Artículo 36. Concepto de las políticas activas de emple"
     ]
   ],
   "ajustan": [
@@ -6233,6 +6257,18 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title9",
       "art-39",
       "Artículo 39. Promotor."
+    ],
+    [
+      "BOE-A-2015-12893",
+      "title5",
+      "art-28",
+      "Artículo 28. Modificación de las condiciones de segurid"
+    ],
+    [
+      "BOE-A-2015-11431",
+      "title5",
+      "art-33",
+      "Artículo 33. Agencias de colocación."
     ]
   ],
   "ajusta": [
@@ -6913,6 +6949,24 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title6",
       "art-15-2",
       "Artículo 15. Módulo G: Conformidad basada en la verific"
+    ],
+    [
+      "BOE-A-2015-11429",
+      "title4",
+      "art-38",
+      "Artículo 38. Tramitación del procedimiento."
+    ],
+    [
+      "BOE-A-2015-10143",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
+      "Artículo único. Modificación de la Ley 58/2003, de 17 d"
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
     ]
   ],
   "ajustes": [
@@ -9613,6 +9667,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title1",
       "art-11",
       "Artículo 11. Propuesta de resolución provisional y defi"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title6",
+      "art-74",
+      "Artículo 74. Tasas."
     ]
   ],
   "ajustados": [
@@ -10137,6 +10197,18 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title6",
       "art-17-2",
       "Artículo 17. Módulo H1: Conformidad basada en el pleno "
+    ],
+    [
+      "BOE-A-2015-11429",
+      "title3",
+      "art-9",
+      "Artículo 9. Fichero de denominaciones de asociaciones."
+    ],
+    [
+      "BOE-A-2015-8469",
+      "title2",
+      "art-8",
+      "Artículo 8. Mínimo exento de cotización a la Seguridad "
     ]
   ],
   "ajustandose": [
@@ -13073,6 +13145,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito subjetivo y objetivo."
+    ],
+    [
+      "BOE-A-2015-10143",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
+      "Artículo único. Modificación de la Ley 58/2003, de 17 d"
     ]
   ],
   "ajeno": [
@@ -13717,6 +13795,18 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title4",
       "art-15",
       "Artículo 15. Composición de los Comités de Ética de la "
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title7",
+      "art-71",
+      "Artículo 71."
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title7",
+      "art-72",
+      "Artículo 72."
     ]
   ],
   "ajuar": [
@@ -14079,6 +14169,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title1",
       "art-14",
       "Artículo 14. Instrucción del procedimiento."
+    ],
+    [
+      "BOE-A-2015-11431",
+      "title2",
+      "art-4",
+      "Artículo 4. La dimensión local de la política de empleo"
     ]
   ],
   "ajustandolo": [

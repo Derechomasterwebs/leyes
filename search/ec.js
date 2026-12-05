@@ -8217,6 +8217,18 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-4",
       "Artículo 4. Producción de patata de siembra."
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2015-8146",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
     ]
   ],
   "ecologicos": [
@@ -9257,6 +9269,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-9",
       "Artículo 9. Plazos de la acción de restitución."
+    ],
+    [
+      "BOE-A-2015-10727",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
+      "Artículo único. Modificación de la Ley 1/2000, de 7 de "
     ]
   ],
   "eclesiastica": [
@@ -9975,6 +9993,72 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title2",
       "art-3",
       "Artículo 3. Requisitos de seguridad y medio ambiente pa"
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title3",
+      "art-9",
+      "Artículo 9. Disposiciones generales sobre la evaluación"
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title3",
+      "art-10",
+      "Artículo 10. Elementos de calidad para la clasificación"
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title3",
+      "art-11",
+      "Artículo 11. Elementos de calidad para la clasificación"
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title3",
+      "art-12",
+      "Artículo 12. Elementos de calidad para la clasificación"
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title3",
+      "art-13",
+      "Artículo 13. Elementos de calidad para la clasificación"
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title3",
+      "art-14",
+      "Artículo 14. Condiciones de referencia, límites de clas"
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title3",
+      "art-15",
+      "Artículo 15. Procedimiento para la evaluación del estad"
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title3",
+      "art-16",
+      "Artículo 16. Especificaciones técnicas para el seguimie"
     ]
   ],
   "economizando": [
@@ -10443,6 +10527,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title5",
       "art-38",
       "Artículo 38. Competencia."
+    ],
+    [
+      "BOE-A-2015-10491",
+      "title3",
+      "art-10",
+      "Artículo 10. Vocales."
     ]
   ],
   "ecosistemicos": [
@@ -11257,6 +11347,18 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title4",
       "art-9",
       "Artículo 9. Seguimiento de los efectos de la contaminac"
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "ecr": [
@@ -11857,6 +11959,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title4",
       "art-22",
       "Artículo 22."
+    ],
+    [
+      "BOE-A-2015-12047",
+      "title3",
+      "art-6",
+      "Artículo 6. Pruebas relativas al grado de integración e"
     ]
   ],
   "ecoturismo": [
@@ -11927,6 +12035,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title7",
       "art-76",
       "Artículo 76. Cesión de rendimientos recaudatorios del I"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title7",
+      "art-85",
+      "Artículo 85. Cesión de rendimientos recaudatorios del I"
     ]
   ],
   "ecivam": [
@@ -11983,6 +12097,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title7",
       "art-77",
       "Artículo 77. Cesión de la recaudación líquida del Impue"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title7",
+      "art-86",
+      "Artículo 86. Cesión de la recaudación líquida del Impue"
     ]
   ],
   "eciiee": [
@@ -12207,6 +12327,30 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title7",
       "art-87",
       "Artículo 87. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title7",
+      "art-87",
+      "Artículo 87. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title7",
+      "art-88",
+      "Artículo 88. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title7",
+      "art-95",
+      "Artículo 95. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title7",
+      "art-96",
+      "Artículo 96. Cesión de la recaudación líquida por Impue"
     ]
   ],
   "ecirpfp": [
@@ -12263,6 +12407,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title7",
       "art-84",
       "Artículo 84. Cesión de rendimientos recaudatorios del I"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title7",
+      "art-93",
+      "Artículo 93. Cesión de rendimientos recaudatorios del I"
     ]
   ],
   "ecivap": [
@@ -12319,6 +12469,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title7",
       "art-85",
       "Artículo 85. Cesión de la recaudación líquida del Impue"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title7",
+      "art-94",
+      "Artículo 94. Cesión de la recaudación líquida del Impue"
     ]
   ],
   "ecd": [
@@ -12483,6 +12639,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title2",
       "art-3",
       "Artículo 3. Plan de restauración: requisitos generales "
+    ],
+    [
+      "BOE-A-2015-11268",
+      "title1",
+      "art-4",
+      "Artículo 4. Evaluación de peligros de accidente grave p"
     ]
   ],
   "ecm": [
@@ -13083,6 +13245,18 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title26",
       "art-8-5",
       "Artículo 8. Cimentaciones."
+    ],
+    [
+      "BOE-A-2015-11729",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-2015-12047",
+      "title3",
+      "art-6",
+      "Artículo 6. Pruebas relativas al grado de integración e"
     ]
   ],
   "ecogeograficos": [
@@ -13113,6 +13287,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title3",
       "art-31",
       "Artículo 31. Certificado de idoneidad y puesta en march"
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title2",
+      "art-6",
+      "Artículo 6. Entidades colaboradoras de la Administració"
     ]
   ]
 };

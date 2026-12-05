@@ -4635,6 +4635,18 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title4",
       "art-66",
       "Artículo 66. Concesión de autorización de establecimien"
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title3",
+      "art-26",
+      "Artículo 26. Autorizaciones de establecimiento de talle"
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title4",
+      "art-73",
+      "Artículo 73. Autorización de un depósito de productos t"
     ]
   ],
   "ulteriores": [
@@ -5267,6 +5279,30 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title1",
       "art-11",
       "Artículo 11. Documentación a presentar."
+    ],
+    [
+      "BOE-A-2015-12893",
+      "title2",
+      "art-11",
+      "Artículo 11. Obligaciones de los gestores de aeródromos"
+    ],
+    [
+      "BOE-A-2015-12893",
+      "title5",
+      "art-29",
+      "Artículo 29. Vigencia."
+    ],
+    [
+      "BOE-A-2015-10725",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
+      "Artículo único. Modificación de la Ley de Enjuiciamient"
+    ],
+    [
+      "BOE-A-2015-8469",
+      "title2",
+      "art-10",
+      "Artículo 10. Modificación de la Ley 10/2012, de 20 de n"
     ]
   ],
   "ultimaran": [
@@ -5487,6 +5523,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title5",
       "art-27",
       "Artículo 27. Información anual al punto de contacto úni"
+    ],
+    [
+      "BOE-A-2015-10725",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
+      "Artículo único. Modificación de la Ley de Enjuiciamient"
     ]
   ],
   "ultimacion": [
@@ -6085,6 +6127,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title4",
       "art-68",
       "Artículo 68. Caducidad de las autorizaciones."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title4",
+      "art-75",
+      "Artículo 75. Caducidad de las autorizaciones."
     ]
   ],
   "ultraperiferica": [
@@ -6363,6 +6411,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title1",
       "art-5",
       "Artículo 5. Ayuda de la Unión para el suministro y la d"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title7",
+      "art-114",
+      "Artículo 114. Fondos de Compensación Interterritorial."
     ]
   ],
   "ultrarrapida": [
@@ -7097,6 +7151,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-12893",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "ulm": [
@@ -7335,6 +7395,22 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title6",
       "art-9-5",
       "Artículo 9. Inspección visual."
+    ]
+  ],
+  "ultrajare": [
+    [
+      "BOE-A-2015-11070",
+      "title4",
+      "art-36",
+      "Artículo 36."
+    ]
+  ],
+  "ultrajaren": [
+    [
+      "BOE-A-2015-11070",
+      "title5",
+      "art-38",
+      "Artículo 38."
     ]
   ]
 };

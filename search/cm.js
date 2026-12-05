@@ -169,6 +169,18 @@ window.BOE_SEARCH_SHARDS["cm"] = {
       "title1",
       "art-9",
       "Artículo 9. Garantía."
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title4",
+      "art-22",
+      "Artículo 22. Empleo de matrices complementarias."
     ]
   ],
   "cmc": [

@@ -3595,6 +3595,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-10",
       "Artículo 10. Vicepresidencia."
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
     ]
   ],
   "ejercera": [
@@ -11419,6 +11425,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title17",
       "art-2-13",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title4",
+      "art-34",
+      "Artículo 34."
+    ],
+    [
+      "BOE-A-2015-10143",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
+      "Artículo único. Modificación de la Ley 58/2003, de 17 d"
     ]
   ],
   "ejecutar": [
@@ -12781,6 +12799,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title10",
       "art-47",
       "Artículo 47. Almacenamiento de líquidos de la subclase "
+    ],
+    [
+      "BOE-A-2015-11431",
+      "title3",
+      "art-10",
+      "Artículo 10. Estrategia Española de Activación para el "
+    ],
+    [
+      "BOE-A-2015-11431",
+      "title5",
+      "art-36",
+      "Artículo 36. Concepto de las políticas activas de emple"
+    ],
+    [
+      "BOE-A-2015-11431",
+      "title5",
+      "art-38",
+      "Artículo 38. Desarrollo de las políticas activas de emp"
     ]
   ],
   "eje": [
@@ -13113,6 +13149,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-12",
       "Artículo 12. Formulación de solicitudes y documentación"
+    ],
+    [
+      "BOE-A-2015-11431",
+      "title3",
+      "art-10",
+      "Artículo 10. Estrategia Española de Activación para el "
     ]
   ],
   "ejecutiva": [
@@ -20619,6 +20661,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title8",
       "art-106",
       "Artículo 106. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title8",
+      "art-115",
+      "Artículo 115. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "ejercitarse": [
@@ -21637,6 +21685,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-16",
       "Artículo 16. Votación."
+    ],
+    [
+      "BOE-A-2015-11071",
+      "title1",
+      "art-9",
+      "Artículo 9. Transmisión de acciones y participaciones e"
+    ],
+    [
+      "BOE-A-2015-11071",
+      "title1",
+      "art-16",
+      "Artículo 16. Separación y exclusión de socios."
     ]
   ],
   "ejercerlos": [
@@ -22435,6 +22495,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-17",
       "Artículo 17. Modificación de las condiciones de ejecuci"
+    ],
+    [
+      "BOE-A-2015-11431",
+      "title3",
+      "art-18",
+      "Artículo 18. Competencias."
+    ],
+    [
+      "BOE-A-2015-11545",
+      "title2",
+      "art-10",
+      "Artículo 10. Procesos relativos a contratos de trabajo."
+    ],
+    [
+      "BOE-A-2015-10491",
+      "title4",
+      "art-22",
+      "Artículo 22. Procedimiento."
     ]
   ],
   "ejecutivos": [
@@ -24823,6 +24901,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
       "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2015-11071",
+      "title1",
+      "art-9",
+      "Artículo 9. Transmisión de acciones y participaciones e"
     ]
   ],
   "ejemplo": [
@@ -26911,6 +26995,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title11",
       "art-185",
       "Artículo 185. Competencias."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title11",
+      "art-202",
+      "Artículo 202. Competencias."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title6",
+      "art-64",
+      "Artículo 64. Régimen transitorio de la reducción de ing"
+    ],
+    [
+      "BOE-A-2015-11071",
+      "title1",
+      "art-10",
+      "Artículo 10. Transmisión «mortis causa» de acciones o p"
     ]
   ],
   "ejecutoriedad": [
@@ -28779,6 +28881,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-12",
       "Artículo 12. Obligaciones de las empresas instaladoras."
+    ],
+    [
+      "BOE-A-2015-12052",
+      "title1",
+      "art-16",
+      "Artículo 16. Solicitudes de pago y documentación a pres"
     ]
   ],
   "ejecutado": [
@@ -31119,6 +31227,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-3",
       "Artículo 3. Devolución de ingresos de naturaleza públic"
+    ],
+    [
+      "BOE-A-2015-10725",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
+      "Artículo único. Modificación de la Ley de Enjuiciamient"
     ]
   ],
   "ejecutarla": [
@@ -31369,6 +31483,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-41",
       "Artículo 41. Guías y Directrices del Consejo Superior d"
+    ],
+    [
+      "BOE-A-2015-12568",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "ejecutase": [
@@ -31859,6 +31979,36 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-7",
       "Artículo 7. Acciones del Programa Nacional."
+    ],
+    [
+      "BOE-A-2015-10727",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
+      "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2015-10304",
+      "title4",
+      "art-36",
+      "Artículo 36. Ejecución de las resoluciones."
+    ],
+    [
+      "BOE-A-2015-8564",
+      "title1",
+      "art-3",
+      "Artículo 3. Principio general favorable de cooperación."
+    ],
+    [
+      "BOE-A-2015-8564",
+      "title2",
+      "art-13",
+      "Artículo 13. Procedimiento de ejecución."
+    ],
+    [
+      "BOE-A-2015-8564",
+      "title6",
+      "art-51",
+      "Artículo 51. Ejecución de transacciones judiciales."
     ]
   ],
   "ejecutarlas": [
@@ -32691,6 +32841,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-12999",
+      "title3",
+      "art-19",
+      "Artículo 19. Sustituciones y autorizaciones de los prof"
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title1",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "ejerciendolos": [
@@ -33325,6 +33487,48 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-14",
       "Artículo 14. Normas armonizadas y documentos normativos"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title3",
+      "art-34",
+      "Artículo 34. Contratación de personal laboral con cargo"
+    ],
+    [
+      "BOE-A-2015-11431",
+      "title3",
+      "art-24",
+      "Artículo 24. Fondo de políticas de empleo."
+    ],
+    [
+      "BOE-A-2015-11545",
+      "title6",
+      "art-36",
+      "Artículo 36. Personal propio de las organizaciones inte"
+    ],
+    [
+      "BOE-A-2015-10727",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
+      "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2015-9607",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-general-de-la-ley",
+      "Artículo único. Modificación del Reglamento general de "
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2015-8146",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
     ]
   ],
   "ejercitadas": [
@@ -33567,6 +33771,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
       "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2015-10727",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
+      "Artículo único. Modificación de la Ley 1/2000, de 7 de "
     ]
   ],
   "ejercio": [
@@ -33937,6 +34147,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "articulo-tercero-modificacion-de-la-ley-15-2007-de-3-de-juli",
       "Artículo tercero. Modificación de la Ley 15/2007, de 3 "
+    ],
+    [
+      "BOE-A-2015-10726",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
+      "Artículo único. Modificación de la Ley de Enjuiciamient"
+    ],
+    [
+      "BOE-A-2015-8469",
+      "title2",
+      "art-10",
+      "Artículo 10. Modificación de la Ley 10/2012, de 20 de n"
     ]
   ],
   "ejerciten": [
@@ -34401,6 +34623,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title8",
       "art-106",
       "Artículo 106. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title8",
+      "art-115",
+      "Artículo 115. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2015-10727",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
+      "Artículo único. Modificación de la Ley 1/2000, de 7 de "
     ]
   ],
   "ejercerlo": [
@@ -34501,6 +34735,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
       "Artículo único. Modificación de la Ley 21/2013, de 9 de"
+    ],
+    [
+      "BOE-A-2015-8564",
+      "title6",
+      "art-50",
+      "Artículo 50. Ejecución."
+    ],
+    [
+      "BOE-A-2015-8564",
+      "title6",
+      "art-56",
+      "Artículo 56. Ejecución de documentos públicos extranjer"
     ]
   ],
   "ejecutoria": [
@@ -34863,6 +35109,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-20",
       "Artículo 20. Desafectación de los bienes inmuebles."
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
     ]
   ],
   "ejemplaridad": [
@@ -36013,6 +36265,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-2",
       "Artículo 2. Derechos de las víctimas."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title6",
+      "art-64",
+      "Artículo 64. Régimen transitorio de la reducción de ing"
     ]
   ],
   "ejecutoriados": [
@@ -36089,6 +36347,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title2",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "ejecutaba": [
@@ -36923,6 +37187,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title15",
       "art-25-2",
       "Artículo 25. Operación, mantenimiento y revisiones peri"
+    ],
+    [
+      "BOE-A-2015-10727",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
+      "Artículo único. Modificación de la Ley 1/2000, de 7 de "
     ]
   ],
   "ejerciera": [
@@ -36985,6 +37255,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-49",
       "Artículo 49. Recursos contra las resoluciones del Comit"
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title7",
+      "art-70",
+      "Artículo 70."
     ]
   ],
   "ejercitados": [
@@ -37111,6 +37387,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title35",
       "art-596",
       "Artículo 596."
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title4",
+      "art-24",
+      "Artículo 24."
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title5",
+      "art-42",
+      "Artículo 42."
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title7",
+      "art-75",
+      "Artículo 75."
     ]
   ],
   "ejecutantes": [
@@ -37377,6 +37671,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title13",
       "art-75",
       "Artículo 75. Obligación de transparencia."
+    ],
+    [
+      "BOE-A-2015-10727",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
+      "Artículo único. Modificación de la Ley 1/2000, de 7 de "
     ]
   ],
   "ejecutorio": [
@@ -37599,6 +37899,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-4",
       "Artículo 4. Composición."
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title5",
+      "art-38",
+      "Artículo 38."
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title5",
+      "art-39",
+      "Artículo 39."
     ]
   ],
   "ejerciere": [
@@ -37667,6 +37979,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-53",
       "Artículo 53. Competencia, legitimación y postulación."
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title4",
+      "art-24",
+      "Artículo 24."
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title7",
+      "art-51",
+      "Artículo 51."
     ]
   ],
   "ejercitables": [
@@ -38557,6 +38881,36 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-55",
       "Artículo 55. Funcionamiento de las fábricas de explosiv"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-2015-11545",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-11426",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-11426",
+      "title2",
+      "art-3",
+      "Artículo 3. Inventario de aeronaves y sistemas aéreos m"
+    ],
+    [
+      "BOE-A-2015-11426",
+      "title6",
+      "art-24",
+      "Artículo 24. Aprobación de las modificaciones menores d"
     ]
   ],
   "ejercieren": [
@@ -39789,6 +40143,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-30",
       "Artículo 30. Régimen de cobranza y garantías."
+    ],
+    [
+      "BOE-A-2015-8564",
+      "title6",
+      "art-56",
+      "Artículo 56. Ejecución de documentos públicos extranjer"
     ]
   ],
   "ejercitable": [

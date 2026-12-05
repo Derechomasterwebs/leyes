@@ -22473,6 +22473,36 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-16",
       "Artículo 16. Financiación."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title1",
+      "art-13",
+      "Artículo 13. De la Seguridad Social."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title7",
+      "art-114",
+      "Artículo 114. Fondos de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-2015-11431",
+      "title3",
+      "art-24",
+      "Artículo 24. Fondo de políticas de empleo."
+    ],
+    [
+      "BOE-A-2015-7455",
+      "title4",
+      "art-8",
+      "Artículo 8. Umbrales de renta familiar."
+    ],
+    [
+      "BOE-A-2015-8469",
+      "title2",
+      "art-8",
+      "Artículo 8. Mínimo exento de cotización a la Seguridad "
     ]
   ],
   "financieros": [
@@ -35859,6 +35889,54 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-7",
       "Artículo 7. Presentación de documentación."
+    ],
+    [
+      "BOE-A-2015-12999",
+      "title3",
+      "art-17",
+      "Artículo 17. Operativa funcional del sistema en las pre"
+    ],
+    [
+      "BOE-A-2015-12999",
+      "title3",
+      "art-19",
+      "Artículo 19. Sustituciones y autorizaciones de los prof"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title6",
+      "art-80",
+      "Artículo 80. Prestaciones patrimoniales de carácter púb"
+    ],
+    [
+      "BOE-A-2015-11426",
+      "title2",
+      "art-2",
+      "Artículo 2. Clases de certificados."
+    ],
+    [
+      "BOE-A-2015-11426",
+      "title10",
+      "art-40",
+      "Artículo 40. Expedición y renovación de los certificado"
+    ],
+    [
+      "BOE-A-2015-11429",
+      "title4",
+      "art-43",
+      "Artículo 43. Documentos que deben adjuntarse a la solic"
+    ],
+    [
+      "BOE-A-2015-11429",
+      "title4",
+      "art-45",
+      "Artículo 45. Documentos que deben adjuntarse a la solic"
+    ],
+    [
+      "BOE-A-2015-10304",
+      "title4",
+      "art-12",
+      "Artículo 12. Lengua de los procedimientos que competen "
     ]
   ],
   "fileteado": [
@@ -36417,6 +36495,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title11",
       "art-48",
       "Artículo 48. Procedimiento para la publicación de un es"
+    ],
+    [
+      "BOE-A-2015-10725",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
+      "Artículo único. Modificación de la Ley de Enjuiciamient"
+    ],
+    [
+      "BOE-A-2015-10143",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
+      "Artículo único. Modificación de la Ley 58/2003, de 17 d"
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title4",
+      "art-24",
+      "Artículo 24. Análisis de tendencias a largo plazo en se"
     ]
   ],
   "fijan": [
@@ -40309,6 +40405,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-23",
       "Artículo 23. Normas generales de las evaluaciones para "
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title8",
+      "art-115",
+      "Artículo 115. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2015-10143",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
+      "Artículo único. Modificación de la Ley 58/2003, de 17 d"
     ]
   ],
   "firmeza": [
@@ -45771,6 +45879,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "articulo-tercero-modificacion-del-real-decreto-1159-2010-de-",
       "Artículo tercero. Modificación del Real Decreto 1159/20"
+    ],
+    [
+      "BOE-A-2015-10727",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
+      "Artículo único. Modificación de la Ley 1/2000, de 7 de "
     ]
   ],
   "finalizado": [
@@ -48009,6 +48123,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-3",
       "Artículo 3. Trazabilidad, exactitud e incertidumbre de "
+    ],
+    [
+      "BOE-A-2015-10304",
+      "title4",
+      "art-24",
+      "Artículo 24. Casos especiales de legitimación."
+    ],
+    [
+      "BOE-A-2015-8643",
+      "title2",
+      "art-18",
+      "Artículo 18. Solicitud de anotación y documentación que"
     ]
   ],
   "firmado": [
@@ -51143,6 +51269,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-11",
       "Artículo 11. Tarjeta del centro técnico."
+    ],
+    [
+      "BOE-A-2015-10727",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
+      "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2015-10304",
+      "title3",
+      "art-9",
+      "Artículo 9. Actas de las sesiones."
     ]
   ],
   "fijo": [
@@ -54093,6 +54231,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-20",
       "Artículo 20. Reparadores."
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title3",
+      "art-18",
+      "Artículo 18."
+    ],
+    [
+      "BOE-A-2015-10143",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
+      "Artículo único. Modificación de la Ley 58/2003, de 17 d"
     ]
   ],
   "finalice": [
@@ -55671,6 +55821,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-67",
       "Artículo 67. Certificado de idoneidad y puesta en march"
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title3",
+      "art-31",
+      "Artículo 31. Certificado de idoneidad y puesta en march"
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title4",
+      "art-74",
+      "Artículo 74. Certificado de idoneidad y puesta en march"
     ]
   ],
   "finiquito": [
@@ -55903,6 +56065,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-30",
       "Artículo 30. Recursos económicos del Consejo General."
+    ],
+    [
+      "BOE-A-2015-11725",
+      "title4",
+      "art-33",
+      "Artículo 33. Cuenta de Garantías para operar en el Sist"
     ]
   ],
   "finalizo": [
@@ -56705,6 +56873,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title6",
       "art-24",
       "Artículo 24. De la Tesorería."
+    ],
+    [
+      "BOE-A-2015-12047",
+      "title3",
+      "art-5",
+      "Artículo 5. Requisitos y documentación."
+    ],
+    [
+      "BOE-A-2015-8643",
+      "title2",
+      "art-14",
+      "Artículo 14. Inscripción de la identidad de los titular"
     ]
   ],
   "finaliza": [
@@ -58091,6 +58271,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-13",
       "Artículo 13. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title2",
+      "art-14",
+      "Artículo 14. Módulo económico de distribución de fondos"
     ]
   ],
   "ficheros": [
@@ -60215,6 +60401,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-5",
       "Artículo 5. Pesaje, clasificación y marcado."
+    ],
+    [
+      "BOE-A-2015-11268",
+      "title1",
+      "art-21",
+      "Artículo 21. Inspecciones."
     ]
   ],
   "financieramente": [
@@ -60765,6 +60957,36 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-3",
       "Artículo 3. Trazabilidad, exactitud e incertidumbre de "
+    ],
+    [
+      "BOE-A-2015-12999",
+      "title1",
+      "art-6",
+      "Artículo 6. Formas de identificación y autenticación."
+    ],
+    [
+      "BOE-A-2015-12047",
+      "title3",
+      "art-7",
+      "Artículo 7. Convenios de habilitación para la presentac"
+    ],
+    [
+      "BOE-A-2015-12052",
+      "title1",
+      "art-11",
+      "Artículo 11. Documentación que acompañe a la solicitud."
+    ],
+    [
+      "BOE-A-2015-11426",
+      "title2",
+      "art-2",
+      "Artículo 2. Clases de certificados."
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title5",
+      "art-30",
+      "Artículo 30. Sistema de información sobre el estado y c"
     ]
   ],
   "fiscalizacion": [
@@ -62109,6 +62331,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title7",
       "art-105",
       "Artículo 105. Fondos de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title7",
+      "art-114",
+      "Artículo 114. Fondos de Compensación Interterritorial."
     ]
   ],
   "financie": [
@@ -62743,6 +62971,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-13",
       "Artículo 13. Actas de las reuniones."
+    ],
+    [
+      "BOE-A-2015-10727",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
+      "Artículo único. Modificación de la Ley 1/2000, de 7 de "
     ]
   ],
   "fiscalizador": [
@@ -63189,6 +63423,30 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-8",
       "Artículo 8. Obligaciones de los miembros y los socios d"
+    ],
+    [
+      "BOE-A-2015-12399",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2015-12399",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligación de información."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title6",
+      "art-73",
+      "Artículo 73. Régimen transitorio aplicable a los tipos "
+    ],
+    [
+      "BOE-A-2015-10143",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
+      "Artículo único. Modificación de la Ley 58/2003, de 17 d"
     ]
   ],
   "figuras": [
@@ -63881,6 +64139,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-13-bis",
       "Artículo 13 bis. Extensión de normas de organizaciones "
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2015-8146",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
     ]
   ],
   "fiscalia": [
@@ -65319,6 +65589,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-41",
       "Artículo 41. Del Tesorero."
+    ],
+    [
+      "BOE-A-2015-11725",
+      "title5",
+      "art-52",
+      "Artículo 52. Fianzas a constituir por el ganador del pr"
     ]
   ],
   "firman": [
@@ -66389,6 +66665,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-5",
       "Artículo 5. Certificado de nacionalidad española."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title5",
+      "art-116",
+      "Artículo 116. Hoja de datos de seguridad."
+    ],
+    [
+      "BOE-A-2015-8643",
+      "title3",
+      "art-27",
+      "Artículo 27. Fichas registrales."
+    ],
+    [
+      "BOE-A-2015-8643",
+      "title4",
+      "art-31",
+      "Artículo 31. Certificaciones."
     ]
   ],
   "fichas": [
@@ -66853,6 +67147,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-4",
       "Artículo 4. Producción de patata de siembra."
+    ],
+    [
+      "BOE-A-2015-8643",
+      "title3",
+      "art-27",
+      "Artículo 27. Fichas registrales."
     ]
   ],
   "finalizados": [
@@ -70145,6 +70445,30 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-16",
       "Artículo 16. Obligaciones de los beneficiarios."
+    ],
+    [
+      "BOE-A-2015-12051",
+      "title1",
+      "art-16",
+      "Artículo 16. Obligaciones de los beneficiarios."
+    ],
+    [
+      "BOE-A-2015-12052",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2015-12052",
+      "title1",
+      "art-11",
+      "Artículo 11. Documentación que acompañe a la solicitud."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title5",
+      "art-51",
+      "Artículo 51. Importe de los Avales del Estado."
     ]
   ],
   "figurando": [
@@ -70357,6 +70681,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-5",
       "Artículo 5. Precintado de la patata de siembra."
+    ],
+    [
+      "BOE-A-2015-10143",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
+      "Artículo único. Modificación de la Ley 58/2003, de 17 d"
     ]
   ],
   "fidelizacion": [
@@ -71635,6 +71965,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
       "Artículo único. Modificación de la Ley Orgánica 3/2013,"
+    ],
+    [
+      "BOE-A-2015-10143",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
+      "Artículo único. Modificación de la Ley 58/2003, de 17 d"
     ]
   ],
   "fisicamente": [
@@ -71991,6 +72327,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title16",
       "art-2-12",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-12047",
+      "title3",
+      "art-10",
+      "Artículo 10. Subsanación y mejora de la solicitud."
     ]
   ],
   "financien": [
@@ -72689,6 +73031,36 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-25",
       "Artículo 25. Obligaciones generales de los beneficiario"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title4",
+      "art-41",
+      "Artículo 41. Pensiones no revalorizables."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title5",
+      "art-48",
+      "Artículo 48. Operaciones de crédito autorizadas a organ"
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2015-8146",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
     ]
   ],
   "figurase": [
@@ -75407,6 +75779,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-12052",
+      "title1",
+      "art-11",
+      "Artículo 11. Documentación que acompañe a la solicitud."
     ]
   ],
   "finca": [
@@ -77599,6 +77977,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificaciones de la Ley 27/2014, de 27 de "
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title6",
+      "art-62",
+      "Artículo 62. Reducción de las rentas procedentes de det"
     ]
   ],
   "firmadas": [
@@ -78153,6 +78537,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-2",
       "Artículo 2. Cumplimentación y presentación de la solici"
+    ],
+    [
+      "BOE-A-2015-11426",
+      "title9",
+      "art-37",
+      "Artículo 37. Documentación exigida para el refrendo del"
+    ],
+    [
+      "BOE-A-2015-10491",
+      "title4",
+      "art-24",
+      "Artículo 24. Enmiendas."
     ]
   ],
   "filatelico": [
@@ -80025,6 +80421,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "articulo-sexto-modificacion-de-la-ley-20-2011-de-21-de-julio",
       "Artículo sexto. Modificación de la Ley 20/2011, de 21 d"
+    ],
+    [
+      "BOE-A-2015-10727",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
+      "Artículo único. Modificación de la Ley 1/2000, de 7 de "
     ]
   ],
   "finalizadora": [
@@ -80607,6 +81009,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-27",
       "Artículo 27. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title3",
+      "art-28",
+      "Artículo 28. Retribuciones de los miembros de las Carre"
     ]
   ],
   "finalizare": [
@@ -80839,6 +81247,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-22",
       "Artículo 22. Deberes de los colegiados."
+    ],
+    [
+      "BOE-A-2015-12047",
+      "title3",
+      "art-12",
+      "Artículo 12. Eficacia de la resolución."
+    ],
+    [
+      "BOE-A-2015-12047",
+      "title3",
+      "art-13",
+      "Artículo 13. Juramento o promesa."
     ]
   ],
   "ficticios": [
@@ -81541,6 +81961,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-18",
       "Artículo 18. Anticipos de pagos."
+    ],
+    [
+      "BOE-A-2015-10727",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
+      "Artículo único. Modificación de la Ley 1/2000, de 7 de "
     ]
   ],
   "fiscalizar": [
@@ -82413,6 +82839,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "articulo-segundo-modificacion-de-la-ley-10-2010-de-28-de-abr",
       "Artículo segundo. Modificación de la Ley 10/2010, de 28"
+    ],
+    [
+      "BOE-A-2015-11545",
+      "title2",
+      "art-12",
+      "Artículo 12. Procesos relativos a la determinación de d"
     ]
   ],
   "figurados": [
@@ -83113,6 +83545,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-20",
       "Artículo 20. Cubetos de retención."
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title4",
+      "art-24",
+      "Artículo 24."
     ]
   ],
   "fiscalizados": [
@@ -83181,6 +83619,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-19",
       "Artículo 19. Contenido de las comprobaciones."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title5",
+      "art-55",
+      "Artículo 55. Fondo de Cooperación para la Promoción del"
     ]
   ],
   "fiscalizaciones": [
@@ -83631,6 +84075,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-2015-10727",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
+      "Artículo único. Modificación de la Ley 1/2000, de 7 de "
     ]
   ],
   "filmaciones": [
@@ -83669,6 +84119,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-2015-10727",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
+      "Artículo único. Modificación de la Ley 1/2000, de 7 de "
     ]
   ],
   "fiadores": [
@@ -84207,6 +84663,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-11729",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
     ]
   ],
   "fina": [
@@ -84833,6 +85295,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-1",
       "Artículo 1. Especies sujetas al Reglamento técnico."
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
     ]
   ],
   "fitopatologia": [
@@ -85023,6 +85491,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-12",
       "Artículo 12. De la Seguridad Social."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title1",
+      "art-13",
+      "Artículo 13. De la Seguridad Social."
     ]
   ],
   "fisionables": [
@@ -87223,6 +87697,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-56",
       "Artículo 56. Fondo para la Internacionalización de la E"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title5",
+      "art-57",
+      "Artículo 57. Fondo para la Internacionalización de la e"
     ]
   ],
   "fiex": [
@@ -87893,6 +88373,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-15",
       "Artículo 15. Ejecución."
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title4",
+      "art-28",
+      "Artículo 28. Actualización del inventario de emisiones,"
     ]
   ],
   "film": [
@@ -88241,6 +88727,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title6",
       "art-58",
       "Artículo 58."
+    ],
+    [
+      "BOE-A-2015-12047",
+      "title3",
+      "art-5",
+      "Artículo 5. Requisitos y documentación."
     ]
   ],
   "firmando": [
@@ -89381,6 +89873,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-55",
       "Artículo 55. Reintroducción de especies silvestres autó"
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
     ]
   ],
   "fid": [
@@ -90867,6 +91365,54 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title6",
       "art-66",
       "Artículo 66. Equipamiento en relación con los efluentes"
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title3",
+      "art-10",
+      "Artículo 10. Elementos de calidad para la clasificación"
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title3",
+      "art-11",
+      "Artículo 11. Elementos de calidad para la clasificación"
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title3",
+      "art-12",
+      "Artículo 12. Elementos de calidad para la clasificación"
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title3",
+      "art-13",
+      "Artículo 13. Elementos de calidad para la clasificación"
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title3",
+      "art-14",
+      "Artículo 14. Condiciones de referencia, límites de clas"
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title3",
+      "art-15",
+      "Artículo 15. Procedimiento para la evaluación del estad"
     ]
   ],
   "figatells": [
@@ -91057,6 +91603,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-91",
       "Artículo 91. Polvorines auxiliares asociados a fábricas"
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title4",
+      "art-83",
+      "Artículo 83. Almacenes de productos terminados."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title4",
+      "art-98",
+      "Artículo 98. Almacenes auxiliares asociados a talleres."
     ]
   ],
   "fig": [
@@ -91087,6 +91645,26 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-44",
       "Artículo 44. Requisitos para la concesión de permisos o"
+    ]
+  ],
+  "fitoplancton": [
+    [
+      "BOE-A-2015-9806",
+      "title3",
+      "art-11",
+      "Artículo 11. Elementos de calidad para la clasificación"
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title3",
+      "art-12",
+      "Artículo 12. Elementos de calidad para la clasificación"
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title3",
+      "art-13",
+      "Artículo 13. Elementos de calidad para la clasificación"
     ]
   ]
 };

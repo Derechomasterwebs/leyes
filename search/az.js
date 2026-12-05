@@ -647,6 +647,12 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title2",
       "art-5",
       "Artículo 5. Inspección de la realización de las auditor"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title6",
+      "art-74",
+      "Artículo 74. Tasas."
     ]
   ],
   "azucares": [
@@ -1155,6 +1161,18 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title1",
       "art-6",
       "Artículo 6. Descripción de la condecoración correspondi"
+    ],
+    [
+      "BOE-A-2015-11729",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-2015-11164",
+      "title1",
+      "art-4",
+      "Artículo 4. Medidas y accesorios de la bandera de Españ"
     ]
   ],
   "azudes": [
@@ -1587,6 +1605,12 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title7",
       "art-31",
       "Artículo 31. Insignias."
+    ],
+    [
+      "BOE-A-2015-11729",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
     ]
   ],
   "azoteas": [

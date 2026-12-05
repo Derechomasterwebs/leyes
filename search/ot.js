@@ -4555,6 +4555,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title4",
       "art-34",
       "Artículo 34. Disposiciones generales y trámites previos"
+    ],
+    [
+      "BOE-A-2015-11431",
+      "title5",
+      "art-40",
+      "Artículo 40. Sistema de formación profesional para el e"
     ]
   ],
   "otorgados": [
@@ -10543,6 +10549,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
       "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2015-11071",
+      "title1",
+      "art-2",
+      "Artículo 2. Competencia administrativa."
     ]
   ],
   "otorgaran": [
@@ -11385,6 +11397,18 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "art-2",
       "Artículo 2. Características y compatibilidad de las sub"
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title4",
+      "art-70",
+      "Artículo 70. Modificaciones materiales."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title6",
+      "art-75",
+      "Artículo 75. Tasa por reserva del dominio público radio"
     ]
   ],
   "otorgarlos": [
@@ -12467,6 +12491,18 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "art-9",
       "Artículo 9. Competencias específicas en materia de modi"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-2015-11545",
+      "title5",
+      "art-33",
+      "Artículo 33. Estatuto de las Fuerzas Armadas visitantes"
     ]
   ],
   "otpce": [
@@ -12811,6 +12847,18 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title3",
       "art-7",
       "Artículo 7. Información mínima relativa a obras civiles"
+    ],
+    [
+      "BOE-A-2015-11071",
+      "title1",
+      "art-5",
+      "Artículo 5. Capital social. Clases de acciones y partic"
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
     ]
   ],
   "otorgaren": [
@@ -13021,6 +13069,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title3",
       "art-8",
       "Artículo 8. Autoridades competentes."
+    ],
+    [
+      "BOE-A-2015-12051",
+      "title1",
+      "art-9",
+      "Artículo 9. Criterios de otorgamiento y ponderación."
     ]
   ],
   "otc": [

@@ -253,6 +253,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title5",
       "art-19",
       "Artículo 19. Materialización del pago."
+    ],
+    [
+      "BOE-A-2015-11431",
+      "title5",
+      "art-40",
+      "Artículo 40. Sistema de formación profesional para el e"
     ]
   ],
   "cheques": [
@@ -733,6 +739,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title9",
       "art-32",
       "Artículo 32. Reglas y condiciones para la colocación de"
+    ],
+    [
+      "BOE-A-2015-8146",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
     ]
   ],
   "chocolaterias": [
@@ -1037,6 +1049,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title4",
+      "art-83",
+      "Artículo 83. Almacenes de productos terminados."
     ]
   ],
   "chocolate": [
@@ -1633,6 +1651,18 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title3",
+      "art-46",
+      "Artículo 46. Personal, señalización y locales de trabaj"
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title3",
+      "art-58",
+      "Artículo 58. Personal y edificios del taller."
     ]
   ],
   "choque": [
@@ -1701,6 +1731,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title5",
       "art-101",
       "Artículo 101. Frases obligatorias."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title5",
+      "art-109",
+      "Artículo 109. Frases obligatorias."
     ]
   ],
   "chera": [
@@ -2943,6 +2979,14 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title1",
       "art-6",
       "Artículo 6. Solicitudes."
+    ]
+  ],
+  "chile": [
+    [
+      "BOE-A-2015-12047",
+      "title3",
+      "art-6",
+      "Artículo 6. Pruebas relativas al grado de integración e"
     ]
   ]
 };

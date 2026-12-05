@@ -61,6 +61,12 @@ window.BOE_SEARCH_SHARDS["46"] = {
       "title1",
       "art-9",
       "Artículo 9. Competencias específicas en materia de modi"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title1",
+      "art-9",
+      "Artículo 9. Créditos vinculantes."
     ]
   ],
   "463b": [
@@ -153,6 +159,18 @@ window.BOE_SEARCH_SHARDS["46"] = {
       "title1",
       "art-8",
       "Artículo 8. Créditos vinculantes."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title1",
+      "art-9",
+      "Artículo 9. Créditos vinculantes."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencias específicas en materia de mod"
     ]
   ],
   "467f": [
@@ -255,6 +273,18 @@ window.BOE_SEARCH_SHARDS["46"] = {
       "title4",
       "art-64",
       "Artículo 64. Concesión de créditos extraordinarios para"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title1",
+      "art-9",
+      "Artículo 9. Créditos vinculantes."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencias específicas en materia de mod"
     ]
   ],
   "467g": [
@@ -311,6 +341,12 @@ window.BOE_SEARCH_SHARDS["46"] = {
       "title1",
       "art-8",
       "Artículo 8. Créditos vinculantes."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title1",
+      "art-9",
+      "Artículo 9. Créditos vinculantes."
     ]
   ],
   "467i": [
@@ -355,6 +391,12 @@ window.BOE_SEARCH_SHARDS["46"] = {
       "title1",
       "art-8",
       "Artículo 8. Créditos vinculantes."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title1",
+      "art-9",
+      "Artículo 9. Créditos vinculantes."
     ]
   ],
   "463a": [
@@ -377,6 +419,14 @@ window.BOE_SEARCH_SHARDS["46"] = {
       "title1",
       "art-8",
       "Artículo 8. Cuantía y financiación."
+    ]
+  ],
+  "467d": [
+    [
+      "BOE-A-2015-11644",
+      "title1",
+      "art-9",
+      "Artículo 9. Créditos vinculantes."
     ]
   ]
 };

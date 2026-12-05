@@ -204,5 +204,33 @@ window.BOE_SEARCH_SHARDS["rg"] = {
       "art-2-2",
       "Artículo 2. Múltiples digitales."
     ]
+  ],
+  "rgv": [
+    [
+      "BOE-A-2015-11725",
+      "title5",
+      "art-55",
+      "Artículo 55. Retribución anual."
+    ],
+    [
+      "BOE-A-2015-11725",
+      "title5",
+      "art-56",
+      "Artículo 56. Retribución máxima."
+    ],
+    [
+      "BOE-A-2015-11725",
+      "title5",
+      "art-57",
+      "Artículo 57. Gasoductos en cascada."
+    ]
+  ],
+  "rgvi": [
+    [
+      "BOE-A-2015-11725",
+      "title5",
+      "art-56",
+      "Artículo 56. Retribución máxima."
+    ]
   ]
 };

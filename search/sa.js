@@ -13025,6 +13025,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title7",
+      "art-55",
+      "Artículo 55."
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title7",
+      "art-59",
+      "Artículo 59."
     ]
   ],
   "salido": [
@@ -13303,6 +13315,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-10",
       "Artículo 10. Admisión de la demanda."
+    ],
+    [
+      "BOE-A-2015-10727",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
+      "Artículo único. Modificación de la Ley 1/2000, de 7 de "
     ]
   ],
   "salvaguardar": [
@@ -16875,6 +16893,30 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-12",
       "Artículo 12. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2015-11426",
+      "title6",
+      "art-23",
+      "Artículo 23. Aprobación de las modificaciones mayores d"
+    ],
+    [
+      "BOE-A-2015-11426",
+      "title6",
+      "art-24",
+      "Artículo 24. Aprobación de las modificaciones menores d"
+    ],
+    [
+      "BOE-A-2015-11426",
+      "title10",
+      "art-47",
+      "Artículo 47. Certificado de aeronavegabilidad para expe"
+    ],
+    [
+      "BOE-A-2015-8647",
+      "title1",
+      "art-8",
+      "Artículo 8. Incumplimiento de la obligación de declarar"
     ]
   ],
   "sancionado": [
@@ -19473,6 +19515,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title11",
       "art-48",
       "Artículo 48. Procedimiento para la publicación de un es"
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title11",
+      "art-201",
+      "Artículo 201. Procedimiento sancionador."
     ]
   ],
   "salazones": [
@@ -21151,6 +21199,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-4",
       "Artículo 4. Productos."
+    ],
+    [
+      "BOE-A-2015-11071",
+      "title1",
+      "art-3",
+      "Artículo 3. Denominación social."
     ]
   ],
   "sala": [
@@ -26549,6 +26603,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-2",
       "Artículo 2. Secretaría de Estado de Servicios Sociales "
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title3",
+      "art-19",
+      "Artículo 19. Bases y coordinación de la planificación g"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title3",
+      "art-33",
+      "Artículo 33. Requisitos para la determinación o modific"
     ]
   ],
   "salarial": [
@@ -28829,6 +28895,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "articulo-segundo-modificacion-de-la-ley-10-2010-de-28-de-abr",
       "Artículo segundo. Modificación de la Ley 10/2010, de 28"
+    ],
+    [
+      "BOE-A-2015-11426",
+      "title9",
+      "art-35",
+      "Artículo 35. Emisión del certificado de conformidad."
     ]
   ],
   "salario": [
@@ -30611,6 +30683,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-17-2",
       "Artículo 17. Módulo H1: Conformidad basada en el pleno "
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title3",
+      "art-29",
+      "Artículo 29. Retribuciones del personal estatutario y d"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title6",
+      "art-65",
+      "Artículo 65. Conversión de activos por impuesto diferid"
     ]
   ],
   "satisfechas": [
@@ -32229,6 +32313,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "articulo-primero-modificacion-del-real-decreto-1514-2007-de-",
       "Artículo primero. Modificación del Real Decreto 1514/20"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title6",
+      "art-65",
+      "Artículo 65. Conversión de activos por impuesto diferid"
     ]
   ],
   "satisfechos": [
@@ -33095,6 +33185,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-13-sexies",
       "Artículo 13 sexies. Información y transparencia."
+    ],
+    [
+      "BOE-A-2015-10727",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
+      "Artículo único. Modificación de la Ley 1/2000, de 7 de "
     ]
   ],
   "sabado": [
@@ -34487,6 +34583,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-23",
       "Artículo 23. Pagos a justificar."
+    ],
+    [
+      "BOE-A-2015-10727",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
+      "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2015-8469",
+      "title2",
+      "art-10",
+      "Artículo 10. Modificación de la Ley 10/2012, de 20 de n"
     ]
   ],
   "sancionarse": [
@@ -34621,6 +34729,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-17",
       "Artículo 17. Infracciones."
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title5",
+      "art-39",
+      "Artículo 39."
     ]
   ],
   "satisfactoria": [
@@ -34911,6 +35025,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title13",
       "art-2-9",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
     ]
   ],
   "sancionaran": [
@@ -35633,6 +35753,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title13",
       "art-57",
       "Artículo 57. Normativa aplicable en el ámbito sancionad"
+    ],
+    [
+      "BOE-A-2015-10143",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
+      "Artículo único. Modificación de la Ley 58/2003, de 17 d"
     ]
   ],
   "sancionada": [
@@ -36337,6 +36463,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
       "Artículo único. Modificación de la Ley Orgánica 3/2013,"
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title11",
+      "art-198",
+      "Artículo 198. Inspección y sanciones."
+    ],
+    [
+      "BOE-A-2015-10143",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
+      "Artículo único. Modificación de la Ley 58/2003, de 17 d"
     ]
   ],
   "sanguesa": [
@@ -36599,6 +36737,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
       "Artículo único. Modificación de la Ley 21/2013, de 9 de"
+    ],
+    [
+      "BOE-A-2015-11164",
+      "title1",
+      "art-3",
+      "Artículo 3. Protocolo y escolta de la bandera de España"
     ]
   ],
   "sanitario": [
@@ -38111,6 +38255,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title11",
       "art-42",
       "Artículo 42. Requisitos relativos a los organismos de e"
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title3",
+      "art-31",
+      "Artículo 31. Certificado de idoneidad y puesta en march"
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title4",
+      "art-74",
+      "Artículo 74. Certificado de idoneidad y puesta en march"
+    ],
+    [
+      "BOE-A-2015-11426",
+      "title10",
+      "art-43",
+      "Artículo 43. Documentación necesaria para la renovación"
     ]
   ],
   "salvaguardando": [
@@ -38245,6 +38407,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title10",
       "art-45",
       "Artículo 45. Procedimiento de inspección."
+    ],
+    [
+      "BOE-A-2015-10727",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
+      "Artículo único. Modificación de la Ley 1/2000, de 7 de "
     ]
   ],
   "satisfacerla": [
@@ -38759,6 +38927,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
       "Artículo único. Modificación de la Ley Orgánica 3/2013,"
+    ],
+    [
+      "BOE-A-2015-8564",
+      "title3",
+      "art-33",
+      "Artículo 33. De la prueba del Derecho extranjero."
     ]
   ],
   "saldos": [
@@ -40173,6 +40347,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-11",
       "Artículo 11. Aportaciones."
+    ],
+    [
+      "BOE-A-2015-11725",
+      "title2",
+      "art-2",
+      "Artículo 2. Instalaciones incluidas en el régimen de ac"
     ]
   ],
   "satisfacerlas": [
@@ -42303,6 +42483,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-13-5",
       "Artículo 13. Cimentaciones."
+    ],
+    [
+      "BOE-A-2015-12893",
+      "title3",
+      "art-13",
+      "Artículo 13. Zonas de protección."
     ]
   ],
   "sake": [
@@ -43037,6 +43223,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-14",
       "Artículo 14. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title7",
+      "art-66",
+      "Artículo 66."
+    ],
+    [
+      "BOE-A-2015-10143",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
+      "Artículo único. Modificación de la Ley 58/2003, de 17 d"
     ]
   ],
   "satisfara": [
@@ -43625,6 +43823,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-68",
       "Artículo 68. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title6",
+      "art-78",
+      "Artículo 78. Coeficientes correctores de aplicación a l"
     ]
   ],
   "salvoconductos": [
@@ -44343,6 +44547,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-72",
       "Artículo 72. Canon por utilización de las instalaciones"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title3",
+      "art-31",
+      "Artículo 31. Recompensas, cruces, medallas y pensiones "
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title6",
+      "art-78",
+      "Artículo 78. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title6",
+      "art-80",
+      "Artículo 80. Prestaciones patrimoniales de carácter púb"
     ]
   ],
   "sancionar": [
@@ -44903,6 +45125,42 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-28",
       "Artículo 28. Decanos Autonómicos o Territoriales."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title11",
+      "art-202",
+      "Artículo 202. Competencias."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title11",
+      "art-203",
+      "Artículo 203. Cartuchería incautada."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title11",
+      "art-204",
+      "Artículo 204. Artículos pirotécnicos incautados."
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title2",
+      "art-9",
+      "Artículo 9."
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title4",
+      "art-35",
+      "Artículo 35."
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title7",
+      "art-76",
+      "Artículo 76."
     ]
   ],
   "sabados": [
@@ -45449,6 +45707,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-36",
       "Artículo 36. Procedimiento electoral."
+    ],
+    [
+      "BOE-A-2015-11725",
+      "title2",
+      "art-9",
+      "Artículo 9. Contratación de capacidad de salida desde e"
     ]
   ],
   "salientes": [
@@ -45553,6 +45817,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-12",
       "Artículo 12. Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2015-11429",
+      "title4",
+      "art-52",
+      "Artículo 52. Documentos que deben adjuntarse a la solic"
+    ],
+    [
+      "BOE-A-2015-8643",
+      "title2",
+      "art-14",
+      "Artículo 14. Inscripción de la identidad de los titular"
     ]
   ],
   "salvaguardia": [
@@ -46173,6 +46449,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title12",
       "art-56",
       "Artículo 56. Vigilancia del mercado, control de product"
+    ],
+    [
+      "BOE-A-2015-12568",
+      "title4",
+      "art-14",
+      "Artículo 14. Personal funcionario."
     ]
   ],
   "salubridad": [
@@ -46739,6 +47021,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-4",
       "Artículo 4. Características de los productos terminados"
+    ],
+    [
+      "BOE-A-2015-10143",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
+      "Artículo único. Modificación de la Ley 58/2003, de 17 d"
     ]
   ],
   "saneen": [
@@ -46827,6 +47115,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-9",
       "Artículo 9. Inicio del procedimiento."
+    ],
+    [
+      "BOE-A-2015-9801",
+      "title2",
+      "art-6",
+      "Artículo 6. Concesión de créditos extraordinarios y de "
     ]
   ],
   "saludable": [
@@ -47593,6 +47887,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-65",
       "Artículo 65. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title6",
+      "art-75",
+      "Artículo 75. Tasa por reserva del dominio público radio"
     ]
   ],
   "saludables": [
@@ -48313,6 +48613,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-275",
       "Artículo 275."
+    ],
+    [
+      "BOE-A-2015-11268",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "saturacion": [
@@ -48441,6 +48753,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "saca": [
@@ -48727,6 +49045,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-72",
       "Artículo 72. Canon por utilización de las instalaciones"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title6",
+      "art-78",
+      "Artículo 78. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title6",
+      "art-80",
+      "Artículo 80. Prestaciones patrimoniales de carácter púb"
     ]
   ],
   "santidad": [
@@ -49325,6 +49655,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "articulo-segundo-modificacion-del-codigo-civil",
       "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2015-10727",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
+      "Artículo único. Modificación de la Ley 1/2000, de 7 de "
     ]
   ],
   "satisfacerlos": [
@@ -49717,6 +50053,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "articulo-quinto-modificacion-de-la-ley-41-2003-de-18-de-novi",
       "Artículo quinto. Modificación de la Ley 41/2003, de 18 "
+    ],
+    [
+      "BOE-A-2015-8564",
+      "title2",
+      "art-19",
+      "Artículo 19. Normativa general en materia de protección"
     ]
   ],
   "sabores": [
@@ -49923,6 +50265,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-40",
       "Artículo 40."
+    ],
+    [
+      "BOE-A-2015-11268",
+      "title1",
+      "art-4",
+      "Artículo 4. Evaluación de peligros de accidente grave p"
     ]
   ],
   "sandwich": [
@@ -50747,6 +51095,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title12",
       "art-2-8",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "salvadas": [
@@ -50955,6 +51309,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title8",
       "art-1-8",
       "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-11725",
+      "title2",
+      "art-2",
+      "Artículo 2. Instalaciones incluidas en el régimen de ac"
     ]
   ],
   "saturadas": [
@@ -51271,6 +51631,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-18",
       "Artículo 18. Condiciones para el ascenso."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title4",
+      "art-37",
+      "Artículo 37. Determinación inicial de las pensiones del"
     ]
   ],
   "sat": [
@@ -52095,6 +52461,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-83",
       "Artículo 83. Tasa de aproximación."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title6",
+      "art-80",
+      "Artículo 80. Prestaciones patrimoniales de carácter púb"
     ]
   ],
   "santiago": [
@@ -52429,6 +52801,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-10",
       "Artículo 10. Reducción del precio de abonos y títulos m"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title6",
+      "art-80",
+      "Artículo 80. Prestaciones patrimoniales de carácter púb"
     ]
   ],
   "satisfaciendose": [
@@ -52583,6 +52961,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-6",
       "Artículo 6. Símbolos de la Comunidad y fiesta oficial."
+    ],
+    [
+      "BOE-A-2015-11729",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
     ]
   ],
   "sastreria": [
@@ -53253,6 +53637,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-35",
       "Artículo 35. Clasificación directa e indirecta en subgr"
+    ],
+    [
+      "BOE-A-2015-9607",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-general-de-la-ley",
+      "Artículo único. Modificación del Reglamento general de "
     ]
   ],
   "sarrollo": [
@@ -53707,6 +54097,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-2",
       "Artículo 2. Nueva tarifa de último recurso de gas natur"
+    ],
+    [
+      "BOE-A-2015-11725",
+      "title4",
+      "art-35",
+      "Artículo 35. Incumplimientos."
     ]
   ],
   "salvaje": [
@@ -54565,6 +54961,36 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title3",
+      "art-10",
+      "Artículo 10. Elementos de calidad para la clasificación"
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title3",
+      "art-11",
+      "Artículo 11. Elementos de calidad para la clasificación"
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title3",
+      "art-12",
+      "Artículo 12. Elementos de calidad para la clasificación"
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title3",
+      "art-13",
+      "Artículo 13. Elementos de calidad para la clasificación"
     ]
   ],
   "salobres": [
@@ -56785,6 +57211,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-4",
       "Artículo 4. Delitos de terrorismo y delitos graves."
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title4",
+      "art-24",
+      "Artículo 24."
     ]
   ],
   "sarc": [
@@ -56861,6 +57293,22 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title7",
       "art-3-3",
       "Artículo 3. Requisitos esenciales."
+    ]
+  ],
+  "sacarlos": [
+    [
+      "BOE-A-2015-12054",
+      "title6",
+      "art-136",
+      "Artículo 136. Adquisición de cartuchería."
+    ]
+  ],
+  "salvador": [
+    [
+      "BOE-A-2015-12047",
+      "title3",
+      "art-6",
+      "Artículo 6. Pruebas relativas al grado de integración e"
     ]
   ]
 };

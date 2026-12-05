@@ -2197,6 +2197,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title5",
       "art-67",
       "Artículo 67. Régimen del secreto."
+    ],
+    [
+      "BOE-A-2015-10143",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
+      "Artículo único. Modificación de la Ley 58/2003, de 17 d"
     ]
   ],
   "omitir": [
@@ -2789,6 +2795,24 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title12",
       "art-55",
       "Artículo 55. No conformidad formal."
+    ],
+    [
+      "BOE-A-2015-10143",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
+      "Artículo único. Modificación de la Ley 58/2003, de 17 d"
+    ],
+    [
+      "BOE-A-2015-10304",
+      "title4",
+      "art-28",
+      "Artículo 28. Remisión del expediente."
+    ],
+    [
+      "BOE-A-2015-8643",
+      "title4",
+      "art-31",
+      "Artículo 31. Certificaciones."
     ]
   ],
   "omitida": [
@@ -3073,6 +3097,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title2",
       "art-16",
       "Artículo 16. Subordinación."
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title1",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "omitan": [
@@ -3705,6 +3735,14 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title2",
       "art-10",
       "Artículo 10. Entidad administradora de la subasta."
+    ]
+  ],
+  "omitiere": [
+    [
+      "BOE-A-2015-10727",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
+      "Artículo único. Modificación de la Ley 1/2000, de 7 de "
     ]
   ]
 };

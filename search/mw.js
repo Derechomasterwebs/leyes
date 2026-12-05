@@ -277,6 +277,36 @@ window.BOE_SEARCH_SHARDS["mw"] = {
       "title1",
       "articulo-unico-modificacion-del-real-decreto-216-2014-de-28-",
       "Artículo único. Modificación del Real Decreto 216/2014,"
+    ],
+    [
+      "BOE-A-2015-11725",
+      "title5",
+      "art-41",
+      "Artículo 41. Convocatoria del procedimiento de concurre"
+    ],
+    [
+      "BOE-A-2015-11725",
+      "title5",
+      "art-45",
+      "Artículo 45. Oferta económica."
+    ],
+    [
+      "BOE-A-2015-11725",
+      "title5",
+      "art-47",
+      "Artículo 47. Fase de comprobación y aceptación de ofert"
+    ],
+    [
+      "BOE-A-2015-11725",
+      "title5",
+      "art-49",
+      "Artículo 49. Valoración económica de las ofertas."
+    ],
+    [
+      "BOE-A-2015-11725",
+      "title5",
+      "art-50",
+      "Artículo 50. Fase de valoración económica de las oferta"
     ]
   ],
   "mw2": [

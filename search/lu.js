@@ -4815,6 +4815,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "articulo-cuarto-modificacion-del-real-decreto-1491-2011-de-2",
       "Artículo cuarto. Modificación del Real Decreto 1491/201"
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
     ]
   ],
   "luchar": [
@@ -5289,6 +5295,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title9",
       "art-39",
       "Artículo 39. Promotor."
+    ],
+    [
+      "BOE-A-2015-8647",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "lubricantes": [
@@ -6247,6 +6259,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-4",
       "Artículo 4. Exclusiones a la aplicación."
+    ],
+    [
+      "BOE-A-2015-11071",
+      "title1",
+      "art-1",
+      "Artículo 1. Concepto de «sociedad laboral»."
     ]
   ],
   "luminica": [
@@ -6613,6 +6631,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "articulo-unico-consideracion-como-genero-prohibido-de-determ",
       "Artículo único. Consideración como género prohibido de "
+    ],
+    [
+      "BOE-A-2015-12893",
+      "title3",
+      "art-18",
+      "Artículo 18. Ayudas visuales y sistemas eléctricos."
     ]
   ],
   "lucernarios": [
@@ -6677,6 +6701,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title6",
       "art-4-6",
       "Artículo 4. Centros de inspección periódica de botellas"
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "luminiscencia": [
@@ -7091,6 +7121,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
       "Artículo único. Modificación de la Ley 21/2013, de 9 de"
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title2",
+      "art-8",
+      "Artículo 8. Categorización."
     ]
   ],
   "luna": [
@@ -7721,6 +7757,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title10",
       "art-149",
       "Artículo 149. Equipos de carga y descarga de productos."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title4",
+      "art-83",
+      "Artículo 83. Almacenes de productos terminados."
     ]
   ]
 };

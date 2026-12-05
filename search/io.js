@@ -685,6 +685,12 @@ window.BOE_SEARCH_SHARDS["io"] = {
       "title4",
       "art-30",
       "Artículo 30. Control de la emisión de material radiacti"
+    ],
+    [
+      "BOE-A-2015-11268",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "ion": [

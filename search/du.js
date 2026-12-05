@@ -2295,6 +2295,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-48",
       "Artículo 48. Tormentas."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title3",
+      "art-47",
+      "Artículo 47. Tormentas."
     ]
   ],
   "duplicacion": [
@@ -2405,6 +2411,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-7",
       "Artículo 7. Acciones del Programa Nacional."
+    ],
+    [
+      "BOE-A-2015-11725",
+      "title5",
+      "art-38",
+      "Artículo 38. Ámbito de aplicación."
     ]
   ],
   "duplicidad": [
@@ -2683,6 +2695,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-3",
       "Artículo 3. Órganos competentes."
+    ],
+    [
+      "BOE-A-2015-10143",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
+      "Artículo único. Modificación de la Ley 58/2003, de 17 d"
     ]
   ],
   "duplicidades": [
@@ -2937,6 +2955,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-16",
       "Artículo 16. Información para el público."
+    ],
+    [
+      "BOE-A-2015-11268",
+      "title1",
+      "art-14",
+      "Artículo 14. Planificación del uso del suelo."
     ]
   ],
   "duplo": [
@@ -4185,6 +4209,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "articulo-quinto-consideracion-excepcional-como-situacion-asi",
       "Artículo quinto. Consideración excepcional como situaci"
+    ],
+    [
+      "BOE-A-2015-10725",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
+      "Artículo único. Modificación de la Ley de Enjuiciamient"
     ]
   ],
   "duradero": [
@@ -7721,6 +7751,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title4",
       "art-14",
       "Artículo 14. Obligaciones de las colecciones del Progra"
+    ],
+    [
+      "BOE-A-2015-10727",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
+      "Artículo único. Modificación de la Ley 1/2000, de 7 de "
     ]
   ],
   "duodecimo": [
@@ -8357,6 +8393,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title4",
       "art-22",
       "Artículo 22. Recuperación de la paga extraordinaria y a"
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2015-8146",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
     ]
   ],
   "duplicadas": [
@@ -8795,6 +8843,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title7",
       "art-14-3",
       "Artículo 14. Otros procesamientos de datos para conclui"
+    ],
+    [
+      "BOE-A-2015-11429",
+      "title2",
+      "art-2",
+      "Artículo 2. El Registro Nacional de Asociaciones."
+    ],
+    [
+      "BOE-A-2015-11429",
+      "title4",
+      "art-63",
+      "Artículo 63. Solicitud."
     ]
   ],
   "dudar": [
@@ -9015,6 +9075,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title4",
       "art-9",
       "Artículo 9. Seguimiento de los efectos de la contaminac"
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title3",
+      "art-12",
+      "Artículo 12. Elementos de calidad para la clasificación"
     ]
   ],
   "duchas": [
@@ -10079,6 +10151,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-15",
       "Artículo 15. Derechos electorales."
+    ],
+    [
+      "BOE-A-2015-10725",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
+      "Artículo único. Modificación de la Ley de Enjuiciamient"
     ]
   ],
   "dura": [
@@ -10437,6 +10515,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "articulo-tercero-modificacion-del-real-decreto-1159-2010-de-",
       "Artículo tercero. Modificación del Real Decreto 1159/20"
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title5",
+      "art-108",
+      "Artículo 108. Homologación."
     ]
   ],
   "durase": [
@@ -10729,6 +10813,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title5",
       "art-25",
       "Artículo 25. Condiciones generales de los procedimiento"
+    ],
+    [
+      "BOE-A-2015-11268",
+      "title1",
+      "art-10",
+      "Artículo 10. Informe de seguridad."
     ]
   ],
   "duros": [
@@ -11113,6 +11203,48 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-17",
       "Artículo 17. Realización de los trámites asociados al i"
+    ],
+    [
+      "BOE-A-2015-11122",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto"
+    ],
+    [
+      "BOE-A-2015-11122",
+      "title2",
+      "art-3",
+      "Artículo 3. Puntos de Atención al Emprendedor"
+    ],
+    [
+      "BOE-A-2015-11122",
+      "title2",
+      "art-4",
+      "Artículo 4. Naturaleza y contenido del DUE de extinción"
+    ],
+    [
+      "BOE-A-2015-11122",
+      "title2",
+      "art-5",
+      "Artículo 5. Trámites que pueden ser realizados con el D"
+    ],
+    [
+      "BOE-A-2015-11122",
+      "title2",
+      "art-6",
+      "Artículo 6. Tramitación del DUE para el cese de activid"
+    ],
+    [
+      "BOE-A-2015-11122",
+      "title2",
+      "art-7",
+      "Artículo 7. Tramitación del DUE para el cese de activid"
+    ],
+    [
+      "BOE-A-2015-11122",
+      "title2",
+      "art-8",
+      "Artículo 8. Comunicación de modificaciones por las Admi"
     ]
   ],
   "dudan": [
@@ -11283,6 +11415,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title6",
       "art-50",
       "Artículo 50. Financiación."
+    ],
+    [
+      "BOE-A-2015-10491",
+      "title4",
+      "art-25",
+      "Artículo 25. Sesiones y debates."
     ]
   ],
   "dudosas": [

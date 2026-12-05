@@ -5563,6 +5563,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-12893",
+      "title3",
+      "art-14",
+      "Artículo 14. Calles de rodaje."
     ]
   ],
   "utiles": [
@@ -6447,6 +6453,18 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title1",
       "articulo-unico-normas-sobre-determinacion-y-revalorizacion-d",
       "Artículo único. Normas sobre determinación y revaloriza"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title4",
+      "art-46",
+      "Artículo 46. Pensiones del extinguido Seguro Obligatori"
+    ],
+    [
+      "BOE-A-2015-10725",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
+      "Artículo único. Modificación de la Ley de Enjuiciamient"
     ]
   ],
   "utilizaran": [
@@ -9245,6 +9263,18 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-11545",
+      "title2",
+      "art-17",
+      "Artículo 17. Inmunidad del Estado extranjero respecto d"
+    ],
+    [
+      "BOE-A-2015-11268",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "utilicen": [
@@ -15587,6 +15617,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title1",
       "art-6",
       "Artículo 6. Ensayos de pre y postcontrol."
+    ],
+    [
+      "BOE-A-2015-12893",
+      "title2",
+      "art-8",
+      "Artículo 8. Normas técnicas de seguridad operacional y "
     ]
   ],
   "utiliza": [
@@ -16303,6 +16339,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title4",
       "art-31",
       "Artículo 31. Documentación."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title6",
+      "art-75",
+      "Artículo 75. Tasa por reserva del dominio público radio"
     ]
   ],
   "utilizandolas": [
@@ -16707,6 +16749,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title2",
       "art-8",
       "Artículo 8. Obligaciones de los miembros y los socios d"
+    ],
+    [
+      "BOE-A-2015-8146",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
     ]
   ],
   "utilizaciones": [
@@ -16895,6 +16943,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title6",
       "art-65",
       "Artículo 65. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title6",
+      "art-75",
+      "Artículo 75. Tasa por reserva del dominio público radio"
     ]
   ],
   "uti": [
@@ -17233,6 +17287,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title3",
       "art-8",
       "Artículo 8. Trazabilidad de placas y caracteres."
+    ],
+    [
+      "BOE-A-2015-11426",
+      "title8",
+      "art-33",
+      "Artículo 33. Determinación de las bases de certificació"
     ]
   ],
   "utcuts": [
@@ -17491,6 +17551,14 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title1",
       "articulo-primero-modificacion-del-real-decreto-949-2001-de-3",
       "Artículo primero. Modificación del Real Decreto 949/200"
+    ]
+  ],
+  "utilizador": [
+    [
+      "BOE-A-2015-11426",
+      "title10",
+      "art-42",
+      "Artículo 42. Vigencia del certificado de aeronavegabili"
     ]
   ]
 };

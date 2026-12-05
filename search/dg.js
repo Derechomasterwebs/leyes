@@ -80,5 +80,37 @@ window.BOE_SEARCH_SHARDS["dg"] = {
       "art-2",
       "Artículo 2. Definiciones."
     ]
+  ],
+  "dgam": [
+    [
+      "BOE-A-2015-11426",
+      "title2",
+      "art-3",
+      "Artículo 3. Inventario de aeronaves y sistemas aéreos m"
+    ],
+    [
+      "BOE-A-2015-11426",
+      "title3",
+      "art-5",
+      "Artículo 5. Consejo de Aeronavegabilidad."
+    ],
+    [
+      "BOE-A-2015-11426",
+      "title4",
+      "art-9",
+      "Artículo 9. Solicitud de la expedición del certificado "
+    ],
+    [
+      "BOE-A-2015-11426",
+      "title9",
+      "art-36",
+      "Artículo 36. Refrendo del certificado de conformidad."
+    ],
+    [
+      "BOE-A-2015-11426",
+      "title10",
+      "art-42",
+      "Artículo 42. Vigencia del certificado de aeronavegabili"
+    ]
   ]
 };

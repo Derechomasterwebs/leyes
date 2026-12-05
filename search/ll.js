@@ -5219,6 +5219,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-10725",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
+      "Artículo único. Modificación de la Ley de Enjuiciamient"
     ]
   ],
   "llevarse": [
@@ -7559,6 +7565,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title6",
       "art-45",
       "Artículo 45. Las comunicaciones orales, escritas o tele"
+    ],
+    [
+      "BOE-A-2015-11268",
+      "title1",
+      "art-19",
+      "Artículo 19. Información que el órgano competente de la"
     ]
   ],
   "llevando": [
@@ -8029,6 +8041,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-23",
       "Artículo 23. Secretario General."
+    ],
+    [
+      "BOE-A-2015-11164",
+      "title1",
+      "art-4",
+      "Artículo 4. Medidas y accesorios de la bandera de Españ"
+    ],
+    [
+      "BOE-A-2015-10727",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
+      "Artículo único. Modificación de la Ley 1/2000, de 7 de "
     ]
   ],
   "llevan": [
@@ -9257,6 +9281,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-23",
       "Artículo 23. Sustitución y refuerzo de letrados de la A"
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title1",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "llegue": [
@@ -9901,6 +9931,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-4",
       "Artículo 4. Acceso a infraestructuras físicas susceptib"
+    ],
+    [
+      "BOE-A-2015-10725",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
+      "Artículo único. Modificación de la Ley de Enjuiciamient"
+    ],
+    [
+      "BOE-A-2015-8222",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
     ]
   ],
   "llevadas": [
@@ -13707,6 +13749,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-16",
       "Artículo 16. Votación."
+    ],
+    [
+      "BOE-A-2015-10727",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
+      "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
     ]
   ],
   "llevaron": [
@@ -13739,6 +13793,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2015-9607",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-general-de-la-ley",
+      "Artículo único. Modificación del Reglamento general de "
     ]
   ],
   "lleguen": [
@@ -14257,6 +14317,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-4",
       "Artículo 4. Exclusiones a la aplicación."
+    ],
+    [
+      "BOE-A-2015-12052",
+      "title1",
+      "art-8",
+      "Artículo 8. Inversiones y gastos subvencionables."
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
     ]
   ],
   "llegaren": [
@@ -14655,6 +14727,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
       "Artículo único. Modificación de la Ley Orgánica 3/2013,"
+    ],
+    [
+      "BOE-A-2015-12051",
+      "title1",
+      "art-12",
+      "Artículo 12. Justificación de los gastos y pago de las "
+    ],
+    [
+      "BOE-A-2015-10725",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
+      "Artículo único. Modificación de la Ley de Enjuiciamient"
     ]
   ],
   "llamada": [
@@ -15137,6 +15221,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-10726",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
+      "Artículo único. Modificación de la Ley de Enjuiciamient"
     ]
   ],
   "llamamientos": [
@@ -15795,6 +15885,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-18",
       "Artículo 18. Colaboración e intercambio de información "
+    ],
+    [
+      "BOE-A-2015-11268",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "llamados": [
@@ -16139,6 +16235,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo tercero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2015-11268",
+      "title1",
+      "art-13",
+      "Artículo 13. Planes de emergencia exterior."
     ]
   ],
   "llamando": [
@@ -16305,6 +16407,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-28",
       "Artículo 28. Llamamiento y efectos de la renuncia al mi"
+    ],
+    [
+      "BOE-A-2015-10727",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
+      "Artículo único. Modificación de la Ley 1/2000, de 7 de "
     ]
   ],
   "llamado": [
@@ -16691,6 +16799,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title15",
       "art-2-11",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-10726",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
+      "Artículo único. Modificación de la Ley de Enjuiciamient"
     ]
   ],
   "llamaran": [
@@ -18571,6 +18685,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-76",
       "Artículo 76. Polvorines de productos terminados y de co"
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title4",
+      "art-83",
+      "Artículo 83. Almacenes de productos terminados."
     ]
   ],
   "llegase": [
@@ -18745,6 +18865,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-15",
       "Artículo 15. Obligaciones de los organizadores."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title2",
+      "art-18",
+      "Artículo 18. Catalogación de otras materias reglamentad"
     ]
   ],
   "llubi": [
@@ -18989,6 +19115,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-102",
       "Artículo 102. Envases y embalajes vacíos."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title5",
+      "art-110",
+      "Artículo 110. Envases y embalajes vacíos."
     ]
   ],
   "llenen": [
@@ -19653,6 +19785,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-15",
       "Artículo 15. Regulación de usos que puedan dar lugar a "
+    ],
+    [
+      "BOE-A-2015-8146",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
     ]
   ],
   "llevaba": [
@@ -19797,6 +19935,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title10",
       "art-147",
       "Artículo 147. Normas generales."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title10",
+      "art-167",
+      "Artículo 167. Normas generales."
     ]
   ],
   "llantas": [

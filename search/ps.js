@@ -451,6 +451,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-2",
       "Artículo 2. Naturaleza y adscripción."
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title7",
+      "art-70",
+      "Artículo 70."
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title7",
+      "art-75",
+      "Artículo 75."
     ]
   ],
   "psicologicos": [
@@ -1939,6 +1951,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-32",
       "Artículo 32. Plan de apoyo psicológico."
+    ],
+    [
+      "BOE-A-2015-8222",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
     ]
   ],
   "psiquico": [
@@ -2317,6 +2335,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-6",
       "Artículo 6. Ensayos clínicos con personas con la capaci"
+    ],
+    [
+      "BOE-A-2015-8222",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
+      "Artículo primero. Modificación de la Ley Orgánica 1/199"
     ]
   ],
   "psiquicas": [
@@ -4013,6 +4037,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title7",
       "art-90",
       "Artículo 90. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title7",
+      "art-99",
+      "Artículo 99. Determinación de las entregas a cuenta."
     ]
   ],
   "psicosocial": [
@@ -4105,6 +4135,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-39",
       "Artículo 39. Actividades y talleres."
+    ],
+    [
+      "BOE-A-2015-8222",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
+      "Artículo primero. Modificación de la Ley Orgánica 1/199"
+    ],
+    [
+      "BOE-A-2015-8222",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
     ]
   ],
   "psicofisico": [

@@ -121,6 +121,84 @@ window.BOE_SEARCH_SHARDS["nc"] = {
       "title3",
       "art-27",
       "Artículo 27. Nota media."
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title3",
+      "art-9",
+      "Artículo 9. Disposiciones generales sobre la evaluación"
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title3",
+      "art-14",
+      "Artículo 14. Condiciones de referencia, límites de clas"
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title3",
+      "art-15",
+      "Artículo 15. Procedimiento para la evaluación del estad"
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title3",
+      "art-17",
+      "Artículo 17. Normas de calidad ambiental para la clasif"
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title3",
+      "art-18",
+      "Artículo 18. Procedimiento para la evaluación del estad"
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title4",
+      "art-20",
+      "Artículo 20. Aplicación de las normas de calidad ambien"
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title4",
+      "art-21",
+      "Artículo 21. Empleo de matrices y taxones de la biota a"
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title4",
+      "art-22",
+      "Artículo 22. Empleo de matrices complementarias."
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title4",
+      "art-23",
+      "Artículo 23. Aplicación de las normas de calidad ambien"
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title4",
+      "art-26",
+      "Artículo 26. Superación de las normas de calidad ambien"
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title4",
+      "art-29",
+      "Artículo 29. Superación de las normas de calidad ambien"
     ]
   ],
   "nc22": [

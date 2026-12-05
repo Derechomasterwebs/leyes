@@ -10741,6 +10741,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-11",
       "Artículo 11. Limitaciones de responsabilidad de los pre"
+    ],
+    [
+      "BOE-A-2015-8146",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
     ]
   ],
   "negarse": [
@@ -11193,6 +11199,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-6",
       "Artículo 6. Evaluación de los riesgos."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title6",
+      "art-126",
+      "Artículo 126. Prohibiciones a la comercialización."
+    ],
+    [
+      "BOE-A-2015-8564",
+      "title2",
+      "art-31",
+      "Artículo 31. Descripción de las diligencias de obtenció"
     ]
   ],
   "negra": [
@@ -11279,6 +11297,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones relativas a los productos y a "
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title2",
+      "art-9",
+      "Artículo 9. Clasificación de la cartuchería."
     ]
   ],
   "negro": [
@@ -11455,6 +11485,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title8",
       "art-5-4",
       "Artículo 5. Inhabilitación para el servicio."
+    ],
+    [
+      "BOE-A-2015-11729",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
     ]
   ],
   "negociaciones": [
@@ -12171,6 +12207,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-23",
       "Artículo 23. Personal laboral del sector público estata"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title3",
+      "art-24",
+      "Artículo 24. Personal laboral del sector público estata"
     ]
   ],
   "necrofaga": [
@@ -12633,6 +12675,30 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-31",
       "Artículo 31. Del régimen penitenciario según el grado d"
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title9",
+      "art-147",
+      "Artículo 147. Permiso previo de circulación."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title9",
+      "art-150",
+      "Artículo 150. Autorización de exportación."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title9",
+      "art-151",
+      "Artículo 151. Autorización de tránsito de origen extrac"
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title9",
+      "art-154",
+      "Artículo 154. Autorización de tránsito de origen comuni"
     ]
   ],
   "negociados": [
@@ -13403,6 +13469,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-12",
       "Artículo 12. Movimientos financieros y operaciones de t"
+    ],
+    [
+      "BOE-A-2015-11725",
+      "title3",
+      "art-14",
+      "Artículo 14. Productos negociados en el Mercado Organiz"
+    ],
+    [
+      "BOE-A-2015-11725",
+      "title3",
+      "art-21",
+      "Artículo 21. Funciones del Operador del Mercado."
     ]
   ],
   "negociadora": [
@@ -13965,6 +14043,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-13",
       "Artículo 13. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title2",
+      "art-14",
+      "Artículo 14. Módulo económico de distribución de fondos"
     ]
   ],
   "negociacion": [
@@ -16257,6 +16341,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-7",
       "Artículo 7. Productores de patata de siembra."
+    ],
+    [
+      "BOE-A-2015-10725",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
+      "Artículo único. Modificación de la Ley de Enjuiciamient"
     ]
   ],
   "negociar": [
@@ -17021,6 +17111,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-7",
       "Artículo 7. Información mínima relativa a obras civiles"
+    ],
+    [
+      "BOE-A-2015-11725",
+      "title3",
+      "art-14",
+      "Artículo 14. Productos negociados en el Mercado Organiz"
+    ],
+    [
+      "BOE-A-2015-11725",
+      "title3",
+      "art-18",
+      "Artículo 18. Sujeto habilitado y agente del Mercado Org"
+    ],
+    [
+      "BOE-A-2015-11725",
+      "title3",
+      "art-28",
+      "Artículo 28. Proceso de notificaciones al Gestor Técnic"
     ]
   ],
   "neonato": [
@@ -18841,6 +18949,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-12",
       "Artículo 12. Prevención y sensibilización en el ámbito "
+    ],
+    [
+      "BOE-A-2015-11725",
+      "title3",
+      "art-22",
+      "Artículo 22. Sesiones de Negociación."
     ]
   ],
   "negociables": [
@@ -20771,6 +20885,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-8",
       "Artículo 8. Publicidad de la calificación por edades."
+    ],
+    [
+      "BOE-A-2015-8146",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
     ]
   ],
   "negociadores": [
@@ -21291,6 +21411,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-5",
       "Artículo 5. Procedimiento de negociación de los planes "
+    ],
+    [
+      "BOE-A-2015-11725",
+      "title3",
+      "art-14",
+      "Artículo 14. Productos negociados en el Mercado Organiz"
     ]
   ],
   "negligentes": [
@@ -22711,6 +22837,54 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-12",
       "Artículo 12. Cálculo de la subvención total aplicable."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title3",
+      "art-58",
+      "Artículo 58. Personal y edificios del taller."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title10",
+      "art-173",
+      "Artículo 173. Regulación."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title5",
+      "art-47",
+      "Artículo 47. Deuda Pública."
+    ],
+    [
+      "BOE-A-2015-10927",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-10927",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos generales para acogerse a una mo"
+    ],
+    [
+      "BOE-A-2015-10927",
+      "title4",
+      "art-11",
+      "Artículo 11. Requisitos de medida de las instalaciones "
+    ],
+    [
+      "BOE-A-2015-10927",
+      "title5",
+      "art-16",
+      "Artículo 16. Peajes de acceso a las redes de aplicación"
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
     ]
   ],
   "necesiten": [
@@ -23331,6 +23505,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-21",
       "Artículo 21. Intensidad de las ayudas a la producción."
+    ],
+    [
+      "BOE-A-2015-12568",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2015-10725",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
+      "Artículo único. Modificación de la Ley de Enjuiciamient"
+    ],
+    [
+      "BOE-A-2015-10304",
+      "title4",
+      "art-29",
+      "Artículo 29. Puesta de manifiesto del expediente y aleg"
     ]
   ],
   "netos": [
@@ -25605,6 +25797,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-10",
       "Artículo 10. Régimen de responsabilidad."
+    ],
+    [
+      "BOE-A-2015-11545",
+      "title2",
+      "art-17",
+      "Artículo 17. Inmunidad del Estado extranjero respecto d"
     ]
   ],
   "negativas": [
@@ -26339,6 +26537,30 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-9",
       "Artículo 9. Certificación de los datos inscritos."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title6",
+      "art-65",
+      "Artículo 65. Conversión de activos por impuesto diferid"
+    ],
+    [
+      "BOE-A-2015-10143",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
+      "Artículo único. Modificación de la Ley 58/2003, de 17 d"
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2015-8643",
+      "title4",
+      "art-31",
+      "Artículo 31. Certificaciones."
     ]
   ],
   "negare": [
@@ -26521,6 +26743,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-10",
       "Artículo 10. Clases de controles."
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title4",
+      "art-30",
+      "Artículo 30."
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title5",
+      "art-44",
+      "Artículo 44."
     ]
   ],
   "negocial": [
@@ -26819,6 +27053,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title43",
       "art-19-8",
       "Artículo 19. Proceso de evaluación del almacenamiento c"
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title2",
+      "art-17",
+      "Artículo 17. Exclusiones a la catalogación."
     ]
   ],
   "negar": [
@@ -28847,6 +29087,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificaciones de la Ley 27/2014, de 27 de "
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title5",
+      "art-47",
+      "Artículo 47. Deuda Pública."
+    ],
+    [
+      "BOE-A-2015-11431",
+      "title3",
+      "art-24",
+      "Artículo 24. Fondo de políticas de empleo."
     ]
   ],
   "necesitase": [
@@ -29155,6 +29407,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-5",
       "Artículo 5. Regulación del proceso de liberación de la "
+    ],
+    [
+      "BOE-A-2015-11429",
+      "title3",
+      "art-23",
+      "Artículo 23. Límites de las denominaciones."
     ]
   ],
   "nece": [
@@ -30735,6 +30993,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-33",
       "Artículo 33. Renuncia a la carrera fiscal."
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title5",
+      "art-38",
+      "Artículo 38."
     ]
   ],
   "nerales": [
@@ -31191,6 +31455,58 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-4",
       "Artículo 4. Producción de patata de siembra."
+    ]
+  ],
+  "nec": [
+    [
+      "BOE-A-2015-12054",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title4",
+      "art-105",
+      "Artículo 105. Artículos pirotécnicos de las categorías "
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title5",
+      "art-114",
+      "Artículo 114. Datos que deben figurar en el artículo, e"
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title6",
+      "art-127",
+      "Artículo 127. Venta al público de artículos pirotécnico"
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title8",
+      "art-141",
+      "Artículo 141. Artículos pirotécnicos de las categorías "
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title9",
+      "art-152",
+      "Artículo 152. Solicitud de autorización de tránsito de "
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title10",
+      "art-167",
+      "Artículo 167. Normas generales."
+    ]
+  ],
+  "neogeno": [
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
     ]
   ]
 };

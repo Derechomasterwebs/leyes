@@ -7369,6 +7369,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-50",
       "Artículo 50. Importe de los avales del Estado."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title5",
+      "art-51",
+      "Artículo 51. Importe de los Avales del Estado."
     ]
   ],
   "medidas": [
@@ -21291,6 +21297,24 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-7",
       "Artículo 7. Producto a subastar y variable de oferta."
+    ],
+    [
+      "BOE-A-2015-12052",
+      "title1",
+      "art-8",
+      "Artículo 8. Inversiones y gastos subvencionables."
+    ],
+    [
+      "BOE-A-2015-12052",
+      "title1",
+      "art-14",
+      "Artículo 14. Modificación de los proyectos de inversión"
+    ],
+    [
+      "BOE-A-2015-11431",
+      "title2",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "mecanismos": [
@@ -22225,6 +22249,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-26",
       "Artículo 26. Derechos en el ámbito del medio ambiente."
+    ],
+    [
+      "BOE-A-2015-11431",
+      "title3",
+      "art-18",
+      "Artículo 18. Competencias."
     ]
   ],
   "mejor": [
@@ -35373,6 +35403,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-5",
       "Artículo 5. Precintado de la patata de siembra."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title7",
+      "art-91",
+      "Artículo 91. Participación de los municipios en los tri"
     ]
   ],
   "metodos": [
@@ -39193,6 +39229,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-4",
       "Artículo 4. Servicios comunes en el área de Oficialía M"
+    ],
+    [
+      "BOE-A-2015-10727",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
+      "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2015-9607",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-general-de-la-ley",
+      "Artículo único. Modificación del Reglamento general de "
     ]
   ],
   "mensajes": [
@@ -39681,6 +39729,24 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-18",
       "Artículo 18. Infracciones de las normas de convivencia."
+    ],
+    [
+      "BOE-A-2015-12999",
+      "title3",
+      "art-17",
+      "Artículo 17. Operativa funcional del sistema en las pre"
+    ],
+    [
+      "BOE-A-2015-12999",
+      "title4",
+      "art-25",
+      "Artículo 25. Mensajes de texto."
+    ],
+    [
+      "BOE-A-2015-11545",
+      "title7",
+      "art-45",
+      "Artículo 45. Delegaciones de Estados invitados a la con"
     ]
   ],
   "meces": [
@@ -42887,6 +42953,24 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-24",
       "Artículo 24. Comisión Ejecutiva."
+    ],
+    [
+      "BOE-A-2015-11429",
+      "title3",
+      "art-13",
+      "Artículo 13. Publicidad."
+    ],
+    [
+      "BOE-A-2015-10726",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
+      "Artículo único. Modificación de la Ley de Enjuiciamient"
+    ],
+    [
+      "BOE-A-2015-8643",
+      "title4",
+      "art-32",
+      "Artículo 32. Copia de los asientos."
     ]
   ],
   "mensuales": [
@@ -50085,6 +50169,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-27",
       "Artículo 27. Junta Rectora Autonómica o Territorial."
+    ],
+    [
+      "BOE-A-2015-10143",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
+      "Artículo único. Modificación de la Ley 58/2003, de 17 d"
     ]
   ],
   "meteorologicos": [
@@ -51639,6 +51729,78 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-47",
       "Artículo 47. Seguridad de las instalaciones."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title2",
+      "art-9",
+      "Artículo 9. Clasificación de la cartuchería."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title3",
+      "art-55",
+      "Artículo 55. Funcionamiento."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title4",
+      "art-103",
+      "Artículo 103. Almacenamiento en armerías, empresas de s"
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title4",
+      "art-104",
+      "Artículo 104. Carga y recarga de cartuchería por partic"
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title9",
+      "art-149",
+      "Artículo 149. Guía de circulación para cartuchería metá"
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title9",
+      "art-164",
+      "Artículo 164. Transferencia inversa."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title10",
+      "art-167",
+      "Artículo 167. Normas generales."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title10",
+      "art-168",
+      "Artículo 168. Inspección."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title10",
+      "art-171",
+      "Artículo 171. Documentación requerida."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title10",
+      "art-172",
+      "Artículo 172. Guía de circulación."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title10",
+      "art-173",
+      "Artículo 173. Regulación."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title10",
+      "art-187",
+      "Artículo 187. Carga y descarga."
     ]
   ],
   "medicion": [
@@ -55611,6 +55773,30 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-3",
       "Artículo 3. Requisitos generales."
+    ],
+    [
+      "BOE-A-2015-8222",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
+      "Artículo primero. Modificación de la Ley Orgánica 1/199"
+    ],
+    [
+      "BOE-A-2015-8469",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Real Decreto-ley 6/2012, d"
+    ],
+    [
+      "BOE-A-2015-8469",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 1/2013, de 14 de may"
+    ],
+    [
+      "BOE-A-2015-8469",
+      "title2",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 20/2007, de 11 de ju"
     ]
   ],
   "metropolitanas": [
@@ -58405,6 +58591,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title16",
       "art-2-12",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-11725",
+      "title5",
+      "art-45",
+      "Artículo 45. Oferta económica."
+    ],
+    [
+      "BOE-A-2015-10927",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "metodologias": [
@@ -61703,6 +61901,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-13250",
+      "title2",
+      "art-8",
+      "Artículo 8. El pleno y sus funciones."
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "menoscabar": [
@@ -63595,6 +63805,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-62",
       "Artículo 62. Procedimiento de designación."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title5",
+      "art-52",
+      "Artículo 52. Avales para garantizar valores de renta fi"
     ]
   ],
   "mediadores": [
@@ -64843,6 +65059,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title9",
       "art-2-5",
       "Artículo 2. Términos y definiciones."
+    ],
+    [
+      "BOE-A-2015-8146",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
     ]
   ],
   "metro": [
@@ -65595,6 +65817,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-58",
       "Artículo 58. Polvorines superficiales y semienterrados."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title4",
+      "art-64",
+      "Artículo 64. Almacenes superficiales y semienterrados."
+    ],
+    [
+      "BOE-A-2015-8469",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Real Decreto-ley 6/2012, d"
     ]
   ],
   "merezca": [
@@ -66157,6 +66391,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-13",
       "Artículo 13. Inicio del procedimiento de queja."
+    ],
+    [
+      "BOE-A-2015-9607",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-general-de-la-ley",
+      "Artículo único. Modificación del Reglamento general de "
     ]
   ],
   "merma": [
@@ -66675,6 +66915,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-38",
       "Artículo 38. Limitación del señalamiento inicial de las"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title4",
+      "art-39",
+      "Artículo 39. Limitación del señalamiento inicial de las"
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
     ]
   ],
   "mencionaran": [
@@ -67495,6 +67747,42 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title4",
+      "art-83",
+      "Artículo 83. Almacenes de productos terminados."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title7",
+      "art-91",
+      "Artículo 91. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title7",
+      "art-106",
+      "Artículo 106. Otras compensaciones y subvenciones a las"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title7",
+      "art-109",
+      "Artículo 109. Información a suministrar por las Corpora"
+    ],
+    [
+      "BOE-A-2015-9462",
+      "title1",
+      "art-2",
+      "Artículo 2. Títulos de Técnico Básico que se establecen"
+    ],
+    [
+      "BOE-A-2015-8222",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
+      "Artículo primero. Modificación de la Ley Orgánica 1/199"
     ]
   ],
   "metalico": [
@@ -68337,6 +68625,36 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-11",
       "Artículo 11. Otros umbrales indicativos."
+    ],
+    [
+      "BOE-A-2015-11725",
+      "title5",
+      "art-46",
+      "Artículo 46. Constitución de garantías para la particip"
+    ],
+    [
+      "BOE-A-2015-11725",
+      "title5",
+      "art-52",
+      "Artículo 52. Fianzas a constituir por el ganador del pr"
+    ],
+    [
+      "BOE-A-2015-11268",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-10304",
+      "title4",
+      "art-27",
+      "Artículo 27. Forma de constituir las garantías."
+    ],
+    [
+      "BOE-A-2015-7455",
+      "title4",
+      "art-11",
+      "Artículo 11. Umbrales indicativos de patrimonio familia"
     ]
   ],
   "menciona": [
@@ -69807,6 +70125,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title7",
       "art-12-3",
       "Artículo 12. Información que deberá figurar en el instr"
+    ],
+    [
+      "BOE-A-2015-8222",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
+      "Artículo primero. Modificación de la Ley Orgánica 1/199"
     ]
   ],
   "mentalmente": [
@@ -70075,6 +70399,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
       "Artículo único. Modificación de la Ley Orgánica 3/2013,"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title3",
+      "art-31",
+      "Artículo 31. Recompensas, cruces, medallas y pensiones "
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title7",
+      "art-79",
+      "Artículo 79."
     ]
   ],
   "mecenazgo": [
@@ -71065,6 +71401,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-2",
       "Artículo 2. Perfil de los especialistas."
+    ],
+    [
+      "BOE-A-2015-8222",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
+      "Artículo primero. Modificación de la Ley Orgánica 1/199"
     ]
   ],
   "mezclados": [
@@ -71519,6 +71861,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-33",
       "Artículo 33. Etiquetado y prospecto."
+    ],
+    [
+      "BOE-A-2015-8146",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
     ]
   ],
   "metodologica": [
@@ -72075,6 +72423,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title7",
       "art-82",
       "Artículo 82. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title7",
+      "art-91",
+      "Artículo 91. Participación de los municipios en los tri"
     ]
   ],
   "menguadas": [
@@ -72485,6 +72839,24 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-del-impuesto-so",
       "Artículo primero. Modificación del Reglamento del Impue"
+    ],
+    [
+      "BOE-A-2015-12999",
+      "title3",
+      "art-14",
+      "Artículo 14. Funcionalidades del sistema LexNET."
+    ],
+    [
+      "BOE-A-2015-12999",
+      "title3",
+      "art-17",
+      "Artículo 17. Operativa funcional del sistema en las pre"
+    ],
+    [
+      "BOE-A-2015-12999",
+      "title4",
+      "art-23",
+      "Artículo 23. Comunicación y notificación mediante corre"
     ]
   ],
   "mencione": [
@@ -73115,6 +73487,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title9",
       "art-52",
       "Artículo 52. Distinciones."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title3",
+      "art-31",
+      "Artículo 31. Recompensas, cruces, medallas y pensiones "
     ]
   ],
   "merecer": [
@@ -73263,6 +73641,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-22",
       "Artículo 22. Espíritu de Cuerpo y compañerismo."
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
     ]
   ],
   "mensualidad": [
@@ -74033,6 +74417,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-27",
       "Artículo 27. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title3",
+      "art-28",
+      "Artículo 28. Retribuciones de los miembros de las Carre"
     ]
   ],
   "mediadora": [
@@ -74412,6 +74802,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
     ],
     [
       "BOE-A-2016-6846",
+      "title2",
+      "art-6",
+      "Artículo 6. Cuantías adicionales."
+    ],
+    [
+      "BOE-A-2015-7455",
       "title2",
       "art-6",
       "Artículo 6. Cuantías adicionales."
@@ -74999,6 +75395,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-69",
       "Artículo 69. Obligaciones generales de los Abogados y A"
+    ],
+    [
+      "BOE-A-2015-12052",
+      "title1",
+      "art-15",
+      "Artículo 15. Obligaciones de los beneficiarios."
+    ],
+    [
+      "BOE-A-2015-12052",
+      "title1",
+      "art-19",
+      "Artículo 19. Controles."
     ]
   ],
   "medioambiente": [
@@ -76531,6 +76939,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2015-8146",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
     ]
   ],
   "mejoraran": [
@@ -76709,6 +77123,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title7",
       "art-95",
       "Artículo 95. Subvenciones a las Entidades locales por s"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title7",
+      "art-104",
+      "Artículo 104. Subvenciones a las Entidades locales por "
     ]
   ],
   "metas": [
@@ -77751,6 +78171,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-32",
       "Artículo 32. Finalidad."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title8",
+      "art-141",
+      "Artículo 141. Artículos pirotécnicos de las categorías "
     ]
   ],
   "mentoria": [
@@ -81435,6 +81861,24 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title42",
       "art-29-4",
       "Artículo 29. Revisiones periódicas."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title6",
+      "art-136",
+      "Artículo 136. Adquisición de cartuchería."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title10",
+      "art-167",
+      "Artículo 167. Normas generales."
+    ],
+    [
+      "BOE-A-2015-9462",
+      "title1",
+      "art-2",
+      "Artículo 2. Títulos de Técnico Básico que se establecen"
     ]
   ],
   "metal": [
@@ -81629,6 +82073,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title7",
       "art-35",
       "Artículo 35. Cargaderos."
+    ],
+    [
+      "BOE-A-2015-11729",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-2015-11164",
+      "title1",
+      "art-4",
+      "Artículo 4. Medidas y accesorios de la bandera de Españ"
     ]
   ],
   "megavatio": [
@@ -81921,6 +82377,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificaciones de la Ley 27/2014, de 27 de "
+    ],
+    [
+      "BOE-A-2015-10304",
+      "title3",
+      "art-10",
+      "Artículo 10. Atribución de competencia por las comunida"
+    ],
+    [
+      "BOE-A-2015-10304",
+      "title3",
+      "art-11",
+      "Artículo 11. Órganos competentes para la resolución de "
     ]
   ],
   "meros": [
@@ -82109,6 +82577,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-7",
       "Artículo 7. Comunicación de actividad por los proveedor"
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title5",
+      "art-38",
+      "Artículo 38."
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title5",
+      "art-39",
+      "Artículo 39."
     ]
   ],
   "menoscabara": [
@@ -85197,6 +85677,42 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title7",
       "art-89",
       "Artículo 89. Liquidación definitiva."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title7",
+      "art-89",
+      "Artículo 89. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title7",
+      "art-90",
+      "Artículo 90. Liquidación definitiva."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title7",
+      "art-91",
+      "Artículo 91. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title7",
+      "art-92",
+      "Artículo 92. Entregas a cuenta."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title7",
+      "art-97",
+      "Artículo 97. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title7",
+      "art-98",
+      "Artículo 98. Liquidación definitiva."
     ]
   ],
   "mediateca": [
@@ -85647,6 +86163,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-14",
       "Artículo 14. Dirección General para Iberoamérica y el C"
+    ],
+    [
+      "BOE-A-2015-12047",
+      "title3",
+      "art-6",
+      "Artículo 6. Pruebas relativas al grado de integración e"
     ]
   ],
   "menoscabados": [
@@ -86059,6 +86581,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-1",
       "Artículo 1."
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
     ]
   ],
   "medallones": [
@@ -86087,6 +86615,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-3",
       "Artículo 3. Obligación de inscribirse."
+    ],
+    [
+      "BOE-A-2015-11545",
+      "title2",
+      "art-10",
+      "Artículo 10. Procesos relativos a contratos de trabajo."
     ]
   ],
   "megabit": [
@@ -86515,6 +87049,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title12",
       "art-8-3",
       "Artículo 8. Construcción de recipientes, equipos y tube"
+    ],
+    [
+      "BOE-A-2015-11268",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
     ]
   ],
   "membrete": [
@@ -86921,6 +87467,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title8",
       "art-106",
       "Artículo 106. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title8",
+      "art-115",
+      "Artículo 115. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "mejorandolas": [
@@ -87059,6 +87611,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-23",
       "Artículo 23. Actuación instructora del Ministerio Fisca"
+    ],
+    [
+      "BOE-A-2015-11426",
+      "title2",
+      "art-2",
+      "Artículo 2. Clases de certificados."
     ]
   ],
   "membrana": [
@@ -88141,6 +88699,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
     ]
   ],
   "metadatada": [
@@ -88149,6 +88713,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-53",
       "Artículo 53. Incorporación de la información geográfica"
+    ],
+    [
+      "BOE-A-2015-12047",
+      "title3",
+      "art-7",
+      "Artículo 7. Convenios de habilitación para la presentac"
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
     ]
   ],
   "merecedoras": [
@@ -88169,6 +88745,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-30",
       "Artículo 30. Deber de corrección."
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
     ]
   ],
   "mediatico": [
@@ -89179,6 +89761,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title7",
       "art-10-3",
       "Artículo 10. Aptitud."
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "merado": [
@@ -90595,6 +91183,24 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title10",
       "art-153",
       "Artículo 153. Guía de circulación."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title10",
+      "art-168",
+      "Artículo 168. Inspección."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title10",
+      "art-173",
+      "Artículo 173. Regulación."
     ]
   ],
   "megaelectronvoltio": [
@@ -90683,6 +91289,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-9",
       "Artículo 9. Clasificación."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "memus": [
@@ -90875,6 +91487,38 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-4",
       "Artículo 4. Producción de patata de siembra."
+    ]
+  ],
+  "mesocenozoica": [
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ]
+  ],
+  "mesozoicas": [
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ]
+  ],
+  "mesozoico": [
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ]
+  ],
+  "messinienses": [
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
     ]
   ]
 };

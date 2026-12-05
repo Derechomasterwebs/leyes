@@ -3639,6 +3639,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2015-11431",
+      "title5",
+      "art-31",
+      "Artículo 31. Concepto de la intermediación laboral."
     ]
   ],
   "buenas": [
@@ -6093,6 +6099,48 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title6",
       "art-24",
       "Artículo 24. De la Tesorería."
+    ],
+    [
+      "BOE-A-2015-11426",
+      "title3",
+      "art-6",
+      "Artículo 6. Representantes de aeronavegabilidad."
+    ],
+    [
+      "BOE-A-2015-10491",
+      "title4",
+      "art-27",
+      "Artículo 27. Actas."
+    ],
+    [
+      "BOE-A-2015-10304",
+      "title3",
+      "art-9",
+      "Artículo 9. Actas de las sesiones."
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title3",
+      "art-9",
+      "Artículo 9. Disposiciones generales sobre la evaluación"
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title3",
+      "art-15",
+      "Artículo 15. Procedimiento para la evaluación del estad"
+    ],
+    [
+      "BOE-A-2015-8643",
+      "title2",
+      "art-18",
+      "Artículo 18. Solicitud de anotación y documentación que"
+    ],
+    [
+      "BOE-A-2015-8643",
+      "title2",
+      "art-23",
+      "Artículo 23. Facultad de certificar."
     ]
   ],
   "bulto": [
@@ -8703,6 +8751,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-14",
       "Artículo 14. De la orden de comparecencia de un imputad"
+    ],
+    [
+      "BOE-A-2015-10727",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
+      "Artículo único. Modificación de la Ley 1/2000, de 7 de "
     ]
   ],
   "buscarla": [
@@ -9083,6 +9137,18 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title24",
       "art-588-septies-a",
       "Artículo 588 septies a. Presupuestos."
+    ],
+    [
+      "BOE-A-2015-10725",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
+      "Artículo único. Modificación de la Ley de Enjuiciamient"
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
     ]
   ],
   "buger": [
@@ -9123,6 +9189,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title50",
       "art-835",
       "Artículo 835."
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
     ]
   ],
   "busca": [
@@ -9379,6 +9451,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-2",
       "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title6",
+      "art-80",
+      "Artículo 80. Prestaciones patrimoniales de carácter púb"
     ]
   ],
   "burlon": [
@@ -9723,6 +9801,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title4",
       "art-38",
       "Artículo 38. Organizaciones No Gubernamentales para el "
+    ],
+    [
+      "BOE-A-2015-11431",
+      "title5",
+      "art-39",
+      "Artículo 39. Evaluación continuada de las políticas act"
     ]
   ],
   "bujias": [
@@ -9913,6 +9997,18 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-11",
       "Artículo 11. Estructura orgánica."
+    ],
+    [
+      "BOE-A-2015-12999",
+      "title3",
+      "art-16",
+      "Artículo 16. Disponibilidad del sistema LexNET."
+    ],
+    [
+      "BOE-A-2015-12999",
+      "title3",
+      "art-19",
+      "Artículo 19. Sustituciones y autorizaciones de los prof"
     ]
   ],
   "buscadores": [
@@ -10159,6 +10255,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title7",
       "art-95",
       "Artículo 95. Subvenciones a las Entidades locales por s"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title7",
+      "art-104",
+      "Artículo 104. Subvenciones a las Entidades locales por "
     ]
   ],
   "burla": [
@@ -10403,6 +10505,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2015-10725",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
+      "Artículo único. Modificación de la Ley de Enjuiciamient"
     ]
   ],
   "buscaren": [
@@ -10419,6 +10527,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title23",
       "art-579",
       "Artículo 579. De la correspondencia escrita o telegráfi"
+    ],
+    [
+      "BOE-A-2015-10725",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
+      "Artículo único. Modificación de la Ley de Enjuiciamient"
     ]
   ],
   "burladero": [
@@ -10659,6 +10773,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title5",
       "art-36",
       "Artículo 36. Comprobación del contenido de los envíos."
+    ],
+    [
+      "BOE-A-2015-12999",
+      "title3",
+      "art-16",
+      "Artículo 16. Disponibilidad del sistema LexNET."
     ]
   ],
   "bubalus": [

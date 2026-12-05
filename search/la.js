@@ -5811,6 +5811,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title4",
+      "art-83",
+      "Artículo 83. Almacenes de productos terminados."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title4",
+      "art-98",
+      "Artículo 98. Almacenes auxiliares asociados a talleres."
     ]
   ],
   "laboratorios": [
@@ -7111,6 +7123,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-6",
       "Artículo 6. Funciones."
+    ],
+    [
+      "BOE-A-2015-11545",
+      "title2",
+      "art-16",
+      "Artículo 16. Procesos relativos a los efectos de un con"
+    ],
+    [
+      "BOE-A-2015-10727",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
+      "Artículo único. Modificación de la Ley 1/2000, de 7 de "
     ]
   ],
   "laudos": [
@@ -7377,6 +7401,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
       "Artículo único. Modificación de la Ley Orgánica 3/2013,"
+    ],
+    [
+      "BOE-A-2015-11545",
+      "title2",
+      "art-16",
+      "Artículo 16. Procesos relativos a los efectos de un con"
+    ],
+    [
+      "BOE-A-2015-8469",
+      "title2",
+      "art-10",
+      "Artículo 10. Modificación de la Ley 10/2012, de 20 de n"
     ]
   ],
   "lactancia": [
@@ -9767,6 +9803,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title7",
       "art-70",
       "Artículo 70. Competencias exclusivas."
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
     ]
   ],
   "laica": [
@@ -10119,6 +10161,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title6",
       "art-25",
       "Artículo 25. Protección con agua."
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title3",
+      "art-11",
+      "Artículo 11. Elementos de calidad para la clasificación"
     ]
   ],
   "lagunas": [
@@ -11523,6 +11577,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title3",
+      "art-11",
+      "Artículo 11. Elementos de calidad para la clasificación"
     ]
   ],
   "lactantes": [
@@ -12048,6 +12114,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
     ],
     [
       "BOE-A-2016-6846",
+      "title2",
+      "art-6",
+      "Artículo 6. Cuantías adicionales."
+    ],
+    [
+      "BOE-A-2015-7455",
       "title2",
       "art-6",
       "Artículo 6. Cuantías adicionales."
@@ -12813,6 +12885,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title6",
       "art-65",
       "Artículo 65. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title6",
+      "art-75",
+      "Artículo 75. Tasa por reserva del dominio público radio"
     ]
   ],
   "laminados": [
@@ -13297,6 +13375,24 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-1-2013-de-14-de-mayo",
       "Artículo segundo. Modificación de la Ley 1/2013, de 14 "
+    ],
+    [
+      "BOE-A-2015-11426",
+      "title4",
+      "art-7",
+      "Artículo 7. Certificado de tipo."
+    ],
+    [
+      "BOE-A-2015-10727",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
+      "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2015-8469",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 1/2013, de 14 de may"
     ]
   ],
   "largas": [
@@ -13347,6 +13443,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title2",
+      "art-9",
+      "Artículo 9. Clasificación de la cartuchería."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title6",
+      "art-136",
+      "Artículo 136. Adquisición de cartuchería."
     ]
   ],
   "lados": [
@@ -13673,6 +13781,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title7",
       "art-81",
       "Artículo 81. Clasificación de las sanciones."
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
     ]
   ],
   "laboratoriales": [
@@ -13843,6 +13957,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title7",
       "art-31",
       "Artículo 31. Insignias."
+    ],
+    [
+      "BOE-A-2015-11164",
+      "title1",
+      "art-4",
+      "Artículo 4. Medidas y accesorios de la bandera de Españ"
     ]
   ],
   "labrar": [
@@ -15305,6 +15425,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-8",
       "Artículo 8. Requisitos específicos para los productos d"
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
     ]
   ],
   "lazaretos": [
@@ -15737,6 +15863,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-30",
       "Artículo 30. Recompensas, cruces, medallas y pensiones "
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title3",
+      "art-31",
+      "Artículo 31. Recompensas, cruces, medallas y pensiones "
     ]
   ],
   "lactacion": [
@@ -16185,6 +16317,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title6",
       "art-25",
       "Artículo 25. Protección con agua."
+    ],
+    [
+      "BOE-A-2015-11164",
+      "title1",
+      "art-4",
+      "Artículo 4. Medidas y accesorios de la bandera de Españ"
     ]
   ],
   "labios": [
@@ -16305,6 +16443,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
     ]
   ],
   "lanos": [
@@ -17403,6 +17547,46 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title20",
       "art-2-16",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "lanzacabos": [
+    [
+      "BOE-A-2015-12054",
+      "title2",
+      "art-8",
+      "Artículo 8. Categorización."
+    ]
+  ],
+  "lampasado": [
+    [
+      "BOE-A-2015-11729",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
+    ]
+  ],
+  "lambel": [
+    [
+      "BOE-A-2015-11729",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
+    ]
+  ],
+  "lanilla": [
+    [
+      "BOE-A-2015-11729",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
+    ]
+  ],
+  "latino": [
+    [
+      "BOE-A-2015-11429",
+      "title3",
+      "art-22",
+      "Artículo 22. Requisitos de las denominaciones."
     ]
   ]
 };

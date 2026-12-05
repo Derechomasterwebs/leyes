@@ -15,6 +15,12 @@ window.BOE_SEARCH_SHARDS["zz"] = {
       "title8",
       "art-6-4",
       "Artículo 6. Identificaciones."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title2",
+      "art-5",
+      "Artículo 5. Obligaciones de los agentes económicos."
     ]
   ]
 };

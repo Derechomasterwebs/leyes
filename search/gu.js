@@ -5063,6 +5063,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-13",
       "Artículo 13. Otros requisitos que deben cumplirse duran"
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title6",
+      "art-136",
+      "Artículo 136. Adquisición de cartuchería."
     ]
   ],
   "guardar": [
@@ -6801,6 +6807,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-7",
       "Artículo 7. Visado de los trabajos."
+    ],
+    [
+      "BOE-A-2015-12051",
+      "title1",
+      "art-5",
+      "Artículo 5. Gastos subvencionables y límites."
     ]
   ],
   "gubernativas": [
@@ -7459,6 +7471,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title12",
       "art-49",
       "Artículo 49. Obligaciones de los investigadores en el r"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title4",
+      "art-42",
+      "Artículo 42. Limitación del importe de la revalorizació"
     ]
   ],
   "guie": [
@@ -8237,6 +8255,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title4",
       "art-10",
       "Artículo 10. Composición de la Comisión del Programa Na"
+    ],
+    [
+      "BOE-A-2015-11268",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "guerra": [
@@ -9231,6 +9255,24 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-2015-11729",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación del Guión y el Estandarte de Su Al"
+    ],
+    [
+      "BOE-A-2015-11729",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-2015-11429",
+      "title3",
+      "art-23",
+      "Artículo 23. Límites de las denominaciones."
     ]
   ],
   "guion": [
@@ -9461,6 +9503,24 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-11",
       "Artículo 11. Aportaciones."
+    ],
+    [
+      "BOE-A-2015-11729",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación del Guión y el Estandarte de Su Al"
+    ],
+    [
+      "BOE-A-2015-11729",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title6",
+      "art-70",
+      "Artículo 70. Límites para la aplicación del régimen sim"
     ]
   ],
   "guarderia": [
@@ -9583,6 +9643,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-14-bis",
       "Artículo 14 bis. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2015-8146",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
     ]
   ],
   "gubernamental": [
@@ -11323,6 +11389,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-47",
       "Artículo 47. Seguridad de las instalaciones."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title3",
+      "art-42",
+      "Artículo 42. Obligaciones relativas a los depósitos int"
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title3",
+      "art-53",
+      "Artículo 53. Obligaciones relativas a los depósitos."
     ]
   ],
   "guiara": [
@@ -11901,6 +11979,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title5",
       "art-22",
       "Artículo 22. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title6",
+      "art-136",
+      "Artículo 136. Adquisición de cartuchería."
     ]
   ],
   "guinovart": [
@@ -13069,6 +13153,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title13",
       "art-285",
       "Artículo 285."
+    ],
+    [
+      "BOE-A-2015-12047",
+      "title3",
+      "art-6",
+      "Artículo 6. Pruebas relativas al grado de integración e"
     ]
   ],
   "gula": [
@@ -13453,6 +13543,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title4",
       "art-36",
       "Artículo 36. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title4",
+      "art-37",
+      "Artículo 37. Determinación inicial de las pensiones del"
     ]
   ],
   "guardase": [
@@ -14325,6 +14421,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-6",
       "Artículo 6. Descripción de la condecoración correspondi"
+    ],
+    [
+      "BOE-A-2015-11729",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
     ]
   ],
   "guardasen": [
@@ -14395,6 +14497,22 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-11",
       "Artículo 11. Aportaciones."
+    ]
+  ],
+  "guatemala": [
+    [
+      "BOE-A-2015-12047",
+      "title3",
+      "art-6",
+      "Artículo 6. Pruebas relativas al grado de integración e"
+    ]
+  ],
+  "guardamanos": [
+    [
+      "BOE-A-2015-11164",
+      "title1",
+      "art-4",
+      "Artículo 4. Medidas y accesorios de la bandera de Españ"
     ]
   ]
 };

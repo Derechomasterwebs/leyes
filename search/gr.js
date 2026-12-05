@@ -5845,6 +5845,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-18",
       "Artículo 18. Exhibiciones cinematográficas efectuadas p"
+    ],
+    [
+      "BOE-A-2015-10725",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
+      "Artículo único. Modificación de la Ley de Enjuiciamient"
+    ],
+    [
+      "BOE-A-2015-10727",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
+      "Artículo único. Modificación de la Ley 1/2000, de 7 de "
     ]
   ],
   "gravemente": [
@@ -8991,6 +9003,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-11",
       "Artículo 11. Dirección General de Cartera Básica de Ser"
+    ],
+    [
+      "BOE-A-2015-11431",
+      "title5",
+      "art-33",
+      "Artículo 33. Agencias de colocación."
+    ],
+    [
+      "BOE-A-2015-11431",
+      "title5",
+      "art-34",
+      "Artículo 34. Principios básicos de la intermediación la"
     ]
   ],
   "gratuita": [
@@ -10635,6 +10659,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-13",
       "Artículo 13. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2015-12999",
+      "title3",
+      "art-16",
+      "Artículo 16. Disponibilidad del sistema LexNET."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title2",
+      "art-14",
+      "Artículo 14. Módulo económico de distribución de fondos"
     ]
   ],
   "grafica": [
@@ -11381,6 +11417,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-7",
       "Artículo 7. Información a los usuarios."
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2015-8146",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
     ]
   ],
   "grosor": [
@@ -11571,6 +11619,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-16",
       "Artículo 16. Información para el público."
+    ],
+    [
+      "BOE-A-2015-10725",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
+      "Artículo único. Modificación de la Ley de Enjuiciamient"
     ]
   ],
   "grabacion": [
@@ -12335,6 +12389,30 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-16",
       "Artículo 16. Información para el público."
+    ],
+    [
+      "BOE-A-2015-10725",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
+      "Artículo único. Modificación de la Ley de Enjuiciamient"
+    ],
+    [
+      "BOE-A-2015-10727",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
+      "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2015-8146",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2015-8564",
+      "title1",
+      "art-4",
+      "Artículo 4. Comunicaciones judiciales directas."
     ]
   ],
   "graduado": [
@@ -14449,6 +14527,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-24",
       "Artículo 24. Retribuciones del personal de las Fuerzas "
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title3",
+      "art-25",
+      "Artículo 25. Retribuciones del personal de las Fuerzas "
     ]
   ],
   "gratificaciones": [
@@ -15093,6 +15177,30 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-26",
       "Artículo 26. Retribuciones del personal del Cuerpo Naci"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title3",
+      "art-23",
+      "Artículo 23. Retribuciones de los funcionarios del Esta"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title3",
+      "art-25",
+      "Artículo 25. Retribuciones del personal de las Fuerzas "
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title3",
+      "art-26",
+      "Artículo 26. Retribuciones del personal del Cuerpo de l"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title3",
+      "art-27",
+      "Artículo 27. Retribuciones del personal del Cuerpo Naci"
     ]
   ],
   "gran": [
@@ -16261,6 +16369,30 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-56",
       "Artículo 56. Sociedades profesionales."
+    ],
+    [
+      "BOE-A-2015-12999",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-12999",
+      "title1",
+      "art-5",
+      "Artículo 5. Obligatoriedad para los profesionales de la"
+    ],
+    [
+      "BOE-A-2015-12047",
+      "title3",
+      "art-7",
+      "Artículo 7. Convenios de habilitación para la presentac"
+    ],
+    [
+      "BOE-A-2015-10491",
+      "title3",
+      "art-13",
+      "Artículo 13. Secretarios."
     ]
   ],
   "grabarse": [
@@ -19501,6 +19633,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-2015-10725",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
+      "Artículo único. Modificación de la Ley de Enjuiciamient"
     ]
   ],
   "gracias": [
@@ -20291,6 +20429,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title11",
       "art-2-7",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title5",
+      "art-106",
+      "Artículo 106. Acondicionamiento de las materias reglame"
     ]
   ],
   "gracia": [
@@ -21143,6 +21287,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-18",
       "Artículo 18. Exhibiciones cinematográficas efectuadas p"
+    ],
+    [
+      "BOE-A-2015-10725",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
+      "Artículo único. Modificación de la Ley de Enjuiciamient"
     ]
   ],
   "graficos": [
@@ -22013,6 +22163,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-4",
       "Artículo 4. Etiquetado."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title2",
+      "art-9",
+      "Artículo 9. Clasificación de la cartuchería."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title4",
+      "art-103",
+      "Artículo 103. Almacenamiento en armerías, empresas de s"
     ]
   ],
   "gratuitamente": [
@@ -23573,6 +23741,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación de la Ley 38/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title6",
+      "art-75",
+      "Artículo 75. Tasa por reserva del dominio público radio"
     ]
   ],
   "grasas": [
@@ -24817,6 +24991,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-13",
       "Artículo 13. Obligaciones formales."
+    ],
+    [
+      "BOE-A-2015-10727",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
+      "Artículo único. Modificación de la Ley 1/2000, de 7 de "
     ]
   ],
   "graven": [
@@ -25263,6 +25443,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-10",
       "Artículo 10. Período de recuperación de la inversión de"
+    ],
+    [
+      "BOE-A-2015-10727",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
+      "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2015-10143",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
+      "Artículo único. Modificación de la Ley 58/2003, de 17 d"
     ]
   ],
   "granalla": [
@@ -25791,6 +25983,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-62",
       "Artículo 62. Escala por transmisiones y rehabilitacione"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title6",
+      "art-71",
+      "Artículo 71. Escala por transmisiones y rehabilitacione"
     ]
   ],
   "gravoso": [
@@ -25995,6 +26193,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title7",
       "art-31",
       "Artículo 31. Insignias."
+    ],
+    [
+      "BOE-A-2015-11164",
+      "title1",
+      "art-4",
+      "Artículo 4. Medidas y accesorios de la bandera de Españ"
     ]
   ],
   "graduara": [
@@ -26255,6 +26459,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-22",
       "Artículo 22. Sanciones."
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title8",
+      "art-81",
+      "Artículo 81."
     ]
   ],
   "grabado": [
@@ -26957,6 +27167,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-62",
       "Artículo 62. Escala por transmisiones y rehabilitacione"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title6",
+      "art-71",
+      "Artículo 71. Escala por transmisiones y rehabilitacione"
     ]
   ],
   "gravaran": [
@@ -27663,6 +27879,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-23",
       "Artículo 23. Inicio del procedimiento y medidas provisi"
+    ],
+    [
+      "BOE-A-2015-10725",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
+      "Artículo único. Modificación de la Ley de Enjuiciamient"
     ]
   ],
   "graficas": [
@@ -27941,6 +28163,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-15",
       "Artículo 15. Instrucción y resolución."
+    ],
+    [
+      "BOE-A-2015-12051",
+      "title1",
+      "art-11",
+      "Artículo 11. Resolución."
+    ],
+    [
+      "BOE-A-2015-12052",
+      "title1",
+      "art-13",
+      "Artículo 13. Resolución."
+    ],
+    [
+      "BOE-A-2015-9607",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-general-de-la-ley",
+      "Artículo único. Modificación del Reglamento general de "
     ]
   ],
   "grande": [
@@ -28295,6 +28535,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-5",
       "Artículo 5. Requisitos esenciales."
+    ],
+    [
+      "BOE-A-2015-10726",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
+      "Artículo único. Modificación de la Ley de Enjuiciamient"
     ]
   ],
   "granada": [
@@ -28477,6 +28723,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2015-11729",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title6",
+      "art-80",
+      "Artículo 80. Prestaciones patrimoniales de carácter púb"
     ]
   ],
   "graciable": [
@@ -28623,6 +28881,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-3",
       "Artículo 3. Sujetos inscribibles."
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
     ]
   ],
   "granallas": [
@@ -29203,6 +29467,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-91",
       "Artículo 91. Polvorines auxiliares asociados a fábricas"
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title4",
+      "art-83",
+      "Artículo 83. Almacenes de productos terminados."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title4",
+      "art-98",
+      "Artículo 98. Almacenes auxiliares asociados a talleres."
     ]
   ],
   "gruesas": [
@@ -29527,6 +29803,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones relativas a las materias prima"
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "gramofonos": [
@@ -29759,6 +30041,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-65",
       "Artículo 65. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title6",
+      "art-75",
+      "Artículo 75. Tasa por reserva del dominio público radio"
     ]
   ],
   "gradualidad": [
@@ -29993,6 +30281,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
     ]
   ],
   "graduarse": [
@@ -31185,6 +31479,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-4",
       "Artículo 4. Características de los productos terminados"
+    ],
+    [
+      "BOE-A-2015-11545",
+      "title2",
+      "art-15",
+      "Artículo 15. Procesos relativos a la explotación o carg"
     ]
   ],
   "granulometria": [
@@ -31207,6 +31507,14 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title11",
       "art-2-7",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "gritara": [
+    [
+      "BOE-A-2015-11164",
+      "title1",
+      "art-3",
+      "Artículo 3. Protocolo y escolta de la bandera de España"
     ]
   ]
 };

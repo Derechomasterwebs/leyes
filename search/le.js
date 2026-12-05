@@ -271,6 +271,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-6",
       "Artículo 6. Instrumentos de medida sometidos a control."
+    ],
+    [
+      "BOE-A-2015-11071",
+      "title1",
+      "art-13",
+      "Artículo 13. Órgano de administración."
+    ],
+    [
+      "BOE-A-2015-11071",
+      "title3",
+      "art-19",
+      "Artículo 19. Concepto de Sociedad Participada por los T"
     ]
   ],
   "lecho": [
@@ -477,6 +489,42 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title3",
+      "art-10",
+      "Artículo 10. Elementos de calidad para la clasificación"
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title3",
+      "art-11",
+      "Artículo 11. Elementos de calidad para la clasificación"
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title3",
+      "art-12",
+      "Artículo 12. Elementos de calidad para la clasificación"
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title3",
+      "art-13",
+      "Artículo 13. Elementos de calidad para la clasificación"
     ]
   ],
   "les": [
@@ -2871,6 +2919,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-20",
       "Artículo 20. De la Presidencia del Consejo General."
+    ],
+    [
+      "BOE-A-2015-11725",
+      "title5",
+      "art-48",
+      "Artículo 48. Fase de concurso."
+    ],
+    [
+      "BOE-A-2015-8146",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
     ]
   ],
   "legales": [
@@ -11783,6 +11843,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title9",
       "art-32",
       "Artículo 32. Reglas y condiciones para la colocación de"
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title2",
+      "art-19",
+      "Artículo 19. Marcado CE."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title5",
+      "art-113",
+      "Artículo 113. Garantía del etiquetado."
+    ],
+    [
+      "BOE-A-2015-12051",
+      "title1",
+      "art-16",
+      "Artículo 16. Obligaciones de los beneficiarios."
     ]
   ],
   "legitimo": [
@@ -13005,6 +13083,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-10",
       "Artículo 10. Transmisión de información a la base de da"
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
     ]
   ],
   "lenguaje": [
@@ -13853,6 +13937,30 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title11",
       "art-48",
       "Artículo 48. Procedimiento para la publicación de un es"
+    ],
+    [
+      "BOE-A-2015-10725",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
+      "Artículo único. Modificación de la Ley de Enjuiciamient"
+    ],
+    [
+      "BOE-A-2015-10491",
+      "title2",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2015-8222",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
+      "Artículo primero. Modificación de la Ley Orgánica 1/199"
+    ],
+    [
+      "BOE-A-2015-7455",
+      "title3",
+      "art-7",
+      "Artículo 7. Estudios comprendidos."
     ]
   ],
   "lectivos": [
@@ -14131,6 +14239,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-4",
       "Artículo 4. Cuantías de las becas y ayudas al estudio d"
+    ],
+    [
+      "BOE-A-2015-7455",
+      "title2",
+      "art-3",
+      "Artículo 3. Cuantías de las becas y ayudas al estudio d"
+    ],
+    [
+      "BOE-A-2015-7455",
+      "title2",
+      "art-4",
+      "Artículo 4. Cuantías de las becas y ayudas al estudio d"
     ]
   ],
   "lectiva": [
@@ -14373,6 +14493,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-7",
       "Artículo 7. Requisitos para poder solicitar la renuncia"
+    ],
+    [
+      "BOE-A-2015-11983",
+      "title3",
+      "art-22",
+      "Artículo 22. Departamentos de coordinación didáctica."
     ]
   ],
   "legitimada": [
@@ -14903,6 +15029,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-17",
       "Artículo 17. Control de subvenciones."
+    ],
+    [
+      "BOE-A-2015-8564",
+      "title6",
+      "art-55",
+      "Artículo 55. Recursos."
     ]
   ],
   "lesiona": [
@@ -18077,6 +18209,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-17",
       "Artículo 17. Adquisición de la condición de colegiado y"
+    ],
+    [
+      "BOE-A-2015-10725",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
+      "Artículo único. Modificación de la Ley de Enjuiciamient"
     ]
   ],
   "legitimacion": [
@@ -19587,6 +19725,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title9",
       "art-31",
       "Artículo 31. Ventanilla única."
+    ],
+    [
+      "BOE-A-2015-10726",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
+      "Artículo único. Modificación de la Ley de Enjuiciamient"
     ]
   ],
   "legitima": [
@@ -22325,6 +22469,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2015-8222",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
+      "Artículo primero. Modificación de la Ley Orgánica 1/199"
     ]
   ],
   "legislador": [
@@ -29691,6 +29841,36 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-7",
       "Artículo 7. Solicitudes y documentación."
+    ],
+    [
+      "BOE-A-2015-12052",
+      "title1",
+      "art-15",
+      "Artículo 15. Obligaciones de los beneficiarios."
+    ],
+    [
+      "BOE-A-2015-9607",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-general-de-la-ley",
+      "Artículo único. Modificación del Reglamento general de "
+    ],
+    [
+      "BOE-A-2015-8564",
+      "title2",
+      "art-10",
+      "Artículo 10. Contenido y requisitos mínimos de las soli"
+    ],
+    [
+      "BOE-A-2015-8564",
+      "title6",
+      "art-54",
+      "Artículo 54. Proceso."
+    ],
+    [
+      "BOE-A-2015-8643",
+      "title2",
+      "art-9",
+      "Artículo 9. Inscripción de entidades de origen extranje"
     ]
   ],
   "lege": [
@@ -29815,6 +29995,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-5",
       "Artículo 5. Revocación y suspensión de los certificados"
+    ],
+    [
+      "BOE-A-2015-8146",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
     ]
   ],
   "levantarse": [
@@ -30041,6 +30227,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-20",
       "Artículo 20. Contratos."
+    ],
+    [
+      "BOE-A-2015-11725",
+      "title5",
+      "art-48",
+      "Artículo 48. Fase de concurso."
+    ],
+    [
+      "BOE-A-2015-11725",
+      "title5",
+      "art-50",
+      "Artículo 50. Fase de valoración económica de las oferta"
     ]
   ],
   "lenas": [
@@ -30091,6 +30289,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title7",
       "art-107",
       "Artículo 107."
+    ],
+    [
+      "BOE-A-2015-8146",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
     ]
   ],
   "legitimado": [
@@ -30585,6 +30789,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-39",
       "Artículo 39. Funciones del Consejo General."
+    ],
+    [
+      "BOE-A-2015-10726",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
+      "Artículo único. Modificación de la Ley de Enjuiciamient"
     ]
   ],
   "leyendas": [
@@ -31793,6 +32003,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-20",
       "Artículo 20. Marcado CE."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title2",
+      "art-19",
+      "Artículo 19. Marcado CE."
     ]
   ],
   "lectora": [
@@ -33177,6 +33393,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-8",
       "Artículo 8. Solicitudes de alta, baja o modificación de"
+    ],
+    [
+      "BOE-A-2015-10725",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
+      "Artículo único. Modificación de la Ley de Enjuiciamient"
     ]
   ],
   "lesa": [
@@ -33245,6 +33467,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2015-11545",
+      "title3",
+      "art-23",
+      "Artículo 23. Continuidad de la inmunidad respecto de lo"
     ]
   ],
   "letrado": [
@@ -35649,6 +35877,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2015-12052",
+      "title1",
+      "art-6",
+      "Artículo 6. Requisitos de los proyectos de inversión."
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title5",
+      "art-38",
+      "Artículo 38."
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title5",
+      "art-44",
+      "Artículo 44."
     ]
   ],
   "lesionen": [
@@ -36327,6 +36573,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-5",
       "Artículo 5. Fines."
+    ],
+    [
+      "BOE-A-2015-11545",
+      "title2",
+      "art-12",
+      "Artículo 12. Procesos relativos a la determinación de d"
     ]
   ],
   "lectivo": [
@@ -36627,6 +36879,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
       "Artículo único. Modificación de la Ley Orgánica 3/2013,"
+    ],
+    [
+      "BOE-A-2015-10143",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
+      "Artículo único. Modificación de la Ley 58/2003, de 17 d"
     ]
   ],
   "legalizada": [
@@ -36677,6 +36935,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title8",
       "art-198",
       "Artículo 198."
+    ],
+    [
+      "BOE-A-2015-11429",
+      "title4",
+      "art-64",
+      "Artículo 64. Documentos que deben adjuntarse a la solic"
     ]
   ],
   "leerse": [
@@ -37027,6 +37291,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
       "Artículo único. Modificación de la Ley Orgánica 3/2013,"
+    ],
+    [
+      "BOE-A-2015-10491",
+      "title4",
+      "art-26",
+      "Artículo 26. Acuerdos y votos particulares."
     ]
   ],
   "legatarios": [
@@ -37481,6 +37751,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-11",
       "Artículo 11. Documentación a presentar."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title5",
+      "art-52",
+      "Artículo 52. Avales para garantizar valores de renta fi"
     ]
   ],
   "lectivas": [
@@ -37840,6 +38116,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
     ],
     [
       "BOE-A-2016-6846",
+      "title2",
+      "art-3",
+      "Artículo 3. Cuantías de las becas y ayudas al estudio d"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title2",
+      "art-14",
+      "Artículo 14. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2015-7455",
       "title2",
       "art-3",
       "Artículo 3. Cuantías de las becas y ayudas al estudio d"
@@ -38329,6 +38617,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-42",
       "Artículo 42. Recursos económicos."
+    ],
+    [
+      "BOE-A-2015-11429",
+      "title3",
+      "art-12",
+      "Artículo 12. Documentación a depositar."
+    ],
+    [
+      "BOE-A-2015-11429",
+      "title4",
+      "art-64",
+      "Artículo 64. Documentos que deben adjuntarse a la solic"
     ]
   ],
   "leon": [
@@ -39341,6 +39641,60 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "articulo-decimotercero-modificacion-del-texto-refundido-de-l",
       "Artículo decimotercero. Modificación del texto refundid"
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title4",
+      "art-34",
+      "Artículo 34."
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title5",
+      "art-38",
+      "Artículo 38."
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title5",
+      "art-42",
+      "Artículo 42."
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title5",
+      "art-46",
+      "Artículo 46."
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title5",
+      "art-47",
+      "Artículo 47."
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title6",
+      "art-49",
+      "Artículo 49."
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title7",
+      "art-59",
+      "Artículo 59."
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title7",
+      "art-65",
+      "Artículo 65."
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title7",
+      "art-75",
+      "Artículo 75."
     ]
   ],
   "lento": [
@@ -39667,6 +40021,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-31",
       "Artículo 31. Información sobre protección de datos pers"
+    ],
+    [
+      "BOE-A-2015-10725",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
+      "Artículo único. Modificación de la Ley de Enjuiciamient"
     ]
   ],
   "lesbianas": [
@@ -40073,6 +40433,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-90",
       "Artículo 90."
+    ],
+    [
+      "BOE-A-2015-11071",
+      "title1",
+      "art-10",
+      "Artículo 10. Transmisión «mortis causa» de acciones o p"
     ]
   ],
   "leidas": [
@@ -40239,6 +40605,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title9",
       "art-5-5",
       "Artículo 5. Requisitos iniciales comunes."
+    ],
+    [
+      "BOE-A-2015-10927",
+      "title4",
+      "art-11",
+      "Artículo 11. Requisitos de medida de las instalaciones "
+    ],
+    [
+      "BOE-A-2015-10927",
+      "title4",
+      "art-15",
+      "Artículo 15. Liquidación y facturación en la modalidad "
     ]
   ],
   "leyenda": [
@@ -40427,6 +40805,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title8",
       "art-4-4",
       "Artículo 4. Uso restrictivo."
+    ],
+    [
+      "BOE-A-2015-12051",
+      "title1",
+      "art-16",
+      "Artículo 16. Obligaciones de los beneficiarios."
+    ],
+    [
+      "BOE-A-2015-11164",
+      "title1",
+      "art-4",
+      "Artículo 4. Medidas y accesorios de la bandera de Españ"
     ]
   ],
   "ler": [
@@ -40649,6 +41039,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-8146",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
     ]
   ],
   "lenosas": [
@@ -40851,6 +41247,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title9",
       "art-43",
       "Artículo 43. Contenido y conservación del archivo maest"
+    ],
+    [
+      "BOE-A-2015-12893",
+      "title2",
+      "art-11",
+      "Artículo 11. Obligaciones de los gestores de aeródromos"
+    ],
+    [
+      "BOE-A-2015-8564",
+      "title2",
+      "art-12",
+      "Artículo 12. Tramitación."
     ]
   ],
   "lenguajes": [
@@ -41265,6 +41673,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-7",
       "Artículo 7. Procedimiento de calificación efectuado por"
+    ],
+    [
+      "BOE-A-2015-12047",
+      "title3",
+      "art-5",
+      "Artículo 5. Requisitos y documentación."
     ]
   ],
   "lex": [
@@ -41533,6 +41947,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "articulo-segundo-modificacion-de-la-ley-10-2010-de-28-de-abr",
       "Artículo segundo. Modificación de la Ley 10/2010, de 28"
+    ],
+    [
+      "BOE-A-2015-11725",
+      "title5",
+      "art-42",
+      "Artículo 42. Composición del tribunal calificador."
     ]
   ],
   "leader": [
@@ -44555,6 +44975,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-21",
       "Artículo 21."
+    ],
+    [
+      "BOE-A-2015-8146",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
     ]
   ],
   "leguminosa": [
@@ -45175,6 +45601,74 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-15",
       "Artículo 15. Composición de los Comités de Ética de la "
+    ]
+  ],
+  "lexnet": [
+    [
+      "BOE-A-2015-12999",
+      "title2",
+      "art-8",
+      "Artículo 8. Canales electrónicos."
+    ],
+    [
+      "BOE-A-2015-12999",
+      "title2",
+      "art-9",
+      "Artículo 9. Presentación de escritos y documentos por c"
+    ],
+    [
+      "BOE-A-2015-12999",
+      "title2",
+      "art-10",
+      "Artículo 10. Traslado de copias electrónicas."
+    ],
+    [
+      "BOE-A-2015-12999",
+      "title2",
+      "art-11",
+      "Artículo 11. Comunicaciones y notificaciones por canale"
+    ],
+    [
+      "BOE-A-2015-12999",
+      "title3",
+      "art-13",
+      "Artículo 13. Definición y características."
+    ],
+    [
+      "BOE-A-2015-12999",
+      "title3",
+      "art-14",
+      "Artículo 14. Funcionalidades del sistema LexNET."
+    ],
+    [
+      "BOE-A-2015-12999",
+      "title3",
+      "art-15",
+      "Artículo 15. Administración del sistema."
+    ],
+    [
+      "BOE-A-2015-12999",
+      "title3",
+      "art-16",
+      "Artículo 16. Disponibilidad del sistema LexNET."
+    ],
+    [
+      "BOE-A-2015-12999",
+      "title3",
+      "art-17",
+      "Artículo 17. Operativa funcional del sistema en las pre"
+    ],
+    [
+      "BOE-A-2015-12999",
+      "title3",
+      "art-18",
+      "Artículo 18. Limitaciones por el volumen o formato de l"
+    ],
+    [
+      "BOE-A-2015-12999",
+      "title3",
+      "art-19",
+      "Artículo 19. Sustituciones y autorizaciones de los prof"
     ]
   ]
 };

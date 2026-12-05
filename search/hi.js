@@ -397,6 +397,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-5",
       "Artículo 5. Actuaciones susceptibles de ayuda y caracte"
+    ],
+    [
+      "BOE-A-2015-8469",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Real Decreto-ley 6/2012, d"
     ]
   ],
   "historico": [
@@ -7485,6 +7491,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-3",
       "Artículo 3. El Patronato."
+    ],
+    [
+      "BOE-A-2015-8643",
+      "title2",
+      "art-19",
+      "Artículo 19. Cancelación de la inscripción."
+    ],
+    [
+      "BOE-A-2015-8643",
+      "title3",
+      "art-26",
+      "Artículo 26. Secciones del Registro de Entidades Religi"
     ]
   ],
   "historicos": [
@@ -10281,6 +10299,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title16",
       "art-321",
       "Art. 321."
+    ],
+    [
+      "BOE-A-2015-11164",
+      "title1",
+      "art-3",
+      "Artículo 3. Protocolo y escolta de la bandera de España"
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title4",
+      "art-36",
+      "Artículo 36."
     ]
   ],
   "historia": [
@@ -11153,6 +11183,24 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-5",
       "Artículo 5. Procedimiento para la evaluación de las apt"
+    ],
+    [
+      "BOE-A-2015-12047",
+      "title3",
+      "art-6",
+      "Artículo 6. Pruebas relativas al grado de integración e"
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2015-8222",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
+      "Artículo primero. Modificación de la Ley Orgánica 1/199"
     ]
   ],
   "hidraulica": [
@@ -12789,6 +12837,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title6",
       "art-5-6",
       "Artículo 5. Centros de inspección visual de botellas."
+    ],
+    [
+      "BOE-A-2015-9607",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-general-de-la-ley",
+      "Artículo único. Modificación del Reglamento general de "
     ]
   ],
   "hidricos": [
@@ -13253,6 +13307,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2015-8146",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
     ]
   ],
   "hidraulico": [
@@ -15635,6 +15695,30 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-2",
       "Artículo 2. Exención de las exacciones relativas a la d"
+    ],
+    [
+      "BOE-A-2015-9801",
+      "title2",
+      "art-8",
+      "Artículo 8. Modificación de los presupuestos de las Con"
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title5",
+      "art-30",
+      "Artículo 30. Sistema de información sobre el estado y c"
+    ],
+    [
+      "BOE-A-2015-8146",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
     ]
   ],
   "hipotecarios": [
@@ -16297,6 +16381,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-5",
       "Artículo 5. Obligaciones de información."
+    ],
+    [
+      "BOE-A-2015-8469",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Real Decreto-ley 6/2012, d"
+    ],
+    [
+      "BOE-A-2015-8469",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 1/2013, de 14 de may"
     ]
   ],
   "hidrologicos": [
@@ -16875,6 +16971,24 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-11",
       "Artículo 11. Condiciones de autorización."
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title3",
+      "art-19",
+      "Artículo 19. Especificaciones técnicas para el seguimie"
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title4",
+      "art-21",
+      "Artículo 21. Empleo de matrices y taxones de la biota a"
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title4",
+      "art-29",
+      "Artículo 29. Superación de las normas de calidad ambien"
     ]
   ],
   "hicieron": [
@@ -17021,6 +17135,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-22",
       "Artículo 22. Publicación de las listas provisionales."
+    ],
+    [
+      "BOE-A-2015-12999",
+      "title3",
+      "art-17",
+      "Artículo 17. Operativa funcional del sistema en las pre"
+    ],
+    [
+      "BOE-A-2015-10727",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
+      "Artículo único. Modificación de la Ley 1/2000, de 7 de "
     ]
   ],
   "hipotecaria": [
@@ -18705,6 +18831,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-5",
       "Artículo 5. Obligaciones de información."
+    ],
+    [
+      "BOE-A-2015-8469",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Real Decreto-ley 6/2012, d"
+    ],
+    [
+      "BOE-A-2015-8469",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 1/2013, de 14 de may"
     ]
   ],
   "hipotesis": [
@@ -20523,6 +20661,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-5",
       "Artículo 5. Procedimiento para la evaluación de las apt"
+    ],
+    [
+      "BOE-A-2015-11725",
+      "title4",
+      "art-33",
+      "Artículo 33. Cuenta de Garantías para operar en el Sist"
+    ],
+    [
+      "BOE-A-2015-11268",
+      "title1",
+      "art-21",
+      "Artículo 21. Inspecciones."
     ]
   ],
   "hipotecar": [
@@ -21383,6 +21533,36 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-8",
       "Artículo 8. Presentación de solicitudes."
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title4",
+      "art-34",
+      "Artículo 34."
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title7",
+      "art-61",
+      "Artículo 61."
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title7",
+      "art-65",
+      "Artículo 65."
+    ],
+    [
+      "BOE-A-2015-10727",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
+      "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2015-8643",
+      "title4",
+      "art-33",
+      "Artículo 33. Obtención de certificados y copias de los "
     ]
   ],
   "hipotecarias": [
@@ -21789,6 +21969,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-23",
       "Artículo 23. Activos de cobertura admisibles para las c"
+    ],
+    [
+      "BOE-A-2015-8469",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Real Decreto-ley 6/2012, d"
     ]
   ],
   "hipotecante": [
@@ -22003,6 +22189,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-11729",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
     ]
   ],
   "historicamente": [
@@ -22289,6 +22481,30 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-5",
       "Artículo 5. Reserva de denominación."
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title5",
+      "art-39",
+      "Artículo 39."
+    ],
+    [
+      "BOE-A-2015-10727",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
+      "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2015-8222",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
+      "Artículo primero. Modificación de la Ley Orgánica 1/199"
+    ],
+    [
+      "BOE-A-2015-8222",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
     ]
   ],
   "hicieran": [
@@ -22573,6 +22789,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-94",
       "Artículo 94. Régimen."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title4",
+      "art-101",
+      "Artículo 101. Régimen."
     ]
   ],
   "hitos": [
@@ -23893,6 +24115,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-13-ter",
       "Artículo 13 ter. Procedimiento de autorización de la ex"
+    ],
+    [
+      "BOE-A-2015-12051",
+      "title1",
+      "art-8",
+      "Artículo 8. Solicitud y documentación."
+    ],
+    [
+      "BOE-A-2015-10725",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
+      "Artículo único. Modificación de la Ley de Enjuiciamient"
     ]
   ],
   "hipocarbonicos": [
@@ -24447,6 +24681,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-13-9",
       "Artículo 13. Medidas higiénicas y de primeros auxilios."
+    ],
+    [
+      "BOE-A-2015-11983",
+      "title1",
+      "art-6",
+      "Artículo 6. Sede e instalaciones."
     ]
   ],
   "hidrologico": [
@@ -28677,6 +28917,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-4",
       "Artículo 4. Conceptos subvencionables."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title7",
+      "art-104",
+      "Artículo 104. Subvenciones a las Entidades locales por "
     ]
   ],
   "hibridaciones": [
@@ -29217,6 +29463,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-6",
       "Artículo 6. Cuantías adicionales."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title6",
+      "art-80",
+      "Artículo 80. Prestaciones patrimoniales de carácter púb"
+    ],
+    [
+      "BOE-A-2015-7455",
+      "title2",
+      "art-6",
+      "Artículo 6. Cuantías adicionales."
     ]
   ],
   "higienica": [
@@ -29539,6 +29797,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-7",
       "Artículo 7. Información a los usuarios."
+    ],
+    [
+      "BOE-A-2015-12052",
+      "title1",
+      "art-6",
+      "Artículo 6. Requisitos de los proyectos de inversión."
     ]
   ],
   "historias": [
@@ -30613,6 +30877,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-2",
       "Artículo 2. Integración en el Instituto Nacional de Téc"
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title3",
+      "art-10",
+      "Artículo 10. Elementos de calidad para la clasificación"
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title3",
+      "art-11",
+      "Artículo 11. Elementos de calidad para la clasificación"
     ]
   ],
   "hidrodeslizadores": [
@@ -30779,6 +31055,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-37",
       "Artículo 37. Grupos y subgrupos de clasificación en los"
+    ],
+    [
+      "BOE-A-2015-9607",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-general-de-la-ley",
+      "Artículo único. Modificación del Reglamento general de "
     ]
   ],
   "historiales": [
@@ -31567,6 +31849,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
     ]
   ],
   "hijastros": [
@@ -32295,6 +32583,54 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title31",
       "art-51-3",
       "Artículo 51. Medidas relativas a las concesiones de agu"
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title3",
+      "art-10",
+      "Artículo 10. Elementos de calidad para la clasificación"
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title3",
+      "art-11",
+      "Artículo 11. Elementos de calidad para la clasificación"
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title3",
+      "art-12",
+      "Artículo 12. Elementos de calidad para la clasificación"
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title3",
+      "art-13",
+      "Artículo 13. Elementos de calidad para la clasificación"
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title3",
+      "art-14",
+      "Artículo 14. Condiciones de referencia, límites de clas"
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title3",
+      "art-15",
+      "Artículo 15. Procedimiento para la evaluación del estad"
     ]
   ],
   "hidrometeorologicos": [
@@ -33609,6 +33945,14 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-4",
       "Artículo 4. Producción de patata de siembra."
+    ]
+  ],
+  "hidroaerodromos": [
+    [
+      "BOE-A-2015-12893",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ]
 };

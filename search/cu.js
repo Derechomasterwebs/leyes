@@ -20471,6 +20471,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-84",
       "Artículo 84. Prescripciones obligatorias."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title3",
+      "art-35",
+      "Artículo 35. Prescripciones obligatorias y observacione"
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title4",
+      "art-91",
+      "Artículo 91. Prescripciones obligatorias y observacione"
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title3",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "cuadro": [
@@ -24959,6 +24977,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "articulo-segundo-modificacion-del-real-decreto-1515-2007-de-",
       "Artículo segundo. Modificación del Real Decreto 1515/20"
+    ],
+    [
+      "BOE-A-2015-11431",
+      "title2",
+      "art-1",
+      "Artículo 1. Definición."
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "cualitativa": [
@@ -25459,6 +25489,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "articulo-segundo-modificacion-del-real-decreto-1515-2007-de-",
       "Artículo segundo. Modificación del Real Decreto 1515/20"
+    ],
+    [
+      "BOE-A-2015-11431",
+      "title2",
+      "art-1",
+      "Artículo 1. Definición."
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "cultura": [
@@ -31827,6 +31869,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-12",
       "Artículo 12. Tramitación de las ayudas por los puntos d"
+    ],
+    [
+      "BOE-A-2015-12051",
+      "title1",
+      "art-12",
+      "Artículo 12. Justificación de los gastos y pago de las "
+    ],
+    [
+      "BOE-A-2015-10727",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
+      "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2015-8643",
+      "title2",
+      "art-16",
+      "Artículo 16. Solicitud de cancelación de la adhesión de"
     ]
   ],
   "cumpliendo": [
@@ -34491,6 +34551,30 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "articulo-tercero-modificacion-de-la-ley-15-2007-de-3-de-juli",
       "Artículo tercero. Modificación de la Ley 15/2007, de 3 "
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title2",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title3",
+      "art-19",
+      "Artículo 19."
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title7",
+      "art-55",
+      "Artículo 55."
+    ],
+    [
+      "BOE-A-2015-10725",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
+      "Artículo único. Modificación de la Ley de Enjuiciamient"
     ]
   ],
   "culpables": [
@@ -42907,6 +42991,30 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-10",
       "Artículo 10. Deducciones de la renta familiar."
+    ],
+    [
+      "BOE-A-2015-7455",
+      "title2",
+      "art-3",
+      "Artículo 3. Cuantías de las becas y ayudas al estudio d"
+    ],
+    [
+      "BOE-A-2015-7455",
+      "title2",
+      "art-4",
+      "Artículo 4. Cuantías de las becas y ayudas al estudio d"
+    ],
+    [
+      "BOE-A-2015-7455",
+      "title3",
+      "art-7",
+      "Artículo 7. Estudios comprendidos."
+    ],
+    [
+      "BOE-A-2015-7455",
+      "title4",
+      "art-10",
+      "Artículo 10. Deducciones de la renta familiar."
     ]
   ],
   "cuentan": [
@@ -43353,6 +43461,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-4",
       "Artículo 4. Conceptos subvencionables."
+    ],
+    [
+      "BOE-A-2015-10927",
+      "title3",
+      "art-7",
+      "Artículo 7. Procedimiento de conexión y acceso en las m"
     ]
   ],
   "cursadas": [
@@ -43733,6 +43847,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-37",
       "Artículo 37. Solicitud de ingreso."
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title1",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-2015-8564",
+      "title2",
+      "art-19",
+      "Artículo 19. Normativa general en materia de protección"
     ]
   ],
   "cursados": [
@@ -45775,6 +45901,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-9",
       "Artículo 9. Fondo Extraordinario de lucha contra la seq"
+    ],
+    [
+      "BOE-A-2015-11983",
+      "title1",
+      "art-9",
+      "Artículo 9. Criterios de admisión a la oferta formativa"
     ]
   ],
   "cursar": [
@@ -46931,6 +47063,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-48",
       "Artículo 48. Pase a la situación de reserva con carácte"
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title6",
+      "art-136",
+      "Artículo 136. Adquisición de cartuchería."
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
     ]
   ],
   "culminara": [
@@ -47405,6 +47549,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-20",
       "Artículo 20. Reparadores."
+    ],
+    [
+      "BOE-A-2015-10727",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
+      "Artículo único. Modificación de la Ley 1/2000, de 7 de "
     ]
   ],
   "cumplimentacion": [
@@ -48193,6 +48343,48 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-2",
       "Artículo 2. Cumplimentación y presentación de la solici"
+    ],
+    [
+      "BOE-A-2015-12999",
+      "title3",
+      "art-17",
+      "Artículo 17. Operativa funcional del sistema en las pre"
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title3",
+      "art-48",
+      "Artículo 48. Comunicación de accidentes."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title3",
+      "art-57",
+      "Artículo 57. Dirección del taller."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title4",
+      "art-86",
+      "Artículo 86. Comunicación de accidentes."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title11",
+      "art-195",
+      "Artículo 195. Infracciones leves."
+    ],
+    [
+      "BOE-A-2015-11122",
+      "title2",
+      "art-3",
+      "Artículo 3. Puntos de Atención al Emprendedor"
+    ],
+    [
+      "BOE-A-2015-8647",
+      "title1",
+      "art-5",
+      "Artículo 5. Declaraciones obligatorias en el INFOVI."
     ]
   ],
   "cumplimentar": [
@@ -49415,6 +49607,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title8",
       "art-53",
       "Artículo 53. Ejecución de la resolución de puesta en li"
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title9",
+      "art-149",
+      "Artículo 149. Guía de circulación para cartuchería metá"
     ]
   ],
   "cumplimentados": [
@@ -55543,6 +55741,30 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "articulo-unico-normas-sobre-determinacion-y-revalorizacion-d",
       "Artículo único. Normas sobre determinación y revaloriza"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title4",
+      "art-39",
+      "Artículo 39. Limitación del señalamiento inicial de las"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title4",
+      "art-41",
+      "Artículo 41. Pensiones no revalorizables."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title8",
+      "art-115",
+      "Artículo 115. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2015-8469",
+      "title2",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 35/2006, de 28 de no"
     ]
   ],
   "cubrira": [
@@ -58155,6 +58377,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificaciones de la Ley 27/2014, de 27 de "
+    ],
+    [
+      "BOE-A-2015-11071",
+      "title1",
+      "art-9",
+      "Artículo 9. Transmisión de acciones y participaciones e"
+    ],
+    [
+      "BOE-A-2015-8643",
+      "title2",
+      "art-18",
+      "Artículo 18. Solicitud de anotación y documentación que"
     ]
   ],
   "culpa": [
@@ -61481,6 +61715,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title8",
       "art-34",
       "Artículo 34. Fabricación e importación de los medicamen"
+    ],
+    [
+      "BOE-A-2015-12999",
+      "title3",
+      "art-17",
+      "Artículo 17. Operativa funcional del sistema en las pre"
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title2",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-2015-8146",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
     ]
   ],
   "cuantias": [
@@ -63601,6 +63853,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-10",
       "Artículo 10. El Servicio."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title4",
+      "art-37",
+      "Artículo 37. Determinación inicial de las pensiones del"
     ]
   ],
   "cuantitativos": [
@@ -64434,6 +64692,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
     ],
     [
       "BOE-A-2016-6846",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2015-11268",
+      "title1",
+      "art-11",
+      "Artículo 11. Modificación de una instalación, estableci"
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-7455",
       "title1",
       "art-1",
       "Artículo 1. Objeto."
@@ -66689,6 +66965,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title6",
       "art-65",
       "Artículo 65. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title6",
+      "art-75",
+      "Artículo 75. Tasa por reserva del dominio público radio"
     ]
   ],
   "custodiara": [
@@ -67443,6 +67725,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-31",
       "Artículo 31. Planificación del control financiero."
+    ],
+    [
+      "BOE-A-2015-11268",
+      "title1",
+      "art-11",
+      "Artículo 11. Modificación de una instalación, estableci"
     ]
   ],
   "culmina": [
@@ -68089,6 +68377,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-8",
       "Artículo 8. Entidades Colaboradoras en materia de segur"
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2015-8146",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
     ]
   ],
   "cumple": [
@@ -69053,6 +69353,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title9",
       "art-43",
       "Artículo 43. Contenido y conservación del archivo maest"
+    ],
+    [
+      "BOE-A-2015-10725",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
+      "Artículo único. Modificación de la Ley de Enjuiciamient"
     ]
   ],
   "custodiados": [
@@ -69331,6 +69637,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title9",
       "art-3-5",
       "Artículo 3. Generalidades."
+    ],
+    [
+      "BOE-A-2015-10727",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
+      "Artículo único. Modificación de la Ley 1/2000, de 7 de "
     ]
   ],
   "cuestionar": [
@@ -69581,6 +69893,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-37",
       "Artículo 37. Informe resumen."
+    ],
+    [
+      "BOE-A-2015-8146",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
     ]
   ],
   "cumplimentarse": [
@@ -69769,6 +70087,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-9",
       "Artículo 9. Solicitudes y documentación."
+    ],
+    [
+      "BOE-A-2015-11122",
+      "title2",
+      "art-4",
+      "Artículo 4. Naturaleza y contenido del DUE de extinción"
+    ],
+    [
+      "BOE-A-2015-8647",
+      "title1",
+      "art-3",
+      "Artículo 3. Declaración de cosecha."
     ]
   ],
   "custodien": [
@@ -70199,6 +70529,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title8",
       "art-54",
       "Artículo 54. Septuagenarios y enfermos graves."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title7",
+      "art-107",
+      "Artículo 107. Anticipos a favor de los Ayuntamientos po"
     ]
   ],
   "curador": [
@@ -71117,6 +71453,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-10",
       "Artículo 10. Autoridad de Gestión y Organismo Intermedi"
+    ],
+    [
+      "BOE-A-2015-9607",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-general-de-la-ley",
+      "Artículo único. Modificación del Reglamento general de "
     ]
   ],
   "cubran": [
@@ -71701,6 +72043,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-4",
       "Artículo 4. Seguro de responsabilidad civil."
+    ],
+    [
+      "BOE-A-2015-11426",
+      "title8",
+      "art-34",
+      "Artículo 34. Requisitos para la expedición de un certif"
     ]
   ],
   "cuantifique": [
@@ -71817,6 +72165,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-22",
       "Artículo 22. Procedimiento de determinación de afección"
+    ],
+    [
+      "BOE-A-2015-10143",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
+      "Artículo único. Modificación de la Ley 58/2003, de 17 d"
     ]
   ],
   "cumplimento": [
@@ -72161,6 +72515,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title7",
       "art-101",
       "Artículo 101. Retenciones a practicar a las Entidades l"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title7",
+      "art-110",
+      "Artículo 110. Retenciones a practicar a las Entidades l"
     ]
   ],
   "cumplirlos": [
@@ -73381,6 +73741,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-13-5",
       "Artículo 13. Cimentaciones."
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "cursara": [
@@ -73833,6 +74199,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title12",
       "art-54",
       "Artículo 54. Procedimiento en el caso de productos que "
+    ],
+    [
+      "BOE-A-2015-12893",
+      "title5",
+      "art-26",
+      "Artículo 26. Iniciación del procedimiento previo a la a"
     ]
   ],
   "cuantitativas": [
@@ -75251,6 +75623,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-81",
       "Artículo 81. Inspecciones de los depósitos."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title3",
+      "art-32",
+      "Artículo 32. Inspecciones de los talleres."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title4",
+      "art-88",
+      "Artículo 88. Inspecciones de los depósitos."
+    ],
+    [
+      "BOE-A-2015-10491",
+      "title5",
+      "art-30",
+      "Artículo 30. Custodia del Archivo."
     ]
   ],
   "cumpliendose": [
@@ -76231,6 +76621,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-4",
       "Artículo 4. Competencia general."
+    ],
+    [
+      "BOE-A-2015-10491",
+      "title3",
+      "art-12",
+      "Artículo 12. Secretario general."
     ]
   ],
   "cumpliera": [
@@ -77937,6 +78333,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-9607",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-general-de-la-ley",
+      "Artículo único. Modificación del Reglamento general de "
     ]
   ],
   "cuadernos": [
@@ -78211,6 +78613,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-17",
       "Artículo 17. Funciones del Ministerio de Agricultura y "
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
     ]
   ],
   "cuarter": [
@@ -79103,6 +79511,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
       "Artículo único. Modificación de la Ley Orgánica 3/2013,"
+    ],
+    [
+      "BOE-A-2015-11983",
+      "title2",
+      "art-10",
+      "Artículo 10. Proyecto funcional."
     ]
   ],
   "cuatrimestrales": [
@@ -79383,6 +79797,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-7",
       "Artículo 7. Procedimiento para las cancelaciones."
+    ],
+    [
+      "BOE-A-2015-11545",
+      "title8",
+      "art-53",
+      "Artículo 53. Comunicaciones de los Estados extranjeros "
     ]
   ],
   "cumplian": [
@@ -80029,6 +80449,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-6",
       "Artículo 6. Cuantías adicionales."
+    ],
+    [
+      "BOE-A-2015-7455",
+      "title2",
+      "art-3",
+      "Artículo 3. Cuantías de las becas y ayudas al estudio d"
+    ],
+    [
+      "BOE-A-2015-7455",
+      "title2",
+      "art-4",
+      "Artículo 4. Cuantías de las becas y ayudas al estudio d"
+    ],
+    [
+      "BOE-A-2015-7455",
+      "title2",
+      "art-6",
+      "Artículo 6. Cuantías adicionales."
     ]
   ],
   "cuidador": [
@@ -80103,6 +80541,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos de los programas y actividades f"
+    ],
+    [
+      "BOE-A-2015-8469",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Real Decreto-ley 6/2012, d"
+    ],
+    [
+      "BOE-A-2015-8469",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 1/2013, de 14 de may"
     ]
   ],
   "culto": [
@@ -80453,6 +80903,48 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title12",
       "art-292",
       "Art. 292."
+    ],
+    [
+      "BOE-A-2015-8642",
+      "title2",
+      "art-3",
+      "Artículo 3. Requisitos."
+    ],
+    [
+      "BOE-A-2015-8643",
+      "title1",
+      "art-2",
+      "Artículo 2. Entidades inscribibles."
+    ],
+    [
+      "BOE-A-2015-8643",
+      "title1",
+      "art-3",
+      "Artículo 3. Actos con acceso al Registro."
+    ],
+    [
+      "BOE-A-2015-8643",
+      "title2",
+      "art-6",
+      "Artículo 6. Inscripción de Iglesias, Confesiones y Comu"
+    ],
+    [
+      "BOE-A-2015-8643",
+      "title2",
+      "art-17",
+      "Artículo 17. Solicitud de anotación y cancelación de lu"
+    ],
+    [
+      "BOE-A-2015-8643",
+      "title2",
+      "art-18",
+      "Artículo 18. Solicitud de anotación y documentación que"
+    ],
+    [
+      "BOE-A-2015-8643",
+      "title3",
+      "art-27",
+      "Artículo 27. Fichas registrales."
     ]
   ],
   "cumplidamente": [
@@ -83275,6 +83767,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-14",
       "Artículo 14. Obligaciones de las entidades beneficiaria"
+    ],
+    [
+      "BOE-A-2015-8647",
+      "title1",
+      "art-3",
+      "Artículo 3. Declaración de cosecha."
+    ],
+    [
+      "BOE-A-2015-8469",
+      "title2",
+      "art-10",
+      "Artículo 10. Modificación de la Ley 10/2012, de 20 de n"
     ]
   ],
   "curativas": [
@@ -83441,6 +83945,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title7",
       "art-76",
       "Artículo 76. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-12893",
+      "title3",
+      "art-14",
+      "Artículo 14. Calles de rodaje."
+    ],
+    [
+      "BOE-A-2015-11725",
+      "title3",
+      "art-26",
+      "Artículo 26. Tipos de negociación."
     ]
   ],
   "culturas": [
@@ -83745,6 +84261,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title19",
       "art-17-3",
       "Artículo 17. Generalidades."
+    ],
+    [
+      "BOE-A-2015-10727",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
+      "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2015-10491",
+      "title3",
+      "art-9",
+      "Artículo 9. Presidentes de Sección."
+    ],
+    [
+      "BOE-A-2015-8222",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
+      "Artículo primero. Modificación de la Ley Orgánica 1/199"
     ]
   ],
   "cuantificado": [
@@ -84181,6 +84715,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title13",
       "art-14-2",
       "Artículo 14. Riesgo de incendio."
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos para el control adicional de las"
+    ],
+    [
+      "BOE-A-2015-8146",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
     ]
   ],
   "cubico": [
@@ -84625,6 +85171,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title7",
       "art-95",
       "Artículo 95. Subvenciones a las Entidades locales por s"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title7",
+      "art-104",
+      "Artículo 104. Subvenciones a las Entidades locales por "
     ]
   ],
   "cumplirla": [
@@ -85377,6 +85929,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "articulo-treinta-y-cinco",
       "Artículo treinta y cinco"
+    ],
+    [
+      "BOE-A-2015-10143",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
+      "Artículo único. Modificación de la Ley 58/2003, de 17 d"
     ]
   ],
   "cuantificarse": [
@@ -85541,6 +86099,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-19",
       "Artículo 19. Subsanación de defectos."
+    ],
+    [
+      "BOE-A-2015-10727",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
+      "Artículo único. Modificación de la Ley 1/2000, de 7 de "
     ]
   ],
   "cuantificando": [
@@ -85871,6 +86435,36 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title8",
       "art-89",
       "Artículo 89. Obtención de licencias de pleno derecho."
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title4",
+      "art-30",
+      "Artículo 30."
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title5",
+      "art-44",
+      "Artículo 44."
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title7",
+      "art-63",
+      "Artículo 63."
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title7",
+      "art-74",
+      "Artículo 74."
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title8",
+      "art-84",
+      "Artículo 84."
     ]
   ],
   "cuantificarlos": [
@@ -86001,6 +86595,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-2",
       "Artículo 2. Liquidación del Fondo."
+    ],
+    [
+      "BOE-A-2015-10727",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
+      "Artículo único. Modificación de la Ley 1/2000, de 7 de "
     ]
   ],
   "cups": [
@@ -86509,6 +87109,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-13",
       "Artículo 13. Solicitud de subvención."
+    ],
+    [
+      "BOE-A-2015-8564",
+      "title2",
+      "art-32",
+      "Artículo 32. Práctica en España de la prueba solicitada"
     ]
   ],
   "curativos": [
@@ -86563,6 +87169,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-7",
       "Artículo 7. Obligaciones del asegurador y del perjudica"
+    ],
+    [
+      "BOE-A-2015-10304",
+      "title4",
+      "art-37",
+      "Artículo 37. Cancelación, devolución y ejecución de gar"
     ]
   ],
   "cuellos": [
@@ -86981,6 +87593,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title8",
       "art-4-4",
       "Artículo 4. Uso restrictivo."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title6",
+      "art-75",
+      "Artículo 75. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2015-8469",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Real Decreto-ley 6/2012, d"
     ]
   ],
   "cuantificable": [
@@ -87545,6 +88169,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-7",
       "Artículo 7. Dirección General de Planificación Estadíst"
+    ],
+    [
+      "BOE-A-2015-11268",
+      "title1",
+      "art-6",
+      "Artículo 6. Autoridades competentes."
     ]
   ],
   "cunicultura": [
@@ -88233,6 +88863,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-6",
       "Artículo 6. Principios relativos al tratamiento de dato"
+    ],
+    [
+      "BOE-A-2015-10726",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
+      "Artículo único. Modificación de la Ley de Enjuiciamient"
     ]
   ],
   "cuevas": [
@@ -88405,6 +89041,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-2",
       "Artículo 2. Estructura y contenido de la memoria del an"
+    ],
+    [
+      "BOE-A-2015-9607",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-general-de-la-ley",
+      "Artículo único. Modificación del Reglamento general de "
     ]
   ],
   "cuidarla": [
@@ -89717,6 +90359,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-16",
       "Artículo 16."
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title5",
+      "art-38",
+      "Artículo 38."
     ]
   ],
   "culposos": [
@@ -90731,6 +91379,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-4",
       "Artículo 4. Consentimiento informado."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title10",
+      "art-191",
+      "Artículo 191. Disposiciones generales."
     ]
   ],
   "cubicados": [
@@ -91989,6 +92643,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-14",
       "Artículo 14. Secretario."
+    ],
+    [
+      "BOE-A-2015-12399",
+      "title1",
+      "art-5",
+      "Artículo 5. Información a suministrar."
     ]
   ],
   "cumplirian": [
@@ -92965,6 +93625,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title19",
       "art-2-15",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-11164",
+      "title1",
+      "art-4",
+      "Artículo 4. Medidas y accesorios de la bandera de Españ"
     ]
   ],
   "cubrirlo": [
@@ -93713,6 +94379,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-9",
       "Artículo 9. Transporte del cemento."
+    ],
+    [
+      "BOE-A-2015-12047",
+      "title3",
+      "art-6",
+      "Artículo 6. Pruebas relativas al grado de integración e"
     ]
   ],
   "cualificadora": [
@@ -93851,6 +94523,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-1",
       "Artículo 1."
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
     ]
   ],
   "cuerno": [
@@ -93977,6 +94655,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-6",
       "Artículo 6. Símbolos de la Comunidad y fiesta oficial."
+    ],
+    [
+      "BOE-A-2015-11729",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
     ]
   ],
   "cuartelada": [
@@ -94097,6 +94781,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-12051",
+      "title1",
+      "art-16",
+      "Artículo 16. Obligaciones de los beneficiarios."
     ]
   ],
   "cuidada": [
@@ -94585,6 +95275,38 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-5",
       "Artículo 5. Precintado de la patata de siembra."
+    ]
+  ],
+  "cuatricomia": [
+    [
+      "BOE-A-2015-11729",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
+    ]
+  ],
+  "cuadra": [
+    [
+      "BOE-A-2015-11729",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
+    ]
+  ],
+  "cuja": [
+    [
+      "BOE-A-2015-11164",
+      "title1",
+      "art-4",
+      "Artículo 4. Medidas y accesorios de la bandera de Españ"
+    ]
+  ],
+  "cursarlas": [
+    [
+      "BOE-A-2015-8564",
+      "title2",
+      "art-12",
+      "Artículo 12. Tramitación."
     ]
   ]
 };

@@ -2839,6 +2839,12 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title3",
       "art-17",
       "Artículo 17. Revocación de la autorización."
+    ],
+    [
+      "BOE-A-2015-11431",
+      "title3",
+      "art-18",
+      "Artículo 18. Competencias."
     ]
   ],
   "europeos": [
@@ -5477,6 +5483,24 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title2",
       "art-10",
       "Artículo 10. Comercialización de motores."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title1",
+      "art-11",
+      "Artículo 11. De las limitaciones presupuestarias."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title5",
+      "art-51",
+      "Artículo 51. Importe de los Avales del Estado."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title6",
+      "art-74",
+      "Artículo 74. Tasas."
     ]
   ],
   "europa": [
@@ -6247,6 +6271,24 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title1",
       "art-3",
       "Artículo 3. Naturaleza y finalidad."
+    ],
+    [
+      "BOE-A-2015-12052",
+      "title1",
+      "art-19",
+      "Artículo 19. Controles."
+    ],
+    [
+      "BOE-A-2015-11725",
+      "title2",
+      "art-12",
+      "Artículo 12. Procedimientos de gestión de las congestio"
+    ],
+    [
+      "BOE-A-2015-11268",
+      "title1",
+      "art-6",
+      "Artículo 6. Autoridades competentes."
     ]
   ],
   "euromediterranea": [
@@ -7469,6 +7511,12 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "eutrofizadas": [
@@ -7485,6 +7533,12 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title1",
       "art-3",
       "Artículo 3. Aguas afectadas por la contaminación por ni"
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title2",
+      "art-8-bis",
+      "Artículo 8 bis. Caracterización del estado trófico de l"
     ]
   ],
   "eutrofizarse": [

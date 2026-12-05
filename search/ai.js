@@ -2809,6 +2809,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title1",
       "art-2",
       "Artículo 2. Características y compatibilidad de las sub"
+    ],
+    [
+      "BOE-A-2015-12051",
+      "title1",
+      "art-7",
+      "Artículo 7. Compatibilidad."
     ]
   ],
   "aislada": [
@@ -3597,6 +3603,18 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title10",
       "art-175",
       "Artículo 175. Zona de carga y descarga."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title10",
+      "art-192",
+      "Artículo 192. Zona de carga y descarga."
+    ],
+    [
+      "BOE-A-2015-10927",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "aisladas": [
@@ -4103,6 +4121,18 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title1",
       "art-4",
       "Artículo 4. Producción de patata de siembra."
+    ],
+    [
+      "BOE-A-2015-10927",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-10927",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "aislando": [
@@ -4685,6 +4715,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title4",
       "art-59",
       "Artículo 59. Polvorines subterráneos."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title6",
+      "art-128",
+      "Artículo 128. Establecimientos permanentes."
     ]
   ],
   "aires": [
@@ -4971,6 +5007,18 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title4",
       "art-91",
       "Artículo 91. Polvorines auxiliares asociados a fábricas"
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title4",
+      "art-83",
+      "Artículo 83. Almacenes de productos terminados."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title4",
+      "art-98",
+      "Artículo 98. Almacenes auxiliares asociados a talleres."
     ]
   ],
   "aitat": [
@@ -5183,6 +5231,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title1",
       "art-4",
       "Artículo 4. Control."
+    ],
+    [
+      "BOE-A-2015-8647",
+      "title1",
+      "art-7",
+      "Artículo 7. Funciones de la AICA y plan de control."
     ]
   ],
   "aisle": [
@@ -5425,6 +5479,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title3",
       "art-21",
       "Artículo 21. Efectos."
+    ],
+    [
+      "BOE-A-2015-12893",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "aiv": [
@@ -5515,6 +5575,14 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del límite de altura de sobrev"
+    ]
+  ],
+  "airbags": [
+    [
+      "BOE-A-2015-12054",
+      "title6",
+      "art-122",
+      "Artículo 122. Comercialización de artículos pirotécnico"
     ]
   ]
 };

@@ -3241,6 +3241,12 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title8",
       "art-107",
       "Artículo 107. Cotización a derechos pasivos y a las Mut"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title8",
+      "art-116",
+      "Artículo 116. Cotización a derechos pasivos y a las Mut"
     ]
   ],
   "isciii": [

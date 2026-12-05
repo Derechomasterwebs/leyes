@@ -14547,6 +14547,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title9",
       "art-2-5",
       "Artículo 2. Términos y definiciones."
+    ],
+    [
+      "BOE-A-2015-10725",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
+      "Artículo único. Modificación de la Ley de Enjuiciamient"
     ]
   ],
   "violencia": [
@@ -20675,6 +20681,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-16",
       "Artículo 16. Disposiciones sobre el mecanismo de almace"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title5",
+      "art-47",
+      "Artículo 47. Deuda Pública."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title5",
+      "art-52",
+      "Artículo 52. Avales para garantizar valores de renta fi"
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
     ]
   ],
   "vii": [
@@ -22651,6 +22675,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title8",
       "art-3-4",
       "Artículo 3. Vida útil."
+    ],
+    [
+      "BOE-A-2015-12999",
+      "title3",
+      "art-17",
+      "Artículo 17. Operativa funcional del sistema en las pre"
+    ],
+    [
+      "BOE-A-2015-12999",
+      "title4",
+      "art-21",
+      "Artículo 21. Comunicaciones y notificaciones por compar"
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
     ]
   ],
   "virtual": [
@@ -23493,6 +23535,66 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-2",
       "Artículo 2. Cumplimentación y presentación de la solici"
+    ],
+    [
+      "BOE-A-2015-12999",
+      "title3",
+      "art-19",
+      "Artículo 19. Sustituciones y autorizaciones de los prof"
+    ],
+    [
+      "BOE-A-2015-11725",
+      "title2",
+      "art-6",
+      "Artículo 6. Productos estándar de contratación de capac"
+    ],
+    [
+      "BOE-A-2015-11725",
+      "title2",
+      "art-7",
+      "Artículo 7. Contratación del acceso al Punto Virtual de"
+    ],
+    [
+      "BOE-A-2015-11725",
+      "title2",
+      "art-8",
+      "Artículo 8. Procedimiento de asignación de capacidad."
+    ],
+    [
+      "BOE-A-2015-11725",
+      "title2",
+      "art-9",
+      "Artículo 9. Contratación de capacidad de salida desde e"
+    ],
+    [
+      "BOE-A-2015-11725",
+      "title2",
+      "art-10",
+      "Artículo 10. Mercado secundario de capacidad."
+    ],
+    [
+      "BOE-A-2015-11725",
+      "title3",
+      "art-13",
+      "Artículo 13. Mercado Organizado de Gas."
+    ],
+    [
+      "BOE-A-2015-11725",
+      "title3",
+      "art-14",
+      "Artículo 14. Productos negociados en el Mercado Organiz"
+    ],
+    [
+      "BOE-A-2015-11725",
+      "title3",
+      "art-29",
+      "Artículo 29. Intercambios de información del Operador d"
+    ],
+    [
+      "BOE-A-2015-10725",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
+      "Artículo único. Modificación de la Ley de Enjuiciamient"
     ]
   ],
   "vincule": [
@@ -23935,6 +24037,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-13",
       "Artículo 13. El Mando Conjunto del Ciberespacio."
+    ],
+    [
+      "BOE-A-2015-12999",
+      "title3",
+      "art-16",
+      "Artículo 16. Disponibilidad del sistema LexNET."
     ]
   ],
   "viabilidad": [
@@ -25951,6 +26059,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-7",
       "Artículo 7. Disposiciones mínimas de seguridad y salud "
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
     ]
   ],
   "viceversa": [
@@ -26379,6 +26493,30 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
       "Artículo único. Modificación de la Ley Orgánica 3/2013,"
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title10",
+      "art-187",
+      "Artículo 187. Carga y descarga."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title10",
+      "art-188",
+      "Artículo 188. Competencias en transporte fluvial y emba"
+    ],
+    [
+      "BOE-A-2015-11268",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-11268",
+      "title1",
+      "art-11",
+      "Artículo 11. Modificación de una instalación, estableci"
     ]
   ],
   "vinculos": [
@@ -27257,6 +27395,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-5",
       "Artículo 5. Plan estratégico."
+    ],
+    [
+      "BOE-A-2015-11983",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "videovigilancia": [
@@ -31643,6 +31787,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-31",
       "Artículo 31. Exclusión de la evaluación."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title3",
+      "art-20",
+      "Artículo 20. Oferta de Empleo Público u otro instrument"
     ]
   ],
   "vigesimoquinta": [
@@ -33053,6 +33203,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title8",
       "art-11-4",
       "Artículo 11. Modificación de precintos en fase de instr"
+    ],
+    [
+      "BOE-A-2015-10726",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
+      "Artículo único. Modificación de la Ley de Enjuiciamient"
+    ],
+    [
+      "BOE-A-2015-8146",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
     ]
   ],
   "viii": [
@@ -36731,6 +36893,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-8469",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 1/2013, de 14 de may"
     ]
   ],
   "vinculacion": [
@@ -38953,6 +39121,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-12",
       "Artículo 12. Requisitos para obtener la condición de de"
+    ],
+    [
+      "BOE-A-2015-8222",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
+      "Artículo primero. Modificación de la Ley Orgánica 1/199"
     ]
   ],
   "videoconferencia": [
@@ -39333,6 +39507,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-16",
       "Artículo 16. Normas generales de funcionamiento de los "
+    ],
+    [
+      "BOE-A-2015-10725",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
+      "Artículo único. Modificación de la Ley de Enjuiciamient"
     ]
   ],
   "viajeros": [
@@ -40351,6 +40531,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-7",
       "Artículo 7. Constancia documental de la inscripción en "
+    ],
+    [
+      "BOE-A-2015-11545",
+      "title2",
+      "art-10",
+      "Artículo 10. Procesos relativos a contratos de trabajo."
+    ],
+    [
+      "BOE-A-2015-8564",
+      "title2",
+      "art-27",
+      "Artículo 27. Emplazamientos y comunicaciones judiciales"
     ]
   ],
   "visiblemente": [
@@ -41871,6 +42063,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "articulo-unico-reordenacion-organica-de-los-archivos-histori",
       "Artículo único. Reordenación orgánica de los archivos h"
+    ],
+    [
+      "BOE-A-2015-10491",
+      "title2",
+      "art-4",
+      "Artículo 4. Sede y tratamiento."
     ]
   ],
   "vicepresidentes": [
@@ -42545,6 +42743,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-20",
       "Artículo 20. Retribuciones de los Altos Cargos del Gobi"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title3",
+      "art-21",
+      "Artículo 21. Retribuciones de los Altos Cargos del Gobi"
     ]
   ],
   "vinculan": [
@@ -43823,6 +44027,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-3",
       "Artículo 3. Función pública de secretaría."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title6",
+      "art-69",
+      "Artículo 69. Exención en las importaciones de bienes qu"
     ]
   ],
   "vicepresidencia": [
@@ -46031,6 +46241,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-8",
       "Artículo 8. Créditos vinculantes."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title1",
+      "art-9",
+      "Artículo 9. Créditos vinculantes."
+    ],
+    [
+      "BOE-A-2015-10726",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
+      "Artículo único. Modificación de la Ley de Enjuiciamient"
     ]
   ],
   "viniendo": [
@@ -49201,6 +49423,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-11",
       "Artículo 11. Dirección General de Cartera Básica de Ser"
+    ],
+    [
+      "BOE-A-2015-9607",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-general-de-la-ley",
+      "Artículo único. Modificación del Reglamento general de "
     ]
   ],
   "viniese": [
@@ -49757,6 +49985,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-4",
       "Artículo 4. Acceso a infraestructuras físicas susceptib"
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
     ]
   ],
   "vincular": [
@@ -49927,6 +50161,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-5-2",
       "Artículo 5. Coordinación internacional."
+    ],
+    [
+      "BOE-A-2015-12999",
+      "title3",
+      "art-19",
+      "Artículo 19. Sustituciones y autorizaciones de los prof"
+    ],
+    [
+      "BOE-A-2015-8647",
+      "title1",
+      "art-3",
+      "Artículo 3. Declaración de cosecha."
     ]
   ],
   "violentamente": [
@@ -52457,6 +52703,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-7",
       "Artículo 7. Acciones del Programa Nacional."
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
     ]
   ],
   "viaductos": [
@@ -53319,6 +53571,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title7",
       "art-95",
       "Artículo 95. Subvenciones a las Entidades locales por s"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title7",
+      "art-104",
+      "Artículo 104. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2015-11545",
+      "title3",
+      "art-22",
+      "Artículo 22. Inmunidad de jurisdicción y ejecución."
+    ],
+    [
+      "BOE-A-2015-9607",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-general-de-la-ley",
+      "Artículo único. Modificación del Reglamento general de "
     ]
   ],
   "viales": [
@@ -53687,6 +53957,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-4",
       "Artículo 4. Contenido del proyecto de la instalación."
+    ],
+    [
+      "BOE-A-2015-9607",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-general-de-la-ley",
+      "Artículo único. Modificación del Reglamento general de "
+    ],
+    [
+      "BOE-A-2015-8146",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
     ]
   ],
   "viajero": [
@@ -54423,6 +54705,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-17-2001-de-7-de-dici",
       "Artículo primero. Modificación de la Ley 17/2001, de 7 "
+    ],
+    [
+      "BOE-A-2015-8647",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "vino": [
@@ -55217,6 +55505,36 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title7",
       "art-86",
       "Artículo 86. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title7",
+      "art-87",
+      "Artículo 87. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title7",
+      "art-95",
+      "Artículo 95. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2015-8647",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-8647",
+      "title1",
+      "art-5",
+      "Artículo 5. Declaraciones obligatorias en el INFOVI."
+    ],
+    [
+      "BOE-A-2015-8647",
+      "title1",
+      "art-8",
+      "Artículo 8. Incumplimiento de la obligación de declarar"
     ]
   ],
   "visitantes": [
@@ -55471,6 +55789,30 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-34",
       "Artículo 34. Concierto con profesional de la Abogacía e"
+    ],
+    [
+      "BOE-A-2015-11545",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2015-11545",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-11545",
+      "title5",
+      "art-33",
+      "Artículo 33. Estatuto de las Fuerzas Armadas visitantes"
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
     ]
   ],
   "visuales": [
@@ -55791,6 +56133,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-4",
       "Artículo 4. Producción de patata de siembra."
+    ],
+    [
+      "BOE-A-2015-12893",
+      "title3",
+      "art-18",
+      "Artículo 18. Ayudas visuales y sistemas eléctricos."
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "vistos": [
@@ -58867,6 +59221,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-6",
       "Artículo 6. Duración."
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title7",
+      "art-65",
+      "Artículo 65."
     ]
   ],
   "vizcaya": [
@@ -59539,6 +59899,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-5",
       "Artículo 5. Actuaciones susceptibles de ayuda y caracte"
+    ],
+    [
+      "BOE-A-2015-11164",
+      "title1",
+      "art-3",
+      "Artículo 3. Protocolo y escolta de la bandera de España"
     ]
   ],
   "vinieren": [
@@ -59939,6 +60305,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2015-12399",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2015-10143",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
+      "Artículo único. Modificación de la Ley 58/2003, de 17 d"
     ]
   ],
   "vinculaciones": [
@@ -60353,6 +60731,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-8",
       "Artículo 8. Créditos vinculantes."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title1",
+      "art-9",
+      "Artículo 9. Créditos vinculantes."
+    ],
+    [
+      "BOE-A-2015-10143",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
+      "Artículo único. Modificación de la Ley 58/2003, de 17 d"
     ]
   ],
   "viese": [
@@ -60555,6 +60945,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-20",
       "Artículo 20. Constitución, autorización y funcionamient"
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
     ]
   ],
   "vive": [
@@ -60641,6 +61037,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2015-10727",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
+      "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
     ]
   ],
   "violentos": [
@@ -60865,6 +61273,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-30",
       "Artículo 30. Evaluación individual de las víctimas a fi"
+    ],
+    [
+      "BOE-A-2015-8222",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
+      "Artículo primero. Modificación de la Ley Orgánica 1/199"
     ]
   ],
   "virus": [
@@ -61919,6 +62333,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title8",
       "art-5-4",
       "Artículo 5. Inhabilitación para el servicio."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title2",
+      "art-19",
+      "Artículo 19. Marcado CE."
     ]
   ],
   "viario": [
@@ -62711,6 +63131,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-65",
       "Artículo 65. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title6",
+      "art-75",
+      "Artículo 75. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title2",
+      "art-5",
+      "Artículo 5. Programa de control de vigilancia."
     ]
   ],
   "vicesecretaria": [
@@ -63123,6 +63561,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-27",
       "Artículo 27. Protección de datos de carácter personal."
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
     ]
   ],
   "videos": [
@@ -63461,6 +63905,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-19",
       "Artículo 19. Seguimiento y control."
+    ],
+    [
+      "BOE-A-2015-8146",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
     ]
   ],
   "victimizacion": [
@@ -64551,6 +65001,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-1",
       "Artículo 1. Normas sobre determinación y revalorización"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title4",
+      "art-38",
+      "Artículo 38. Determinación inicial de las pensiones esp"
     ]
   ],
   "vitalicio": [
@@ -65181,6 +65637,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title10",
       "art-153",
       "Artículo 153. Guía de circulación."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title9",
+      "art-165",
+      "Artículo 165. Otras transferencias."
     ]
   ],
   "viernes": [
@@ -65681,6 +66143,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-43",
       "Artículo 43. Reconocimiento de los complementos por mín"
+    ],
+    [
+      "BOE-A-2015-12047",
+      "title3",
+      "art-5",
+      "Artículo 5. Requisitos y documentación."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title4",
+      "art-44",
+      "Artículo 44. Reconocimiento de los complementos por mín"
     ]
   ],
   "viuda": [
@@ -66309,6 +66783,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-4",
       "Artículo 4. Etiquetado."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title5",
+      "art-108",
+      "Artículo 108. Homologación."
+    ],
+    [
+      "BOE-A-2015-11729",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
     ]
   ],
   "vispera": [
@@ -66585,6 +67071,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title35",
       "art-5-9",
       "Artículo 5. Emplazamientos."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title6",
+      "art-80",
+      "Artículo 80. Prestaciones patrimoniales de carácter púb"
     ]
   ],
   "vigesimoprimera": [
@@ -66655,6 +67147,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title10",
       "art-46",
       "Artículo 46. Almacenamiento de líquidos de la subclase "
+    ],
+    [
+      "BOE-A-2015-10927",
+      "title3",
+      "art-8",
+      "Artículo 8. Contratos de acceso en las modalidades de a"
+    ],
+    [
+      "BOE-A-2015-10927",
+      "title3",
+      "art-10",
+      "Artículo 10. Contratos de suministro de energía en las "
     ]
   ],
   "vitalidad": [
@@ -67379,6 +67883,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-7",
       "Artículo 7. Productores de patata de siembra."
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
     ]
   ],
   "vid": [
@@ -68169,6 +68679,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-65",
       "Artículo 65. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title6",
+      "art-75",
+      "Artículo 75. Tasa por reserva del dominio público radio"
     ]
   ],
   "vigesimocuarta": [
@@ -68785,6 +69301,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-29",
       "Artículo 29. Solicitudes de ayuda."
+    ],
+    [
+      "BOE-A-2015-8647",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-8647",
+      "title1",
+      "art-3",
+      "Artículo 3. Declaración de cosecha."
     ]
   ],
   "vitivinicola": [
@@ -69093,6 +69621,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-39",
       "Artículo 39. Flexibilidad presupuestaria entre medidas."
+    ],
+    [
+      "BOE-A-2015-8647",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2015-8647",
+      "title1",
+      "art-4",
+      "Artículo 4. Sistema de Información de Mercados del Sect"
+    ],
+    [
+      "BOE-A-2015-8647",
+      "title1",
+      "art-5",
+      "Artículo 5. Declaraciones obligatorias en el INFOVI."
     ]
   ],
   "vinedos": [
@@ -70119,6 +70665,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title6",
+      "art-80",
+      "Artículo 80. Prestaciones patrimoniales de carácter púb"
     ]
   ],
   "vigo": [
@@ -70325,6 +70877,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-68",
       "Artículo 68. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title6",
+      "art-78",
+      "Artículo 78. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title6",
+      "art-80",
+      "Artículo 80. Prestaciones patrimoniales de carácter púb"
+    ],
+    [
+      "BOE-A-2015-11172",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación del Centro de Referencia Nacional."
     ]
   ],
   "visitante": [
@@ -70787,6 +71357,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-37",
       "Artículo 37. Restricciones para vinos con DOP."
+    ],
+    [
+      "BOE-A-2015-8647",
+      "title1",
+      "art-5",
+      "Artículo 5. Declaraciones obligatorias en el INFOVI."
     ]
   ],
   "viticultora": [
@@ -71147,6 +71723,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-3",
       "Artículo 3. Exclusiones."
+    ],
+    [
+      "BOE-A-2015-12893",
+      "title3",
+      "art-18",
+      "Artículo 18. Ayudas visuales y sistemas eléctricos."
+    ],
+    [
+      "BOE-A-2015-8146",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
     ]
   ],
   "viticultoras": [
@@ -72007,6 +72595,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-9",
       "Artículo 9. Competencias específicas en materia de modi"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencias específicas en materia de mod"
     ]
   ],
   "viejo": [
@@ -72409,6 +73003,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-27",
       "Artículo 27. Incomunicación de presos o detenidos."
+    ],
+    [
+      "BOE-A-2015-10725",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
+      "Artículo único. Modificación de la Ley de Enjuiciamient"
     ]
   ],
   "vigile": [
@@ -72579,6 +73179,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-13",
       "Artículo 13. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title2",
+      "art-14",
+      "Artículo 14. Módulo económico de distribución de fondos"
     ]
   ],
   "vilagarcia": [
@@ -72647,6 +73253,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-68",
       "Artículo 68. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title6",
+      "art-78",
+      "Artículo 78. Coeficientes correctores de aplicación a l"
     ]
   ],
   "vic": [
@@ -72885,6 +73497,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-5",
       "Artículo 5. Análisis de riesgo y zonificación del terri"
+    ],
+    [
+      "BOE-A-2015-8146",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
     ]
   ],
   "vigi": [
@@ -73181,6 +73799,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-14",
       "Artículo 14. Instalación de recipientes dentro de edifi"
+    ],
+    [
+      "BOE-A-2015-11268",
+      "title1",
+      "art-4",
+      "Artículo 4. Evaluación de peligros de accidente grave p"
     ]
   ],
   "victoria": [
@@ -73429,6 +74053,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
     ]
   ],
   "vivares": [
@@ -73437,6 +74067,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-57",
       "Artículo 57. Prohibiciones y garantía de conservación p"
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
     ]
   ],
   "viviere": [
@@ -73765,6 +74401,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-10-11",
       "Artículo 10. Prevención de derrames."
+    ],
+    [
+      "BOE-A-2015-10927",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title2",
+      "art-6",
+      "Artículo 6. Programa de control operativo."
     ]
   ],
   "visitable": [
@@ -73991,6 +74639,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-41",
       "Artículo 41. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2015-8647",
+      "title1",
+      "art-3",
+      "Artículo 3. Declaración de cosecha."
+    ],
+    [
+      "BOE-A-2015-8647",
+      "title1",
+      "art-8",
+      "Artículo 8. Incumplimiento de la obligación de declarar"
     ]
   ],
   "victorias": [
@@ -74557,6 +75217,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title10",
       "art-148",
       "Artículo 148. Inspección."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title10",
+      "art-168",
+      "Artículo 168. Inspección."
     ]
   ],
   "virtudes": [
@@ -74675,6 +75341,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title7",
       "art-56",
       "Artículo 56. Ubicación en las Salas y dependencias judi"
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title4",
+      "art-35",
+      "Artículo 35."
     ]
   ],
   "vij": [
@@ -74872,6 +75544,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
     ],
     [
       "BOE-A-2017-2313",
+      "title2",
+      "art-2",
+      "Artículo 2. Competencias administrativas."
+    ],
+    [
+      "BOE-A-2015-12054",
       "title2",
       "art-2",
       "Artículo 2. Competencias administrativas."
@@ -76075,6 +76753,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title36",
       "art-606",
       "Artículo 606."
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title7",
+      "art-54",
+      "Artículo 54."
     ]
   ],
   "violenten": [

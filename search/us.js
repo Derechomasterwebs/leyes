@@ -1991,6 +1991,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-6",
       "Artículo 6. Descripción de la condecoración correspondi"
+    ],
+    [
+      "BOE-A-2015-10143",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
+      "Artículo único. Modificación de la Ley 58/2003, de 17 d"
     ]
   ],
   "uso": [
@@ -4933,6 +4939,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title6",
       "art-65",
       "Artículo 65. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title6",
+      "art-75",
+      "Artículo 75. Tasa por reserva del dominio público radio"
     ]
   ],
   "usados": [
@@ -5697,6 +5709,54 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title5",
       "art-50",
       "Artículo 50. Importe de los avales del Estado."
+    ],
+    [
+      "BOE-A-2015-12999",
+      "title1",
+      "art-5",
+      "Artículo 5. Obligatoriedad para los profesionales de la"
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title2",
+      "art-8",
+      "Artículo 8. Categorización."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title8",
+      "art-141",
+      "Artículo 141. Artículos pirotécnicos de las categorías "
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title8",
+      "art-142",
+      "Artículo 142. Artículos pirotécnicos de las categorías "
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title8",
+      "art-143",
+      "Artículo 143. Uso de artificios pirotécnicos no introdu"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title5",
+      "art-51",
+      "Artículo 51. Importe de los Avales del Estado."
+    ],
+    [
+      "BOE-A-2015-11426",
+      "title10",
+      "art-41",
+      "Artículo 41. Documentación necesaria para la expedición"
+    ],
+    [
+      "BOE-A-2015-11426",
+      "title10",
+      "art-46",
+      "Artículo 46. Certificado de aeronavegabilidad restringi"
     ]
   ],
   "usuario": [
@@ -6847,6 +6907,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title8",
+      "art-141",
+      "Artículo 141. Artículos pirotécnicos de las categorías "
+    ],
+    [
+      "BOE-A-2015-8564",
+      "title2",
+      "art-19",
+      "Artículo 19. Normativa general en materia de protección"
     ]
   ],
   "usando": [
@@ -7783,6 +7855,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title9",
       "art-5-5",
       "Artículo 5. Requisitos iniciales comunes."
+    ],
+    [
+      "BOE-A-2015-10725",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
+      "Artículo único. Modificación de la Ley de Enjuiciamient"
     ]
   ],
   "usarlos": [
@@ -7815,6 +7893,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title4",
       "art-13",
       "Artículo 13. Versión digital del Documento Nacional de "
+    ],
+    [
+      "BOE-A-2015-12893",
+      "title3",
+      "art-19",
+      "Artículo 19. Servicios y procedimientos de aeródromo."
     ]
   ],
   "usaran": [
@@ -8835,6 +8919,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title11",
       "art-42",
       "Artículo 42. Requisitos relativos a los organismos de e"
+    ],
+    [
+      "BOE-A-2015-12893",
+      "title3",
+      "art-14",
+      "Artículo 14. Calles de rodaje."
+    ],
+    [
+      "BOE-A-2015-11426",
+      "title4",
+      "art-16",
+      "Artículo 16. Modificaciones que requieren un nuevo cert"
     ]
   ],
   "usufructuario": [
@@ -9707,6 +9803,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title3",
       "art-5",
       "Artículo 5. Acreditación del cumplimiento de los requis"
+    ],
+    [
+      "BOE-A-2015-12893",
+      "title2",
+      "art-10",
+      "Artículo 10. Limitaciones de uso y operación."
     ]
   ],
   "usual": [
@@ -10021,6 +10123,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title8",
       "art-124",
       "Artículo 124. Personal que interviene en el manejo y co"
+    ],
+    [
+      "BOE-A-2015-11164",
+      "title1",
+      "art-4",
+      "Artículo 4. Medidas y accesorios de la bandera de Españ"
+    ],
+    [
+      "BOE-A-2015-10727",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
+      "Artículo único. Modificación de la Ley 1/2000, de 7 de "
     ]
   ],
   "usa": [
@@ -10259,6 +10373,24 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title14",
       "art-24-2",
       "Artículo 24. Reparaciones."
+    ],
+    [
+      "BOE-A-2015-11164",
+      "title1",
+      "art-1",
+      "Artículo 1. Concesión y uso de la bandera de España por"
+    ],
+    [
+      "BOE-A-2015-8642",
+      "title2",
+      "art-5",
+      "Artículo 5. Resolución."
+    ],
+    [
+      "BOE-A-2015-8642",
+      "title3",
+      "art-9",
+      "Artículo 9. Resolución."
     ]
   ],
   "usurarios": [
@@ -10477,6 +10609,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title3",
       "art-90",
       "Artículo 90. Uso de armas y ejercicios de tiro."
+    ],
+    [
+      "BOE-A-2015-12893",
+      "title3",
+      "art-14",
+      "Artículo 14. Calles de rodaje."
     ]
   ],
   "usarla": [
@@ -10969,6 +11107,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title7",
+      "art-79",
+      "Artículo 79."
     ]
   ],
   "usurpado": [

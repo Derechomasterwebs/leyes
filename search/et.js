@@ -6879,6 +6879,30 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-8",
       "Artículo 8. Comercialización."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title5",
+      "art-110",
+      "Artículo 110. Envases y embalajes vacíos."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title5",
+      "art-115",
+      "Artículo 115. Datos que deben figurar en las etiquetas."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title10",
+      "art-174",
+      "Artículo 174. Competencias."
+    ],
+    [
+      "BOE-A-2015-10725",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
+      "Artículo único. Modificación de la Ley de Enjuiciamient"
     ]
   ],
   "etico": [
@@ -7403,6 +7427,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-13",
       "Artículo 13. Régimen económico y patrimonial."
+    ],
+    [
+      "BOE-A-2015-11071",
+      "title1",
+      "art-13",
+      "Artículo 13. Órgano de administración."
+    ],
+    [
+      "BOE-A-2015-11071",
+      "title3",
+      "art-19",
+      "Artículo 19. Concepto de Sociedad Participada por los T"
     ]
   ],
   "etnicas": [
@@ -8621,6 +8657,24 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-3",
       "Artículo 3. Comercialización."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title2",
+      "art-5",
+      "Artículo 5. Obligaciones de los agentes económicos."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title5",
+      "art-113",
+      "Artículo 113. Garantía del etiquetado."
+    ],
+    [
+      "BOE-A-2015-8647",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "etnica": [
@@ -8677,6 +8731,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title36",
       "art-607-bis",
       "Artículo 607 bis."
+    ],
+    [
+      "BOE-A-2015-8222",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
+      "Artículo primero. Modificación de la Ley Orgánica 1/199"
     ]
   ],
   "etnicidad": [
@@ -9055,6 +9115,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-30",
       "Artículo 30. Evaluación individual de las víctimas a fi"
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title5",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "etnicos": [
@@ -9573,6 +9639,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title6",
       "art-65",
       "Artículo 65. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title6",
+      "art-75",
+      "Artículo 75. Tasa por reserva del dominio público radio"
     ]
   ],
   "etologicas": [
@@ -9669,6 +9741,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title2",
       "art-13",
       "Artículo 13. Suministro directo de alimentos preparados"
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title2",
+      "art-5",
+      "Artículo 5. Obligaciones de los agentes económicos."
     ]
   ],
   "etu": [
@@ -9697,6 +9775,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title5",
       "art-74",
       "Artículo 74. Promoción de los conocimientos tradicional"
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
     ]
   ],
   "etiologia": [

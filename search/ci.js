@@ -8269,6 +8269,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title7",
       "art-1-3",
       "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title5",
+      "art-107",
+      "Artículo 107. Envases y embalajes."
+    ],
+    [
+      "BOE-A-2015-11268",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "citados": [
@@ -10897,6 +10915,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "articulo-segundo-modificacion-del-real-decreto-1515-2007-de-",
       "Artículo segundo. Modificación del Real Decreto 1515/20"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title7",
+      "art-104",
+      "Artículo 104. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2015-11429",
+      "title3",
+      "art-22",
+      "Artículo 22. Requisitos de las denominaciones."
     ]
   ],
   "cincuenta": [
@@ -21971,6 +22001,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-4",
       "Artículo 4. Producción de patata de siembra."
+    ],
+    [
+      "BOE-A-2015-10491",
+      "title5",
+      "art-34",
+      "Artículo 34. Obtención de copias."
+    ],
+    [
+      "BOE-A-2015-8146",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
     ]
   ],
   "citara": [
@@ -22591,6 +22633,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
       "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2015-10726",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
+      "Artículo único. Modificación de la Ley de Enjuiciamient"
+    ],
+    [
+      "BOE-A-2015-10727",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
+      "Artículo único. Modificación de la Ley 1/2000, de 7 de "
     ]
   ],
   "ciertas": [
@@ -23811,6 +23865,42 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-5",
       "Artículo 5. Secretario del Consejo."
+    ],
+    [
+      "BOE-A-2015-12999",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-11545",
+      "title8",
+      "art-52",
+      "Artículo 52. Comunicaciones judiciales dirigidas a Esta"
+    ],
+    [
+      "BOE-A-2015-10725",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
+      "Artículo único. Modificación de la Ley de Enjuiciamient"
+    ],
+    [
+      "BOE-A-2015-10727",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
+      "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2015-8564",
+      "title2",
+      "art-5",
+      "Artículo 5. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-8564",
+      "title2",
+      "art-27",
+      "Artículo 27. Emplazamientos y comunicaciones judiciales"
     ]
   ],
   "ciencia": [
@@ -26573,6 +26663,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-17",
       "Artículo 17. Distancia entre instalaciones en general."
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
     ]
   ],
   "cine": [
@@ -26899,6 +26995,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-15",
       "Artículo 15. Exhibición de películas cinematográficas."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-9801",
+      "title2",
+      "art-6",
+      "Artículo 6. Concesión de créditos extraordinarios y de "
     ]
   ],
   "cigarritos": [
@@ -27565,6 +27673,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "articulo-tercero-modificacion-de-la-ley-10-2010-de-28-de-abr",
       "Artículo tercero. Modificación de la Ley 10/2010, de 28"
+    ],
+    [
+      "BOE-A-2015-8643",
+      "title1",
+      "art-2",
+      "Artículo 2. Entidades inscribibles."
     ]
   ],
   "circunscripcion": [
@@ -28591,6 +28705,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-10",
       "Artículo 10. Revocación de condecoraciones."
+    ],
+    [
+      "BOE-A-2015-12047",
+      "title3",
+      "art-11",
+      "Artículo 11. Propuesta y resolución."
+    ],
+    [
+      "BOE-A-2015-12047",
+      "title3",
+      "art-12",
+      "Artículo 12. Eficacia de la resolución."
     ]
   ],
   "cinegeticos": [
@@ -28695,6 +28821,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-9",
       "Artículo 9. Requisitos adicionales en comarcas o unidad"
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
     ]
   ],
   "cinematografica": [
@@ -32839,6 +32971,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-7",
       "Artículo 7. Tramitación del procedimiento para el recon"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title7",
+      "art-109",
+      "Artículo 109. Información a suministrar por las Corpora"
     ]
   ],
   "cinematograficas": [
@@ -33835,6 +33973,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title7",
       "art-3-3",
       "Artículo 3. Requisitos esenciales."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title3",
+      "art-29",
+      "Artículo 29. Modificaciones."
     ]
   ],
   "cigarrillos": [
@@ -34257,6 +34401,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación de la Ley 38/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title10",
+      "art-167",
+      "Artículo 167. Normas generales."
     ]
   ],
   "cientificos": [
@@ -36629,6 +36779,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-16",
       "Artículo 16. Medidas en caso de incumplimiento."
+    ],
+    [
+      "BOE-A-2015-10726",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
+      "Artículo único. Modificación de la Ley de Enjuiciamient"
     ]
   ],
   "circos": [
@@ -37113,6 +37269,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-10",
       "Artículo 10. Comercialización de motores."
+    ],
+    [
+      "BOE-A-2015-10726",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
+      "Artículo único. Modificación de la Ley de Enjuiciamient"
     ]
   ],
   "cinegeticas": [
@@ -37397,6 +37559,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
     ]
   ],
   "cines": [
@@ -38301,6 +38469,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title16",
       "art-2-12",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-10927",
+      "title4",
+      "art-11",
+      "Artículo 11. Requisitos de medida de las instalaciones "
     ]
   ],
   "circunstanciada": [
@@ -39163,6 +39337,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-65",
       "Artículo 65. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2015-11729",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title6",
+      "art-75",
+      "Artículo 75. Tasa por reserva del dominio público radio"
     ]
   ],
   "cinematografia": [
@@ -41405,6 +41591,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title40",
       "art-20-7",
       "Artículo 20. Recipientes de almacenamiento."
+    ],
+    [
+      "BOE-A-2015-11725",
+      "title2",
+      "art-2",
+      "Artículo 2. Instalaciones incluidas en el régimen de ac"
     ]
   ],
   "cisterna": [
@@ -42351,6 +42543,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-15",
       "Artículo 15. Discrepancias."
+    ],
+    [
+      "BOE-A-2015-11122",
+      "title2",
+      "art-6",
+      "Artículo 6. Tramitación del DUE para el cese de activid"
     ]
   ],
   "cite": [
@@ -42439,6 +42637,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title11",
       "art-429",
       "Artículo 429. Proposición y admisión de la prueba. Seña"
+    ],
+    [
+      "BOE-A-2015-10727",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
+      "Artículo único. Modificación de la Ley 1/2000, de 7 de "
     ]
   ],
   "citarse": [
@@ -43383,6 +43587,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title8",
       "art-47-bis",
       "Artículo 47 bis. Oficina de Cambios de Suministrador."
+    ],
+    [
+      "BOE-A-2015-10927",
+      "title4",
+      "art-11",
+      "Artículo 11. Requisitos de medida de las instalaciones "
     ]
   ],
   "cigarrito": [
@@ -44511,6 +44721,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title11",
       "art-2-7",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-11164",
+      "title1",
+      "art-4",
+      "Artículo 4. Medidas y accesorios de la bandera de Españ"
     ]
   ],
   "circundado": [
@@ -45731,6 +45947,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
       "Artículo único. Modificación de la Ley 21/2013, de 9 de"
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
     ]
   ],
   "citandoles": [
@@ -46043,6 +46265,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-26",
       "Artículo 26. Protección con espuma para productos de la"
+    ],
+    [
+      "BOE-A-2015-11164",
+      "title1",
+      "art-4",
+      "Artículo 4. Medidas y accesorios de la bandera de Españ"
     ]
   ],
   "cilindros": [
@@ -46179,6 +46407,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-17",
       "Artículo 17. Realización de los trámites asociados al i"
+    ],
+    [
+      "BOE-A-2015-11122",
+      "title2",
+      "art-6",
+      "Artículo 6. Tramitación del DUE para el cese de activid"
+    ],
+    [
+      "BOE-A-2015-11122",
+      "title2",
+      "art-7",
+      "Artículo 7. Tramitación del DUE para el cese de activid"
     ]
   ],
   "circulaciones": [
@@ -46555,6 +46795,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-19",
       "Artículo 19. Normas de circulación."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title6",
+      "art-122",
+      "Artículo 122. Comercialización de artículos pirotécnico"
     ]
   ],
   "circulara": [
@@ -46873,6 +47119,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-68",
       "Artículo 68. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title6",
+      "art-78",
+      "Artículo 78. Coeficientes correctores de aplicación a l"
     ]
   ],
   "ciclico": [
@@ -47107,6 +47359,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-5",
       "Artículo 5. Requisitos mínimos para la autorización."
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2015-8146",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
     ]
   ],
   "ciclismo": [
@@ -47333,6 +47597,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-5",
       "Artículo 5. Responsabilidades y obligaciones del titula"
+    ],
+    [
+      "BOE-A-2015-11164",
+      "title1",
+      "art-4",
+      "Artículo 4. Medidas y accesorios de la bandera de Españ"
     ]
   ],
   "ciberespacio": [
@@ -47845,6 +48115,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "articulo-uno-de-los-creditos-iniciales-del-sector-publico-es",
       "Artículo uno. De los créditos iniciales del Sector Públ"
+    ],
+    [
+      "BOE-A-2015-10304",
+      "title4",
+      "art-37",
+      "Artículo 37. Cancelación, devolución y ejecución de gar"
     ]
   ],
   "cijara": [
@@ -49155,6 +49431,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-14",
       "Artículo 14. Requisitos sobre la paralización de la act"
+    ],
+    [
+      "BOE-A-2015-10726",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
+      "Artículo único. Modificación de la Ley de Enjuiciamient"
     ]
   ],
   "cinematografo": [
@@ -49629,6 +49911,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-2-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-11122",
+      "title2",
+      "art-6",
+      "Artículo 6. Tramitación del DUE para el cese de activid"
+    ],
+    [
+      "BOE-A-2015-11122",
+      "title2",
+      "art-7",
+      "Artículo 7. Tramitación del DUE para el cese de activid"
     ]
   ],
   "cilindricos": [
@@ -49713,6 +50007,30 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-16",
       "Artículo 16. Base de Datos para el Control Integral de "
+    ]
+  ],
+  "circundada": [
+    [
+      "BOE-A-2015-12893",
+      "title3",
+      "art-13",
+      "Artículo 13. Zonas de protección."
+    ]
+  ],
+  "cian": [
+    [
+      "BOE-A-2015-11729",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
+    ]
+  ],
+  "cibernetico": [
+    [
+      "BOE-A-2015-11070",
+      "title1",
+      "art-6",
+      "Artículo 6."
     ]
   ]
 };

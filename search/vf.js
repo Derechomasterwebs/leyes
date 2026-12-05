@@ -43,6 +43,12 @@ window.BOE_SEARCH_SHARDS["vf"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-12893",
+      "title2",
+      "art-10",
+      "Artículo 10. Limitaciones de uso y operación."
     ]
   ]
 };

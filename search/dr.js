@@ -825,6 +825,30 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title1",
       "art-8",
       "Artículo 8. Nombramiento, sustitución y cese de titular"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title1",
+      "art-9",
+      "Artículo 9. Créditos vinculantes."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title7",
+      "art-70",
+      "Artículo 70."
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title7",
+      "art-75",
+      "Artículo 75."
     ]
   ],
   "dramaticos": [
@@ -1303,6 +1327,24 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-12893",
+      "title3",
+      "art-12",
+      "Artículo 12. Zonas de aterrizaje y despegue."
+    ],
+    [
+      "BOE-A-2015-12893",
+      "title3",
+      "art-13",
+      "Artículo 13. Zonas de protección."
+    ],
+    [
+      "BOE-A-2015-12893",
+      "title3",
+      "art-14",
+      "Artículo 14. Calles de rodaje."
     ]
   ],
   "dragados": [
@@ -1383,6 +1425,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title1",
       "art-4",
       "Artículo 4. Protección general."
+    ],
+    [
+      "BOE-A-2015-9607",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-general-de-la-ley",
+      "Artículo único. Modificación del Reglamento general de "
     ]
   ],
   "dramaticas": [
@@ -1915,6 +1963,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title3",
       "art-10",
       "Artículo 10. Plazos de validez, renovación, modificació"
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
     ]
   ],
   "drenar": [

@@ -39,6 +39,12 @@ window.BOE_SEARCH_SHARDS["fg"] = {
       "title6",
       "art-86",
       "Artículo 86. Prestaciones Patrimoniales de carácter púb"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title6",
+      "art-80",
+      "Artículo 80. Prestaciones patrimoniales de carácter púb"
     ]
   ],
   "fgee": [

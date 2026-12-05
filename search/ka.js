@@ -96,5 +96,13 @@ window.BOE_SEARCH_SHARDS["ka"] = {
       "art-1",
       "Artículo 1. Objeto."
     ]
+  ],
+  "karsticos": [
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ]
   ]
 };

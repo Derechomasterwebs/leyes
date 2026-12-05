@@ -87,6 +87,12 @@ window.BOE_SEARCH_SHARDS["ze"] = {
       "title1",
       "art-8",
       "Artículo 8. Gestión de las ZEC y ZEPA."
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
     ]
   ],
   "zec": [
@@ -233,6 +239,12 @@ window.BOE_SEARCH_SHARDS["ze"] = {
       "title1",
       "art-8",
       "Artículo 8. Régimen de infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
     ]
   ],
   "zee": [

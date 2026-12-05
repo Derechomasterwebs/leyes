@@ -20975,6 +20975,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-8",
       "Artículo 8. Venta y despacho de cerveza de barril o de "
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
     ]
   ],
   "puro": [
@@ -21585,6 +21591,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title6",
       "art-59",
       "Artículo 59. Publicidad y venta a través de sistemas el"
+    ],
+    [
+      "BOE-A-2015-12051",
+      "title1",
+      "art-16",
+      "Artículo 16. Obligaciones de los beneficiarios."
     ]
   ],
   "publicara": [
@@ -24885,6 +24897,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-10726",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
+      "Artículo único. Modificación de la Ley de Enjuiciamient"
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2015-8564",
+      "title6",
+      "art-53",
+      "Artículo 53. Asistencia jurídica gratuita."
     ]
   ],
   "publicado": [
@@ -27381,6 +27411,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title9",
       "art-38",
       "Artículo 38. Normas de buena práctica clínica."
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title6",
+      "art-49",
+      "Artículo 49."
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title6",
+      "art-50",
+      "Artículo 50."
     ]
   ],
   "publicitaria": [
@@ -28605,6 +28647,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-9",
       "Artículo 9. Reconocimiento y reestructuración de las OP"
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title2",
+      "art-6",
+      "Artículo 6. Programa de control operativo."
     ]
   ],
   "puestas": [
@@ -30841,6 +30889,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-5",
       "Artículo 5. Identificación, seguimiento y notificación "
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title5",
+      "art-39",
+      "Artículo 39."
     ]
   ],
   "publicarlos": [
@@ -32563,6 +32617,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title12",
       "art-53",
       "Artículo 53. Informe anual de seguridad y otros informe"
+    ],
+    [
+      "BOE-A-2015-12052",
+      "title1",
+      "art-8",
+      "Artículo 8. Inversiones y gastos subvencionables."
     ]
   ],
   "punibles": [
@@ -32661,6 +32721,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title7",
       "art-115",
       "Artículo 115. Calificación provisional de las acusacion"
+    ],
+    [
+      "BOE-A-2015-10726",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
+      "Artículo único. Modificación de la Ley de Enjuiciamient"
     ]
   ],
   "pueblos": [
@@ -34501,6 +34567,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-7",
       "Artículo 7. Admisión y recursos contra la denegación de"
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title2",
+      "art-3",
+      "Artículo 3. Disposiciones generales sobre las empresas "
+    ],
+    [
+      "BOE-A-2015-10143",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
+      "Artículo único. Modificación de la Ley 58/2003, de 17 d"
     ]
   ],
   "publicarlas": [
@@ -34889,6 +34967,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title8",
       "articulo-decimosexto-modificacion-del-texto-refundido-de-la-",
       "Artículo decimosexto. Modificación del texto refundido "
+    ],
+    [
+      "BOE-A-2015-12055",
+      "title1",
+      "art-3",
+      "Artículo 3. Gestión y devolución de los depósitos const"
+    ],
+    [
+      "BOE-A-2015-10727",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
+      "Artículo único. Modificación de la Ley 1/2000, de 7 de "
     ]
   ],
   "pujar": [
@@ -36113,6 +36203,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-37",
       "Artículo 37. Determinación inicial de las pensiones esp"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title4",
+      "art-38",
+      "Artículo 38. Determinación inicial de las pensiones esp"
     ]
   ],
   "publicandolos": [
@@ -37971,6 +38067,30 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-76",
       "Artículo 76. Polvorines de productos terminados y de co"
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title3",
+      "art-52",
+      "Artículo 52. Normas relativas al desarrollo de la activ"
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title3",
+      "art-61",
+      "Artículo 61. Normas relativas al desarrollo de la activ"
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title4",
+      "art-83",
+      "Artículo 83. Almacenes de productos terminados."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title4",
+      "art-98",
+      "Artículo 98. Almacenes auxiliares asociados a talleres."
     ]
   ],
   "puntuales": [
@@ -38279,6 +38399,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title8",
       "art-30",
       "Artículo 30. Presupuesto del Consejo General."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title6",
+      "art-75",
+      "Artículo 75. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title2",
+      "art-6",
+      "Artículo 6. Programa de control operativo."
     ]
   ],
   "punible": [
@@ -38491,6 +38623,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-27",
       "Artículo 27. Primera comparecencia para el traslado de "
+    ],
+    [
+      "BOE-A-2015-10725",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
+      "Artículo único. Modificación de la Ley de Enjuiciamient"
+    ],
+    [
+      "BOE-A-2015-10726",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
+      "Artículo único. Modificación de la Ley de Enjuiciamient"
     ]
   ],
   "pudiesen": [
@@ -38967,6 +39111,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title6",
       "art-65",
       "Artículo 65. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title6",
+      "art-75",
+      "Artículo 75. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2015-10143",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
+      "Artículo único. Modificación de la Ley 58/2003, de 17 d"
     ]
   ],
   "pudiere": [
@@ -39581,6 +39737,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-8",
       "Artículo 8. Instrucción y resolución del procedimiento."
+    ],
+    [
+      "BOE-A-2015-10727",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
+      "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2015-8564",
+      "title6",
+      "art-49",
+      "Artículo 49. Reconocimiento parcial."
     ]
   ],
   "publiquen": [
@@ -39961,6 +40129,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-21",
       "Artículo 21. Presentación de las solicitudes y recepció"
+    ],
+    [
+      "BOE-A-2015-11725",
+      "title3",
+      "art-21",
+      "Artículo 21. Funciones del Operador del Mercado."
     ]
   ],
   "pudo": [
@@ -40149,6 +40323,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-18",
       "Artículo 18. Transferencias de datos a terceros países "
+    ],
+    [
+      "BOE-A-2015-12999",
+      "title3",
+      "art-17",
+      "Artículo 17. Operativa funcional del sistema en las pre"
+    ],
+    [
+      "BOE-A-2015-10143",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
+      "Artículo único. Modificación de la Ley 58/2003, de 17 d"
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title4",
+      "art-29",
+      "Artículo 29. Superación de las normas de calidad ambien"
     ]
   ],
   "puso": [
@@ -40605,6 +40797,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-91",
       "Artículo 91. Polvorines auxiliares asociados a fábricas"
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title3",
+      "art-50",
+      "Artículo 50. Cerramiento y vigilancia de los talleres."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title3",
+      "art-59",
+      "Artículo 59. Cerramiento y vigilancia de los talleres."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title4",
+      "art-93",
+      "Artículo 93. Cerramiento y vigilancia de los depósitos."
     ]
   ],
   "publicitadas": [
@@ -40853,6 +41063,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-23",
       "Artículo 23. Liquidación de la energía de subasta."
+    ],
+    [
+      "BOE-A-2015-11725",
+      "title5",
+      "art-50",
+      "Artículo 50. Fase de valoración económica de las oferta"
     ]
   ],
   "purificado": [
@@ -40911,6 +41127,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title48",
       "art-817",
       "Artículo 817."
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title5",
+      "art-42",
+      "Artículo 42."
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title7",
+      "art-80",
+      "Artículo 80."
     ]
   ],
   "pujas": [
@@ -41021,6 +41249,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-33",
       "Artículo 33. Suspensión de plazos en el ámbito tributar"
+    ],
+    [
+      "BOE-A-2015-12055",
+      "title1",
+      "art-3",
+      "Artículo 3. Gestión y devolución de los depósitos const"
+    ],
+    [
+      "BOE-A-2015-10727",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
+      "Artículo único. Modificación de la Ley 1/2000, de 7 de "
     ]
   ],
   "punta": [
@@ -41173,6 +41413,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title6",
       "art-25",
       "Artículo 25. Protección con agua."
+    ],
+    [
+      "BOE-A-2015-11729",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-2015-11164",
+      "title1",
+      "art-4",
+      "Artículo 4. Medidas y accesorios de la bandera de Españ"
     ]
   ],
   "publiciten": [
@@ -41785,6 +42037,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-68",
       "Artículo 68. Obligaciones de información y colaboración"
+    ],
+    [
+      "BOE-A-2015-11268",
+      "title1",
+      "art-13",
+      "Artículo 13. Planes de emergencia exterior."
+    ],
+    [
+      "BOE-A-2015-8222",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
+      "Artículo primero. Modificación de la Ley Orgánica 1/199"
     ]
   ],
   "puntuaciones": [
@@ -42081,6 +42345,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-35",
       "Artículo 35. Evaluaciones para el curso de capacitación"
+    ],
+    [
+      "BOE-A-2015-11725",
+      "title5",
+      "art-50",
+      "Artículo 50. Fase de valoración económica de las oferta"
     ]
   ],
   "pulverulentos": [
@@ -44217,6 +44487,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title6",
       "art-32",
       "Artículo 32. Desarrollo de la subasta."
+    ],
+    [
+      "BOE-A-2015-12055",
+      "title1",
+      "art-3",
+      "Artículo 3. Gestión y devolución de los depósitos const"
     ]
   ],
   "puntuar": [
@@ -44387,6 +44663,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-6",
       "Artículo 6. Símbolos de la Comunidad y fiesta oficial."
+    ],
+    [
+      "BOE-A-2015-11729",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
     ]
   ],
   "pulgar": [
@@ -44497,6 +44779,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title7",
+      "art-140",
+      "Artículo 140. Seguridad del producto."
     ]
   ],
   "purgado": [
@@ -44633,6 +44927,22 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-4",
       "Artículo 4. Producción de patata de siembra."
+    ]
+  ],
+  "pujaron": [
+    [
+      "BOE-A-2015-12055",
+      "title1",
+      "art-3",
+      "Artículo 3. Gestión y devolución de los depósitos const"
+    ]
+  ],
+  "pujo": [
+    [
+      "BOE-A-2015-12055",
+      "title1",
+      "art-3",
+      "Artículo 3. Gestión y devolución de los depósitos const"
     ]
   ]
 };

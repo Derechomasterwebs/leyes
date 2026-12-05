@@ -58,5 +58,13 @@ window.BOE_SEARCH_SHARDS["12"] = {
       "art-27",
       "Artículo 27. Suplementos de crédito en el presupuesto d"
     ]
+  ],
+  "122a": [
+    [
+      "BOE-A-2015-9801",
+      "title2",
+      "art-5",
+      "Artículo 5. Concesión de un crédito extraordinario en e"
+    ]
   ]
 };

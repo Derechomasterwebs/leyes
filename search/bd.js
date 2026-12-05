@@ -277,6 +277,18 @@ window.BOE_SEARCH_SHARDS["bd"] = {
       "title1",
       "art-7",
       "Artículo 7. Iniciación del procedimiento."
+    ],
+    [
+      "BOE-A-2015-12051",
+      "title1",
+      "art-8",
+      "Artículo 8. Solicitud y documentación."
+    ],
+    [
+      "BOE-A-2015-12052",
+      "title1",
+      "art-10",
+      "Artículo 10. Presentación de solicitudes de ayuda."
     ]
   ],
   "bda": [
@@ -317,6 +329,12 @@ window.BOE_SEARCH_SHARDS["bd"] = {
       "title1",
       "art-7",
       "Artículo 7. Iniciación del procedimiento, presentación "
+    ],
+    [
+      "BOE-A-2015-12052",
+      "title1",
+      "art-10",
+      "Artículo 10. Presentación de solicitudes de ayuda."
     ]
   ],
   "bdgp": [

@@ -84,5 +84,21 @@ window.BOE_SEARCH_SHARDS["20"] = {
       "art-87",
       "Artículo 87. Determinación de la participación total en"
     ]
+  ],
+  "2016m": [
+    [
+      "BOE-A-2015-11644",
+      "title7",
+      "art-82",
+      "Artículo 82. Determinación del Fondo Complementario de "
+    ]
+  ],
+  "2015m": [
+    [
+      "BOE-A-2015-11644",
+      "title7",
+      "art-83",
+      "Artículo 83. Determinación de la participación total en"
+    ]
   ]
 };

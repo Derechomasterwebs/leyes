@@ -6241,6 +6241,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-15",
       "Artículo 15. Especialidades del procedimiento para el r"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title5",
+      "art-49",
+      "Artículo 49. Información de la evolución de la Deuda de"
     ]
   ],
   "asignarse": [
@@ -6645,6 +6651,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "articulo-primero-modificacion-del-real-decreto-1514-2007-de-",
       "Artículo primero. Modificación del Real Decreto 1514/20"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title3",
+      "art-23",
+      "Artículo 23. Retribuciones de los funcionarios del Esta"
     ]
   ],
   "asistencia": [
@@ -8377,6 +8389,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-20",
       "Artículo 20. La asistencia."
+    ],
+    [
+      "BOE-A-2015-10304",
+      "title3",
+      "art-8",
+      "Artículo 8. Asistencia y adopción de acuerdos."
     ]
   ],
   "asigna": [
@@ -9027,6 +9045,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-11725",
+      "title3",
+      "art-26",
+      "Artículo 26. Tipos de negociación."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title6",
+      "art-75",
+      "Artículo 75. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title7",
+      "art-99",
+      "Artículo 99. Determinación de las entregas a cuenta."
     ]
   ],
   "asignados": [
@@ -13805,6 +13841,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-37",
       "Artículo 37. Eficacia de los actos y acuerdos."
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "asegurar": [
@@ -22729,6 +22771,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title9",
       "art-39",
       "Artículo 39. Promotor."
+    ],
+    [
+      "BOE-A-2015-11431",
+      "title3",
+      "art-22",
+      "Artículo 22. Políticas activas de empleo cofinanciadas "
+    ],
+    [
+      "BOE-A-2015-10927",
+      "title4",
+      "art-15",
+      "Artículo 15. Liquidación y facturación en la modalidad "
+    ],
+    [
+      "BOE-A-2015-10726",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
+      "Artículo único. Modificación de la Ley de Enjuiciamient"
     ]
   ],
   "asumidos": [
@@ -24925,6 +24985,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-12",
       "Artículo 12. Estructura."
+    ],
+    [
+      "BOE-A-2015-11431",
+      "title5",
+      "art-34",
+      "Artículo 34. Principios básicos de la intermediación la"
     ]
   ],
   "asistencial": [
@@ -36337,6 +36403,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-24",
       "Artículo 24. Gestión de seguridad por los suministrador"
+    ],
+    [
+      "BOE-A-2015-11426",
+      "title9",
+      "art-36",
+      "Artículo 36. Refrendo del certificado de conformidad."
     ]
   ],
   "asociado": [
@@ -38341,6 +38413,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-20",
       "Artículo 20. Beneficios fiscales especiales."
+    ],
+    [
+      "BOE-A-2015-8469",
+      "title2",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 20/2007, de 11 de ju"
     ]
   ],
   "asumiendo": [
@@ -42487,6 +42565,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-39",
       "Artículo 39. Recursos."
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title3",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title3",
+      "art-15",
+      "Artículo 15."
     ]
   ],
   "asumira": [
@@ -45807,6 +45897,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-16",
       "Artículo 16. Normas generales de funcionamiento de los "
+    ],
+    [
+      "BOE-A-2015-13250",
+      "title3",
+      "art-10",
+      "Artículo 10. Reuniones del pleno."
+    ],
+    [
+      "BOE-A-2015-10727",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
+      "Artículo único. Modificación de la Ley 1/2000, de 7 de "
     ]
   ],
   "asamblea": [
@@ -47185,6 +47287,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-30",
       "Artículo 30. Secretaría."
+    ],
+    [
+      "BOE-A-2015-10491",
+      "title3",
+      "art-7",
+      "Artículo 7. Presidente de la Comisión."
+    ],
+    [
+      "BOE-A-2015-10491",
+      "title3",
+      "art-9",
+      "Artículo 9. Presidentes de Sección."
     ]
   ],
   "asunto": [
@@ -51257,6 +51371,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-34",
       "Artículo 34. La red de coordinación."
+    ],
+    [
+      "BOE-A-2015-10725",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
+      "Artículo único. Modificación de la Ley de Enjuiciamient"
     ]
   ],
   "asistentes": [
@@ -57297,6 +57417,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-3",
       "Artículo 3. Presentación de las solicitudes y selección"
+    ],
+    [
+      "BOE-A-2015-10141",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-41-2002-de-14-de-nov",
+      "Artículo segundo. Modificación de la Ley 41/2002, de 14"
     ]
   ],
   "asimila": [
@@ -57709,6 +57835,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-31",
       "Artículo 31. Otras normas comunes."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title3",
+      "art-32",
+      "Artículo 32. Otras normas comunes."
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "ascensores": [
@@ -58993,6 +59131,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title7",
       "art-27",
       "Artículo 27. De la Asesoría Jurídica."
+    ],
+    [
+      "BOE-A-2015-10491",
+      "title3",
+      "art-10",
+      "Artículo 10. Vocales."
+    ],
+    [
+      "BOE-A-2015-10143",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
+      "Artículo único. Modificación de la Ley 58/2003, de 17 d"
     ]
   ],
   "aspira": [
@@ -59163,6 +59313,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-22",
       "Artículo 22. Retribuciones de los funcionarios del Esta"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title3",
+      "art-23",
+      "Artículo 23. Retribuciones de los funcionarios del Esta"
     ]
   ],
   "asignen": [
@@ -61973,6 +62129,66 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-11",
       "Artículo 11. Requisitos específicos de la subvención ún"
+    ],
+    [
+      "BOE-A-2015-12051",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2015-12051",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos para obtener la condición de ben"
+    ],
+    [
+      "BOE-A-2015-12052",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2015-12052",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-12052",
+      "title1",
+      "art-4",
+      "Artículo 4. Beneficiarios."
+    ],
+    [
+      "BOE-A-2015-11429",
+      "title2",
+      "art-2",
+      "Artículo 2. El Registro Nacional de Asociaciones."
+    ],
+    [
+      "BOE-A-2015-11429",
+      "title3",
+      "art-9",
+      "Artículo 9. Fichero de denominaciones de asociaciones."
+    ],
+    [
+      "BOE-A-2015-11429",
+      "title3",
+      "art-21",
+      "Artículo 21. Archivo de la documentación."
+    ],
+    [
+      "BOE-A-2015-11429",
+      "title3",
+      "art-23",
+      "Artículo 23. Límites de las denominaciones."
+    ],
+    [
+      "BOE-A-2015-11429",
+      "title4",
+      "art-45",
+      "Artículo 45. Documentos que deben adjuntarse a la solic"
     ]
   ],
   "asociativa": [
@@ -62317,6 +62533,108 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-12051",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos para obtener la condición de ben"
+    ],
+    [
+      "BOE-A-2015-12051",
+      "title1",
+      "art-9",
+      "Artículo 9. Criterios de otorgamiento y ponderación."
+    ],
+    [
+      "BOE-A-2015-12051",
+      "title1",
+      "art-16",
+      "Artículo 16. Obligaciones de los beneficiarios."
+    ],
+    [
+      "BOE-A-2015-12052",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-12052",
+      "title1",
+      "art-3",
+      "Artículo 3. Objeto de las inversiones."
+    ],
+    [
+      "BOE-A-2015-12052",
+      "title1",
+      "art-4",
+      "Artículo 4. Beneficiarios."
+    ],
+    [
+      "BOE-A-2015-12052",
+      "title1",
+      "art-6",
+      "Artículo 6. Requisitos de los proyectos de inversión."
+    ],
+    [
+      "BOE-A-2015-12052",
+      "title1",
+      "art-9",
+      "Artículo 9. Intensidad e importe de la ayuda."
+    ],
+    [
+      "BOE-A-2015-12052",
+      "title1",
+      "art-11",
+      "Artículo 11. Documentación que acompañe a la solicitud."
+    ],
+    [
+      "BOE-A-2015-12052",
+      "title1",
+      "art-12",
+      "Artículo 12. Instrucción del procedimiento y comisión d"
+    ],
+    [
+      "BOE-A-2015-11429",
+      "title2",
+      "art-2",
+      "Artículo 2. El Registro Nacional de Asociaciones."
+    ],
+    [
+      "BOE-A-2015-11429",
+      "title3",
+      "art-17",
+      "Artículo 17. Hoja electrónica registral."
+    ],
+    [
+      "BOE-A-2015-11429",
+      "title3",
+      "art-19",
+      "Artículo 19. Hojas registrales de las Secciones 1.ª, 2."
+    ],
+    [
+      "BOE-A-2015-11429",
+      "title3",
+      "art-23",
+      "Artículo 23. Límites de las denominaciones."
+    ],
+    [
+      "BOE-A-2015-11429",
+      "title4",
+      "art-36",
+      "Artículo 36. Requisitos de las solicitudes."
+    ],
+    [
+      "BOE-A-2015-11429",
+      "title4",
+      "art-57",
+      "Artículo 57. Requisitos de la solicitud."
+    ],
+    [
+      "BOE-A-2015-11429",
+      "title4",
+      "art-58",
+      "Artículo 58. Documentos que deben adjuntarse a la solic"
     ]
   ],
   "asesora": [
@@ -62685,6 +63003,36 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-9",
       "Artículo 9. Organización del Establecimiento Penitencia"
+    ],
+    [
+      "BOE-A-2015-8642",
+      "title2",
+      "art-4",
+      "Artículo 4. Procedimiento de declaración de notorio arr"
+    ],
+    [
+      "BOE-A-2015-8642",
+      "title2",
+      "art-5",
+      "Artículo 5. Resolución."
+    ],
+    [
+      "BOE-A-2015-8642",
+      "title3",
+      "art-8",
+      "Artículo 8. Procedimiento para la pérdida de notorio ar"
+    ],
+    [
+      "BOE-A-2015-8642",
+      "title3",
+      "art-9",
+      "Artículo 9. Resolución."
+    ],
+    [
+      "BOE-A-2015-8643",
+      "title2",
+      "art-10",
+      "Artículo 10. Instrucción de los expedientes de inscripc"
     ]
   ],
   "asociarse": [
@@ -64825,6 +65173,42 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title7",
       "art-88",
       "Artículo 88. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title7",
+      "art-93",
+      "Artículo 93. Cesión de rendimientos recaudatorios del I"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title7",
+      "art-94",
+      "Artículo 94. Cesión de la recaudación líquida del Impue"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title7",
+      "art-95",
+      "Artículo 95. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title7",
+      "art-96",
+      "Artículo 96. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title7",
+      "art-97",
+      "Artículo 97. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2015-9801",
+      "title1",
+      "art-1",
+      "Artículo 1. Recuperación de la paga extraordinaria y ad"
     ]
   ],
   "asignan": [
@@ -66777,6 +67161,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-3",
       "Artículo 3. De las organizaciones de productores pesque"
+    ],
+    [
+      "BOE-A-2015-11071",
+      "title1",
+      "art-4",
+      "Artículo 4. Registro administrativo de Sociedades Labor"
     ]
   ],
   "asegurado": [
@@ -70829,6 +71219,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-20",
       "Artículo 20. Intervención de la comprobación material d"
+    ],
+    [
+      "BOE-A-2015-11426",
+      "title3",
+      "art-4",
+      "Artículo 4. Autoridad de Aeronavegabilidad de la Defens"
+    ],
+    [
+      "BOE-A-2015-10727",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
+      "Artículo único. Modificación de la Ley 1/2000, de 7 de "
     ]
   ],
   "asignable": [
@@ -71779,6 +72181,30 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-4",
       "Artículo 4. Criterios de valoración."
+    ],
+    [
+      "BOE-A-2015-10725",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
+      "Artículo único. Modificación de la Ley de Enjuiciamient"
+    ],
+    [
+      "BOE-A-2015-10726",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
+      "Artículo único. Modificación de la Ley de Enjuiciamient"
+    ],
+    [
+      "BOE-A-2015-10727",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
+      "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2015-10143",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
+      "Artículo único. Modificación de la Ley 58/2003, de 17 d"
     ]
   ],
   "asientan": [
@@ -72017,6 +72443,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-11",
       "Artículo 11. Procedimiento financiero simplificado en s"
+    ],
+    [
+      "BOE-A-2015-12999",
+      "title1",
+      "art-4",
+      "Artículo 4. Derecho de los ciudadanos a elegir y obliga"
+    ],
+    [
+      "BOE-A-2015-12999",
+      "title2",
+      "art-8",
+      "Artículo 8. Canales electrónicos."
+    ],
+    [
+      "BOE-A-2015-10725",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
+      "Artículo único. Modificación de la Ley de Enjuiciamient"
     ]
   ],
   "asegurables": [
@@ -72091,6 +72535,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-50",
       "Artículo 50. Importe de los avales del Estado."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title5",
+      "art-51",
+      "Artículo 51. Importe de los Avales del Estado."
     ]
   ],
   "asimilaran": [
@@ -72279,6 +72729,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-11",
       "Artículo 11. Extensión de normas de las organizaciones "
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title2",
+      "art-9",
+      "Artículo 9. Clasificación de la cartuchería."
     ]
   ],
   "asimiladas": [
@@ -72893,6 +73349,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title7",
       "art-94",
       "Artículo 94. Participación de las Ciudades de Ceuta y d"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title7",
+      "art-98",
+      "Artículo 98. Liquidación definitiva."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title7",
+      "art-103",
+      "Artículo 103. Participación de las Ciudades de Ceuta y "
     ]
   ],
   "asilados": [
@@ -73469,6 +73937,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-38",
       "Artículo 38. Aplazamientos y bajas de los cursos de cap"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title5",
+      "art-55",
+      "Artículo 55. Fondo de Cooperación para la Promoción del"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title5",
+      "art-56",
+      "Artículo 56. Fondo de Cooperación para Agua y Saneamien"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title5",
+      "art-57",
+      "Artículo 57. Fondo para la Internacionalización de la e"
     ]
   ],
   "astillado": [
@@ -73923,6 +74409,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-7",
       "Artículo 7. Subsecretaría de Sanidad, Servicios Sociale"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title3",
+      "art-22",
+      "Artículo 22. Retribuciones de los miembros del Consejo "
+    ],
+    [
+      "BOE-A-2015-10491",
+      "title3",
+      "art-12",
+      "Artículo 12. Secretario general."
     ]
   ],
   "asentadas": [
@@ -73997,6 +74495,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "articulo-tercero",
       "Artículo tercero."
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
     ]
   ],
   "asta": [
@@ -74041,6 +74545,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title7",
       "art-28",
       "Artículo 28. El Estandarte."
+    ],
+    [
+      "BOE-A-2015-11164",
+      "title1",
+      "art-4",
+      "Artículo 4. Medidas y accesorios de la bandera de Españ"
     ]
   ],
   "asumirlas": [
@@ -74677,6 +75187,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-3",
       "Artículo 3. Derecho de acceso a una cuenta de pago bási"
+    ],
+    [
+      "BOE-A-2015-8222",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
+      "Artículo primero. Modificación de la Ley Orgánica 1/199"
     ]
   ],
   "ascendiente": [
@@ -74961,6 +75477,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "articulo-sexto-modificacion-de-la-ley-10-2014-de-26-de-junio",
       "Artículo sexto. Modificación de la Ley 10/2014, de 26 d"
+    ],
+    [
+      "BOE-A-2015-8469",
+      "title2",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 35/2006, de 28 de no"
     ]
   ],
   "asegurarles": [
@@ -75923,6 +76445,30 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title8",
       "art-6-4",
       "Artículo 6. Identificaciones."
+    ],
+    [
+      "BOE-A-2015-11729",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación del Guión y el Estandarte de Su Al"
+    ],
+    [
+      "BOE-A-2015-11729",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title6",
+      "art-80",
+      "Artículo 80. Prestaciones patrimoniales de carácter púb"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title7",
+      "art-114",
+      "Artículo 114. Fondos de Compensación Interterritorial."
     ]
   ],
   "asistiran": [
@@ -76381,6 +76927,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-21",
       "Artículo 21. La atención jurídica."
+    ],
+    [
+      "BOE-A-2015-12568",
+      "title1",
+      "art-2-bis",
+      "Artículo 2 bis. Comisión Paritaria."
+    ],
+    [
+      "BOE-A-2015-10491",
+      "title3",
+      "art-13",
+      "Artículo 13. Secretarios."
     ]
   ],
   "asistieren": [
@@ -76437,6 +76995,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title20",
       "art-480",
       "Artículo 480."
+    ],
+    [
+      "BOE-A-2015-10727",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
+      "Artículo único. Modificación de la Ley 1/2000, de 7 de "
     ]
   ],
   "ascendido": [
@@ -76839,6 +77403,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-20",
       "Artículo 20. Concurrencia de beneficiarios."
+    ],
+    [
+      "BOE-A-2015-10727",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
+      "Artículo único. Modificación de la Ley 1/2000, de 7 de "
     ]
   ],
   "ascender": [
@@ -78099,6 +78669,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-2",
       "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2015-10304",
+      "title3",
+      "art-3",
+      "Artículo 3. Composición del Tribunal Administrativo Cen"
     ]
   ],
   "asignarle": [
@@ -79267,6 +79843,30 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-13",
       "Artículo 13. Subvenciones a la promoción del movimiento"
+    ],
+    [
+      "BOE-A-2015-11429",
+      "title2",
+      "art-2",
+      "Artículo 2. El Registro Nacional de Asociaciones."
+    ],
+    [
+      "BOE-A-2015-11429",
+      "title3",
+      "art-31",
+      "Artículo 31. Decisiones sobre competencia."
+    ],
+    [
+      "BOE-A-2015-11429",
+      "title4",
+      "art-53",
+      "Artículo 53. Plazo de presentación de la solicitud."
+    ],
+    [
+      "BOE-A-2015-11429",
+      "title4",
+      "art-56",
+      "Artículo 56. Plazo de presentación de la solicitud."
     ]
   ],
   "aseguramientos": [
@@ -79803,6 +80403,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-16",
       "Artículo 16. Incumplimientos y efectos."
+    ],
+    [
+      "BOE-A-2015-10491",
+      "title3",
+      "art-10",
+      "Artículo 10. Vocales."
     ]
   ],
   "asegurandose": [
@@ -80081,6 +80687,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title31",
       "art-29-3",
       "Artículo 29. Recipientes."
+    ],
+    [
+      "BOE-A-2015-8146",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
     ]
   ],
   "asalariado": [
@@ -80217,6 +80829,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-81",
       "Artículo 81. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2015-10143",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
+      "Artículo único. Modificación de la Ley 58/2003, de 17 d"
     ]
   ],
   "asistidas": [
@@ -80417,6 +81035,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-39",
       "Artículo 39. Los datos estadísticos."
+    ],
+    [
+      "BOE-A-2015-8564",
+      "title6",
+      "art-54",
+      "Artículo 54. Proceso."
     ]
   ],
   "asignandoseles": [
@@ -80425,6 +81049,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-135",
       "Artículo 135. Presentación de escritos, a efectos del r"
+    ],
+    [
+      "BOE-A-2015-10727",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
+      "Artículo único. Modificación de la Ley 1/2000, de 7 de "
     ]
   ],
   "asistiera": [
@@ -80457,6 +81087,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-9",
       "Artículo 9."
+    ],
+    [
+      "BOE-A-2015-10727",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
+      "Artículo único. Modificación de la Ley 1/2000, de 7 de "
     ]
   ],
   "asistiese": [
@@ -80501,6 +81137,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-18",
       "Artículo 18. Celebración de la comparecencia."
+    ],
+    [
+      "BOE-A-2015-10727",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
+      "Artículo único. Modificación de la Ley 1/2000, de 7 de "
     ]
   ],
   "asistirles": [
@@ -81079,6 +81721,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-65",
       "Artículo 65. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title6",
+      "art-75",
+      "Artículo 75. Tasa por reserva del dominio público radio"
     ]
   ],
   "asistent": [
@@ -81551,6 +82199,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-65",
       "Artículo 65. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title6",
+      "art-75",
+      "Artículo 75. Tasa por reserva del dominio público radio"
     ]
   ],
   "ascendente": [
@@ -81727,6 +82381,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-65",
       "Artículo 65. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title6",
+      "art-75",
+      "Artículo 75. Tasa por reserva del dominio público radio"
     ]
   ],
   "asemejarse": [
@@ -81747,6 +82407,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-3",
       "Artículo 3. Constitución, Estatutos y personalidad jurí"
+    ],
+    [
+      "BOE-A-2015-8643",
+      "title2",
+      "art-6",
+      "Artículo 6. Inscripción de Iglesias, Confesiones y Comu"
     ]
   ],
   "asemeja": [
@@ -82127,6 +82793,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-47",
       "Artículo 47. Operaciones de crédito autorizadas a organ"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title5",
+      "art-48",
+      "Artículo 48. Operaciones de crédito autorizadas a organ"
     ]
   ],
   "asignandole": [
@@ -82997,6 +83669,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-4",
       "Artículo 4. De la financiación de los créditos aprobado"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title1",
+      "art-4",
+      "Artículo 4. De la financiación de los créditos aprobado"
     ]
   ],
   "asunciones": [
@@ -83775,6 +84453,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-22",
       "Artículo 22. Retribuciones de los funcionarios del Esta"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title3",
+      "art-23",
+      "Artículo 23. Retribuciones de los funcionarios del Esta"
     ]
   ],
   "asnal": [
@@ -83967,6 +84651,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-3",
       "Artículo 3. Financiación."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title5",
+      "art-58",
+      "Artículo 58. Reembolsos del Estado al Instituto de Créd"
     ]
   ],
   "asimilar": [
@@ -84041,6 +84731,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-65",
       "Artículo 65. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title6",
+      "art-75",
+      "Artículo 75. Tasa por reserva del dominio público radio"
     ]
   ],
   "ascendiendo": [
@@ -84157,6 +84853,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title7",
       "art-105",
       "Artículo 105. Fondos de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title7",
+      "art-114",
+      "Artículo 114. Fondos de Compensación Interterritorial."
     ]
   ],
   "asociativos": [
@@ -84201,6 +84903,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-18",
       "Artículo 18. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2015-11429",
+      "title3",
+      "art-30",
+      "Artículo 30. Contiendas de orden interno."
     ]
   ],
   "aspiracion": [
@@ -84841,6 +85549,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "articulo-once",
       "Artículo once"
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title7",
+      "art-65",
+      "Artículo 65."
     ]
   ],
   "asociara": [
@@ -85275,6 +85989,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-5",
       "Artículo 5. Derecho a la elección, renuncia y sustituci"
+    ],
+    [
+      "BOE-A-2015-10725",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
+      "Artículo único. Modificación de la Ley de Enjuiciamient"
     ]
   ],
   "asocian": [
@@ -85475,6 +86195,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-6",
       "Artículo 6. Descripción de la condecoración correspondi"
+    ],
+    [
+      "BOE-A-2015-11729",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
     ]
   ],
   "asegurable": [
@@ -86311,6 +87037,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-6",
       "Artículo 6. Secciones."
+    ],
+    [
+      "BOE-A-2015-10726",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
+      "Artículo único. Modificación de la Ley de Enjuiciamient"
     ]
   ],
   "asambleayalajunta": [
@@ -86783,6 +87515,26 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-54",
       "Artículo 54. Normas relativas al desarrollo de la activ"
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title3",
+      "art-52",
+      "Artículo 52. Normas relativas al desarrollo de la activ"
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title3",
+      "art-61",
+      "Artículo 61. Normas relativas al desarrollo de la activ"
+    ]
+  ],
+  "asemeje": [
+    [
+      "BOE-A-2015-11429",
+      "title3",
+      "art-23",
+      "Artículo 23. Límites de las denominaciones."
     ]
   ]
 };

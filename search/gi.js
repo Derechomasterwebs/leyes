@@ -631,6 +631,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title1",
       "art-4",
       "Artículo 4. Exclusiones a la aplicación."
+    ],
+    [
+      "BOE-A-2015-10725",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
+      "Artículo único. Modificación de la Ley de Enjuiciamient"
     ]
   ],
   "gitana": [
@@ -1111,6 +1117,18 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title4",
       "art-67",
       "Artículo 67. Certificado de idoneidad y puesta en march"
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title3",
+      "art-31",
+      "Artículo 31. Certificado de idoneidad y puesta en march"
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title4",
+      "art-74",
+      "Artículo 74. Certificado de idoneidad y puesta en march"
     ]
   ],
   "gimnasio": [
@@ -1465,6 +1483,18 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title1",
       "art-2-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-12568",
+      "title3",
+      "art-12",
+      "Artículo 12. Los Consejeros de Empleo y Seguridad Socia"
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title1",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "ginecologicas": [
@@ -1879,6 +1909,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title6",
       "art-68",
       "Artículo 68. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title6",
+      "art-78",
+      "Artículo 78. Coeficientes correctores de aplicación a l"
     ]
   ],
   "gibraltar": [

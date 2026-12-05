@@ -3879,6 +3879,54 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title12",
       "art-292",
       "Art. 292."
+    ],
+    [
+      "BOE-A-2015-8642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-8642",
+      "title2",
+      "art-3",
+      "Artículo 3. Requisitos."
+    ],
+    [
+      "BOE-A-2015-8642",
+      "title2",
+      "art-6",
+      "Artículo 6. Alcance de la declaración de notorio arraig"
+    ],
+    [
+      "BOE-A-2015-8642",
+      "title3",
+      "art-10",
+      "Artículo 10. Alcance de la pérdida de notorio arraigo."
+    ],
+    [
+      "BOE-A-2015-8643",
+      "title1",
+      "art-2",
+      "Artículo 2. Entidades inscribibles."
+    ],
+    [
+      "BOE-A-2015-8643",
+      "title2",
+      "art-6",
+      "Artículo 6. Inscripción de Iglesias, Confesiones y Comu"
+    ],
+    [
+      "BOE-A-2015-8643",
+      "title2",
+      "art-8",
+      "Artículo 8. Inscripción de Federaciones."
+    ],
+    [
+      "BOE-A-2015-8643",
+      "title3",
+      "art-26",
+      "Artículo 26. Secciones del Registro de Entidades Religi"
     ]
   ],
   "iguale": [
@@ -4389,6 +4437,36 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title1",
       "art-3",
       "Artículo 3. Hecho causante de la pensión de jubilación "
+    ],
+    [
+      "BOE-A-2015-8643",
+      "title1",
+      "art-2",
+      "Artículo 2. Entidades inscribibles."
+    ],
+    [
+      "BOE-A-2015-8643",
+      "title2",
+      "art-6",
+      "Artículo 6. Inscripción de Iglesias, Confesiones y Comu"
+    ],
+    [
+      "BOE-A-2015-8643",
+      "title2",
+      "art-7",
+      "Artículo 7. Inscripción de entidades creadas por una Ig"
+    ],
+    [
+      "BOE-A-2015-8643",
+      "title2",
+      "art-17",
+      "Artículo 17. Solicitud de anotación y cancelación de lu"
+    ],
+    [
+      "BOE-A-2015-8643",
+      "title2",
+      "art-18",
+      "Artículo 18. Solicitud de anotación y documentación que"
     ]
   ],
   "ignorancia": [

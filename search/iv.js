@@ -763,6 +763,18 @@ window.BOE_SEARCH_SHARDS["iv"] = {
       "title2",
       "art-16",
       "Artículo 16. Información para el público."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title7",
+      "art-86",
+      "Artículo 86. Cesión de la recaudación líquida del Impue"
+    ],
+    [
+      "BOE-A-2015-8647",
+      "title1",
+      "art-6",
+      "Artículo 6. Deber de comunicación a la Comisión Europea"
     ]
   ],
   "ive": [
@@ -819,6 +831,12 @@ window.BOE_SEARCH_SHARDS["iv"] = {
       "title1",
       "art-11",
       "Artículo 11. Procedimiento de inclusión de una sustanci"
+    ],
+    [
+      "BOE-A-2015-8647",
+      "title1",
+      "art-6",
+      "Artículo 6. Deber de comunicación a la Comisión Europea"
     ]
   ],
   "ivap": [

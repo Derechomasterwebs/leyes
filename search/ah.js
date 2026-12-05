@@ -1389,6 +1389,12 @@ window.BOE_SEARCH_SHARDS["ah"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y definiciones."
+    ],
+    [
+      "BOE-A-2015-10636",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "ahorradores": [

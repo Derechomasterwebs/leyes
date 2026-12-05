@@ -337,6 +337,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title10",
       "art-170",
       "Artículo 170. Carga y descarga."
+    ],
+    [
+      "BOE-A-2015-11268",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-11268",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "municipal": [
@@ -8925,6 +8937,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title11",
       "art-51",
       "Artículo 51. Revisiones periódicas."
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
     ]
   ],
   "muladares": [
@@ -9945,6 +9963,36 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-14-2",
       "Artículo 14. Módulo F1: Conformidad basada en la verifi"
+    ],
+    [
+      "BOE-A-2015-10143",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
+      "Artículo único. Modificación de la Ley 58/2003, de 17 d"
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title2",
+      "art-4",
+      "Artículo 4. Definición de los programas de seguimiento."
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos para el control adicional de las"
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title3",
+      "art-16",
+      "Artículo 16. Especificaciones técnicas para el seguimie"
     ]
   ],
   "muestre": [
@@ -10705,6 +10753,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-7",
       "Artículo 7. Funciones de la Comisión Permanente de Farm"
+    ],
+    [
+      "BOE-A-2015-8222",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
+      "Artículo primero. Modificación de la Ley Orgánica 1/199"
     ]
   ],
   "multilingues": [
@@ -12407,6 +12461,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-3",
       "Artículo 3. Medios de prueba."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title2",
+      "art-21",
+      "Artículo 21. Otras excepciones para fabricantes, import"
     ]
   ],
   "mutuo": [
@@ -23837,6 +23897,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title10",
       "art-44",
       "Artículo 44. Disposiciones generales en materia de insp"
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
     ]
   ],
   "mutua": [
@@ -26633,6 +26699,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-7",
       "Artículo 7. Productores de patata de siembra."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title4",
+      "art-37",
+      "Artículo 37. Determinación inicial de las pensiones del"
     ]
   ],
   "mutual": [
@@ -26881,6 +26953,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "articulo-unico-modificacion-del-real-decreto-1060-2015-de-20",
       "Artículo único. Modificación del Real Decreto 1060/2015"
+    ],
+    [
+      "BOE-A-2015-11426",
+      "title9",
+      "art-36",
+      "Artículo 36. Refrendo del certificado de conformidad."
     ]
   ],
   "mutualidad": [
@@ -28189,6 +28267,30 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-13",
       "Artículo 13. Red de Colecciones del Programa Nacional."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title7",
+      "art-89",
+      "Artículo 89. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title7",
+      "art-91",
+      "Artículo 91. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2015-9607",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-general-de-la-ley",
+      "Artículo único. Modificación del Reglamento general de "
+    ],
+    [
+      "BOE-A-2015-8469",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Real Decreto-ley 6/2012, d"
     ]
   ],
   "multiplo": [
@@ -28281,6 +28383,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-64",
       "Artículo 64. Tasas."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title6",
+      "art-74",
+      "Artículo 74. Tasas."
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "multimedia": [
@@ -28971,6 +29085,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-12",
       "Artículo 12. Cálculo de la subvención total aplicable."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title7",
+      "art-91",
+      "Artículo 91. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title7",
+      "art-104",
+      "Artículo 104. Subvenciones a las Entidades locales por "
     ]
   ],
   "mutilacion": [
@@ -29345,6 +29471,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-37",
       "Artículo 37. Determinación inicial de las pensiones esp"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title3",
+      "art-31",
+      "Artículo 31. Recompensas, cruces, medallas y pensiones "
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title4",
+      "art-38",
+      "Artículo 38. Determinación inicial de las pensiones esp"
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title7",
+      "art-59",
+      "Artículo 59."
     ]
   ],
   "mutualismo": [
@@ -30665,6 +30809,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title8",
       "art-6-4",
       "Artículo 6. Identificaciones."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title6",
+      "art-80",
+      "Artículo 80. Prestaciones patrimoniales de carácter púb"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title7",
+      "art-114",
+      "Artículo 114. Fondos de Compensación Interterritorial."
     ]
   ],
   "musical": [
@@ -33097,6 +33253,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title8",
       "art-107",
       "Artículo 107. Cotización a derechos pasivos y a las Mut"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title8",
+      "art-116",
+      "Artículo 116. Cotización a derechos pasivos y a las Mut"
     ]
   ],
   "mutilaciones": [
@@ -33623,6 +33785,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title8",
       "art-107",
       "Artículo 107. Cotización a derechos pasivos y a las Mut"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title8",
+      "art-116",
+      "Artículo 116. Cotización a derechos pasivos y a las Mut"
     ]
   ],
   "multiplicara": [
@@ -33937,6 +34105,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-11",
       "Artículo 11. Otros umbrales indicativos."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title6",
+      "art-75",
+      "Artículo 75. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title7",
+      "art-91",
+      "Artículo 91. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2015-7455",
+      "title4",
+      "art-11",
+      "Artículo 11. Umbrales indicativos de patrimonio familia"
     ]
   ],
   "mueran": [
@@ -34399,6 +34585,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-7",
       "Artículo 7. Productores de patata de siembra."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title4",
+      "art-37",
+      "Artículo 37. Determinación inicial de las pensiones del"
     ]
   ],
   "multigrupo": [
@@ -34567,6 +34759,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-12",
       "Artículo 12. Facultades de ACSOM."
+    ],
+    [
+      "BOE-A-2015-10727",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
+      "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "mutualizacion": [
@@ -35273,6 +35477,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title10",
+      "art-187",
+      "Artículo 187. Carga y descarga."
     ]
   ],
   "multiplicacion": [
@@ -37113,6 +37323,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-11",
       "Artículo 11. Otros umbrales indicativos."
+    ],
+    [
+      "BOE-A-2015-7455",
+      "title4",
+      "art-11",
+      "Artículo 11. Umbrales indicativos de patrimonio familia"
     ]
   ],
   "mutilados": [
@@ -37325,6 +37541,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "articulo-unico-normas-sobre-determinacion-y-revalorizacion-d",
       "Artículo único. Normas sobre determinación y revaloriza"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title4",
+      "art-38",
+      "Artículo 38. Determinación inicial de las pensiones esp"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title4",
+      "art-46",
+      "Artículo 46. Pensiones del extinguido Seguro Obligatori"
     ]
   ],
   "mutatis": [
@@ -37723,6 +37951,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-17",
       "Artículo 17. Autoridades notificantes."
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title4",
+      "art-20",
+      "Artículo 20. Aplicación de las normas de calidad ambien"
     ]
   ],
   "mutandis": [
@@ -38097,6 +38331,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-17",
       "Artículo 17. Autoridades notificantes."
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title4",
+      "art-20",
+      "Artículo 20. Aplicación de las normas de calidad ambien"
     ]
   ],
   "muestrear": [
@@ -39777,6 +40017,30 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title9",
+      "art-159",
+      "Artículo 159. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title10",
+      "art-167",
+      "Artículo 167. Normas generales."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title10",
+      "art-187",
+      "Artículo 187. Carga y descarga."
     ]
   ],
   "mutacion": [
@@ -39895,6 +40159,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-37",
       "Artículo 37. Determinación inicial de las pensiones esp"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title4",
+      "art-38",
+      "Artículo 38. Determinación inicial de las pensiones esp"
     ]
   ],
   "municion": [
@@ -39945,6 +40215,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title9",
       "art-141",
       "Artículo 141. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
     ]
   ],
   "multipunto": [
@@ -40019,6 +40301,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-65",
       "Artículo 65. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title6",
+      "art-75",
+      "Artículo 75. Tasa por reserva del dominio público radio"
     ]
   ],
   "multiprovincial": [
@@ -40075,6 +40363,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-65",
       "Artículo 65. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title6",
+      "art-75",
+      "Artículo 75. Tasa por reserva del dominio público radio"
     ]
   ],
   "multiprofesionales": [
@@ -40325,6 +40619,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-2",
       "Artículo 2. Atención sanitaria en escenarios operativos"
+    ],
+    [
+      "BOE-A-2015-11268",
+      "title1",
+      "art-4",
+      "Artículo 4. Evaluación de peligros de accidente grave p"
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
     ]
   ],
   "muere": [
@@ -40681,6 +40987,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-44",
       "Artículo 44. Zonas de Especial Protección para las Aves"
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
     ]
   ],
   "mutilarlas": [
@@ -40689,6 +41001,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-57",
       "Artículo 57. Prohibiciones y garantía de conservación p"
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
     ]
   ],
   "mutaciones": [
@@ -41729,6 +42047,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-17",
       "Artículo 17. Acceso a la ayuda."
+    ],
+    [
+      "BOE-A-2015-11268",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "multimetros": [
@@ -42249,6 +42573,14 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-10",
       "Artículo 10. Requisitos para la coproducción."
+    ]
+  ],
+  "multifuncionalidad": [
+    [
+      "BOE-A-2015-8146",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
     ]
   ]
 };

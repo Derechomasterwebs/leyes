@@ -4251,6 +4251,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-7",
       "Artículo 7. Compensación equitativa a los titulares de "
+    ],
+    [
+      "BOE-A-2015-11431",
+      "title5",
+      "art-40",
+      "Artículo 40. Sistema de formación profesional para el e"
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
     ]
   ],
   "equivalencia": [
@@ -7791,6 +7803,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-13",
       "Artículo 13. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title2",
+      "art-14",
+      "Artículo 14. Módulo económico de distribución de fondos"
     ]
   ],
   "equivalentes": [
@@ -11791,6 +11809,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-43",
       "Artículo 43. Reconocimiento de los complementos por mín"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title4",
+      "art-43",
+      "Artículo 43. Reconocimiento de complementos por mínimos"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title4",
+      "art-44",
+      "Artículo 44. Reconocimiento de los complementos por mín"
     ]
   ],
   "equitativo": [
@@ -13017,6 +13047,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-18",
       "Artículo 18. Bases y coordinación de la planificación g"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title3",
+      "art-19",
+      "Artículo 19. Bases y coordinación de la planificación g"
     ]
   ],
   "equiparable": [
@@ -13211,6 +13247,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo tercero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2015-11545",
+      "title7",
+      "art-44",
+      "Artículo 44. Facilidades, privilegios e inmunidades par"
+    ],
+    [
+      "BOE-A-2015-11545",
+      "title7",
+      "art-45",
+      "Artículo 45. Delegaciones de Estados invitados a la con"
     ]
   ],
   "equiparado": [
@@ -14759,6 +14807,24 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-4",
       "Artículo 4. Conceptos subvencionables."
+    ],
+    [
+      "BOE-A-2015-11545",
+      "title6",
+      "art-36",
+      "Artículo 36. Personal propio de las organizaciones inte"
+    ],
+    [
+      "BOE-A-2015-11545",
+      "title6",
+      "art-40",
+      "Artículo 40. Representantes de los Estados miembros y E"
+    ],
+    [
+      "BOE-A-2015-11545",
+      "title7",
+      "art-46",
+      "Artículo 46. Otros invitados y funcionarios de la organ"
     ]
   ],
   "equipan": [
@@ -15691,6 +15757,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-11",
       "Artículo 11. Resolución."
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
     ]
   ],
   "equivalga": [
@@ -16169,6 +16241,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title16",
       "art-9-6",
       "Artículo 9. Utilización."
+    ],
+    [
+      "BOE-A-2015-8647",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "equiparse": [
@@ -16653,6 +16731,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
     ]
   ],
   "equitacion": [

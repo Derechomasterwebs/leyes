@@ -12615,6 +12615,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-16",
       "Artículo 16. El control metrológico del Estado durante "
+    ],
+    [
+      "BOE-A-2015-12999",
+      "title1",
+      "art-4",
+      "Artículo 4. Derecho de los ciudadanos a elegir y obliga"
+    ],
+    [
+      "BOE-A-2015-12999",
+      "title1",
+      "art-5",
+      "Artículo 5. Obligatoriedad para los profesionales de la"
     ]
   ],
   "obtenidos": [
@@ -16885,6 +16897,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-64",
       "Artículo 64. Modificaciones en la designación."
+    ],
+    [
+      "BOE-A-2015-8146",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
     ]
   ],
   "obstaculizacion": [
@@ -17043,6 +17061,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
       "Artículo único. Modificación de la Ley Orgánica 3/2013,"
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title11",
+      "art-196",
+      "Artículo 196. Infracciones graves."
     ]
   ],
   "obstaculizar": [
@@ -17405,6 +17429,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
       "Artículo único. Modificación de la Ley Orgánica 3/2013,"
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title9",
+      "art-160",
+      "Artículo 160. Libre circulación."
     ]
   ],
   "obligacion": [
@@ -29661,6 +29691,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title9",
       "art-1-5",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-12052",
+      "title1",
+      "art-6",
+      "Artículo 6. Requisitos de los proyectos de inversión."
+    ],
+    [
+      "BOE-A-2015-8146",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
     ]
   ],
   "observados": [
@@ -29981,6 +30023,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-27",
       "Artículo 27. Intervención de las cuentas justificativas"
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title3",
+      "art-15",
+      "Artículo 15. Procedimiento para la evaluación del estad"
     ]
   ],
   "obrantes": [
@@ -33187,6 +33241,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-5",
       "Artículo 5. Información alimentaria."
+    ],
+    [
+      "BOE-A-2015-11268",
+      "title1",
+      "art-14",
+      "Artículo 14. Planificación del uso del suelo."
     ]
   ],
   "obedezca": [
@@ -33393,6 +33453,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-14",
       "Artículo 14. Modificación de la resolución."
+    ],
+    [
+      "BOE-A-2015-8564",
+      "title5",
+      "art-39",
+      "Artículo 39. Litispendencia internacional."
     ]
   ],
   "objetividad": [
@@ -39131,6 +39197,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-7",
       "Artículo 7. El deber de información en emergencia nucle"
+    ],
+    [
+      "BOE-A-2015-12999",
+      "title1",
+      "art-7",
+      "Artículo 7. Seguridad en las presentaciones, comunicaci"
+    ],
+    [
+      "BOE-A-2015-12999",
+      "title2",
+      "art-10",
+      "Artículo 10. Traslado de copias electrónicas."
     ]
   ],
   "obsta": [
@@ -39241,6 +39319,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-11",
       "Artículo 11. Documentación a presentar."
+    ],
+    [
+      "BOE-A-2015-12893",
+      "title1",
+      "art-5",
+      "Artículo 5. Competencias."
+    ],
+    [
+      "BOE-A-2015-10727",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
+      "Artículo único. Modificación de la Ley 1/2000, de 7 de "
     ]
   ],
   "objetiva": [
@@ -41317,6 +41407,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title10",
       "art-59",
       "Artículo 59. Los trabajos en beneficio de la comunidad."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title6",
+      "art-75",
+      "Artículo 75. Tasa por reserva del dominio público radio"
     ]
   ],
   "observado": [
@@ -42967,6 +43063,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title11",
       "art-45",
       "Artículo 45. Procedimiento de notificación."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title7",
+      "art-138",
+      "Artículo 138. Seguridad del producto."
     ]
   ],
   "obligarse": [
@@ -43811,6 +43913,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title8",
       "art-34",
       "Artículo 34. Fabricación e importación de los medicamen"
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title7",
+      "art-138",
+      "Artículo 138. Seguridad del producto."
     ]
   ],
   "observaciones": [
@@ -45233,6 +45341,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
       "Artículo único. Modificación de la Ley Orgánica 3/2013,"
+    ],
+    [
+      "BOE-A-2015-10725",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
+      "Artículo único. Modificación de la Ley de Enjuiciamient"
     ]
   ],
   "obtuviese": [
@@ -45927,6 +46041,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title6",
       "art-31",
       "Artículo 31. Continuación del tratamiento con un medica"
+    ],
+    [
+      "BOE-A-2015-8647",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "observara": [
@@ -46751,6 +46871,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title11",
       "art-42",
       "Artículo 42. Requisitos relativos a los organismos de e"
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title10",
+      "art-192",
+      "Artículo 192. Zona de carga y descarga."
+    ],
+    [
+      "BOE-A-2015-10491",
+      "title3",
+      "art-13",
+      "Artículo 13. Secretarios."
     ]
   ],
   "observan": [
@@ -46807,6 +46939,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-25",
       "Artículo 25. Procedimiento en el caso de equipos marino"
+    ],
+    [
+      "BOE-A-2015-8146",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
     ]
   ],
   "obli": [
@@ -47249,6 +47387,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-20",
       "Artículo 20. Cubetos de retención."
+    ],
+    [
+      "BOE-A-2015-12052",
+      "title1",
+      "art-6",
+      "Artículo 6. Requisitos de los proyectos de inversión."
+    ],
+    [
+      "BOE-A-2015-10143",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
+      "Artículo único. Modificación de la Ley 58/2003, de 17 d"
     ]
   ],
   "observen": [
@@ -48093,6 +48243,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "articulo-segundo-modificacion-del-real-decreto-1515-2007-de-",
       "Artículo segundo. Modificación del Real Decreto 1515/20"
+    ],
+    [
+      "BOE-A-2015-11268",
+      "title1",
+      "art-23",
+      "Artículo 23. Acceso a la información y confidencialidad"
+    ],
+    [
+      "BOE-A-2015-11071",
+      "title1",
+      "art-2",
+      "Artículo 2. Competencia administrativa."
     ]
   ],
   "obstara": [
@@ -48727,6 +48889,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-20",
       "Artículo 20. Reparadores."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title3",
+      "art-37",
+      "Artículo 37. Inspecciones en materia de seguridad ciuda"
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title4",
+      "art-95",
+      "Artículo 95. Inspecciones en materia de seguridad ciuda"
     ]
   ],
   "objetivamente": [
@@ -49431,6 +49605,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-38",
       "Artículo 38. Resolución de la solicitud de ingreso."
+    ],
+    [
+      "BOE-A-2015-8222",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
+      "Artículo primero. Modificación de la Ley Orgánica 1/199"
     ]
   ],
   "obtenerlos": [
@@ -49523,6 +49703,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-6",
       "Artículo 6. Reglamento Interno del recinto deportivo."
+    ],
+    [
+      "BOE-A-2015-10727",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
+      "Artículo único. Modificación de la Ley 1/2000, de 7 de "
     ]
   ],
   "obstaculice": [
@@ -49843,6 +50029,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-10143",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
+      "Artículo único. Modificación de la Ley 58/2003, de 17 d"
     ]
   ],
   "obligara": [
@@ -50917,6 +51109,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-2",
       "Artículo 2. Programa de garantía de calidad y seguridad"
+    ],
+    [
+      "BOE-A-2015-12052",
+      "title1",
+      "art-8",
+      "Artículo 8. Inversiones y gastos subvencionables."
     ]
   ],
   "obliterados": [
@@ -51943,6 +52141,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-4",
       "Artículo 4. Criterios de valoración."
+    ],
+    [
+      "BOE-A-2015-10725",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
+      "Artículo único. Modificación de la Ley de Enjuiciamient"
     ]
   ],
   "obedecieren": [
@@ -52103,6 +52307,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-41",
       "Artículo 41. Autoridad y acción de mando."
+    ],
+    [
+      "BOE-A-2015-12047",
+      "title3",
+      "art-12",
+      "Artículo 12. Eficacia de la resolución."
+    ],
+    [
+      "BOE-A-2015-12047",
+      "title3",
+      "art-13",
+      "Artículo 13. Juramento o promesa."
     ]
   ],
   "obtuviere": [
@@ -52379,6 +52595,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-39",
       "Artículo 39. Valoración de méritos y resolución del con"
+    ],
+    [
+      "BOE-A-2015-11725",
+      "title2",
+      "art-8",
+      "Artículo 8. Procedimiento de asignación de capacidad."
     ]
   ],
   "obedece": [
@@ -53909,6 +54131,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-2",
       "Artículo 2. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title6",
+      "art-75",
+      "Artículo 75. Tasa por reserva del dominio público radio"
     ]
   ],
   "obrante": [
@@ -54127,6 +54355,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-7",
       "Artículo 7. Tramitación del procedimiento para el recon"
+    ],
+    [
+      "BOE-A-2015-12047",
+      "title3",
+      "art-6",
+      "Artículo 6. Pruebas relativas al grado de integración e"
+    ],
+    [
+      "BOE-A-2015-10143",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
+      "Artículo único. Modificación de la Ley 58/2003, de 17 d"
     ]
   ],
   "objetivadas": [
@@ -54221,6 +54461,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-4",
       "Artículo 4. Entidades integrantes del Consejo de la Juv"
+    ],
+    [
+      "BOE-A-2015-11545",
+      "title6",
+      "art-40",
+      "Artículo 40. Representantes de los Estados miembros y E"
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "obste": [
@@ -54615,6 +54867,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-12",
       "Artículo 12. Coproducciones financieras."
+    ],
+    [
+      "BOE-A-2015-11426",
+      "title10",
+      "art-42",
+      "Artículo 42. Vigencia del certificado de aeronavegabili"
     ]
   ],
   "obtendria": [
@@ -54815,6 +55073,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-5",
       "Artículo 5. Acreditación del cumplimiento de los requis"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title7",
+      "art-91",
+      "Artículo 91. Participación de los municipios en los tri"
     ]
   ],
   "obedeciere": [
@@ -54823,6 +55087,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-40",
       "Artículo 40. Prejudicialidad penal."
+    ],
+    [
+      "BOE-A-2015-8564",
+      "title6",
+      "art-46",
+      "Artículo 46. Causas de denegación del reconocimiento."
     ]
   ],
   "obrasen": [
@@ -56335,6 +56605,24 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2015-12399",
+      "title1",
+      "art-5",
+      "Artículo 5. Información a suministrar."
+    ],
+    [
+      "BOE-A-2015-11429",
+      "title3",
+      "art-11",
+      "Artículo 11. Actos inscribibles."
+    ],
+    [
+      "BOE-A-2015-11429",
+      "title3",
+      "art-18",
+      "Artículo 18. Constancia del domicilio y de la identidad"
     ]
   ],
   "obligacionista": [
@@ -56493,6 +56781,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-72",
       "Artículo 72. Alteraciones en el entorno."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title3",
+      "art-24",
+      "Artículo 24. Alteraciones en el entorno."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title4",
+      "art-79",
+      "Artículo 79. Alteraciones en el entorno."
     ]
   ],
   "observo": [
@@ -56565,6 +56865,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-23",
       "Artículo 23. Criterios de graduación de posibles incump"
+    ],
+    [
+      "BOE-A-2015-12052",
+      "title1",
+      "art-24",
+      "Artículo 24. Criterios de graduación de posibles incump"
     ]
   ],
   "observarsen": [
@@ -57215,6 +57521,24 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-8-bis",
       "Artículo 8 bis. Modificación de la resolución de conces"
+    ],
+    [
+      "BOE-A-2015-11725",
+      "title4",
+      "art-33",
+      "Artículo 33. Cuenta de Garantías para operar en el Sist"
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title5",
+      "art-38",
+      "Artículo 38."
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title5",
+      "art-44",
+      "Artículo 44."
     ]
   ],
   "obstruyan": [
@@ -57597,6 +57921,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title33",
       "art-489",
       "Artículo 489."
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title5",
+      "art-45",
+      "Artículo 45."
     ]
   ],
   "obstativos": [
@@ -57903,6 +58233,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-21",
       "Artículo 21."
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title2",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "obscena": [

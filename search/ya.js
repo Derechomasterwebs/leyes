@@ -367,6 +367,24 @@ window.BOE_SEARCH_SHARDS["ya"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación y definiciones."
+    ],
+    [
+      "BOE-A-2015-11725",
+      "title2",
+      "art-2",
+      "Artículo 2. Instalaciones incluidas en el régimen de ac"
+    ],
+    [
+      "BOE-A-2015-11431",
+      "title5",
+      "art-37",
+      "Artículo 37. Principios generales de las políticas acti"
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
     ]
   ],
   "yacentes": [

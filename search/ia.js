@@ -63,6 +63,12 @@ window.BOE_SEARCH_SHARDS["ia"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-11122",
+      "title2",
+      "art-6",
+      "Artículo 6. Tramitación del DUE para el cese de activid"
     ]
   ],
   "ia2023": [
@@ -269,6 +275,20 @@ window.BOE_SEARCH_SHARDS["ia"] = {
       "title7",
       "art-84",
       "Artículo 84. Cesión de rendimientos recaudatorios del I"
+    ]
+  ],
+  "ia2016": [
+    [
+      "BOE-A-2015-11644",
+      "title7",
+      "art-85",
+      "Artículo 85. Cesión de rendimientos recaudatorios del I"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title7",
+      "art-93",
+      "Artículo 93. Cesión de rendimientos recaudatorios del I"
     ]
   ]
 };

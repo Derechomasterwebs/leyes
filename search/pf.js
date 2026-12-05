@@ -33,6 +33,12 @@ window.BOE_SEARCH_SHARDS["pf"] = {
       "title7",
       "art-86",
       "Artículo 86. Determinación del Fondo Complementario de "
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title7",
+      "art-82",
+      "Artículo 82. Determinación del Fondo Complementario de "
     ]
   ],
   "pfanuali": [
@@ -113,6 +119,22 @@ window.BOE_SEARCH_SHARDS["pf"] = {
       "title7",
       "art-87",
       "Artículo 87. Determinación de la participación total en"
+    ]
+  ],
+  "pfc2016m": [
+    [
+      "BOE-A-2015-11644",
+      "title7",
+      "art-82",
+      "Artículo 82. Determinación del Fondo Complementario de "
+    ]
+  ],
+  "pfc2015m": [
+    [
+      "BOE-A-2015-11644",
+      "title7",
+      "art-83",
+      "Artículo 83. Determinación de la participación total en"
     ]
   ]
 };

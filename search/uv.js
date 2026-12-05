@@ -393,6 +393,18 @@ window.BOE_SEARCH_SHARDS["uv"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones y denominaciones."
+    ],
+    [
+      "BOE-A-2015-8647",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-8647",
+      "title1",
+      "art-3",
+      "Artículo 3. Declaración de cosecha."
     ]
   ]
 };

@@ -1791,6 +1791,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-6",
       "Artículo 6. Cuantías adicionales."
+    ],
+    [
+      "BOE-A-2015-12051",
+      "title1",
+      "art-9",
+      "Artículo 9. Criterios de otorgamiento y ponderación."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title6",
+      "art-78",
+      "Artículo 78. Coeficientes correctores de aplicación a l"
     ]
   ],
   "bases": [
@@ -5203,6 +5215,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-15",
       "Artículo 15. Justificación de la realización del proyec"
+    ],
+    [
+      "BOE-A-2015-12052",
+      "title1",
+      "art-16",
+      "Artículo 16. Solicitudes de pago y documentación a pres"
+    ],
+    [
+      "BOE-A-2015-10143",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
+      "Artículo único. Modificación de la Ley 58/2003, de 17 d"
     ]
   ],
   "baja": [
@@ -7257,6 +7281,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-12",
       "Artículo 12. Usos admitidos de las aguas regeneradas."
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos para el control adicional de las"
     ]
   ],
   "balizadas": [
@@ -7957,6 +7987,42 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-16",
       "Artículo 16. Publicidad sobre la distribución europea d"
+    ],
+    [
+      "BOE-A-2015-11729",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-2015-11164",
+      "title1",
+      "art-1",
+      "Artículo 1. Concesión y uso de la bandera de España por"
+    ],
+    [
+      "BOE-A-2015-11164",
+      "title1",
+      "art-2",
+      "Artículo 2. Órganos y unidades de la Dirección General "
+    ],
+    [
+      "BOE-A-2015-11164",
+      "title1",
+      "art-3",
+      "Artículo 3. Protocolo y escolta de la bandera de España"
+    ],
+    [
+      "BOE-A-2015-11164",
+      "title1",
+      "art-4",
+      "Artículo 4. Medidas y accesorios de la bandera de Españ"
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title4",
+      "art-36",
+      "Artículo 36."
     ]
   ],
   "basico": [
@@ -9557,6 +9623,24 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-4",
       "Artículo 4. Disposiciones encaminadas a evitar o reduci"
+    ],
+    [
+      "BOE-A-2015-11431",
+      "title3",
+      "art-12",
+      "Artículo 12. El Sistema de Información de los Servicios"
+    ],
+    [
+      "BOE-A-2015-11431",
+      "title3",
+      "art-13",
+      "Artículo 13. Principios de organización y funcionamient"
+    ],
+    [
+      "BOE-A-2015-11431",
+      "title3",
+      "art-21",
+      "Artículo 21. Régimen presupuestario de fondos de empleo"
     ]
   ],
   "basara": [
@@ -13039,6 +13123,24 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title17",
       "art-2-13",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-11268",
+      "title1",
+      "art-21",
+      "Artículo 21. Inspecciones."
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "basicas": [
@@ -18759,6 +18861,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-6",
       "Artículo 6. Funciones."
+    ],
+    [
+      "BOE-A-2015-12051",
+      "title1",
+      "art-9",
+      "Artículo 9. Criterios de otorgamiento y ponderación."
     ]
   ],
   "bay": [
@@ -22321,6 +22429,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title7",
       "art-95",
       "Artículo 95. Subvenciones a las Entidades locales por s"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title6",
+      "art-78",
+      "Artículo 78. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title7",
+      "art-104",
+      "Artículo 104. Subvenciones a las Entidades locales por "
     ]
   ],
   "barcos": [
@@ -22641,6 +22761,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-10",
       "Artículo 10. Comercialización de motores."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title6",
+      "art-75",
+      "Artículo 75. Tasa por reserva del dominio público radio"
     ]
   ],
   "basa": [
@@ -23171,6 +23297,24 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-11",
       "Artículo 11. Contenido del informe."
+    ],
+    [
+      "BOE-A-2015-12047",
+      "title3",
+      "art-12",
+      "Artículo 12. Eficacia de la resolución."
+    ],
+    [
+      "BOE-A-2015-10727",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
+      "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2015-10143",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
+      "Artículo único. Modificación de la Ley 58/2003, de 17 d"
     ]
   ],
   "bastaran": [
@@ -24413,6 +24557,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title6",
       "art-44",
       "Artículo 44. Administración económica del Colegio."
+    ],
+    [
+      "BOE-A-2015-12052",
+      "title1",
+      "art-11",
+      "Artículo 11. Documentación que acompañe a la solicitud."
     ]
   ],
   "bancarias": [
@@ -24919,6 +25069,42 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-23",
       "Artículo 23. Secretario General."
+    ],
+    [
+      "BOE-A-2015-11545",
+      "title2",
+      "art-20",
+      "Artículo 20. Bienes del Estado dedicados a fines públic"
+    ],
+    [
+      "BOE-A-2015-10636",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2015-10636",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-10636",
+      "title1",
+      "art-3",
+      "Artículo 3. Constitución y uso del fondo de reserva."
+    ],
+    [
+      "BOE-A-2015-10636",
+      "title1",
+      "art-5",
+      "Artículo 5. Forma de constitución del fondo de reserva."
+    ],
+    [
+      "BOE-A-2015-10636",
+      "title1",
+      "art-6",
+      "Artículo 6. Plazo de constitución del fondo de reserva."
     ]
   ],
   "bancario": [
@@ -25461,6 +25647,24 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-41",
       "Artículo 41. Del Tesorero."
+    ],
+    [
+      "BOE-A-2015-11725",
+      "title5",
+      "art-46",
+      "Artículo 46. Constitución de garantías para la particip"
+    ],
+    [
+      "BOE-A-2015-11725",
+      "title5",
+      "art-52",
+      "Artículo 52. Fianzas a constituir por el ganador del pr"
+    ],
+    [
+      "BOE-A-2015-10304",
+      "title4",
+      "art-27",
+      "Artículo 27. Forma de constituir las garantías."
     ]
   ],
   "basaran": [
@@ -25937,6 +26141,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos para obtener la autorización."
+    ],
+    [
+      "BOE-A-2015-11983",
+      "title1",
+      "art-5",
+      "Artículo 5. Autonomía pedagógica y acción tutorial."
     ]
   ],
   "bastantes": [
@@ -26861,6 +27071,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-21",
       "Artículo 21. Censura, moción de confianza y cese de la "
+    ],
+    [
+      "BOE-A-2015-9607",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-general-de-la-ley",
+      "Artículo único. Modificación del Reglamento general de "
     ]
   ],
   "basen": [
@@ -27699,6 +27915,24 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title6",
       "art-65",
       "Artículo 65. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title6",
+      "art-75",
+      "Artículo 75. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title1",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-2015-10725",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
+      "Artículo único. Modificación de la Ley de Enjuiciamient"
     ]
   ],
   "banda": [
@@ -28367,6 +28601,24 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title6",
+      "art-75",
+      "Artículo 75. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2015-11164",
+      "title1",
+      "art-4",
+      "Artículo 4. Medidas y accesorios de la bandera de Españ"
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title1",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "baremo": [
@@ -31953,6 +32205,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-41",
       "Artículo 41."
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title4",
+      "art-30",
+      "Artículo 30."
     ]
   ],
   "bastar": [
@@ -32395,6 +32653,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-7",
       "Artículo 7. Índice de imputación."
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
     ]
   ],
   "baile": [
@@ -32645,6 +32909,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title6",
       "art-65",
       "Artículo 65. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title6",
+      "art-75",
+      "Artículo 75. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "bateas": [
@@ -33129,6 +33405,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-35",
       "Artículo 35. Adquisición de la condición de colegiado."
+    ],
+    [
+      "BOE-A-2015-10727",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
+      "Artículo único. Modificación de la Ley 1/2000, de 7 de "
     ]
   ],
   "baterias": [
@@ -33391,6 +33673,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title8",
       "art-21",
       "Artículo 21. Revisión del precio industrial máximo de p"
+    ],
+    [
+      "BOE-A-2015-8469",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Real Decreto-ley 6/2012, d"
     ]
   ],
   "bajados": [
@@ -35097,6 +35385,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-9607",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-general-de-la-ley",
+      "Artículo único. Modificación del Reglamento general de "
     ]
   ],
   "bahias": [
@@ -35263,6 +35557,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title6",
       "art-68",
       "Artículo 68. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title6",
+      "art-78",
+      "Artículo 78. Coeficientes correctores de aplicación a l"
     ]
   ],
   "bajamar": [
@@ -35491,6 +35791,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-13",
       "Artículo 13. Condiciones atmosféricas y estado del mar."
+    ],
+    [
+      "BOE-A-2015-8146",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
     ]
   ],
   "basten": [
@@ -35869,6 +36175,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "articulo-segundo",
       "Artículo segundo."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title6",
+      "art-80",
+      "Artículo 80. Prestaciones patrimoniales de carácter púb"
     ]
   ],
   "ballesteros": [
@@ -35883,6 +36195,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-22",
       "Artículo 22. Tasa de aproximación."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title6",
+      "art-80",
+      "Artículo 80. Prestaciones patrimoniales de carácter púb"
     ]
   ],
   "barbecho": [
@@ -36103,6 +36421,24 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title6",
       "art-24",
       "Artículo 24. Infracciones."
+    ],
+    [
+      "BOE-A-2015-11729",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación del Guión y el Estandarte de Su Al"
+    ],
+    [
+      "BOE-A-2015-11729",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-2015-11164",
+      "title1",
+      "art-3",
+      "Artículo 3. Protocolo y escolta de la bandera de España"
     ]
   ],
   "balancin": [
@@ -37665,6 +38001,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title38",
       "art-12-9",
       "Artículo 12. Balsa de recogida."
+    ],
+    [
+      "BOE-A-2015-11268",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "banistas": [
@@ -39301,6 +39643,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-1",
       "Artículo 1. Localización de los dispositivos de los usu"
+    ],
+    [
+      "BOE-A-2015-12893",
+      "title3",
+      "art-18",
+      "Artículo 18. Ayudas visuales y sistemas eléctricos."
     ]
   ],
   "balizaje": [
@@ -39403,6 +39751,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-10",
       "Artículo 10. Documentación que acompaña a la solicitud."
+    ],
+    [
+      "BOE-A-2015-12052",
+      "title1",
+      "art-11",
+      "Artículo 11. Documentación que acompañe a la solicitud."
     ]
   ],
   "barema": [
@@ -39769,6 +40123,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title7",
       "art-28",
       "Artículo 28. El Estandarte."
+    ],
+    [
+      "BOE-A-2015-11164",
+      "title1",
+      "art-4",
+      "Artículo 4. Medidas y accesorios de la bandera de Españ"
     ]
   ],
   "basculante": [
@@ -39833,6 +40193,14 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-9",
       "Artículo 9. Métodos analíticos."
+    ]
+  ],
+  "basamento": [
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
     ]
   ]
 };

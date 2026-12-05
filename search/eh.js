@@ -169,6 +169,12 @@ window.BOE_SEARCH_SHARDS["eh"] = {
       "title1",
       "art-9",
       "Artículo 9. Justificación de los gastos y pago."
+    ],
+    [
+      "BOE-A-2015-12051",
+      "title1",
+      "art-12",
+      "Artículo 12. Justificación de los gastos y pago de las "
     ]
   ]
 };

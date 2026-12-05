@@ -5145,6 +5145,48 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title10",
       "art-177",
       "Artículo 177. Helicópteros."
+    ],
+    [
+      "BOE-A-2015-12893",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-12893",
+      "title2",
+      "art-8",
+      "Artículo 8. Normas técnicas de seguridad operacional y "
+    ],
+    [
+      "BOE-A-2015-12893",
+      "title3",
+      "art-12",
+      "Artículo 12. Zonas de aterrizaje y despegue."
+    ],
+    [
+      "BOE-A-2015-12893",
+      "title3",
+      "art-13",
+      "Artículo 13. Zonas de protección."
+    ],
+    [
+      "BOE-A-2015-12893",
+      "title3",
+      "art-14",
+      "Artículo 14. Calles de rodaje."
+    ],
+    [
+      "BOE-A-2015-12893",
+      "title3",
+      "art-15",
+      "Artículo 15. Puntos de espera."
+    ],
+    [
+      "BOE-A-2015-12893",
+      "title4",
+      "art-21",
+      "Artículo 21. Medios aceptables de cumplimiento."
     ]
   ],
   "hemerotecas": [
@@ -7579,6 +7621,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
       "Artículo único. Modificación de la Ley Orgánica 3/2013,"
+    ],
+    [
+      "BOE-A-2015-12568",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "herencia": [
@@ -9375,6 +9423,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title3",
       "art-30",
       "Artículo 30. Evaluación individual de las víctimas a fi"
+    ],
+    [
+      "BOE-A-2015-7455",
+      "title4",
+      "art-10",
+      "Artículo 10. Deducciones de la renta familiar."
     ]
   ],
   "hepatitis": [
@@ -9677,6 +9731,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title4",
       "art-10",
       "Artículo 10. Deducciones de la renta familiar."
+    ],
+    [
+      "BOE-A-2015-7455",
+      "title4",
+      "art-10",
+      "Artículo 10. Deducciones de la renta familiar."
+    ],
+    [
+      "BOE-A-2015-8469",
+      "title2",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 35/2006, de 28 de no"
     ]
   ],
   "heligoland": [
@@ -9819,6 +9885,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación de la Ley 38/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2015-8647",
+      "title1",
+      "art-5",
+      "Artículo 5. Declaraciones obligatorias en el INFOVI."
     ]
   ],
   "hectolitro": [
@@ -10777,6 +10849,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-6",
       "Artículo 6. Requisitos específicos de la subvención adi"
+    ],
+    [
+      "BOE-A-2015-11071",
+      "title1",
+      "art-10",
+      "Artículo 10. Transmisión «mortis causa» de acciones o p"
     ]
   ],
   "hereditarias": [
@@ -10985,6 +11063,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-4",
       "Artículo 4. Explotaciones familiares y otras cuyos titu"
+    ],
+    [
+      "BOE-A-2015-11071",
+      "title1",
+      "art-10",
+      "Artículo 10. Transmisión «mortis causa» de acciones o p"
     ]
   ],
   "hereditario": [
@@ -12361,6 +12445,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-10",
       "Artículo 10. Requisitos adicionales en comarcas o unida"
+    ],
+    [
+      "BOE-A-2015-8647",
+      "title1",
+      "art-3",
+      "Artículo 3. Declaración de cosecha."
     ]
   ],
   "hermosura": [
@@ -12407,6 +12497,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-1",
       "Artículo 1. Títulos."
+    ],
+    [
+      "BOE-A-2015-12893",
+      "title3",
+      "art-12",
+      "Artículo 12. Zonas de aterrizaje y despegue."
     ]
   ],
   "helipuerto": [
@@ -12451,6 +12547,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title5",
       "art-43",
       "Artículo 43. Procedimiento operativo para la coordinaci"
+    ],
+    [
+      "BOE-A-2015-12893",
+      "title2",
+      "art-8",
+      "Artículo 8. Normas técnicas de seguridad operacional y "
     ]
   ],
   "helicopteros": [
@@ -12543,6 +12645,36 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title10",
       "art-177",
       "Artículo 177. Helicópteros."
+    ],
+    [
+      "BOE-A-2015-12893",
+      "title2",
+      "art-8",
+      "Artículo 8. Normas técnicas de seguridad operacional y "
+    ],
+    [
+      "BOE-A-2015-12893",
+      "title3",
+      "art-12",
+      "Artículo 12. Zonas de aterrizaje y despegue."
+    ],
+    [
+      "BOE-A-2015-12893",
+      "title3",
+      "art-13",
+      "Artículo 13. Zonas de protección."
+    ],
+    [
+      "BOE-A-2015-12893",
+      "title3",
+      "art-14",
+      "Artículo 14. Calles de rodaje."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title10",
+      "art-194",
+      "Artículo 194. Helicópteros."
     ]
   ],
   "hemoterapia": [
@@ -12959,6 +13091,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title3",
       "art-30",
       "Artículo 30. Recompensas, cruces, medallas y pensiones "
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title3",
+      "art-31",
+      "Artículo 31. Recompensas, cruces, medallas y pensiones "
     ]
   ],
   "henares": [
@@ -13919,6 +14057,24 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-11426",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-11426",
+      "title4",
+      "art-16",
+      "Artículo 16. Modificaciones que requieren un nuevo cert"
+    ],
+    [
+      "BOE-A-2015-11426",
+      "title9",
+      "art-37",
+      "Artículo 37. Documentación exigida para el refrendo del"
     ]
   ],
   "hemoderivados": [

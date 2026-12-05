@@ -259,6 +259,12 @@ window.BOE_SEARCH_SHARDS["cc"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos de las entidades beneficiarias."
+    ],
+    [
+      "BOE-A-2015-12052",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos de los beneficiarios."
     ]
   ],
   "ccir": [
@@ -313,6 +319,20 @@ window.BOE_SEARCH_SHARDS["cc"] = {
       "title1",
       "articulo-unico-modificacion-del-real-decreto-216-2014-de-28-",
       "Artículo único. Modificación del Real Decreto 216/2014,"
+    ]
+  ],
+  "ccse": [
+    [
+      "BOE-A-2015-12047",
+      "title3",
+      "art-6",
+      "Artículo 6. Pruebas relativas al grado de integración e"
+    ],
+    [
+      "BOE-A-2015-12047",
+      "title3",
+      "art-8",
+      "Artículo 8. Informes."
     ]
   ]
 };

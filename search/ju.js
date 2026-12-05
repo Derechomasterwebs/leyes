@@ -16145,6 +16145,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-25",
       "Artículo 25. Obligaciones generales de los beneficiario"
+    ],
+    [
+      "BOE-A-2015-12047",
+      "title3",
+      "art-6",
+      "Artículo 6. Pruebas relativas al grado de integración e"
     ]
   ],
   "jurisdiccional": [
@@ -26533,6 +26539,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-36",
       "Artículo 36. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title4",
+      "art-37",
+      "Artículo 37. Determinación inicial de las pensiones del"
     ]
   ],
   "justifique": [
@@ -28253,6 +28265,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-15",
       "Artículo 15. Discrepancias."
+    ],
+    [
+      "BOE-A-2015-12047",
+      "title3",
+      "art-5",
+      "Artículo 5. Requisitos y documentación."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title5",
+      "art-48",
+      "Artículo 48. Operaciones de crédito autorizadas a organ"
+    ],
+    [
+      "BOE-A-2015-11429",
+      "title4",
+      "art-62",
+      "Artículo 62. Documentos que deben adjuntarse a la solic"
     ]
   ],
   "justificaron": [
@@ -28651,6 +28681,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-6",
       "Artículo 6. Procedimiento para la autorización de la re"
+    ],
+    [
+      "BOE-A-2015-10725",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
+      "Artículo único. Modificación de la Ley de Enjuiciamient"
     ]
   ],
   "justificado": [
@@ -29891,6 +29927,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-15",
       "Artículo 15. Justificación."
+    ],
+    [
+      "BOE-A-2015-12051",
+      "title1",
+      "art-12",
+      "Artículo 12. Justificación de los gastos y pago de las "
     ]
   ],
   "juntas": [
@@ -33913,6 +33955,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-5",
       "Artículo 5. Acreditación del cumplimiento de los requis"
+    ],
+    [
+      "BOE-A-2015-10726",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
+      "Artículo único. Modificación de la Ley de Enjuiciamient"
+    ],
+    [
+      "BOE-A-2015-10304",
+      "title4",
+      "art-31",
+      "Artículo 31. Resolución."
     ]
   ],
   "justificados": [
@@ -37837,6 +37891,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-3",
       "Artículo 3. Extensión de la cuota reducida para los aut"
+    ],
+    [
+      "BOE-A-2015-11429",
+      "title3",
+      "art-23",
+      "Artículo 23. Límites de las denominaciones."
+    ],
+    [
+      "BOE-A-2015-8469",
+      "title2",
+      "art-8",
+      "Artículo 8. Mínimo exento de cotización a la Seguridad "
     ]
   ],
   "junta": [
@@ -39233,6 +39299,30 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title11",
       "art-79",
       "Artículo 79. Elección del Decano y los demás miembros d"
+    ],
+    [
+      "BOE-A-2015-12047",
+      "title3",
+      "art-9",
+      "Artículo 9. Especialidades del procedimiento para el pe"
+    ],
+    [
+      "BOE-A-2015-12047",
+      "title3",
+      "art-12",
+      "Artículo 12. Eficacia de la resolución."
+    ],
+    [
+      "BOE-A-2015-12047",
+      "title3",
+      "art-13",
+      "Artículo 13. Juramento o promesa."
+    ],
+    [
+      "BOE-A-2015-8564",
+      "title2",
+      "art-31",
+      "Artículo 31. Descripción de las diligencias de obtenció"
     ]
   ],
   "juventud": [
@@ -40329,6 +40419,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-18",
       "Artículo 18. Personal de las Oficinas de Asistencia a l"
+    ],
+    [
+      "BOE-A-2015-10491",
+      "title3",
+      "art-10",
+      "Artículo 10. Vocales."
+    ],
+    [
+      "BOE-A-2015-8564",
+      "title4",
+      "art-35",
+      "Artículo 35. De las solicitudes de información de Derec"
+    ],
+    [
+      "BOE-A-2015-8564",
+      "title4",
+      "art-36",
+      "Artículo 36. De las solicitudes de información de Derec"
     ]
   ],
   "jurisdiccionalmente": [
@@ -42065,6 +42173,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-15",
       "Artículo 15. Plazo y forma de justificación."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title7",
+      "art-108",
+      "Artículo 108. Normas de gestión presupuestaria de deter"
     ]
   ],
   "justificandose": [
@@ -44243,6 +44357,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "articulo-tercero-modificacion-del-real-decreto-1159-2010-de-",
       "Artículo tercero. Modificación del Real Decreto 1159/20"
+    ],
+    [
+      "BOE-A-2015-12052",
+      "title1",
+      "art-11",
+      "Artículo 11. Documentación que acompañe a la solicitud."
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title3",
+      "art-9",
+      "Artículo 9. Disposiciones generales sobre la evaluación"
     ]
   ],
   "justificables": [
@@ -44535,6 +44661,30 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-86",
       "Artículo 86. Cerramiento y vigilancia de los depósitos."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title3",
+      "art-50",
+      "Artículo 50. Cerramiento y vigilancia de los talleres."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title3",
+      "art-59",
+      "Artículo 59. Cerramiento y vigilancia de los talleres."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title4",
+      "art-93",
+      "Artículo 93. Cerramiento y vigilancia de los depósitos."
+    ],
+    [
+      "BOE-A-2015-10304",
+      "title4",
+      "art-26",
+      "Artículo 26. Garantías."
     ]
   ],
   "jurado": [
@@ -46005,6 +46155,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-21",
       "Artículo 21. Solicitud de cambios significativos."
+    ],
+    [
+      "BOE-A-2015-10727",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
+      "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2015-8642",
+      "title2",
+      "art-4",
+      "Artículo 4. Procedimiento de declaración de notorio arr"
+    ],
+    [
+      "BOE-A-2015-8642",
+      "title3",
+      "art-8",
+      "Artículo 8. Procedimiento para la pérdida de notorio ar"
     ]
   ],
   "justificase": [
@@ -46383,6 +46551,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "articulo-segundo-modificacion-de-la-ley-10-2010-de-28-de-abr",
       "Artículo segundo. Modificación de la Ley 10/2010, de 28"
+    ],
+    [
+      "BOE-A-2015-12399",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligación de información."
+    ],
+    [
+      "BOE-A-2015-12399",
+      "title1",
+      "art-5",
+      "Artículo 5. Información a suministrar."
     ]
   ],
   "juveniles": [
@@ -46499,6 +46679,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-4",
       "Artículo 4. Entidades integrantes del Consejo de la Juv"
+    ],
+    [
+      "BOE-A-2015-11429",
+      "title3",
+      "art-7",
+      "Artículo 7. Estructura."
+    ],
+    [
+      "BOE-A-2015-11429",
+      "title3",
+      "art-8",
+      "Artículo 8. Contenido de las Secciones."
+    ],
+    [
+      "BOE-A-2015-11429",
+      "title3",
+      "art-23",
+      "Artículo 23. Límites de las denominaciones."
     ]
   ],
   "juridic": [
@@ -47217,6 +47415,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-4",
       "Artículo 4. Denegación del acceso a una cuenta de pago "
+    ],
+    [
+      "BOE-A-2015-8564",
+      "title4",
+      "art-34",
+      "Artículo 34. De la información jurídica."
+    ],
+    [
+      "BOE-A-2015-8564",
+      "title4",
+      "art-35",
+      "Artículo 35. De las solicitudes de información de Derec"
+    ],
+    [
+      "BOE-A-2015-8564",
+      "title4",
+      "art-36",
+      "Artículo 36. De las solicitudes de información de Derec"
     ]
   ],
   "juicios": [
@@ -48011,6 +48227,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-33",
       "Artículo 33. La Oficina de Información y Asistencia a l"
+    ],
+    [
+      "BOE-A-2015-10727",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
+      "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2015-8146",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
     ]
   ],
   "jubilados": [
@@ -50129,6 +50357,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-17-2001-de-7-de-dici",
       "Artículo primero. Modificación de la Ley 17/2001, de 7 "
+    ],
+    [
+      "BOE-A-2015-10726",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
+      "Artículo único. Modificación de la Ley de Enjuiciamient"
+    ],
+    [
+      "BOE-A-2015-10727",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
+      "Artículo único. Modificación de la Ley 1/2000, de 7 de "
     ]
   ],
   "juzgador": [
@@ -50473,6 +50713,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "justos": [
@@ -52579,6 +52825,14 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones y denominaciones."
+    ]
+  ],
+  "juzgarlas": [
+    [
+      "BOE-A-2015-8564",
+      "title5",
+      "art-40",
+      "Artículo 40. Demandas conexas."
     ]
   ]
 };

@@ -4529,6 +4529,30 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-5",
       "Artículo 5. Precintado de la patata de siembra."
+    ],
+    [
+      "BOE-A-2015-12893",
+      "title3",
+      "art-13",
+      "Artículo 13. Zonas de protección."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title6",
+      "art-75",
+      "Artículo 75. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title3",
+      "art-10",
+      "Artículo 10. Elementos de calidad para la clasificación"
     ]
   ],
   "anclado": [
@@ -7965,6 +7989,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-8",
       "Artículo 8. Secretaría General Técnica."
+    ],
+    [
+      "BOE-A-2015-10491",
+      "title2",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "anuales": [
@@ -10457,6 +10487,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificaciones de la Ley 27/2014, de 27 de "
+    ],
+    [
+      "BOE-A-2015-11426",
+      "title10",
+      "art-44",
+      "Artículo 44. Anulación del certificado de aeronavegabil"
+    ],
+    [
+      "BOE-A-2015-10927",
+      "title2",
+      "art-4",
+      "Artículo 4. Clasificación de modalidades de autoconsumo"
     ]
   ],
   "anteproyecto": [
@@ -13621,6 +13663,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-18",
       "Artículo 18. Cumplimentación de las tarjetas ITV."
+    ],
+    [
+      "BOE-A-2015-12399",
+      "title1",
+      "art-5",
+      "Artículo 5. Información a suministrar."
+    ],
+    [
+      "BOE-A-2015-8643",
+      "title3",
+      "art-27",
+      "Artículo 27. Fichas registrales."
     ]
   ],
   "anulacion": [
@@ -15141,6 +15195,30 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-17",
       "Artículo 17. Desarrollo de las reuniones."
+    ],
+    [
+      "BOE-A-2015-11725",
+      "title5",
+      "art-42",
+      "Artículo 42. Composición del tribunal calificador."
+    ],
+    [
+      "BOE-A-2015-11725",
+      "title5",
+      "art-48",
+      "Artículo 48. Fase de concurso."
+    ],
+    [
+      "BOE-A-2015-11725",
+      "title5",
+      "art-50",
+      "Artículo 50. Fase de valoración económica de las oferta"
+    ],
+    [
+      "BOE-A-2015-11431",
+      "title2",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "analizar": [
@@ -16231,6 +16309,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
       "Artículo único. Modificación de la Ley Orgánica 3/2013,"
+    ],
+    [
+      "BOE-A-2015-11431",
+      "title3",
+      "art-18",
+      "Artículo 18. Competencias."
     ]
   ],
   "animo": [
@@ -17765,6 +17849,30 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-21",
       "Artículo 21. Solicitud de cambios significativos."
+    ],
+    [
+      "BOE-A-2015-12893",
+      "title5",
+      "art-27",
+      "Artículo 27. Instrucción y resolución del expediente."
+    ],
+    [
+      "BOE-A-2015-11725",
+      "title4",
+      "art-36",
+      "Artículo 36. Consultas y reclamaciones."
+    ],
+    [
+      "BOE-A-2015-11431",
+      "title5",
+      "art-40",
+      "Artículo 40. Sistema de formación profesional para el e"
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
     ]
   ],
   "anticipar": [
@@ -18271,6 +18379,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title7",
       "art-98",
       "Artículo 98. Anticipos a favor de los Ayuntamientos por"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title7",
+      "art-107",
+      "Artículo 107. Anticipos a favor de los Ayuntamientos po"
+    ],
+    [
+      "BOE-A-2015-11431",
+      "title5",
+      "art-40",
+      "Artículo 40. Sistema de formación profesional para el e"
+    ],
+    [
+      "BOE-A-2015-11071",
+      "title1",
+      "art-12",
+      "Artículo 12. Adquisición por la sociedad laboral de sus"
     ]
   ],
   "animales": [
@@ -20455,6 +20581,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-7",
       "Artículo 7. Procedimiento para las cancelaciones."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title6",
+      "art-134",
+      "Artículo 134. Registros."
+    ],
+    [
+      "BOE-A-2015-11429",
+      "title3",
+      "art-24",
+      "Artículo 24. Códigos de actividades."
+    ],
+    [
+      "BOE-A-2015-8643",
+      "title2",
+      "art-18",
+      "Artículo 18. Solicitud de anotación y documentación que"
     ]
   ],
   "anomalias": [
@@ -20979,6 +21123,36 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-5",
       "Artículo 5. Procedimiento para la evaluación de las apt"
+    ],
+    [
+      "BOE-A-2015-12999",
+      "title3",
+      "art-17",
+      "Artículo 17. Operativa funcional del sistema en las pre"
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title2",
+      "art-3",
+      "Artículo 3. Disposiciones generales sobre las empresas "
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title3",
+      "art-37",
+      "Artículo 37. Inspecciones en materia de seguridad ciuda"
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title4",
+      "art-95",
+      "Artículo 95. Inspecciones en materia de seguridad ciuda"
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title11",
+      "art-198",
+      "Artículo 198. Inspección y sanciones."
     ]
   ],
   "anuncios": [
@@ -23025,6 +23199,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-6",
       "Artículo 6. Ensayos de pre y postcontrol."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title6",
+      "art-134",
+      "Artículo 134. Registros."
+    ],
+    [
+      "BOE-A-2015-8643",
+      "title2",
+      "art-18",
+      "Artículo 18. Solicitud de anotación y documentación que"
     ]
   ],
   "anotadas": [
@@ -23261,6 +23447,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-29",
       "Artículo 29. Objeto del Registro Administrativo de Empr"
+    ],
+    [
+      "BOE-A-2015-11725",
+      "title2",
+      "art-10",
+      "Artículo 10. Mercado secundario de capacidad."
+    ],
+    [
+      "BOE-A-2015-8643",
+      "title2",
+      "art-15",
+      "Artículo 15. Solicitud de adhesión de entidades religio"
     ]
   ],
   "anuncio": [
@@ -29095,6 +29293,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-36",
       "Artículo 36. Procedimiento en el caso de instrumentos d"
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title3",
+      "art-28",
+      "Artículo 28. Traslado de talleres."
     ]
   ],
   "anticipos": [
@@ -31531,6 +31735,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-18",
       "Artículo 18. Reuniones de la Comisión Permanente."
+    ],
+    [
+      "BOE-A-2015-11729",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title4",
+      "art-42",
+      "Artículo 42. Limitación del importe de la revalorizació"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title6",
+      "art-75",
+      "Artículo 75. Tasa por reserva del dominio público radio"
     ]
   ],
   "anulabilidad": [
@@ -31841,6 +32063,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-4-8",
       "Artículo 4. Área de las instalaciones."
+    ],
+    [
+      "BOE-A-2015-10491",
+      "title3",
+      "art-12",
+      "Artículo 12. Secretario general."
     ]
   ],
   "analogica": [
@@ -33035,6 +33263,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-4",
       "Artículo 4. Cuantía de las ayudas y criterios de distri"
+    ],
+    [
+      "BOE-A-2015-12399",
+      "title1",
+      "art-5",
+      "Artículo 5. Información a suministrar."
+    ],
+    [
+      "BOE-A-2015-8469",
+      "title2",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 35/2006, de 28 de no"
     ]
   ],
   "antecedentes": [
@@ -37475,6 +37715,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificaciones de la Ley 27/2014, de 27 de "
+    ],
+    [
+      "BOE-A-2015-10725",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
+      "Artículo único. Modificación de la Ley de Enjuiciamient"
+    ],
+    [
+      "BOE-A-2015-10727",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
+      "Artículo único. Modificación de la Ley 1/2000, de 7 de "
     ]
   ],
   "andenes": [
@@ -37743,6 +37995,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-90",
       "Artículo 90. Reingreso desde situaciones que no comport"
+    ],
+    [
+      "BOE-A-2015-10491",
+      "title4",
+      "art-26",
+      "Artículo 26. Acuerdos y votos particulares."
     ]
   ],
   "anejo": [
@@ -39337,6 +39595,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-38",
       "Artículo 38. Limitación del señalamiento inicial de las"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title4",
+      "art-39",
+      "Artículo 39. Limitación del señalamiento inicial de las"
+    ],
+    [
+      "BOE-A-2015-8643",
+      "title3",
+      "art-26",
+      "Artículo 26. Secciones del Registro de Entidades Religi"
     ]
   ],
   "antiguo": [
@@ -39843,6 +40113,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-6",
       "Artículo 6. Presentación y tramitación de las solicitud"
+    ],
+    [
+      "BOE-A-2015-10491",
+      "title3",
+      "art-12",
+      "Artículo 12. Secretario general."
     ]
   ],
   "analoga": [
@@ -45023,6 +45299,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-47",
       "Artículo 47. Seguridad de las instalaciones."
+    ],
+    [
+      "BOE-A-2015-10726",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
+      "Artículo único. Modificación de la Ley de Enjuiciamient"
     ]
   ],
   "anticipo": [
@@ -46503,6 +46785,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-55",
       "Artículo 55. Cuestionamiento de la competencia de organ"
+    ],
+    [
+      "BOE-A-2015-11429",
+      "title3",
+      "art-24",
+      "Artículo 24. Códigos de actividades."
+    ],
+    [
+      "BOE-A-2015-11429",
+      "title4",
+      "art-67",
+      "Artículo 67. Resoluciones judiciales."
     ]
   ],
   "anejas": [
@@ -47931,6 +48225,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title3",
+      "art-33",
+      "Artículo 33. Frecuencia de las inspecciones."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title4",
+      "art-89",
+      "Artículo 89. Frecuencia de las inspecciones."
     ]
   ],
   "analizadas": [
@@ -48829,6 +49135,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-17",
       "Artículo 17. Desarrollo de las reuniones."
+    ],
+    [
+      "BOE-A-2015-11725",
+      "title5",
+      "art-41",
+      "Artículo 41. Convocatoria del procedimiento de concurre"
     ]
   ],
   "anadido": [
@@ -50361,6 +50673,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-46",
       "Artículo 46. Funcionamiento, personal, señalización y l"
+    ],
+    [
+      "BOE-A-2015-11725",
+      "title5",
+      "art-50",
+      "Artículo 50. Fase de valoración económica de las oferta"
+    ],
+    [
+      "BOE-A-2015-11268",
+      "title1",
+      "art-4",
+      "Artículo 4. Evaluación de peligros de accidente grave p"
     ]
   ],
   "anadirse": [
@@ -50537,6 +50861,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-42",
       "Artículo 42. Junta de Decanos."
+    ],
+    [
+      "BOE-A-2015-10304",
+      "title4",
+      "art-28",
+      "Artículo 28. Remisión del expediente."
     ]
   ],
   "anunciados": [
@@ -50769,6 +51099,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-6",
       "Artículo 6. Solicitudes."
+    ],
+    [
+      "BOE-A-2015-10727",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
+      "Artículo único. Modificación de la Ley 1/2000, de 7 de "
     ]
   ],
   "anunciado": [
@@ -50945,6 +51281,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-36",
       "Artículo 36. Renuncia a la celebración del contrato y d"
+    ],
+    [
+      "BOE-A-2015-10491",
+      "title4",
+      "art-26",
+      "Artículo 26. Acuerdos y votos particulares."
     ]
   ],
   "antecedente": [
@@ -51133,6 +51475,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title8",
       "art-51",
       "Artículo 51. Extinción de la responsabilidad disciplina"
+    ],
+    [
+      "BOE-A-2015-10726",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
+      "Artículo único. Modificación de la Ley de Enjuiciamient"
     ]
   ],
   "anonimato": [
@@ -51375,6 +51723,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title9",
       "art-42",
       "Artículo 42. Publicaciones."
+    ],
+    [
+      "BOE-A-2015-11725",
+      "title3",
+      "art-30",
+      "Artículo 30. Cálculo y publicación de los resultados ec"
     ]
   ],
   "anualizado": [
@@ -52429,6 +52783,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-16",
       "Artículo 16. Pago de las ayudas."
+    ],
+    [
+      "BOE-A-2015-12052",
+      "title1",
+      "art-18",
+      "Artículo 18. Pagos."
     ]
   ],
   "anticipadas": [
@@ -52927,6 +53287,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title20",
       "art-2-16",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title2",
+      "art-14",
+      "Artículo 14. Procedimiento de catalogación de artículos"
     ]
   ],
   "anadidos": [
@@ -53518,6 +53884,36 @@ window.BOE_SEARCH_SHARDS["an"] = {
     ],
     [
       "BOE-A-2016-6846",
+      "title4",
+      "art-8",
+      "Artículo 8. Umbrales de renta familiar."
+    ],
+    [
+      "BOE-A-2015-12052",
+      "title1",
+      "art-20",
+      "Artículo 20. Reintegro."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title7",
+      "art-90",
+      "Artículo 90. Liquidación definitiva."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title7",
+      "art-91",
+      "Artículo 91. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2015-7455",
+      "title3",
+      "art-7",
+      "Artículo 7. Estudios comprendidos."
+    ],
+    [
+      "BOE-A-2015-7455",
       "title4",
       "art-8",
       "Artículo 8. Umbrales de renta familiar."
@@ -54149,6 +54545,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title8",
       "art-8-4",
       "Artículo 8. Identificación de precintos."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title7",
+      "art-89",
+      "Artículo 89. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title7",
+      "art-92",
+      "Artículo 92. Entregas a cuenta."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title7",
+      "art-97",
+      "Artículo 97. Determinación de las entregas a cuenta."
     ]
   ],
   "anadirla": [
@@ -54579,6 +54993,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title10",
       "art-39",
       "Artículo 39. Extinción de la autorización o revocación "
+    ],
+    [
+      "BOE-A-2015-12052",
+      "title1",
+      "art-15",
+      "Artículo 15. Obligaciones de los beneficiarios."
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "angulo": [
@@ -56075,6 +56501,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-3",
       "Artículo 3. Exclusiones."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title3",
+      "art-28",
+      "Artículo 28. Traslado de talleres."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title6",
+      "art-65",
+      "Artículo 65. Conversión de activos por impuesto diferid"
+    ],
+    [
+      "BOE-A-2015-11545",
+      "title3",
+      "art-23",
+      "Artículo 23. Continuidad de la inmunidad respecto de lo"
     ]
   ],
   "andalucia": [
@@ -58773,6 +59217,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
       "Artículo único. Modificación de la Ley Orgánica 3/2013,"
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-11725",
+      "title4",
+      "art-36",
+      "Artículo 36. Consultas y reclamaciones."
+    ],
+    [
+      "BOE-A-2015-10143",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
+      "Artículo único. Modificación de la Ley 58/2003, de 17 d"
     ]
   ],
   "ancianidad": [
@@ -59095,6 +59557,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title6",
+      "art-75",
+      "Artículo 75. Tasa por reserva del dominio público radio"
     ]
   ],
   "analizando": [
@@ -60537,6 +61005,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-26",
       "Artículo 26. Eficacia de la inscripción."
+    ],
+    [
+      "BOE-A-2015-12399",
+      "title1",
+      "art-5",
+      "Artículo 5. Información a suministrar."
     ]
   ],
   "antecesor": [
@@ -60887,6 +61361,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-2",
       "Artículo 2. Medida considerada equivalente a la partici"
+    ],
+    [
+      "BOE-A-2015-11725",
+      "title3",
+      "art-21",
+      "Artículo 21. Funciones del Operador del Mercado."
+    ],
+    [
+      "BOE-A-2015-10927",
+      "title6",
+      "art-24",
+      "Artículo 24. Inspección de la aplicación de las modalid"
     ]
   ],
   "aniversario": [
@@ -61513,6 +61999,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-12999",
+      "title3",
+      "art-18",
+      "Artículo 18. Limitaciones por el volumen o formato de l"
+    ],
+    [
+      "BOE-A-2015-11268",
+      "title1",
+      "art-13",
+      "Artículo 13. Planes de emergencia exterior."
     ]
   ],
   "anticipaciones": [
@@ -62037,6 +62535,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificaciones de la Ley 27/2014, de 27 de "
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title9",
+      "art-165",
+      "Artículo 165. Otras transferencias."
+    ],
+    [
+      "BOE-A-2015-10726",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
+      "Artículo único. Modificación de la Ley de Enjuiciamient"
+    ],
+    [
+      "BOE-A-2015-10143",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
+      "Artículo único. Modificación de la Ley 58/2003, de 17 d"
     ]
   ],
   "andamios": [
@@ -62119,6 +62635,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-17-2001-de-7-de-dici",
       "Artículo primero. Modificación de la Ley 17/2001, de 7 "
+    ],
+    [
+      "BOE-A-2015-11429",
+      "title3",
+      "art-22",
+      "Artículo 22. Requisitos de las denominaciones."
     ]
   ],
   "anadiendo": [
@@ -62289,6 +62811,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "articulo-tercero-modificacion-del-real-decreto-1159-2010-de-",
       "Artículo tercero. Modificación del Real Decreto 1159/20"
+    ],
+    [
+      "BOE-A-2015-8146",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
     ]
   ],
   "antieconomicos": [
@@ -62913,6 +63441,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-9",
       "Artículo 9. Métodos analíticos."
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title3",
+      "art-16",
+      "Artículo 16. Especificaciones técnicas para el seguimie"
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title3",
+      "art-19",
+      "Artículo 19. Especificaciones técnicas para el seguimie"
     ]
   ],
   "analcoholica": [
@@ -63423,6 +63963,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title19",
       "art-2-15",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-11729",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title6",
+      "art-75",
+      "Artículo 75. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2015-11164",
+      "title1",
+      "art-4",
+      "Artículo 4. Medidas y accesorios de la bandera de Españ"
     ]
   ],
   "anclajes": [
@@ -63581,6 +64139,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-107",
       "Artículo 107. Votos particulares."
+    ],
+    [
+      "BOE-A-2015-10727",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
+      "Artículo único. Modificación de la Ley 1/2000, de 7 de "
     ]
   ],
   "antedichos": [
@@ -63791,6 +64355,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-36",
       "Artículo 36. Procedimiento electoral."
+    ],
+    [
+      "BOE-A-2015-10727",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
+      "Artículo único. Modificación de la Ley 1/2000, de 7 de "
     ]
   ],
   "anunciadores": [
@@ -64151,6 +64721,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-65",
       "Artículo 65. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title6",
+      "art-75",
+      "Artículo 75. Tasa por reserva del dominio público radio"
     ]
   ],
   "anhidro": [
@@ -65183,6 +65759,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones relativas a los productos y a "
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "antropologico": [
@@ -66361,6 +66943,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-6",
       "Artículo 6. Elaboración y aprobación del Programa nacio"
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title4",
+      "art-27",
+      "Artículo 27. Elaboración del inventario de emisiones, v"
     ]
   ],
   "anunciadas": [
@@ -67397,6 +67991,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-23",
       "Artículo 23. Personal laboral del sector público estata"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title3",
+      "art-24",
+      "Artículo 24. Personal laboral del sector público estata"
     ]
   ],
   "anadromas": [
@@ -67485,6 +68085,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-6",
       "Artículo 6. Modelos únicos."
+    ],
+    [
+      "BOE-A-2015-12052",
+      "title1",
+      "art-6",
+      "Artículo 6. Requisitos de los proyectos de inversión."
     ]
   ],
   "anticiparon": [
@@ -67869,6 +68475,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-4",
       "Artículo 4. Conceptos subvencionables."
+    ],
+    [
+      "BOE-A-2015-11429",
+      "title2",
+      "art-5",
+      "Artículo 5. Eficacia."
     ]
   ],
   "anonimizado": [
@@ -67985,6 +68597,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-23",
       "Artículo 23. Personal laboral del sector público estata"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title3",
+      "art-24",
+      "Artículo 24. Personal laboral del sector público estata"
     ]
   ],
   "antidroga": [
@@ -68065,6 +68683,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-27",
       "Artículo 27. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title3",
+      "art-28",
+      "Artículo 28. Retribuciones de los miembros de las Carre"
     ]
   ],
   "anodos": [
@@ -68129,6 +68753,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-65",
       "Artículo 65. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title6",
+      "art-75",
+      "Artículo 75. Tasa por reserva del dominio público radio"
     ]
   ],
   "analogicos": [
@@ -68233,6 +68863,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-9",
       "Artículo 9. Autorización de los centros técnicos."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title6",
+      "art-75",
+      "Artículo 75. Tasa por reserva del dominio público radio"
     ]
   ],
   "antedicha": [
@@ -68361,6 +68997,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title7",
       "art-105",
       "Artículo 105. Fondos de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title7",
+      "art-114",
+      "Artículo 114. Fondos de Compensación Interterritorial."
     ]
   ],
   "analogias": [
@@ -68369,6 +69011,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-27",
       "Artículo 27. Clasificación de los empresarios en subgru"
+    ],
+    [
+      "BOE-A-2015-9607",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-general-de-la-ley",
+      "Artículo único. Modificación del Reglamento general de "
     ]
   ],
   "antofilita": [
@@ -69233,6 +69881,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-61",
       "Artículo 61. Excepciones."
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
     ]
   ],
   "anualizada": [
@@ -69493,6 +70147,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-1-bis",
       "Artículo 1 bis. Definiciones."
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "antella": [
@@ -69517,6 +70177,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title43",
       "art-21-12",
       "Artículo 21. Plantaciones en zona de policía de cauces."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title2",
+      "art-8",
+      "Artículo 8. Categorización."
     ]
   ],
   "anhidras": [
@@ -70037,6 +70703,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-27",
       "Artículo 27. Excepciones a la recogida de suficiente ca"
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "analizaron": [
@@ -71723,6 +72395,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title7",
       "art-31",
       "Artículo 31. Insignias."
+    ],
+    [
+      "BOE-A-2015-11729",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
     ]
   ],
   "antm": [
@@ -71949,6 +72627,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-3",
       "Artículo 3. Servicios comunes en el área de las Tecnolo"
+    ],
+    [
+      "BOE-A-2015-12999",
+      "title3",
+      "art-18",
+      "Artículo 18. Limitaciones por el volumen o formato de l"
     ]
   ],
   "antideflagrante": [
@@ -72019,6 +72703,38 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-11",
       "Artículo 11. Criterios de evaluación."
+    ]
+  ],
+  "anima": [
+    [
+      "BOE-A-2015-12054",
+      "title2",
+      "art-9",
+      "Artículo 9. Clasificación de la cartuchería."
+    ]
+  ],
+  "anac": [
+    [
+      "BOE-A-2015-11426",
+      "title9",
+      "art-37",
+      "Artículo 37. Documentación exigida para el refrendo del"
+    ]
+  ],
+  "antepais": [
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ]
+  ],
+  "antropogenica": [
+    [
+      "BOE-A-2015-9806",
+      "title2",
+      "art-5",
+      "Artículo 5. Programa de control de vigilancia."
     ]
   ]
 };

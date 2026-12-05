@@ -6943,6 +6943,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-15",
       "Artículo 15. Especialidades del procedimiento para el r"
+    ],
+    [
+      "BOE-A-2015-11545",
+      "title3",
+      "art-21",
+      "Artículo 21. Inviolabilidad."
     ]
   ],
   "ateniendose": [
@@ -8131,6 +8137,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
       "Artículo único. Modificación de la Ley Orgánica 3/2013,"
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title2",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "atender": [
@@ -10579,6 +10591,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 24/2013, de 26 de di"
+    ],
+    [
+      "BOE-A-2015-11431",
+      "title5",
+      "art-33",
+      "Artículo 33. Agencias de colocación."
+    ],
+    [
+      "BOE-A-2015-10726",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
+      "Artículo único. Modificación de la Ley de Enjuiciamient"
     ]
   ],
   "atienden": [
@@ -10830,6 +10854,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
     ],
     [
       "BOE-A-2016-6846",
+      "title3",
+      "art-7",
+      "Artículo 7. Estudios comprendidos."
+    ],
+    [
+      "BOE-A-2015-7455",
       "title3",
       "art-7",
       "Artículo 7. Estudios comprendidos."
@@ -12717,6 +12747,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title7",
       "art-39",
       "Artículo 39. Proporcionalidad de sanciones."
+    ],
+    [
+      "BOE-A-2015-8222",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
     ]
   ],
   "atenuar": [
@@ -13525,6 +13561,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-5",
       "Artículo 5. Tramitación de los expedientes de demasías."
+    ],
+    [
+      "BOE-A-2015-12999",
+      "title1",
+      "art-6",
+      "Artículo 6. Formas de identificación y autenticación."
+    ],
+    [
+      "BOE-A-2015-10304",
+      "title3",
+      "art-10",
+      "Artículo 10. Atribución de competencia por las comunida"
     ]
   ],
   "atribuyendose": [
@@ -14245,6 +14293,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-98",
       "Artículo 98. Acondicionamiento de los explosivos."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title5",
+      "art-106",
+      "Artículo 106. Acondicionamiento de las materias reglame"
+    ],
+    [
+      "BOE-A-2015-10726",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
+      "Artículo único. Modificación de la Ley de Enjuiciamient"
     ]
   ],
   "atribuyen": [
@@ -18967,6 +19027,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title34",
       "art-23-5",
       "Artículo 23. Emisión de contaminantes a la atmósfera."
+    ],
+    [
+      "BOE-A-2015-8146",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
     ]
   ],
   "atestigua": [
@@ -19855,6 +19921,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title40",
       "art-21-6",
       "Artículo 21. Recipientes de dosificación."
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "atendido": [
@@ -20825,6 +20903,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-3",
       "Artículo 3. Obligaciones de los propietarios o criadore"
+    ],
+    [
+      "BOE-A-2015-11983",
+      "title3",
+      "art-18",
+      "Artículo 18. Competencias del Consejo Deportivo."
+    ],
+    [
+      "BOE-A-2015-11268",
+      "title1",
+      "art-12",
+      "Artículo 12. Planes de emergencia interior o de autopro"
     ]
   ],
   "atiende": [
@@ -21449,6 +21539,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
       "Artículo único. Modificación de la Ley Orgánica 3/2013,"
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title3",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "atribuible": [
@@ -21925,6 +22021,24 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "articulo-tercero-modificacion-del-real-decreto-1159-2010-de-",
       "Artículo tercero. Modificación del Real Decreto 1159/20"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title7",
+      "art-91",
+      "Artículo 91. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2015-11545",
+      "title2",
+      "art-11",
+      "Artículo 11. Procesos relativos a indemnización por les"
+    ],
+    [
+      "BOE-A-2015-9607",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-general-de-la-ley",
+      "Artículo único. Modificación del Reglamento general de "
     ]
   ],
   "atribuyera": [
@@ -23393,6 +23507,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-1",
       "Artículo 1. El Cachucho como Área Marina Protegida, Zon"
+    ],
+    [
+      "BOE-A-2015-11545",
+      "title5",
+      "art-33",
+      "Artículo 33. Estatuto de las Fuerzas Armadas visitantes"
+    ],
+    [
+      "BOE-A-2015-11172",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación del Centro de Referencia Nacional."
     ]
   ],
   "atomica": [
@@ -24015,6 +24141,30 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title10",
       "art-174",
       "Artículo 174. Normas generales."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title10",
+      "art-180",
+      "Artículo 180. Regulación."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title10",
+      "art-189",
+      "Artículo 189. Regulación."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title3",
+      "art-33",
+      "Artículo 33. Requisitos para la determinación o modific"
+    ],
+    [
+      "BOE-A-2015-11426",
+      "title2",
+      "art-2",
+      "Artículo 2. Clases de certificados."
     ]
   ],
   "atribuyese": [
@@ -24183,6 +24333,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title10",
       "art-162",
       "Artículo 162. Normas generales."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title10",
+      "art-175",
+      "Artículo 175. Paradas."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title10",
+      "art-179",
+      "Artículo 179. Normas generales."
     ]
   ],
   "atenderan": [
@@ -24884,6 +25046,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
     ],
     [
       "BOE-A-2016-6846",
+      "title3",
+      "art-7",
+      "Artículo 7. Estudios comprendidos."
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title3",
+      "art-19",
+      "Artículo 19. Especificaciones técnicas para el seguimie"
+    ],
+    [
+      "BOE-A-2015-7455",
       "title3",
       "art-7",
       "Artículo 7. Estudios comprendidos."
@@ -26577,6 +26751,24 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title8",
       "art-9-4",
       "Artículo 9. Modelos y tipologías de los precintos."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title3",
+      "art-51",
+      "Artículo 51. Controles de entrada y salida."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title3",
+      "art-60",
+      "Artículo 60. Controles de entrada y salida."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title4",
+      "art-94",
+      "Artículo 94. Controles de entrada y salida y normas rel"
     ]
   ],
   "atentar": [
@@ -26759,6 +26951,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title8",
       "art-47",
       "Artículo 47. Infracciones."
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title4",
+      "art-27",
+      "Artículo 27."
     ]
   ],
   "atane": [
@@ -27653,6 +27851,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "articulo-segundo-modificacion-del-codigo-civil",
       "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2015-10143",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
+      "Artículo único. Modificación de la Ley 58/2003, de 17 d"
     ]
   ],
   "atenderles": [
@@ -27835,6 +28039,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title42",
       "art-796",
       "Artículo 796."
+    ],
+    [
+      "BOE-A-2015-10727",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
+      "Artículo único. Modificación de la Ley 1/2000, de 7 de "
     ]
   ],
   "atendiera": [
@@ -29037,6 +29247,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-17",
       "Artículo 17. Detención de los menores."
+    ],
+    [
+      "BOE-A-2015-10304",
+      "title3",
+      "art-4",
+      "Artículo 4. Secciones."
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
     ]
   ],
   "ataque": [
@@ -29201,6 +29423,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-2",
       "Artículo 2. Objetivos del Programa Nacional."
+    ],
+    [
+      "BOE-A-2015-11268",
+      "title1",
+      "art-4",
+      "Artículo 4. Evaluación de peligros de accidente grave p"
     ]
   ],
   "aterrizaje": [
@@ -29461,6 +29689,42 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-2",
       "Artículo 2. Requisitos para la concesión de la medalla "
+    ],
+    [
+      "BOE-A-2015-12893",
+      "title3",
+      "art-12",
+      "Artículo 12. Zonas de aterrizaje y despegue."
+    ],
+    [
+      "BOE-A-2015-12893",
+      "title3",
+      "art-13",
+      "Artículo 13. Zonas de protección."
+    ],
+    [
+      "BOE-A-2015-12893",
+      "title3",
+      "art-15",
+      "Artículo 15. Puntos de espera."
+    ],
+    [
+      "BOE-A-2015-11426",
+      "title6",
+      "art-22",
+      "Artículo 22. Clasificación de las modificaciones del di"
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title7",
+      "art-73",
+      "Artículo 73."
+    ],
+    [
+      "BOE-A-2015-9607",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-general-de-la-ley",
+      "Artículo único. Modificación del Reglamento general de "
     ]
   ],
   "atacar": [
@@ -29609,6 +29873,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-18",
       "Artículo 18. Análisis de riesgos por los operadores 5G."
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title1",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "atuneros": [
@@ -30031,6 +30301,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-6",
       "Artículo 6. Derecho a la traducción e interpretación."
+    ],
+    [
+      "BOE-A-2015-10725",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
+      "Artículo único. Modificación de la Ley de Enjuiciamient"
+    ],
+    [
+      "BOE-A-2015-10726",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
+      "Artículo único. Modificación de la Ley de Enjuiciamient"
     ]
   ],
   "atraso": [
@@ -30335,6 +30617,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-34",
       "Artículo 34. Gestión de las tareas de mantenimiento de "
+    ],
+    [
+      "BOE-A-2015-12893",
+      "title3",
+      "art-13",
+      "Artículo 13. Zonas de protección."
     ]
   ],
   "aterrice": [
@@ -30935,6 +31223,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title6",
       "art-65",
       "Artículo 65. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title6",
+      "art-75",
+      "Artículo 75. Tasa por reserva del dominio público radio"
     ]
   ],
   "atentara": [
@@ -31097,6 +31391,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-29",
       "Artículo 29. Prohibición de ingresos atípicos."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title3",
+      "art-30",
+      "Artículo 30. Prohibición de ingresos atípicos."
     ]
   ],
   "atentados": [
@@ -31339,6 +31639,30 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "articulo-unico-normas-sobre-determinacion-y-revalorizacion-d",
       "Artículo único. Normas sobre determinación y revaloriza"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title4",
+      "art-39",
+      "Artículo 39. Limitación del señalamiento inicial de las"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title4",
+      "art-41",
+      "Artículo 41. Pensiones no revalorizables."
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title5",
+      "art-42",
+      "Artículo 42."
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title6",
+      "art-49",
+      "Artículo 49."
     ]
   ],
   "atractivos": [
@@ -32441,6 +32765,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title22",
       "art-40-3",
       "Artículo 40. Medidas relativas a las concesiones para u"
+    ],
+    [
+      "BOE-A-2015-8146",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
     ]
   ],
   "aterramientos": [
@@ -32917,6 +33247,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-14",
       "Artículo 14. Las retribuciones de los altos cargos."
+    ],
+    [
+      "BOE-A-2015-11164",
+      "title1",
+      "art-4",
+      "Artículo 4. Medidas y accesorios de la bandera de Españ"
     ]
   ],
   "atestigue": [
@@ -33189,6 +33525,24 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title5",
+      "art-42",
+      "Artículo 42."
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title5",
+      "art-48",
+      "Artículo 48."
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title6",
+      "art-50",
+      "Artículo 50."
     ]
   ],
   "atenidas": [
@@ -33607,6 +33961,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title10",
       "art-174",
       "Artículo 174. Normas generales."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title10",
+      "art-191",
+      "Artículo 191. Disposiciones generales."
     ]
   ],
   "atadas": [
@@ -33615,6 +33975,14 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-2",
       "Artículo 2. Naturaleza, régimen jurídico y competencia."
+    ]
+  ],
+  "atravesando": [
+    [
+      "BOE-A-2015-8146",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
     ]
   ]
 };

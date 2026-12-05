@@ -2101,6 +2101,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title1",
       "art-2",
       "Artículo 2. Hecho Imponible."
+    ],
+    [
+      "BOE-A-2015-11071",
+      "title2",
+      "art-17",
+      "Artículo 17. Beneficios fiscales."
     ]
   ],
   "onzas": [
@@ -2555,6 +2561,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title2",
       "art-8",
       "Artículo 8. Divisiones de riesgo."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title6",
+      "art-75",
+      "Artículo 75. Tasa por reserva del dominio público radio"
     ]
   ],
   "onr": [
@@ -3331,6 +3343,18 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title9",
       "art-134",
       "Artículo 134. Solicitud de autorización de tránsito de "
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title2",
+      "art-16",
+      "Artículo 16. Catalogación de artículos de categorías F,"
+    ],
+    [
+      "BOE-A-2015-11268",
+      "title1",
+      "art-7",
+      "Artículo 7. Notificación."
     ]
   ],
   "onobrychis": [

@@ -2267,6 +2267,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title2",
       "art-3",
       "Artículo 3. Trazabilidad, exactitud e incertidumbre de "
+    ],
+    [
+      "BOE-A-2015-12568",
+      "title1",
+      "art-2",
+      "Artículo 2. Dependencia."
     ]
   ],
   "jerarquicamente": [
@@ -2647,6 +2653,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación."
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "jerarquico": [
@@ -5965,6 +5977,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title4",
       "art-20",
       "Artículo 20. El Apoyo a la Fuerza."
+    ],
+    [
+      "BOE-A-2015-11164",
+      "title1",
+      "art-2",
+      "Artículo 2. Órganos y unidades de la Dirección General "
     ]
   ],
   "jerez": [
@@ -6081,6 +6099,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title6",
       "art-83",
       "Artículo 83. Tasa de aproximación."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title6",
+      "art-80",
+      "Artículo 80. Prestaciones patrimoniales de carácter púb"
     ]
   ],
   "jerarquizados": [

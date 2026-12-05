@@ -11647,6 +11647,30 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title5",
       "art-40",
       "Artículo 40. Derechos de los colegiados."
+    ],
+    [
+      "BOE-A-2015-13250",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones de la presidencia y de la vicepre"
+    ],
+    [
+      "BOE-A-2015-10491",
+      "title3",
+      "art-9",
+      "Artículo 9. Presidentes de Sección."
+    ],
+    [
+      "BOE-A-2015-10491",
+      "title4",
+      "art-27",
+      "Artículo 27. Actas."
+    ],
+    [
+      "BOE-A-2015-10304",
+      "title3",
+      "art-9",
+      "Artículo 9. Actas de las sesiones."
     ]
   ],
   "voten": [
@@ -11963,6 +11987,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title11",
       "art-183",
       "Artículo 183. Prescripción de las sanciones."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title11",
+      "art-200",
+      "Artículo 200. Prescripción de las sanciones."
     ]
   ],
   "votado": [
@@ -12451,6 +12481,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title5",
       "art-36",
       "Artículo 36. Procedimiento electoral."
+    ],
+    [
+      "BOE-A-2015-10304",
+      "title4",
+      "art-24",
+      "Artículo 24. Casos especiales de legitimación."
     ]
   ],
   "vote": [
@@ -14847,6 +14883,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-28",
       "Artículo 28. Modificación del Real Decreto-ley 20/2021,"
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
     ]
   ],
   "voluntariedad": [
@@ -16703,6 +16745,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title5",
       "art-44",
       "Artículo 44. Consejo de Decanos."
+    ],
+    [
+      "BOE-A-2015-10491",
+      "title3",
+      "art-11",
+      "Artículo 11. Derechos y facultades de los vocales."
+    ],
+    [
+      "BOE-A-2015-10304",
+      "title3",
+      "art-8",
+      "Artículo 8. Asistencia y adopción de acuerdos."
     ]
   ],
   "votarse": [
@@ -16903,6 +16957,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title11",
       "art-261",
       "Artículo 261."
+    ],
+    [
+      "BOE-A-2015-11071",
+      "title1",
+      "art-7",
+      "Artículo 7. Valoración de las acciones y participacione"
+    ],
+    [
+      "BOE-A-2015-11071",
+      "title1",
+      "art-16",
+      "Artículo 16. Separación y exclusión de socios."
     ]
   ],
   "volveran": [
@@ -19241,6 +19307,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-8",
       "Artículo 8. Nombramiento, sustitución y cese de titular"
+    ],
+    [
+      "BOE-A-2015-10143",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
+      "Artículo único. Modificación de la Ley 58/2003, de 17 d"
     ]
   ],
   "voluminosos": [
@@ -19857,6 +19929,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-7",
       "Artículo 7. Obligaciones de las comunidades autónomas y"
+    ],
+    [
+      "BOE-A-2015-12999",
+      "title3",
+      "art-18",
+      "Artículo 18. Limitaciones por el volumen o formato de l"
+    ],
+    [
+      "BOE-A-2015-11429",
+      "title3",
+      "art-13",
+      "Artículo 13. Publicidad."
     ]
   ],
   "volantillas": [
@@ -19925,6 +20009,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-12",
       "Artículo 12. Funcionamiento, mantenimiento y modificaci"
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title2",
+      "art-19",
+      "Artículo 19. Marcado CE."
     ]
   ],
   "volframio": [
@@ -20173,6 +20263,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-15",
       "Artículo 15. Tipos de Planes."
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
     ]
   ],
   "voluminoso": [
@@ -20309,6 +20405,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title23",
       "art-588-ter-f",
       "Artículo 588 ter f. Control de la medida."
+    ],
+    [
+      "BOE-A-2015-10725",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
+      "Artículo único. Modificación de la Ley de Enjuiciamient"
     ]
   ],
   "voluntariados": [
@@ -20679,6 +20781,14 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-9",
       "Artículo 9. Métodos analíticos."
+    ]
+  ],
+  "volada": [
+    [
+      "BOE-A-2015-11426",
+      "title5",
+      "art-21",
+      "Artículo 21. Requisitos para la expedición del certific"
     ]
   ]
 };

@@ -4831,6 +4831,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title4",
       "art-44",
       "Artículo 44. Prueba de la autenticación y ejecución de "
+    ],
+    [
+      "BOE-A-2015-10727",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
+      "Artículo único. Modificación de la Ley 1/2000, de 7 de "
     ]
   ],
   "ninos": [
@@ -6011,6 +6017,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "art-12",
       "Artículo 12. Evaluación."
+    ],
+    [
+      "BOE-A-2015-8222",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
+      "Artículo primero. Modificación de la Ley Orgánica 1/199"
     ]
   ],
   "nivelacion": [
@@ -6241,6 +6253,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title26",
       "art-8-5",
       "Artículo 8. Cimentaciones."
+    ],
+    [
+      "BOE-A-2015-12893",
+      "title3",
+      "art-13",
+      "Artículo 13. Zonas de protección."
     ]
   ],
   "niquel": [
@@ -7007,6 +7025,18 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "art-16",
       "Artículo 16. Base de Datos para el Control Integral de "
+    ],
+    [
+      "BOE-A-2015-12399",
+      "title1",
+      "art-5",
+      "Artículo 5. Información a suministrar."
+    ],
+    [
+      "BOE-A-2015-10143",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
+      "Artículo único. Modificación de la Ley 58/2003, de 17 d"
     ]
   ],
   "nie": [
@@ -7291,6 +7321,24 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title8",
       "art-120",
       "Artículo 120. Solicitud del pedido de suministro."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title6",
+      "art-136",
+      "Artículo 136. Adquisición de cartuchería."
+    ],
+    [
+      "BOE-A-2015-11429",
+      "title3",
+      "art-18",
+      "Artículo 18. Constancia del domicilio y de la identidad"
+    ],
+    [
+      "BOE-A-2015-8643",
+      "title2",
+      "art-14",
+      "Artículo 14. Inscripción de la identidad de los titular"
     ]
   ],
   "nietos": [
@@ -8633,6 +8681,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title36",
       "art-8-9",
       "Artículo 8. Condiciones de almacenamiento."
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos para el control adicional de las"
     ]
   ],
   "nieve": [
@@ -8749,6 +8803,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title38",
       "art-10-10",
       "Artículo 10. Construcción y soluciones constructivas."
+    ],
+    [
+      "BOE-A-2015-8146",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
     ]
   ],
   "nicotina": [
@@ -9891,6 +9951,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title4",
       "art-57",
       "Artículo 57. Prohibiciones y garantía de conservación p"
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
     ]
   ],
   "nitrico": [
@@ -10557,6 +10623,14 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "art-9",
       "Artículo 9. Métodos analíticos."
+    ]
+  ],
+  "nicaragua": [
+    [
+      "BOE-A-2015-12047",
+      "title3",
+      "art-6",
+      "Artículo 6. Pruebas relativas al grado de integración e"
     ]
   ]
 };

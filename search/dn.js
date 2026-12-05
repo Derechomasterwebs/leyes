@@ -433,6 +433,30 @@ window.BOE_SEARCH_SHARDS["dn"] = {
       "title2",
       "art-9",
       "Artículo 9. Reconocimiento y reestructuración de las OP"
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title6",
+      "art-136",
+      "Artículo 136. Adquisición de cartuchería."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title1",
+      "art-9",
+      "Artículo 9. Créditos vinculantes."
+    ],
+    [
+      "BOE-A-2015-11429",
+      "title3",
+      "art-18",
+      "Artículo 18. Constancia del domicilio y de la identidad"
+    ],
+    [
+      "BOE-A-2015-8643",
+      "title2",
+      "art-14",
+      "Artículo 14. Inscripción de la identidad de los titular"
     ]
   ],
   "dnsh": [

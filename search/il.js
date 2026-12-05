@@ -2025,6 +2025,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title6",
       "art-111",
       "Artículo 111. Autorizaciones de comercialización."
+    ],
+    [
+      "BOE-A-2015-8222",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
+      "Artículo primero. Modificación de la Ley Orgánica 1/199"
     ]
   ],
   "ilicito": [
@@ -2645,6 +2651,30 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title11",
       "art-180",
       "Artículo 180. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title6",
+      "art-135",
+      "Artículo 135. Inspecciones."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title11",
+      "art-197",
+      "Artículo 197. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title7",
+      "art-65",
+      "Artículo 65."
     ]
   ],
   "ilegalidad": [
@@ -3091,6 +3121,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
     ]
   ],
   "ilicitos": [
@@ -3429,6 +3465,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
       "Artículo único. Modificación de la Ley Orgánica 3/2013,"
+    ],
+    [
+      "BOE-A-2015-10725",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
+      "Artículo único. Modificación de la Ley de Enjuiciamient"
     ]
   ],
   "ilustrisima": [
@@ -4821,6 +4863,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "art-4",
       "Artículo 4. Instrumentos para la promoción al cambio a "
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
     ]
   ],
   "ilegitimamente": [
@@ -5005,6 +5053,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title34",
       "art-569",
       "Artículo 569."
+    ],
+    [
+      "BOE-A-2015-11429",
+      "title4",
+      "art-40",
+      "Artículo 40. Plazo de resolución y efectos del silencio"
     ]
   ],
   "ilegitimos": [
@@ -5051,6 +5105,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title7",
       "art-87",
       "Artículo 87. Práctica de la prueba en el acto de juicio"
+    ],
+    [
+      "BOE-A-2015-11426",
+      "title10",
+      "art-41",
+      "Artículo 41. Documentación necesaria para la expedición"
     ]
   ],
   "ilustracion": [
@@ -5219,6 +5279,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-20",
       "Artículo 20. Marcado CE."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title2",
+      "art-19",
+      "Artículo 19. Marcado CE."
+    ],
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
     ]
   ],
   "ilustrada": [
@@ -5439,6 +5511,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title5",
       "art-42",
       "Artículo 42. Ejercicio colectivo en forma no societaria"
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title6",
+      "art-136",
+      "Artículo 136. Adquisición de cartuchería."
     ]
   ],
   "iluminadores": [

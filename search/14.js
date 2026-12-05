@@ -61,6 +61,12 @@ window.BOE_SEARCH_SHARDS["14"] = {
       "title5",
       "art-54",
       "Artículo 54. Fondo de Cooperación para la Promoción del"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title5",
+      "art-55",
+      "Artículo 55. Fondo de Cooperación para la Promoción del"
     ]
   ],
   "142a": [

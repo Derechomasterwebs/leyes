@@ -223,6 +223,12 @@ window.BOE_SEARCH_SHARDS["gn"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-11725",
+      "title2",
+      "art-2",
+      "Artículo 2. Instalaciones incluidas en el régimen de ac"
     ]
   ],
   "gnc": [
@@ -321,6 +327,12 @@ window.BOE_SEARCH_SHARDS["gn"] = {
       "title1",
       "art-6",
       "Artículo 6. Suministro de gas natural para el transport"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title7",
+      "art-104",
+      "Artículo 104. Subvenciones a las Entidades locales por "
     ]
   ],
   "gnss": [

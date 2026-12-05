@@ -111,6 +111,12 @@ window.BOE_SEARCH_SHARDS["oa"] = {
       "title10",
       "art-172",
       "Artículo 172. Regulación."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title10",
+      "art-189",
+      "Artículo 189. Regulación."
     ]
   ],
   "oamr": [

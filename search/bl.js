@@ -613,6 +613,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title1",
       "art-4",
       "Artículo 4. Producción de patata de siembra."
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "blanqueo": [
@@ -1877,6 +1883,18 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title3",
       "art-8",
       "Artículo 8. Procedimiento electivo."
+    ],
+    [
+      "BOE-A-2015-9607",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-general-de-la-ley",
+      "Artículo único. Modificación del Reglamento general de "
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "bloqueada": [
@@ -2597,6 +2615,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title1",
       "art-4",
       "Artículo 4. Disposiciones encaminadas a evitar o reduci"
+    ],
+    [
+      "BOE-A-2015-11426",
+      "title6",
+      "art-22",
+      "Artículo 22. Clasificación de las modificaciones del di"
     ]
   ],
   "bloque": [

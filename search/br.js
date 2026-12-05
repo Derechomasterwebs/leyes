@@ -2475,6 +2475,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title1",
       "art-16",
       "Artículo 16. Dirección General de Política de Defensa."
+    ],
+    [
+      "BOE-A-2015-12568",
+      "title3",
+      "art-12",
+      "Artículo 12. Los Consejeros de Empleo y Seguridad Socia"
     ]
   ],
   "brevedad": [
@@ -3359,6 +3365,24 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title3",
       "art-9",
       "Artículo 9. Instalaciones de inspección."
+    ],
+    [
+      "BOE-A-2015-12047",
+      "title3",
+      "art-14",
+      "Artículo 14. Recurso de reposición."
+    ],
+    [
+      "BOE-A-2015-11725",
+      "title3",
+      "art-21",
+      "Artículo 21. Funciones del Operador del Mercado."
+    ],
+    [
+      "BOE-A-2015-11725",
+      "title4",
+      "art-36",
+      "Artículo 36. Consultas y reclamaciones."
     ]
   ],
   "brigada": [
@@ -4259,6 +4283,18 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title7",
       "art-101",
       "Artículo 101. Retenciones a practicar a las Entidades l"
+    ],
+    [
+      "BOE-A-2015-12399",
+      "title1",
+      "art-5",
+      "Artículo 5. Información a suministrar."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title7",
+      "art-110",
+      "Artículo 110. Retenciones a practicar a las Entidades l"
     ]
   ],
   "bruta": [
@@ -4777,6 +4813,24 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title1",
       "art-12",
       "Artículo 12. Cálculo de la subvención total aplicable."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title2",
+      "art-18",
+      "Artículo 18. Agencia Estatal de Administración Tributar"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title3",
+      "art-24",
+      "Artículo 24. Personal laboral del sector público estata"
+    ],
+    [
+      "BOE-A-2015-10927",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "brinda": [

@@ -511,6 +511,12 @@ window.BOE_SEARCH_SHARDS["py"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-12052",
+      "title1",
+      "art-19",
+      "Artículo 19. Controles."
     ]
   ],
   "pymes": [
@@ -921,6 +927,12 @@ window.BOE_SEARCH_SHARDS["py"] = {
       "title2",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title1",
+      "art-2",
+      "Artículo 2. De la aprobación de los estados de gastos e"
     ]
   ],
   "pygmaeus": [

@@ -866,5 +866,33 @@ window.BOE_SEARCH_SHARDS["st"] = {
       "art-4",
       "Artículo 4. Producción de patata de siembra."
     ]
+  ],
+  "stt": [
+    [
+      "BOE-A-2015-11122",
+      "title2",
+      "art-6",
+      "Artículo 6. Tramitación del DUE para el cese de activid"
+    ],
+    [
+      "BOE-A-2015-11122",
+      "title2",
+      "art-7",
+      "Artículo 7. Tramitación del DUE para el cese de activid"
+    ],
+    [
+      "BOE-A-2015-11122",
+      "title2",
+      "art-8",
+      "Artículo 8. Comunicación de modificaciones por las Admi"
+    ]
+  ],
+  "stanag": [
+    [
+      "BOE-A-2015-11426",
+      "title9",
+      "art-36",
+      "Artículo 36. Refrendo del certificado de conformidad."
+    ]
   ]
 };

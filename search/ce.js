@@ -4277,6 +4277,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-8",
       "Artículo 8. Dirección General de Estadísticas de la Pob"
+    ],
+    [
+      "BOE-A-2015-11122",
+      "title2",
+      "art-6",
+      "Artículo 6. Tramitación del DUE para el cese de activid"
+    ],
+    [
+      "BOE-A-2015-11122",
+      "title2",
+      "art-7",
+      "Artículo 7. Tramitación del DUE para el cese de activid"
+    ],
+    [
+      "BOE-A-2015-11268",
+      "title1",
+      "art-6",
+      "Artículo 6. Autoridades competentes."
     ]
   ],
   "cesion": [
@@ -12739,6 +12757,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-20",
       "Artículo 20. Marco normativo."
+    ],
+    [
+      "BOE-A-2015-11431",
+      "title3",
+      "art-18",
+      "Artículo 18. Competencias."
     ]
   ],
   "cerdas": [
@@ -17395,6 +17419,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-28",
       "Artículo 28. Declaración de situación de excepción."
+    ],
+    [
+      "BOE-A-2015-11429",
+      "title4",
+      "art-64",
+      "Artículo 64. Documentos que deben adjuntarse a la solic"
     ]
   ],
   "certificara": [
@@ -18503,6 +18533,66 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-22",
       "Artículo 22. Excepción cultural."
+    ],
+    [
+      "BOE-A-2015-13250",
+      "title2",
+      "art-7",
+      "Artículo 7. Funciones de la secretaría."
+    ],
+    [
+      "BOE-A-2015-11426",
+      "title4",
+      "art-9",
+      "Artículo 9. Solicitud de la expedición del certificado "
+    ],
+    [
+      "BOE-A-2015-11426",
+      "title4",
+      "art-11",
+      "Artículo 11. Determinación de las bases de certificació"
+    ],
+    [
+      "BOE-A-2015-11426",
+      "title8",
+      "art-33",
+      "Artículo 33. Determinación de las bases de certificació"
+    ],
+    [
+      "BOE-A-2015-11429",
+      "title3",
+      "art-19",
+      "Artículo 19. Hojas registrales de las Secciones 1.ª, 2."
+    ],
+    [
+      "BOE-A-2015-8564",
+      "title2",
+      "art-24",
+      "Artículo 24. Incomparecencia del demandado."
+    ],
+    [
+      "BOE-A-2015-8643",
+      "title2",
+      "art-8",
+      "Artículo 8. Inscripción de Federaciones."
+    ],
+    [
+      "BOE-A-2015-8643",
+      "title2",
+      "art-15",
+      "Artículo 15. Solicitud de adhesión de entidades religio"
+    ],
+    [
+      "BOE-A-2015-8643",
+      "title2",
+      "art-20",
+      "Artículo 20. Procedimiento de cancelación solicitada po"
+    ],
+    [
+      "BOE-A-2015-8643",
+      "title2",
+      "art-23",
+      "Artículo 23. Facultad de certificar."
     ]
   ],
   "celebradas": [
@@ -18787,6 +18877,42 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
       "Artículo único. Modificación de la Ley Orgánica 3/2013,"
+    ],
+    [
+      "BOE-A-2015-12055",
+      "title1",
+      "art-3",
+      "Artículo 3. Gestión y devolución de los depósitos const"
+    ],
+    [
+      "BOE-A-2015-11545",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2015-11545",
+      "title2",
+      "art-9",
+      "Artículo 9. Procesos relativos a transacciones mercanti"
+    ],
+    [
+      "BOE-A-2015-11268",
+      "title1",
+      "art-16",
+      "Artículo 16. Consulta pública y participación en la tom"
+    ],
+    [
+      "BOE-A-2015-10727",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
+      "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2015-10491",
+      "title3",
+      "art-12",
+      "Artículo 12. Secretario general."
     ]
   ],
   "cedidas": [
@@ -24497,6 +24623,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title11",
       "art-184",
       "Artículo 184. Procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title11",
+      "art-201",
+      "Artículo 201. Procedimiento sancionador."
     ]
   ],
   "cesionaria": [
@@ -27135,6 +27267,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-27",
       "Artículo 27. Junta Rectora Autonómica o Territorial."
+    ],
+    [
+      "BOE-A-2015-11545",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "cesar": [
@@ -28375,6 +28513,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-19",
       "Artículo 19. Oferta de Empleo Público u otro instrument"
+    ],
+    [
+      "BOE-A-2015-12568",
+      "title1",
+      "art-2-bis",
+      "Artículo 2 bis. Comisión Paritaria."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title3",
+      "art-20",
+      "Artículo 20. Oferta de Empleo Público u otro instrument"
     ]
   ],
   "cerradas": [
@@ -32573,6 +32723,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
       "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2015-11729",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-2015-12047",
+      "title3",
+      "art-6",
+      "Artículo 6. Pruebas relativas al grado de integración e"
     ]
   ],
   "celebra": [
@@ -32737,6 +32899,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "articulo-sexto-modificacion-de-la-ley-45-1999-de-29-de-novie",
       "Artículo sexto. Modificación de la Ley 45/1999, de 29 d"
+    ],
+    [
+      "BOE-A-2015-10304",
+      "title3",
+      "art-9",
+      "Artículo 9. Actas de las sesiones."
     ]
   ],
   "celebrarlo": [
@@ -34341,6 +34509,36 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-25",
       "Artículo 25. Organización Territorial."
+    ],
+    [
+      "BOE-A-2015-12568",
+      "title2",
+      "art-11",
+      "Artículo 11. Permanencia y cese."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title3",
+      "art-57",
+      "Artículo 57. Dirección del taller."
+    ],
+    [
+      "BOE-A-2015-11983",
+      "title3",
+      "art-14",
+      "Artículo 14. Equipo Directivo, composición y funciones."
+    ],
+    [
+      "BOE-A-2015-12052",
+      "title1",
+      "art-19",
+      "Artículo 19. Controles."
+    ],
+    [
+      "BOE-A-2015-10725",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
+      "Artículo único. Modificación de la Ley de Enjuiciamient"
     ]
   ],
   "cesante": [
@@ -35155,6 +35353,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-19",
       "Artículo 19. Oferta de Empleo Público u otro instrument"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title3",
+      "art-20",
+      "Artículo 20. Oferta de Empleo Público u otro instrument"
     ]
   ],
   "cedido": [
@@ -35925,6 +36129,30 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title10",
       "art-147",
       "Artículo 147. Normas generales."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title5",
+      "art-52",
+      "Artículo 52. Avales para garantizar valores de renta fi"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title6",
+      "art-62",
+      "Artículo 62. Reducción de las rentas procedentes de det"
+    ],
+    [
+      "BOE-A-2015-10927",
+      "title4",
+      "art-14",
+      "Artículo 14. Régimen económico de la energía excedentar"
+    ],
+    [
+      "BOE-A-2015-8469",
+      "title2",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 35/2006, de 28 de no"
     ]
   ],
   "cede": [
@@ -36335,6 +36563,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title15",
       "art-2-11",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title5",
+      "art-52",
+      "Artículo 52. Avales para garantizar valores de renta fi"
+    ],
+    [
+      "BOE-A-2015-8146",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
     ]
   ],
   "certificaran": [
@@ -37577,6 +37817,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title9",
       "art-40",
       "Artículo 40. Monitor."
+    ],
+    [
+      "BOE-A-2015-11268",
+      "title1",
+      "art-18",
+      "Artículo 18. Medidas que deberá adoptar la autoridad co"
     ]
   ],
   "certificada": [
@@ -38293,6 +38539,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-27",
       "Artículo 27. Fase de información."
+    ],
+    [
+      "BOE-A-2015-12999",
+      "title3",
+      "art-13",
+      "Artículo 13. Definición y características."
+    ],
+    [
+      "BOE-A-2015-10727",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
+      "Artículo único. Modificación de la Ley 1/2000, de 7 de "
     ]
   ],
   "celebrando": [
@@ -38561,6 +38819,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-9",
       "Artículo 9. Certificación de los datos inscritos."
+    ],
+    [
+      "BOE-A-2015-9607",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-general-de-la-ley",
+      "Artículo único. Modificación del Reglamento general de "
     ]
   ],
   "centralizados": [
@@ -41253,6 +41517,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-4",
       "Artículo 4. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title5",
+      "art-52",
+      "Artículo 52. Avales para garantizar valores de renta fi"
     ]
   ],
   "cedulas": [
@@ -42097,6 +42367,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-21",
       "Artículo 21. Imposición."
+    ],
+    [
+      "BOE-A-2015-10727",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
+      "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2015-8564",
+      "title6",
+      "art-46",
+      "Artículo 46. Causas de denegación del reconocimiento."
+    ],
+    [
+      "BOE-A-2015-8564",
+      "title6",
+      "art-54",
+      "Artículo 54. Proceso."
     ]
   ],
   "cesen": [
@@ -43315,6 +43603,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-9",
       "Artículo 9. Métodos analíticos."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title7",
+      "art-87",
+      "Artículo 87. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title7",
+      "art-95",
+      "Artículo 95. Cesión de la recaudación líquida por Impue"
     ]
   ],
   "ceremonias": [
@@ -43443,6 +43743,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-10",
       "Artículo 10. Vinculación honorífica."
+    ],
+    [
+      "BOE-A-2015-11164",
+      "title1",
+      "art-3",
+      "Artículo 3. Protocolo y escolta de la bandera de España"
     ]
   ],
   "cementerios": [
@@ -44317,6 +44623,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "articulo-unico-consideracion-como-genero-prohibido-de-determ",
       "Artículo único. Consideración como género prohibido de "
+    ],
+    [
+      "BOE-A-2015-8222",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
+      "Artículo primero. Modificación de la Ley Orgánica 1/199"
     ]
   ],
   "cedan": [
@@ -45591,6 +45903,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-16",
       "Artículo 16. Aplicación de remanentes de Tesorería en e"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title2",
+      "art-17",
+      "Artículo 17. Aplicación de remanentes de tesorería en e"
     ]
   ],
   "certifique": [
@@ -47865,6 +48183,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-9",
       "Artículo 9. Toma de posesión, duración de los cargos y "
+    ],
+    [
+      "BOE-A-2015-13250",
+      "title2",
+      "art-3",
+      "Artículo 3. Mandato y cese de los miembros del Consejo "
+    ],
+    [
+      "BOE-A-2015-10491",
+      "title3",
+      "art-10",
+      "Artículo 10. Vocales."
+    ],
+    [
+      "BOE-A-2015-10143",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
+      "Artículo único. Modificación de la Ley 58/2003, de 17 d"
     ]
   ],
   "cervantes": [
@@ -48035,6 +48371,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-5",
       "Artículo 5. Comisión ejecutiva permanente."
+    ],
+    [
+      "BOE-A-2015-12047",
+      "title3",
+      "art-5",
+      "Artículo 5. Requisitos y documentación."
+    ],
+    [
+      "BOE-A-2015-12047",
+      "title3",
+      "art-6",
+      "Artículo 6. Pruebas relativas al grado de integración e"
+    ],
+    [
+      "BOE-A-2015-12047",
+      "title3",
+      "art-8",
+      "Artículo 8. Informes."
     ]
   ],
   "certificando": [
@@ -48115,6 +48469,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title11",
       "art-180",
       "Artículo 180. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title11",
+      "art-197",
+      "Artículo 197. Infracciones muy graves."
     ]
   ],
   "cesare": [
@@ -48159,6 +48519,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-54",
       "Artículo 54. Normas relativas al desarrollo de la activ"
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title3",
+      "art-52",
+      "Artículo 52. Normas relativas al desarrollo de la activ"
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title3",
+      "art-61",
+      "Artículo 61. Normas relativas al desarrollo de la activ"
     ]
   ],
   "cedera": [
@@ -48227,6 +48599,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-8",
       "Artículo 8. Cesión de los datos contenidos en la BDNS."
+    ],
+    [
+      "BOE-A-2015-11429",
+      "title3",
+      "art-33",
+      "Artículo 33. Colaboración con otros organismos."
     ]
   ],
   "cesaren": [
@@ -48969,6 +49347,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-32",
       "Artículo 32. Actuación de las Administraciones Públicas"
+    ],
+    [
+      "BOE-A-2015-12999",
+      "title3",
+      "art-17",
+      "Artículo 17. Operativa funcional del sistema en las pre"
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title11",
+      "art-198",
+      "Artículo 198. Inspección y sanciones."
+    ],
+    [
+      "BOE-A-2015-8146",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
     ]
   ],
   "censales": [
@@ -49971,6 +50367,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-48",
       "Artículo 48. Interceptación de las comunicaciones y med"
+    ],
+    [
+      "BOE-A-2015-10725",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
+      "Artículo único. Modificación de la Ley de Enjuiciamient"
     ]
   ],
   "centraran": [
@@ -50201,6 +50603,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-33",
       "Artículo 33. La Oficina de Información y Asistencia a l"
+    ],
+    [
+      "BOE-A-2015-11268",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "cederse": [
@@ -50371,6 +50779,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-17-2001-de-7-de-dici",
       "Artículo primero. Modificación de la Ley 17/2001, de 7 "
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title4",
+      "art-72",
+      "Artículo 72. Utilización de los depósitos de productos "
     ]
   ],
   "cercanas": [
@@ -50653,6 +51067,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-5",
       "Artículo 5. Bonificación a los trabajadores por cuenta "
+    ],
+    [
+      "BOE-A-2015-8469",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Real Decreto-ley 6/2012, d"
+    ],
+    [
+      "BOE-A-2015-8469",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 1/2013, de 14 de may"
+    ],
+    [
+      "BOE-A-2015-8469",
+      "title2",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 20/2007, de 11 de ju"
     ]
   ],
   "ceso": [
@@ -50847,6 +51279,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title8",
       "art-106",
       "Artículo 106. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title8",
+      "art-115",
+      "Artículo 115. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "cercas": [
@@ -51235,6 +51673,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-5",
       "Artículo 5. Precintado de la patata de siembra."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title10",
+      "art-173",
+      "Artículo 173. Regulación."
     ]
   ],
   "cervezas": [
@@ -51759,6 +52203,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-86",
       "Artículo 86. Cerramiento y vigilancia de los depósitos."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title3",
+      "art-50",
+      "Artículo 50. Cerramiento y vigilancia de los talleres."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title3",
+      "art-59",
+      "Artículo 59. Cerramiento y vigilancia de los talleres."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title4",
+      "art-93",
+      "Artículo 93. Cerramiento y vigilancia de los depósitos."
     ]
   ],
   "cercarlo": [
@@ -52211,6 +52673,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-2",
       "Artículo 2. Criterios generales y operativos de definic"
+    ],
+    [
+      "BOE-A-2015-11426",
+      "title4",
+      "art-7",
+      "Artículo 7. Certificado de tipo."
+    ],
+    [
+      "BOE-A-2015-11426",
+      "title5",
+      "art-21",
+      "Artículo 21. Requisitos para la expedición del certific"
+    ],
+    [
+      "BOE-A-2015-11426",
+      "title10",
+      "art-41",
+      "Artículo 41. Documentación necesaria para la expedición"
     ]
   ],
   "cerrarse": [
@@ -52705,6 +53185,30 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-86",
       "Artículo 86. Cerramiento y vigilancia de los depósitos."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title3",
+      "art-50",
+      "Artículo 50. Cerramiento y vigilancia de los talleres."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title3",
+      "art-59",
+      "Artículo 59. Cerramiento y vigilancia de los talleres."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title4",
+      "art-93",
+      "Artículo 93. Cerramiento y vigilancia de los depósitos."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title6",
+      "art-128",
+      "Artículo 128. Establecimientos permanentes."
     ]
   ],
   "certificadoras": [
@@ -52835,6 +53339,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title8",
       "art-34",
       "Artículo 34. Fabricación e importación de los medicamen"
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title2",
+      "art-5",
+      "Artículo 5. Obligaciones de los agentes económicos."
     ]
   ],
   "certificat": [
@@ -53073,6 +53583,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-9",
       "Artículo 9. Métodos analíticos."
+    ],
+    [
+      "BOE-A-2015-11268",
+      "title1",
+      "art-6",
+      "Artículo 6. Autoridades competentes."
     ]
   ],
   "certificable": [
@@ -53211,6 +53727,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "centralidad": [
@@ -53469,6 +53991,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title16",
       "art-9-6",
       "Artículo 9. Utilización."
+    ],
+    [
+      "BOE-A-2015-10727",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
+      "Artículo único. Modificación de la Ley 1/2000, de 7 de "
     ]
   ],
   "cesadas": [
@@ -54023,6 +54551,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-64",
       "Artículo 64. Tasas."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title6",
+      "art-74",
+      "Artículo 74. Tasas."
     ]
   ],
   "centralizando": [
@@ -54547,6 +55081,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-34",
       "Artículo 34. Gestión de las tareas de mantenimiento de "
+    ],
+    [
+      "BOE-A-2015-11426",
+      "title6",
+      "art-22",
+      "Artículo 22. Clasificación de las modificaciones del di"
     ]
   ],
   "centesimas": [
@@ -55305,6 +55845,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title10",
       "art-147",
       "Artículo 147. Normas generales."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title10",
+      "art-167",
+      "Artículo 167. Normas generales."
     ]
   ],
   "celo": [
@@ -55441,6 +55987,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-54",
       "Artículo 54. Normas relativas al desarrollo de la activ"
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title3",
+      "art-52",
+      "Artículo 52. Normas relativas al desarrollo de la activ"
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title3",
+      "art-61",
+      "Artículo 61. Normas relativas al desarrollo de la activ"
     ]
   ],
   "cestas": [
@@ -56195,6 +56753,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-366",
       "Artículo 366. Documentos a depositar."
+    ],
+    [
+      "BOE-A-2015-8643",
+      "title2",
+      "art-23",
+      "Artículo 23. Facultad de certificar."
     ]
   ],
   "cevhc": [
@@ -56345,6 +56909,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-95",
       "Artículo 95. Subvenciones a las Entidades locales por s"
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title7",
+      "art-104",
+      "Artículo 104. Subvenciones a las Entidades locales por "
     ]
   ],
   "cerradura": [
@@ -56701,6 +57271,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title46",
       "art-803-ter-d",
       "Artículo 803 ter d. Incomparecencia del tercero afectad"
+    ],
+    [
+      "BOE-A-2015-10726",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
+      "Artículo único. Modificación de la Ley de Enjuiciamient"
     ]
   ],
   "ceee": [
@@ -57483,6 +58059,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-7",
       "Artículo 7. Faltas graves."
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title4",
+      "art-34",
+      "Artículo 34."
+    ],
+    [
+      "BOE-A-2015-11070",
+      "title7",
+      "art-68",
+      "Artículo 68."
     ]
   ],
   "cehipar": [
@@ -58341,6 +58935,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-70",
       "Artículo 70. Cesión de cartera."
+    ],
+    [
+      "BOE-A-2015-8146",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
+      "Artículo único. Modificación de la Ley 43/2003, de 21 d"
     ]
   ],
   "centrar": [
@@ -59001,6 +59601,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-8",
       "Artículo 8. Divisiones de riesgo."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title3",
+      "art-55",
+      "Artículo 55. Funcionamiento."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title3",
+      "art-56",
+      "Artículo 56. Cantidades máximas permitidas."
     ]
   ],
   "certera": [
@@ -59333,6 +59945,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-7",
       "Artículo 7. Contenido mínimo del Programa nacional de c"
+    ],
+    [
+      "BOE-A-2015-11268",
+      "title1",
+      "art-6",
+      "Artículo 6. Autoridades competentes."
     ]
   ],
   "cenazgo": [
@@ -59397,6 +60015,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-27",
       "Artículo 27. Informes de planes o instrumentos de orden"
+    ],
+    [
+      "BOE-A-2015-10491",
+      "title4",
+      "art-25",
+      "Artículo 25. Sesiones y debates."
     ]
   ],
   "celebrarla": [
@@ -59829,6 +60453,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title3",
+      "art-54",
+      "Artículo 54. Aprovisionamiento."
     ]
   ],
   "cebras": [
@@ -60219,6 +60849,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-65",
       "Artículo 65. Utilización de los depósitos."
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title4",
+      "art-72",
+      "Artículo 72. Utilización de los depósitos de productos "
     ]
   ],
   "celador": [
@@ -60249,6 +60885,142 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-4",
       "Artículo 4. Prácticas prohibidas."
+    ]
+  ],
+  "cesed": [
+    [
+      "BOE-A-2015-11983",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2015-11983",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2015-11983",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2015-11983",
+      "title1",
+      "art-4",
+      "Artículo 4. Autorización y ámbito de actuación."
+    ],
+    [
+      "BOE-A-2015-11983",
+      "title1",
+      "art-5",
+      "Artículo 5. Autonomía pedagógica y acción tutorial."
+    ],
+    [
+      "BOE-A-2015-11983",
+      "title1",
+      "art-6",
+      "Artículo 6. Sede e instalaciones."
+    ],
+    [
+      "BOE-A-2015-11983",
+      "title1",
+      "art-8",
+      "Artículo 8. Gestión y financiación."
+    ],
+    [
+      "BOE-A-2015-11983",
+      "title1",
+      "art-9",
+      "Artículo 9. Criterios de admisión a la oferta formativa"
+    ],
+    [
+      "BOE-A-2015-11983",
+      "title2",
+      "art-10",
+      "Artículo 10. Proyecto funcional."
+    ],
+    [
+      "BOE-A-2015-11983",
+      "title2",
+      "art-11",
+      "Artículo 11. Proyecto de gestión del CESED."
+    ],
+    [
+      "BOE-A-2015-11983",
+      "title2",
+      "art-12",
+      "Artículo 12. Normas de convivencia."
+    ],
+    [
+      "BOE-A-2015-11983",
+      "title2",
+      "art-13",
+      "Artículo 13. Programación general anual."
+    ],
+    [
+      "BOE-A-2015-11983",
+      "title3",
+      "art-14",
+      "Artículo 14. Equipo Directivo, composición y funciones."
+    ],
+    [
+      "BOE-A-2015-11983",
+      "title3",
+      "art-15",
+      "Artículo 15. Personal docente."
+    ],
+    [
+      "BOE-A-2015-11983",
+      "title3",
+      "art-16",
+      "Artículo 16. Órganos colegiados."
+    ],
+    [
+      "BOE-A-2015-11983",
+      "title3",
+      "art-17",
+      "Artículo 17. Composición del Consejo Deportivo."
+    ],
+    [
+      "BOE-A-2015-11983",
+      "title3",
+      "art-18",
+      "Artículo 18. Competencias del Consejo Deportivo."
+    ],
+    [
+      "BOE-A-2015-11983",
+      "title3",
+      "art-19",
+      "Artículo 19. Composición y competencias del Claustro de"
+    ],
+    [
+      "BOE-A-2015-11983",
+      "title3",
+      "art-20",
+      "Artículo 20. Órganos de coordinación docente."
+    ],
+    [
+      "BOE-A-2015-11983",
+      "title3",
+      "art-21",
+      "Artículo 21. Equipos docentes."
+    ],
+    [
+      "BOE-A-2015-11983",
+      "title3",
+      "art-22",
+      "Artículo 22. Departamentos de coordinación didáctica."
+    ]
+  ],
+  "cenozoicas": [
+    [
+      "BOE-A-2015-10142",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
+      "Artículo único. Modificación de la Ley 42/2007, de 13 d"
     ]
   ]
 };

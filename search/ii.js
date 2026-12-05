@@ -1575,6 +1575,12 @@ window.BOE_SEARCH_SHARDS["ii"] = {
       "title8",
       "art-36",
       "Artículo 36. Productos implantables, tarjeta de implant"
+    ],
+    [
+      "BOE-A-2015-10304",
+      "title4",
+      "art-22",
+      "Artículo 22. Requisitos de admisión."
     ]
   ],
   "iia": [

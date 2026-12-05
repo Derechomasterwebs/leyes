@@ -84,5 +84,127 @@ window.BOE_SEARCH_SHARDS["aa"] = {
       "articulo-cuarto-modificacion-de-la-orden-aaa-2056-2014-de-27",
       "Artículo cuarto. Modificación de la Orden AAA/2056/2014"
     ]
+  ],
+  "aad": [
+    [
+      "BOE-A-2015-11426",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-11426",
+      "title2",
+      "art-2",
+      "Artículo 2. Clases de certificados."
+    ],
+    [
+      "BOE-A-2015-11426",
+      "title3",
+      "art-5",
+      "Artículo 5. Consejo de Aeronavegabilidad."
+    ],
+    [
+      "BOE-A-2015-11426",
+      "title3",
+      "art-6",
+      "Artículo 6. Representantes de aeronavegabilidad."
+    ],
+    [
+      "BOE-A-2015-11426",
+      "title4",
+      "art-9",
+      "Artículo 9. Solicitud de la expedición del certificado "
+    ],
+    [
+      "BOE-A-2015-11426",
+      "title4",
+      "art-13",
+      "Artículo 13. Expedición del certificado de tipo."
+    ],
+    [
+      "BOE-A-2015-11426",
+      "title4",
+      "art-15",
+      "Artículo 15. Vigencia del certificado de tipo."
+    ],
+    [
+      "BOE-A-2015-11426",
+      "title4",
+      "art-16",
+      "Artículo 16. Modificaciones que requieren un nuevo cert"
+    ],
+    [
+      "BOE-A-2015-11426",
+      "title5",
+      "art-19",
+      "Artículo 19. Expedición del certificado de tipo provisi"
+    ],
+    [
+      "BOE-A-2015-11426",
+      "title6",
+      "art-23",
+      "Artículo 23. Aprobación de las modificaciones mayores d"
+    ],
+    [
+      "BOE-A-2015-11426",
+      "title6",
+      "art-24",
+      "Artículo 24. Aprobación de las modificaciones menores d"
+    ],
+    [
+      "BOE-A-2015-11426",
+      "title6",
+      "art-25",
+      "Artículo 25. Directivas de Aeronavegabilidad."
+    ],
+    [
+      "BOE-A-2015-11426",
+      "title6",
+      "art-27",
+      "Artículo 27. Informes de fallos, funcionamientos defect"
+    ],
+    [
+      "BOE-A-2015-11426",
+      "title6",
+      "art-28",
+      "Artículo 28. Mantenimiento de la aeronavegabilidad y re"
+    ],
+    [
+      "BOE-A-2015-11426",
+      "title7",
+      "art-29",
+      "Artículo 29. Solicitud de la revisión del certificado d"
+    ],
+    [
+      "BOE-A-2015-11426",
+      "title8",
+      "art-32",
+      "Artículo 32. Solicitud de un certificado de tipo suplem"
+    ],
+    [
+      "BOE-A-2015-11426",
+      "title10",
+      "art-40",
+      "Artículo 40. Expedición y renovación de los certificado"
+    ],
+    [
+      "BOE-A-2015-11426",
+      "title10",
+      "art-42",
+      "Artículo 42. Vigencia del certificado de aeronavegabili"
+    ],
+    [
+      "BOE-A-2015-11426",
+      "title10",
+      "art-46",
+      "Artículo 46. Certificado de aeronavegabilidad restringi"
+    ],
+    [
+      "BOE-A-2015-11426",
+      "title10",
+      "art-47",
+      "Artículo 47. Certificado de aeronavegabilidad para expe"
+    ]
   ]
 };

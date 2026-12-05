@@ -4077,6 +4077,18 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title3",
       "art-16",
       "Artículo 16. Señalización de las estaciones ITV."
+    ],
+    [
+      "BOE-A-2015-10727",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
+      "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2015-8222",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
     ]
   ],
   "ostentada": [
@@ -5655,6 +5667,24 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title3",
       "art-6",
       "Artículo 6. Fin de la condición de obra huérfana."
+    ],
+    [
+      "BOE-A-2015-11429",
+      "title4",
+      "art-47",
+      "Artículo 47. Asociaciones autonómicas."
+    ],
+    [
+      "BOE-A-2015-11429",
+      "title4",
+      "art-48",
+      "Artículo 48. Asociaciones especiales."
+    ],
+    [
+      "BOE-A-2015-11429",
+      "title4",
+      "art-52",
+      "Artículo 52. Documentos que deben adjuntarse a la solic"
     ]
   ],
   "ostentando": [
@@ -6371,6 +6401,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title7",
       "art-29",
       "Artículo 29. Condecoraciones."
+    ],
+    [
+      "BOE-A-2015-10304",
+      "title4",
+      "art-32",
+      "Artículo 32. Aclaración de resoluciones."
     ]
   ],
   "ostentarse": [
@@ -6655,6 +6691,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title3",
       "art-38",
       "Art. 38."
+    ],
+    [
+      "BOE-A-2015-9806",
+      "title3",
+      "art-12",
+      "Artículo 12. Elementos de calidad para la clasificación"
     ]
   ],
   "ospar": [

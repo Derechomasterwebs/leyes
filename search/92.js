@@ -109,6 +109,12 @@ window.BOE_SEARCH_SHARDS["92"] = {
       "title1",
       "art-10",
       "Artículo 10. De las limitaciones presupuestarias."
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title1",
+      "art-11",
+      "Artículo 11. De las limitaciones presupuestarias."
     ]
   ],
   "923m": [
@@ -227,6 +233,12 @@ window.BOE_SEARCH_SHARDS["92"] = {
       "title5",
       "art-58",
       "Artículo 58. Adquisición de acciones y participaciones "
+    ],
+    [
+      "BOE-A-2015-11644",
+      "title5",
+      "art-59",
+      "Artículo 59. Adquisición de acciones y participaciones "
     ]
   ],
   "921p": [
@@ -287,6 +299,14 @@ window.BOE_SEARCH_SHARDS["92"] = {
       "title1",
       "art-7",
       "Artículo 7. Principios generales."
+    ]
+  ],
+  "929m": [
+    [
+      "BOE-A-2015-9801",
+      "title2",
+      "art-4",
+      "Artículo 4. Concesión de un suplemento de crédito en el"
     ]
   ]
 };

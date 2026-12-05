@@ -445,6 +445,12 @@ window.BOE_SEARCH_SHARDS["xx"] = {
       "title5",
       "art-24",
       "Artículo 24. Designación del órgano de evaluación y cer"
+    ],
+    [
+      "BOE-A-2015-12054",
+      "title2",
+      "art-5",
+      "Artículo 5. Obligaciones de los agentes económicos."
     ]
   ],
   "xxxii": [

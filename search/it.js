@@ -3768,5 +3768,13 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "art-2",
       "Artículo 2. Beneficiarios."
     ]
+  ],
+  "iterativo": [
+    [
+      "BOE-A-2015-9806",
+      "title3",
+      "art-15",
+      "Artículo 15. Procedimiento para la evaluación del estad"
+    ]
   ]
 };
