@@ -1031,6 +1031,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-26",
       "Art. 26. Obligaciones del Capitán."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title3",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "ambiente": [
@@ -7021,6 +7027,54 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-2",
       "Artículo 2. Exclusiones."
+    ],
+    [
+      "BOE-A-2015-8147",
+      "title2",
+      "art-28",
+      "Artículo 28. Organización interna."
+    ],
+    [
+      "BOE-A-2015-8147",
+      "title2",
+      "art-37",
+      "Artículo 37. Informe anual de transparencia."
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title4",
+      "art-37",
+      "Artículo 37. Principio general de independencia."
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title4",
+      "art-38",
+      "Artículo 38. Conflicto de intereses."
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title4",
+      "art-40",
+      "Artículo 40. Identificación y evaluación de amenazas."
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title4",
+      "art-41",
+      "Artículo 41. Aplicación de medidas de salvaguarda."
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title4",
+      "art-81",
+      "Artículo 81. Actuaciones en relación con la Comisión de"
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title6",
+      "art-135",
+      "Artículo 135. Criterios de graduación de las sanciones."
     ]
   ],
   "ampararse": [
@@ -7391,6 +7445,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-34",
       "Artículo 34. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-272",
+      "Artículo 272. Contaminación puntual de las aguas subter"
+    ],
+    [
+      "BOE-A-2020-4554",
+      "title5",
+      "art-23",
+      "Artículo 23. Normas sobre disponibilidad excepcional de"
     ]
   ],
   "ambientales": [
@@ -9587,6 +9653,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-114",
       "Artículo 114. Constatación fehaciente de hechos relacio"
+    ],
+    [
+      "BOE-A-2020-17340",
+      "title4",
+      "art-54",
+      "Artículo 54. Elaboración de pliegos-tipo de contratació"
+    ],
+    [
+      "BOE-A-2022-11589",
+      "title3",
+      "art-32",
+      "Artículo 32. Del Ministerio Fiscal."
     ]
   ],
   "ampliar": [
@@ -10351,6 +10429,54 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-11",
       "Artículo 11. Estadística oficial."
+    ],
+    [
+      "BOE-A-2022-16586",
+      "title2",
+      "art-15",
+      "Artículo 15. Modificaciones de los programas operativos"
+    ],
+    [
+      "BOE-A-2022-17476",
+      "title3",
+      "art-19",
+      "Artículo 19. Porcentaje de control y muestreo en los co"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-109",
+      "Artículo 109. Información pública para concesiones."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-272-bis",
+      "Artículo 272 bis. Valores genéricos de calidad de las a"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-53",
+      "Artículo 53. Estudio previo de niveles de exposición ra"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title9",
+      "art-105",
+      "Artículo 105. Obligaciones después de la autorización p"
+    ],
+    [
+      "BOE-A-1982-15030",
+      "title2",
+      "art-12",
+      "Artículo 12."
+    ],
+    [
+      "BOE-A-2022-21739",
+      "title5",
+      "art-16",
+      "Artículo 16. Entornos controlados de pruebas."
     ]
   ],
   "amplitud": [
@@ -10509,6 +10635,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-4",
       "Artículo 4. Investigación y datos."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-164",
+      "Artículo 164. Tarifas generales."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-226",
+      "Artículo 226."
     ]
   ],
   "ampliando": [
@@ -10949,6 +11087,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title11",
       "art-196",
       "Artículo 196. Escrito de interposición."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-195-quater",
+      "Artículo 195 quáter. Efectos jurídicos de la inscripció"
+    ],
+    [
+      "BOE-A-2015-8147",
+      "title3",
+      "art-51",
+      "Artículo 51. Colaboración administrativa."
     ]
   ],
   "ampliaciones": [
@@ -11659,6 +11809,48 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-17340",
+      "title4",
+      "art-69",
+      "Artículo 69. Ejecución del Plan de Recuperación, Transf"
+    ],
+    [
+      "BOE-A-2022-16586",
+      "title2",
+      "art-13",
+      "Artículo 13. Programas operativos resultantes de una fu"
+    ],
+    [
+      "BOE-A-2021-9176",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-9176",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-9176",
+      "title3",
+      "art-17",
+      "Artículo 17. Obligación relativa al certificado de efic"
+    ],
+    [
+      "BOE-A-2023-2628",
+      "title4",
+      "art-13",
+      "Artículo 13. Funciones del Consejo Rector."
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title6",
+      "art-117",
+      "Artículo 117. Plazo de resolución, de caducidad del pro"
     ]
   ],
   "ampliaran": [
@@ -11889,6 +12081,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
       "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
+    ],
+    [
+      "BOE-A-1982-15030",
+      "title5",
+      "art-47",
+      "Artículo 47."
     ]
   ],
   "amarillo": [
@@ -12011,6 +12209,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title8",
       "art-23-2",
       "Artículo 23. Condiciones de la circulación."
+    ],
+    [
+      "BOE-A-1982-15030",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "ampara": [
@@ -12127,6 +12331,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-193",
+      "Artículo 193. Características del aprovechamiento y det"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title8",
+      "art-355",
+      "Artículo 355. La oferta pública de adquisición de derec"
     ]
   ],
   "ampliarse": [
@@ -12417,6 +12633,30 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-26",
       "Artículo 26. Supuestos especiales de acumulación de acc"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title3",
+      "art-9",
+      "Artículo 9. Zona de policía."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title7",
+      "art-331",
+      "Artículo 331."
+    ],
+    [
+      "BOE-A-2015-8147",
+      "title2",
+      "art-21",
+      "Artículo 21. Periodo de vigencia de las incompatibilida"
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title2",
+      "art-5",
+      "Artículo 5. Información pública."
     ]
   ],
   "amortizacion": [
@@ -13375,6 +13615,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-154",
+      "Artículo 154."
     ]
   ],
   "ampliado": [
@@ -13659,6 +13905,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title13",
       "art-149",
       "Artículo 149. Nulidad."
+    ],
+    [
+      "BOE-A-2025-6004",
+      "title1",
+      "art-11",
+      "Artículo 11. Especificaciones técnicas de las emisiones"
+    ],
+    [
+      "BOE-A-2020-4554",
+      "title2",
+      "art-6",
+      "Artículo 6. Subvenciones de la E.P.E. Instituto para la"
+    ],
+    [
+      "BOE-A-2020-4554",
+      "title3",
+      "art-9",
+      "Artículo 9. Opción extraordinaria por la modalidad de p"
     ]
   ],
   "amortizar": [
@@ -13751,6 +14015,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-135",
       "Artículo 135. Rescates."
+    ],
+    [
+      "BOE-A-2014-13613",
+      "title2",
+      "art-34",
+      "Artículo 34. Cancelación de obligaciones pendientes de "
     ]
   ],
   "ambulancia": [
@@ -13875,6 +14145,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-50",
       "Artículo 50. Límites de velocidad en vías urbanas y tra"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-272",
+      "Artículo 272. Contaminación puntual de las aguas subter"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-272-ter",
+      "Artículo 272 ter. Declaración de contaminación puntual "
     ]
   ],
   "amortizaciones": [
@@ -14093,6 +14375,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-2014-13613",
+      "title1",
+      "art-13",
+      "Artículo 13. Recursos del Fondo de Financiación a Comun"
     ]
   ],
   "ampliada": [
@@ -14365,6 +14653,30 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title6",
       "art-68",
       "Artículo 68. Alcance de la protección."
+    ],
+    [
+      "BOE-A-2019-2364",
+      "title4",
+      "art-9",
+      "Artículo 9. Acciones civiles."
+    ],
+    [
+      "BOE-A-2020-17340",
+      "title4",
+      "art-62",
+      "Artículo 62. Subvenciones de concurrencia no competitiv"
+    ],
+    [
+      "BOE-A-2021-9176",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-66",
+      "Artículo 66."
     ]
   ],
   "amplio": [
@@ -14565,6 +14877,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title16",
       "art-247",
       "Artículo 247. Ejecución en conflictos colectivos."
+    ],
+    [
+      "BOE-A-1985-17303",
+      "title1",
+      "art-9",
+      "Artículo 9. Descansos y vacaciones."
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title4",
+      "art-87",
+      "Artículo 87. Estructura organizativa."
     ]
   ],
   "amparandose": [
@@ -14905,6 +15229,30 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-8",
       "Artículo 8. Suspensión de los plazos para los obligados"
+    ],
+    [
+      "BOE-A-2018-17605",
+      "title2",
+      "art-3",
+      "Artículo 3. Obligaciones de servicio público."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-242",
+      "Artículo 242. Instrucción del procedimiento de apeo y d"
+    ],
+    [
+      "BOE-A-2006-9958",
+      "title1",
+      "art-3",
+      "Artículo 3. Encomienda del servicio público de radio y "
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title2",
+      "art-8",
+      "Artículo 8. Definiciones."
     ]
   ],
   "amplie": [
@@ -15023,6 +15371,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-54",
       "Artículo 54. Modificación del apartado 2 del artículo 5"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title6",
+      "art-307",
+      "Artículo 307."
     ]
   ],
   "amortizados": [
@@ -15457,6 +15811,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title12",
       "art-128",
       "Artículo 128. Posibles medidas cautelares."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title14",
+      "art-129-bis",
+      "Artículo 129 bis. Derechos de las editoriales de public"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-50",
+      "Artículo 50."
     ]
   ],
   "amparara": [
@@ -15605,6 +15971,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-89",
       "Artículo 89. Modificación de la Ley 52/1980, de 16 de o"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-154",
+      "Artículo 154."
     ]
   ],
   "ampliatorio": [
@@ -15693,6 +16065,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-20",
       "Artículo 20."
+    ],
+    [
+      "BOE-A-2022-21739",
+      "title1",
+      "art-4",
+      "Artículo 4. Certificación del emprendimiento innovador "
     ]
   ],
   "ampararan": [
@@ -16011,6 +16389,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-11",
       "Artículo 11. Trabajo de personas menores de edad."
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title4",
+      "art-110",
+      "Artículo 110. Valoración de bienes."
+    ],
+    [
+      "BOE-A-2015-8147",
+      "title4",
+      "art-69",
+      "Artículo 69. Especialidades en materia de procedimiento"
     ]
   ],
   "amenazados": [
@@ -16097,6 +16487,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title6",
       "art-50",
       "Artículo 50. Medidas provisionales."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title7",
+      "art-326-ter",
+      "Artículo 326 ter. Valoración de daños al dominio públic"
     ]
   ],
   "amojonamiento": [
@@ -16177,6 +16573,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title8",
       "art-88",
       "Artículo 88. Deslinde."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-242-ter",
+      "Artículo 242 ter. Efectos de la aprobación del deslinde"
     ]
   ],
   "amarres": [
@@ -16469,6 +16871,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title10",
       "art-126",
       "Artículo 126. Documentación a acompañar a la solicitud."
+    ],
+    [
+      "BOE-A-2020-17340",
+      "title4",
+      "art-42",
+      "Artículo 42. Incorporaciones de crédito."
     ]
   ],
   "amateur": [
@@ -16773,6 +17181,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title9",
       "art-62",
       "Artículo 62. Sanciones."
+    ],
+    [
+      "BOE-A-2015-8147",
+      "title4",
+      "art-75",
+      "Artículo 75. Sanciones por infracciones cometidas por a"
+    ],
+    [
+      "BOE-A-2015-8147",
+      "title4",
+      "art-76",
+      "Artículo 76. Sanciones por infracciones cometidas por s"
+    ],
+    [
+      "BOE-A-2015-8147",
+      "title4",
+      "art-82",
+      "Artículo 82. Publicidad de las sanciones."
     ]
   ],
   "amparada": [
@@ -16997,6 +17423,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-114",
       "Artículo 114. Constatación fehaciente de hechos relacio"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title4",
+      "art-32",
+      "Artículo 32. Citas y reseñas e ilustración con fines ed"
+    ],
+    [
+      "BOE-A-2017-6015",
+      "title2",
+      "art-13",
+      "Artículo 13. Control del funcionamiento democrático."
     ]
   ],
   "amortizadas": [
@@ -17053,6 +17491,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-47",
       "Artículo 47. Creación de Escalas de técnicos especialis"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-153",
+      "Artículo 153. Aumento del plazo de concesión."
     ]
   ],
   "amparadas": [
@@ -17325,6 +17769,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-21",
       "Artículo 21. Procedimiento del almacenamiento público."
+    ],
+    [
+      "BOE-A-2017-6015",
+      "title2",
+      "art-13",
+      "Artículo 13. Control del funcionamiento democrático."
     ]
   ],
   "amplios": [
@@ -17679,6 +18129,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-114",
       "Artículo 114. Adición de marcadores."
+    ],
+    [
+      "BOE-A-2022-11589",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito subjetivo de aplicación."
+    ],
+    [
+      "BOE-A-2024-10237",
+      "title1",
+      "art-3",
+      "Artículo 3. Dirección General de Ordenación de la Segur"
     ]
   ],
   "amenace": [
@@ -17757,6 +18219,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title4",
+      "art-98",
+      "Artículo 98. Embargo de títulos, valores u otros activo"
     ]
   ],
   "aminoradas": [
@@ -17849,6 +18317,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-86",
       "Artículo 86. Obligaciones de su conductor."
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title6",
+      "art-128",
+      "Artículo 128. Realización de trabajos de auditoría sin "
     ]
   ],
   "amoniaco": [
@@ -18273,6 +18747,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-69",
       "Artículo 69. Modificación de la disposición adicional v"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title7",
+      "art-326-ter",
+      "Artículo 326 ter. Valoración de daños al dominio públic"
     ]
   ],
   "america": [
@@ -18329,6 +18809,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
       "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title5",
+      "art-16",
+      "Artículo 16. Estructura básica."
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title5",
+      "art-18",
+      "Artículo 18. Dirección de Cooperación con América Latin"
     ]
   ],
   "amperios": [
@@ -18461,6 +18953,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-14",
       "Artículo 14. Procedimiento en el ámbito administrativo."
+    ],
+    [
+      "BOE-A-1996-4447",
+      "title3",
+      "art-36",
+      "Artículo 36. Situaciones asimiladas a la de alta."
     ]
   ],
   "amplias": [
@@ -18927,6 +19425,108 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-43",
       "Artículo 43. Modificación de la Ley 13/1996, de 30 de d"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-277",
+      "Artículo 277. Información sobre las zonas húmedas de do"
+    ],
+    [
+      "BOE-A-2015-8147",
+      "title2",
+      "art-5",
+      "Artículo 5. Informe de auditoría de cuentas anuales."
+    ],
+    [
+      "BOE-A-2015-8147",
+      "title2",
+      "art-15",
+      "Artículo 15. Identificación de amenazas y adopción de m"
+    ],
+    [
+      "BOE-A-2015-8147",
+      "title2",
+      "art-21",
+      "Artículo 21. Periodo de vigencia de las incompatibilida"
+    ],
+    [
+      "BOE-A-2015-8147",
+      "title2",
+      "art-41",
+      "Artículo 41. Honorarios y transparencia."
+    ],
+    [
+      "BOE-A-2015-8147",
+      "title4",
+      "art-73",
+      "Artículo 73. Infracciones graves."
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title4",
+      "art-37",
+      "Artículo 37. Principio general de independencia."
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title4",
+      "art-39",
+      "Artículo 39. Amenazas a la independencia."
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title4",
+      "art-40",
+      "Artículo 40. Identificación y evaluación de amenazas."
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title4",
+      "art-41",
+      "Artículo 41. Aplicación de medidas de salvaguarda."
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title4",
+      "art-42",
+      "Artículo 42. Documentación."
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title4",
+      "art-44",
+      "Artículo 44. Interés significativo directo."
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title4",
+      "art-80",
+      "Artículo 80. Obligaciones respecto a la Comisión de Aud"
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title4",
+      "art-81",
+      "Artículo 81. Actuaciones en relación con la Comisión de"
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title4",
+      "art-82",
+      "Artículo 82. Proceso de selección de nombramiento de au"
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title4",
+      "art-86",
+      "Artículo 86. Honorarios y transparencia."
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title6",
+      "art-125",
+      "Artículo 125. Negativa o resistencia a la actuación de "
     ]
   ],
   "amparan": [
@@ -18999,6 +19599,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title27",
       "art-1287",
       "Artículo 1287."
+    ],
+    [
+      "BOE-A-2015-8147",
+      "title2",
+      "art-5",
+      "Artículo 5. Informe de auditoría de cuentas anuales."
     ]
   ],
   "ambigua": [
@@ -19623,6 +20229,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-41",
       "Artículo 41. Protección contra las vejaciones leves."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-49",
+      "Artículo 49."
     ]
   ],
   "amarilla": [
@@ -19845,6 +20457,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title24",
       "art-20-4",
       "Artículo 20. Perímetros de protección."
+    ],
+    [
+      "BOE-A-2020-17340",
+      "title4",
+      "art-63",
+      "Artículo 63. Justificación de la aplicación de las subv"
     ]
   ],
   "amarillenta": [
@@ -20139,6 +20757,38 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ]
+  ],
+  "amortizarlas": [
+    [
+      "BOE-A-1980-23778",
+      "title1",
+      "articulo-octavo",
+      "Artículo octavo."
+    ]
+  ],
+  "american": [
+    [
+      "BOE-A-2018-5890",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "amonedadas": [
+    [
+      "BOE-A-2023-2628",
+      "title3",
+      "art-4",
+      "Artículo 4. Funciones y competencias."
+    ]
+  ],
+  "amojonada": [
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-242-bis",
+      "Artículo 242 bis. Proyecto de deslinde y resolución del"
     ]
   ]
 };

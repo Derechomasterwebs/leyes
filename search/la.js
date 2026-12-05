@@ -2563,6 +2563,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-32",
       "Artículo 32. Modificación de la Ley 8/1987, de 8 de jun"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-243-quinquies",
+      "Artículo 243 quinquies. Zonificación de los perímetros "
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title5",
+      "art-20",
+      "Artículo 20. Dirección de Alianzas para el Desarrollo S"
     ]
   ],
   "laborales": [
@@ -4897,6 +4909,24 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title5",
       "art-108",
       "Artículo 108. Adecuación a los principios rectores de l"
+    ],
+    [
+      "BOE-A-2025-6004",
+      "title1",
+      "art-9",
+      "Artículo 9. Características de los aparatos receptores "
+    ],
+    [
+      "BOE-A-2021-9176",
+      "title2",
+      "art-8",
+      "Artículo 8. Contenido de la Certificación de eficiencia"
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title4",
+      "art-61",
+      "Artículo 61. Prohibiciones posteriores a la finalizació"
     ]
   ],
   "lavado": [
@@ -6157,6 +6187,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title12",
       "art-136",
       "Artículo 136. Arbitraje y mediación."
+    ],
+    [
+      "BOE-A-2015-12301",
+      "title5",
+      "art-16",
+      "Artículo 16. Terminación del procedimiento."
+    ],
+    [
+      "BOE-A-2015-12301",
+      "title6",
+      "art-19",
+      "Artículo 19. Desarrollo del procedimiento."
     ]
   ],
   "laudos": [
@@ -6333,6 +6375,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title15",
       "art-236",
       "Artículo 236. Revisión y error judicial, competencia y "
+    ],
+    [
+      "BOE-A-2015-12301",
+      "title5",
+      "art-16",
+      "Artículo 16. Terminación del procedimiento."
     ]
   ],
   "lactancia": [
@@ -6821,6 +6869,24 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title5",
       "art-38",
       "Artículo 38. Bonificación de cuotas para trabajadores a"
+    ],
+    [
+      "BOE-A-1996-4447",
+      "title3",
+      "art-29",
+      "Artículo 29. Formas de promover las altas y bajas de lo"
+    ],
+    [
+      "BOE-A-1996-4447",
+      "title3",
+      "art-45",
+      "Artículo 45. En el Régimen Especial Agrario."
+    ],
+    [
+      "BOE-A-2009-20652",
+      "title1",
+      "art-4",
+      "Artículo 4. Cómputo del tiempo trabajado."
     ]
   ],
   "lactante": [
@@ -8013,6 +8079,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title4",
       "art-73",
       "Artículo 73. Obligación de los demás conductores de fac"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-126-bis",
+      "Artículo 126 bis. Condiciones para garantizar la contin"
     ]
   ],
   "lacustre": [
@@ -8063,6 +8135,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-9",
       "Artículo 9. Competencias exclusivas."
+    ],
+    [
+      "BOE-A-1979-30177",
+      "title2",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-1982-15030",
+      "title2",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "laica": [
@@ -8277,6 +8361,96 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-13",
       "Artículo 13. Entorno profesional, laboral y deportivo d"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title3",
+      "art-2-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title3",
+      "art-12",
+      "Artículo 12."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title3",
+      "art-14",
+      "Artículo 14."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-55",
+      "Artículo 55. Navegación."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-56",
+      "Artículo 56. Establecimiento de embarcaderos, rampas, c"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-62",
+      "Artículo 62."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-64",
+      "Artículo 64."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-66",
+      "Artículo 66."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-240",
+      "Artículo 240. Cuestiones generales."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-240-bis",
+      "Artículo 240 bis. Inventario de cauces públicos y lagos"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-240-ter",
+      "Artículo 240 ter. Delimitación cartográfica del dominio"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-243",
+      "Artículo 243."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-244-bis",
+      "Artículo 244 bis. Reservas hidrológicas. Concepto y tip"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-260-bis",
+      "Artículo 260 bis. Control de la contaminación por almac"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title6",
+      "art-284",
+      "Artículo 284. Canon de utilización del dominio público "
     ]
   ],
   "lagunas": [
@@ -8423,6 +8597,90 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title17",
       "art-408",
       "Artículo 408."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title3",
+      "art-2-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title3",
+      "art-12",
+      "Artículo 12."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title3",
+      "art-14",
+      "Artículo 14."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-19",
+      "Artículo 19."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-55",
+      "Artículo 55. Navegación."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-56",
+      "Artículo 56. Establecimiento de embarcaderos, rampas, c"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-62",
+      "Artículo 62."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-64",
+      "Artículo 64."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-66",
+      "Artículo 66."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-240",
+      "Artículo 240. Cuestiones generales."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-240-bis",
+      "Artículo 240 bis. Inventario de cauces públicos y lagos"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-240-ter",
+      "Artículo 240 ter. Delimitación cartográfica del dominio"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-243",
+      "Artículo 243."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title6",
+      "art-284",
+      "Artículo 284. Canon de utilización del dominio público "
     ]
   ],
   "laboratorio": [
@@ -9477,6 +9735,30 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title14",
       "art-334",
       "Artículo 334."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title2",
+      "art-1-bis",
+      "Artículo 1 bis. Definiciones."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-193",
+      "Artículo 193. Características del aprovechamiento y det"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-244-bis",
+      "Artículo 244 bis. Reservas hidrológicas. Concepto y tip"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-273-quater",
+      "Artículo 273 quater. Recarga artificial de acuíferos."
     ]
   ],
   "lactantes": [
@@ -9907,6 +10189,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-17",
       "Artículo 17. Agrupaciones para la utilización compartid"
+    ],
+    [
+      "BOE-A-2022-16586",
+      "title2",
+      "art-11",
+      "Artículo 11. Normas específicas sobre inversiones en ac"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title3",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "laicos": [
@@ -9971,6 +10265,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-21",
       "Artículo 21. Acreditación de los requisitos."
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title4",
+      "art-57",
+      "Artículo 57. Relaciones con posibles efectos o influenc"
     ]
   ],
   "lamina": [
@@ -10015,6 +10315,24 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title31",
       "art-37-7",
       "Artículo 37. Condicionado particular para extracción de"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title3",
+      "art-9",
+      "Artículo 9. Zona de policía."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-52",
+      "Artículo 52. Declaración responsable en usos que no exc"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title6",
+      "art-285",
+      "Artículo 285. Ocupación y utilización de los bienes del"
     ]
   ],
   "lateral": [
@@ -10197,6 +10515,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-10",
       "Artículo 10. Modificación de las Leyes 20/1991, de 7 de"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title2",
+      "art-1-bis",
+      "Artículo 1 bis. Definiciones."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-126-bis",
+      "Artículo 126 bis. Condiciones para garantizar la contin"
     ]
   ],
   "laminados": [
@@ -10423,6 +10753,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-43",
+      "Artículo 43. Documentación adicional."
     ]
   ],
   "largas": [
@@ -11007,6 +11343,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title20",
       "art-532",
       "Artículo 532."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-243-quinquies",
+      "Artículo 243 quinquies. Zonificación de los perímetros "
     ]
   ],
   "latentes": [
@@ -11053,6 +11395,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
       "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title5",
+      "art-16",
+      "Artículo 16. Estructura básica."
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title5",
+      "art-18",
+      "Artículo 18. Dirección de Cooperación con América Latin"
     ]
   ],
   "lacteo": [
@@ -11207,6 +11561,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title4",
       "art-39",
       "Artículo 39. Confirmación de la enfermedad."
+    ],
+    [
+      "BOE-A-1996-4447",
+      "title3",
+      "art-36",
+      "Artículo 36. Situaciones asimiladas a la de alta."
     ]
   ],
   "lastre": [
@@ -11287,6 +11647,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title5",
       "art-50",
       "Artículo 50. Importe de los avales del Estado."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-69",
+      "Artículo 69."
     ]
   ],
   "largar": [
@@ -11327,6 +11693,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title9",
       "art-42",
       "Artículo 42. Limitaciones a los usos en la zona de fluj"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-49-bis",
+      "Artículo 49 bis. Orden de preferencia de usos privativo"
     ]
   ],
   "lambert": [
@@ -11473,6 +11845,24 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title41",
       "art-32-11",
       "Artículo 32. Reservas hidrológicas."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-244-bis",
+      "Artículo 244 bis. Reservas hidrológicas. Concepto y tip"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-244-quater",
+      "Artículo 244 quáter. Protección de las reservas."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-244-sexies",
+      "Artículo 244 sexies. Catálogo Nacional de Reservas Hidr"
     ]
   ],
   "largado": [
@@ -12147,6 +12537,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-20",
       "Artículo 20. Liberación de animales acuáticos silvestre"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title2",
+      "art-1-bis",
+      "Artículo 1 bis. Definiciones."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-193",
+      "Artículo 193. Características del aprovechamiento y det"
     ]
   ],
   "lanos": [
@@ -12187,6 +12589,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title21",
       "art-10-11",
       "Artículo 10. Definición del régimen de caudales ecológi"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title3",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "lancara": [
@@ -12547,6 +12955,14 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ]
+  ],
+  "laliga": [
+    [
+      "BOE-A-2020-4554",
+      "title5",
+      "art-26",
+      "Artículo 26. Creación de la Fundación España Deporte Gl"
     ]
   ]
 };

@@ -19,6 +19,12 @@ window.BOE_SEARCH_SHARDS["ox"] = {
       "title25",
       "art-12-5",
       "Artículo 12. Calidad de las aguas desembalsadas."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-49-quater",
+      "Artículo 49 quáter. Mantenimiento del régimen de caudal"
     ]
   ],
   "oxodegradable": [

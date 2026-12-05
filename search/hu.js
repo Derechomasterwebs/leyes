@@ -3795,6 +3795,36 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-9",
       "Artículo 9. Investigación epidemiológica de los brotes "
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title2",
+      "art-1-bis",
+      "Artículo 1 bis. Definiciones."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title9",
+      "art-358",
+      "Artículo 358. Clasificación de las presas y embalses."
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title9",
+      "art-103",
+      "Artículo 103. Tratamiento de las interferencias peligro"
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title2",
+      "art-2",
+      "Artículo 2. Objeto y fines."
+    ],
+    [
+      "BOE-A-2015-8147",
+      "title3",
+      "art-52",
+      "Artículo 52. Control de la actividad de auditoría de cu"
     ]
   ],
   "hundimiento": [
@@ -8859,6 +8889,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title8",
       "art-180",
       "Artículo 180. Medidas cautelares."
+    ],
+    [
+      "BOE-A-1996-4447",
+      "title3",
+      "art-35",
+      "Artículo 35. Efectos especiales de las altas y bajas de"
     ]
   ],
   "huespedes": [
@@ -9233,6 +9269,96 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-6",
       "Artículo 6. Reglas de comportamiento del militar."
+    ],
+    [
+      "BOE-A-2024-10237",
+      "title1",
+      "art-5",
+      "Artículo 5. Secretaría de Estado de Migraciones."
+    ],
+    [
+      "BOE-A-2024-10237",
+      "title1",
+      "art-7",
+      "Artículo 7. Dirección General de Atención Humanitaria y"
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title2",
+      "art-2",
+      "Artículo 2. Objeto y fines."
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title3",
+      "art-5",
+      "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title4",
+      "art-8",
+      "Artículo 8. Principios."
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title5",
+      "art-13",
+      "Artículo 13. La Dirección."
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title5",
+      "art-15",
+      "Artículo 15. El Consejo Asesor."
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title5",
+      "art-16",
+      "Artículo 16. Estructura básica."
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title5",
+      "art-18",
+      "Artículo 18. Dirección de Cooperación con América Latin"
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title5",
+      "art-19",
+      "Artículo 19. Dirección de Cooperación con África, Mundo"
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title5",
+      "art-22",
+      "Artículo 22. Dirección de Acción Humanitaria."
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title5",
+      "art-26",
+      "Artículo 26. Subdirección de Estrategia, Seguimiento y "
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title5",
+      "art-28",
+      "Artículo 28. Oficinas de la Cooperación Española con fu"
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title6",
+      "art-36",
+      "Artículo 36. Gestión orientada a resultados."
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title7",
+      "art-45",
+      "Artículo 45. Carrera profesional y promoción."
     ]
   ],
   "huelgas": [
@@ -9429,6 +9555,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title6",
       "art-96",
       "Artículo 96. Preparación y actuación en operaciones de "
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title5",
+      "art-16",
+      "Artículo 16. Estructura básica."
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title5",
+      "art-22",
+      "Artículo 22. Dirección de Acción Humanitaria."
     ]
   ],
   "huevos": [
@@ -9651,6 +9789,24 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-13",
       "Artículo 13. La acción humanitaria."
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title2",
+      "art-2",
+      "Artículo 2. Objeto y fines."
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title5",
+      "art-16",
+      "Artículo 16. Estructura básica."
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title5",
+      "art-22",
+      "Artículo 22. Dirección de Acción Humanitaria."
     ]
   ],
   "humanitario": [
@@ -9815,6 +9971,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-2",
       "Artículo 2. Exclusiones."
+    ],
+    [
+      "BOE-A-2020-17340",
+      "title4",
+      "art-60",
+      "Artículo 60. Requisitos para la tramitación de subvenci"
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title5",
+      "art-22",
+      "Artículo 22. Dirección de Acción Humanitaria."
     ]
   ],
   "humanidad": [
@@ -10111,6 +10279,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title28",
       "art-11-10",
       "Artículo 11. Requerimientos hídricos de zonas húmedas."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title2",
+      "art-1-bis",
+      "Artículo 1 bis. Definiciones."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-49-quater",
+      "Artículo 49 quáter. Mantenimiento del régimen de caudal"
     ]
   ],
   "huerfanos": [
@@ -10667,6 +10847,60 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title28",
       "art-11-10",
       "Artículo 11. Requerimientos hídricos de zonas húmedas."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-240",
+      "Artículo 240. Cuestiones generales."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-275",
+      "Artículo 275."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-276",
+      "Artículo 276. Coordinación con el Inventario Español de"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-277",
+      "Artículo 277. Información sobre las zonas húmedas de do"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-278",
+      "Artículo 278. Perímetros de protección de las zonas húm"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-279",
+      "Artículo 279. Regulación de las actividades en las zona"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-280",
+      "Artículo 280. Protección de las zonas húmedas."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-281",
+      "Artículo 281."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-282",
+      "Artículo 282."
     ]
   ],
   "huerfano": [
@@ -10815,6 +11049,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-15",
       "Artículo 15. Personas beneficiarias en caso de fallecim"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title4",
+      "art-37-bis",
+      "Artículo 37 bis. Obras huérfanas."
+    ],
+    [
+      "BOE-A-2024-6087",
+      "title1",
+      "art-4",
+      "Artículo 4. Dirección General de Derechos Culturales."
     ]
   ],
   "huertos": [
@@ -11337,6 +11583,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-11589",
+      "title2",
+      "art-6",
+      "Artículo 6. Definiciones."
     ]
   ],
   "huertas": [
@@ -11437,6 +11689,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-5",
       "Artículo 5. Acceso a las Oficinas."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-80",
+      "Artículo 80. Autorización para la extracción de áridos."
     ]
   ],
   "hules": [
@@ -11649,6 +11907,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-15",
       "Artículo 15. Personas beneficiarias en caso de fallecim"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title4",
+      "art-37-bis",
+      "Artículo 37 bis. Obras huérfanas."
     ]
   ],
   "humeda": [
@@ -11669,6 +11933,24 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-5",
       "Artículo 5. Efectos de la inclusión y exclusión."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-278",
+      "Artículo 278. Perímetros de protección de las zonas húm"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-279",
+      "Artículo 279. Regulación de las actividades en las zona"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-282",
+      "Artículo 282."
     ]
   ],
   "humedal": [
@@ -11683,6 +11965,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title15",
       "art-13-10",
       "Artículo 13. Asignación de recursos para usos y demanda"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-273-quater",
+      "Artículo 273 quater. Recarga artificial de acuíferos."
     ]
   ],
   "hubie": [
@@ -11759,6 +12047,24 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title22",
       "art-32-3",
       "Artículo 32. Normas específicas para el otorgamiento de"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-193",
+      "Artículo 193. Características del aprovechamiento y det"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-196",
+      "Artículo 196. Catálogo de Aguas Privadas."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-244-sexies",
+      "Artículo 244 sexies. Catálogo Nacional de Reservas Hidr"
     ]
   ],
   "huesna": [

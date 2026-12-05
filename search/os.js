@@ -817,6 +817,90 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "art-32",
       "Artículo 32. Modificación de la Ley 8/1987, de 8 de jun"
+    ],
+    [
+      "BOE-A-2019-2364",
+      "title4",
+      "art-9",
+      "Artículo 9. Acciones civiles."
+    ],
+    [
+      "BOE-A-1996-4447",
+      "title3",
+      "art-47",
+      "Artículo 47. En el Régimen Especial de los Trabajadores"
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title2",
+      "art-39",
+      "Artículo 39. Procedencia e inicio de la deducción."
+    ],
+    [
+      "BOE-A-2009-20160",
+      "title2",
+      "art-5",
+      "Artículo 5. De la presidencia."
+    ],
+    [
+      "BOE-A-2009-20890",
+      "title1",
+      "art-4",
+      "Artículo 4. Presidencia."
+    ],
+    [
+      "BOE-A-2007-17281",
+      "title2",
+      "art-5",
+      "Artículo 5. Presidencia."
+    ],
+    [
+      "BOE-A-2006-625",
+      "title2",
+      "art-5",
+      "Artículo 5. De la presidencia."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-179",
+      "Artículo 179."
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-29",
+      "Artículo 29. Títulos habilitantes para el uso privativo"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-38",
+      "Artículo 38. Procedimiento de licitación."
+    ],
+    [
+      "BOE-A-1991-7354",
+      "title2",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title5",
+      "art-10",
+      "Artículo 10. La Presidencia."
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title5",
+      "art-28",
+      "Artículo 28. Oficinas de la Cooperación Española con fu"
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title5",
+      "art-29",
+      "Artículo 29. Centros Culturales y Centros de Formación."
     ]
   ],
   "ostenten": [
@@ -3107,6 +3191,66 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title6",
       "art-111",
       "Artículo 111."
+    ],
+    [
+      "BOE-A-2023-2628",
+      "title4",
+      "art-11",
+      "Artículo 11. Composición del Consejo Rector."
+    ],
+    [
+      "BOE-A-2023-2628",
+      "title4",
+      "art-18",
+      "Artículo 18. Funciones de la persona titular de la Dire"
+    ],
+    [
+      "BOE-A-2006-9958",
+      "title2",
+      "art-11",
+      "Artículo 11. Elección."
+    ],
+    [
+      "BOE-A-2006-9958",
+      "title2",
+      "art-19",
+      "Artículo 19. Carácter ejecutivo de sus funciones."
+    ],
+    [
+      "BOE-A-2006-9958",
+      "title2",
+      "art-20",
+      "Artículo 20. Competencia y funciones."
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title5",
+      "art-12",
+      "Artículo 12. La Comisión Permanente."
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title5",
+      "art-15",
+      "Artículo 15. El Consejo Asesor."
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title5",
+      "art-28",
+      "Artículo 28. Oficinas de la Cooperación Española con fu"
+    ],
+    [
+      "BOE-A-2015-8147",
+      "title3",
+      "art-57",
+      "Artículo 57. El Presidente."
+    ],
+    [
+      "BOE-A-2010-16131",
+      "title2",
+      "art-10",
+      "Artículo 10. Suscripción de acuerdos con organismos int"
     ]
   ],
   "oscilaciones": [
@@ -3389,6 +3533,36 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "art-2",
       "Artículo 2. Secretaría de Estado de Industria."
+    ],
+    [
+      "BOE-A-2023-2628",
+      "title4",
+      "art-12",
+      "Artículo 12. Nombramiento de vocales y Secretaría del C"
+    ],
+    [
+      "BOE-A-2015-8147",
+      "title2",
+      "art-18",
+      "Artículo 18. Incompatibilidades derivadas de situacione"
+    ],
+    [
+      "BOE-A-2015-8147",
+      "title2",
+      "art-19",
+      "Artículo 19. Incompatibilidades derivadas de situacione"
+    ],
+    [
+      "BOE-A-2015-8147",
+      "title2",
+      "art-20",
+      "Artículo 20. Incompatibilidades derivadas de situacione"
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title4",
+      "art-58",
+      "Artículo 58. Incompatibilidades derivadas de situacione"
     ]
   ],
   "ostenta": [
@@ -4021,6 +4195,72 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title8",
       "art-107",
       "Artículo 107. Hechos probados."
+    ],
+    [
+      "BOE-A-1996-4447",
+      "title3",
+      "art-46",
+      "Artículo 46. En el Régimen Especial de los Trabajadores"
+    ],
+    [
+      "BOE-A-2007-17281",
+      "title2",
+      "art-5",
+      "Artículo 5. Presidencia."
+    ],
+    [
+      "BOE-A-1979-30177",
+      "title2",
+      "art-12",
+      "Artículo 12."
+    ],
+    [
+      "BOE-A-1979-30177",
+      "title3",
+      "art-29",
+      "Artículo 29."
+    ],
+    [
+      "BOE-A-2024-10237",
+      "title1",
+      "art-10",
+      "Artículo 10. Subsecretaría de Inclusión, Seguridad Soci"
+    ],
+    [
+      "BOE-A-2024-6087",
+      "title1",
+      "art-1",
+      "Artículo 1. Organización general del departamento."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title8",
+      "art-355",
+      "Artículo 355. La oferta pública de adquisición de derec"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title7",
+      "art-76",
+      "Artículo 76. Autorización de la cesión."
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title7",
+      "art-84",
+      "Artículo 84. Autorización de negocios jurídicos para la"
+    ],
+    [
+      "BOE-A-1982-15030",
+      "title3",
+      "art-23",
+      "Artículo 23."
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title2",
+      "art-4",
+      "Artículo 4. Colaboración administrativa."
     ]
   ],
   "ostentan": [
@@ -4341,6 +4581,36 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title7",
       "art-79",
       "Artículo 79. Régimen aplicable para la adopción de medi"
+    ],
+    [
+      "BOE-A-1979-30177",
+      "title2",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-2024-10237",
+      "title1",
+      "art-3",
+      "Artículo 3. Dirección General de Ordenación de la Segur"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-17",
+      "Artículo 17. Instalación y operación de estaciones radi"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title7",
+      "art-81",
+      "Artículo 81. Autorización de la mutualización de derech"
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title3",
+      "art-23",
+      "Artículo 23. Inscripción de las sociedades de auditoría"
     ]
   ],
   "ostentando": [
@@ -4505,6 +4775,30 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title5",
       "art-40",
       "Artículo 40. Principios rectores."
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title4",
+      "art-104",
+      "Artículo 104. Mandamiento de anotación de embargo de bi"
+    ],
+    [
+      "BOE-A-1979-30177",
+      "title3",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-2023-2628",
+      "title4",
+      "art-18",
+      "Artículo 18. Funciones de la persona titular de la Dire"
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title5",
+      "art-10",
+      "Artículo 10. La Presidencia."
     ]
   ],
   "ostentaria": [
@@ -4535,6 +4829,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title4",
       "art-18",
       "Art. 18."
+    ],
+    [
+      "BOE-A-2022-11589",
+      "title5",
+      "art-52",
+      "Artículo 52. Autoridades competentes y procedimiento."
     ]
   ],
   "ostentadas": [
@@ -4955,6 +5255,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title3",
       "art-18",
       "Artículo 18. Comunicación por indicio."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-242-ter",
+      "Artículo 242 ter. Efectos de la aprobación del deslinde"
     ]
   ],
   "oscile": [
@@ -5093,6 +5399,22 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title7",
       "art-225",
       "Artículo 225. Deber de colaboración de los antiguos adm"
+    ]
+  ],
+  "ostento": [
+    [
+      "BOE-A-2017-6015",
+      "title4",
+      "art-26",
+      "Artículo 26. Retirada del reconocimiento."
+    ]
+  ],
+  "oscilaran": [
+    [
+      "BOE-A-1986-10638",
+      "title7",
+      "art-318",
+      "Artículo 318."
     ]
   ]
 };

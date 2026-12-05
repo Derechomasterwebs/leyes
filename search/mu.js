@@ -2941,6 +2941,72 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-59",
       "Artículo 59. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title3",
+      "art-25",
+      "Artículo 25. Compensación equitativa por copia privada."
+    ],
+    [
+      "BOE-A-1996-4447",
+      "title3",
+      "art-14",
+      "Artículo 14. Formalización del documento de asociación "
+    ],
+    [
+      "BOE-A-1996-4447",
+      "title3",
+      "art-17",
+      "Artículo 17. Comunicación de variaciones de datos."
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title2",
+      "art-1",
+      "Artículo 1. Concepto y objeto de la gestión recaudatori"
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title2",
+      "art-9",
+      "Artículo 9. Notificaciones."
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title2",
+      "art-48",
+      "Artículo 48. Preferencia de créditos."
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title3",
+      "art-67",
+      "Artículo 67. Aportaciones de las mutuas de accidentes d"
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title3",
+      "art-69",
+      "Artículo 69. Prestaciones y capitales coste de pensione"
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title3",
+      "art-71",
+      "Artículo 71. Supuestos de devolución."
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title3",
+      "art-72",
+      "Artículo 72. Aportaciones por reaseguro obligatorio."
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title3",
+      "art-73",
+      "Artículo 73. Aportaciones por reaseguro facultativo u o"
     ]
   ],
   "multa": [
@@ -8589,6 +8655,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title25",
       "art-812",
       "Artículo 812."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-52",
+      "Artículo 52. Declaración responsable en usos que no exc"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-73",
+      "Artículo 73. Plantaciones y corta de especies leñosas."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-78-bis",
+      "Artículo 78 bis. Declaración Responsable para actividad"
     ]
   ],
   "muladares": [
@@ -9183,6 +9267,30 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-7",
       "Artículo 7. Obligaciones de los importadores."
+    ],
+    [
+      "BOE-A-2022-17476",
+      "title3",
+      "art-19",
+      "Artículo 19. Porcentaje de control y muestreo en los co"
+    ],
+    [
+      "BOE-A-2021-9176",
+      "title2",
+      "art-11",
+      "Artículo 11. Control de los certificados de eficiencia "
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-259",
+      "Artículo 259. Condicionado de las autorizaciones de ver"
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title4",
+      "art-69",
+      "Artículo 69. Archivo de auditoría y documentación del t"
     ]
   ],
   "muestre": [
@@ -9383,6 +9491,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-6",
       "Artículo 6. Obligaciones de las plataformas en línea de"
+    ],
+    [
+      "BOE-A-2021-9176",
+      "title2",
+      "art-14",
+      "Artículo 14. Incentivos financieros para la mejora de l"
     ]
   ],
   "multidisciplinar": [
@@ -9637,6 +9751,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-7",
       "Artículo 7. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2022-11589",
+      "title6",
+      "art-53",
+      "Artículo 53. Información, atención y medidas de apoyo a"
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title6",
+      "art-39",
+      "Artículo 39. Gestión del conocimiento e innovación."
     ]
   ],
   "multilingues": [
@@ -9785,6 +9911,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-30-bis",
       "Artículo 30 bis. Modalidades de clasificación de varied"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title19",
+      "art-146",
+      "Artículo 146. Símbolos o indicaciones."
     ]
   ],
   "multidisciplinares": [
@@ -9853,6 +9985,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-29",
       "Artículo 29. Formación en el ámbito forense."
+    ],
+    [
+      "BOE-A-2020-17340",
+      "title1",
+      "art-4",
+      "Artículo 4. Directrices de gestión."
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title6",
+      "art-37",
+      "Artículo 37. Transformación digital, agilidad y trabajo"
     ]
   ],
   "mundial": [
@@ -10473,6 +10617,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title14",
       "art-174",
       "Artículo 174. La Oficina Española como Administración d"
+    ],
+    [
+      "BOE-A-2022-21739",
+      "title8",
+      "art-25",
+      "Artículo 25. Foro Nacional de Empresas Emergentes."
     ]
   ],
   "musicales": [
@@ -10661,6 +10811,150 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-16",
       "Artículo 16. Jornada de trabajo."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title3",
+      "art-10",
+      "Artículo 10. Obras y títulos originales."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title3",
+      "art-11",
+      "Artículo 11. Obras derivadas."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title3",
+      "art-20",
+      "Artículo 20. Comunicación pública."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title4",
+      "art-28",
+      "Artículo 28. Duración y cómputo de las obras en colabor"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title4",
+      "art-32",
+      "Artículo 32. Citas y reseñas e ilustración con fines ed"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title4",
+      "art-38",
+      "Artículo 38. Actos oficiales y ceremonias religiosas."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title6",
+      "art-71",
+      "Artículo 71. Contrato de edición musical."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title6",
+      "art-83",
+      "Artículo 83. Ejecución pública de composiciones musical"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title7",
+      "art-87",
+      "Artículo 87. Autores"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-158",
+      "Artículo 158. Revocación total o parcial del contrato d"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-166",
+      "Artículo 166. Excepciones."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-170",
+      "Artículo 170. Disposiciones generales."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-171",
+      "Artículo 171. Capacidad para tramitar autorizaciones mu"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-172",
+      "Artículo 172. Acuerdos de representación con otra entid"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-173",
+      "Artículo 173. Obligación de representación."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-179",
+      "Artículo 179. Recaudación y facturación."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-180",
+      "Artículo 180. Reparto y pago."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-183",
+      "Artículo 183. Información facilitada previa solicitud."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-184",
+      "Artículo 184. Exactitud de la información sobre los rep"
+    ],
+    [
+      "BOE-A-1996-4447",
+      "title3",
+      "art-10",
+      "Artículo 10. Concepto de empresario en la Seguridad Soc"
+    ],
+    [
+      "BOE-A-1985-17303",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2024-6087",
+      "title1",
+      "art-5-bis",
+      "Artículo 5 bis. Dirección General de Artes Escénicas y "
+    ],
+    [
+      "BOE-A-2015-12301",
+      "title7",
+      "art-20",
+      "Artículo 20. Solicitud de determinación de tarifas."
+    ],
+    [
+      "BOE-A-2015-12301",
+      "title7",
+      "art-21",
+      "Artículo 21. Inicio del procedimiento."
     ]
   ],
   "mutuo": [
@@ -11527,6 +11821,42 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-61",
       "Artículo 61. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title6",
+      "art-80",
+      "Artículo 80. Ejecución del contrato."
+    ],
+    [
+      "BOE-A-1985-17303",
+      "title1",
+      "art-9",
+      "Artículo 9. Descansos y vacaciones."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title8",
+      "art-345",
+      "Artículo 345. Objeto del contrato de cesión y compensac"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title8",
+      "art-94",
+      "Artículo 94. Extinción de los títulos habilitantes para"
+    ],
+    [
+      "BOE-A-2006-9958",
+      "title1",
+      "art-3",
+      "Artículo 3. Encomienda del servicio público de radio y "
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title4",
+      "art-8",
+      "Artículo 8. Principios."
     ]
   ],
   "multiplicar": [
@@ -12273,6 +12603,30 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-29",
       "Artículo 29. Tasa de seguridad del transporte ferroviar"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title6",
+      "art-291",
+      "Artículo 291. Importe del canon de control de vertidos."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title7",
+      "art-326-bis",
+      "Artículo 326 bis. Valoración de daños al dominio públic"
+    ],
+    [
+      "BOE-A-1991-6824",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
+    ],
+    [
+      "BOE-A-2025-5409",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "multiples": [
@@ -12851,6 +13205,66 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-31",
       "Artículo 31. Reivindicación de la prioridad."
+    ],
+    [
+      "BOE-A-2025-6004",
+      "title1",
+      "art-3",
+      "Artículo 3. Explotación de los múltiples digitales de l"
+    ],
+    [
+      "BOE-A-2025-6004",
+      "title1",
+      "art-4",
+      "Artículo 4. Utilización de canales radioeléctricos en l"
+    ],
+    [
+      "BOE-A-2025-6004",
+      "title1",
+      "art-6",
+      "Artículo 6. Regulación del proceso para la evolución te"
+    ],
+    [
+      "BOE-A-2025-6004",
+      "title1",
+      "art-7",
+      "Artículo 7. Fase 1. Distribución de los múltiples digit"
+    ],
+    [
+      "BOE-A-2025-6004",
+      "title1",
+      "art-8",
+      "Artículo 8. Fase 2. Condiciones e indicadores para su e"
+    ],
+    [
+      "BOE-A-2025-6004",
+      "title1",
+      "art-2-2",
+      "Artículo 2. Múltiples digitales."
+    ],
+    [
+      "BOE-A-2025-6004",
+      "title1",
+      "art-3-2",
+      "Artículo 3. Especificaciones técnicas de los transmisor"
+    ],
+    [
+      "BOE-A-2022-11589",
+      "title3",
+      "art-34",
+      "Artículo 34. Estrategia Estatal para la Igualdad de Tra"
+    ],
+    [
+      "BOE-A-2020-4554",
+      "title5",
+      "art-23",
+      "Artículo 23. Normas sobre disponibilidad excepcional de"
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title3",
+      "art-6",
+      "Artículo 6. Modalidades e instrumentos de actuación."
     ]
   ],
   "multiple": [
@@ -13159,6 +13573,72 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-10",
       "Artículo 10. Modificación de las Leyes 20/1991, de 7 de"
+    ],
+    [
+      "BOE-A-2025-6004",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2025-6004",
+      "title1",
+      "art-3",
+      "Artículo 3. Explotación de los múltiples digitales de l"
+    ],
+    [
+      "BOE-A-2025-6004",
+      "title1",
+      "art-5",
+      "Artículo 5. Número de canales de televisión en cada múl"
+    ],
+    [
+      "BOE-A-2025-6004",
+      "title1",
+      "art-6",
+      "Artículo 6. Regulación del proceso para la evolución te"
+    ],
+    [
+      "BOE-A-2025-6004",
+      "title1",
+      "art-7",
+      "Artículo 7. Fase 1. Distribución de los múltiples digit"
+    ],
+    [
+      "BOE-A-2025-6004",
+      "title1",
+      "art-2-2",
+      "Artículo 2. Múltiples digitales."
+    ],
+    [
+      "BOE-A-1996-4447",
+      "title3",
+      "art-7",
+      "Artículo 7. El alta en los Regímenes del sistema de la "
+    ],
+    [
+      "BOE-A-2022-11589",
+      "title2",
+      "art-4",
+      "Artículo 4. El derecho a la igualdad de trato y no disc"
+    ],
+    [
+      "BOE-A-2022-11589",
+      "title2",
+      "art-6",
+      "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2022-11589",
+      "title2",
+      "art-16",
+      "Artículo 16. Derecho a la igualdad de trato y no discri"
+    ],
+    [
+      "BOE-A-2022-11589",
+      "title5",
+      "art-47",
+      "Artículo 47. Infracciones."
     ]
   ],
   "muerte": [
@@ -14543,6 +15023,30 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 40/1998, de 9 de dic"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title3",
+      "art-9",
+      "Artículo 9. Registro Público de Concesiones."
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title7",
+      "art-80",
+      "Artículo 80. Concepto y ámbito objetivo."
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title7",
+      "art-81",
+      "Artículo 81. Autorización de la mutualización de derech"
+    ],
+    [
+      "BOE-A-2020-4554",
+      "title5",
+      "art-23",
+      "Artículo 23. Normas sobre disponibilidad excepcional de"
     ]
   ],
   "mujer": [
@@ -17039,6 +17543,48 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-22",
       "Artículo 22. Tasa de aproximación."
+    ],
+    [
+      "BOE-A-2024-10237",
+      "title1",
+      "art-11",
+      "Artículo 11. Secretaría General Técnica."
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title3",
+      "art-5",
+      "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title3",
+      "art-6",
+      "Artículo 6. Modalidades e instrumentos de actuación."
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title5",
+      "art-16",
+      "Artículo 16. Estructura básica."
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title5",
+      "art-17",
+      "Artículo 17. Dirección de Cooperación Sectorial, Europe"
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title5",
+      "art-18",
+      "Artículo 18. Dirección de Cooperación con América Latin"
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title5",
+      "art-19",
+      "Artículo 19. Dirección de Cooperación con África, Mundo"
     ]
   ],
   "multimodal": [
@@ -18149,6 +18695,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title16",
       "art-396",
       "Artículo 396."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title2",
+      "art-1-bis",
+      "Artículo 1 bis. Definiciones."
     ]
   ],
   "multilaterales": [
@@ -19039,6 +19591,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-13",
       "Artículo 13. Prevención y sensibilización en la Adminis"
+    ],
+    [
+      "BOE-A-2014-13613",
+      "title1",
+      "art-4",
+      "Artículo 4. Principio de garantía de los recursos."
+    ],
+    [
+      "BOE-A-2022-11589",
+      "title2",
+      "art-7",
+      "Artículo 7. Interpretación."
     ]
   ],
   "mutualidades": [
@@ -19725,6 +20289,30 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-71",
       "Artículo 71. Modificación de la Ley 30/1995, de 8 de no"
+    ],
+    [
+      "BOE-A-1979-30177",
+      "title2",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-1982-15030",
+      "title2",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-2020-4554",
+      "title1",
+      "art-3",
+      "Artículo 3. Autónomos y pymes arrendatarios a efectos d"
+    ],
+    [
+      "BOE-A-2020-4554",
+      "title5",
+      "art-23",
+      "Artículo 23. Normas sobre disponibilidad excepcional de"
     ]
   ],
   "mutuamente": [
@@ -19985,6 +20573,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-30",
       "Artículo 30. Procesos acumulables."
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-53",
+      "Artículo 53. Estudio previo de niveles de exposición ra"
+    ],
+    [
+      "BOE-A-2015-12301",
+      "title7",
+      "art-20",
+      "Artículo 20. Solicitud de determinación de tarifas."
     ]
   ],
   "mutua": [
@@ -21243,6 +21843,66 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-85",
       "Artículo 85. Integración en el Cuerpo de Profesores de "
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-170",
+      "Artículo 170. Disposiciones generales."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-174",
+      "Artículo 174. Tarifas."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-179",
+      "Artículo 179. Recaudación y facturación."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-183",
+      "Artículo 183. Información facilitada previa solicitud."
+    ],
+    [
+      "BOE-A-1985-17303",
+      "title1",
+      "art-5",
+      "Artículo 5. Duración y modalidades del contrato de trab"
+    ],
+    [
+      "BOE-A-1985-17303",
+      "title1",
+      "art-12",
+      "Artículo 12."
+    ],
+    [
+      "BOE-A-2024-6087",
+      "title1",
+      "art-1",
+      "Artículo 1. Organización general del departamento."
+    ],
+    [
+      "BOE-A-2024-6087",
+      "title1",
+      "art-2",
+      "Artículo 2. Secretaría de Estado de Cultura."
+    ],
+    [
+      "BOE-A-2024-6087",
+      "title1",
+      "art-5-bis",
+      "Artículo 5 bis. Dirección General de Artes Escénicas y "
+    ],
+    [
+      "BOE-A-1982-15030",
+      "title2",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "multilateralidad": [
@@ -21607,6 +22267,54 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-26",
       "Artículo 26. Requisitos de acceso de los deportistas de"
+    ],
+    [
+      "BOE-A-2018-17605",
+      "title2",
+      "art-3",
+      "Artículo 3. Obligaciones de servicio público."
+    ],
+    [
+      "BOE-A-2006-9958",
+      "title2",
+      "art-23",
+      "Artículo 23. El Consejo Asesor."
+    ],
+    [
+      "BOE-A-2022-21739",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos generales."
+    ],
+    [
+      "BOE-A-2022-21739",
+      "title6",
+      "art-17",
+      "Artículo 17. Colaboración público-privada."
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title2",
+      "art-2",
+      "Artículo 2. Objeto y fines."
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title3",
+      "art-5",
+      "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title5",
+      "art-16",
+      "Artículo 16. Estructura básica."
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title5",
+      "art-19",
+      "Artículo 19. Dirección de Cooperación con África, Mundo"
     ]
   ],
   "multiplex": [
@@ -23005,6 +23713,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-26",
       "Artículo 26. Marcas fiscales."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title7",
+      "art-326-bis",
+      "Artículo 326 bis. Valoración de daños al dominio públic"
+    ],
+    [
+      "BOE-A-2020-4554",
+      "title5",
+      "art-23",
+      "Artículo 23. Normas sobre disponibilidad excepcional de"
     ]
   ],
   "multiplo": [
@@ -23111,6 +23831,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-23",
       "Artículo 23. Condiciones básicas de accesibilidad y no "
+    ],
+    [
+      "BOE-A-2018-17605",
+      "title2",
+      "art-3",
+      "Artículo 3. Obligaciones de servicio público."
+    ],
+    [
+      "BOE-A-2006-9958",
+      "title1",
+      "art-3",
+      "Artículo 3. Encomienda del servicio público de radio y "
     ]
   ],
   "murales": [
@@ -23355,6 +24087,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-149",
       "Artículo 149. Módulo de riesgo de suscripción del segur"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title6",
+      "art-291",
+      "Artículo 291. Importe del canon de control de vertidos."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title7",
+      "art-326-bis",
+      "Artículo 326 bis. Valoración de daños al dominio públic"
     ]
   ],
   "mutilacion": [
@@ -23501,6 +24245,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-22",
       "Artículo 22. Detección de casos de mutilación genital f"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title9",
+      "art-113",
+      "Artículo 113. Derechos morales."
     ]
   ],
   "mutualismo": [
@@ -23791,6 +24541,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title42",
       "art-1924",
       "Artículo 1924."
+    ],
+    [
+      "BOE-A-2020-4554",
+      "title5",
+      "art-23",
+      "Artículo 23. Normas sobre disponibilidad excepcional de"
     ]
   ],
   "multisectoriales": [
@@ -24301,6 +25057,66 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title4",
+      "art-28",
+      "Artículo 28. Duración y cómputo de las obras en colabor"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title6",
+      "art-71",
+      "Artículo 71. Contrato de edición musical."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title6",
+      "art-74",
+      "Artículo 74. Concepto."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title6",
+      "art-83",
+      "Artículo 83. Ejecución pública de composiciones musical"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title9",
+      "art-111",
+      "Artículo 111. Representante de colectivo."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-170",
+      "Artículo 170. Disposiciones generales."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-171",
+      "Artículo 171. Capacidad para tramitar autorizaciones mu"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-179",
+      "Artículo 179. Recaudación y facturación."
+    ],
+    [
+      "BOE-A-1985-17303",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2024-6087",
+      "title1",
+      "art-5-bis",
+      "Artículo 5 bis. Dirección General de Artes Escénicas y "
     ]
   ],
   "municipalizacion": [
@@ -25169,6 +25985,36 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-56",
       "Artículo 56. Accesibilidad de la materia biológica."
+    ],
+    [
+      "BOE-A-2022-17476",
+      "title3",
+      "art-19",
+      "Artículo 19. Porcentaje de control y muestreo en los co"
+    ],
+    [
+      "BOE-A-2024-10237",
+      "title1",
+      "art-3",
+      "Artículo 3. Dirección General de Ordenación de la Segur"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-252",
+      "Artículo 252. Inspección de las autorizaciones de verti"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title7",
+      "art-326-ter",
+      "Artículo 326 ter. Valoración de daños al dominio públic"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title7",
+      "art-326-quater",
+      "Artículo 326 quáter. Normas sobre toma de muestras."
     ]
   ],
   "multimodalidad": [
@@ -26269,6 +27115,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-19",
       "Artículo 19. Modificación de la Ley 34/1998, de 7 de oc"
+    ],
+    [
+      "BOE-A-2023-10054",
+      "title1",
+      "art-6",
+      "Artículo 6. Conexión de los consumidores a una red de d"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title6",
+      "art-295",
+      "Artículo 295. Liquidaciones complementarias."
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title4",
+      "art-65",
+      "Artículo 65. Garantía financiera."
     ]
   ],
   "mueran": [
@@ -26301,6 +27165,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title25",
       "art-775",
       "Artículo 775."
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title3",
+      "art-69",
+      "Artículo 69. Prestaciones y capitales coste de pensione"
     ]
   ],
   "multiplicada": [
@@ -26541,6 +27411,60 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title8",
       "art-62",
       "Artículo 62. Resolución de filiales que formen parte de"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title3",
+      "art-9",
+      "Artículo 9. Registro Público de Concesiones."
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-37",
+      "Artículo 37. Título habilitante para el uso privativo d"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-38",
+      "Artículo 38. Procedimiento de licitación."
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title7",
+      "art-65",
+      "Artículo 65. Objeto y concepto."
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title7",
+      "art-66",
+      "Artículo 66. Autorización administrativa previa."
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title7",
+      "art-67",
+      "Artículo 67. Exclusiones comunes."
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title7",
+      "art-80",
+      "Artículo 80. Concepto y ámbito objetivo."
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title7",
+      "art-81",
+      "Artículo 81. Autorización de la mutualización de derech"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title7",
+      "art-82",
+      "Artículo 82. Revocación de la autorización de la mutual"
     ]
   ],
   "multiplos": [
@@ -26625,6 +27549,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-54",
       "Artículo 54."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title3",
+      "art-9-bis",
+      "Artículo 9 bis. Limitaciones a los usos en la zona de f"
     ]
   ],
   "muelle": [
@@ -27721,6 +28651,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-29",
       "Artículo 29. Asistencia jurídica."
+    ],
+    [
+      "BOE-A-2024-6087",
+      "title1",
+      "art-1",
+      "Artículo 1. Organización general del departamento."
+    ],
+    [
+      "BOE-A-2024-6087",
+      "title1",
+      "art-5-bis",
+      "Artículo 5 bis. Dirección General de Artes Escénicas y "
+    ],
+    [
+      "BOE-A-2023-2628",
+      "title3",
+      "art-4",
+      "Artículo 4. Funciones y competencias."
     ]
   ],
   "museografia": [
@@ -27849,6 +28797,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-2",
       "Artículo 2. Objetivos y fines."
+    ],
+    [
+      "BOE-A-2024-6087",
+      "title1",
+      "art-5",
+      "Artículo 5. Dirección General de Patrimonio Cultural y "
     ]
   ],
   "museal": [
@@ -27947,6 +28901,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-25",
       "Artículo 25. Centro Documental de la Memoria Histórica."
+    ],
+    [
+      "BOE-A-2024-6087",
+      "title1",
+      "art-5",
+      "Artículo 5. Dirección General de Patrimonio Cultural y "
     ]
   ],
   "museistico": [
@@ -27985,6 +28945,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title22",
       "art-45-2",
       "Artículo 45. Limitaciones a los usos en la zona de poli"
+    ],
+    [
+      "BOE-A-2024-6087",
+      "title1",
+      "art-5",
+      "Artículo 5. Dirección General de Patrimonio Cultural y "
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title3",
+      "art-9-bis",
+      "Artículo 9 bis. Limitaciones a los usos en la zona de f"
     ]
   ],
   "museograficos": [
@@ -28031,6 +29003,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title7",
       "art-85",
       "Artículo 85. Celebración del juicio."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-243-quinquies",
+      "Artículo 243 quinquies. Zonificación de los perímetros "
     ]
   ],
   "multiculturales": [
@@ -28489,6 +29467,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-108",
       "Artículo 108. Aplicación de otros tipos reducidos."
+    ],
+    [
+      "BOE-A-2022-16586",
+      "title6",
+      "art-29",
+      "Artículo 29. Interrupción del programa operativo y efec"
+    ],
+    [
+      "BOE-A-2017-6015",
+      "title2",
+      "art-10",
+      "Artículo 10. Puesta en el mercado y actividad principal"
+    ],
+    [
+      "BOE-A-2017-6015",
+      "title3",
+      "art-15",
+      "Artículo 15. Normas relativas a las organizaciones de p"
     ]
   ],
   "mutandis": [
@@ -28749,6 +29745,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-108",
       "Artículo 108. Aplicación de otros tipos reducidos."
+    ],
+    [
+      "BOE-A-2022-16586",
+      "title6",
+      "art-29",
+      "Artículo 29. Interrupción del programa operativo y efec"
+    ],
+    [
+      "BOE-A-2017-6015",
+      "title2",
+      "art-10",
+      "Artículo 10. Puesta en el mercado y actividad principal"
+    ],
+    [
+      "BOE-A-2017-6015",
+      "title3",
+      "art-15",
+      "Artículo 15. Normas relativas a las organizaciones de p"
     ]
   ],
   "muestrear": [
@@ -28789,6 +29803,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-33",
       "Artículo 33."
+    ],
+    [
+      "BOE-A-2022-17476",
+      "title1",
+      "art-4",
+      "Artículo 4. Beneficiarios."
     ]
   ],
   "multidivisa": [
@@ -28825,6 +29845,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-5",
       "Artículo 5. Dirección General de Financiación Internaci"
+    ],
+    [
+      "BOE-A-2010-16131",
+      "title1",
+      "art-2",
+      "Artículo 2. Líneas de actuación y operaciones financiab"
     ]
   ],
   "multinacionales": [
@@ -28875,6 +29901,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-3",
       "Artículo 3. Misiones."
+    ],
+    [
+      "BOE-A-2008-3868",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones y ámbito."
     ]
   ],
   "muflon": [
@@ -29699,6 +30731,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-87",
       "Artículo 87. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-53",
+      "Artículo 53. Estudio previo de niveles de exposición ra"
     ]
   ],
   "multiprovincial": [
@@ -29959,6 +30997,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-15",
       "Artículo 15. Principios rectores y objetivos."
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title2",
+      "art-2",
+      "Artículo 2. Objeto y fines."
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title5",
+      "art-20",
+      "Artículo 20. Dirección de Alianzas para el Desarrollo S"
     ]
   ],
   "mutagenesis": [
@@ -30125,6 +31175,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title10",
       "art-126",
       "Artículo 126. Documentación a acompañar a la solicitud."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-126-ter",
+      "Artículo 126 ter. Criterios de diseño y conservación pa"
     ]
   ],
   "multicriterio": [
@@ -30477,6 +31533,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-17",
       "Artículo 17. Régimen de la representación."
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title2",
+      "art-2",
+      "Artículo 2. Objeto y fines."
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title5",
+      "art-20",
+      "Artículo 20. Dirección de Alianzas para el Desarrollo S"
     ]
   ],
   "multiprofesional": [
@@ -30705,6 +31773,150 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title14",
       "art-151",
       "Artículo 151. Ámbito de aplicación."
+    ]
+  ],
+  "multiterritoriales": [
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-158",
+      "Artículo 158. Revocación total o parcial del contrato d"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-171",
+      "Artículo 171. Capacidad para tramitar autorizaciones mu"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-172",
+      "Artículo 172. Acuerdos de representación con otra entid"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-173",
+      "Artículo 173. Obligación de representación."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-174",
+      "Artículo 174. Tarifas."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-179",
+      "Artículo 179. Recaudación y facturación."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-180",
+      "Artículo 180. Reparto y pago."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-183",
+      "Artículo 183. Información facilitada previa solicitud."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-184",
+      "Artículo 184. Exactitud de la información sobre los rep"
+    ]
+  ],
+  "multiterritorial": [
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-170",
+      "Artículo 170. Disposiciones generales."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-179",
+      "Artículo 179. Recaudación y facturación."
+    ]
+  ],
+  "multicanal": [
+    [
+      "BOE-A-2025-6004",
+      "title1",
+      "art-10",
+      "Artículo 10. Especificaciones técnicas de las emisiones"
+    ],
+    [
+      "BOE-A-2025-6004",
+      "title1",
+      "art-11",
+      "Artículo 11. Especificaciones técnicas de las emisiones"
+    ]
+  ],
+  "museografica": [
+    [
+      "BOE-A-2024-6087",
+      "title1",
+      "art-5",
+      "Artículo 5. Dirección General de Patrimonio Cultural y "
+    ]
+  ],
+  "mutualizar": [
+    [
+      "BOE-A-2017-2460",
+      "title7",
+      "art-68",
+      "Artículo 68. Requisitos."
+    ]
+  ],
+  "mutualizados": [
+    [
+      "BOE-A-2017-2460",
+      "title7",
+      "art-68",
+      "Artículo 68. Requisitos."
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title7",
+      "art-80",
+      "Artículo 80. Concepto y ámbito objetivo."
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title7",
+      "art-81",
+      "Artículo 81. Autorización de la mutualización de derech"
+    ]
+  ],
+  "mutualizan": [
+    [
+      "BOE-A-2017-2460",
+      "title7",
+      "art-80",
+      "Artículo 80. Concepto y ámbito objetivo."
+    ]
+  ],
+  "mutualizaciones": [
+    [
+      "BOE-A-2017-2460",
+      "title7",
+      "art-80",
+      "Artículo 80. Concepto y ámbito objetivo."
+    ]
+  ],
+  "mutualizadas": [
+    [
+      "BOE-A-2017-2460",
+      "title7",
+      "art-80",
+      "Artículo 80. Concepto y ámbito objetivo."
     ]
   ]
 };

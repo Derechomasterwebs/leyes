@@ -169,6 +169,12 @@ window.BOE_SEARCH_SHARDS["kw"] = {
       "title5",
       "art-143",
       "Artículo 143. Procedimiento para la aplicación de deter"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-133",
+      "Artículo 133. Inicio de la tramitación para aprovechami"
     ]
   ]
 };

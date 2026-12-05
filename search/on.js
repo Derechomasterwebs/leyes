@@ -679,6 +679,18 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title2",
       "art-34",
       "Artículo 34. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2006-9958",
+      "title2",
+      "art-11",
+      "Artículo 11. Elección."
+    ],
+    [
+      "BOE-A-2006-9958",
+      "title2",
+      "art-12",
+      "Artículo 12. Mandato."
     ]
   ],
   "onerosos": [
@@ -1373,6 +1385,18 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title8",
       "art-85",
       "Artículo 85. Responsabilidad del transmitente y del lic"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title6",
+      "art-46",
+      "Artículo 46. Remuneración proporcional y a tanto alzado"
+    ],
+    [
+      "BOE-A-2019-2364",
+      "title3",
+      "art-7",
+      "Artículo 7. Transmisión o licencia sin titularidad o fa"
     ]
   ],
   "onerosas": [
@@ -1543,6 +1567,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title1",
       "art-13",
       "Artículo 13. Modificación de la Ley 8/1991, de 25 de ma"
+    ],
+    [
+      "BOE-A-2010-16131",
+      "title3",
+      "art-13",
+      "Artículo 13. Recursos del FONPRODE."
     ]
   ],
   "onzas": [
@@ -1779,6 +1809,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title2",
       "art-13",
       "Artículo 13. Actividades de promoción."
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title4",
+      "art-91",
+      "Artículo 91. Orden de prelación que se debe observar en"
     ]
   ],
   "onda": [
@@ -2119,6 +2155,30 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title3",
       "art-28",
       "Artículo 28. Causas de la pérdida de la condición de pr"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title2",
+      "art-3",
+      "Artículo 3. Concepto de dominio público radioeléctrico."
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-29",
+      "Artículo 29. Títulos habilitantes para el uso privativo"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-39",
+      "Artículo 39. Título habilitante para el uso del dominio"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title5",
+      "art-59",
+      "Artículo 59. Autorización para la puesta en servicio."
     ]
   ],
   "ondeara": [
@@ -2153,6 +2213,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title4",
       "art-8",
       "Artículo 8. Requisitos."
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title5",
+      "art-22",
+      "Artículo 22. Dirección de Acción Humanitaria."
     ]
   ],
   "onoro": [
@@ -2225,6 +2291,36 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title5",
       "art-45",
       "Artículo 45. Del voluntariado en la cooperación para el"
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title3",
+      "art-5",
+      "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title5",
+      "art-18",
+      "Artículo 18. Dirección de Cooperación con América Latin"
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title5",
+      "art-19",
+      "Artículo 19. Dirección de Cooperación con África, Mundo"
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title5",
+      "art-20",
+      "Artículo 20. Dirección de Alianzas para el Desarrollo S"
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title5",
+      "art-22",
+      "Artículo 22. Dirección de Acción Humanitaria."
     ]
   ],
   "ona2": [

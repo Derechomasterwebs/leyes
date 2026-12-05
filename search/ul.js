@@ -3677,6 +3677,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title2",
       "art-83",
       "Artículo 83. Interrupción de operaciones."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-111",
+      "Artículo 111."
     ]
   ],
   "ultimas": [
@@ -5027,6 +5033,18 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-2022-11589",
+      "title3",
+      "art-28",
+      "Artículo 28. Tutela judicial del derecho a la igualdad "
+    ],
+    [
+      "BOE-A-2022-17476",
+      "title2",
+      "art-13",
+      "Artículo 13. Impagos, penalizaciones y fraude."
     ]
   ],
   "ultimaran": [
@@ -5151,6 +5169,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title8",
       "art-180",
       "Artículo 180. Medidas cautelares."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-170",
+      "Artículo 170. Disposiciones generales."
     ]
   ],
   "ultimacion": [
@@ -5431,6 +5455,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title3",
       "art-9",
       "Artículo 9. Organismos pagadores."
+    ],
+    [
+      "BOE-A-2006-9958",
+      "title2",
+      "art-7",
+      "Artículo 7. Estructura de la Corporación RTVE."
     ]
   ],
   "ultimados": [
@@ -5475,6 +5505,30 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title3",
       "articulo-doce-cuantia-de-las-prestaciones",
       "Artículo doce. Cuantía de las prestaciones."
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title4",
+      "art-134",
+      "Artículo 134. Tramitación de la tercería."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-109",
+      "Artículo 109. Información pública para concesiones."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-131",
+      "Artículo 131. Información pública."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-163",
+      "Artículo 163. Tramitación de expedientes de extinción."
     ]
   ],
   "ultrarrapido": [
@@ -5599,6 +5653,18 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title2",
       "art-39",
       "Artículo 39. Justificación de la circulación y tenencia"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-129",
+      "Artículo 129. Procedimiento simplificado de concesiones"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-142",
+      "Artículo 142. Tramitación de una novación."
     ]
   ],
   "ultraperiferica": [
@@ -6169,6 +6235,44 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title2",
       "art-6",
       "Artículo 6. Requisitos específicos y gastos elegibles p"
+    ]
+  ],
+  "ultra": [
+    [
+      "BOE-A-2025-6004",
+      "title1",
+      "art-5",
+      "Artículo 5. Número de canales de televisión en cada múl"
+    ],
+    [
+      "BOE-A-2025-6004",
+      "title1",
+      "art-6",
+      "Artículo 6. Regulación del proceso para la evolución te"
+    ],
+    [
+      "BOE-A-2025-6004",
+      "title1",
+      "art-7",
+      "Artículo 7. Fase 1. Distribución de los múltiples digit"
+    ],
+    [
+      "BOE-A-2025-6004",
+      "title1",
+      "art-8",
+      "Artículo 8. Fase 2. Condiciones e indicadores para su e"
+    ],
+    [
+      "BOE-A-2025-6004",
+      "title1",
+      "art-9",
+      "Artículo 9. Características de los aparatos receptores "
+    ],
+    [
+      "BOE-A-2025-6004",
+      "title1",
+      "art-11",
+      "Artículo 11. Especificaciones técnicas de las emisiones"
     ]
   ]
 };

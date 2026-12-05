@@ -5529,6 +5529,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-2022-11589",
+      "title2",
+      "art-5",
+      "Artículo 5. Derechos a la información y al asesoramient"
     ]
   ],
   "nino": [
@@ -5693,6 +5699,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title8",
       "art-47",
       "Artículo 47. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2022-11589",
+      "title2",
+      "art-5",
+      "Artículo 5. Derechos a la información y al asesoramient"
     ]
   ],
   "nivelacion": [
@@ -6113,6 +6125,30 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title2",
       "art-42",
       "Artículo 42. Abastecimiento de labores y efectos."
+    ],
+    [
+      "BOE-A-2022-17476",
+      "title2",
+      "art-6",
+      "Artículo 6. Criterios objetivos de otorgamiento de la s"
+    ],
+    [
+      "BOE-A-2022-17476",
+      "title2",
+      "art-7",
+      "Artículo 7. Solicitudes de ayuda."
+    ],
+    [
+      "BOE-A-2017-6015",
+      "title4",
+      "art-22",
+      "Artículo 22. Comunicaciones de las comunidades autónoma"
+    ],
+    [
+      "BOE-A-2022-21739",
+      "title1",
+      "art-5",
+      "Artículo 5. Acreditación de la condición de empresa eme"
     ]
   ],
   "nie": [
@@ -6971,6 +7007,30 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-2022-11589",
+      "title2",
+      "art-4",
+      "Artículo 4. El derecho a la igualdad de trato y no disc"
+    ],
+    [
+      "BOE-A-2022-11589",
+      "title2",
+      "art-5",
+      "Artículo 5. Derechos a la información y al asesoramient"
+    ],
+    [
+      "BOE-A-2022-11589",
+      "title2",
+      "art-13",
+      "Artículo 13. Derecho a la igualdad de trato y no discri"
+    ],
+    [
+      "BOE-A-2022-11589",
+      "title2",
+      "art-16",
+      "Artículo 16. Derecho a la igualdad de trato y no discri"
     ]
   ],
   "nina": [
@@ -7045,6 +7105,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title3",
       "art-23",
       "Artículo 23. Creación del Banco Estatal de ADN de Vícti"
+    ],
+    [
+      "BOE-A-2022-11589",
+      "title2",
+      "art-5",
+      "Artículo 5. Derechos a la información y al asesoramient"
     ]
   ],
   "niegan": [
@@ -8169,6 +8235,30 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ]
+  ],
+  "nivelaciones": [
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-79",
+      "Artículo 79. Obras que alteren sensiblemente el relieve"
+    ]
+  ],
+  "nival": [
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-244-bis",
+      "Artículo 244 bis. Reservas hidrológicas. Concepto y tip"
+    ]
+  ],
+  "nivo": [
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-244-bis",
+      "Artículo 244 bis. Reservas hidrológicas. Concepto y tip"
     ]
   ]
 };

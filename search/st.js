@@ -629,6 +629,20 @@ window.BOE_SEARCH_SHARDS["st"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1985-17303",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
+    ]
+  ],
+  "startups": [
+    [
+      "BOE-A-2022-21739",
+      "title6",
+      "art-18",
+      "Artículo 18. Universidades, entidades y empresas basada"
     ]
   ]
 };

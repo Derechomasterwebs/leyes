@@ -3295,6 +3295,42 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title16",
       "art-183",
       "Artículo 183. Reembolso de las tasas."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title4",
+      "art-32",
+      "Artículo 32. Citas y reseñas e ilustración con fines ed"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title4",
+      "art-37-bis",
+      "Artículo 37 bis. Obras huérfanas."
+    ],
+    [
+      "BOE-A-2020-17340",
+      "title1",
+      "art-4",
+      "Artículo 4. Directrices de gestión."
+    ],
+    [
+      "BOE-A-2024-10237",
+      "title1",
+      "art-6",
+      "Artículo 6. Dirección General de Gestión Migratoria."
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title4",
+      "art-8",
+      "Artículo 8. Principios."
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title6",
+      "art-39",
+      "Artículo 39. Gestión del conocimiento e innovación."
     ]
   ],
   "buscan": [
@@ -5343,6 +5379,24 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title25",
       "art-722",
       "Artículo 722."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-222",
+      "Artículo 222."
+    ],
+    [
+      "BOE-A-2008-3868",
+      "title1",
+      "art-14",
+      "Artículo 14. Actas del Consejo y de la Comisión Permane"
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title7",
+      "art-140",
+      "Artículo 140. Funciones."
     ]
   ],
   "bulto": [
@@ -5913,6 +5967,18 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title6",
       "art-122",
       "Artículo 122. Incentivos en relación con el análisis."
+    ],
+    [
+      "BOE-A-2015-8147",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title2",
+      "art-8",
+      "Artículo 8. Definiciones."
     ]
   ],
   "busquen": [
@@ -5935,6 +6001,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title11",
       "art-344",
       "Artículo 344. Publicidad."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title4",
+      "art-32",
+      "Artículo 32. Citas y reseñas e ilustración con fines ed"
     ]
   ],
   "busingen": [
@@ -6951,6 +7023,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title7",
       "art-99",
       "Artículo 99. Punto de contacto nacional."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title4",
+      "art-37-bis",
+      "Artículo 37 bis. Obras huérfanas."
     ]
   ],
   "bursatiles": [
@@ -7217,6 +7295,18 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title11",
       "art-107",
       "Artículo 107. La planificación estratégica de los recur"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-164",
+      "Artículo 164. Tarifas generales."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-175",
+      "Artículo 175. Recaudación y utilización de los derechos"
     ]
   ],
   "buscaran": [
@@ -7267,6 +7357,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title4",
       "art-24",
       "Artículo 24. Reglas específicas de las actuaciones sobr"
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title4",
+      "art-8",
+      "Artículo 8. Principios."
     ]
   ],
   "burunduky": [
@@ -7343,6 +7439,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title3",
       "art-11",
       "Artículo 11. Procedimiento en el ámbito penal."
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title2",
+      "art-2",
+      "Artículo 2. Objeto y fines."
     ]
   ],
   "burgos": [

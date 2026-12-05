@@ -1199,6 +1199,24 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-2025-6004",
+      "title1",
+      "art-10",
+      "Artículo 10. Especificaciones técnicas de las emisiones"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-255",
+      "Artículo 255. Normas generales sobre entidades colabora"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title7",
+      "art-326-quater",
+      "Artículo 326 quáter. Normas sobre toma de muestras."
     ]
   ],
   "isla": [
@@ -1803,6 +1821,12 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title3",
       "art-29",
       "Artículo 29. Clérigos de la Iglesia Católica y demás Mi"
+    ],
+    [
+      "BOE-A-1996-4447",
+      "title3",
+      "art-10",
+      "Artículo 10. Concepto de empresario en la Seguridad Soc"
     ]
   ],
   "islamica": [
@@ -1889,6 +1913,12 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title1",
       "art-14",
       "Artículo 14."
+    ],
+    [
+      "BOE-A-1996-4447",
+      "title3",
+      "art-10",
+      "Artículo 10. Concepto de empresario en la Seguridad Soc"
     ]
   ],
   "isfas": [
@@ -2407,6 +2437,12 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title1",
       "art-14",
       "Artículo 14."
+    ],
+    [
+      "BOE-A-1996-4447",
+      "title3",
+      "art-10",
+      "Artículo 10. Concepto de empresario en la Seguridad Soc"
     ]
   ],
   "islamicas": [
@@ -2469,6 +2505,12 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title1",
       "art-14",
       "Artículo 14."
+    ],
+    [
+      "BOE-A-1996-4447",
+      "title3",
+      "art-10",
+      "Artículo 10. Concepto de empresario en la Seguridad Soc"
     ]
   ],
   "isv": [
@@ -2603,6 +2645,12 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title41",
       "art-33-11",
       "Artículo 33. Perímetros de protección de captaciones pa"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-243-quinquies",
+      "Artículo 243 quinquies. Zonificación de los perímetros "
     ]
   ],
   "isidro": [
@@ -2885,6 +2933,40 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title5",
       "art-79",
       "Artículo 79. Modificación de la Ley 27/1992, de 24 de n"
+    ]
+  ],
+  "isotropica": [
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-51",
+      "Artículo 51. Procedimiento simplificado para aprobación"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-53",
+      "Artículo 53. Estudio previo de niveles de exposición ra"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title5",
+      "art-54",
+      "Artículo 54. Autorización para la puesta en servicio de"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title5",
+      "art-57",
+      "Artículo 57. Certificado de niveles de exposición radio"
+    ]
+  ],
+  "issb": [
+    [
+      "BOE-A-2008-3868",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones y ámbito."
     ]
   ]
 };

@@ -64,5 +64,13 @@ window.BOE_SEARCH_SHARDS["wi"] = {
       "art-69",
       "Artículo 69. Modificación de la disposición adicional v"
     ]
+  ],
+  "windsurf": [
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-49-bis",
+      "Artículo 49 bis. Orden de preferencia de usos privativo"
+    ]
   ]
 };

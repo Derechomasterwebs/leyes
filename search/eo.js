@@ -61,6 +61,12 @@ window.BOE_SEARCH_SHARDS["eo"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2021-9176",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "eolicidad": [

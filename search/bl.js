@@ -301,6 +301,18 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-1982-15030",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-1991-6824",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ],
   "blanqueo": [
@@ -1427,6 +1439,18 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title2",
       "art-2",
       "Artículo 2. Identificación de los títulos de Técnico De"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title3",
+      "art-7",
+      "Artículo 7. Planes técnicos nacionales de radiodifusión"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title7",
+      "art-88",
+      "Artículo 88. Superación de los límites en la cantidad d"
     ]
   ],
   "bloqueada": [
@@ -1563,6 +1587,18 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title3",
       "art-15",
       "Artículo 15. Dimensiones de la carga."
+    ],
+    [
+      "BOE-A-2025-6004",
+      "title1",
+      "art-7",
+      "Artículo 7. Fase 1. Distribución de los múltiples digit"
+    ],
+    [
+      "BOE-A-1979-30177",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "bloqueo": [
@@ -1751,6 +1787,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title3",
       "art-24",
       "Artículo 24. Ejecución subsidiaria de la resolución."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title21",
+      "art-195",
+      "Artículo 195. Función de salvaguarda de los derechos en"
     ]
   ],
   "bloque": [
@@ -2703,6 +2745,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title3",
       "art-10",
       "Artículo 10. Colaboración."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title21",
+      "art-195",
+      "Artículo 195. Función de salvaguarda de los derechos en"
     ]
   ],
   "blending": [
@@ -2901,6 +2949,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title4",
       "art-18-bis",
       "Artículo 18 bis. La Dirección de Tecnologías Disruptiva"
+    ],
+    [
+      "BOE-A-2023-2628",
+      "title3",
+      "art-4",
+      "Artículo 4. Funciones y competencias."
     ]
   ],
   "blas": [
@@ -2971,6 +3025,14 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title10",
       "art-124",
       "Artículo 124. Tipos de expedientes de autorización de o"
+    ]
+  ],
+  "blogs": [
+    [
+      "BOE-A-1996-8930",
+      "title14",
+      "art-129-bis",
+      "Artículo 129 bis. Derechos de las editoriales de public"
     ]
   ]
 };

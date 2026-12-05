@@ -69,6 +69,12 @@ window.BOE_SEARCH_SHARDS["km"] = {
       "title6",
       "art-87",
       "Artículo 87. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-244-sexies",
+      "Artículo 244 sexies. Catálogo Nacional de Reservas Hidr"
     ]
   ]
 };

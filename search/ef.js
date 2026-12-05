@@ -5105,6 +5105,60 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title2",
       "art-10",
       "Artículo 10. Empresas frigoristas."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title4",
+      "art-32",
+      "Artículo 32. Citas y reseñas e ilustración con fines ed"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title10",
+      "art-114",
+      "Artículo 114. Definiciones."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title10",
+      "art-119",
+      "Artículo 119. Duración de los derechos."
+    ],
+    [
+      "BOE-A-1996-4447",
+      "title3",
+      "art-11",
+      "Artículo 11. Solicitudes de inscripción y comunicacione"
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title4",
+      "art-84",
+      "Artículo 84. Providencia de apremio: naturaleza y conte"
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title4",
+      "art-102",
+      "Artículo 102. Embargo de los restantes bienes muebles y"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-193",
+      "Artículo 193. Características del aprovechamiento y det"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title5",
+      "art-55",
+      "Artículo 55. Reconocimiento técnico de las instalacione"
+    ],
+    [
+      "BOE-A-1991-6824",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ],
   "eficiente": [
@@ -11607,6 +11661,24 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title2",
       "art-43",
       "Artículo 43. Modificación de la Ley 13/1996, de 30 de d"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-49-bis",
+      "Artículo 49 bis. Orden de preferencia de usos privativo"
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title4",
+      "art-59",
+      "Artículo 59. Condiciones de eliminación del instrumento"
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title5",
+      "art-96",
+      "Artículo 96. Documentación de las actuaciones de contro"
     ]
   ],
   "efectuara": [
@@ -14307,6 +14379,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title10",
       "art-68",
       "Artículo 68. Elaboración del presupuesto del Instituto."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title7",
+      "art-90",
+      "Artículo 90. Remuneración de los autores."
     ]
   ],
   "eficaces": [
@@ -15053,6 +15131,42 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title22",
+      "art-196",
+      "Artículo 196. Medidas tecnológicas: actos de elusión y "
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title22",
+      "art-197",
+      "Artículo 197. Límites a la propiedad intelectual y medi"
+    ],
+    [
+      "BOE-A-2022-11589",
+      "title3",
+      "art-33",
+      "Artículo 33. Promoción del derecho a la igualdad de tra"
+    ],
+    [
+      "BOE-A-2022-17476",
+      "title3",
+      "art-17",
+      "Artículo 17. Controles."
+    ],
+    [
+      "BOE-A-2025-5409",
+      "title3",
+      "art-12",
+      "Artículo 12. Condiciones de pago."
+    ],
+    [
+      "BOE-A-2015-8147",
+      "title2",
+      "art-28",
+      "Artículo 28. Organización interna."
     ]
   ],
   "efectuada": [
@@ -21939,6 +22053,30 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title6",
       "art-47",
       "Artículo 47. Convocatoria."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title6",
+      "art-85",
+      "Artículo 85. Aplicación de las disposiciones anteriores"
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title2",
+      "art-9",
+      "Artículo 9. Notificaciones."
+    ],
+    [
+      "BOE-A-2009-20890",
+      "title1",
+      "art-18",
+      "Artículo 18. Cese de miembros del Consejo."
+    ],
+    [
+      "BOE-A-2007-17281",
+      "title2",
+      "art-9",
+      "Artículo 9. Cese de los vocales del Consejo."
     ]
   ],
   "eficazmente": [
@@ -22127,6 +22265,24 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title12",
       "art-263",
       "Artículo 263."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-159",
+      "Artículo 159. Estatutos."
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-12",
+      "Artículo 12. Uso eficaz y uso eficiente del dominio púb"
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title4",
+      "art-72",
+      "Artículo 72. Deber de conservación y custodia."
     ]
   ],
   "eficientes": [
@@ -22447,6 +22603,30 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title42",
       "art-1923",
       "Artículo 1923."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title9",
+      "art-110",
+      "Artículo 110. Contrato de trabajo y de arrendamiento de"
+    ],
+    [
+      "BOE-A-2025-6004",
+      "title1",
+      "art-10",
+      "Artículo 10. Especificaciones técnicas de las emisiones"
+    ],
+    [
+      "BOE-A-2025-6004",
+      "title1",
+      "art-11",
+      "Artículo 11. Especificaciones técnicas de las emisiones"
+    ],
+    [
+      "BOE-A-2024-10237",
+      "title1",
+      "art-10",
+      "Artículo 10. Subsecretaría de Inclusión, Seguridad Soci"
     ]
   ],
   "efectuando": [
@@ -22635,6 +22815,24 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title6",
       "art-217",
       "Artículo 217. Intervención en la liquidación."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title6",
+      "art-302",
+      "Artículo 302. Obras hidráulicas explotadas por el organ"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title6",
+      "art-309",
+      "Artículo 309. Tarifas para obras hidráulicas explotadas"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title10",
+      "art-109",
+      "Artículo 109. Protección activa del dominio público rad"
     ]
   ],
   "efectuarlas": [
@@ -22833,6 +23031,18 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title2",
       "art-18",
       "Artículo 18. Obligaciones de los titulares de las insta"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title3",
+      "art-24",
+      "Artículo 24. Derecho de participación."
+    ],
+    [
+      "BOE-A-2017-6015",
+      "title2",
+      "art-9",
+      "Artículo 9. Estructura, medios técnicos y humanos, y ac"
     ]
   ],
   "efluente": [
@@ -22901,6 +23111,18 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title5",
       "art-31",
       "Artículo 31. Recogida y transformación complementaria."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-251",
+      "Artículo 251. Condicionado de las autorizaciones de ver"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-251-bis",
+      "Artículo 251 bis. Determinación de los valores límite d"
     ]
   ],
   "efluentes": [
@@ -23017,6 +23239,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-260",
+      "Artículo 260. Limitaciones a las actuaciones industrial"
     ]
   ],
   "efectuarle": [
@@ -23067,6 +23295,48 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title4",
       "art-38",
       "Artículo 38. Agencia EFE."
+    ],
+    [
+      "BOE-A-2018-17605",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito subjetivo de aplicación."
+    ],
+    [
+      "BOE-A-2018-17605",
+      "title2",
+      "art-3",
+      "Artículo 3. Obligaciones de servicio público."
+    ],
+    [
+      "BOE-A-2018-17605",
+      "title2",
+      "art-4",
+      "Artículo 4. Compensación económica por servicio público"
+    ],
+    [
+      "BOE-A-2018-17605",
+      "title2",
+      "art-5",
+      "Artículo 5. Liquidación y pago de la compensación."
+    ],
+    [
+      "BOE-A-2018-17605",
+      "title2",
+      "art-6",
+      "Artículo 6. Marco de prestación del servicio público de"
+    ],
+    [
+      "BOE-A-2018-17605",
+      "title2",
+      "art-7",
+      "Artículo 7. Contabilidad y auditoría."
+    ],
+    [
+      "BOE-A-2018-17605",
+      "title3",
+      "art-8",
+      "Artículo 8. Comisión de control y seguimiento del cumpl"
     ]
   ],
   "efc": [
@@ -23109,6 +23379,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title3",
       "art-29",
       "Artículo 29."
+    ],
+    [
+      "BOE-A-1996-4447",
+      "title3",
+      "art-35",
+      "Artículo 35. Efectos especiales de las altas y bajas de"
     ]
   ],
   "efimero": [
@@ -23117,6 +23393,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title9",
       "art-214",
       "Artículo 214. Cuota íntegra en instalaciones o en termi"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-244-bis",
+      "Artículo 244 bis. Reservas hidrológicas. Concepto y tip"
     ]
   ],
   "efectuare": [

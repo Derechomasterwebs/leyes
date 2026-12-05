@@ -27,6 +27,216 @@ window.BOE_SEARCH_SHARDS["rt"] = {
       "title2",
       "articulo-sexto",
       "Artículo sexto"
+    ],
+    [
+      "BOE-A-2006-9958",
+      "title1",
+      "art-3",
+      "Artículo 3. Encomienda del servicio público de radio y "
+    ],
+    [
+      "BOE-A-2006-9958",
+      "title1",
+      "art-4",
+      "Artículo 4. Mandato-marco a la Corporación RTVE."
+    ],
+    [
+      "BOE-A-2006-9958",
+      "title2",
+      "art-5",
+      "Artículo 5. Naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2006-9958",
+      "title2",
+      "art-6",
+      "Artículo 6. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2006-9958",
+      "title2",
+      "art-7",
+      "Artículo 7. Estructura de la Corporación RTVE."
+    ],
+    [
+      "BOE-A-2006-9958",
+      "title2",
+      "art-8",
+      "Artículo 8. Cooperación."
+    ],
+    [
+      "BOE-A-2006-9958",
+      "title2",
+      "art-9",
+      "Artículo 9. Órganos de la Corporación."
+    ],
+    [
+      "BOE-A-2006-9958",
+      "title2",
+      "art-10",
+      "Artículo 10. Composición."
+    ],
+    [
+      "BOE-A-2006-9958",
+      "title2",
+      "art-11",
+      "Artículo 11. Elección."
+    ],
+    [
+      "BOE-A-2006-9958",
+      "title2",
+      "art-13",
+      "Artículo 13. Cese."
+    ],
+    [
+      "BOE-A-2006-9958",
+      "title2",
+      "art-15",
+      "Artículo 15. Estatuto personal de los miembros del Cons"
+    ],
+    [
+      "BOE-A-2006-9958",
+      "title2",
+      "art-16",
+      "Artículo 16. Competencias y funciones."
+    ],
+    [
+      "BOE-A-2006-9958",
+      "title2",
+      "art-17",
+      "Artículo 17. El Presidente del Consejo de Administració"
+    ],
+    [
+      "BOE-A-2006-9958",
+      "title2",
+      "art-19",
+      "Artículo 19. Carácter ejecutivo de sus funciones."
+    ],
+    [
+      "BOE-A-2006-9958",
+      "title2",
+      "art-20",
+      "Artículo 20. Competencia y funciones."
+    ],
+    [
+      "BOE-A-2006-9958",
+      "title2",
+      "art-23",
+      "Artículo 23. El Consejo Asesor."
+    ],
+    [
+      "BOE-A-2006-9958",
+      "title2",
+      "art-24",
+      "Artículo 24. Los Consejos de Informativos."
+    ],
+    [
+      "BOE-A-2006-9958",
+      "title2",
+      "art-25",
+      "Artículo 25. Principios de producción y programación."
+    ],
+    [
+      "BOE-A-2006-9958",
+      "title2",
+      "art-26",
+      "Artículo 26. Programación en procesos electorales."
+    ],
+    [
+      "BOE-A-2006-9958",
+      "title2",
+      "art-28",
+      "Artículo 28. Pluralismo y derecho de acceso."
+    ],
+    [
+      "BOE-A-2006-9958",
+      "title2",
+      "art-29",
+      "Artículo 29. Patrimonio."
+    ],
+    [
+      "BOE-A-2006-9958",
+      "title2",
+      "art-30",
+      "Artículo 30. Principios y régimen de contratación."
+    ],
+    [
+      "BOE-A-2006-9958",
+      "title2",
+      "art-31",
+      "Artículo 31. Recurso al endeudamiento."
+    ],
+    [
+      "BOE-A-2006-9958",
+      "title2",
+      "art-32",
+      "Artículo 32. Contrato-programa con el Estado."
+    ],
+    [
+      "BOE-A-2006-9958",
+      "title2",
+      "art-33",
+      "Artículo 33. Compensación por servicio público."
+    ],
+    [
+      "BOE-A-2006-9958",
+      "title2",
+      "art-34",
+      "Artículo 34. Presupuestos."
+    ],
+    [
+      "BOE-A-2006-9958",
+      "title2",
+      "art-35",
+      "Artículo 35. Programa de actuación plurianual."
+    ],
+    [
+      "BOE-A-2006-9958",
+      "title2",
+      "art-36",
+      "Artículo 36. Presupuesto consolidado."
+    ],
+    [
+      "BOE-A-2006-9958",
+      "title2",
+      "art-37",
+      "Artículo 37. Contabilidad y auditoría externa."
+    ],
+    [
+      "BOE-A-2006-9958",
+      "title2",
+      "art-38",
+      "Artículo 38. Régimen de personal."
+    ],
+    [
+      "BOE-A-2006-9958",
+      "title2",
+      "art-39",
+      "Artículo 39. Control por el Parlamento."
+    ],
+    [
+      "BOE-A-2006-9958",
+      "title2",
+      "art-40",
+      "Artículo 40. La Corporación RTVE y la autoridad audiovi"
+    ],
+    [
+      "BOE-A-2006-9958",
+      "title2",
+      "art-41",
+      "Artículo 41. Del control por el Tribunal de Cuentas."
+    ],
+    [
+      "BOE-A-2006-9958",
+      "title2",
+      "art-42",
+      "Artículo 42. Operaciones de fusión, escisión y extinció"
+    ],
+    [
+      "BOE-A-1991-7736",
+      "title1",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "rtc": [

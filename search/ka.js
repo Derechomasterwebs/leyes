@@ -68,5 +68,13 @@ window.BOE_SEARCH_SHARDS["ka"] = {
       "art-29",
       "Artículo 29. Requisitos de acceso específicos a los cic"
     ]
+  ],
+  "kaq": [
+    [
+      "BOE-A-1986-10638",
+      "title7",
+      "art-326-ter",
+      "Artículo 326 ter. Valoración de daños al dominio públic"
+    ]
   ]
 };

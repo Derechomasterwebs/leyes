@@ -157,6 +157,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title13",
       "art-140",
       "Artículo 140. Actividad inventiva."
+    ],
+    [
+      "BOE-A-2025-5409",
+      "title2",
+      "art-5",
+      "Artículo 5. Método de cálculo de los peajes."
     ]
   ],
   "totalidad": [
@@ -2185,6 +2191,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title2",
+      "art-45",
+      "Artículo 45. Competencia y plazo de resolución."
     ]
   ],
   "toxicas": [
@@ -2415,6 +2427,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-11",
       "Artículo 11. Trabajo de personas menores de edad."
+    ],
+    [
+      "BOE-A-2022-17476",
+      "title1",
+      "art-3",
+      "Artículo 3. Tipos de Intervenciones subvencionables."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title2",
+      "art-1-bis",
+      "Artículo 1 bis. Definiciones."
     ]
   ],
   "totalmente": [
@@ -4419,6 +4443,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title7",
       "art-89",
       "Artículo 89. Documentación del acto de juicio."
+    ],
+    [
+      "BOE-A-2022-11589",
+      "title2",
+      "art-23",
+      "Artículo 23. Inteligencia Artificial y mecanismos de to"
+    ],
+    [
+      "BOE-A-2024-6087",
+      "title1",
+      "art-4",
+      "Artículo 4. Dirección General de Derechos Culturales."
     ]
   ],
   "torax": [
@@ -4821,6 +4857,48 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-18",
       "Artículo 18. Examen bienal del rendimiento."
+    ],
+    [
+      "BOE-A-2025-6004",
+      "title1",
+      "art-10",
+      "Artículo 10. Especificaciones técnicas de las emisiones"
+    ],
+    [
+      "BOE-A-2025-6004",
+      "title1",
+      "art-11",
+      "Artículo 11. Especificaciones técnicas de las emisiones"
+    ],
+    [
+      "BOE-A-2022-11589",
+      "title2",
+      "art-12",
+      "Artículo 12. Derecho a la igualdad de trato, a la no di"
+    ],
+    [
+      "BOE-A-2022-11589",
+      "title2",
+      "art-13",
+      "Artículo 13. Derecho a la igualdad de trato y no discri"
+    ],
+    [
+      "BOE-A-2022-11589",
+      "title2",
+      "art-14",
+      "Artículo 14. Derecho a la igualdad de trato y no discri"
+    ],
+    [
+      "BOE-A-2022-11589",
+      "title3",
+      "art-33",
+      "Artículo 33. Promoción del derecho a la igualdad de tra"
+    ],
+    [
+      "BOE-A-2022-11589",
+      "title3",
+      "art-39",
+      "Artículo 39. Diálogo con las organizaciones no gubernam"
     ]
   ],
   "totalizara": [
@@ -5901,6 +5979,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title25",
       "art-726",
       "Artículo 726."
+    ],
+    [
+      "BOE-A-2022-16586",
+      "title5",
+      "art-27",
+      "Artículo 27. Decisión por parte del órgano competente s"
     ]
   ],
   "tomo": [
@@ -5999,6 +6083,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title33",
       "art-1682",
       "Artículo 1682."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-193",
+      "Artículo 193. Características del aprovechamiento y det"
     ]
   ],
   "toxicomania": [
@@ -7763,6 +7853,54 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-73",
       "Artículo 73. Modificación de la Ley 12/1999, de 21 de a"
+    ],
+    [
+      "BOE-A-2018-17605",
+      "title3",
+      "art-8",
+      "Artículo 8. Comisión de control y seguimiento del cumpl"
+    ],
+    [
+      "BOE-A-2022-16586",
+      "title2",
+      "art-14",
+      "Artículo 14. Modificaciones del programa operativo rela"
+    ],
+    [
+      "BOE-A-2022-16586",
+      "title2",
+      "art-15",
+      "Artículo 15. Modificaciones de los programas operativos"
+    ],
+    [
+      "BOE-A-2022-16586",
+      "title5",
+      "art-24",
+      "Artículo 24. Financiación."
+    ],
+    [
+      "BOE-A-2022-16586",
+      "title5",
+      "art-25",
+      "Artículo 25. Presentación de los proyectos de programas"
+    ],
+    [
+      "BOE-A-2022-16586",
+      "title5",
+      "art-27",
+      "Artículo 27. Decisión por parte del órgano competente s"
+    ],
+    [
+      "BOE-A-2022-16586",
+      "title5",
+      "art-28",
+      "Artículo 28. Especificidades sobre la solicitud de la a"
+    ],
+    [
+      "BOE-A-2017-6015",
+      "title2",
+      "art-11",
+      "Artículo 11. Periodo mínimo de adhesión."
     ]
   ],
   "tomado": [
@@ -9545,6 +9683,24 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title4",
+      "art-134",
+      "Artículo 134. Tramitación de la tercería."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title7",
+      "art-326-ter",
+      "Artículo 326 ter. Valoración de daños al dominio públic"
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title4",
+      "art-69",
+      "Artículo 69. Archivo de auditoría y documentación del t"
     ]
   ],
   "toxinas": [
@@ -9881,6 +10037,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title6",
       "art-138",
       "Artículo 138. Idioma de las señales."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-193",
+      "Artículo 193. Características del aprovechamiento y det"
     ]
   ],
   "tomarse": [
@@ -11507,6 +11669,36 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-22",
       "Artículo 22. Tasa de aproximación."
+    ],
+    [
+      "BOE-A-1996-4447",
+      "title3",
+      "art-19",
+      "Artículo 19. Sucesión en la titularidad o en la activid"
+    ],
+    [
+      "BOE-A-2022-11589",
+      "title4",
+      "art-40",
+      "Artículo 40. Creación y funciones."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-266",
+      "Artículo 266. Procedimiento de intervención en instalac"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-272-ter",
+      "Artículo 272 ter. Declaración de contaminación puntual "
+    ],
+    [
+      "BOE-A-2022-21739",
+      "title2",
+      "art-10",
+      "Artículo 10. Autocartera en las empresas emergentes que"
     ]
   ],
   "tomen": [
@@ -11743,6 +11935,24 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title9",
       "art-98",
       "Artículo 98. Bases y tipos de cotización a la Seguridad"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title21",
+      "art-195",
+      "Artículo 195. Función de salvaguarda de los derechos en"
+    ],
+    [
+      "BOE-A-2025-6004",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title7",
+      "art-326-bis",
+      "Artículo 326 bis. Valoración de daños al dominio públic"
     ]
   ],
   "toxicomanos": [
@@ -11885,6 +12095,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-33",
       "Artículo 33. Proyectos de construcción."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-76",
+      "Artículo 76. Autorizaciones de extracción de áridos."
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-52",
+      "Artículo 52. Proyecto técnico."
     ]
   ],
   "toneladas": [
@@ -12169,6 +12391,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-27",
       "Artículo 27. Modificación de la tarifa H de la tasa por"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title7",
+      "art-326-ter",
+      "Artículo 326 ter. Valoración de daños al dominio públic"
+    ],
+    [
+      "BOE-A-2025-5409",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "torturas": [
@@ -12745,6 +12979,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-67",
       "Artículo 67. Hecho imponible y cuantías."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title7",
+      "art-326-ter",
+      "Artículo 326 ter. Valoración de daños al dominio públic"
     ]
   ],
   "toponimia": [
@@ -12791,6 +13031,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-103",
       "Artículo 103."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-126",
+      "Artículo 126. Obras dentro y sobre el dominio público h"
     ]
   ],
   "topograficas": [
@@ -12835,6 +13081,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title8",
       "art-95",
       "Artículo 95. Zona de afección."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title3",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title3",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "torneo": [
@@ -12977,6 +13235,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title20",
       "art-585",
       "Artículo 585."
+    ],
+    [
+      "BOE-A-2019-2364",
+      "title5",
+      "art-16",
+      "Artículo 16. Incumplimiento de la buena fe procesal."
     ]
   ],
   "toxicos": [
@@ -13357,6 +13621,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title9",
       "art-98",
       "Artículo 98. Bases y tipos de cotización a la Seguridad"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-159",
+      "Artículo 159. Estatutos."
     ]
   ],
   "toxicidad": [
@@ -13827,6 +14097,84 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-47",
       "Artículo 47. Creación de Escalas de técnicos especialis"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-159",
+      "Artículo 159. Estatutos."
+    ],
+    [
+      "BOE-A-2021-9176",
+      "title2",
+      "art-6",
+      "Artículo 6. Certificación de la eficiencia energética d"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-52",
+      "Artículo 52. Declaración responsable en usos que no exc"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-62",
+      "Artículo 62."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-67",
+      "Artículo 67."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-74-bis",
+      "Artículo 74 bis. Siembras de cultivos agrarios no leños"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-75",
+      "Artículo 75. Autorizaciones para navegación y estableci"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-87",
+      "Artículo 87. Uso privativo de aguas subterráneas por di"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-151",
+      "Artículo 151."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-198",
+      "Artículo 198. Normas generales."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-201",
+      "Artículo 201. Constitución de la Comunidad de usuarios."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-202",
+      "Artículo 202."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title7",
+      "art-326-ter",
+      "Artículo 326 ter. Valoración de daños al dominio públic"
     ]
   ],
   "tolerancias": [
@@ -13949,6 +14297,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title10",
       "art-124",
       "Artículo 124. Tipos de expedientes de autorización de o"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title3",
+      "art-10",
+      "Artículo 10. Obras y títulos originales."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-36",
+      "Artículo 36."
     ]
   ],
   "tocante": [
@@ -14589,6 +14949,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2024-10237",
+      "title1",
+      "art-3",
+      "Artículo 3. Dirección General de Ordenación de la Segur"
     ]
   ],
   "tortugas": [
@@ -15397,6 +15763,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-39",
       "Artículo 39. Privación de subvenciones."
+    ],
+    [
+      "BOE-A-2022-11589",
+      "title3",
+      "art-37",
+      "Artículo 37. Subvenciones públicas y contratación."
     ]
   ],
   "tos": [
@@ -15411,6 +15783,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title6",
+      "art-307",
+      "Artículo 307."
     ]
   ],
   "torrent": [
@@ -15819,6 +16197,30 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ]
+  ],
+  "torroja": [
+    [
+      "BOE-A-2021-9176",
+      "title4",
+      "art-19",
+      "Artículo 19. Composición"
+    ]
+  ],
+  "torcer": [
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-49",
+      "Artículo 49."
+    ]
+  ],
+  "toponimo": [
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-193",
+      "Artículo 193. Características del aprovechamiento y det"
     ]
   ]
 };

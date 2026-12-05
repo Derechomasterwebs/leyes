@@ -6393,6 +6393,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title13",
       "art-224",
       "Artículo 224. Contenido del escrito de interposición de"
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title4",
+      "art-134",
+      "Artículo 134. Tramitación de la tercería."
     ]
   ],
   "quedara": [
@@ -8359,6 +8365,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title29",
       "art-1513",
       "Artículo 1513."
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-53",
+      "Artículo 53. Estudio previo de niveles de exposición ra"
     ]
   ],
   "quality": [
@@ -8835,6 +8847,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-32",
       "Artículo 32. Adopción de acuerdos."
+    ],
+    [
+      "BOE-A-2023-2628",
+      "title4",
+      "art-14",
+      "Artículo 14. Funcionamiento del Consejo Rector."
+    ],
+    [
+      "BOE-A-2023-2628",
+      "title4",
+      "art-16",
+      "Artículo 16. Comisiones delegadas."
     ]
   ],
   "quejas": [
@@ -9479,6 +9503,48 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-67",
       "Artículo 67. Régimen Jurídico de la Sociedad Estatal pa"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-159",
+      "Artículo 159. Estatutos."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-162",
+      "Artículo 162. Órgano de control interno."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-185",
+      "Artículo 185. Información que debe hacerse pública."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-191",
+      "Artículo 191. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2009-20890",
+      "title1",
+      "art-13",
+      "Artículo 13. Funciones de la OADIS."
+    ],
+    [
+      "BOE-A-2022-11589",
+      "title4",
+      "art-40",
+      "Artículo 40. Creación y funciones."
+    ],
+    [
+      "BOE-A-1991-6824",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ],
   "quater": [
@@ -11037,6 +11103,84 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-38-quinquies",
       "Artículo 38 quinquies. Bonificación de cuotas en favor "
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-49-quinquies",
+      "Artículo 49 quinquies. Control y seguimiento del régime"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-49-sexies",
+      "Artículo 49 sexies. Contenido y características del pro"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-115",
+      "Artículo 115."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-126-quinquies",
+      "Artículo 126 quinquies. Conservación, mantenimiento e i"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-243-quinquies",
+      "Artículo 243 quinquies. Zonificación de los perímetros "
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-243-sexies",
+      "Artículo 243 sexies. Perímetros de protección para zona"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-244-quinquies",
+      "Artículo 244 quinquies. Gestión de las reservas."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-246-bis",
+      "Artículo 246 bis. Contenido de la declaración de vertid"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-251",
+      "Artículo 251. Condicionado de las autorizaciones de ver"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-259-quater",
+      "Artículo 259 quater. Requisitos de los vertidos por des"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-259-quinquies",
+      "Artículo 259 quinquies. Plan integral de gestión del si"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title6",
+      "art-296",
+      "Artículo 296."
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title9",
+      "art-57",
+      "Artículo 57. Presupuesto."
     ]
   ],
   "quimicas": [
@@ -11495,6 +11639,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-11",
       "Artículo 11. Requisitos esenciales de seguridad."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-77-bis",
+      "Artículo 77 bis. Retirada de especies exóticas invasora"
     ]
   ],
   "quioscos": [
@@ -11655,6 +11805,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-8",
       "Articulo 8. Resultados de los ensayos de aptitud."
+    ],
+    [
+      "BOE-A-2008-3868",
+      "title1",
+      "art-7",
+      "Artículo 7. Pleno."
     ]
   ],
   "queja": [
@@ -11897,6 +12053,36 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-102",
       "Artículo 102. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-156",
+      "Artículo 156. Principios generales de representación de"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-158",
+      "Artículo 158. Revocación total o parcial del contrato d"
+    ],
+    [
+      "BOE-A-1996-4447",
+      "title3",
+      "art-35",
+      "Artículo 35. Efectos especiales de las altas y bajas de"
+    ],
+    [
+      "BOE-A-2009-20890",
+      "title1",
+      "art-15",
+      "Artículo 15. Funcionamiento de la OADIS."
+    ],
+    [
+      "BOE-A-2022-11589",
+      "title2",
+      "art-6",
+      "Artículo 6. Definiciones."
     ]
   ],
   "quinto": [
@@ -12769,6 +12955,30 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-87",
       "Artículo 87. Modificación del Real Decreto-ley 7/2000, "
+    ],
+    [
+      "BOE-A-1980-23778",
+      "title1",
+      "articulo-quinto",
+      "Artículo quinto."
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title8",
+      "art-89",
+      "Artículo 89. Duración de los títulos habilitantes para "
+    ],
+    [
+      "BOE-A-1982-15030",
+      "title4",
+      "art-27",
+      "Artículo 27."
+    ],
+    [
+      "BOE-A-1991-6824",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ],
   "quinquenalmente": [
@@ -13099,6 +13309,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title10",
       "art-69",
       "Artículo 69. Financiación de las actividades de las Org"
+    ],
+    [
+      "BOE-A-1979-30177",
+      "title5",
+      "art-47",
+      "Artículo 47."
     ]
   ],
   "quieran": [
@@ -13395,6 +13611,30 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-9",
       "Artículo 9. Profesionales habilitados."
+    ],
+    [
+      "BOE-A-2014-13613",
+      "title2",
+      "art-17",
+      "Artículo 17. Adhesión al compartimento Facilidad Financ"
+    ],
+    [
+      "BOE-A-2014-13613",
+      "title3",
+      "art-51",
+      "Artículo 51. Adhesión al compartimento Fondo de Impulso"
+    ],
+    [
+      "BOE-A-2022-21739",
+      "title1",
+      "art-4",
+      "Artículo 4. Certificación del emprendimiento innovador "
+    ],
+    [
+      "BOE-A-2020-4554",
+      "title5",
+      "art-26",
+      "Artículo 26. Creación de la Fundación España Deporte Gl"
     ]
   ],
   "quebrantos": [
@@ -13611,6 +13851,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-7",
       "Artículo 7. Vocales."
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title4",
+      "art-92",
+      "Artículo 92. Bienes inembargables y limitaciones al emb"
     ]
   ],
   "quedado": [
@@ -14327,6 +14573,36 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-48",
       "Artículo 48. Modificaciones."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-158",
+      "Artículo 158. Revocación total o parcial del contrato d"
+    ],
+    [
+      "BOE-A-1996-4447",
+      "title3",
+      "art-45",
+      "Artículo 45. En el Régimen Especial Agrario."
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title4",
+      "art-96",
+      "Artículo 96. Embargo de dinero efectivo o en cuentas ab"
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title4",
+      "art-105",
+      "Artículo 105. Presentación de los mandamientos de embar"
+    ],
+    [
+      "BOE-A-2020-4554",
+      "title1",
+      "art-3",
+      "Artículo 3. Autónomos y pymes arrendatarios a efectos d"
     ]
   ],
   "quincuagesima": [
@@ -14455,6 +14731,30 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title6",
       "art-80",
       "Artículo 80. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title2",
+      "art-9",
+      "Artículo 9. Notificaciones."
+    ],
+    [
+      "BOE-A-2018-17605",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2018-17605",
+      "title2",
+      "art-7",
+      "Artículo 7. Contabilidad y auditoría."
+    ],
+    [
+      "BOE-A-2018-17605",
+      "title3",
+      "art-8",
+      "Artículo 8. Comisión de control y seguimiento del cumpl"
     ]
   ],
   "quedo": [
@@ -14517,6 +14817,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title43",
       "art-1971",
       "Artículo 1971."
+    ],
+    [
+      "BOE-A-2023-2628",
+      "title6",
+      "art-25",
+      "Artículo 25. Patrimonio y recursos propios."
     ]
   ],
   "quirofano": [
@@ -15147,6 +15453,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-27",
       "Artículo 27. Almacenamientos permitidos en sala de máqu"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-251",
+      "Artículo 251. Condicionado de las autorizaciones de ver"
     ]
   ],
   "quesos": [
@@ -15599,6 +15911,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title14",
       "art-235",
       "Artículo 235. Imposición de costas y convenio transacci"
+    ],
+    [
+      "BOE-A-2020-17340",
+      "title4",
+      "art-50",
+      "Artículo 50. Tramitación de urgencia"
     ]
   ],
   "quaterdecies": [
@@ -15649,6 +15967,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title9",
       "art-292",
       "Artículo 292. Infracciones por incumplimiento de obliga"
+    ],
+    [
+      "BOE-A-2015-8147",
+      "title3",
+      "art-60",
+      "Artículo 60. Confidencialidad y deber de secreto."
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title4",
+      "art-80",
+      "Artículo 80. Obligaciones respecto a la Comisión de Aud"
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title4",
+      "art-81",
+      "Artículo 81. Actuaciones en relación con la Comisión de"
     ]
   ],
   "quinquiesdecies": [
@@ -15921,6 +16257,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-5",
       "Artículo 5. Superficies exentas del régimen de autoriza"
+    ],
+    [
+      "BOE-A-2022-17476",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-19",
+      "Artículo 19."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-82",
+      "Artículo 82. Acampadas colectivas."
     ]
   ],
   "quisiera": [
@@ -16847,6 +17201,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title9",
       "art-93",
       "Artículo 93. Licencias obligatorias por dependencia."
+    ],
+    [
+      "BOE-A-2021-9176",
+      "title2",
+      "art-4-bis",
+      "Artículo 4 bis. Requisitos para el ejercicio de la acti"
     ]
   ],
   "quimico": [
@@ -17221,6 +17581,72 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-84",
+      "Artículo 84. Usos privativos por disposición legal."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-139-bis",
+      "Artículo 139 bis. Transformación de derechos privados e"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-171",
+      "Artículo 171. Procedimiento para la declaración de una "
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-171-bis",
+      "Artículo 171 bis. Contenido del programa de actuación d"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-172",
+      "Artículo 172. Perímetros para la ordenación de las extr"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-173",
+      "Artículo 173. Perímetros de protección para limitación "
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-193",
+      "Artículo 193. Características del aprovechamiento y det"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-228",
+      "Artículo 228. Procedimiento de constitución de una comu"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-228-bis",
+      "Artículo 228 bis. Procedimiento de constitución de una "
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-243-quinquies",
+      "Artículo 243 quinquies. Zonificación de los perímetros "
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-244",
+      "Artículo 244. Protección de las aguas subterráneas fren"
     ]
   ],
   "quiebra": [
@@ -18523,6 +18949,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title8",
       "art-95",
       "Artículo 95. Importe de las retenciones sobre rendimien"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title8",
+      "art-93",
+      "Artículo 93. Renovación de los títulos habilitantes en "
     ]
   ],
   "quemar": [
@@ -18759,6 +19191,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-29",
       "Artículo 29. Composición."
+    ],
+    [
+      "BOE-A-1979-30177",
+      "title3",
+      "art-35",
+      "Artículo 35."
     ]
   ],
   "queso": [
@@ -18925,6 +19363,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-13",
       "Artículo 13. Miembros fundadores."
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title4",
+      "art-135",
+      "Artículo 135. Resolución de la reclamación en tercería."
     ]
   ],
   "quehaceres": [
@@ -18961,6 +19405,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-25",
       "Artículo 25. Evaluación de las adquisiciones propuestas"
+    ],
+    [
+      "BOE-A-1991-6824",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ],
   "quincenas": [
@@ -19301,6 +19751,22 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-2",
       "Artículo 2. Exclusiones."
+    ]
+  ],
+  "quinquagesima": [
+    [
+      "BOE-A-2018-17605",
+      "title3",
+      "art-8",
+      "Artículo 8. Comisión de control y seguimiento del cumpl"
+    ]
+  ],
+  "querogeno": [
+    [
+      "BOE-A-2018-5890",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

@@ -607,6 +607,12 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title31",
       "art-34-7",
       "Artículo 34. Ruptura de la continuidad del cauce."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-126-bis",
+      "Artículo 126 bis. Condiciones para garantizar la contin"
     ]
   ],
   "icaa": [
@@ -681,6 +687,14 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title8",
       "art-58",
       "Artículo 58. Comisión Nacional de Deontología."
+    ]
+  ],
+  "icm": [
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-19",
+      "Artículo 19. Concepto de uso común del dominio público "
     ]
   ]
 };

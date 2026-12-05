@@ -229,6 +229,12 @@ window.BOE_SEARCH_SHARDS["ya"] = {
       "title5",
       "art-27",
       "Artículo 27. Política de fomento del trabajo autónomo."
+    ],
+    [
+      "BOE-A-2024-6087",
+      "title1",
+      "art-5",
+      "Artículo 5. Dirección General de Patrimonio Cultural y "
     ]
   ],
   "yacentes": [
@@ -285,6 +291,12 @@ window.BOE_SEARCH_SHARDS["ya"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2017-6015",
+      "title2",
+      "art-13",
+      "Artículo 13. Control del funcionamiento democrático."
     ]
   ],
   "yacente": [
@@ -335,6 +347,12 @@ window.BOE_SEARCH_SHARDS["ya"] = {
       "title4",
       "art-107",
       "Artículo 107. Actuaciones con sucesores."
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title2",
+      "art-15",
+      "Artículo 15. Sucesores mortis causa."
     ]
   ],
   "yacimiento": [
@@ -397,6 +415,12 @@ window.BOE_SEARCH_SHARDS["ya"] = {
       "title14",
       "art-334",
       "Artículo 334."
+    ],
+    [
+      "BOE-A-2018-5890",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "yacijas": [

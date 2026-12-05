@@ -7,6 +7,42 @@ window.BOE_SEARCH_SHARDS["td"] = {
       "title2",
       "art-13",
       "Artículo 13. Datos del servicio objeto de inscripción."
+    ],
+    [
+      "BOE-A-2025-6004",
+      "title1",
+      "art-1",
+      "Artículo 1. Aprobación del Plan Técnico Nacional de la "
+    ],
+    [
+      "BOE-A-2025-6004",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2025-6004",
+      "title1",
+      "art-3",
+      "Artículo 3. Explotación de los múltiples digitales de l"
+    ],
+    [
+      "BOE-A-2025-6004",
+      "title1",
+      "art-5",
+      "Artículo 5. Número de canales de televisión en cada múl"
+    ],
+    [
+      "BOE-A-2025-6004",
+      "title1",
+      "art-6",
+      "Artículo 6. Regulación del proceso para la evolución te"
+    ],
+    [
+      "BOE-A-2025-6004",
+      "title1",
+      "art-8",
+      "Artículo 8. Fase 2. Condiciones e indicadores para su e"
     ]
   ],
   "tdf": [

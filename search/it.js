@@ -859,6 +859,18 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title2",
       "art-4",
       "Artículo 4. Ubicación de las Oficinas de Atención al Ci"
+    ],
+    [
+      "BOE-A-2024-10237",
+      "title1",
+      "art-7",
+      "Artículo 7. Dirección General de Atención Humanitaria y"
+    ],
+    [
+      "BOE-A-2024-6087",
+      "title1",
+      "art-5",
+      "Artículo 5. Dirección General de Patrimonio Cultural y "
     ]
   ],
   "itinerario": [
@@ -1677,6 +1689,12 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title4",
       "art-32",
       "Artículo 32. Medidas relativas a la evaluación, verific"
+    ],
+    [
+      "BOE-A-1982-15030",
+      "title2",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "itinerantes": [
@@ -2055,6 +2073,12 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title1",
       "art-7",
       "Artículo 7. Secretaría General de Telecomunicaciones, I"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title7",
+      "art-83",
+      "Artículo 83. Concepto y ámbito objetivo."
     ]
   ],
   "its": [
@@ -2245,6 +2269,20 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title4",
       "art-48",
       "Artículo 48. Sistema Común de Intercambio de documentos"
+    ]
+  ],
+  "itu": [
+    [
+      "BOE-A-2025-6004",
+      "title1",
+      "art-10",
+      "Artículo 10. Especificaciones técnicas de las emisiones"
+    ],
+    [
+      "BOE-A-2025-6004",
+      "title1",
+      "art-11",
+      "Artículo 11. Especificaciones técnicas de las emisiones"
     ]
   ]
 };

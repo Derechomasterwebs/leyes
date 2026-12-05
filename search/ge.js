@@ -2525,6 +2525,78 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-18",
       "Artículo 18. Recomendaciones sobre restricciones a la r"
+    ],
+    [
+      "BOE-A-2025-6004",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2025-6004",
+      "title1",
+      "art-2-2",
+      "Artículo 2. Múltiples digitales."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-193",
+      "Artículo 193. Características del aprovechamiento y det"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-12",
+      "Artículo 12. Uso eficaz y uso eficiente del dominio púb"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-13",
+      "Artículo 13. Uso compartido del dominio público radioel"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-33",
+      "Artículo 33. Resolución del procedimiento."
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-49",
+      "Artículo 49. Procedimiento para aprobación del proyecto"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-52",
+      "Artículo 52. Proyecto técnico."
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title7",
+      "art-84",
+      "Artículo 84. Autorización de negocios jurídicos para la"
+    ],
+    [
+      "BOE-A-1982-15030",
+      "title4",
+      "art-39",
+      "Artículo 39."
+    ],
+    [
+      "BOE-A-2010-16131",
+      "title1",
+      "art-2",
+      "Artículo 2. Líneas de actuación y operaciones financiab"
+    ],
+    [
+      "BOE-A-2010-16131",
+      "title2",
+      "art-5",
+      "Artículo 5. Identificación de acciones."
     ]
   ],
   "gestionadas": [
@@ -3157,6 +3229,42 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-107",
       "Artículo 107. Implantación obligatoria de sistemas tele"
+    ],
+    [
+      "BOE-A-2020-17340",
+      "title4",
+      "art-44",
+      "Artículo 44. Ejecución de los créditos que hayan de dis"
+    ],
+    [
+      "BOE-A-2022-16586",
+      "title3",
+      "art-18",
+      "Artículo 18. Gestión."
+    ],
+    [
+      "BOE-A-2024-10237",
+      "title1",
+      "art-3",
+      "Artículo 3. Dirección General de Ordenación de la Segur"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title6",
+      "art-296",
+      "Artículo 296."
+    ],
+    [
+      "BOE-A-2025-5409",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title5",
+      "art-22",
+      "Artículo 22. Dirección de Acción Humanitaria."
     ]
   ],
   "gestionados": [
@@ -5245,6 +5353,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-7",
       "Artículo 7. Efectos sobre indemnizaciones y restitucion"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-191",
+      "Artículo 191. Características de la aplicación informát"
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title4",
+      "art-54",
+      "Artículo 54. Incompatibilidades derivadas de instrument"
     ]
   ],
   "gestores": [
@@ -7801,6 +7921,72 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title10",
       "art-67",
       "Artículo 67. Recursos extraordinarios del Instituto."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title3",
+      "art-24",
+      "Artículo 24. Derecho de participación."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-156",
+      "Artículo 156. Principios generales de representación de"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-159",
+      "Artículo 159. Estatutos."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-181",
+      "Artículo 181. Información facilitada a los titulares de"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-182",
+      "Artículo 182. Información facilitada a otras entidades "
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-183",
+      "Artículo 183. Información facilitada previa solicitud."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-185",
+      "Artículo 185. Información que debe hacerse pública."
+    ],
+    [
+      "BOE-A-2023-10054",
+      "title2",
+      "art-7",
+      "Artículo 7. Derechos y obligaciones del titular de una "
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-102-bis",
+      "Artículo 102 bis. Control efectivo de caudales en usos "
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title9",
+      "art-366",
+      "Artículo 366. Sujetos obligados en materia de seguridad"
+    ],
+    [
+      "BOE-A-2010-16131",
+      "title2",
+      "art-8",
+      "Artículo 8. Comité Ejecutivo del Fondo para la Promoció"
     ]
   ],
   "gestionara": [
@@ -8127,6 +8313,78 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-21",
       "Artículo 21. Procedimiento del almacenamiento público."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-172",
+      "Artículo 172. Acuerdos de representación con otra entid"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-173",
+      "Artículo 173. Obligación de representación."
+    ],
+    [
+      "BOE-A-2014-13613",
+      "title2",
+      "art-18",
+      "Artículo 18. Gestión del crédito concedido."
+    ],
+    [
+      "BOE-A-2014-13613",
+      "title2",
+      "art-23",
+      "Artículo 23. Concertación de operaciones de crédito."
+    ],
+    [
+      "BOE-A-2014-13613",
+      "title2",
+      "art-24",
+      "Artículo 24. Condiciones financieras."
+    ],
+    [
+      "BOE-A-2014-13613",
+      "title3",
+      "art-40",
+      "Artículo 40. Ámbito objetivo."
+    ],
+    [
+      "BOE-A-2014-13613",
+      "title3",
+      "art-44",
+      "Artículo 44. Condiciones financieras aplicables a los m"
+    ],
+    [
+      "BOE-A-2014-13613",
+      "title3",
+      "art-53",
+      "Artículo 53. Gestión del crédito concedido."
+    ],
+    [
+      "BOE-A-2021-9176",
+      "title2",
+      "art-7-bis",
+      "Artículo 7 bis. Registro Administrativo Centralizado de"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title3",
+      "art-8",
+      "Artículo 8. Registro Nacional de Frecuencias"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title3",
+      "art-9",
+      "Artículo 9. Registro Público de Concesiones."
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title3",
+      "art-5",
+      "Artículo 5. Funciones."
     ]
   ],
   "genere": [
@@ -8627,6 +8885,60 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-175",
+      "Artículo 175. Recaudación y utilización de los derechos"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-90",
+      "Artículo 90."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-193",
+      "Artículo 193. Características del aprovechamiento y det"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-260",
+      "Artículo 260. Limitaciones a las actuaciones industrial"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-272-bis",
+      "Artículo 272 bis. Valores genéricos de calidad de las a"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-42",
+      "Artículo 42. Procedimiento de obtención del título habi"
+    ],
+    [
+      "BOE-A-2022-21739",
+      "title1",
+      "art-6",
+      "Artículo 6. Fin de aplicación de los beneficios y espec"
+    ],
+    [
+      "BOE-A-2015-12301",
+      "title4",
+      "art-11",
+      "Artículo 11. La solicitud de mediación."
+    ],
+    [
+      "BOE-A-2015-12301",
+      "title5",
+      "art-14",
+      "Artículo 14. La solicitud de arbitraje."
     ]
   ],
   "gerentes": [
@@ -8955,6 +9267,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-10",
       "Artículo 10. Contenido de la declaración."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-64",
+      "Artículo 64."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-244-sexies",
+      "Artículo 244 sexies. Catálogo Nacional de Reservas Hidr"
     ]
   ],
   "generar": [
@@ -13827,6 +14151,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-2018-5890",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2018-5890",
+      "title2",
+      "art-3",
+      "Artículo 3. Cálculo de la intensidad de las emisiones d"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-259-ter",
+      "Artículo 259 ter. Desbordamientos del sistema de saneam"
     ]
   ],
   "geografico": [
@@ -14681,6 +15023,54 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-23",
       "Artículo 23. Requisitos de la solicitud."
+    ],
+    [
+      "BOE-A-1996-4447",
+      "title3",
+      "art-41",
+      "Artículo 41. De la pluriactividad, pluriempleo y opción"
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title2",
+      "art-2",
+      "Artículo 2. Competencia y atribución de funciones."
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title2",
+      "art-37",
+      "Artículo 37. Moratorias."
+    ],
+    [
+      "BOE-A-2022-16586",
+      "title7",
+      "art-34",
+      "Artículo 34. Aprobación de programas operativos, y de l"
+    ],
+    [
+      "BOE-A-1979-30177",
+      "title2",
+      "art-23",
+      "Artículo 23."
+    ],
+    [
+      "BOE-A-2017-6015",
+      "title1",
+      "art-2",
+      "Artículo 2. Órganos competentes en el reconocimiento de"
+    ],
+    [
+      "BOE-A-2017-6015",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones y empleo de términos."
+    ],
+    [
+      "BOE-A-2017-6015",
+      "title2",
+      "art-4",
+      "Artículo 4. Requisitos de reconocimiento."
     ]
   ],
   "gestionarse": [
@@ -15015,6 +15405,48 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-152",
       "Artículo 152. Módulo de riesgo de mercado del capital o"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title3",
+      "art-24",
+      "Artículo 24. Derecho de participación."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-176",
+      "Artículo 176. Descuentos."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-177",
+      "Artículo 177. Reparto, pago y prescripción de derechos."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-178",
+      "Artículo 178. Función social y desarrollo de la oferta "
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-182",
+      "Artículo 182. Información facilitada a otras entidades "
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-183",
+      "Artículo 183. Información facilitada previa solicitud."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-185",
+      "Artículo 185. Información que debe hacerse pública."
     ]
   ],
   "genitales": [
@@ -15651,6 +16083,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-59",
       "Artículo 59. Prohibición de explotación directa de la i"
+    ],
+    [
+      "BOE-A-2022-11589",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito subjetivo de aplicación."
     ]
   ],
   "genealogico": [
@@ -16839,6 +17277,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-192",
+      "Artículo 192. Contenido del Registro y código de identi"
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title4",
+      "art-81",
+      "Artículo 81. Actuaciones en relación con la Comisión de"
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title6",
+      "art-132",
+      "Artículo 132. Identificación del auditor de cuentas en "
     ]
   ],
   "generador": [
@@ -17063,6 +17519,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-4",
       "Artículo 4. Determinación de establecimiento permanente"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title2",
+      "art-1",
+      "Artículo 1. Hecho generador."
+    ],
+    [
+      "BOE-A-2023-10054",
+      "title5",
+      "art-17",
+      "Artículo 17. Solicitud para la constitución de una red "
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-115",
+      "Artículo 115."
     ]
   ],
   "generalista": [
@@ -17807,6 +18281,36 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-26",
       "Artículo 26."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-168",
+      "Artículo 168. Ventanilla única de facturación y pago."
+    ],
+    [
+      "BOE-A-2020-17340",
+      "title2",
+      "art-9",
+      "Artículo 9. Registro estatal de entidades interesadas e"
+    ],
+    [
+      "BOE-A-2022-16586",
+      "title6",
+      "art-32",
+      "Artículo 32. Solicitud del saldo de la ayuda anual y de"
+    ],
+    [
+      "BOE-A-2022-16586",
+      "title6",
+      "art-33",
+      "Artículo 33. Cuenta justificativa."
+    ],
+    [
+      "BOE-A-2010-16131",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
     ]
   ],
   "generan": [
@@ -18037,6 +18541,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-32",
       "Artículo 32. Modificación de la Ley 8/1987, de 8 de jun"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title2",
+      "art-2",
+      "Artículo 2. Principios."
+    ],
+    [
+      "BOE-A-2018-10065",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "geolocalizacion": [
@@ -19677,6 +20193,66 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-34",
       "Artículo 34. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title21",
+      "art-194",
+      "Artículo 194. Funciones de mediación, arbitraje, determ"
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title2",
+      "art-13",
+      "Artículo 13. Responsables solidarios."
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title2",
+      "art-15",
+      "Artículo 15. Sucesores mortis causa."
+    ],
+    [
+      "BOE-A-2014-13613",
+      "title1",
+      "art-13",
+      "Artículo 13. Recursos del Fondo de Financiación a Comun"
+    ],
+    [
+      "BOE-A-2022-11589",
+      "title5",
+      "art-47",
+      "Artículo 47. Infracciones."
+    ],
+    [
+      "BOE-A-2017-6015",
+      "title2",
+      "art-13",
+      "Artículo 13. Control del funcionamiento democrático."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title3",
+      "art-9-bis",
+      "Artículo 9 bis. Limitaciones a los usos en la zona de f"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title3",
+      "art-9-ter",
+      "Artículo 9 ter. Obras y construcciones en la zona de fl"
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title2",
+      "art-2",
+      "Artículo 2. Objeto y fines."
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title5",
+      "art-91",
+      "Artículo 91. Plan de control de la actividad de auditor"
     ]
   ],
   "gestantes": [
@@ -19789,6 +20365,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-6",
       "Artículo 6. Dirección General de Planificación, Innovac"
+    ],
+    [
+      "BOE-A-2009-20652",
+      "title1",
+      "art-2",
+      "Artículo 2. Discapacidades que pueden dar lugar a la re"
     ]
   ],
   "generalizado": [
@@ -19953,6 +20535,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-101",
       "Artículo 101. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-244",
+      "Artículo 244. Protección de las aguas subterráneas fren"
     ]
   ],
   "generada": [
@@ -20585,6 +21173,66 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-2023-10054",
+      "title3",
+      "art-11",
+      "Artículo 11. Medida."
+    ],
+    [
+      "BOE-A-2023-10054",
+      "title5",
+      "art-17",
+      "Artículo 17. Solicitud para la constitución de una red "
+    ],
+    [
+      "BOE-A-2022-16586",
+      "title2",
+      "art-11",
+      "Artículo 11. Normas específicas sobre inversiones en ac"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title3",
+      "art-10",
+      "Artículo 10. Gestión de los episodios de avenidas e inu"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-180",
+      "Artículo 180. Condiciones que se imponen en la autoriza"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-240-ter",
+      "Artículo 240 ter. Delimitación cartográfica del dominio"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-253-ter",
+      "Artículo 253 ter. Control y vigilancia de los retornos "
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-259-ter",
+      "Artículo 259 ter. Desbordamientos del sistema de saneam"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-259-quinquies",
+      "Artículo 259 quinquies. Plan integral de gestión del si"
+    ],
+    [
+      "BOE-A-2010-16131",
+      "title1",
+      "art-2",
+      "Artículo 2. Líneas de actuación y operaciones financiab"
     ]
   ],
   "generos": [
@@ -21001,6 +21649,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-43",
       "Artículo 43. Faltas y averías."
+    ],
+    [
+      "BOE-A-2006-9958",
+      "title1",
+      "art-2",
+      "Artículo 2. Servicio público de radio y televisión del "
+    ],
+    [
+      "BOE-A-2006-9958",
+      "title1",
+      "art-3",
+      "Artículo 3. Encomienda del servicio público de radio y "
     ]
   ],
   "geotermicos": [
@@ -21069,6 +21729,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title43",
       "art-41-9",
       "Artículo 41. Vertidos directos de contaminantes en agua"
+    ],
+    [
+      "BOE-A-1979-30177",
+      "title2",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "generalitat": [
@@ -22101,6 +22767,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-15",
       "Artículo 15. Objetivos."
+    ],
+    [
+      "BOE-A-2020-17340",
+      "title4",
+      "art-37",
+      "Artículo 37. Créditos vinculantes y control de gestión."
     ]
   ],
   "generaus": [
@@ -23857,6 +24529,48 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-109",
       "Artículo 109. Régimen especial de la firma electrónica "
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title2",
+      "art-13",
+      "Artículo 13. Responsables solidarios."
+    ],
+    [
+      "BOE-A-2022-11589",
+      "title5",
+      "art-49",
+      "Artículo 49. Criterios de graduación de las sanciones."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title2",
+      "art-1-bis",
+      "Artículo 1 bis. Definiciones."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-133",
+      "Artículo 133. Inicio de la tramitación para aprovechami"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-191",
+      "Artículo 191. Características de la aplicación informát"
+    ],
+    [
+      "BOE-A-2025-5409",
+      "title3",
+      "art-10",
+      "Artículo 10. Otras modulaciones."
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title4",
+      "art-72",
+      "Artículo 72. Deber de conservación y custodia."
     ]
   ],
   "generadoras": [
@@ -23973,6 +24687,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-3",
       "Artículo 3. Principio de desarrollo territorial y urban"
+    ],
+    [
+      "BOE-A-2009-20652",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2009-20652",
+      "title1",
+      "art-5",
+      "Artículo 5. Acreditación de la discapacidad."
     ]
   ],
   "generadora": [
@@ -24077,6 +24803,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-53",
       "Artículo 53. Subvención por inversión fija generadora d"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-155",
+      "Artículo 155."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-246",
+      "Artículo 246. Iniciación del procedimiento de autorizac"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-254-bis",
+      "Artículo 254 bis. Contenido de los Censos de Vertidos A"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title7",
+      "art-326-ter",
+      "Artículo 326 ter. Valoración de daños al dominio públic"
     ]
   ],
   "gestiones": [
@@ -25067,6 +25817,36 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-70",
       "Artículo 70. Modificación de la disposición adicional d"
+    ],
+    [
+      "BOE-A-2019-2364",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2009-20890",
+      "title1",
+      "art-8",
+      "Artículo 8. Funcionamiento."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title2",
+      "art-1-bis",
+      "Artículo 1 bis. Definiciones."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title7",
+      "art-326-bis",
+      "Artículo 326 bis. Valoración de daños al dominio públic"
+    ],
+    [
+      "BOE-A-2015-8147",
+      "title2",
+      "art-14",
+      "Artículo 14. Principio general de independencia."
     ]
   ],
   "gestione": [
@@ -25465,6 +26245,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-21",
       "Artículo 21. Procedimiento del almacenamiento público."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title3",
+      "art-20",
+      "Artículo 20. Comunicación pública."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-152",
+      "Artículo 152. Requisitos de las entidades dependientes "
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-184",
+      "Artículo 184. Exactitud de la información sobre los rep"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-123",
+      "Artículo 123. Solicitud y documentación."
     ]
   ],
   "generico": [
@@ -25761,6 +26565,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title8",
       "art-157",
       "Artículo 157. Contenido de la demanda."
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title2",
+      "art-29",
+      "Artículo 29. Aval genérico."
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title2",
+      "art-44",
+      "Artículo 44. Derecho a la devolución de ingresos indebi"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-272-bis",
+      "Artículo 272 bis. Valores genéricos de calidad de las a"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-272-ter",
+      "Artículo 272 ter. Declaración de contaminación puntual "
     ]
   ],
   "geotecnico": [
@@ -25837,6 +26665,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title8",
       "art-83",
       "Artículo 83. Zonas de protección de la carretera."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title2",
+      "art-1-bis",
+      "Artículo 1 bis. Definiciones."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-193",
+      "Artículo 193. Características del aprovechamiento y det"
     ]
   ],
   "generalizar": [
@@ -26199,6 +27039,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-2023-10054",
+      "title2",
+      "art-9",
+      "Artículo 9. Obligaciones y derechos de los consumidores"
+    ],
+    [
+      "BOE-A-2023-10054",
+      "title3",
+      "art-11",
+      "Artículo 11. Medida."
+    ],
+    [
+      "BOE-A-2023-10054",
+      "title5",
+      "art-17",
+      "Artículo 17. Solicitud para la constitución de una red "
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-115",
+      "Artículo 115."
     ]
   ],
   "gerencia": [
@@ -26609,6 +27473,42 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-1",
       "Artículo 1. Supuestos incluidos."
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title2",
+      "art-35",
+      "Artículo 35. Procedimiento."
+    ],
+    [
+      "BOE-A-2024-10237",
+      "title1",
+      "art-2",
+      "Artículo 2. Secretaría de Estado de la Seguridad Social"
+    ],
+    [
+      "BOE-A-2024-10237",
+      "title1",
+      "art-10",
+      "Artículo 10. Subsecretaría de Inclusión, Seguridad Soci"
+    ],
+    [
+      "BOE-A-2024-6087",
+      "title1",
+      "art-1",
+      "Artículo 1. Organización general del departamento."
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title5",
+      "art-16",
+      "Artículo 16. Estructura básica."
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title5",
+      "art-23",
+      "Artículo 23. Dirección de Cooperación Financiera y Gere"
     ]
   ],
   "gerente": [
@@ -26989,6 +27889,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title7",
       "art-79",
       "Artículo 79."
+    ],
+    [
+      "BOE-A-1991-6824",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ],
   "genericos": [
@@ -27189,6 +28095,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-19",
       "Artículo 19. Presentación de la demanda y pluralidad de"
+    ],
+    [
+      "BOE-A-2025-6004",
+      "title1",
+      "art-10",
+      "Artículo 10. Especificaciones técnicas de las emisiones"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-272-bis",
+      "Artículo 272 bis. Valores genéricos de calidad de las a"
     ]
   ],
   "gestacion": [
@@ -27571,6 +28489,36 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-23",
       "Artículo 23. Intervención del Fondo de Garantía Salaria"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-153",
+      "Artículo 153. Requisitos de los operadores de gestión i"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-164",
+      "Artículo 164. Tarifas generales."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-178",
+      "Artículo 178. Función social y desarrollo de la oferta "
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-185",
+      "Artículo 185. Información que debe hacerse pública."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-189",
+      "Artículo 189. Informe anual de transparencia."
     ]
   ],
   "geograficamente": [
@@ -27819,6 +28767,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title11",
       "art-191",
       "Artículo 191. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title10",
+      "art-108",
+      "Artículo 108. Constitución de limitaciones y servidumbr"
     ]
   ],
   "gerencias": [
@@ -28123,6 +29077,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-21",
       "Artículo 21. Procedimiento del almacenamiento público."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title3",
+      "art-24",
+      "Artículo 24. Derecho de participación."
     ]
   ],
   "gestoria": [
@@ -28217,6 +29177,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title15",
       "art-21-11",
       "Artículo 21. Sistema Júcar."
+    ],
+    [
+      "BOE-A-2022-11589",
+      "title2",
+      "art-6",
+      "Artículo 6. Definiciones."
     ]
   ],
   "generaria": [
@@ -28427,6 +29393,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title25",
       "art-751",
       "Artículo 751."
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title2",
+      "art-37",
+      "Artículo 37. Moratorias."
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title4",
+      "art-102",
+      "Artículo 102. Embargo de los restantes bienes muebles y"
     ]
   ],
   "geoportal": [
@@ -28619,6 +29597,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-21",
       "Artículo 21. Derechos en el ámbito de la educación."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title3",
+      "art-10",
+      "Artículo 10. Obras y títulos originales."
     ]
   ],
   "geofisicos": [
@@ -28729,6 +29713,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title2",
+      "art-1-bis",
+      "Artículo 1 bis. Definiciones."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-193",
+      "Artículo 193. Características del aprovechamiento y det"
     ]
   ],
   "geoespacial": [
@@ -28859,6 +29855,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-76",
       "Artículo 76. Muestra de control sobre el terreno."
+    ],
+    [
+      "BOE-A-2022-17476",
+      "title3",
+      "art-19",
+      "Artículo 19. Porcentaje de control y muestreo en los co"
     ]
   ],
   "gerenciales": [
@@ -28971,6 +29973,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-28",
       "Artículo 28. El Comité Científico de parques nacionales"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title3",
+      "art-15",
+      "Artículo 15. Dominio público hidráulico de los acuífero"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-244-bis",
+      "Artículo 244 bis. Reservas hidrológicas. Concepto y tip"
     ]
   ],
   "geologicos": [
@@ -29129,6 +30143,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-180",
+      "Artículo 180. Condiciones que se imponen en la autoriza"
     ]
   ],
   "geologico": [
@@ -29281,6 +30301,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title10",
       "art-124",
       "Artículo 124. Tipos de expedientes de autorización de o"
+    ],
+    [
+      "BOE-A-2002-1754",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title2",
+      "art-1-bis",
+      "Artículo 1 bis. Definiciones."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title7",
+      "art-326-ter",
+      "Artículo 326 ter. Valoración de daños al dominio públic"
     ]
   ],
   "generaran": [
@@ -29519,6 +30557,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-11",
       "Artículo 11. Intervención General de la Administración "
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title2",
+      "art-29",
+      "Artículo 29. Aval genérico."
+    ],
+    [
+      "BOE-A-2015-8147",
+      "title2",
+      "art-15",
+      "Artículo 15. Identificación de amenazas y adopción de m"
     ]
   ],
   "generaron": [
@@ -29925,6 +30975,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-68",
       "Artículo 68. Entornos remotos de trabajo."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title2",
+      "art-1-bis",
+      "Artículo 1 bis. Definiciones."
     ]
   ],
   "germenes": [
@@ -30465,6 +31521,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-6",
       "Artículo 6. Objetivos."
+    ],
+    [
+      "BOE-A-2006-9958",
+      "title1",
+      "art-2",
+      "Artículo 2. Servicio público de radio y televisión del "
     ]
   ],
   "generalizacion": [
@@ -30771,6 +31833,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2021-9176",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-49-bis",
+      "Artículo 49 bis. Orden de preferencia de usos privativo"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-193",
+      "Artículo 193. Características del aprovechamiento y det"
     ]
   ],
   "geoquimicos": [
@@ -31227,6 +32307,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title10",
       "art-126",
       "Artículo 126. Documentación a acompañar a la solicitud."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-126",
+      "Artículo 126. Obras dentro y sobre el dominio público h"
     ]
   ],
   "georreferenciada": [
@@ -31525,6 +32611,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-44",
       "Artículo 44. Medidas en el ámbito registral."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-259-ter",
+      "Artículo 259 ter. Desbordamientos del sistema de saneam"
     ]
   ],
   "geologica": [
@@ -32069,6 +33161,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-4",
       "Artículo 4. Caracterización."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title3",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-240-bis",
+      "Artículo 240 bis. Inventario de cauces públicos y lagos"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-240-ter",
+      "Artículo 240 ter. Delimitación cartográfica del dominio"
     ]
   ],
   "gerencial": [
@@ -32195,6 +33305,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-15",
       "Artículo 15. Dimensiones de la carga."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title2",
+      "art-1-bis",
+      "Artículo 1 bis. Definiciones."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-242",
+      "Artículo 242. Instrucción del procedimiento de apeo y d"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-242-bis",
+      "Artículo 242 bis. Proyecto de deslinde y resolución del"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-244-bis",
+      "Artículo 244 bis. Reservas hidrológicas. Concepto y tip"
     ]
   ],
   "germinales": [
@@ -32217,6 +33351,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-17",
       "Artículo 17. Publicidad."
+    ],
+    [
+      "BOE-A-2020-17340",
+      "title4",
+      "art-45",
+      "Artículo 45. Régimen de control previo aplicable a los "
     ]
   ],
   "gestalgar": [
@@ -32329,6 +33469,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title9",
       "art-37",
       "Artículo 37. Criterios para la gestión de las zonas inu"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title3",
+      "art-14",
+      "Artículo 14."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-76",
+      "Artículo 76. Autorizaciones de extracción de áridos."
     ]
   ],
   "geriatricas": [
@@ -32387,6 +33539,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title21",
       "art-10-11",
       "Artículo 10. Definición del régimen de caudales ecológi"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title3",
+      "art-9",
+      "Artículo 9. Zona de policía."
     ]
   ],
   "germoplasma": [
@@ -32679,6 +33837,86 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-5",
       "Artículo 5. Excepciones a la patentabilidad."
+    ]
+  ],
+  "generis": [
+    [
+      "BOE-A-1996-8930",
+      "title4",
+      "art-40-ter",
+      "Artículo 40 ter. Salvaguardia de aplicación de otras di"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title16",
+      "art-133",
+      "Artículo 133. Objeto de protección."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title16",
+      "art-135",
+      "Artículo 135. Excepciones al derecho «sui generis»."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title22",
+      "art-197",
+      "Artículo 197. Límites a la propiedad intelectual y medi"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title23",
+      "art-203",
+      "Artículo 203. Beneficiarios de la protección del derech"
+    ]
+  ],
+  "gestevision": [
+    [
+      "BOE-A-2025-6004",
+      "title1",
+      "art-7",
+      "Artículo 7. Fase 1. Distribución de los múltiples digit"
+    ]
+  ],
+  "geomorfologico": [
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-76",
+      "Artículo 76. Autorizaciones de extracción de áridos."
+    ]
+  ],
+  "georeferenciada": [
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-191",
+      "Artículo 191. Características de la aplicación informát"
+    ]
+  ],
+  "geotermico": [
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-257",
+      "Artículo 257. Consideraciones generales."
+    ]
+  ],
+  "geoestacionarias": [
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-40",
+      "Artículo 40. Recursos órbita-espectro: Concepto y natur"
+    ]
+  ],
+  "geoestacionaria": [
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-40",
+      "Artículo 40. Recursos órbita-espectro: Concepto y natur"
     ]
   ]
 };

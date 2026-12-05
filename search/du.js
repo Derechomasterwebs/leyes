@@ -1803,6 +1803,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title17",
       "art-297",
       "Artículo 297. Ejecución provisional de la sentencia que"
+    ],
+    [
+      "BOE-A-2022-16586",
+      "title5",
+      "art-25",
+      "Artículo 25. Presentación de los proyectos de programas"
+    ],
+    [
+      "BOE-A-2020-4554",
+      "title1",
+      "art-1",
+      "Artículo 1. Arrendamientos para uso distinto del de viv"
     ]
   ],
   "duplicacion": [
@@ -2059,6 +2071,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title4",
       "art-17",
       "Artículo 17. Adopción de acuerdos. Mesa de la Asamblea."
+    ],
+    [
+      "BOE-A-1980-23778",
+      "title1",
+      "articulo-octavo",
+      "Artículo octavo."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-195-bis",
+      "Artículo 195 bis. Cancelación de inscripciones."
     ]
   ],
   "duplicidades": [
@@ -2193,6 +2217,24 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-9",
       "Artículo 9. Presentación de solicitudes."
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title2",
+      "art-45",
+      "Artículo 45. Competencia y plazo de resolución."
+    ],
+    [
+      "BOE-A-2024-10237",
+      "title1",
+      "art-9",
+      "Artículo 9. Secretaría General de Inclusión."
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title4",
+      "art-8",
+      "Artículo 8. Principios."
     ]
   ],
   "duplo": [
@@ -2779,6 +2821,30 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title27",
       "art-1289",
       "Artículo 1289."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title4",
+      "art-27",
+      "Artículo 27. Duración y cómputo en obras póstumas, seud"
+    ],
+    [
+      "BOE-A-2020-17340",
+      "title4",
+      "art-57",
+      "Artículo 57. Instrucciones de la Junta Consultiva de Co"
+    ],
+    [
+      "BOE-A-2022-21739",
+      "title1",
+      "art-4",
+      "Artículo 4. Certificación del emprendimiento innovador "
+    ],
+    [
+      "BOE-A-2015-8147",
+      "title2",
+      "art-5",
+      "Artículo 5. Informe de auditoría de cuentas anuales."
     ]
   ],
   "durara": [
@@ -2871,6 +2937,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title7",
       "art-86",
       "Artículo 86. Prejudicialidad penal y social."
+    ],
+    [
+      "BOE-A-2017-6015",
+      "title4",
+      "art-25",
+      "Artículo 25. Suspensión del reconocimiento."
+    ],
+    [
+      "BOE-A-1982-15030",
+      "title3",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "duradero": [
@@ -3395,6 +3473,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-126",
       "Artículo 126. Deber particular de información en los se"
+    ],
+    [
+      "BOE-A-2020-4554",
+      "title5",
+      "art-26",
+      "Artículo 26. Creación de la Fundación España Deporte Gl"
     ]
   ],
   "duplicados": [
@@ -3547,6 +3631,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-20",
       "Artículo 20. Tasa por prestación de servicios y realiza"
+    ],
+    [
+      "BOE-A-2014-13613",
+      "title2",
+      "art-32",
+      "Artículo 32. Procedimiento para el suministro de inform"
+    ],
+    [
+      "BOE-A-2014-13613",
+      "title2",
+      "art-38",
+      "Artículo 38. Procedimiento para el pago."
     ]
   ],
   "duda": [
@@ -3929,6 +4025,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title5",
       "art-56",
       "Artículo 56. Accesibilidad de la materia biológica."
+    ],
+    [
+      "BOE-A-1985-17303",
+      "title1",
+      "art-5",
+      "Artículo 5. Duración y modalidades del contrato de trab"
     ]
   ],
   "dueno": [
@@ -5393,6 +5495,36 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-42",
       "Artículo 42. Abastecimiento de labores y efectos."
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title4",
+      "art-96",
+      "Artículo 96. Embargo de dinero efectivo o en cuentas ab"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title7",
+      "art-326-quater",
+      "Artículo 326 quáter. Normas sobre toma de muestras."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title7",
+      "art-329",
+      "Artículo 329. Denuncias y actuaciones previas a un expe"
+    ],
+    [
+      "BOE-A-1991-6824",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title5",
+      "art-96",
+      "Artículo 96. Documentación de las actuaciones de contro"
     ]
   ],
   "duodecimo": [
@@ -5475,6 +5607,42 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-29-1994-de-24-de-nov",
       "Artículo primero. Modificación de la Ley 29/1994, de 24"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title4",
+      "art-26",
+      "Artículo 26. Duración y cómputo."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title4",
+      "art-27",
+      "Artículo 27. Duración y cómputo en obras póstumas, seud"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title4",
+      "art-28",
+      "Artículo 28. Duración y cómputo de las obras en colabor"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title12",
+      "art-127",
+      "Artículo 127. Duración de los derechos de explotación."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title14",
+      "art-130",
+      "Artículo 130. Duración de los derechos."
+    ],
+    [
+      "BOE-A-1979-30177",
+      "title3",
+      "art-27",
+      "Artículo 27."
     ]
   ],
   "duodecima": [
@@ -5663,6 +5831,48 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-19",
       "Artículo 19. Modificación de la Ley 34/1998, de 7 de oc"
+    ],
+    [
+      "BOE-A-2021-9176",
+      "title5",
+      "art-21",
+      "Artículo 21. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-102-bis",
+      "Artículo 102 bis. Control efectivo de caudales en usos "
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-252-bis",
+      "Artículo 252 bis. Control efectivo de los caudales vert"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-255",
+      "Artículo 255. Normas generales sobre entidades colabora"
+    ],
+    [
+      "BOE-A-2006-9958",
+      "title2",
+      "art-5",
+      "Artículo 5. Naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2022-21739",
+      "title3",
+      "art-11",
+      "Artículo 11. Inscripción de actos y acuerdos en el Regi"
+    ],
+    [
+      "BOE-A-2022-21739",
+      "title3",
+      "art-12",
+      "Artículo 12. Aranceles notariales y registrales y tasas"
     ]
   ],
   "duplicadas": [
@@ -6147,6 +6357,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title2",
+      "art-1-bis",
+      "Artículo 1 bis. Definiciones."
     ]
   ],
   "duchas": [
@@ -6451,6 +6667,24 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title41",
       "art-1906",
       "Artículo 1906."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-19",
+      "Artículo 19."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-21",
+      "Artículo 21."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-46",
+      "Artículo 46."
     ]
   ],
   "duplicaran": [
@@ -7357,6 +7591,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title18",
       "art-460",
       "Artículo 460."
+    ],
+    [
+      "BOE-A-2017-6015",
+      "title4",
+      "art-25",
+      "Artículo 25. Suspensión del reconocimiento."
     ]
   ],
   "dulces": [
@@ -7389,6 +7629,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-275",
+      "Artículo 275."
     ]
   ],
   "duelas": [
@@ -7451,6 +7697,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-11",
       "Artículo 11. Trabajo de personas menores de edad."
+    ],
+    [
+      "BOE-A-2021-9176",
+      "title2",
+      "art-4-bis",
+      "Artículo 4 bis. Requisitos para el ejercicio de la acti"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title8",
+      "art-90",
+      "Artículo 90. Modificación de los títulos habilitantes p"
     ]
   ],
   "duplicar": [
@@ -7525,6 +7783,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-37",
       "Artículo 37. Funciones de nivel superior."
+    ],
+    [
+      "BOE-A-2022-21739",
+      "title2",
+      "art-9",
+      "Artículo 9. Requisitos de identificación de inversores "
     ]
   ],
   "dudan": [
@@ -7663,6 +7927,14 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title25",
       "art-772",
       "Artículo 772."
+    ]
+  ],
+  "dupliquen": [
+    [
+      "BOE-A-1980-23778",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
     ]
   ]
 };

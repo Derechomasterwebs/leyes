@@ -11925,6 +11925,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-11",
       "Artículo 11. Procedimiento en el ámbito penal."
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title6",
+      "art-137",
+      "Artículo 137. Normas especiales."
     ]
   ],
   "tiempos": [
@@ -12449,6 +12455,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title16",
       "art-404",
       "Artículo 404."
+    ],
+    [
+      "BOE-A-1985-17303",
+      "title1",
+      "art-7",
+      "Artículo 7. Retribuciones."
+    ],
+    [
+      "BOE-A-2006-9958",
+      "title2",
+      "art-28",
+      "Artículo 28. Pluralismo y derecho de acceso."
     ]
   ],
   "tipificado": [
@@ -12631,6 +12649,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-1",
       "Artículo 1. Ámbito objetivo."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-128",
+      "Artículo 128. Concesiones sujetas al procedimiento simp"
     ]
   ],
   "titulados": [
@@ -13119,6 +13143,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title6",
       "art-27",
       "Artículo 27. Requisitos de titulación del profesorado e"
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title7",
+      "art-47",
+      "Artículo 47. Personal directivo."
     ]
   ],
   "tituladas": [
@@ -13319,6 +13349,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title6",
       "art-26",
       "Artículo 26. Requisitos de titulación del profesorado e"
+    ],
+    [
+      "BOE-A-1979-30177",
+      "title2",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-1982-15030",
+      "title2",
+      "art-9",
+      "Artículo 9."
     ]
   ],
   "tipificacion": [
@@ -13513,6 +13555,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-101",
       "Artículo 101. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2022-11589",
+      "title5",
+      "art-46",
+      "Artículo 46. Objeto y ámbito de aplicación."
     ]
   ],
   "tipicidad": [
@@ -13589,6 +13637,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y fines."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-102",
+      "Artículo 102. Elementos de la concesión."
     ]
   ],
   "tir": [
@@ -13875,6 +13929,36 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-51",
       "Artículo 51. Graduación de sanciones."
+    ],
+    [
+      "BOE-A-2023-2628",
+      "title1",
+      "articulo-unico-aprobacion-del-estatuto-de-la-fabrica-naciona",
+      "Artículo único. Aprobación del Estatuto de la Fábrica N"
+    ],
+    [
+      "BOE-A-2023-2628",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2023-2628",
+      "title2",
+      "art-2",
+      "Artículo 2. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2023-2628",
+      "title2",
+      "art-3",
+      "Artículo 3. Denominación y domicilio institucional."
+    ],
+    [
+      "BOE-A-2023-2628",
+      "title6",
+      "art-25",
+      "Artículo 25. Patrimonio y recursos propios."
     ]
   ],
   "tiendas": [
@@ -14021,6 +14105,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-25",
       "Artículo 25. Autorizaciones de venta con recargo."
+    ],
+    [
+      "BOE-A-2021-9176",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "tiendan": [
@@ -14161,6 +14251,24 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title8",
       "art-180",
       "Artículo 180. Medidas cautelares."
+    ],
+    [
+      "BOE-A-1979-30177",
+      "title1",
+      "art-9",
+      "Artículo 9."
+    ],
+    [
+      "BOE-A-1982-15030",
+      "title1",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title6",
+      "art-125",
+      "Artículo 125. Negativa o resistencia a la actuación de "
     ]
   ],
   "ticu": [
@@ -14339,6 +14447,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title6",
       "art-74",
       "Artículo 74. El Registro Electrónico de Apoderamientos "
+    ],
+    [
+      "BOE-A-2022-11589",
+      "title3",
+      "art-36",
+      "Artículo 36. Estadísticas y estudios."
     ]
   ],
   "tipologia": [
@@ -14863,6 +14977,48 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-68",
       "Artículo 68. Modificaciones de la Ley 30/1992, de Régim"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-126-quinquies",
+      "Artículo 126 quinquies. Conservación, mantenimiento e i"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-193",
+      "Artículo 193. Características del aprovechamiento y det"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-243-quinquies",
+      "Artículo 243 quinquies. Zonificación de los perímetros "
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-244-bis",
+      "Artículo 244 bis. Reservas hidrológicas. Concepto y tip"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title7",
+      "art-326-ter",
+      "Artículo 326 ter. Valoración de daños al dominio públic"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title9",
+      "art-356",
+      "Artículo 356. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-52",
+      "Artículo 52. Proyecto técnico."
     ]
   ],
   "tipica": [
@@ -15263,6 +15419,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-14",
       "Artículo 14. Dirección General del Patrimonio del Estad"
+    ],
+    [
+      "BOE-A-2024-6087",
+      "title1",
+      "art-6",
+      "Artículo 6. Subsecretaría de Cultura."
     ]
   ],
   "tipifique": [
@@ -15303,6 +15465,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-de-contratos-de-las-ad",
       "Artículo único. Modificación de la Ley de Contratos de "
+    ],
+    [
+      "BOE-A-2020-17340",
+      "title4",
+      "art-69",
+      "Artículo 69. Ejecución del Plan de Recuperación, Transf"
     ]
   ],
   "titulizacion": [
@@ -16215,6 +16383,42 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title31",
       "art-1579",
       "Artículo 1579."
+    ],
+    [
+      "BOE-A-2015-13208",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos de venta o consumo de biocarburan"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-74",
+      "Artículo 74. Normas complementarias de procedimiento en"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-99",
+      "Artículo 99."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-100",
+      "Artículo 100."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-130",
+      "Artículo 130. Procedimiento para otorgar concesiones de"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-275",
+      "Artículo 275."
     ]
   ],
   "tirada": [
@@ -16235,6 +16439,24 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-17",
       "Artículo 17. Régimen especial de bienes usados, objetos"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title6",
+      "art-64",
+      "Artículo 64. Obligaciones del editor."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title6",
+      "art-65",
+      "Artículo 65. Obligaciones del autor."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title6",
+      "art-72",
+      "Artículo 72. Control de tirada."
     ]
   ],
   "tiradas": [
@@ -16367,6 +16589,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-4",
       "Artículo 4. Obligaciones de los interesados."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title4",
+      "art-34",
+      "Artículo 34. Utilización de bases de datos por el usuar"
     ]
   ],
   "tinta": [
@@ -16785,6 +17013,42 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title8",
+      "art-343",
+      "Artículo 343. Cesión de derechos."
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title10",
+      "art-109",
+      "Artículo 109. Protección activa del dominio público rad"
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title6",
+      "art-116",
+      "Artículo 116. Denuncia."
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title6",
+      "art-128",
+      "Artículo 128. Realización de trabajos de auditoría sin "
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title6",
+      "art-131",
+      "Artículo 131. Comunicaciones a las autoridades supervis"
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title6",
+      "art-132",
+      "Artículo 132. Identificación del auditor de cuentas en "
     ]
   ],
   "tie": [
@@ -17159,6 +17423,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-39",
       "Artículo 39. Etiquetado y envasado."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title3",
+      "art-25",
+      "Artículo 25. Compensación equitativa por copia privada."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-192",
+      "Artículo 192. Contenido del Registro y código de identi"
     ]
   ],
   "titulado": [
@@ -17677,6 +17953,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title10",
       "art-124",
       "Artículo 124. Tipos de expedientes de autorización de o"
+    ],
+    [
+      "BOE-A-2023-10054",
+      "title5",
+      "art-17",
+      "Artículo 17. Solicitud para la constitución de una red "
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title4",
+      "art-130",
+      "Artículo 130. Efectos."
     ]
   ],
   "tireostatico": [
@@ -18273,6 +18561,14 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ]
+  ],
+  "tipografica": [
+    [
+      "BOE-A-1996-8930",
+      "title14",
+      "art-129",
+      "Artículo 129. Obras inéditas en dominio público y obras"
     ]
   ]
 };

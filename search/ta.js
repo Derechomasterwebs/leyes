@@ -3857,6 +3857,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-31",
       "Artículo 31. Anteproyectos."
+    ],
+    [
+      "BOE-A-2023-10054",
+      "title5",
+      "art-17",
+      "Artículo 17. Solicitud para la constitución de una red "
     ]
   ],
   "tasa": [
@@ -5867,6 +5873,24 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title43",
       "art-1935",
       "Artículo 1935."
+    ],
+    [
+      "BOE-A-1996-4447",
+      "title3",
+      "art-42",
+      "Artículo 42. De la afiliación y alta de los extranjeros"
+    ],
+    [
+      "BOE-A-2015-8147",
+      "title2",
+      "art-22",
+      "Artículo 22. Régimen de contratación."
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title4",
+      "art-60",
+      "Artículo 60. Prórroga y rescisión."
     ]
   ],
   "tareas": [
@@ -7029,6 +7053,24 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title8",
       "art-31",
       "Artículo 31. Funciones de las autoridades regionales de"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title8",
+      "art-96",
+      "Artículo 96. Objeto de la protección."
+    ],
+    [
+      "BOE-A-2006-9958",
+      "title2",
+      "art-25",
+      "Artículo 25. Principios de producción y programación."
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title5",
+      "art-16",
+      "Artículo 16. Estructura básica."
     ]
   ],
   "taquillas": [
@@ -7067,6 +7109,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-10",
       "Artículo 10. Derecho a la intimidad y dignidad personal"
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title4",
+      "art-96",
+      "Artículo 96. Embargo de dinero efectivo o en cuentas ab"
     ]
   ],
   "tarde": [
@@ -7345,6 +7393,36 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title9",
       "art-90",
       "Artículo 90. Obligación de explotar."
+    ],
+    [
+      "BOE-A-2022-16586",
+      "title2",
+      "art-14",
+      "Artículo 14. Modificaciones del programa operativo rela"
+    ],
+    [
+      "BOE-A-2022-16586",
+      "title6",
+      "art-31",
+      "Artículo 31. Pagos parciales de la ayuda anual de la Un"
+    ],
+    [
+      "BOE-A-2022-16586",
+      "title6",
+      "art-32",
+      "Artículo 32. Solicitud del saldo de la ayuda anual y de"
+    ],
+    [
+      "BOE-A-2023-2628",
+      "title4",
+      "art-14",
+      "Artículo 14. Funcionamiento del Consejo Rector."
+    ],
+    [
+      "BOE-A-1991-6824",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ],
   "tacita": [
@@ -7605,6 +7683,24 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title43",
       "art-1937",
       "Artículo 1937."
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title2",
+      "art-15",
+      "Artículo 15. Sucesores mortis causa."
+    ],
+    [
+      "BOE-A-2014-13613",
+      "title4",
+      "art-56",
+      "Artículo 56. Contenido mínimo del registro electrónico "
+    ],
+    [
+      "BOE-A-2020-4554",
+      "title3",
+      "art-10",
+      "Artículo 10. Limitación de los efectos temporales de la"
     ]
   ],
   "tablon": [
@@ -7925,6 +8021,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-7",
       "Artículo 7. Resolución."
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title4",
+      "art-117",
+      "Artículo 117. Anuncio de subasta."
     ]
   ],
   "tablones": [
@@ -8859,6 +8961,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-43",
       "Artículo 43. Modificación de la Ley 13/1996, de 30 de d"
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title3",
+      "art-81",
+      "Artículo 81. Costas procesales."
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title4",
+      "art-110",
+      "Artículo 110. Valoración de bienes."
     ]
   ],
   "tabaco": [
@@ -10563,6 +10677,30 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
       "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-164",
+      "Artículo 164. Tarifas generales."
+    ],
+    [
+      "BOE-A-2020-17340",
+      "title4",
+      "art-55",
+      "Artículo 55. Encargos a medios propios."
+    ],
+    [
+      "BOE-A-2025-5409",
+      "title3",
+      "art-7",
+      "Artículo 7. Descuentos, reducciones y exenciones."
+    ],
+    [
+      "BOE-A-2025-5409",
+      "title3",
+      "art-10",
+      "Artículo 10. Otras modulaciones."
     ]
   ],
   "tardar": [
@@ -11261,6 +11399,78 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-21",
       "Artículo 21. Procedimiento del almacenamiento público."
+    ],
+    [
+      "BOE-A-2022-16586",
+      "title2",
+      "art-7",
+      "Artículo 7. Aprobación de los proyectos de programas op"
+    ],
+    [
+      "BOE-A-2022-16586",
+      "title2",
+      "art-8",
+      "Artículo 8. Presentación de los proyectos de programas "
+    ],
+    [
+      "BOE-A-2022-16586",
+      "title2",
+      "art-14",
+      "Artículo 14. Modificaciones del programa operativo rela"
+    ],
+    [
+      "BOE-A-2022-16586",
+      "title2",
+      "art-15",
+      "Artículo 15. Modificaciones de los programas operativos"
+    ],
+    [
+      "BOE-A-2022-16586",
+      "title3",
+      "art-20",
+      "Artículo 20. Notificación del importe anual previsto."
+    ],
+    [
+      "BOE-A-2022-16586",
+      "title5",
+      "art-24",
+      "Artículo 24. Financiación."
+    ],
+    [
+      "BOE-A-2022-16586",
+      "title5",
+      "art-27",
+      "Artículo 27. Decisión por parte del órgano competente s"
+    ],
+    [
+      "BOE-A-2022-16586",
+      "title6",
+      "art-32",
+      "Artículo 32. Solicitud del saldo de la ayuda anual y de"
+    ],
+    [
+      "BOE-A-2022-16586",
+      "title8",
+      "art-36",
+      "Artículo 36. Notificaciones de las comunidades autónoma"
+    ],
+    [
+      "BOE-A-2022-16586",
+      "title8",
+      "art-37",
+      "Artículo 37. Notificaciones de las organizaciones de pr"
+    ],
+    [
+      "BOE-A-2017-6015",
+      "title4",
+      "art-21",
+      "Artículo 21. Comunicaciones e informes de las organizac"
+    ],
+    [
+      "BOE-A-2025-5409",
+      "title3",
+      "art-8",
+      "Artículo 8. Modulaciones en vehículos pesados."
     ]
   ],
   "tablas": [
@@ -11617,6 +11827,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-90",
       "Artículo 90. Modificación del Real Decreto-ley 8/1995, "
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-201",
+      "Artículo 201. Constitución de la Comunidad de usuarios."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title7",
+      "art-326-ter",
+      "Artículo 326 ter. Valoración de daños al dominio públic"
     ]
   ],
   "taxonomia": [
@@ -12891,6 +13113,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title16",
       "art-261",
       "Artículo 261. Tasación de los bienes embargados."
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title4",
+      "art-110",
+      "Artículo 110. Valoración de bienes."
     ]
   ],
   "talonarios": [
@@ -13653,6 +13881,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-2023-2628",
+      "title3",
+      "art-4",
+      "Artículo 4. Funciones y competencias."
     ]
   ],
   "talones": [
@@ -14145,6 +14379,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-25",
       "Artículo 25. Tasas por los Servicios de Inspección y Co"
+    ],
+    [
+      "BOE-A-2021-9176",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "tabletas": [
@@ -14315,6 +14555,36 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title9",
       "art-98",
       "Artículo 98. Bases y tipos de cotización a la Seguridad"
+    ],
+    [
+      "BOE-A-1996-4447",
+      "title3",
+      "art-10",
+      "Artículo 10. Concepto de empresario en la Seguridad Soc"
+    ],
+    [
+      "BOE-A-1996-4447",
+      "title3",
+      "art-36",
+      "Artículo 36. Situaciones asimiladas a la de alta."
+    ],
+    [
+      "BOE-A-1996-4447",
+      "title3",
+      "art-43",
+      "Artículo 43. De determinados colectivos integrados en e"
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title3",
+      "art-56",
+      "Artículo 56. Plazos reglamentarios de ingreso de cuotas"
+    ],
+    [
+      "BOE-A-2024-6087",
+      "title1",
+      "art-5",
+      "Artículo 5. Dirección General de Patrimonio Cultural y "
     ]
   ],
   "tarjeta": [
@@ -16169,6 +16439,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-58",
       "Artículo 58. Modificación de la Ley 26/1994, de 29 de s"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title7",
+      "art-326-ter",
+      "Artículo 326 ter. Valoración de daños al dominio públic"
     ]
   ],
   "talento": [
@@ -16351,6 +16633,24 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-7",
       "Artículo 7. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2020-17340",
+      "title3",
+      "art-27",
+      "Artículo 27. Gestión de personas."
+    ],
+    [
+      "BOE-A-2020-17340",
+      "title3",
+      "art-29",
+      "Artículo 29. Criterios para la provisión de puestos de "
+    ],
+    [
+      "BOE-A-2022-21739",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos generales."
     ]
   ],
   "tamanos": [
@@ -16675,6 +16975,36 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title8",
       "art-80",
       "Artículo 80. Cotitularidad."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title6",
+      "art-67",
+      "Artículo 67. Derechos de autor en caso de venta en sald"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title6",
+      "art-70",
+      "Artículo 70. Efectos de la extinción."
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title4",
+      "art-117",
+      "Artículo 117. Anuncio de subasta."
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title4",
+      "art-121",
+      "Artículo 121. Derecho de tanteo a favor de la Tesorería"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-152",
+      "Artículo 152."
     ]
   ],
   "tangible": [
@@ -16713,6 +17043,24 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title3",
+      "art-10",
+      "Artículo 10. Obras y títulos originales."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title3",
+      "art-19",
+      "Artículo 19. Distribución."
+    ],
+    [
+      "BOE-A-1985-17303",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
     ]
   ],
   "tablados": [
@@ -17369,6 +17717,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-63",
       "Artículo 63. Obligación de declarar."
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title4",
+      "art-88",
+      "Artículo 88. Ejecución de garantías."
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title4",
+      "art-110",
+      "Artículo 110. Valoración de bienes."
     ]
   ],
   "tasan": [
@@ -17705,6 +18065,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-22",
       "Artículo 22. Tasa de aproximación."
+    ],
+    [
+      "BOE-A-2025-5409",
+      "title3",
+      "art-8",
+      "Artículo 8. Modulaciones en vehículos pesados."
+    ],
+    [
+      "BOE-A-2025-5409",
+      "title3",
+      "art-9",
+      "Artículo 9. Modulaciones en vehículos ligeros."
     ]
   ],
   "tarifarios": [
@@ -17845,6 +18217,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title8",
       "art-84",
       "Artículo 84. Arista exterior de la explanación."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-126-quinquies",
+      "Artículo 126 quinquies. Conservación, mantenimiento e i"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title9",
+      "art-357",
+      "Artículo 357. Definiciones."
     ]
   ],
   "talar": [
@@ -17977,6 +18361,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title8",
       "art-122",
       "Artículo 122. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title3",
+      "art-80",
+      "Artículo 80. Reintegro de prestaciones indebidamente pe"
     ]
   ],
   "tallo": [
@@ -18461,6 +18851,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-103",
       "Artículo 103. Licitadores."
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title4",
+      "art-114",
+      "Artículo 114. Capacidad para licitar."
     ]
   ],
   "tantalio": [
@@ -18683,6 +19079,42 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-3",
       "Artículo 3. Materias excluidas."
+    ],
+    [
+      "BOE-A-1996-4447",
+      "title2",
+      "art-3",
+      "Artículo 3. Funciones atribuidas a la Tesorería General"
+    ],
+    [
+      "BOE-A-1996-4447",
+      "title3",
+      "art-14",
+      "Artículo 14. Formalización del documento de asociación "
+    ],
+    [
+      "BOE-A-1996-4447",
+      "title4",
+      "art-52",
+      "Artículo 52. Conservación de datos y sistemas de docume"
+    ],
+    [
+      "BOE-A-1996-4447",
+      "title4",
+      "art-55",
+      "Artículo 55. Facultades de revisión: límites. Rectifica"
+    ],
+    [
+      "BOE-A-1996-4447",
+      "title4",
+      "art-56",
+      "Artículo 56. Procedimiento de revisión de oficio."
+    ],
+    [
+      "BOE-A-1996-4447",
+      "title4",
+      "art-58",
+      "Artículo 58. Efectos de las formalizaciones indebidas d"
     ]
   ],
   "tasarse": [
@@ -19013,6 +19445,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title9",
       "art-98",
       "Artículo 98. Bases y tipos de cotización a la Seguridad"
+    ],
+    [
+      "BOE-A-1996-4447",
+      "title3",
+      "art-43",
+      "Artículo 43. De determinados colectivos integrados en e"
+    ],
+    [
+      "BOE-A-1985-17303",
+      "title1",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "tampon": [
@@ -19675,6 +20119,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-11",
       "Artículo 11. Sistema estatal de información sobre acces"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-77-bis",
+      "Artículo 77 bis. Retirada de especies exóticas invasora"
     ]
   ],
   "tariamente": [
@@ -19735,6 +20185,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-16",
       "Artículo 16. Requisitos de los vehículos."
+    ],
+    [
+      "BOE-A-2023-2628",
+      "title3",
+      "art-4",
+      "Artículo 4. Funciones y competencias."
     ]
   ],
   "taludes": [
@@ -20259,6 +20715,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title19",
       "art-485",
       "Artículo 485."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title3",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "tablero": [
@@ -20513,6 +20975,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1985-17303",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
     ]
   ],
   "tallar": [
@@ -20609,6 +21077,46 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ]
+  ],
+  "tapices": [
+    [
+      "BOE-A-1996-8930",
+      "title3",
+      "art-24",
+      "Artículo 24. Derecho de participación."
+    ]
+  ],
+  "tarifaciones": [
+    [
+      "BOE-A-1996-4447",
+      "title4",
+      "art-58",
+      "Artículo 58. Efectos de las formalizaciones indebidas d"
+    ]
+  ],
+  "tauromaquia": [
+    [
+      "BOE-A-2024-6087",
+      "title1",
+      "art-5",
+      "Artículo 5. Dirección General de Patrimonio Cultural y "
+    ]
+  ],
+  "talada": [
+    [
+      "BOE-A-1986-10638",
+      "title7",
+      "art-326-bis",
+      "Artículo 326 bis. Valoración de daños al dominio públic"
+    ]
+  ],
+  "talados": [
+    [
+      "BOE-A-1986-10638",
+      "title7",
+      "art-326-bis",
+      "Artículo 326 bis. Valoración de daños al dominio públic"
     ]
   ]
 };

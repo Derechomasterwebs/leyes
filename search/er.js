@@ -799,6 +799,18 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 40/1998, de 9 de dic"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-77-bis",
+      "Artículo 77 bis. Retirada de especies exóticas invasora"
+    ],
+    [
+      "BOE-A-2010-16131",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
     ]
   ],
   "errores": [
@@ -1629,6 +1641,78 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title5",
       "art-49",
       "Artículo 49. Rectificación de errores."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title8",
+      "art-100",
+      "Artículo 100. Límites a los derechos de explotación."
+    ],
+    [
+      "BOE-A-2023-10054",
+      "title5",
+      "art-22",
+      "Artículo 22. Corrección de incumplimientos."
+    ],
+    [
+      "BOE-A-1996-4447",
+      "title4",
+      "art-55",
+      "Artículo 55. Facultades de revisión: límites. Rectifica"
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title2",
+      "art-45",
+      "Artículo 45. Competencia y plazo de resolución."
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title2",
+      "art-47",
+      "Artículo 47. Revisión de oficio."
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title3",
+      "art-62",
+      "Artículo 62. Reclamaciones de deuda."
+    ],
+    [
+      "BOE-A-2014-13613",
+      "title2",
+      "art-32",
+      "Artículo 32. Procedimiento para el suministro de inform"
+    ],
+    [
+      "BOE-A-2014-13613",
+      "title2",
+      "art-35",
+      "Artículo 35. Certificación de obligaciones pendientes d"
+    ],
+    [
+      "BOE-A-2022-17476",
+      "title2",
+      "art-7",
+      "Artículo 7. Solicitudes de ayuda."
+    ],
+    [
+      "BOE-A-2022-17476",
+      "title2",
+      "art-8",
+      "Artículo 8. Instrucción, justificación y resolución."
+    ],
+    [
+      "BOE-A-2021-9176",
+      "title2",
+      "art-4-quater",
+      "Artículo 4 quáter. Registro y control de técnicos compe"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-192",
+      "Artículo 192. Contenido del Registro y código de identi"
     ]
   ],
   "error": [
@@ -2653,6 +2737,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title1",
       "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
       "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title3",
+      "art-14",
+      "Artículo 14."
     ]
   ],
   "erradicar": [
@@ -2805,6 +2895,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title3",
       "art-9",
       "Artículo 9. Campañas institucionales de prevención e in"
+    ],
+    [
+      "BOE-A-2022-11589",
+      "title3",
+      "art-33",
+      "Artículo 33. Promoción del derecho a la igualdad de tra"
     ]
   ],
   "eran": [
@@ -2873,6 +2969,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title5",
       "art-102",
       "Artículo 102. Liquidación de concesiones y autorizacion"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-184",
+      "Artículo 184."
     ]
   ],
   "erupciones": [
@@ -3053,6 +3155,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title3",
       "art-38",
       "Artículo 38. Devolución de cuotas."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-192",
+      "Artículo 192. Contenido del Registro y código de identi"
     ]
   ],
   "erronea": [
@@ -3329,6 +3437,18 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title8",
       "art-103",
       "Artículo 103. Presentación de la demanda por despido."
+    ],
+    [
+      "BOE-A-2025-6004",
+      "title1",
+      "art-7",
+      "Artículo 7. Fase 1. Distribución de los múltiples digit"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-108",
+      "Artículo 108."
     ]
   ],
   "erasmus": [
@@ -3369,6 +3489,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title4",
       "art-52",
       "Artículo 52. Gastos por desconexión y reconexión."
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title2",
+      "art-44",
+      "Artículo 44. Derecho a la devolución de ingresos indebi"
     ]
   ],
   "ertms": [
@@ -3925,6 +4051,20 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title3",
       "art-11",
       "Artículo 11. Disponibilidad excepcional de derechos con"
+    ],
+    [
+      "BOE-A-2020-4554",
+      "title5",
+      "art-23",
+      "Artículo 23. Normas sobre disponibilidad excepcional de"
+    ]
+  ],
+  "eras": [
+    [
+      "BOE-A-2022-16586",
+      "title2",
+      "art-9",
+      "Artículo 9. Normas específicas relativas a las interven"
     ]
   ]
 };

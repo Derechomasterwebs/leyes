@@ -157,6 +157,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-11",
       "Artículo 11. Trabajo de personas menores de edad."
+    ],
+    [
+      "BOE-A-2021-9176",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "ilicitas": [
@@ -237,6 +243,36 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title4",
       "art-62",
       "Artículo 62. Modificación de la Ley 26/1999, de 9 de ju"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title21",
+      "art-195",
+      "Artículo 195. Función de salvaguarda de los derechos en"
+    ],
+    [
+      "BOE-A-2019-2364",
+      "title2",
+      "art-3",
+      "Artículo 3. Violación de secretos empresariales."
+    ],
+    [
+      "BOE-A-2019-2364",
+      "title4",
+      "art-10",
+      "Artículo 10. Cálculo de los daños y perjuicios."
+    ],
+    [
+      "BOE-A-2019-2364",
+      "title5",
+      "art-22",
+      "Artículo 22. Presupuestos."
+    ],
+    [
+      "BOE-A-2019-2364",
+      "title5",
+      "art-25",
+      "Artículo 25. Caución exigible al demandante."
     ]
   ],
   "ilegal": [
@@ -689,6 +725,36 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title3",
       "art-56",
       "Artículo 56. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2019-2364",
+      "title2",
+      "art-2",
+      "Artículo 2. Obtención, utilización y revelación lícitas"
+    ],
+    [
+      "BOE-A-2020-17340",
+      "title3",
+      "art-21",
+      "Artículo 21. Autoridad de control del Mecanismo para la"
+    ],
+    [
+      "BOE-A-2022-16586",
+      "title2",
+      "art-11",
+      "Artículo 11. Normas específicas sobre inversiones en ac"
+    ],
+    [
+      "BOE-A-2024-6087",
+      "title1",
+      "art-5",
+      "Artículo 5. Dirección General de Patrimonio Cultural y "
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title7",
+      "art-326-bis",
+      "Artículo 326 bis. Valoración de daños al dominio públic"
     ]
   ],
   "ilegibilidad": [
@@ -975,6 +1041,54 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "art-1",
       "Artículo 1. Ámbito objetivo."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title17",
+      "art-138",
+      "Artículo 138. Acciones y medidas cautelares urgentes."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title17",
+      "art-139",
+      "Artículo 139. Cese de la actividad ilícita."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title17",
+      "art-140",
+      "Artículo 140. Indemnización."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title17",
+      "art-141",
+      "Artículo 141. Medidas cautelares."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title21",
+      "art-195",
+      "Artículo 195. Función de salvaguarda de los derechos en"
+    ],
+    [
+      "BOE-A-2019-2364",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2019-2364",
+      "title2",
+      "art-3",
+      "Artículo 3. Violación de secretos empresariales."
+    ],
+    [
+      "BOE-A-2022-11589",
+      "title2",
+      "art-22",
+      "Artículo 22. Medios de comunicación social y publicidad"
     ]
   ],
   "ilicito": [
@@ -1295,6 +1409,30 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "art-3",
       "Artículo 3. Régimen jurídico de la fabricación de labor"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title21",
+      "art-195",
+      "Artículo 195. Función de salvaguarda de los derechos en"
+    ],
+    [
+      "BOE-A-2019-2364",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2022-11589",
+      "title2",
+      "art-6",
+      "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2022-11589",
+      "title5",
+      "art-46",
+      "Artículo 46. Objeto y ámbito de aplicación."
     ]
   ],
   "ilegalidad": [
@@ -1417,6 +1555,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title14",
       "art-235",
       "Artículo 235. Imposición de costas y convenio transacci"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-88",
+      "Artículo 88. Inscripción en el Registro de Aguas de los"
     ]
   ],
   "ilimitada": [
@@ -1513,6 +1657,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title43",
       "art-1955",
       "Artículo 1955."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title7",
+      "art-326-bis",
+      "Artículo 326 bis. Valoración de daños al dominio públic"
     ]
   ],
   "ilicitos": [
@@ -1659,6 +1809,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title7",
       "art-50",
       "Artículo 50. Protección de datos y limitaciones a la pu"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title17",
+      "art-139",
+      "Artículo 139. Cese de la actividad ilícita."
     ]
   ],
   "ilustrisima": [
@@ -2793,6 +2949,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title4",
       "art-8",
       "Artículo 8. Requisitos."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title7",
+      "art-323",
+      "Artículo 323. Reposición e indemnización."
+    ],
+    [
+      "BOE-A-2022-21739",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación y definiciones."
     ]
   ],
   "ilegitimamente": [
@@ -2899,6 +3067,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title5",
       "articulo-ochenta-y-ocho",
       "Artículo ochenta y ocho."
+    ],
+    [
+      "BOE-A-2019-2364",
+      "title5",
+      "art-25",
+      "Artículo 25. Caución exigible al demandante."
     ]
   ],
   "ilegitimos": [
@@ -2941,6 +3115,30 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title4",
+      "art-32",
+      "Artículo 32. Citas y reseñas e ilustración con fines ed"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title4",
+      "art-34",
+      "Artículo 34. Utilización de bases de datos por el usuar"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title6",
+      "art-46",
+      "Artículo 46. Remuneración proporcional y a tanto alzado"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title22",
+      "art-197",
+      "Artículo 197. Límites a la propiedad intelectual y medi"
     ]
   ],
   "ilegibles": [
@@ -2987,6 +3185,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title3",
       "art-22",
       "Artículo 22. Resolución del procedimiento."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title21",
+      "art-195",
+      "Artículo 195. Función de salvaguarda de los derechos en"
     ]
   ],
   "ilustrada": [
@@ -3111,6 +3315,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title5",
       "art-81",
       "Artículo 81. Uso inapropiado de los acuerdos de garantí"
+    ],
+    [
+      "BOE-A-2015-8147",
+      "title2",
+      "art-7",
+      "Artículo 7. Auditoría de cuentas consolidadas."
     ]
   ],
   "iluminadores": [
@@ -3139,6 +3349,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "articulo-cincuenta",
       "Artículo cincuenta."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title8",
+      "art-102",
+      "Artículo 102. Infracción de los derechos."
     ]
   ],
   "ilmo": [
@@ -3433,6 +3649,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title6",
+      "art-63",
+      "Artículo 63. Excepciones al artículo 60.6.º"
     ]
   ],
   "ilustrados": [
@@ -3457,6 +3679,28 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "art-20",
       "Artículo 20. Tasa por prestación de servicios y realiza"
+    ]
+  ],
+  "ilustrativos": [
+    [
+      "BOE-A-1996-8930",
+      "title16",
+      "art-135",
+      "Artículo 135. Excepciones al derecho «sui generis»."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title22",
+      "art-197",
+      "Artículo 197. Límites a la propiedad intelectual y medi"
+    ]
+  ],
+  "ilocalizable": [
+    [
+      "BOE-A-2017-2460",
+      "title10",
+      "art-109",
+      "Artículo 109. Protección activa del dominio público rad"
     ]
   ]
 };

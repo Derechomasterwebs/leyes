@@ -169,6 +169,36 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-49-ter",
+      "Artículo 49 ter. Régimen de caudales ecológicos."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-73",
+      "Artículo 73. Plantaciones y corta de especies leñosas."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-74",
+      "Artículo 74. Normas complementarias de procedimiento en"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-74-bis",
+      "Artículo 74 bis. Siembras de cultivos agrarios no leños"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-81",
+      "Artículo 81. Plantaciones para aprovechamiento forestal"
     ]
   ],
   "rias": [
@@ -781,6 +811,132 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-13",
       "Artículo 13. Entorno profesional, laboral y deportivo d"
+    ],
+    [
+      "BOE-A-2023-10054",
+      "title1",
+      "art-5",
+      "Artículo 5. Consumidores no industriales conectados a u"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title2",
+      "art-1-bis",
+      "Artículo 1 bis. Definiciones."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title3",
+      "art-10",
+      "Artículo 10. Gestión de los episodios de avenidas e inu"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title3",
+      "art-12",
+      "Artículo 12."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title3",
+      "art-14",
+      "Artículo 14."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-48",
+      "Artículo 48."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-49-bis",
+      "Artículo 49 bis. Orden de preferencia de usos privativo"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-49-quater",
+      "Artículo 49 quáter. Mantenimiento del régimen de caudal"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-56",
+      "Artículo 56. Establecimiento de embarcaderos, rampas, c"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-58",
+      "Artículo 58."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-62",
+      "Artículo 62."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-66",
+      "Artículo 66."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-71",
+      "Artículo 71. Utilización de las aguas continentales dur"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-75",
+      "Artículo 75. Autorizaciones para navegación y estableci"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-76",
+      "Artículo 76. Autorizaciones de extracción de áridos."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-90",
+      "Artículo 90."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-127",
+      "Artículo 127."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-244-bis",
+      "Artículo 244 bis. Reservas hidrológicas. Concepto y tip"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-244-septies",
+      "Artículo 244 septies. Estrategia Nacional de Restauraci"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-260-bis",
+      "Artículo 260 bis. Control de la contaminación por almac"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title9",
+      "art-356",
+      "Artículo 356. Ámbito de aplicación."
     ]
   ],
   "riesgo": [
@@ -2965,6 +3121,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title4",
       "art-14",
       "Artículo 14. Comunicaciones financieras."
+    ],
+    [
+      "BOE-A-2022-17476",
+      "title3",
+      "art-16",
+      "Artículo 16. Comunicaciones de los organismos pagadores"
     ]
   ],
   "ritmo": [
@@ -3815,6 +3977,36 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title12",
       "art-207",
       "Artículo 207. Motivos del recurso de casación."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title14",
+      "art-129-bis",
+      "Artículo 129 bis. Derechos de las editoriales de public"
+    ],
+    [
+      "BOE-A-2024-6087",
+      "title1",
+      "art-1",
+      "Artículo 1. Organización general del departamento."
+    ],
+    [
+      "BOE-A-2023-2628",
+      "title5",
+      "art-24",
+      "Artículo 24. Deber de confidencialidad."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title9",
+      "art-366",
+      "Artículo 366. Sujetos obligados en materia de seguridad"
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title2",
+      "art-3",
+      "Artículo 3. Normas de ética."
     ]
   ],
   "rige": [
@@ -4459,6 +4651,36 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-4",
       "Artículo 4. Régimen jurídico y ámbito territorial."
+    ],
+    [
+      "BOE-A-2024-6087",
+      "title1",
+      "art-1",
+      "Artículo 1. Organización general del departamento."
+    ],
+    [
+      "BOE-A-2023-2628",
+      "title2",
+      "art-2",
+      "Artículo 2. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2025-5409",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza, régimen jurídico, adscripción y"
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title7",
+      "art-41",
+      "Artículo 41. Clases de personal."
     ]
   ],
   "rijan": [
@@ -4755,6 +4977,30 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title5",
       "art-101",
       "Artículo 101. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-159",
+      "Artículo 159. Estatutos."
+    ],
+    [
+      "BOE-A-1996-4447",
+      "title4",
+      "art-53",
+      "Artículo 53. Reserva de datos, derecho a la información"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-229",
+      "Artículo 229."
+    ],
+    [
+      "BOE-A-2022-21739",
+      "title4",
+      "art-14",
+      "Artículo 14. Fomento de la compra pública innovadora pa"
     ]
   ],
   "riego": [
@@ -5333,6 +5579,186 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2022-16586",
+      "title2",
+      "art-11",
+      "Artículo 11. Normas específicas sobre inversiones en ac"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title2",
+      "art-1-bis",
+      "Artículo 1 bis. Definiciones."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-49-bis",
+      "Artículo 49 bis. Orden de preferencia de usos privativo"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-86",
+      "Artículo 86. Uso privativo de aguas pluviales por dispo"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-88",
+      "Artículo 88. Inscripción en el Registro de Aguas de los"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-89",
+      "Artículo 89."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-99",
+      "Artículo 99."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-100",
+      "Artículo 100."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-102",
+      "Artículo 102. Elementos de la concesión."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-106",
+      "Artículo 106. Documentación necesaria."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-110",
+      "Artículo 110. Peticiones de informe."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-115",
+      "Artículo 115."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-116",
+      "Artículo 116. Resolución de la concesión."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-130",
+      "Artículo 130. Procedimiento para otorgar concesiones de"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-140",
+      "Artículo 140."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-144",
+      "Artículo 144."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-160",
+      "Artículo 160. Resolución de la revisión."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-162",
+      "Artículo 162."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-171",
+      "Artículo 171. Procedimiento para la declaración de una "
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-179",
+      "Artículo 179."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-190",
+      "Artículo 190. La Oficina del Registro de Aguas."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-193",
+      "Artículo 193. Características del aprovechamiento y det"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-195",
+      "Artículo 195. Anotaciones de cesión de derechos de uso "
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-196",
+      "Artículo 196. Catálogo de Aguas Privadas."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-198",
+      "Artículo 198. Normas generales."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-212",
+      "Artículo 212."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-215",
+      "Artículo 215."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-253-ter",
+      "Artículo 253 ter. Control y vigilancia de los retornos "
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title7",
+      "art-326-bis",
+      "Artículo 326 bis. Valoración de daños al dominio públic"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title8",
+      "art-344",
+      "Artículo 344. Formalización y contenido de los contrato"
     ]
   ],
   "rinde": [
@@ -5553,6 +5979,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-9",
       "Artículo 9."
+    ],
+    [
+      "BOE-A-1980-23778",
+      "title1",
+      "articulo-octavo",
+      "Artículo octavo."
     ]
   ],
   "rite": [
@@ -5845,6 +6277,48 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title5",
       "art-146",
       "Artículo 146. Inscripción en el Registro territorial."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-19",
+      "Artículo 19."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-99",
+      "Artículo 99."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-102",
+      "Artículo 102. Elementos de la concesión."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-106",
+      "Artículo 106. Documentación necesaria."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-128",
+      "Artículo 128. Concesiones sujetas al procedimiento simp"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-130",
+      "Artículo 130. Procedimiento para otorgar concesiones de"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-212",
+      "Artículo 212."
     ]
   ],
   "rigiendo": [
@@ -5897,6 +6371,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-45",
       "Artículo 45. Creación de empresas para la inclusión lab"
+    ],
+    [
+      "BOE-A-2015-8147",
+      "title2",
+      "art-9",
+      "Artículo 9. Autorización e inscripción en el Registro O"
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title3",
+      "art-29",
+      "Artículo 29. Examen de aptitud."
     ]
   ],
   "riqueza": [
@@ -6139,6 +6625,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title14",
       "art-339",
       "Artículo 339."
+    ],
+    [
+      "BOE-A-2024-6087",
+      "title1",
+      "art-4",
+      "Artículo 4. Dirección General de Derechos Culturales."
     ]
   ],
   "riadas": [
@@ -6223,6 +6715,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title18",
       "art-22-2",
       "Artículo 22. Autorizaciones de vertido al dominio públi"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-245",
+      "Artículo 245. Autorización."
+    ],
+    [
+      "BOE-A-1991-7736",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "riberas": [
@@ -6279,6 +6783,24 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title20",
       "art-554",
       "Artículo 554."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title3",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-244-bis",
+      "Artículo 244 bis. Reservas hidrológicas. Concepto y tip"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title7",
+      "art-315",
+      "Artículo 315. Infracciones administrativas leves."
     ]
   ],
   "rio": [
@@ -6863,6 +7385,84 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title2",
+      "art-1-bis",
+      "Artículo 1 bis. Definiciones."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title3",
+      "art-9",
+      "Artículo 9. Zona de policía."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title3",
+      "art-10",
+      "Artículo 10. Gestión de los episodios de avenidas e inu"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-49-ter",
+      "Artículo 49 ter. Régimen de caudales ecológicos."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-67",
+      "Artículo 67."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-102",
+      "Artículo 102. Elementos de la concesión."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-126",
+      "Artículo 126. Obras dentro y sobre el dominio público h"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-136",
+      "Artículo 136."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-151",
+      "Artículo 151."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-193",
+      "Artículo 193. Características del aprovechamiento y det"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-244-bis",
+      "Artículo 244 bis. Reservas hidrológicas. Concepto y tip"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-273-quater",
+      "Artículo 273 quater. Recarga artificial de acuíferos."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title7",
+      "art-317",
+      "Artículo 317. Infracciones graves o muy graves."
     ]
   ],
   "riberenos": [
@@ -6901,6 +7501,30 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title15",
       "art-370",
       "Artículo 370."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-48",
+      "Artículo 48."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-49",
+      "Artículo 49."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-49-quinquies",
+      "Artículo 49 quinquies. Control y seguimiento del régime"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-240-ter",
+      "Artículo 240 ter. Delimitación cartográfica del dominio"
     ]
   ],
   "rigurosos": [
@@ -7587,6 +8211,276 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-1982-15030",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-1982-15030",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-1982-15030",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-1982-15030",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-1982-15030",
+      "title1",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-1982-15030",
+      "title1",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-1982-15030",
+      "title1",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-1982-15030",
+      "title2",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-1982-15030",
+      "title2",
+      "art-9",
+      "Artículo 9."
+    ],
+    [
+      "BOE-A-1982-15030",
+      "title2",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-1982-15030",
+      "title2",
+      "art-12",
+      "Artículo 12."
+    ],
+    [
+      "BOE-A-1982-15030",
+      "title2",
+      "art-13",
+      "Artículo 13."
+    ],
+    [
+      "BOE-A-1982-15030",
+      "title2",
+      "art-14",
+      "Artículo 14."
+    ],
+    [
+      "BOE-A-1982-15030",
+      "title3",
+      "art-15",
+      "Artículo 15."
+    ],
+    [
+      "BOE-A-1982-15030",
+      "title3",
+      "art-16",
+      "Artículo 16."
+    ],
+    [
+      "BOE-A-1982-15030",
+      "title3",
+      "art-17",
+      "Artículo 17."
+    ],
+    [
+      "BOE-A-1982-15030",
+      "title3",
+      "art-19",
+      "Artículo 19."
+    ],
+    [
+      "BOE-A-1982-15030",
+      "title3",
+      "art-20",
+      "Artículo 20."
+    ],
+    [
+      "BOE-A-1982-15030",
+      "title3",
+      "art-21",
+      "Artículo 21."
+    ],
+    [
+      "BOE-A-1982-15030",
+      "title3",
+      "art-22",
+      "Artículo 22."
+    ],
+    [
+      "BOE-A-1982-15030",
+      "title3",
+      "art-23",
+      "Artículo 23."
+    ],
+    [
+      "BOE-A-1982-15030",
+      "title3",
+      "art-24",
+      "Artículo 24."
+    ],
+    [
+      "BOE-A-1982-15030",
+      "title4",
+      "art-27",
+      "Artículo 27."
+    ],
+    [
+      "BOE-A-1982-15030",
+      "title4",
+      "art-28",
+      "Artículo 28."
+    ],
+    [
+      "BOE-A-1982-15030",
+      "title4",
+      "art-29",
+      "Artículo 29."
+    ],
+    [
+      "BOE-A-1982-15030",
+      "title4",
+      "art-31",
+      "Artículo 31."
+    ],
+    [
+      "BOE-A-1982-15030",
+      "title4",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-1982-15030",
+      "title4",
+      "art-34",
+      "Artículo 34."
+    ],
+    [
+      "BOE-A-1982-15030",
+      "title4",
+      "art-35",
+      "Artículo 35."
+    ],
+    [
+      "BOE-A-1982-15030",
+      "title4",
+      "art-36",
+      "Artículo 36."
+    ],
+    [
+      "BOE-A-1982-15030",
+      "title4",
+      "art-38",
+      "Artículo 38."
+    ],
+    [
+      "BOE-A-1982-15030",
+      "title4",
+      "art-39",
+      "Artículo 39."
+    ],
+    [
+      "BOE-A-1982-15030",
+      "title4",
+      "art-40",
+      "Artículo 40."
+    ],
+    [
+      "BOE-A-1982-15030",
+      "title4",
+      "art-42",
+      "Artículo 42."
+    ],
+    [
+      "BOE-A-1982-15030",
+      "title5",
+      "art-43",
+      "Artículo 43."
+    ],
+    [
+      "BOE-A-1982-15030",
+      "title5",
+      "art-44",
+      "Artículo 44."
+    ],
+    [
+      "BOE-A-1982-15030",
+      "title5",
+      "art-45",
+      "Artículo 45."
+    ],
+    [
+      "BOE-A-1982-15030",
+      "title5",
+      "art-46",
+      "Artículo 46."
+    ],
+    [
+      "BOE-A-1982-15030",
+      "title5",
+      "art-47",
+      "Artículo 47."
+    ],
+    [
+      "BOE-A-1982-15030",
+      "title5",
+      "art-49",
+      "Artículo 49."
+    ],
+    [
+      "BOE-A-1982-15030",
+      "title5",
+      "art-51",
+      "Artículo 51."
+    ],
+    [
+      "BOE-A-1982-15030",
+      "title5",
+      "art-53",
+      "Artículo 53."
+    ],
+    [
+      "BOE-A-1982-15030",
+      "title5",
+      "art-54",
+      "Artículo 54."
+    ],
+    [
+      "BOE-A-1982-15030",
+      "title5",
+      "art-57",
+      "Artículo 57."
+    ],
+    [
+      "BOE-A-1982-15030",
+      "title6",
+      "art-58",
+      "Artículo 58."
     ]
   ],
   "rico": [
@@ -7713,6 +8607,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-13208",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos de venta o consumo de biocarburan"
     ]
   ],
   "rigurosidad": [
@@ -7967,6 +8867,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title31",
       "art-51-3",
       "Artículo 51. Medidas relativas a las concesiones de agu"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title2",
+      "art-1-bis",
+      "Artículo 1 bis. Definiciones."
     ]
   ],
   "riparios": [
@@ -7991,6 +8897,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title31",
       "art-59-2",
       "Artículo 59. Medidas relativas al control de la expansi"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-78-bis",
+      "Artículo 78 bis. Declaración Responsable para actividad"
     ]
   ],
   "rical": [
@@ -8075,6 +8987,92 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title5",
       "art-92",
       "Artículo 92. Declaración de urgente ocupación de determ"
+    ]
+  ],
+  "riachuelos": [
+    [
+      "BOE-A-1986-10638",
+      "title2",
+      "art-1-bis",
+      "Artículo 1 bis. Definiciones."
+    ]
+  ],
+  "ribazos": [
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-28",
+      "Artículo 28."
+    ]
+  ],
+  "rigio": [
+    [
+      "BOE-A-2017-2460",
+      "title7",
+      "art-72",
+      "Artículo 72. Subrogación de derechos y obligaciones."
+    ]
+  ],
+  "riojanos": [
+    [
+      "BOE-A-1982-15030",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-1982-15030",
+      "title1",
+      "art-6",
+      "Artículo 6."
+    ]
+  ],
+  "riojanas": [
+    [
+      "BOE-A-1982-15030",
+      "title1",
+      "art-6",
+      "Artículo 6."
+    ]
+  ],
+  "riojana": [
+    [
+      "BOE-A-1982-15030",
+      "title1",
+      "art-6",
+      "Artículo 6."
+    ]
+  ],
+  "riojano": [
+    [
+      "BOE-A-1982-15030",
+      "title1",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-1982-15030",
+      "title2",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-1982-15030",
+      "title3",
+      "art-15",
+      "Artículo 15."
+    ],
+    [
+      "BOE-A-1982-15030",
+      "title3",
+      "art-19",
+      "Artículo 19."
+    ],
+    [
+      "BOE-A-1982-15030",
+      "title3",
+      "art-20",
+      "Artículo 20."
     ]
   ]
 };

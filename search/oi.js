@@ -769,6 +769,48 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title7",
       "art-20",
       "Artículo 20. Acceso a otros estudios."
+    ],
+    [
+      "BOE-A-2006-9958",
+      "title2",
+      "art-28",
+      "Artículo 28. Pluralismo y derecho de acceso."
+    ],
+    [
+      "BOE-A-1991-7354",
+      "title2",
+      "art-9",
+      "Artículo 9."
+    ],
+    [
+      "BOE-A-2015-8147",
+      "title3",
+      "art-59",
+      "Artículo 59. El Consejo de Información Corporativa."
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title3",
+      "art-27",
+      "Artículo 27. Programas de enseñanza teórica."
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title3",
+      "art-29",
+      "Artículo 29. Examen de aptitud."
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title4",
+      "art-35",
+      "Artículo 35. Actividades de formación continuada."
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title4",
+      "art-66",
+      "Artículo 66. Organización interna de los auditores de c"
     ]
   ],
   "oida": [
@@ -1161,6 +1203,18 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title4",
+      "art-35",
+      "Artículo 35. Utilización de las obras con ocasión de in"
+    ],
+    [
+      "BOE-A-2008-3868",
+      "title1",
+      "art-8",
+      "Artículo 8. Presidente."
     ]
   ],
   "oidos": [
@@ -1523,6 +1577,30 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title6",
       "art-75",
       "Artículo 75. Deberes procesales de las partes."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title6",
+      "art-72",
+      "Artículo 72. Control de tirada."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-162",
+      "Artículo 162."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title6",
+      "art-301",
+      "Artículo 301."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title6",
+      "art-308",
+      "Artículo 308."
     ]
   ],
   "oidas": [
@@ -1987,6 +2065,12 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title12",
       "art-124",
       "Artículo 124. Práctica de las diligencias."
+    ],
+    [
+      "BOE-A-2020-17340",
+      "title3",
+      "art-13",
+      "Artículo 13. Elaboración y aprobación."
     ]
   ],
   "oicvm": [
@@ -2293,6 +2377,12 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title16",
       "art-283",
       "Artículo 283. Incumplimiento de la sentencia de readmis"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title3",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "oiran": [
@@ -2345,6 +2435,12 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title1",
       "articulo-decimoquinto-modificacion-de-la-ley-1-2000-de-7-de-",
       "Artículo decimoquinto. Modificación de la Ley 1/2000, d"
+    ],
+    [
+      "BOE-A-1979-30177",
+      "title1",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "oit": [

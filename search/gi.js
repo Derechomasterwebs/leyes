@@ -91,6 +91,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title1",
       "art-12",
       "Artículo 12. Duración del mandato."
+    ],
+    [
+      "BOE-A-2022-11589",
+      "title2",
+      "art-13",
+      "Artículo 13. Derecho a la igualdad de trato y no discri"
     ]
   ],
   "giro": [
@@ -615,6 +621,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title1",
       "art-7",
       "Artículo 7. Centros de fabricación."
+    ],
+    [
+      "BOE-A-2023-2628",
+      "title2",
+      "art-3",
+      "Artículo 3. Denominación y domicilio institucional."
     ]
   ],
   "girada": [
@@ -1015,6 +1027,18 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title15",
       "art-175",
       "Artículo 175. Capacidad y representación."
+    ],
+    [
+      "BOE-A-2025-6004",
+      "title1",
+      "art-2-2",
+      "Artículo 2. Múltiples digitales."
+    ],
+    [
+      "BOE-A-2025-6004",
+      "title1",
+      "art-5-2",
+      "Artículo 5. Coordinación internacional."
     ]
   ],
   "ginecologicas": [
@@ -1357,6 +1381,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title3",
       "art-13",
       "Artículo 13. Entorno profesional, laboral y deportivo d"
+    ],
+    [
+      "BOE-A-2021-9176",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "gimnasia": [
@@ -1395,6 +1425,18 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title1",
       "art-10",
       "Artículo 10. Desplazamientos y giras."
+    ],
+    [
+      "BOE-A-1985-17303",
+      "title1",
+      "art-8",
+      "Artículo 8. Jornada."
+    ],
+    [
+      "BOE-A-1985-17303",
+      "title1",
+      "art-9",
+      "Artículo 9. Descansos y vacaciones."
     ]
   ],
   "gin": [
@@ -1417,6 +1459,14 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title1",
       "art-29",
       "Artículo 29. Tasa de seguridad del transporte ferroviar"
+    ]
+  ],
+  "gigahertzios": [
+    [
+      "BOE-A-2017-2460",
+      "title2",
+      "art-3",
+      "Artículo 3. Concepto de dominio público radioeléctrico."
     ]
   ]
 };

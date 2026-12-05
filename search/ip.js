@@ -327,6 +327,12 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title3",
       "art-11",
       "Artículo 11. Disponibilidad excepcional de derechos con"
+    ],
+    [
+      "BOE-A-2020-4554",
+      "title5",
+      "art-23",
+      "Artículo 23. Normas sobre disponibilidad excepcional de"
     ]
   ],
   "ipeem": [
@@ -383,6 +389,12 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title3",
       "art-19",
       "Artículo 19. Bases y coordinación de la planificación g"
+    ],
+    [
+      "BOE-A-2025-5409",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "ipm": [
@@ -497,6 +509,12 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title2",
       "art-13",
       "Artículo 13. Datos del servicio objeto de inscripción."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title21",
+      "art-195",
+      "Artículo 195. Función de salvaguarda de los derechos en"
     ]
   ],
   "ips": [
@@ -511,6 +529,20 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title3",
       "art-17",
       "Artículo 17. Acuerdo de inicio."
+    ]
+  ],
+  "ippc": [
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-251-bis",
+      "Artículo 251 bis. Determinación de los valores límite d"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-263-bis",
+      "Artículo 263 bis. Normas de actuación para vertidos que"
     ]
   ]
 };

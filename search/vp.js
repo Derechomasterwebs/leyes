@@ -34,5 +34,13 @@ window.BOE_SEARCH_SHARDS["vp"] = {
       "art-14",
       "Artículo 14. Planes de inversión de transporte y autori"
     ]
+  ],
+  "vpc": [
+    [
+      "BOE-A-2022-16586",
+      "title4",
+      "art-21",
+      "Artículo 21. Cálculo del valor de la producción comerci"
+    ]
   ]
 };

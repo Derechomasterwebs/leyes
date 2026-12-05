@@ -1209,6 +1209,24 @@ window.BOE_SEARCH_SHARDS["ah"] = {
       "title5",
       "art-75",
       "Artículo 75. Reforma del régimen jurídico de la Confede"
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title2",
+      "art-23",
+      "Artículo 23. Transferencia bancaria."
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title4",
+      "art-90",
+      "Artículo 90. Obligación de información de entidades fin"
+    ],
+    [
+      "BOE-A-2024-6087",
+      "title1",
+      "art-7",
+      "Artículo 7. Secretaría General Técnica."
     ]
   ],
   "ahorradores": [

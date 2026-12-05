@@ -169,6 +169,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-7",
       "Artículo 7. Clasificación de los locales según su acces"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-15",
+      "Artículo 15. Estaciones que utilizan el dominio público"
     ]
   ],
   "clasificacion": [
@@ -1727,6 +1733,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title7",
       "art-66",
       "Artículo 66."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title21",
+      "art-195",
+      "Artículo 195. Función de salvaguarda de los derechos en"
+    ],
+    [
+      "BOE-A-1991-7736",
+      "title1",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "clasificarse": [
@@ -4419,6 +4437,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-30",
       "Artículo 30. Variedades de uva de vinificación y portai"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title9",
+      "art-356",
+      "Artículo 356. Ámbito de aplicación."
     ]
   ],
   "clasifican": [
@@ -5033,6 +5057,24 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-8",
       "Artículo 8. Clasificación de las instalaciones frigoríf"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-192",
+      "Artículo 192. Contenido del Registro y código de identi"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-244-bis",
+      "Artículo 244 bis. Reservas hidrológicas. Concepto y tip"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title9",
+      "art-358",
+      "Artículo 358. Clasificación de las presas y embalses."
     ]
   ],
   "clandestino": [
@@ -8415,6 +8457,60 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title15",
+      "art-131",
+      "Artículo 131. Cláusula de salvaguardia de los derechos "
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-167",
+      "Artículo 167. Obligaciones de los usuarios."
+    ],
+    [
+      "BOE-A-2014-13613",
+      "title2",
+      "art-37",
+      "Artículo 37. Procedimiento de retención."
+    ],
+    [
+      "BOE-A-2014-13613",
+      "title4",
+      "art-56",
+      "Artículo 56. Contenido mínimo del registro electrónico "
+    ],
+    [
+      "BOE-A-2022-16586",
+      "title2",
+      "art-12",
+      "Artículo 12. Normas específicas para los tipos de inter"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-228",
+      "Artículo 228. Procedimiento de constitución de una comu"
+    ],
+    [
+      "BOE-A-2015-12301",
+      "title3",
+      "art-4",
+      "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2015-12301",
+      "title3",
+      "art-9",
+      "Artículo 9. Excepciones de competencia."
+    ],
+    [
+      "BOE-A-2015-12301",
+      "title5",
+      "art-14",
+      "Artículo 14. La solicitud de arbitraje."
     ]
   ],
   "claridad": [
@@ -9017,6 +9113,30 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title5",
       "art-36",
       "Artículo 36. Emisión del informe sobre el estado de la "
+    ],
+    [
+      "BOE-A-2020-17340",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios de gestión."
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title2",
+      "art-22",
+      "Artículo 22. Cheque."
+    ],
+    [
+      "BOE-A-2022-17476",
+      "title2",
+      "art-9",
+      "Artículo 9. Modalidades de pago de la ayuda."
+    ],
+    [
+      "BOE-A-2008-3868",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones y ámbito."
     ]
   ],
   "clinica": [
@@ -10203,6 +10323,30 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title42",
       "art-1921",
       "Artículo 1921."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-191",
+      "Artículo 191. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-64",
+      "Artículo 64."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title9",
+      "art-358",
+      "Artículo 358. Clasificación de las presas y embalses."
+    ],
+    [
+      "BOE-A-2015-8147",
+      "title4",
+      "art-71",
+      "Artículo 71. Infracciones."
     ]
   ],
   "clases": [
@@ -13239,6 +13383,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-7",
       "Artículo 7. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2025-6004",
+      "title1",
+      "art-7",
+      "Artículo 7. Fase 1. Distribución de los múltiples digit"
+    ],
+    [
+      "BOE-A-1996-4447",
+      "title3",
+      "art-10",
+      "Artículo 10. Concepto de empresario en la Seguridad Soc"
     ]
   ],
   "climatica": [
@@ -14963,6 +15119,36 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-11",
       "Artículo 11. La Subdirección General de Programas."
+    ],
+    [
+      "BOE-A-2015-10922",
+      "title5",
+      "art-9",
+      "Artículo 9. Comisión para el Diálogo Civil con la Plata"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-192",
+      "Artículo 192. Contenido del Registro y código de identi"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-195-ter",
+      "Artículo 195 ter. Historia de la inscripción."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-196",
+      "Artículo 196. Catálogo de Aguas Privadas."
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title4",
+      "art-44",
+      "Artículo 44. Interés significativo directo."
     ]
   ],
   "clausulado": [
@@ -15165,6 +15351,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title5",
       "art-28",
       "Artículo 28. Reivindicaciones."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-164",
+      "Artículo 164. Tarifas generales."
     ]
   ],
   "clasificaciones": [
@@ -15437,6 +15629,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-5",
       "Artículo 5. Registro de explotaciones equinas."
+    ],
+    [
+      "BOE-A-1996-4447",
+      "title3",
+      "art-30",
+      "Artículo 30. Solicitudes de alta y baja."
     ]
   ],
   "clemencia": [
@@ -15765,6 +15963,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-47",
       "Artículo 47. Creación de Escalas de técnicos especialis"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title6",
+      "art-64",
+      "Artículo 64. Comisión interministerial de los servicios"
     ]
   ],
   "clasificado": [
@@ -16151,6 +16355,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title5",
       "art-26",
       "Artículo 26. Requisitos de acceso de los deportistas de"
+    ],
+    [
+      "BOE-A-2025-5409",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "clasificadoras": [
@@ -16861,6 +17071,24 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title25",
       "art-769",
       "Artículo 769."
+    ],
+    [
+      "BOE-A-2022-11589",
+      "title2",
+      "art-5",
+      "Artículo 5. Derechos a la información y al asesoramient"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-244",
+      "Artículo 244. Protección de las aguas subterráneas fren"
+    ],
+    [
+      "BOE-A-2015-8147",
+      "title2",
+      "art-5",
+      "Artículo 5. Informe de auditoría de cuentas anuales."
     ]
   ],
   "clinicos": [
@@ -17441,6 +17669,24 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-21",
       "Artículo 21. Comunicación de instalaciones"
+    ],
+    [
+      "BOE-A-2021-9176",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-49-bis",
+      "Artículo 49 bis. Orden de preferencia de usos privativo"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-193",
+      "Artículo 193. Características del aprovechamiento y det"
     ]
   ],
   "clinicas": [
@@ -17707,6 +17953,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-22",
       "Artículo 22. Acceso a la formación especializada."
+    ],
+    [
+      "BOE-A-2020-4554",
+      "title3",
+      "art-8",
+      "Artículo 8. Tipo impositivo aplicable del Impuesto sobr"
     ]
   ],
   "cliches": [
@@ -19445,6 +19697,30 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
       "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
+    ],
+    [
+      "BOE-A-2022-16586",
+      "title2",
+      "art-4",
+      "Artículo 4. Objetivos y tipos de intervención."
+    ],
+    [
+      "BOE-A-2022-16586",
+      "title2",
+      "art-12",
+      "Artículo 12. Normas específicas para los tipos de inter"
+    ],
+    [
+      "BOE-A-2022-17476",
+      "title1",
+      "art-3",
+      "Artículo 3. Tipos de Intervenciones subvencionables."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-259-quinquies",
+      "Artículo 259 quinquies. Plan integral de gestión del si"
     ]
   ],
   "climaticamente": [
@@ -19711,6 +19987,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-47",
       "Artículo 47. Creación de Escalas de técnicos especialis"
+    ],
+    [
+      "BOE-A-2023-2628",
+      "title5",
+      "art-20",
+      "Artículo 20. Nombramiento, cese y estructura orgánica d"
     ]
   ],
   "clasifiquen": [
@@ -19743,6 +20025,30 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-8",
       "Artículo 8. Prácticas prohibidas."
+    ],
+    [
+      "BOE-A-2014-13613",
+      "title2",
+      "art-23",
+      "Artículo 23. Concertación de operaciones de crédito."
+    ],
+    [
+      "BOE-A-2014-13613",
+      "title2",
+      "art-24",
+      "Artículo 24. Condiciones financieras."
+    ],
+    [
+      "BOE-A-2014-13613",
+      "title3",
+      "art-43",
+      "Artículo 43. Formalización de operaciones de crédito co"
+    ],
+    [
+      "BOE-A-2014-13613",
+      "title3",
+      "art-44",
+      "Artículo 44. Condiciones financieras aplicables a los m"
     ]
   ],
   "clasifique": [
@@ -19975,6 +20281,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-16586",
+      "title2",
+      "art-4",
+      "Artículo 4. Objetivos y tipos de intervención."
+    ],
+    [
+      "BOE-A-2022-17476",
+      "title1",
+      "art-3",
+      "Artículo 3. Tipos de Intervenciones subvencionables."
     ]
   ],
   "cloro": [
@@ -20163,6 +20481,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title12",
       "art-124",
       "Artículo 124. Actas de inspección."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-192",
+      "Artículo 192. Sanciones."
     ]
   ],
   "cluster": [
@@ -20297,6 +20621,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title18",
       "art-36-8",
       "Artículo 36. Concesiones destinadas a la regularización"
+    ],
+    [
+      "BOE-A-1979-30177",
+      "title3",
+      "art-27",
+      "Artículo 27."
     ]
   ],
   "clarificacion": [
@@ -20337,6 +20667,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-29",
       "Artículo 29. Clérigos de la Iglesia Católica y demás Mi"
+    ],
+    [
+      "BOE-A-1996-4447",
+      "title3",
+      "art-10",
+      "Artículo 10. Concepto de empresario en la Seguridad Soc"
     ]
   ],
   "clausuraran": [
@@ -20579,6 +20915,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-27",
       "Artículo 27."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-184",
+      "Artículo 184."
+    ],
+    [
+      "BOE-A-1982-15030",
+      "title3",
+      "art-18",
+      "Artículo 18."
     ]
   ],
   "cltm": [

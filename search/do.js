@@ -43,6 +43,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-2",
       "Artículo 2. Valores y finalidad."
+    ],
+    [
+      "BOE-A-2022-11589",
+      "title3",
+      "art-33",
+      "Artículo 33. Promoción del derecho a la igualdad de tra"
     ]
   ],
   "doce": [
@@ -3455,6 +3461,54 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-28",
       "Artículo 28."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title23",
+      "art-201",
+      "Artículo 201. Productores, realizadores de meras fotogr"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title23",
+      "art-202",
+      "Artículo 202. Entidades de radiodifusión."
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title2",
+      "art-16",
+      "Artículo 16. Domicilio del responsable de pago."
+    ],
+    [
+      "BOE-A-2015-8147",
+      "title2",
+      "art-10",
+      "Artículo 10. Auditores de cuentas autorizados en otros "
+    ],
+    [
+      "BOE-A-2015-8147",
+      "title2",
+      "art-11",
+      "Artículo 11. Sociedades de auditoría."
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title3",
+      "art-23",
+      "Artículo 23. Inscripción de las sociedades de auditoría"
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title4",
+      "art-37",
+      "Artículo 37. Principio general de independencia."
+    ],
+    [
+      "BOE-A-2010-16131",
+      "title3",
+      "art-15",
+      "Artículo 15. Régimen presupuestario y rendición de cuen"
     ]
   ],
   "dotacion": [
@@ -8203,6 +8257,36 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title10",
       "art-67",
       "Artículo 67. Recursos extraordinarios del Instituto."
+    ],
+    [
+      "BOE-A-2023-2628",
+      "title6",
+      "art-26",
+      "Artículo 26. Recursos económicos."
+    ],
+    [
+      "BOE-A-1982-15030",
+      "title5",
+      "art-45",
+      "Artículo 45."
+    ],
+    [
+      "BOE-A-1991-7354",
+      "title3",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title9",
+      "art-55",
+      "Artículo 55. Recursos económicos."
+    ],
+    [
+      "BOE-A-2010-16131",
+      "title1",
+      "art-2",
+      "Artículo 2. Líneas de actuación y operaciones financiab"
     ]
   ],
   "donacion": [
@@ -9305,6 +9389,42 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-101",
       "Artículo 101. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2019-2364",
+      "title4",
+      "art-9",
+      "Artículo 9. Acciones civiles."
+    ],
+    [
+      "BOE-A-1996-4447",
+      "title4",
+      "art-57",
+      "Artículo 57. Efectos de la inscripción indebida del emp"
+    ],
+    [
+      "BOE-A-1996-4447",
+      "title4",
+      "art-58",
+      "Artículo 58. Efectos de las formalizaciones indebidas d"
+    ],
+    [
+      "BOE-A-1996-4447",
+      "title4",
+      "art-61",
+      "Artículo 61. Efectos de las bajas indebidas."
+    ],
+    [
+      "BOE-A-2015-8147",
+      "title4",
+      "art-72",
+      "Artículo 72. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-8147",
+      "title4",
+      "art-73",
+      "Artículo 73. Infracciones graves."
     ]
   ],
   "documento": [
@@ -10791,6 +10911,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title14",
       "art-235",
       "Artículo 235. Imposición de costas y convenio transacci"
+    ],
+    [
+      "BOE-A-2015-8147",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "domicilio": [
@@ -11935,6 +12061,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-34",
       "Artículo 34. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title5",
+      "art-11",
+      "Artículo 11. El Consejo Rector."
     ]
   ],
   "dotaran": [
@@ -12117,6 +12249,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-63",
       "Artículo 63. Medios técnicos."
+    ],
+    [
+      "BOE-A-2015-8147",
+      "title2",
+      "art-28",
+      "Artículo 28. Organización interna."
     ]
   ],
   "doctorado": [
@@ -16125,6 +16263,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-31",
       "Artículo 31."
+    ],
+    [
+      "BOE-A-1991-6824",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ],
   "documental": [
@@ -17503,6 +17647,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-15",
       "Artículo 15. Responsabilidad de la empresa frigorista."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-158",
+      "Artículo 158. Revocación total o parcial del contrato d"
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title3",
+      "art-56",
+      "Artículo 56. Plazos reglamentarios de ingreso de cuotas"
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title4",
+      "art-135",
+      "Artículo 135. Resolución de la reclamación en tercería."
     ]
   ],
   "documentara": [
@@ -17739,6 +17901,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title16",
       "art-247",
       "Artículo 247. Ejecución en conflictos colectivos."
+    ],
+    [
+      "BOE-A-2015-8147",
+      "title3",
+      "art-54",
+      "Artículo 54. Inspecciones."
     ]
   ],
   "domingos": [
@@ -17879,6 +18047,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title8",
       "art-103",
       "Artículo 103. Presentación de la demanda por despido."
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title2",
+      "art-8",
+      "Artículo 8. Cómputo de plazos."
     ]
   ],
   "domingo": [
@@ -17959,6 +18133,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-45",
       "Art. 45."
+    ],
+    [
+      "BOE-A-1991-6824",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ],
   "domiciliario": [
@@ -18473,6 +18653,48 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-54",
       "Artículo 54. Modificación del apartado 2 del artículo 5"
+    ],
+    [
+      "BOE-A-2020-17340",
+      "title4",
+      "art-37",
+      "Artículo 37. Créditos vinculantes y control de gestión."
+    ],
+    [
+      "BOE-A-2020-17340",
+      "title4",
+      "art-38",
+      "Artículo 38. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-2020-17340",
+      "title4",
+      "art-42",
+      "Artículo 42. Incorporaciones de crédito."
+    ],
+    [
+      "BOE-A-2020-17340",
+      "title4",
+      "art-43",
+      "Artículo 43. Flexibilización del calendario de cierre d"
+    ],
+    [
+      "BOE-A-2020-17340",
+      "title4",
+      "art-44",
+      "Artículo 44. Ejecución de los créditos que hayan de dis"
+    ],
+    [
+      "BOE-A-2020-17340",
+      "title4",
+      "art-46",
+      "Artículo 46. Seguimiento de los proyectos financiados a"
+    ],
+    [
+      "BOE-A-2022-16586",
+      "title1",
+      "art-2",
+      "Artículo 2. Órganos competentes."
     ]
   ],
   "dotadas": [
@@ -18971,6 +19193,30 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-6",
       "Artículo 6. Recepción en las Oficinas de Atención al Ci"
+    ],
+    [
+      "BOE-A-2020-17340",
+      "title3",
+      "art-20",
+      "Artículo 20. Autoridad responsable del Mecanismo para l"
+    ],
+    [
+      "BOE-A-2020-17340",
+      "title3",
+      "art-21",
+      "Artículo 21. Autoridad de control del Mecanismo para la"
+    ],
+    [
+      "BOE-A-2022-11589",
+      "title4",
+      "art-41",
+      "Artículo 41. Naturaleza, régimen jurídico, organización"
+    ],
+    [
+      "BOE-A-2006-9958",
+      "title2",
+      "art-5",
+      "Artículo 5. Naturaleza jurídica."
     ]
   ],
   "dolor": [
@@ -19281,6 +19527,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title3",
+      "art-20",
+      "Artículo 20. Comunicación pública."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title7",
+      "art-88",
+      "Artículo 88. Presunción de cesión en exclusiva y límite"
     ]
   ],
   "doctrina": [
@@ -20011,6 +20269,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-64",
       "Artículo 64. Modificación de la Ley 31/1990, de 27 de d"
+    ],
+    [
+      "BOE-A-2022-17476",
+      "title2",
+      "art-9",
+      "Artículo 9. Modalidades de pago de la ayuda."
+    ],
+    [
+      "BOE-A-2024-6087",
+      "title1",
+      "art-5-bis",
+      "Artículo 5 bis. Dirección General de Artes Escénicas y "
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title4",
+      "art-36",
+      "Artículo 36. Rendición de la información."
     ]
   ],
   "doblaje": [
@@ -20055,6 +20331,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title7",
+      "art-88",
+      "Artículo 88. Presunción de cesión en exclusiva y límite"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title9",
+      "art-113",
+      "Artículo 113. Derechos morales."
+    ],
+    [
+      "BOE-A-1985-17303",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
     ]
   ],
   "dotarse": [
@@ -20159,6 +20453,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-9",
       "Artículo 9. Funcionamiento."
+    ],
+    [
+      "BOE-A-2007-17281",
+      "title3",
+      "art-11",
+      "Artículo 11. Funcionamiento del Consejo."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-259-quater",
+      "Artículo 259 quater. Requisitos de los vertidos por des"
     ]
   ],
   "documentar": [
@@ -20365,6 +20671,66 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title16",
       "art-267",
       "Artículo 267. Formalización de la adjudicación de biene"
+    ],
+    [
+      "BOE-A-2023-10054",
+      "title5",
+      "art-21",
+      "Artículo 21. Acreditación de cumplimiento de las condic"
+    ],
+    [
+      "BOE-A-2022-17476",
+      "title2",
+      "art-9",
+      "Artículo 9. Modalidades de pago de la ayuda."
+    ],
+    [
+      "BOE-A-2015-8147",
+      "title2",
+      "art-7",
+      "Artículo 7. Auditoría de cuentas consolidadas."
+    ],
+    [
+      "BOE-A-2015-8147",
+      "title2",
+      "art-28",
+      "Artículo 28. Organización interna."
+    ],
+    [
+      "BOE-A-2015-8147",
+      "title2",
+      "art-29",
+      "Artículo 29. Organización del trabajo."
+    ],
+    [
+      "BOE-A-2015-8147",
+      "title4",
+      "art-70",
+      "Artículo 70. Responsabilidad administrativa."
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title3",
+      "art-18",
+      "Artículo 18. Acceso a la documentación de auditores de "
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title4",
+      "art-42",
+      "Artículo 42. Documentación."
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title4",
+      "art-82",
+      "Artículo 82. Proceso de selección de nombramiento de au"
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title4",
+      "art-86",
+      "Artículo 86. Honorarios y transparencia."
     ]
   ],
   "domiciliado": [
@@ -21005,6 +21371,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-12",
       "Artículo 12. Beneficios fiscales."
+    ],
+    [
+      "BOE-A-2020-4554",
+      "title2",
+      "art-7",
+      "Artículo 7. Condiciones básicas de la aceptación en rea"
     ]
   ],
   "dolencia": [
@@ -21449,6 +21821,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-178",
       "Artículo 178. Acceso a la información y verificación."
+    ],
+    [
+      "BOE-A-1996-4447",
+      "title3",
+      "art-27",
+      "Artículo 27. Lugar y plazo para solicitar la afiliación"
+    ],
+    [
+      "BOE-A-1996-4447",
+      "title3",
+      "art-32",
+      "Artículo 32. Forma, lugar y plazo de las solicitudes de"
     ]
   ],
   "documentaran": [
@@ -21703,6 +22087,48 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-89",
       "Artículo 89. Documentación del acto de juicio."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-126-quinquies",
+      "Artículo 126 quinquies. Conservación, mantenimiento e i"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title7",
+      "art-326-quater",
+      "Artículo 326 quáter. Normas sobre toma de muestras."
+    ],
+    [
+      "BOE-A-2020-4554",
+      "title3",
+      "art-8",
+      "Artículo 8. Tipo impositivo aplicable del Impuesto sobr"
+    ],
+    [
+      "BOE-A-2015-8147",
+      "title2",
+      "art-43",
+      "Artículo 43. Organización del trabajo."
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title5",
+      "art-96",
+      "Artículo 96. Documentación de las actuaciones de contro"
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title5",
+      "art-99",
+      "Artículo 99. Finalización de las actuaciones de investi"
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title5",
+      "art-103",
+      "Artículo 103. Finalización de las actuaciones de inspec"
     ]
   ],
   "doloso": [
@@ -22047,6 +22473,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-101",
       "Artículo 101. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2022-11589",
+      "title4",
+      "art-41",
+      "Artículo 41. Naturaleza, régimen jurídico, organización"
+    ],
+    [
+      "BOE-A-2006-9958",
+      "title2",
+      "art-13",
+      "Artículo 13. Cese."
+    ],
+    [
+      "BOE-A-2015-12301",
+      "title2",
+      "art-3",
+      "Artículo 3. Composición, organización y funcionamiento "
     ]
   ],
   "dominadas": [
@@ -22067,6 +22511,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-50",
       "Artículo 50. Creación de entidades y otras operaciones "
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-128",
+      "Artículo 128. Concesiones sujetas al procedimiento simp"
+    ],
+    [
+      "BOE-A-2015-8147",
+      "title2",
+      "art-7",
+      "Artículo 7. Auditoría de cuentas consolidadas."
     ]
   ],
   "documentados": [
@@ -22639,6 +23095,42 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-11",
       "Artículo 11."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-176",
+      "Artículo 176. Descuentos."
+    ],
+    [
+      "BOE-A-2024-10237",
+      "title1",
+      "art-6",
+      "Artículo 6. Dirección General de Gestión Migratoria."
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title8",
+      "art-95",
+      "Artículo 95. Revocación de los títulos habilitantes par"
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title4",
+      "art-67",
+      "Artículo 67. Sistema de control de calidad interno."
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title5",
+      "art-102",
+      "Artículo 102. Alcance de las actuaciones de inspección."
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title6",
+      "art-135",
+      "Artículo 135. Criterios de graduación de las sanciones."
     ]
   ],
   "documentarse": [
@@ -22737,6 +23229,54 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-15",
       "Artículo 15. Trazabilidad de los productos fertilizante"
+    ],
+    [
+      "BOE-A-2018-17605",
+      "title2",
+      "art-7",
+      "Artículo 7. Contabilidad y auditoría."
+    ],
+    [
+      "BOE-A-2015-8147",
+      "title2",
+      "art-7",
+      "Artículo 7. Auditoría de cuentas consolidadas."
+    ],
+    [
+      "BOE-A-2015-8147",
+      "title2",
+      "art-13",
+      "Artículo 13. Escepticismo y juicio profesionales."
+    ],
+    [
+      "BOE-A-2015-8147",
+      "title2",
+      "art-15",
+      "Artículo 15. Identificación de amenazas y adopción de m"
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title3",
+      "art-10",
+      "Artículo 10. Obligación de emitir el informe de auditor"
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title4",
+      "art-42",
+      "Artículo 42. Documentación."
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title4",
+      "art-62",
+      "Artículo 62. Honorarios."
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title4",
+      "art-67",
+      "Artículo 67. Sistema de control de calidad interno."
     ]
   ],
   "dotar": [
@@ -23123,6 +23663,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-111-bis",
       "Artículo 111 bis. Utilización por registradores de sist"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-259-quater",
+      "Artículo 259 quater. Requisitos de los vertidos por des"
+    ],
+    [
+      "BOE-A-2018-10065",
+      "title1",
+      "art-5",
+      "Artículo 5. Elaboración de los planes de actividades pr"
+    ],
+    [
+      "BOE-A-2006-9958",
+      "title2",
+      "art-33",
+      "Artículo 33. Compensación por servicio público."
     ]
   ],
   "documentado": [
@@ -23371,6 +23929,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title10",
       "art-93",
       "Artículo 93. Exclusión de la prestación farmacéutica de"
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title4",
+      "art-69",
+      "Artículo 69. Archivo de auditoría y documentación del t"
     ]
   ],
   "documentada": [
@@ -23607,6 +24171,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-21",
       "Artículo 21. Comunicación de instalaciones"
+    ],
+    [
+      "BOE-A-1991-6824",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
+    ],
+    [
+      "BOE-A-2015-8147",
+      "title2",
+      "art-16",
+      "Artículo 16. Causas de incompatibilidad."
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title4",
+      "art-37",
+      "Artículo 37. Principio general de independencia."
     ]
   ],
   "dolosa": [
@@ -23927,6 +24509,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-38",
       "Artículo 38. Observaciones de terceros."
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title4",
+      "art-59",
+      "Artículo 59. Condiciones de eliminación del instrumento"
     ]
   ],
   "donativos": [
@@ -24743,6 +25331,96 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-187",
+      "Artículo 187. Contabilidad y auditoría."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-31",
+      "Artículo 31."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-38",
+      "Artículo 38."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-163",
+      "Artículo 163. Tramitación de expedientes de extinción."
+    ],
+    [
+      "BOE-A-2015-8147",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-8147",
+      "title2",
+      "art-7",
+      "Artículo 7. Auditoría de cuentas consolidadas."
+    ],
+    [
+      "BOE-A-2015-8147",
+      "title2",
+      "art-18",
+      "Artículo 18. Incompatibilidades derivadas de situacione"
+    ],
+    [
+      "BOE-A-2015-8147",
+      "title2",
+      "art-19",
+      "Artículo 19. Incompatibilidades derivadas de situacione"
+    ],
+    [
+      "BOE-A-2015-8147",
+      "title2",
+      "art-20",
+      "Artículo 20. Incompatibilidades derivadas de situacione"
+    ],
+    [
+      "BOE-A-2015-8147",
+      "title2",
+      "art-36",
+      "Artículo 36. Informe adicional para la Comisión de Audi"
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title2",
+      "art-8",
+      "Artículo 8. Definiciones."
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title4",
+      "art-40",
+      "Artículo 40. Identificación y evaluación de amenazas."
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title4",
+      "art-85",
+      "Artículo 85. Rotación interna."
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title6",
+      "art-131",
+      "Artículo 131. Comunicaciones a las autoridades supervis"
     ]
   ],
   "donante": [
@@ -25155,6 +25833,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title28",
       "art-1440",
       "Artículo 1440."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-253",
+      "Artículo 253. Declaración de vertido simplificada de nú"
     ]
   ],
   "domicilios": [
@@ -25367,6 +26051,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title8",
       "art-149",
       "Artículo 149. Requisitos de la demanda."
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title2",
+      "art-16",
+      "Artículo 16. Domicilio del responsable de pago."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-242",
+      "Artículo 242. Instrucción del procedimiento de apeo y d"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title9",
+      "art-97",
+      "Artículo 97. Acceso a las instalaciones de telecomunica"
     ]
   ],
   "doctrinal": [
@@ -25739,6 +26441,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2020-17340",
+      "title4",
+      "art-47",
+      "Artículo 47. Aprobación de las normas adoptadas en el m"
+    ],
+    [
+      "BOE-A-2018-17605",
+      "title2",
+      "art-4",
+      "Artículo 4. Compensación económica por servicio público"
     ]
   ],
   "dora": [
@@ -26243,6 +26957,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-94-bis",
       "Artículo 94 bis."
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title4",
+      "art-103",
+      "Artículo 103. Embargo de bienes inmuebles."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title3",
+      "art-14",
+      "Artículo 14."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-242-ter",
+      "Artículo 242 ter. Efectos de la aprobación del deslinde"
     ]
   ],
   "dominada": [
@@ -26287,6 +27019,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-62",
       "Artículo 62. Comité de nombramientos."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-115",
+      "Artículo 115."
     ]
   ],
   "doctorados": [
@@ -26409,6 +27147,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title15",
       "art-177",
       "Artículo 177. Acceso a la profesión de Agente de la Pro"
+    ],
+    [
+      "BOE-A-2015-8147",
+      "title2",
+      "art-9",
+      "Artículo 9. Autorización e inscripción en el Registro O"
     ]
   ],
   "domesticos": [
@@ -26831,6 +27575,54 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-10054",
+      "title3",
+      "art-12",
+      "Artículo 12. Facturación de peajes, cargos y energía."
+    ],
+    [
+      "BOE-A-1996-4447",
+      "title3",
+      "art-10",
+      "Artículo 10. Concepto de empresario en la Seguridad Soc"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-49-bis",
+      "Artículo 49 bis. Orden de preferencia de usos privativo"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-50",
+      "Artículo 50."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-128",
+      "Artículo 128. Concesiones sujetas al procedimiento simp"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-130",
+      "Artículo 130. Procedimiento para otorgar concesiones de"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-253",
+      "Artículo 253. Declaración de vertido simplificada de nú"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title7",
+      "art-326-bis",
+      "Artículo 326 bis. Valoración de daños al dominio públic"
     ]
   ],
   "domino": [
@@ -27223,6 +28015,36 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-16",
       "Artículo 16. Período de ingreso del segundo plazo de Im"
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title2",
+      "art-21",
+      "Artículo 21. Medios de pago."
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title3",
+      "art-58",
+      "Artículo 58. Forma del pago."
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title3",
+      "art-80",
+      "Artículo 80. Reintegro de prestaciones indebidamente pe"
+    ],
+    [
+      "BOE-A-2014-13613",
+      "title3",
+      "art-45",
+      "Artículo 45. Condiciones fiscales aplicables a los muni"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-31",
+      "Artículo 31. Documentación administrativa."
     ]
   ],
   "dolencias": [
@@ -27249,6 +28071,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-22",
       "Artículo 22. Pruebas de detección alcohólica mediante e"
+    ],
+    [
+      "BOE-A-2009-20652",
+      "title1",
+      "art-5",
+      "Artículo 5. Acreditación de la discapacidad."
     ]
   ],
   "dominicales": [
@@ -27359,6 +28187,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-40",
       "Artículo 40. Otorgamiento unilateral por el acreedor de"
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title4",
+      "art-122",
+      "Artículo 122. Actuaciones posteriores a la adjudicación"
     ]
   ],
   "dolosas": [
@@ -27905,6 +28739,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-68",
       "Artículo 68."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title2",
+      "art-1-bis",
+      "Artículo 1 bis. Definiciones."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-253-bis",
+      "Artículo 253 bis. Vertidos de escasa entidad."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-259-quinquies",
+      "Artículo 259 quinquies. Plan integral de gestión del si"
     ]
   ],
   "donantes": [
@@ -27961,6 +28813,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de la Ley 14/2006, de 26 de ma"
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title4",
+      "art-8",
+      "Artículo 8. Principios."
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title5",
+      "art-28",
+      "Artículo 28. Oficinas de la Cooperación Española con fu"
     ]
   ],
   "dote": [
@@ -28065,6 +28929,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-10",
       "Artículo 10. Deberes de los miembros."
+    ],
+    [
+      "BOE-A-2020-17340",
+      "title3",
+      "art-24",
+      "Artículo 24. Organización."
     ]
   ],
   "dor": [
@@ -28183,6 +29053,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title8",
       "art-82",
       "Artículo 82. Instalaciones con obligación de disponer d"
+    ],
+    [
+      "BOE-A-2008-3868",
+      "title1",
+      "art-7",
+      "Artículo 7. Pleno."
     ]
   ],
   "dotacional": [
@@ -28389,6 +29265,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-114",
       "Artículo 114. Dotación de Compensación de Insularidad."
+    ],
+    [
+      "BOE-A-2018-17605",
+      "title2",
+      "art-4",
+      "Artículo 4. Compensación económica por servicio público"
     ]
   ],
   "dotandolas": [
@@ -29403,6 +30285,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-103",
       "Artículo 103."
+    ],
+    [
+      "BOE-A-1996-4447",
+      "title3",
+      "art-43",
+      "Artículo 43. De determinados colectivos integrados en e"
     ]
   ],
   "dobladas": [
@@ -29561,6 +30449,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-8",
       "Artículo 8. Orientación a las víctimas y sus familiares"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title4",
+      "art-32",
+      "Artículo 32. Citas y reseñas e ilustración con fines ed"
     ]
   ],
   "doctorandos": [
@@ -30089,6 +30983,22 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ]
+  ],
+  "domus": [
+    [
+      "BOE-A-2024-6087",
+      "title1",
+      "art-5",
+      "Artículo 5. Dirección General de Patrimonio Cultural y "
+    ]
+  ],
+  "dotandose": [
+    [
+      "BOE-A-2024-25789",
+      "title7",
+      "art-45",
+      "Artículo 45. Carrera profesional y promoción."
     ]
   ]
 };

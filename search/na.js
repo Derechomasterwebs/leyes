@@ -2949,6 +2949,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title20",
       "art-553",
       "Artículo 553."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-127",
+      "Artículo 127."
     ]
   ],
   "nauticas": [
@@ -6213,6 +6219,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-26",
       "Artículo 26."
+    ],
+    [
+      "BOE-A-1996-4447",
+      "title3",
+      "art-10",
+      "Artículo 10. Concepto de empresario en la Seguridad Soc"
     ]
   ],
   "nacionalidad": [
@@ -7891,6 +7903,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-25",
       "Artículo 25. Autorizaciones para navegar durante la tra"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-58",
+      "Artículo 58."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-59",
+      "Artículo 59."
     ]
   ],
   "navegabilidad": [
@@ -7971,6 +7995,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-25",
       "Artículo 25. Tasas por los Servicios de Inspección y Co"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-66",
+      "Artículo 66."
     ]
   ],
   "nacimiento": [
@@ -9999,6 +10029,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-13",
       "Artículo 13. Contenido del derecho de propiedad del sue"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-49-quater",
+      "Artículo 49 quáter. Mantenimiento del régimen de caudal"
     ]
   ],
   "nacera": [
@@ -10187,6 +10223,30 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-10",
       "Artículo 10. Modificación de las Leyes 20/1991, de 7 de"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title3",
+      "art-24",
+      "Artículo 24. Derecho de participación."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title3",
+      "art-25",
+      "Artículo 25. Compensación equitativa por copia privada."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title16",
+      "art-136",
+      "Artículo 136. Plazo de protección."
+    ],
+    [
+      "BOE-A-1996-4447",
+      "title3",
+      "art-35",
+      "Artículo 35. Efectos especiales de las altas y bajas de"
     ]
   ],
   "navidad": [
@@ -10561,6 +10621,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-32",
       "Artículo 32. Acumulación de procesos relativos a la ext"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title3",
+      "art-25",
+      "Artículo 25. Compensación equitativa por copia privada."
     ]
   ],
   "nacion": [
@@ -11157,6 +11223,24 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-101",
       "Artículo 101. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-1982-15030",
+      "title2",
+      "art-14",
+      "Artículo 14."
+    ],
+    [
+      "BOE-A-1982-15030",
+      "title3",
+      "art-19",
+      "Artículo 19."
+    ],
+    [
+      "BOE-A-1982-15030",
+      "title4",
+      "art-39",
+      "Artículo 39."
     ]
   ],
   "natos": [
@@ -11327,6 +11411,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-29",
       "Artículo 29. Composición."
+    ],
+    [
+      "BOE-A-1991-7354",
+      "title2",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "nauticos": [
@@ -11859,6 +11949,60 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-2",
       "Artículo 2. Exclusiones."
+    ],
+    [
+      "BOE-A-2009-20890",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2022-16586",
+      "title2",
+      "art-12",
+      "Artículo 12. Normas específicas para los tipos de inter"
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title3",
+      "art-5",
+      "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title5",
+      "art-17",
+      "Artículo 17. Dirección de Cooperación Sectorial, Europe"
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title5",
+      "art-18",
+      "Artículo 18. Dirección de Cooperación con América Latin"
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title5",
+      "art-19",
+      "Artículo 19. Dirección de Cooperación con África, Mundo"
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title5",
+      "art-22",
+      "Artículo 22. Dirección de Acción Humanitaria."
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title5",
+      "art-23",
+      "Artículo 23. Dirección de Cooperación Financiera y Gere"
+    ],
+    [
+      "BOE-A-2010-16131",
+      "title1",
+      "art-2",
+      "Artículo 2. Líneas de actuación y operaciones financiab"
     ]
   ],
   "navarra": [
@@ -12653,6 +12797,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-92",
       "Artículo 92. Declaración de urgente ocupación de determ"
+    ],
+    [
+      "BOE-A-1979-30177",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-2022-17476",
+      "title2",
+      "art-5",
+      "Artículo 5. Financiación de los tipos de intervención e"
     ]
   ],
   "navarros": [
@@ -12773,6 +12929,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-9",
       "Artículo 9."
+    ],
+    [
+      "BOE-A-1982-15030",
+      "title1",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "nacientes": [
@@ -13161,6 +13323,36 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title8",
       "art-88",
       "Artículo 88. Ofrecimiento de licencias de pleno derecho"
+    ],
+    [
+      "BOE-A-2022-11589",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito subjetivo de aplicación."
+    ],
+    [
+      "BOE-A-2022-11589",
+      "title2",
+      "art-15",
+      "Artículo 15. Derecho a la igualdad de trato y no discri"
+    ],
+    [
+      "BOE-A-1979-30177",
+      "title1",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-30",
+      "Artículo 30."
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title2",
+      "art-2",
+      "Artículo 2. Objeto y fines."
     ]
   ],
   "nace": [
@@ -13331,6 +13523,30 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-98",
       "Artículo 98. Juicio de suficiencia de la representación"
+    ],
+    [
+      "BOE-A-1996-4447",
+      "title3",
+      "art-45",
+      "Artículo 45. En el Régimen Especial Agrario."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title6",
+      "art-288",
+      "Artículo 288. Obligación del canon de utilización."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title6",
+      "art-298",
+      "Artículo 298."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title6",
+      "art-305",
+      "Artículo 305."
     ]
   ],
   "navegado": [
@@ -13849,6 +14065,24 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-34",
       "Artículo 34. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-73",
+      "Artículo 73. Plantaciones y corta de especies leñosas."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-74",
+      "Artículo 74. Normas complementarias de procedimiento en"
+    ],
+    [
+      "BOE-A-2022-21739",
+      "title6",
+      "art-17",
+      "Artículo 17. Colaboración público-privada."
     ]
   ],
   "nacionalizado": [
@@ -13889,6 +14123,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-27",
       "Art. 27. Entrada y salidas."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-58",
+      "Artículo 58."
     ]
   ],
   "nacimientos": [
@@ -13989,6 +14229,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title43",
       "art-1944",
       "Artículo 1944."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "nazcan": [
@@ -14229,6 +14475,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-98",
       "Artículo 98. Juicio de suficiencia de la representación"
+    ],
+    [
+      "BOE-A-2022-16586",
+      "title5",
+      "art-25",
+      "Artículo 25. Presentación de los proyectos de programas"
     ]
   ],
   "narraran": [
@@ -14501,6 +14753,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title36",
       "art-1764",
       "Artículo 1764."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-84",
+      "Artículo 84. Usos privativos por disposición legal."
     ]
   ],
   "naceran": [
@@ -15457,6 +15715,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title43",
       "art-22-12",
       "Artículo 22. Plantaciones de arbolado y otros cultivos "
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-244-quater",
+      "Artículo 244 quáter. Protección de las reservas."
     ]
   ],
   "naturalistica": [

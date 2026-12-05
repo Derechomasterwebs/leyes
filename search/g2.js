@@ -25,6 +25,18 @@ window.BOE_SEARCH_SHARDS["g2"] = {
       "title3",
       "art-73",
       "Artículo 73. Organización, gestión y control del Fondo."
+    ],
+    [
+      "BOE-A-2020-17340",
+      "title3",
+      "art-14",
+      "Artículo 14. Comisión para la Recuperación, Transformac"
+    ],
+    [
+      "BOE-A-2020-17340",
+      "title3",
+      "art-16",
+      "Artículo 16. Seguimiento del Plan de Recuperación, Tran"
     ]
   ]
 };

@@ -4091,6 +4091,48 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title12",
       "art-123",
       "Artículo 123. Petición de las diligencias."
+    ],
+    [
+      "BOE-A-2019-2364",
+      "title3",
+      "art-5",
+      "Artículo 5. Cotitularidad."
+    ],
+    [
+      "BOE-A-2023-10054",
+      "title5",
+      "art-21",
+      "Artículo 21. Acreditación de cumplimiento de las condic"
+    ],
+    [
+      "BOE-A-1985-17303",
+      "title1",
+      "art-5",
+      "Artículo 5. Duración y modalidades del contrato de trab"
+    ],
+    [
+      "BOE-A-2023-2628",
+      "title7",
+      "art-28",
+      "Artículo 28. Régimen de contratación y otros instrument"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-56",
+      "Artículo 56. Establecimiento de embarcaderos, rampas, c"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-244-bis",
+      "Artículo 244 bis. Reservas hidrológicas. Concepto y tip"
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title3",
+      "art-15",
+      "Artículo 15. Deber de requerimiento y suministro de inf"
     ]
   ],
   "datos": [
@@ -6043,6 +6085,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title10",
       "art-124",
       "Artículo 124. Tipos de expedientes de autorización de o"
+    ],
+    [
+      "BOE-A-2022-16586",
+      "title2",
+      "art-4",
+      "Artículo 4. Objetivos y tipos de intervención."
     ]
   ],
   "dato": [
@@ -7625,6 +7673,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title9",
       "art-99",
       "Artículo 99. Tramitación y resolución."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-244-bis",
+      "Artículo 244 bis. Reservas hidrológicas. Concepto y tip"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title8",
+      "art-351",
+      "Artículo 351. Instalaciones e infraestructuras hidráuli"
     ]
   ],
   "darse": [
@@ -8359,6 +8419,54 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title8",
       "art-82",
       "Artículo 82. Principios generales."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title16",
+      "art-133",
+      "Artículo 133. Objeto de protección."
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title2",
+      "art-4",
+      "Artículo 4. Autorizaciones de colaboración en la gestió"
+    ],
+    [
+      "BOE-A-2022-11589",
+      "title2",
+      "art-6",
+      "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title3",
+      "art-9-bis",
+      "Artículo 9 bis. Limitaciones a los usos en la zona de f"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title3",
+      "art-9-ter",
+      "Artículo 9 ter. Obras y construcciones en la zona de fl"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title3",
+      "art-9-quater",
+      "Artículo 9 quáter. Régimen especial en municipios con m"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title3",
+      "art-14-bis",
+      "Artículo 14 bis. Limitaciones a los usos del suelo en l"
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title4",
+      "art-74",
+      "Artículo 74. Protección de datos de carácter personal."
     ]
   ],
   "dado": [
@@ -9557,6 +9665,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title16",
       "art-272",
       "Artículo 272. Traslado de la propuesta de distribución."
+    ],
+    [
+      "BOE-A-1979-30177",
+      "title5",
+      "art-47",
+      "Artículo 47."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-184",
+      "Artículo 184."
     ]
   ],
   "dada": [
@@ -10399,6 +10519,30 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title5",
       "art-75",
       "Artículo 75. Reforma del régimen jurídico de la Confede"
+    ],
+    [
+      "BOE-A-1996-4447",
+      "title3",
+      "art-36",
+      "Artículo 36. Situaciones asimiladas a la de alta."
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title4",
+      "art-88",
+      "Artículo 88. Ejecución de garantías."
+    ],
+    [
+      "BOE-A-2022-16586",
+      "title3",
+      "art-18",
+      "Artículo 18. Gestión."
+    ],
+    [
+      "BOE-A-2017-6015",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones y empleo de términos."
     ]
   ],
   "darle": [
@@ -10545,6 +10689,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title12",
       "art-124",
       "Artículo 124. Práctica de las diligencias."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title4",
+      "art-31-ter",
+      "Artículo 31 ter. Accesibilidad para personas con discap"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-220",
+      "Artículo 220."
     ]
   ],
   "danoso": [
@@ -10783,6 +10939,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto de patrimonio cultural inmaterial."
+    ],
+    [
+      "BOE-A-2024-6087",
+      "title1",
+      "art-5-bis",
+      "Artículo 5 bis. Dirección General de Artes Escénicas y "
+    ],
+    [
+      "BOE-A-1982-15030",
+      "title2",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "darsele": [
@@ -11329,6 +11497,66 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-2023-10054",
+      "title5",
+      "art-21",
+      "Artículo 21. Acreditación de cumplimiento de las condic"
+    ],
+    [
+      "BOE-A-1996-4447",
+      "title3",
+      "art-8",
+      "Artículo 8. Opción previa al alta de los socios trabaja"
+    ],
+    [
+      "BOE-A-1996-4447",
+      "title3",
+      "art-29",
+      "Artículo 29. Formas de promover las altas y bajas de lo"
+    ],
+    [
+      "BOE-A-1996-4447",
+      "title3",
+      "art-31",
+      "Artículo 31. Documentación para acreditar la profesiona"
+    ],
+    [
+      "BOE-A-1996-4447",
+      "title3",
+      "art-32",
+      "Artículo 32. Forma, lugar y plazo de las solicitudes de"
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title2",
+      "art-54",
+      "Artículo 54. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title3",
+      "art-62",
+      "Artículo 62. Reclamaciones de deuda."
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title3",
+      "art-65",
+      "Artículo 65. Actas de liquidación."
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title4",
+      "art-85",
+      "Artículo 85. Providencia de apremio: casos en que proce"
+    ],
+    [
+      "BOE-A-1991-7736",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "darles": [
@@ -12225,6 +12453,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title13",
       "art-145",
       "Artículo 145. Procedimiento y resolución."
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title2",
+      "art-13",
+      "Artículo 13. Responsables solidarios."
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title2",
+      "art-14",
+      "Artículo 14. Responsables subsidiarios."
     ]
   ],
   "danen": [
@@ -12279,6 +12519,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title5",
       "art-29",
       "Artículo 29. Aprobación de una línea de avales para la "
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title7",
+      "art-326-bis",
+      "Artículo 326 bis. Valoración de daños al dominio públic"
     ]
   ],
   "damasquinados": [
@@ -12643,6 +12889,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-129",
       "Artículo 129. Normas específicas sobre la primera trans"
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title4",
+      "art-130",
+      "Artículo 130. Efectos."
     ]
   ],
   "daten": [
@@ -12947,6 +13199,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title9",
       "art-186",
       "Artículo 186."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-178",
+      "Artículo 178."
     ]
   ],
   "datado": [
@@ -13077,6 +13335,26 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ]
+  ],
+  "daza": [
+    [
+      "BOE-A-1992-23429",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-1992-23429",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-1992-23429",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ]
 };

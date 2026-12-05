@@ -3921,6 +3921,126 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title5",
       "art-23",
       "Artículo 23. Requisitos de la solicitud."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title3",
+      "art-25",
+      "Artículo 25. Compensación equitativa por copia privada."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title4",
+      "art-31",
+      "Artículo 31. Reproducciones provisionales y copia priva"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title4",
+      "art-32",
+      "Artículo 32. Citas y reseñas e ilustración con fines ed"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title4",
+      "art-33",
+      "Artículo 33. Trabajos sobre temas de actualidad."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title4",
+      "art-37",
+      "Artículo 37. Reproducción, préstamo y consulta de obras"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title4",
+      "art-37-bis",
+      "Artículo 37 bis. Obras huérfanas."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title6",
+      "art-47",
+      "Artículo 47. Acción de revisión por remuneración no equ"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title6",
+      "art-58",
+      "Artículo 58. Concepto."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title7",
+      "art-90",
+      "Artículo 90. Remuneración de los autores."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title9",
+      "art-108",
+      "Artículo 108. Comunicación pública."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title9",
+      "art-109",
+      "Artículo 109. Distribución."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title9",
+      "art-110-bis",
+      "Artículo 110 bis. Disposiciones relativas a la cesión d"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title10",
+      "art-116",
+      "Artículo 116. Comunicación pública."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title11",
+      "art-122",
+      "Artículo 122. Comunicación pública."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-159",
+      "Artículo 159. Estatutos."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-162",
+      "Artículo 162. Órgano de control interno."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-191",
+      "Artículo 191. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title21",
+      "art-194",
+      "Artículo 194. Funciones de mediación, arbitraje, determ"
+    ],
+    [
+      "BOE-A-1979-30177",
+      "title4",
+      "art-42",
+      "Artículo 42."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-200",
+      "Artículo 200. Estatutos u ordenanza de las Comunidades "
     ]
   ],
   "equivalencia": [
@@ -5023,6 +5143,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-19",
       "Artículo 19. Requisitos mínimos de las instalaciones."
+    ],
+    [
+      "BOE-A-2015-8147",
+      "title2",
+      "art-10",
+      "Artículo 10. Auditores de cuentas autorizados en otros "
     ]
   ],
   "equidad": [
@@ -5871,6 +5997,30 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title10",
       "art-104",
       "Artículo 104. Efectos de la declaración de nulidad."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title14",
+      "art-129-bis",
+      "Artículo 129 bis. Derechos de las editoriales de public"
+    ],
+    [
+      "BOE-A-2019-2364",
+      "title3",
+      "art-5",
+      "Artículo 5. Cotitularidad."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title6",
+      "art-296",
+      "Artículo 296."
+    ],
+    [
+      "BOE-A-2015-12301",
+      "title8",
+      "art-30",
+      "Artículo 30. Remisión de información a la Comisión Naci"
     ]
   ],
   "equivaldran": [
@@ -6015,6 +6165,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title18",
       "art-464",
       "Artículo 464."
+    ],
+    [
+      "BOE-A-1996-4447",
+      "title3",
+      "art-45",
+      "Artículo 45. En el Régimen Especial Agrario."
     ]
   ],
   "eqar": [
@@ -8173,6 +8329,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title5",
       "art-39",
       "Artículo 39. Examen sustantivo."
+    ],
+    [
+      "BOE-A-1996-4447",
+      "title3",
+      "art-45",
+      "Artículo 45. En el Régimen Especial Agrario."
     ]
   ],
   "equipajes": [
@@ -9311,6 +9473,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-67",
       "Artículo 67. Régimen Jurídico de la Sociedad Estatal pa"
+    ],
+    [
+      "BOE-A-2024-6087",
+      "title1",
+      "art-6",
+      "Artículo 6. Subsecretaría de Cultura."
+    ],
+    [
+      "BOE-A-2010-16131",
+      "title2",
+      "art-7",
+      "Artículo 7. Material militar, policial y de doble uso."
     ]
   ],
   "equilibrado": [
@@ -9547,6 +9721,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-49",
       "Artículo 49. Creación de los Cuerpos Técnicos del Minis"
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title9",
+      "art-57",
+      "Artículo 57. Presupuesto."
     ]
   ],
   "equilibrio": [
@@ -10881,6 +11061,24 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title5",
       "art-35",
       "Artículo 35. Servicios de asistencia integral especiali"
+    ],
+    [
+      "BOE-A-2022-17476",
+      "title2",
+      "art-9",
+      "Artículo 9. Modalidades de pago de la ayuda."
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title2",
+      "art-2",
+      "Artículo 2. Principios."
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title3",
+      "art-6",
+      "Artículo 6. Cuadro Nacional de Atribución de Frecuencia"
     ]
   ],
   "equiparada": [
@@ -11253,6 +11451,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title5",
       "art-62",
       "Artículo 62. Cambio de escala."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title6",
+      "art-301",
+      "Artículo 301."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title6",
+      "art-308",
+      "Artículo 308."
     ]
   ],
   "equiparable": [
@@ -12285,6 +12495,36 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title15",
       "art-177",
       "Artículo 177. Acceso a la profesión de Agente de la Pro"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title23",
+      "art-199",
+      "Artículo 199. Autores."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title23",
+      "art-200",
+      "Artículo 200. Artistas intérpretes o ejecutantes."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title23",
+      "art-201",
+      "Artículo 201. Productores, realizadores de meras fotogr"
+    ],
+    [
+      "BOE-A-1996-4447",
+      "title3",
+      "art-43",
+      "Artículo 43. De determinados colectivos integrados en e"
+    ],
+    [
+      "BOE-A-1991-7736",
+      "title1",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "equiparadas": [
@@ -12865,6 +13105,42 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-5",
       "Artículo 5. Verificación del cumplimiento de los objeti"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-147",
+      "Artículo 147. Requisitos de las entidades de gestión."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-151",
+      "Artículo 151. Requisitos de las entidades de gestión si"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-163",
+      "Artículo 163. Concesión de autorizaciones no exclusivas"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-174",
+      "Artículo 174. Tarifas."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-191",
+      "Artículo 191. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title21",
+      "art-194",
+      "Artículo 194. Funciones de mediación, arbitraje, determ"
     ]
   ],
   "equivaldria": [
@@ -12975,6 +13251,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title5",
       "art-96",
       "Artículo 96."
+    ],
+    [
+      "BOE-A-1996-4447",
+      "title3",
+      "art-42",
+      "Artículo 42. De la afiliación y alta de los extranjeros"
     ]
   ],
   "equino": [
@@ -13401,6 +13683,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title8",
       "art-40",
       "Artículo 40. Medidas especiales dirigidas al ámbito esc"
+    ],
+    [
+      "BOE-A-2006-9958",
+      "title1",
+      "art-2",
+      "Artículo 2. Servicio público de radio y televisión del "
     ]
   ],
   "equidos": [
@@ -13521,6 +13809,24 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title26",
       "art-1154",
       "Artículo 1154."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-177",
+      "Artículo 177. Reparto, pago y prescripción de derechos."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title6",
+      "art-301",
+      "Artículo 301."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title6",
+      "art-308",
+      "Artículo 308."
     ]
   ],
   "equitacion": [

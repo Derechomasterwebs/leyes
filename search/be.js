@@ -5527,6 +5527,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title8",
       "art-63",
       "Artículo 63. Resolución de grupo."
+    ],
+    [
+      "BOE-A-2022-11589",
+      "title5",
+      "art-49",
+      "Artículo 49. Criterios de graduación de las sanciones."
     ]
   ],
   "bellas": [
@@ -5649,6 +5655,42 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-62",
       "Artículo 62. Formación básica en Arquitectura."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title3",
+      "art-24",
+      "Artículo 24. Derecho de participación."
+    ],
+    [
+      "BOE-A-1979-30177",
+      "title2",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-2024-6087",
+      "title1",
+      "art-1",
+      "Artículo 1. Organización general del departamento."
+    ],
+    [
+      "BOE-A-2024-6087",
+      "title1",
+      "art-2",
+      "Artículo 2. Secretaría de Estado de Cultura."
+    ],
+    [
+      "BOE-A-2024-6087",
+      "title1",
+      "art-5",
+      "Artículo 5. Dirección General de Patrimonio Cultural y "
+    ],
+    [
+      "BOE-A-1982-15030",
+      "title2",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "beneficas": [
@@ -5783,6 +5825,24 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-11",
       "Artículo 11."
+    ],
+    [
+      "BOE-A-2019-2364",
+      "title4",
+      "art-9",
+      "Artículo 9. Acciones civiles."
+    ],
+    [
+      "BOE-A-1979-30177",
+      "title2",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-1982-15030",
+      "title2",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "benefico": [
@@ -5911,6 +5971,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title10",
       "art-67",
       "Artículo 67. Recursos extraordinarios del Instituto."
+    ],
+    [
+      "BOE-A-1979-30177",
+      "title2",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-2023-2628",
+      "title3",
+      "art-4",
+      "Artículo 4. Funciones y competencias."
     ]
   ],
   "becas": [
@@ -6279,6 +6351,24 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
       "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
+    ],
+    [
+      "BOE-A-2024-6087",
+      "title1",
+      "art-3",
+      "Artículo 3. Dirección General del Libro, del Cómic y de"
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title5",
+      "art-16",
+      "Artículo 16. Estructura básica."
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title5",
+      "art-21",
+      "Artículo 21. Dirección de Relaciones Culturales y Cient"
     ]
   ],
   "beneficien": [
@@ -6623,6 +6713,24 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-5",
       "Artículo 5. Superficies exentas del régimen de autoriza"
+    ],
+    [
+      "BOE-A-2022-16586",
+      "title5",
+      "art-23",
+      "Artículo 23. Especificidades de los tipos de programas "
+    ],
+    [
+      "BOE-A-2022-16586",
+      "title5",
+      "art-24",
+      "Artículo 24. Financiación."
+    ],
+    [
+      "BOE-A-2022-16586",
+      "title5",
+      "art-25",
+      "Artículo 25. Presentación de los proyectos de programas"
     ]
   ],
   "bebidas": [
@@ -8189,6 +8297,36 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title10",
       "art-108",
       "Artículo 108. Causas de caducidad."
+    ],
+    [
+      "BOE-A-2022-16586",
+      "title2",
+      "art-4",
+      "Artículo 4. Objetivos y tipos de intervención."
+    ],
+    [
+      "BOE-A-2022-16586",
+      "title2",
+      "art-7",
+      "Artículo 7. Aprobación de los proyectos de programas op"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-100",
+      "Artículo 100."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-125",
+      "Artículo 125."
+    ],
+    [
+      "BOE-A-2025-5409",
+      "title3",
+      "art-13",
+      "Artículo 13. Documentación del tipo de vehículo."
     ]
   ],
   "beneficiado": [
@@ -8419,6 +8557,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-43",
       "Artículo 43. Modificación de la Ley 13/1996, de 30 de d"
+    ],
+    [
+      "BOE-A-2020-4554",
+      "title1",
+      "art-5",
+      "Artículo 5. Consecuencias de la aplicación indebida del"
     ]
   ],
   "beneficencia": [
@@ -8833,6 +8977,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-16",
       "Artículo 16. Autorizaciones para replantación anticipad"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title3",
+      "art-5",
+      "Artículo 5. Autores y otros beneficiarios."
+    ],
+    [
+      "BOE-A-2025-5409",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "benefician": [
@@ -8955,6 +9111,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title5",
       "art-178",
       "Artículo 178. Acceso a la información y verificación."
+    ],
+    [
+      "BOE-A-2019-2364",
+      "title2",
+      "art-3",
+      "Artículo 3. Violación de secretos empresariales."
     ]
   ],
   "beneficiara": [
@@ -9019,6 +9181,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title16",
       "art-18-3",
       "Artículo 18. Zonas de protección especial de determinad"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-49-bis",
+      "Artículo 49 bis. Orden de preferencia de usos privativo"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-50",
+      "Artículo 50."
     ]
   ],
   "beneficiados": [
@@ -9117,6 +9291,30 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title16",
       "art-247",
       "Artículo 247. Ejecución en conflictos colectivos."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-90",
+      "Artículo 90."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-99",
+      "Artículo 99."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title6",
+      "art-296",
+      "Artículo 296."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title6",
+      "art-297",
+      "Artículo 297."
     ]
   ],
   "beneficiadas": [
@@ -9167,6 +9365,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title4",
       "art-18",
       "Artículo 18. Actividades de información, campañas de to"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title6",
+      "art-299",
+      "Artículo 299."
     ]
   ],
   "benefactores": [
@@ -9607,6 +9811,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-10",
       "Artículo 10. Cuantías y duración de los beneficios."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title6",
+      "art-299",
+      "Artículo 299."
     ]
   ],
   "betillas": [
@@ -10147,6 +10357,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-2018-5890",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "berd": [
@@ -10163,6 +10379,22 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ]
+  ],
+  "berna": [
+    [
+      "BOE-A-1996-8930",
+      "title23",
+      "art-199",
+      "Artículo 199. Autores."
+    ]
+  ],
+  "beneficiaron": [
+    [
+      "BOE-A-2022-21739",
+      "title7",
+      "art-21",
+      "Artículo 21. Planificación, ejecución y evaluación de l"
     ]
   ]
 };

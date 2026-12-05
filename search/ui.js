@@ -37,6 +37,72 @@ window.BOE_SEARCH_SHARDS["ui"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones relativas a los instrumentos i"
+    ],
+    [
+      "BOE-A-2025-6004",
+      "title1",
+      "art-10",
+      "Artículo 10. Especificaciones técnicas de las emisiones"
+    ],
+    [
+      "BOE-A-2025-6004",
+      "title1",
+      "art-11",
+      "Artículo 11. Especificaciones técnicas de las emisiones"
+    ],
+    [
+      "BOE-A-2025-6004",
+      "title1",
+      "art-5-2",
+      "Artículo 5. Coordinación internacional."
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title3",
+      "art-6",
+      "Artículo 6. Cuadro Nacional de Atribución de Frecuencia"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-31",
+      "Artículo 31. Documentación administrativa."
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-40",
+      "Artículo 40. Recursos órbita-espectro: Concepto y natur"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-41",
+      "Artículo 41. Título habilitante para el uso privativo d"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-42",
+      "Artículo 42. Procedimiento de obtención del título habi"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-43",
+      "Artículo 43. Documentación adicional."
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-46",
+      "Artículo 46. Derechos de gratuidad en los procedimiento"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title8",
+      "art-89",
+      "Artículo 89. Duración de los títulos habilitantes para "
     ]
   ],
   "uimp": [

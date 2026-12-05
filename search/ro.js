@@ -199,6 +199,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title7",
       "art-76",
       "Artículo 76. Infracciones graves."
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title5",
+      "art-22",
+      "Artículo 22. Dirección de Acción Humanitaria."
     ]
   ],
   "rol": [
@@ -381,6 +387,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-15",
       "Artículo 15. Retribuciones."
+    ],
+    [
+      "BOE-A-1996-4447",
+      "title3",
+      "art-49",
+      "Artículo 49. En el Régimen Especial de los Trabajadores"
+    ],
+    [
+      "BOE-A-1996-4447",
+      "title4",
+      "art-51",
+      "Artículo 51. Libro de Matrícula."
     ]
   ],
   "rojo": [
@@ -485,6 +503,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-18",
       "Artículo 18. Vehículos aportados por los interesados."
+    ],
+    [
+      "BOE-A-1979-30177",
+      "title1",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-1982-15030",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "rotacion": [
@@ -607,6 +637,30 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-89-ter",
       "Artículo 89 ter. Publicidad relativa a la estrategia de"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-193",
+      "Artículo 193. Características del aprovechamiento y det"
+    ],
+    [
+      "BOE-A-2015-8147",
+      "title2",
+      "art-40",
+      "Artículo 40. Contratación, rotación y designación de au"
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title4",
+      "art-81",
+      "Artículo 81. Actuaciones en relación con la Comisión de"
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title4",
+      "art-85",
+      "Artículo 85. Rotación interna."
     ]
   ],
   "roles": [
@@ -807,6 +861,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-29",
       "Artículo 29. Composición."
+    ],
+    [
+      "BOE-A-2008-3868",
+      "title1",
+      "art-5",
+      "Artículo 5. Composición y nombramiento."
     ]
   ],
   "robos": [
@@ -1545,6 +1605,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title10",
       "art-124",
       "Artículo 124. Tipos de expedientes de autorización de o"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title9",
+      "art-358",
+      "Artículo 358. Clasificación de las presas y embalses."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title9",
+      "art-364",
+      "Artículo 364. Normas Técnicas de Seguridad de Presas y "
     ]
   ],
   "rodaje": [
@@ -2173,6 +2245,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title10",
       "art-124",
       "Artículo 124. Tipos de expedientes de autorización de o"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-126-ter",
+      "Artículo 126 ter. Criterios de diseño y conservación pa"
     ]
   ],
   "rotulo": [
@@ -3425,6 +3503,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-10",
       "Artículo 10. Desplazamientos y giras."
+    ],
+    [
+      "BOE-A-1985-17303",
+      "title1",
+      "art-9",
+      "Artículo 9. Descansos y vacaciones."
     ]
   ],
   "roce": [
@@ -3565,6 +3649,22 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ]
+  ],
+  "rocosa": [
+    [
+      "BOE-A-2018-5890",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "rotarias": [
+    [
+      "BOE-A-2008-3868",
+      "title1",
+      "art-5",
+      "Artículo 5. Composición y nombramiento."
     ]
   ]
 };

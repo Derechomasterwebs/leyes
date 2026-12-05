@@ -2955,6 +2955,18 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title21",
+      "art-194",
+      "Artículo 194. Funciones de mediación, arbitraje, determ"
+    ],
+    [
+      "BOE-A-2024-10237",
+      "title1",
+      "art-9",
+      "Artículo 9. Secretaría General de Inclusión."
     ]
   ],
   "ayuntamiento": [
@@ -4127,6 +4139,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title5",
       "art-33",
       "Artículo 33. El derecho a la asistencia integral especi"
+    ],
+    [
+      "BOE-A-2022-11589",
+      "title2",
+      "art-16",
+      "Artículo 16. Derecho a la igualdad de trato y no discri"
     ]
   ],
   "ayudara": [

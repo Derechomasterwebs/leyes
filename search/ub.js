@@ -811,6 +811,36 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title5",
       "art-21",
       "Artículo 21. Procedimiento del almacenamiento público."
+    ],
+    [
+      "BOE-A-2023-10054",
+      "title1",
+      "art-3",
+      "Artículo 3. Red de distribución de energía eléctrica ce"
+    ],
+    [
+      "BOE-A-2022-16586",
+      "title2",
+      "art-4",
+      "Artículo 4. Objetivos y tipos de intervención."
+    ],
+    [
+      "BOE-A-2017-6015",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones y empleo de términos."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-128",
+      "Artículo 128. Concesiones sujetas al procedimiento simp"
+    ],
+    [
+      "BOE-A-2022-21739",
+      "title4",
+      "art-14",
+      "Artículo 14. Fomento de la compra pública innovadora pa"
     ]
   ],
   "ubique": [
@@ -1335,6 +1365,42 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title4",
       "art-62",
       "Artículo 62. Modificación de la Ley 26/1999, de 9 de ju"
+    ],
+    [
+      "BOE-A-2023-10054",
+      "title5",
+      "art-17",
+      "Artículo 17. Solicitud para la constitución de una red "
+    ],
+    [
+      "BOE-A-2021-9176",
+      "title2",
+      "art-6",
+      "Artículo 6. Certificación de la eficiencia energética d"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-70",
+      "Artículo 70. Declaración responsable para utilización d"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-78-ter",
+      "Artículo 78 ter. Autorización previa para actividades y"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-126-quinquies",
+      "Artículo 126 quinquies. Conservación, mantenimiento e i"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-273-quater",
+      "Artículo 273 quater. Recarga artificial de acuíferos."
     ]
   ],
   "ubicados": [
@@ -2021,6 +2087,54 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title2",
       "art-8",
       "Artículo 8. Clasificación de las instalaciones frigoríf"
+    ],
+    [
+      "BOE-A-2023-10054",
+      "title1",
+      "art-5",
+      "Artículo 5. Consumidores no industriales conectados a u"
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title4",
+      "art-107",
+      "Artículo 107. Lugares para el depósito."
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title4",
+      "art-115",
+      "Artículo 115. Competencia para acordar la enajenación."
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title4",
+      "art-117",
+      "Artículo 117. Anuncio de subasta."
+    ],
+    [
+      "BOE-A-2017-6015",
+      "title2",
+      "art-14",
+      "Artículo 14. Organizaciones transnacionales de producto"
+    ],
+    [
+      "BOE-A-2017-6015",
+      "title3",
+      "art-19",
+      "Artículo 19. Asociaciones transnacionales de organizaci"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title3",
+      "art-9-quater",
+      "Artículo 9 quáter. Régimen especial en municipios con m"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title9",
+      "art-360",
+      "Artículo 360. Competencias en materia de seguridad."
     ]
   ],
   "ubicacion": [
@@ -3063,6 +3177,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title2",
       "art-37",
       "Artículo 37. Reglas de provisión y funcionamiento de lo"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-126-ter",
+      "Artículo 126 ter. Criterios de diseño y conservación pa"
     ]
   ],
   "ubicaciones": [
@@ -3173,6 +3293,24 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title10",
       "art-124",
       "Artículo 124. Tipos de expedientes de autorización de o"
+    ],
+    [
+      "BOE-A-2022-16586",
+      "title2",
+      "art-15",
+      "Artículo 15. Modificaciones de los programas operativos"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-51",
+      "Artículo 51. Usos comunes especiales."
+    ],
+    [
+      "BOE-A-2022-21739",
+      "title6",
+      "art-17",
+      "Artículo 17. Colaboración público-privada."
     ]
   ],
   "ubiquen": [
@@ -3559,6 +3697,18 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title2",
       "art-7",
       "Artículo 7. Clasificación de los locales según su acces"
+    ],
+    [
+      "BOE-A-2023-10054",
+      "title1",
+      "art-5",
+      "Artículo 5. Consumidores no industriales conectados a u"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title9",
+      "art-98",
+      "Artículo 98. Información relacionada con las instalacio"
     ]
   ],
   "ubica": [
@@ -3897,6 +4047,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title3",
       "art-16",
       "Artículo 16. Entorno profesional, laboral y deportivo d"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-193",
+      "Artículo 193. Características del aprovechamiento y det"
     ]
   ],
   "ubicada": [
@@ -4187,6 +4343,30 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title2",
       "art-18",
       "Artículo 18. Recomendaciones sobre restricciones a la r"
+    ],
+    [
+      "BOE-A-2009-20890",
+      "title1",
+      "art-19",
+      "Artículo 19. Compensación económica por asistencia a re"
+    ],
+    [
+      "BOE-A-2022-16586",
+      "title7",
+      "art-35",
+      "Artículo 35. Aprobación de programas operativos, y de m"
+    ],
+    [
+      "BOE-A-2017-6015",
+      "title3",
+      "art-19",
+      "Artículo 19. Asociaciones transnacionales de organizaci"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-102",
+      "Artículo 102. Elementos de la concesión."
     ]
   ],
   "ubicarla": [

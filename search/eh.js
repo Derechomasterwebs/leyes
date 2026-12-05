@@ -73,6 +73,12 @@ window.BOE_SEARCH_SHARDS["eh"] = {
       "title4",
       "art-30",
       "Artículo 30. Contabilidad."
+    ],
+    [
+      "BOE-A-2014-13613",
+      "title2",
+      "art-30",
+      "Artículo 30. Concepto de convenio y de transferencia en"
     ]
   ]
 };

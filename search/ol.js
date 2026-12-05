@@ -173,6 +173,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title5",
       "art-51",
       "Artículo 51. Asunción por el Estado de Deuda del «Comit"
+    ],
+    [
+      "BOE-A-2020-4554",
+      "title5",
+      "art-26",
+      "Artículo 26. Creación de la Fundación España Deporte Gl"
     ]
   ],
   "oleaginosos": [
@@ -199,6 +205,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-13208",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos de venta o consumo de biocarburan"
     ]
   ],
   "oliva": [
@@ -775,6 +787,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title4",
       "art-219",
       "Artículo 219 (1)."
+    ],
+    [
+      "BOE-A-2015-13208",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos de venta o consumo de biocarburan"
     ]
   ],
   "olografa": [

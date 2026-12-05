@@ -2075,6 +2075,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title32",
       "art-1640",
       "Artículo 1640."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-165",
+      "Artículo 165."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-201",
+      "Artículo 201. Constitución de la Comunidad de usuarios."
     ]
   ],
   "edicto": [
@@ -2191,6 +2203,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-240",
       "Artículo 240. Del abandono y venta de géneros en zona f"
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title4",
+      "art-122",
+      "Artículo 122. Actuaciones posteriores a la adjudicación"
     ]
   ],
   "editar": [
@@ -2217,6 +2235,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title6",
       "art-50",
       "Artículo 50. Votación."
+    ],
+    [
+      "BOE-A-2006-9958",
+      "title1",
+      "art-3",
+      "Artículo 3. Encomienda del servicio público de radio y "
     ]
   ],
   "educacion": [
@@ -8559,6 +8583,96 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-7",
       "Artículo 7. Clasificación de los locales según su acces"
+    ],
+    [
+      "BOE-A-2021-9176",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-9176",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-9176",
+      "title2",
+      "art-4",
+      "Artículo 4. Documentos reconocidos para la certificació"
+    ],
+    [
+      "BOE-A-2021-9176",
+      "title2",
+      "art-4-ter",
+      "Artículo 4 ter. Acreditación como técnico competente pa"
+    ],
+    [
+      "BOE-A-2021-9176",
+      "title2",
+      "art-5",
+      "Artículo 5. Calificación de la eficiencia energética de"
+    ],
+    [
+      "BOE-A-2021-9176",
+      "title2",
+      "art-6",
+      "Artículo 6. Certificación de la eficiencia energética d"
+    ],
+    [
+      "BOE-A-2021-9176",
+      "title2",
+      "art-8",
+      "Artículo 8. Contenido de la Certificación de eficiencia"
+    ],
+    [
+      "BOE-A-2021-9176",
+      "title2",
+      "art-9",
+      "Artículo 9. Certificación de la eficiencia energética d"
+    ],
+    [
+      "BOE-A-2021-9176",
+      "title2",
+      "art-10",
+      "Artículo 10. Certificación de eficiencia energética de "
+    ],
+    [
+      "BOE-A-2021-9176",
+      "title2",
+      "art-11",
+      "Artículo 11. Control de los certificados de eficiencia "
+    ],
+    [
+      "BOE-A-2021-9176",
+      "title2",
+      "art-13",
+      "Artículo 13. Validez, renovación y actualización del ce"
+    ],
+    [
+      "BOE-A-2021-9176",
+      "title3",
+      "art-15",
+      "Artículo 15. Etiqueta de eficiencia energética."
+    ],
+    [
+      "BOE-A-2021-9176",
+      "title3",
+      "art-17",
+      "Artículo 17. Obligación relativa al certificado de efic"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-40",
+      "Artículo 40."
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-53",
+      "Artículo 53. Estudio previo de niveles de exposición ra"
     ]
   ],
   "edificados": [
@@ -8851,6 +8965,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title20",
       "art-589",
       "Artículo 589."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-29",
+      "Artículo 29."
     ]
   ],
   "edificaciones": [
@@ -9889,6 +10009,42 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title3",
+      "art-25",
+      "Artículo 25. Compensación equitativa por copia privada."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title4",
+      "art-32",
+      "Artículo 32. Citas y reseñas e ilustración con fines ed"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title6",
+      "art-73",
+      "Artículo 73. Condiciones generales del contrato."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title14",
+      "art-129",
+      "Artículo 129. Obras inéditas en dominio público y obras"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-153",
+      "Artículo 153. Requisitos de los operadores de gestión i"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title23",
+      "art-201",
+      "Artículo 201. Productores, realizadores de meras fotogr"
     ]
   ],
   "editorial": [
@@ -10137,6 +10293,42 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title10",
       "art-66",
       "Artículo 66. Recursos ordinarios del Instituto."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title6",
+      "art-68",
+      "Artículo 68. Resolución."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title14",
+      "art-129-bis",
+      "Artículo 129 bis. Derechos de las editoriales de public"
+    ],
+    [
+      "BOE-A-2024-10237",
+      "title1",
+      "art-11",
+      "Artículo 11. Secretaría General Técnica."
+    ],
+    [
+      "BOE-A-2024-6087",
+      "title1",
+      "art-3",
+      "Artículo 3. Dirección General del Libro, del Cómic y de"
+    ],
+    [
+      "BOE-A-2024-6087",
+      "title1",
+      "art-7",
+      "Artículo 7. Secretaría General Técnica."
+    ],
+    [
+      "BOE-A-2006-9958",
+      "title2",
+      "art-24",
+      "Artículo 24. Los Consejos de Informativos."
     ]
   ],
   "editor": [
@@ -10163,6 +10355,78 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title4",
+      "art-32",
+      "Artículo 32. Citas y reseñas e ilustración con fines ed"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title6",
+      "art-58",
+      "Artículo 58. Concepto."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title6",
+      "art-60",
+      "Artículo 60. Formalización y contenido mínimo."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title6",
+      "art-62",
+      "Artículo 62. Edición en forma de libro."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title6",
+      "art-64",
+      "Artículo 64. Obligaciones del editor."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title6",
+      "art-65",
+      "Artículo 65. Obligaciones del autor."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title6",
+      "art-67",
+      "Artículo 67. Derechos de autor en caso de venta en sald"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title6",
+      "art-68",
+      "Artículo 68. Resolución."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title6",
+      "art-69",
+      "Artículo 69. Causas de extinción."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title6",
+      "art-70",
+      "Artículo 70. Efectos de la extinción."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title6",
+      "art-71",
+      "Artículo 71. Contrato de edición musical."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title6",
+      "art-72",
+      "Artículo 72. Control de tirada."
     ]
   ],
   "edulcorantes": [
@@ -10365,6 +10629,156 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title5",
       "art-42",
       "Artículo 42. Edición del folleto de la patente."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title6",
+      "art-46",
+      "Artículo 46. Remuneración proporcional y a tanto alzado"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title6",
+      "art-57",
+      "Artículo 57. Aplicación preferente de otras disposicion"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title6",
+      "art-58",
+      "Artículo 58. Concepto."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title6",
+      "art-59",
+      "Artículo 59. Obras futuras, encargo de una obra y colab"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title6",
+      "art-60",
+      "Artículo 60. Formalización y contenido mínimo."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title6",
+      "art-62",
+      "Artículo 62. Edición en forma de libro."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title6",
+      "art-64",
+      "Artículo 64. Obligaciones del editor."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title6",
+      "art-65",
+      "Artículo 65. Obligaciones del autor."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title6",
+      "art-66",
+      "Artículo 66. Modificaciones en el contenido de la obra."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title6",
+      "art-67",
+      "Artículo 67. Derechos de autor en caso de venta en sald"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title6",
+      "art-68",
+      "Artículo 68. Resolución."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title6",
+      "art-69",
+      "Artículo 69. Causas de extinción."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title6",
+      "art-71",
+      "Artículo 71. Contrato de edición musical."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title6",
+      "art-72",
+      "Artículo 72. Control de tirada."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title6",
+      "art-73",
+      "Artículo 73. Condiciones generales del contrato."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title7",
+      "art-89",
+      "Artículo 89. Presunción de cesión en caso de transforma"
+    ],
+    [
+      "BOE-A-2025-6004",
+      "title1",
+      "art-10",
+      "Artículo 10. Especificaciones técnicas de las emisiones"
+    ],
+    [
+      "BOE-A-2025-6004",
+      "title1",
+      "art-11",
+      "Artículo 11. Especificaciones técnicas de las emisiones"
+    ],
+    [
+      "BOE-A-1996-4447",
+      "title3",
+      "art-10",
+      "Artículo 10. Concepto de empresario en la Seguridad Soc"
+    ],
+    [
+      "BOE-A-2024-10237",
+      "title1",
+      "art-11",
+      "Artículo 11. Secretaría General Técnica."
+    ],
+    [
+      "BOE-A-2024-6087",
+      "title1",
+      "art-3",
+      "Artículo 3. Dirección General del Libro, del Cómic y de"
+    ],
+    [
+      "BOE-A-2024-6087",
+      "title1",
+      "art-7",
+      "Artículo 7. Secretaría General Técnica."
+    ],
+    [
+      "BOE-A-2006-9958",
+      "title1",
+      "art-2",
+      "Artículo 2. Servicio público de radio y televisión del "
+    ],
+    [
+      "BOE-A-2006-9958",
+      "title2",
+      "art-7",
+      "Artículo 7. Estructura de la Corporación RTVE."
+    ],
+    [
+      "BOE-A-1991-7354",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "ediciones": [
@@ -10409,6 +10823,30 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title31",
       "art-1568",
       "Artículo 1568."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title6",
+      "art-46",
+      "Artículo 46. Remuneración proporcional y a tanto alzado"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title6",
+      "art-63",
+      "Artículo 63. Excepciones al artículo 60.6.º"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title6",
+      "art-68",
+      "Artículo 68. Resolución."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title14",
+      "art-129",
+      "Artículo 129. Obras inéditas en dominio público y obras"
     ]
   ],
   "edictal": [
@@ -10747,6 +11185,24 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-13",
       "Artículo 13. Secretaría General Técnica."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title14",
+      "art-129",
+      "Artículo 129. Obras inéditas en dominio público y obras"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title14",
+      "art-129-bis",
+      "Artículo 129 bis. Derechos de las editoriales de public"
+    ],
+    [
+      "BOE-A-2015-12301",
+      "title5",
+      "art-16-bis",
+      "Artículo 16 bis. Procedimiento aplicable a las cuestion"
     ]
   ],
   "editara": [
@@ -11053,6 +11509,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-5",
       "Artículo 5. Dirección General de Vivienda y Suelo."
+    ],
+    [
+      "BOE-A-2021-9176",
+      "title2",
+      "art-7",
+      "Artículo 7. Registro Administrativo Centralizado de inf"
     ]
   ],
   "editado": [
@@ -11999,6 +12461,42 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title5",
       "art-85",
       "Artículo 85. Integración en el Cuerpo de Profesores de "
+    ],
+    [
+      "BOE-A-2021-9176",
+      "title4",
+      "art-19",
+      "Artículo 19. Composición"
+    ]
+  ],
+  "edita": [
+    [
+      "BOE-A-1996-8930",
+      "title3",
+      "art-8",
+      "Artículo 8. Obra colectiva."
+    ]
+  ],
+  "edite": [
+    [
+      "BOE-A-1996-8930",
+      "title3",
+      "art-8",
+      "Artículo 8. Obra colectiva."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title8",
+      "art-97",
+      "Artículo 97. Titularidad de los derechos."
+    ]
+  ],
+  "editada": [
+    [
+      "BOE-A-1996-8930",
+      "title4",
+      "art-32",
+      "Artículo 32. Citas y reseñas e ilustración con fines ed"
     ]
   ]
 };

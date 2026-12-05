@@ -2665,6 +2665,78 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-8",
       "Artículo 8. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title2",
+      "art-1-bis",
+      "Artículo 1 bis. Definiciones."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title3",
+      "art-9-ter",
+      "Artículo 9 ter. Obras y construcciones en la zona de fl"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title3",
+      "art-14-bis",
+      "Artículo 14 bis. Limitaciones a los usos del suelo en l"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-18",
+      "Artículo 18."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-19",
+      "Artículo 19."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-40",
+      "Artículo 40."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-126",
+      "Artículo 126. Obras dentro y sobre el dominio público h"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-179",
+      "Artículo 179."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-246-bis",
+      "Artículo 246 bis. Contenido de la declaración de vertid"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-251",
+      "Artículo 251. Condicionado de las autorizaciones de ver"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-252",
+      "Artículo 252. Inspección de las autorizaciones de verti"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-253",
+      "Artículo 253. Declaración de vertido simplificada de nú"
     ]
   ],
   "evacuaciones": [
@@ -4945,6 +5017,36 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title12",
       "art-129",
       "Artículo 129. Fianzas."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title14",
+      "art-129-bis",
+      "Artículo 129 bis. Derechos de las editoriales de public"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title3",
+      "art-9-bis",
+      "Artículo 9 bis. Limitaciones a los usos en la zona de f"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-75",
+      "Artículo 75. Autorizaciones para navegación y estableci"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-100",
+      "Artículo 100."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-121",
+      "Artículo 121."
     ]
   ],
   "eventos": [
@@ -5993,6 +6095,30 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title7",
       "art-48",
       "Artículo 48. Práctica forense disponible, accesible y e"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title3",
+      "art-14-bis",
+      "Artículo 14 bis. Limitaciones a los usos del suelo en l"
+    ],
+    [
+      "BOE-A-2006-9958",
+      "title2",
+      "art-25",
+      "Artículo 25. Principios de producción y programación."
+    ],
+    [
+      "BOE-A-2025-5409",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title4",
+      "art-8",
+      "Artículo 8. Principios."
     ]
   ],
   "evaluara": [
@@ -6775,6 +6901,30 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-19",
       "Artículo 19. Examen CE de tipo."
+    ],
+    [
+      "BOE-A-2022-17476",
+      "title3",
+      "art-19",
+      "Artículo 19. Porcentaje de control y muestreo en los co"
+    ],
+    [
+      "BOE-A-2022-21739",
+      "title7",
+      "art-22",
+      "Artículo 22. Reducción de garantías."
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title3",
+      "art-18",
+      "Artículo 18. Acceso a la documentación de auditores de "
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title5",
+      "art-115",
+      "Artículo 115. Intercambio de información."
     ]
   ],
   "evitando": [
@@ -7419,6 +7569,48 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-4",
       "Artículo 4. Refrigerantes."
+    ],
+    [
+      "BOE-A-2015-10922",
+      "title5",
+      "art-9",
+      "Artículo 9. Comisión para el Diálogo Civil con la Plata"
+    ],
+    [
+      "BOE-A-2022-11589",
+      "title2",
+      "art-22",
+      "Artículo 22. Medios de comunicación social y publicidad"
+    ],
+    [
+      "BOE-A-2022-11589",
+      "title2",
+      "art-24",
+      "Artículo 24. Actividades culturales y deportivas."
+    ],
+    [
+      "BOE-A-2022-11589",
+      "title3",
+      "art-33",
+      "Artículo 33. Promoción del derecho a la igualdad de tra"
+    ],
+    [
+      "BOE-A-1980-23778",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-170-bis",
+      "Artículo 170 bis. Construcción de captaciones de agua s"
+    ],
+    [
+      "BOE-A-2006-9958",
+      "title1",
+      "art-3",
+      "Artículo 3. Encomienda del servicio público de radio y "
     ]
   ],
   "eventuales": [
@@ -8129,6 +8321,54 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-95",
       "Artículo 95. Modificación de la Ley 42/1998, de 15 de d"
+    ],
+    [
+      "BOE-A-2020-17340",
+      "title3",
+      "art-13",
+      "Artículo 13. Elaboración y aprobación."
+    ],
+    [
+      "BOE-A-2018-17605",
+      "title2",
+      "art-5",
+      "Artículo 5. Liquidación y pago de la compensación."
+    ],
+    [
+      "BOE-A-2018-17605",
+      "title3",
+      "art-8",
+      "Artículo 8. Comisión de control y seguimiento del cumpl"
+    ],
+    [
+      "BOE-A-2022-11589",
+      "title4",
+      "art-40",
+      "Artículo 40. Creación y funciones."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title3",
+      "art-9-bis",
+      "Artículo 9 bis. Limitaciones a los usos en la zona de f"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title3",
+      "art-10",
+      "Artículo 10. Gestión de los episodios de avenidas e inu"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-39",
+      "Artículo 39. Título habilitante para el uso del dominio"
+    ],
+    [
+      "BOE-A-2015-8147",
+      "title2",
+      "art-29",
+      "Artículo 29. Organización del trabajo."
     ]
   ],
   "eventualidades": [
@@ -8343,6 +8583,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title25",
       "art-750",
       "Artículo 750."
+    ],
+    [
+      "BOE-A-1985-17303",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-259-quater",
+      "Artículo 259 quater. Requisitos de los vertidos por des"
     ]
   ],
   "evaluado": [
@@ -8591,6 +8843,30 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-23",
       "Artículo 23. Dirección General de Fondos Europeos."
+    ],
+    [
+      "BOE-A-2022-17476",
+      "title2",
+      "art-9",
+      "Artículo 9. Modalidades de pago de la ayuda."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-152",
+      "Artículo 152."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title9",
+      "art-364",
+      "Artículo 364. Normas Técnicas de Seguridad de Presas y "
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-14",
+      "Artículo 14. Conformidad de los equipos y de las instal"
     ]
   ],
   "evaluativo": [
@@ -9635,6 +9911,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title6",
       "art-75",
       "Artículo 75. Deberes procesales de las partes."
+    ],
+    [
+      "BOE-A-2020-17340",
+      "title4",
+      "art-52",
+      "Artículo 52. Procedimiento abierto simplificado ordinar"
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title7",
+      "art-40",
+      "Artículo 40. Régimen de personal y política de recursos"
     ]
   ],
   "evidencia": [
@@ -9937,6 +10225,42 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-21",
       "Artículo 21. La gestión de los parques nacionales."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title7",
+      "art-326-quater",
+      "Artículo 326 quáter. Normas sobre toma de muestras."
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title5",
+      "art-57",
+      "Artículo 57. Certificado de niveles de exposición radio"
+    ],
+    [
+      "BOE-A-2015-8147",
+      "title2",
+      "art-13",
+      "Artículo 13. Escepticismo y juicio profesionales."
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title3",
+      "art-10",
+      "Artículo 10. Obligación de emitir el informe de auditor"
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title3",
+      "art-16",
+      "Artículo 16. Documentación de la evaluación y revisión "
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title4",
+      "art-69",
+      "Artículo 69. Archivo de auditoría y documentación del t"
     ]
   ],
   "evaluaran": [
@@ -11371,6 +11695,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones mínimas que deben reunir las ex"
+    ],
+    [
+      "BOE-A-2022-16586",
+      "title5",
+      "art-23",
+      "Artículo 23. Especificidades de los tipos de programas "
     ]
   ],
   "evaluada": [
@@ -11589,6 +11919,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-18",
       "Artículo 18. Examen bienal del rendimiento."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title16",
+      "art-133",
+      "Artículo 133. Objeto de protección."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title16",
+      "art-136",
+      "Artículo 136. Plazo de protección."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-243-ter",
+      "Artículo 243 ter. Perímetros de protección de captacion"
     ]
   ],
   "evita": [
@@ -12025,6 +12373,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title8",
       "art-60",
       "Artículo 60. Funciones de la Comisión Nacional de Deont"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-19",
+      "Artículo 19."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-259-ter",
+      "Artículo 259 ter. Desbordamientos del sistema de saneam"
     ]
   ],
   "evaluadas": [
@@ -12147,6 +12507,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-28",
       "Artículo 28. Informe anual de evaluación."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title16",
+      "art-134",
+      "Artículo 134. Derechos y obligaciones del usuario legít"
     ]
   ],
   "evaluables": [
@@ -12635,6 +13001,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title13",
       "art-140",
       "Artículo 140. Actividad inventiva."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-242-ter",
+      "Artículo 242 ter. Efectos de la aprobación del deslinde"
     ]
   ],
   "evaporada": [
@@ -12951,6 +13323,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-57",
       "Artículo 57. Modificación de la Ley 42/1999, de 25 de n"
+    ],
+    [
+      "BOE-A-2022-17476",
+      "title2",
+      "art-9",
+      "Artículo 9. Modalidades de pago de la ayuda."
     ]
   ],
   "evitarla": [
@@ -12991,6 +13369,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-27",
       "Artículo 27. Procedimiento de aprobación y revisión de "
+    ],
+    [
+      "BOE-A-1996-4447",
+      "title3",
+      "art-13",
+      "Artículo 13. Práctica de la inscripción."
     ]
   ],
   "evasion": [
@@ -13029,6 +13413,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-11",
       "Artículo 11. Agente Financiero y costes de gestión."
+    ],
+    [
+      "BOE-A-2010-16131",
+      "title3",
+      "art-15",
+      "Artículo 15. Régimen presupuestario y rendición de cuen"
     ]
   ],
   "eviten": [
@@ -13301,6 +13691,30 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-2022-11589",
+      "title2",
+      "art-16",
+      "Artículo 16. Derecho a la igualdad de trato y no discri"
+    ],
+    [
+      "BOE-A-2017-6015",
+      "title2",
+      "art-11",
+      "Artículo 11. Periodo mínimo de adhesión."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title3",
+      "art-9-bis",
+      "Artículo 9 bis. Limitaciones a los usos en la zona de f"
+    ],
+    [
+      "BOE-A-2006-9958",
+      "title1",
+      "art-3",
+      "Artículo 3. Encomienda del servicio público de radio y "
     ]
   ],
   "evitarse": [
@@ -13411,6 +13825,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-13",
       "Artículo 13. Declaración del estado de emergencia por c"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-161",
+      "Artículo 161. Administración."
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title4",
+      "art-34",
+      "Artículo 34. Dispensas y prórrogas."
     ]
   ],
   "evaluarle": [
@@ -13627,6 +14053,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-12",
       "Artículo 12."
+    ],
+    [
+      "BOE-A-1996-4447",
+      "title3",
+      "art-10",
+      "Artículo 10. Concepto de empresario en la Seguridad Soc"
     ]
   ],
   "evaluador": [
@@ -14221,6 +14653,30 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-10",
       "Artículo 10. Empresas frigoristas."
+    ],
+    [
+      "BOE-A-2009-20652",
+      "title1",
+      "art-2",
+      "Artículo 2. Discapacidades que pueden dar lugar a la re"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title3",
+      "art-9",
+      "Artículo 9. Zona de policía."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title3",
+      "art-14",
+      "Artículo 14."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-273-ter",
+      "Artículo 273 ter. Contaminación de suelos."
     ]
   ],
   "evolucionar": [
@@ -14253,6 +14709,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-6",
       "Artículo 6. Requerimientos territoriales."
+    ],
+    [
+      "BOE-A-2025-6004",
+      "title1",
+      "art-8",
+      "Artículo 8. Fase 2. Condiciones e indicadores para su e"
     ]
   ],
   "evidencien": [
@@ -14417,6 +14879,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title8",
       "art-124",
       "Artículo 124. Despidos colectivos por causas económicas"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-260-bis",
+      "Artículo 260 bis. Control de la contaminación por almac"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title3",
+      "art-6",
+      "Artículo 6. Cuadro Nacional de Atribución de Frecuencia"
     ]
   ],
   "evacuen": [
@@ -14977,6 +15451,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-58",
       "Art. 58. Emergencias."
+    ],
+    [
+      "BOE-A-2020-17340",
+      "title3",
+      "art-23",
+      "Artículo 23. Instrumento de planificación estratégica p"
     ]
   ],
   "evitarlo": [
@@ -15163,6 +15643,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title6",
       "art-28",
       "Artículo 28. El Comité Científico de parques nacionales"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-244-septies",
+      "Artículo 244 septies. Estrategia Nacional de Restauraci"
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title4",
+      "art-46",
+      "Artículo 46. Obsequios o favores."
     ]
   ],
   "evacue": [
@@ -15367,6 +15859,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title7",
       "art-147",
       "Artículo 147. Procedimiento de autorización."
+    ],
+    [
+      "BOE-A-2022-21739",
+      "title1",
+      "art-4",
+      "Artículo 4. Certificación del emprendimiento innovador "
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title4",
+      "art-37",
+      "Artículo 37. Principio general de independencia."
     ]
   ],
   "evaluadoras": [
@@ -15603,6 +16107,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-5",
       "Artículo 5. Acceso a las Oficinas."
+    ],
+    [
+      "BOE-A-2022-11589",
+      "title2",
+      "art-18",
+      "Artículo 18. Derecho a la igualdad de trato y no discri"
     ]
   ],
   "eventualidad": [
@@ -15771,6 +16281,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-11",
       "Artículo 11. Compatibilidad."
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title4",
+      "art-67",
+      "Artículo 67. Sistema de control de calidad interno."
     ]
   ],
   "evidenciase": [
@@ -15903,6 +16419,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title12",
       "art-72",
       "Artículo 72. Clases y prescripción de las faltas."
+    ],
+    [
+      "BOE-A-2017-6015",
+      "title2",
+      "art-4",
+      "Artículo 4. Requisitos de reconocimiento."
     ]
   ],
   "evalua": [
@@ -16061,6 +16583,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-96",
       "Artículo 96. Protección activa del dominio público radi"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title10",
+      "art-109",
+      "Artículo 109. Protección activa del dominio público rad"
     ]
   ],
   "evidenciado": [
@@ -16181,6 +16709,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-12",
       "Artículo 12. Aprobación de estudios y proyectos."
+    ],
+    [
+      "BOE-A-2015-8147",
+      "title2",
+      "art-15",
+      "Artículo 15. Identificación de amenazas y adopción de m"
     ]
   ],
   "evidenciados": [
@@ -16223,6 +16757,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-37",
       "Artículo 37. Publicidad de incidentes y situaciones de "
+    ],
+    [
+      "BOE-A-2025-5409",
+      "title3",
+      "art-12",
+      "Artículo 12. Condiciones de pago."
     ]
   ],
   "evaporaciones": [
@@ -16279,6 +16819,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-112",
       "Art. 112. Segregación de contenedores, vehículos o tanq"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title7",
+      "art-331",
+      "Artículo 331."
     ]
   ],
   "evidenciara": [
@@ -16613,6 +17159,20 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-13",
       "Artículo 13. Obligaciones de las empresas frigoristas."
+    ]
+  ],
+  "evitado": [
+    [
+      "BOE-A-2018-17605",
+      "title2",
+      "art-5",
+      "Artículo 5. Liquidación y pago de la compensación."
+    ],
+    [
+      "BOE-A-2018-17605",
+      "title2",
+      "art-7",
+      "Artículo 7. Contabilidad y auditoría."
     ]
   ]
 };

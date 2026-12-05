@@ -1959,6 +1959,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title4",
       "art-41",
       "Artículo 41. Régimen de prestación de los servicios de "
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title9",
+      "art-100",
+      "Artículo 100. Interferencias perjudiciales sobre el ser"
     ]
   ],
   "zonificacion": [
@@ -2117,6 +2123,18 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title4",
       "art-20",
       "Artículo 20. Los Planes Rectores de Uso y Gestión."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-243-quater",
+      "Artículo 243 quater. Procedimiento para la delimitación"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-243-quinquies",
+      "Artículo 243 quinquies. Zonificación de los perímetros "
     ]
   ],
   "zonificaran": [
@@ -3037,6 +3055,14 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ]
+  ],
+  "zonificados": [
+    [
+      "BOE-A-1986-10638",
+      "title2",
+      "art-1-bis",
+      "Artículo 1 bis. Definiciones."
     ]
   ]
 };

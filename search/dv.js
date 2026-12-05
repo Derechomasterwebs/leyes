@@ -21,6 +21,42 @@ window.BOE_SEARCH_SHARDS["dv"] = {
       "title6",
       "art-70",
       "Artículo 70. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2025-6004",
+      "title1",
+      "art-5",
+      "Artículo 5. Número de canales de televisión en cada múl"
+    ],
+    [
+      "BOE-A-2025-6004",
+      "title1",
+      "art-6",
+      "Artículo 6. Regulación del proceso para la evolución te"
+    ],
+    [
+      "BOE-A-2025-6004",
+      "title1",
+      "art-7",
+      "Artículo 7. Fase 1. Distribución de los múltiples digit"
+    ],
+    [
+      "BOE-A-2025-6004",
+      "title1",
+      "art-8",
+      "Artículo 8. Fase 2. Condiciones e indicadores para su e"
+    ],
+    [
+      "BOE-A-2025-6004",
+      "title1",
+      "art-9",
+      "Artículo 9. Características de los aparatos receptores "
+    ],
+    [
+      "BOE-A-2025-6004",
+      "title1",
+      "art-3-2",
+      "Artículo 3. Especificaciones técnicas de los transmisor"
     ]
   ]
 };

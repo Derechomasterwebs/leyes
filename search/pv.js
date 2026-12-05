@@ -37,6 +37,24 @@ window.BOE_SEARCH_SHARDS["pv"] = {
       "title1",
       "art-10",
       "Artículo 10. Aplicación temporal del bono social de ele"
+    ],
+    [
+      "BOE-A-2023-10054",
+      "title2",
+      "art-7",
+      "Artículo 7. Derechos y obligaciones del titular de una "
+    ],
+    [
+      "BOE-A-2023-10054",
+      "title2",
+      "art-9",
+      "Artículo 9. Obligaciones y derechos de los consumidores"
+    ],
+    [
+      "BOE-A-2023-10054",
+      "title3",
+      "art-12",
+      "Artículo 12. Facturación de peajes, cargos y energía."
     ]
   ],
   "pvc": [

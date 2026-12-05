@@ -481,6 +481,66 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-2017-6015",
+      "title4",
+      "art-20",
+      "Artículo 20. Registro nacional de organizaciones de pro"
+    ],
+    [
+      "BOE-A-2024-6087",
+      "title1",
+      "art-5-bis",
+      "Artículo 5 bis. Dirección General de Artes Escénicas y "
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-76",
+      "Artículo 76. Autorizaciones de extracción de áridos."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-267",
+      "Artículo 267. Empresas de vertido."
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-11",
+      "Artículo 11. Títulos habilitantes para el uso del domin"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-23",
+      "Artículo 23. Título habilitante para el uso especial de"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-33",
+      "Artículo 33. Resolución del procedimiento."
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title8",
+      "art-89",
+      "Artículo 89. Duración de los títulos habilitantes para "
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title8",
+      "art-93",
+      "Artículo 93. Renovación de los títulos habilitantes en "
+    ],
+    [
+      "BOE-A-1991-7354",
+      "title3",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "otorgado": [
@@ -4123,6 +4183,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title8",
       "art-89",
       "Artículo 89. Obtención de licencias de pleno derecho."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-201",
+      "Artículo 201. Constitución de la Comunidad de usuarios."
     ]
   ],
   "otorgados": [
@@ -4887,6 +4953,90 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title5",
       "art-98",
       "Artículo 98. Juicio de suficiencia de la representación"
+    ],
+    [
+      "BOE-A-2023-2628",
+      "title4",
+      "art-19",
+      "Artículo 19. Régimen de sustitución."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-171",
+      "Artículo 171. Procedimiento para la declaración de una "
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title2",
+      "art-4",
+      "Artículo 4. Administración del dominio público radioelé"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-12",
+      "Artículo 12. Uso eficaz y uso eficiente del dominio púb"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-13",
+      "Artículo 13. Uso compartido del dominio público radioel"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-38",
+      "Artículo 38. Procedimiento de licitación."
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-39",
+      "Artículo 39. Título habilitante para el uso del dominio"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-41",
+      "Artículo 41. Título habilitante para el uso privativo d"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title5",
+      "art-59",
+      "Artículo 59. Autorización para la puesta en servicio."
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title7",
+      "art-67",
+      "Artículo 67. Exclusiones comunes."
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title7",
+      "art-75",
+      "Artículo 75. Concepto y ámbito subjetivo."
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title7",
+      "art-80",
+      "Artículo 80. Concepto y ámbito objetivo."
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title8",
+      "art-90",
+      "Artículo 90. Modificación de los títulos habilitantes p"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title10",
+      "art-109",
+      "Artículo 109. Protección activa del dominio público rad"
     ]
   ],
   "otorgada": [
@@ -5917,6 +6067,24 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title27",
       "art-1257",
       "Artículo 1257."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title6",
+      "art-55",
+      "Artículo 55. Beneficios irrenunciables."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-96",
+      "Artículo 96."
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-13",
+      "Artículo 13. Uso compartido del dominio público radioel"
     ]
   ],
   "otorgue": [
@@ -6759,6 +6927,66 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title9",
       "art-101",
       "Artículo 101. Cesión, modificación y cancelación de las"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title9",
+      "art-110-bis",
+      "Artículo 110 bis. Disposiciones relativas a la cesión d"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title21",
+      "art-195",
+      "Artículo 195. Función de salvaguarda de los derechos en"
+    ],
+    [
+      "BOE-A-2019-2364",
+      "title3",
+      "art-7",
+      "Artículo 7. Transmisión o licencia sin titularidad o fa"
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title2",
+      "art-25",
+      "Artículo 25. Justificantes de pago y deber de informaci"
+    ],
+    [
+      "BOE-A-2017-6015",
+      "title4",
+      "art-25",
+      "Artículo 25. Suspensión del reconocimiento."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-115",
+      "Artículo 115."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-171-bis",
+      "Artículo 171 bis. Contenido del programa de actuación d"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-179",
+      "Artículo 179."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-180",
+      "Artículo 180. Condiciones que se imponen en la autoriza"
+    ],
+    [
+      "BOE-A-1991-6824",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ],
   "otorgarse": [
@@ -7475,6 +7703,78 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title5",
       "art-31",
       "Artículo 31. Reivindicación de la prioridad."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title6",
+      "art-48",
+      "Artículo 48. Cesión en exclusiva."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title9",
+      "art-106",
+      "Artículo 106. Fijación."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title9",
+      "art-107",
+      "Artículo 107. Reproducción."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title9",
+      "art-108",
+      "Artículo 108. Comunicación pública."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-77",
+      "Artículo 77."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-90",
+      "Artículo 90."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-100",
+      "Artículo 100."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-112",
+      "Artículo 112."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-116",
+      "Artículo 116. Resolución de la concesión."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-148",
+      "Artículo 148."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-186",
+      "Artículo 186."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-273-quater",
+      "Artículo 273 quater. Recarga artificial de acuíferos."
     ]
   ],
   "otorgase": [
@@ -8573,6 +8873,42 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title4",
       "art-62",
       "Artículo 62. Modificación de la Ley 26/1999, de 9 de ju"
+    ],
+    [
+      "BOE-A-2017-6015",
+      "title4",
+      "art-20",
+      "Artículo 20. Registro nacional de organizaciones de pro"
+    ],
+    [
+      "BOE-A-2017-6015",
+      "title4",
+      "art-21",
+      "Artículo 21. Comunicaciones e informes de las organizac"
+    ],
+    [
+      "BOE-A-2017-6015",
+      "title4",
+      "art-26",
+      "Artículo 26. Retirada del reconocimiento."
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title7",
+      "art-75",
+      "Artículo 75. Concepto y ámbito subjetivo."
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title7",
+      "art-80",
+      "Artículo 80. Concepto y ámbito objetivo."
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title8",
+      "art-90",
+      "Artículo 90. Modificación de los títulos habilitantes p"
     ]
   ],
   "otorgaron": [
@@ -8599,6 +8935,18 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title5",
       "art-95",
       "Artículo 95. Modificación, extinción y revocación de lo"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title7",
+      "art-74",
+      "Artículo 74. Transferencias sucesivas."
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title8",
+      "art-94",
+      "Artículo 94. Extinción de los títulos habilitantes para"
     ]
   ],
   "otorgante": [
@@ -8757,6 +9105,30 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title25",
       "art-693",
       "Artículo 693."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-143",
+      "Artículo 143."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-144",
+      "Artículo 144."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-188",
+      "Artículo 188."
+    ],
+    [
+      "BOE-A-2022-21739",
+      "title7",
+      "art-22",
+      "Artículo 22. Reducción de garantías."
     ]
   ],
   "otorgandole": [
@@ -9411,6 +9783,90 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title9",
       "art-93",
       "Artículo 93. Licencias obligatorias por dependencia."
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title4",
+      "art-122",
+      "Artículo 122. Actuaciones posteriores a la adjudicación"
+    ],
+    [
+      "BOE-A-2022-11589",
+      "title2",
+      "art-13",
+      "Artículo 13. Derecho a la igualdad de trato y no discri"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-74",
+      "Artículo 74. Normas complementarias de procedimiento en"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-81",
+      "Artículo 81. Plantaciones para aprovechamiento forestal"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-96",
+      "Artículo 96."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-136",
+      "Artículo 136."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-172",
+      "Artículo 172. Perímetros para la ordenación de las extr"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-244-quater",
+      "Artículo 244 quáter. Protección de las reservas."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-245",
+      "Artículo 245. Autorización."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-260",
+      "Artículo 260. Limitaciones a las actuaciones industrial"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-25",
+      "Artículo 25. Autorización individual para el uso especi"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-29",
+      "Artículo 29. Títulos habilitantes para el uso privativo"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-39",
+      "Artículo 39. Título habilitante para el uso del dominio"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title8",
+      "art-89",
+      "Artículo 89. Duración de los títulos habilitantes para "
     ]
   ],
   "otorgarlos": [
@@ -9949,6 +10405,42 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title4",
       "art-19",
       "Artículo 19. Carga de la prueba y renuncia de derechos."
+    ],
+    [
+      "BOE-A-2020-17340",
+      "title4",
+      "art-44",
+      "Artículo 44. Ejecución de los créditos que hayan de dis"
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title4",
+      "art-103",
+      "Artículo 103. Embargo de bienes inmuebles."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-19",
+      "Artículo 19."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-193",
+      "Artículo 193. Características del aprovechamiento y det"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-244-quater",
+      "Artículo 244 quáter. Protección de las reservas."
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-11",
+      "Artículo 11. Títulos habilitantes para el uso del domin"
     ]
   ],
   "otorgable": [
@@ -10053,6 +10545,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title5",
+      "art-16",
+      "Artículo 16. Estructura básica."
     ]
   ],
   "otorgasen": [
@@ -10225,6 +10723,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-48-ter",
       "Artículo 48 ter. Autorización de ejercicio del profesor"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-33",
+      "Artículo 33. Resolución del procedimiento."
     ]
   ],
   "otorgaren": [
@@ -10283,6 +10787,18 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-17",
       "Artículo 17. Información de carácter suplementario para"
+    ],
+    [
+      "BOE-A-2023-10054",
+      "title4",
+      "art-15",
+      "Artículo 15. Capacidad técnica."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-33",
+      "Artículo 33."
     ]
   ],
   "otorgandose": [
@@ -10339,6 +10855,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title3",
       "art-8",
       "Artículo 8. Subsanación de las declaraciones y causas d"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title10",
+      "art-108",
+      "Artículo 108. Constitución de limitaciones y servidumbr"
     ]
   ],
   "otc": [

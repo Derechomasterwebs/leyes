@@ -34,5 +34,21 @@ window.BOE_SEARCH_SHARDS["up"] = {
       "art-25",
       "Artículo 25. Departamento de Ciencia, Innovación y Cali"
     ]
+  ],
+  "upstream": [
+    [
+      "BOE-A-2018-5890",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "upci": [
+    [
+      "BOE-A-2021-9176",
+      "title4",
+      "art-19",
+      "Artículo 19. Composición"
+    ]
   ]
 };

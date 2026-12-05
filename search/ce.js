@@ -1739,6 +1739,78 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-34",
       "Artículo 34. Comisión Ejecutiva."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title3",
+      "art-20",
+      "Artículo 20. Comunicación pública."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title9",
+      "art-108",
+      "Artículo 108. Comunicación pública."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title9",
+      "art-109",
+      "Artículo 109. Distribución."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-162",
+      "Artículo 162. Órgano de control interno."
+    ],
+    [
+      "BOE-A-2020-17340",
+      "title4",
+      "art-59",
+      "Artículo 59. Convenios suscritos para la ejecución de p"
+    ],
+    [
+      "BOE-A-2009-20890",
+      "title1",
+      "art-19",
+      "Artículo 19. Compensación económica por asistencia a re"
+    ],
+    [
+      "BOE-A-1979-30177",
+      "title1",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-2023-2628",
+      "title4",
+      "art-14",
+      "Artículo 14. Funcionamiento del Consejo Rector."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-195",
+      "Artículo 195. Anotaciones de cesión de derechos de uso "
+    ],
+    [
+      "BOE-A-1982-15030",
+      "title1",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-2022-21739",
+      "title1",
+      "art-5",
+      "Artículo 5. Acreditación de la condición de empresa eme"
+    ],
+    [
+      "BOE-A-2008-3868",
+      "title1",
+      "art-14",
+      "Artículo 14. Actas del Consejo y de la Comisión Permane"
     ]
   ],
   "cese": [
@@ -3483,6 +3555,48 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-21",
       "Artículo 21. Invenciones realizadas por el personal inv"
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title4",
+      "art-123",
+      "Artículo 123. Ejecución material de subastas públicas p"
+    ],
+    [
+      "BOE-A-2009-20890",
+      "title1",
+      "art-8",
+      "Artículo 8. Funcionamiento."
+    ],
+    [
+      "BOE-A-2006-625",
+      "title2",
+      "art-13",
+      "Artículo 13. Gratuidad de las funciones y compensacione"
+    ],
+    [
+      "BOE-A-2022-11589",
+      "title3",
+      "art-37",
+      "Artículo 37. Subvenciones públicas y contratación."
+    ],
+    [
+      "BOE-A-2024-6087",
+      "title1",
+      "art-2",
+      "Artículo 2. Secretaría de Estado de Cultura."
+    ],
+    [
+      "BOE-A-2023-2628",
+      "title3",
+      "art-5",
+      "Artículo 5. Consideración de medio propio personificado"
+    ],
+    [
+      "BOE-A-2015-12301",
+      "title2",
+      "art-3",
+      "Artículo 3. Composición, organización y funcionamiento "
     ]
   ],
   "censos": [
@@ -3821,6 +3935,36 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title43",
       "art-1970",
       "Artículo 1970."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-123",
+      "Artículo 123. Solicitud y documentación."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-197",
+      "Artículo 197. Base Central del Agua."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-254",
+      "Artículo 254. Censos de Vertidos Autorizados."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-254-bis",
+      "Artículo 254 bis. Contenido de los Censos de Vertidos A"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title6",
+      "art-293",
+      "Artículo 293. Recaudación."
     ]
   ],
   "cesion": [
@@ -9643,6 +9787,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title13",
       "art-148",
       "Artículo 148. Contenido del derecho y ejercicio de acci"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title17",
+      "art-138",
+      "Artículo 138. Acciones y medidas cautelares urgentes."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title21",
+      "art-195",
+      "Artículo 195. Función de salvaguarda de los derechos en"
+    ],
+    [
+      "BOE-A-2019-2364",
+      "title4",
+      "art-9",
+      "Artículo 9. Acciones civiles."
     ]
   ],
   "certificado": [
@@ -11827,6 +11989,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title8",
       "art-29",
       "Artículo 29. Estructura de gobernanza del Instrumento F"
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title2",
+      "art-16",
+      "Artículo 16. Domicilio del responsable de pago."
+    ],
+    [
+      "BOE-A-2023-2628",
+      "title3",
+      "art-5",
+      "Artículo 5. Consideración de medio propio personificado"
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title2",
+      "art-8",
+      "Artículo 8. Definiciones."
     ]
   ],
   "cerdas": [
@@ -13025,6 +13205,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-2015-13208",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos de venta o consumo de biocarburan"
     ]
   ],
   "cebo": [
@@ -14913,6 +15099,30 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-59",
       "Artículo 59. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2022-16586",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-6015",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2018-5890",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title2",
+      "art-8",
+      "Artículo 8. Definiciones."
     ]
   ],
   "centro": [
@@ -16107,6 +16317,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-105",
       "Artículo 105. Cesión de cartera de entidades reasegurad"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-202",
+      "Artículo 202."
     ]
   ],
   "certificar": [
@@ -16469,6 +16685,30 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-32",
       "Artículo 32. Modificación de la Ley 8/1987, de 8 de jun"
+    ],
+    [
+      "BOE-A-2021-9176",
+      "title2",
+      "art-6",
+      "Artículo 6. Certificación de la eficiencia energética d"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-190",
+      "Artículo 190. La Oficina del Registro de Aguas."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-255",
+      "Artículo 255. Normas generales sobre entidades colabora"
+    ],
+    [
+      "BOE-A-2006-9958",
+      "title2",
+      "art-18",
+      "Artículo 18. El Secretario del Consejo de Administració"
     ]
   ],
   "celebradas": [
@@ -16609,6 +16849,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-24",
       "Artículo 24. Tasas fiscales."
+    ],
+    [
+      "BOE-A-1979-30177",
+      "title2",
+      "art-12",
+      "Artículo 12."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-201",
+      "Artículo 201. Constitución de la Comunidad de usuarios."
     ]
   ],
   "cedidas": [
@@ -16815,6 +17067,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-19",
       "Artículo 19. Instalaciones existentes que se incorporen"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title8",
+      "art-351",
+      "Artículo 351. Instalaciones e infraestructuras hidráuli"
     ]
   ],
   "celebrar": [
@@ -18367,6 +18625,30 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-12",
       "Artículo 12."
+    ],
+    [
+      "BOE-A-1985-17303",
+      "title1",
+      "art-5",
+      "Artículo 5. Duración y modalidades del contrato de trab"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-201",
+      "Artículo 201. Constitución de la Comunidad de usuarios."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-228-bis",
+      "Artículo 228 bis. Procedimiento de constitución de una "
+    ],
+    [
+      "BOE-A-1991-6824",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ],
   "celebrado": [
@@ -20551,6 +20833,72 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title16",
       "art-280",
       "Artículo 280. Incidente de no readmisión."
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title4",
+      "art-120",
+      "Artículo 120. Celebración de subasta y adjudicación de "
+    ],
+    [
+      "BOE-A-2009-20160",
+      "title2",
+      "art-9",
+      "Artículo 9. Procedimiento de elección y duración del ma"
+    ],
+    [
+      "BOE-A-2009-20160",
+      "title3",
+      "art-10",
+      "Artículo 10. Pleno."
+    ],
+    [
+      "BOE-A-2009-20890",
+      "title1",
+      "art-9",
+      "Artículo 9. Pleno."
+    ],
+    [
+      "BOE-A-2009-20890",
+      "title1",
+      "art-10",
+      "Artículo 10. Comisión Permanente."
+    ],
+    [
+      "BOE-A-2007-17281",
+      "title3",
+      "art-13",
+      "Artículo 13. Composición, funcionamiento y funciones de"
+    ],
+    [
+      "BOE-A-2006-625",
+      "title3",
+      "art-14",
+      "Artículo 14. Pleno."
+    ],
+    [
+      "BOE-A-1985-17303",
+      "title1",
+      "art-5",
+      "Artículo 5. Duración y modalidades del contrato de trab"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-228-bis",
+      "Artículo 228 bis. Procedimiento de constitución de una "
+    ],
+    [
+      "BOE-A-2015-12301",
+      "title4",
+      "art-12",
+      "Artículo 12. Negociaciones y propuesta en la mediación."
+    ],
+    [
+      "BOE-A-2015-12301",
+      "title7",
+      "art-23",
+      "Artículo 23. Instrucción del procedimiento."
     ]
   ],
   "cedida": [
@@ -21005,6 +21353,54 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-13",
       "Artículo 13. Anticipo de fondos a los organismos pagado"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title21",
+      "art-195",
+      "Artículo 195. Función de salvaguarda de los derechos en"
+    ],
+    [
+      "BOE-A-2020-17340",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios de gestión."
+    ],
+    [
+      "BOE-A-2020-17340",
+      "title3",
+      "art-23",
+      "Artículo 23. Instrumento de planificación estratégica p"
+    ],
+    [
+      "BOE-A-2020-17340",
+      "title3",
+      "art-30",
+      "Artículo 30. Reorganización del personal en los departa"
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title4",
+      "art-91",
+      "Artículo 91. Orden de prelación que se debe observar en"
+    ],
+    [
+      "BOE-A-2015-8147",
+      "title3",
+      "art-63",
+      "Artículo 63. Deber de colaboración con los Estados miem"
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title5",
+      "art-99",
+      "Artículo 99. Finalización de las actuaciones de investi"
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title5",
+      "art-103",
+      "Artículo 103. Finalización de las actuaciones de inspec"
     ]
   ],
   "cesionaria": [
@@ -21187,6 +21583,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-32",
       "Artículo 32. Modificación de la Ley 8/1987, de 8 de jun"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title6",
+      "art-49",
+      "Artículo 49. Transmisión del derecho del cesionario en "
     ]
   ],
   "cedente": [
@@ -21723,6 +22125,102 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-46",
       "Artículo 46. Ejercicio del derecho a la transmisión de "
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title6",
+      "art-48",
+      "Artículo 48. Cesión en exclusiva."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title6",
+      "art-49",
+      "Artículo 49. Transmisión del derecho del cesionario en "
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title6",
+      "art-50",
+      "Artículo 50. Cesión no exclusiva"
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title4",
+      "art-116",
+      "Artículo 116. Providencia de subasta."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-193",
+      "Artículo 193. Características del aprovechamiento y det"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-195",
+      "Artículo 195. Anotaciones de cesión de derechos de uso "
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title8",
+      "art-343",
+      "Artículo 343. Cesión de derechos."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title8",
+      "art-344",
+      "Artículo 344. Formalización y contenido de los contrato"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title8",
+      "art-345",
+      "Artículo 345. Objeto del contrato de cesión y compensac"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title8",
+      "art-346",
+      "Artículo 346. Solicitud de autorización."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title8",
+      "art-347",
+      "Artículo 347. Autorización."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title8",
+      "art-348",
+      "Artículo 348. Denegación."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title8",
+      "art-349",
+      "Artículo 349. Adquisición preferente."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title8",
+      "art-353",
+      "Artículo 353. Autorización de vertido en los contratos "
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title7",
+      "art-76",
+      "Artículo 76. Autorización de la cesión."
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title7",
+      "art-77",
+      "Artículo 77. Derechos y obligaciones específicos en la "
     ]
   ],
   "cederlos": [
@@ -21755,6 +22253,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-30",
       "Artículo 30. Principios generales."
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title2",
+      "art-5",
+      "Artículo 5. Conciertos de colaboración en la gestión re"
     ]
   ],
   "cesionario": [
@@ -22225,6 +22729,162 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title32",
       "art-1656",
       "Artículo 1656."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title6",
+      "art-45",
+      "Artículo 45. Formalización escrita."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title6",
+      "art-46",
+      "Artículo 46. Remuneración proporcional y a tanto alzado"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title6",
+      "art-47",
+      "Artículo 47. Acción de revisión por remuneración no equ"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title6",
+      "art-48",
+      "Artículo 48. Cesión en exclusiva."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title6",
+      "art-49",
+      "Artículo 49. Transmisión del derecho del cesionario en "
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title6",
+      "art-50",
+      "Artículo 50. Cesión no exclusiva"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title6",
+      "art-74",
+      "Artículo 74. Concepto."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title6",
+      "art-77",
+      "Artículo 77. Obligaciones del autor."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title6",
+      "art-78",
+      "Artículo 78. Obligaciones del cesionario."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title6",
+      "art-80",
+      "Artículo 80. Ejecución del contrato."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title8",
+      "art-100",
+      "Artículo 100. Límites a los derechos de explotación."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title9",
+      "art-110",
+      "Artículo 110. Contrato de trabajo y de arrendamiento de"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title9",
+      "art-110-bis",
+      "Artículo 110 bis. Disposiciones relativas a la cesión d"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title10",
+      "art-118",
+      "Artículo 118. Legitimación activa."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title19",
+      "art-146",
+      "Artículo 146. Símbolos o indicaciones."
+    ],
+    [
+      "BOE-A-2014-13613",
+      "title2",
+      "art-38",
+      "Artículo 38. Procedimiento para el pago."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-195",
+      "Artículo 195. Anotaciones de cesión de derechos de uso "
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title8",
+      "art-344",
+      "Artículo 344. Formalización y contenido de los contrato"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title8",
+      "art-346",
+      "Artículo 346. Solicitud de autorización."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title8",
+      "art-347",
+      "Artículo 347. Autorización."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title8",
+      "art-348",
+      "Artículo 348. Denegación."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title8",
+      "art-353",
+      "Artículo 353. Autorización de vertido en los contratos "
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title7",
+      "art-68",
+      "Artículo 68. Requisitos."
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title7",
+      "art-76",
+      "Artículo 76. Autorización de la cesión."
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title7",
+      "art-77",
+      "Artículo 77. Derechos y obligaciones específicos en la "
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title7",
+      "art-78",
+      "Artículo 78. Cesiones sucesivas."
     ]
   ],
   "celebrada": [
@@ -22401,6 +23061,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-82",
       "Artículo 82. Señalamiento de los actos de conciliación "
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-187",
+      "Artículo 187. Contabilidad y auditoría."
+    ],
+    [
+      "BOE-A-1991-6824",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
+    ],
+    [
+      "BOE-A-2015-12301",
+      "title7",
+      "art-20",
+      "Artículo 20. Solicitud de determinación de tarifas."
     ]
   ],
   "cesar": [
@@ -22997,6 +23675,54 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-22",
       "Artículo 22. Tasa de aproximación."
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title2",
+      "art-4",
+      "Artículo 4. Autorizaciones de colaboración en la gestió"
+    ],
+    [
+      "BOE-A-2022-11589",
+      "title2",
+      "art-6",
+      "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2022-11589",
+      "title4",
+      "art-40",
+      "Artículo 40. Creación y funciones."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-195-quater",
+      "Artículo 195 quáter. Efectos jurídicos de la inscripció"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-220",
+      "Artículo 220."
+    ],
+    [
+      "BOE-A-2006-9958",
+      "title2",
+      "art-20",
+      "Artículo 20. Competencia y funciones."
+    ],
+    [
+      "BOE-A-2006-9958",
+      "title2",
+      "art-22",
+      "Artículo 22. Prohibición de ser nombrado administrador "
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title5",
+      "art-11",
+      "Artículo 11. El Consejo Rector."
     ]
   ],
   "ceses": [
@@ -23143,6 +23869,30 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-106",
       "Artículo 106. Nombramientos y ceses en el ámbito de la "
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-160",
+      "Artículo 160. Asamblea general."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-186",
+      "Artículo 186. Obligación de notificación a la Administr"
+    ],
+    [
+      "BOE-A-2023-2628",
+      "title4",
+      "art-13",
+      "Artículo 13. Funciones del Consejo Rector."
+    ],
+    [
+      "BOE-A-2023-2628",
+      "title4",
+      "art-18",
+      "Artículo 18. Funciones de la persona titular de la Dire"
     ]
   ],
   "cerradas": [
@@ -23289,6 +24039,42 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-48",
       "Artículo 48. Candidaturas. Presentación y proclamación."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title4",
+      "art-32",
+      "Artículo 32. Citas y reseñas e ilustración con fines ed"
+    ],
+    [
+      "BOE-A-2023-10054",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-10054",
+      "title1",
+      "art-3",
+      "Artículo 3. Red de distribución de energía eléctrica ce"
+    ],
+    [
+      "BOE-A-2023-10054",
+      "title2",
+      "art-7",
+      "Artículo 7. Derechos y obligaciones del titular de una "
+    ],
+    [
+      "BOE-A-2023-10054",
+      "title3",
+      "art-11",
+      "Artículo 11. Medida."
+    ],
+    [
+      "BOE-A-2023-10054",
+      "title3",
+      "art-12",
+      "Artículo 12. Facturación de peajes, cargos y energía."
     ]
   ],
   "cerrado": [
@@ -24885,6 +25671,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-54",
       "Artículo 54. Modificación del apartado 2 del artículo 5"
+    ],
+    [
+      "BOE-A-1982-15030",
+      "title3",
+      "art-24",
+      "Artículo 24."
     ]
   ],
   "cesado": [
@@ -25625,6 +26417,72 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-32",
       "Artículo 32. Modificación de la Ley 8/1987, de 8 de jun"
+    ],
+    [
+      "BOE-A-1996-4447",
+      "title3",
+      "art-36",
+      "Artículo 36. Situaciones asimiladas a la de alta."
+    ],
+    [
+      "BOE-A-1996-4447",
+      "title3",
+      "art-46",
+      "Artículo 46. En el Régimen Especial de los Trabajadores"
+    ],
+    [
+      "BOE-A-2009-20890",
+      "title1",
+      "art-18",
+      "Artículo 18. Cese de miembros del Consejo."
+    ],
+    [
+      "BOE-A-2007-17281",
+      "title2",
+      "art-9",
+      "Artículo 9. Cese de los vocales del Consejo."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-49-quater",
+      "Artículo 49 quáter. Mantenimiento del régimen de caudal"
+    ],
+    [
+      "BOE-A-1982-15030",
+      "title3",
+      "art-17",
+      "Artículo 17."
+    ],
+    [
+      "BOE-A-2020-4554",
+      "title5",
+      "art-23",
+      "Artículo 23. Normas sobre disponibilidad excepcional de"
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title7",
+      "art-47",
+      "Artículo 47. Personal directivo."
+    ],
+    [
+      "BOE-A-2015-8147",
+      "title3",
+      "art-60",
+      "Artículo 60. Confidencialidad y deber de secreto."
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title4",
+      "art-73",
+      "Artículo 73. Deber de secreto."
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title7",
+      "art-141",
+      "Artículo 141. Del acceso a la documentación y las actua"
     ]
   ],
   "cedentes": [
@@ -25711,6 +26569,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-147",
       "Artículo 147. Valoración de activos."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title7",
+      "art-90",
+      "Artículo 90. Remuneración de los autores."
     ]
   ],
   "cesionarias": [
@@ -25991,6 +26855,132 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-50",
       "Artículo 50. Protección de datos y limitaciones a la pu"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title4",
+      "art-37",
+      "Artículo 37. Reproducción, préstamo y consulta de obras"
+    ],
+    [
+      "BOE-A-2023-10054",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2023-10054",
+      "title1",
+      "art-3",
+      "Artículo 3. Red de distribución de energía eléctrica ce"
+    ],
+    [
+      "BOE-A-2023-10054",
+      "title1",
+      "art-4",
+      "Artículo 4. Titular de una red de distribución de energ"
+    ],
+    [
+      "BOE-A-2023-10054",
+      "title1",
+      "art-5",
+      "Artículo 5. Consumidores no industriales conectados a u"
+    ],
+    [
+      "BOE-A-2023-10054",
+      "title1",
+      "art-6",
+      "Artículo 6. Conexión de los consumidores a una red de d"
+    ],
+    [
+      "BOE-A-2023-10054",
+      "title2",
+      "art-7",
+      "Artículo 7. Derechos y obligaciones del titular de una "
+    ],
+    [
+      "BOE-A-2023-10054",
+      "title2",
+      "art-8",
+      "Artículo 8. Obligaciones de la empresa distribuidora o "
+    ],
+    [
+      "BOE-A-2023-10054",
+      "title2",
+      "art-9",
+      "Artículo 9. Obligaciones y derechos de los consumidores"
+    ],
+    [
+      "BOE-A-2023-10054",
+      "title2",
+      "art-10",
+      "Artículo 10. Adquisición de activos a otras empresas di"
+    ],
+    [
+      "BOE-A-2023-10054",
+      "title3",
+      "art-11",
+      "Artículo 11. Medida."
+    ],
+    [
+      "BOE-A-2023-10054",
+      "title3",
+      "art-12",
+      "Artículo 12. Facturación de peajes, cargos y energía."
+    ],
+    [
+      "BOE-A-2023-10054",
+      "title4",
+      "art-13",
+      "Artículo 13. Requisitos de los sujetos para el ejercici"
+    ],
+    [
+      "BOE-A-2023-10054",
+      "title4",
+      "art-14",
+      "Artículo 14. Capacidad legal."
+    ],
+    [
+      "BOE-A-2023-10054",
+      "title4",
+      "art-16",
+      "Artículo 16. Capacidad económica."
+    ],
+    [
+      "BOE-A-2023-10054",
+      "title5",
+      "art-17",
+      "Artículo 17. Solicitud para la constitución de una red "
+    ],
+    [
+      "BOE-A-2023-10054",
+      "title5",
+      "art-19",
+      "Artículo 19. Informe de la Comisión Nacional de los Mer"
+    ],
+    [
+      "BOE-A-2023-10054",
+      "title5",
+      "art-20",
+      "Artículo 20. Resolución de autorización de la red de di"
+    ],
+    [
+      "BOE-A-2023-10054",
+      "title5",
+      "art-21",
+      "Artículo 21. Acreditación de cumplimiento de las condic"
+    ],
+    [
+      "BOE-A-2023-10054",
+      "title5",
+      "art-22",
+      "Artículo 22. Corrección de incumplimientos."
+    ],
+    [
+      "BOE-A-2023-10054",
+      "title5",
+      "art-23",
+      "Artículo 23. Revocación de la autorización."
     ]
   ],
   "celebra": [
@@ -26101,6 +27091,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-12",
       "Artículo 12."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-218",
+      "Artículo 218. La Junta General."
     ]
   ],
   "celebrarlo": [
@@ -26527,6 +27523,30 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-47",
       "Artículo 47. Convocatoria."
+    ],
+    [
+      "BOE-A-1982-15030",
+      "title3",
+      "art-17",
+      "Artículo 17."
+    ],
+    [
+      "BOE-A-1982-15030",
+      "title3",
+      "art-23",
+      "Artículo 23."
+    ],
+    [
+      "BOE-A-1982-15030",
+      "title3",
+      "art-24",
+      "Artículo 24."
+    ],
+    [
+      "BOE-A-1991-6824",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ],
   "cesara": [
@@ -26973,6 +27993,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title41",
       "art-1905",
       "Artículo 1905."
+    ],
+    [
+      "BOE-A-1982-15030",
+      "title3",
+      "art-25",
+      "Artículo 25."
     ]
   ],
   "cesante": [
@@ -27203,6 +28229,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title12",
       "art-126",
       "Artículo 126. Compensación de la parte afectada."
+    ],
+    [
+      "BOE-A-2019-2364",
+      "title4",
+      "art-10",
+      "Artículo 10. Cálculo de los daños y perjuicios."
+    ],
+    [
+      "BOE-A-2009-20890",
+      "title1",
+      "art-18",
+      "Artículo 18. Cese de miembros del Consejo."
+    ],
+    [
+      "BOE-A-1979-30177",
+      "title3",
+      "art-31",
+      "Artículo 31."
     ]
   ],
   "cesa": [
@@ -27403,6 +28447,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title43",
       "art-1944",
       "Artículo 1944."
+    ],
+    [
+      "BOE-A-1979-30177",
+      "title3",
+      "art-31",
+      "Artículo 31."
+    ],
+    [
+      "BOE-A-1982-15030",
+      "title3",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "cedido": [
@@ -27843,6 +28899,60 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-27",
       "Artículo 27. Modificación de la tarifa H de la tasa por"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title6",
+      "art-48-bis",
+      "Artículo 48 bis. Derecho de revocación."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title6",
+      "art-65",
+      "Artículo 65. Obligaciones del autor."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title6",
+      "art-77",
+      "Artículo 77. Obligaciones del autor."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title7",
+      "art-90",
+      "Artículo 90. Remuneración de los autores."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title9",
+      "art-108",
+      "Artículo 108. Comunicación pública."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title9",
+      "art-109",
+      "Artículo 109. Distribución."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-195",
+      "Artículo 195. Anotaciones de cesión de derechos de uso "
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title8",
+      "art-344",
+      "Artículo 344. Formalización y contenido de los contrato"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title8",
+      "art-347",
+      "Artículo 347. Autorización."
     ]
   ],
   "cede": [
@@ -28133,6 +29243,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-6",
       "Artículo 6. Clasificación de los sistemas de refrigerac"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title6",
+      "art-68",
+      "Artículo 68. Resolución."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title7",
+      "art-89",
+      "Artículo 89. Presunción de cesión en caso de transforma"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title9",
+      "art-110-bis",
+      "Artículo 110 bis. Disposiciones relativas a la cesión d"
     ]
   ],
   "certificaran": [
@@ -29659,6 +30787,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title13",
       "art-141",
       "Artículo 141. Presentación y contenido de la solicitud."
+    ],
+    [
+      "BOE-A-2014-13613",
+      "title2",
+      "art-36",
+      "Artículo 36. Retención de recursos para el abono de obl"
+    ],
+    [
+      "BOE-A-2014-13613",
+      "title2",
+      "art-37",
+      "Artículo 37. Procedimiento de retención."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-272-quater",
+      "Artículo 272 quater. Descontaminación voluntaria."
     ]
   ],
   "celebrando": [
@@ -29727,6 +30873,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-89",
       "Artículo 89. Documentación del acto de juicio."
+    ],
+    [
+      "BOE-A-2023-2628",
+      "title4",
+      "art-13",
+      "Artículo 13. Funciones del Consejo Rector."
     ]
   ],
   "certificarse": [
@@ -30389,6 +31541,66 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-21",
       "Artículo 21. Invenciones realizadas por el personal inv"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title6",
+      "art-44",
+      "Artículo 44. Menores de vida independiente."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title7",
+      "art-90",
+      "Artículo 90. Remuneración de los autores."
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title4",
+      "art-113-bis",
+      "Artículo 113 bis. Enajenación por concurso."
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title4",
+      "art-120",
+      "Artículo 120. Celebración de subasta y adjudicación de "
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title4",
+      "art-123-bis",
+      "Artículo 123 bis. Enajenación mediante adjudicación dir"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title8",
+      "art-343",
+      "Artículo 343. Cesión de derechos."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title8",
+      "art-354",
+      "Artículo 354. Centros de intercambio de derechos de uso"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title8",
+      "art-355",
+      "Artículo 355. La oferta pública de adquisición de derec"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title7",
+      "art-68",
+      "Artículo 68. Requisitos."
+    ],
+    [
+      "BOE-A-2006-9958",
+      "title2",
+      "art-7",
+      "Artículo 7. Estructura de la Corporación RTVE."
     ]
   ],
   "cesiones": [
@@ -30883,6 +32095,66 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-212",
       "Artículo 212. Situaciones adversas excepcionales y cont"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title6",
+      "art-57",
+      "Artículo 57. Aplicación preferente de otras disposicion"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-184",
+      "Artículo 184."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-195",
+      "Artículo 195. Anotaciones de cesión de derechos de uso "
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title8",
+      "art-344",
+      "Artículo 344. Formalización y contenido de los contrato"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title8",
+      "art-347",
+      "Artículo 347. Autorización."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title8",
+      "art-351",
+      "Artículo 351. Instalaciones e infraestructuras hidráuli"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title7",
+      "art-78",
+      "Artículo 78. Cesiones sucesivas."
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title7",
+      "art-88",
+      "Artículo 88. Superación de los límites en la cantidad d"
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title8",
+      "art-53",
+      "Artículo 53. Bienes adscritos."
+    ],
+    [
+      "BOE-A-2010-16131",
+      "title3",
+      "art-13",
+      "Artículo 13. Recursos del FONPRODE."
     ]
   ],
   "centralizar": [
@@ -31287,6 +32559,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 40/1998, de 9 de dic"
+    ],
+    [
+      "BOE-A-1991-7736",
+      "title1",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "cedulas": [
@@ -32135,6 +33413,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title10",
       "art-124",
       "Artículo 124. Tipos de expedientes de autorización de o"
+    ],
+    [
+      "BOE-A-2021-9176",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title3",
+      "art-9-bis",
+      "Artículo 9 bis. Limitaciones a los usos en la zona de f"
     ]
   ],
   "cerveza": [
@@ -32457,6 +33747,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-121",
       "Artículo 121. Insuficiencia de condiciones psicofísicas"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title4",
+      "art-38",
+      "Artículo 38. Actos oficiales y ceremonias religiosas."
     ]
   ],
   "cementerios": [
@@ -32789,6 +34085,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-37",
       "Artículo 37. Recaudación en vía ejecutiva."
+    ],
+    [
+      "BOE-A-2014-13613",
+      "title2",
+      "art-36",
+      "Artículo 36. Retención de recursos para el abono de obl"
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title4",
+      "art-35",
+      "Artículo 35. Actividades de formación continuada."
     ]
   ],
   "cesionarios": [
@@ -32917,6 +34225,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title16",
       "art-403",
       "Artículo 403."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title6",
+      "art-47",
+      "Artículo 47. Acción de revisión por remuneración no equ"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title6",
+      "art-49",
+      "Artículo 49. Transmisión del derecho del cesionario en "
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title6",
+      "art-50",
+      "Artículo 50. Cesión no exclusiva"
     ]
   ],
   "cedan": [
@@ -33731,6 +35057,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-90",
       "Artículo 90. Modificación del Real Decreto-ley 8/1995, "
+    ],
+    [
+      "BOE-A-2025-5409",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2025-5409",
+      "title3",
+      "art-8",
+      "Artículo 8. Modulaciones en vehículos pesados."
+    ],
+    [
+      "BOE-A-2025-5409",
+      "title3",
+      "art-9",
+      "Artículo 9. Modulaciones en vehículos ligeros."
     ]
   ],
   "ceramica": [
@@ -33843,6 +35187,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-14",
       "Artículo 14. Ultimación del régimen suspensivo."
+    ],
+    [
+      "BOE-A-2025-5409",
+      "title3",
+      "art-13",
+      "Artículo 13. Documentación del tipo de vehículo."
     ]
   ],
   "certifique": [
@@ -34037,6 +35387,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-27",
       "Artículo 27. Descripción de la Invención."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title3",
+      "art-9-quater",
+      "Artículo 9 quáter. Régimen especial en municipios con m"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title3",
+      "art-14-bis",
+      "Artículo 14 bis. Limitaciones a los usos del suelo en l"
     ]
   ],
   "centesima": [
@@ -34287,6 +35649,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-20",
       "Artículo 20. Clases."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-224",
+      "Artículo 224."
     ]
   ],
   "censal": [
@@ -34547,6 +35915,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-1991-6824",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ],
   "centrara": [
@@ -34923,6 +36297,30 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-33",
       "Artículo 33. Cese de los miembros electivos."
+    ],
+    [
+      "BOE-A-2009-20890",
+      "title1",
+      "art-18",
+      "Artículo 18. Cese de miembros del Consejo."
+    ],
+    [
+      "BOE-A-2007-17281",
+      "title2",
+      "art-9",
+      "Artículo 9. Cese de los vocales del Consejo."
+    ],
+    [
+      "BOE-A-2006-9958",
+      "title2",
+      "art-13",
+      "Artículo 13. Cese."
+    ],
+    [
+      "BOE-A-2015-12301",
+      "title2",
+      "art-3",
+      "Artículo 3. Composición, organización y funcionamiento "
     ]
   ],
   "cervantes": [
@@ -34985,6 +36383,60 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-1",
       "Artículo 1. Ambito de los Presupuestos Generales del Es"
+    ],
+    [
+      "BOE-A-1991-7354",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-1991-7354",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-1991-7354",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-1991-7354",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-1991-7354",
+      "title1",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-1991-7354",
+      "title2",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-1991-7354",
+      "title3",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-1991-7354",
+      "title3",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-1991-7354",
+      "title3",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "certificando": [
@@ -35181,6 +36633,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title32",
       "art-1625",
       "Artículo 1625."
+    ],
+    [
+      "BOE-A-1979-30177",
+      "title2",
+      "art-17",
+      "Artículo 17."
     ]
   ],
   "cesaron": [
@@ -35589,6 +37047,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title8",
       "art-151",
       "Artículo 151. Tramitación."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-148",
+      "Artículo 148."
     ]
   ],
   "censales": [
@@ -35789,6 +37253,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-18",
       "Artículo 18. Base para la cuantificación."
+    ],
+    [
+      "BOE-A-1996-4447",
+      "title3",
+      "art-45",
+      "Artículo 45. En el Régimen Especial Agrario."
+    ],
+    [
+      "BOE-A-1991-6824",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ],
   "centrarse": [
@@ -36019,6 +37495,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-59",
       "Artículo 59. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2020-17340",
+      "title3",
+      "art-24",
+      "Artículo 24. Organización."
     ]
   ],
   "celulares": [
@@ -36451,6 +37933,54 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "articulo-octavo",
       "Artículo octavo."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title9",
+      "art-107",
+      "Artículo 107. Reproducción."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title9",
+      "art-109",
+      "Artículo 109. Distribución."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title10",
+      "art-115",
+      "Artículo 115. Reproducción."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title10",
+      "art-117",
+      "Artículo 117. Distribución."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title11",
+      "art-121",
+      "Artículo 121. Reproducción."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title11",
+      "art-123",
+      "Artículo 123. Distribución."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title12",
+      "art-126",
+      "Artículo 126. Derechos exclusivos."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title16",
+      "art-133",
+      "Artículo 133. Objeto de protección."
     ]
   ],
   "cercanas": [
@@ -36513,6 +38043,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-37",
       "Artículo 37. Reglas de provisión y funcionamiento de lo"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-53",
+      "Artículo 53. Estudio previo de niveles de exposición ra"
     ]
   ],
   "centenario": [
@@ -36829,6 +38365,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-5",
       "Artículo 5. Acceso a las Oficinas."
+    ],
+    [
+      "BOE-A-2021-9176",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-126-ter",
+      "Artículo 126 ter. Criterios de diseño y conservación pa"
     ]
   ],
   "cervezas": [
@@ -36907,6 +38455,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-138",
       "Artículo 138. Inscripción en el Registro Territorial."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-267",
+      "Artículo 267. Empresas de vertido."
     ]
   ],
   "cerca": [
@@ -37149,6 +38703,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-7",
       "Artículo 7. Espacio accesible en el local electoral par"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-49-bis",
+      "Artículo 49 bis. Orden de preferencia de usos privativo"
     ]
   ],
   "cercarlo": [
@@ -37175,6 +38735,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title20",
       "art-560",
       "Artículo 560."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-29",
+      "Artículo 29."
     ]
   ],
   "cederla": [
@@ -37189,6 +38755,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title16",
       "art-399",
       "Artículo 399."
+    ],
+    [
+      "BOE-A-2019-2364",
+      "title3",
+      "art-6",
+      "Artículo 6. Licencias de secretos empresariales."
     ]
   ],
   "centralizado": [
@@ -37281,6 +38853,36 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title8",
       "art-96",
       "Artículo 96. Centro de Operaciones de Ciberseguridad de"
+    ],
+    [
+      "BOE-A-2022-16586",
+      "title1",
+      "art-3",
+      "Artículo 3. Empleo de términos y definiciones."
+    ],
+    [
+      "BOE-A-2022-17476",
+      "title1",
+      "art-4",
+      "Artículo 4. Beneficiarios."
+    ],
+    [
+      "BOE-A-2021-9176",
+      "title2",
+      "art-4-quater",
+      "Artículo 4 quáter. Registro y control de técnicos compe"
+    ],
+    [
+      "BOE-A-2021-9176",
+      "title2",
+      "art-7",
+      "Artículo 7. Registro Administrativo Centralizado de inf"
+    ],
+    [
+      "BOE-A-2021-9176",
+      "title2",
+      "art-7-bis",
+      "Artículo 7 bis. Registro Administrativo Centralizado de"
     ]
   ],
   "celestes": [
@@ -37541,6 +39143,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title10",
       "art-121",
       "Artículo 121. Informes de viabilidad."
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-53",
+      "Artículo 53. Estudio previo de niveles de exposición ra"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title5",
+      "art-57",
+      "Artículo 57. Certificado de niveles de exposición radio"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title10",
+      "art-107",
+      "Artículo 107. Concepto de limitaciones a la propiedad y"
     ]
   ],
   "cerramiento": [
@@ -37727,6 +39347,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2021-9176",
+      "title2",
+      "art-8",
+      "Artículo 8. Contenido de la Certificación de eficiencia"
     ]
   ],
   "certificat": [
@@ -38067,6 +39693,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title25",
       "art-707",
       "Artículo 707."
+    ],
+    [
+      "BOE-A-2015-8147",
+      "title2",
+      "art-29",
+      "Artículo 29. Organización del trabajo."
     ]
   ],
   "cesadas": [
@@ -38087,6 +39719,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-20",
       "Artículo 20. Clases de personal."
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title5",
+      "art-15",
+      "Artículo 15. El Consejo Asesor."
     ]
   ],
   "celebrase": [
@@ -38175,6 +39813,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title25",
       "art-965",
       "Artículo 965."
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title2",
+      "art-2",
+      "Artículo 2. Principios."
     ]
   ],
   "cercana": [
@@ -38237,6 +39881,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-26",
       "Artículo 26. Reducciones de pagos y correcciones financ"
+    ],
+    [
+      "BOE-A-2023-10054",
+      "title1",
+      "art-6",
+      "Artículo 6. Conexión de los consumidores a una red de d"
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title4",
+      "art-58",
+      "Artículo 58. Incompatibilidades derivadas de situacione"
     ]
   ],
   "cederlas": [
@@ -38387,6 +40043,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-25",
       "Artículo 25. Autorizaciones de venta con recargo."
+    ],
+    [
+      "BOE-A-2025-5409",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "centralizando": [
@@ -38819,6 +40481,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "articulo-ciento-noventa-y-cuatro",
       "Artículo ciento noventa y cuatro"
+    ],
+    [
+      "BOE-A-2006-9958",
+      "title2",
+      "art-12",
+      "Artículo 12. Mandato."
     ]
   ],
   "censados": [
@@ -38857,6 +40525,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "articulo-noventa-y-siete",
       "Artículo noventa y siete"
+    ],
+    [
+      "BOE-A-1991-6824",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ],
   "cerqueros": [
@@ -39477,6 +41151,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-6",
       "Artículo 6. Coordinación internacional."
+    ],
+    [
+      "BOE-A-2025-6004",
+      "title1",
+      "art-5-2",
+      "Artículo 5. Coordinación internacional."
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title3",
+      "art-6",
+      "Artículo 6. Cuadro Nacional de Atribución de Frecuencia"
     ]
   ],
   "ceramistas": [
@@ -39549,6 +41235,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-35",
       "Artículo 35. Pago mediante cheque."
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title2",
+      "art-22",
+      "Artículo 22. Cheque."
     ]
   ],
   "centralmente": [
@@ -39947,6 +41639,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-65",
       "Artículo 65. Especies objeto de caza y pesca."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-43",
+      "Artículo 43."
     ]
   ],
   "cenira": [
@@ -40001,6 +41699,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-24",
       "Artículo 24. Requisitos de la solicitud."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-191",
+      "Artículo 191. Características de la aplicación informát"
     ]
   ],
   "censurar": [
@@ -40073,6 +41777,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-28",
       "Artículo 28. Manipulaciones permitidas."
+    ],
+    [
+      "BOE-A-2018-5890",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "cetic": [
@@ -40289,6 +41999,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title22",
       "art-44-2",
       "Artículo 44. Medidas y normas a cumplir por las actuaci"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title3",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "cementaran": [
@@ -40701,6 +42417,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title26",
       "art-1122",
       "Artículo 1122."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title6",
+      "art-58",
+      "Artículo 58. Concepto."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title6",
+      "art-74",
+      "Artículo 74. Concepto."
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title3",
+      "art-9",
+      "Artículo 9. Registro Público de Concesiones."
     ]
   ],
   "centrar": [
@@ -40709,6 +42443,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-20",
       "Artículo 20. Apertura de un nuevo procedimiento por rea"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title4",
+      "art-31-ter",
+      "Artículo 31 ter. Accesibilidad para personas con discap"
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title4",
+      "art-8",
+      "Artículo 8. Principios."
     ]
   ],
   "cercar": [
@@ -40725,6 +42471,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title20",
       "art-560",
       "Artículo 560."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-29",
+      "Artículo 29."
     ]
   ],
   "cerrarlos": [
@@ -40979,6 +42731,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-41",
       "Artículo 41. Ausencia de personalidad jurídica. Denomin"
+    ],
+    [
+      "BOE-A-2015-8147",
+      "title2",
+      "art-9",
+      "Artículo 9. Autorización e inscripción en el Registro O"
+    ],
+    [
+      "BOE-A-2015-8147",
+      "title3",
+      "art-59",
+      "Artículo 59. El Consejo de Información Corporativa."
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title5",
+      "art-88",
+      "Artículo 88. Comité de Auditoría de Cuentas, Consejo de"
     ]
   ],
   "cecina": [
@@ -41003,6 +42773,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-2017-6015",
+      "title2",
+      "art-5",
+      "Artículo 5. Categorías de reconocimiento."
     ]
   ],
   "cebollas": [
@@ -41027,6 +42803,76 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ]
+  ],
+  "ceramicas": [
+    [
+      "BOE-A-1996-8930",
+      "title3",
+      "art-24",
+      "Artículo 24. Derecho de participación."
+    ]
+  ],
+  "cenitales": [
+    [
+      "BOE-A-2022-16586",
+      "title2",
+      "art-11",
+      "Artículo 11. Normas específicas sobre inversiones en ac"
+    ]
+  ],
+  "cepross": [
+    [
+      "BOE-A-2024-10237",
+      "title1",
+      "art-3",
+      "Artículo 3. Dirección General de Ordenación de la Segur"
+    ]
+  ],
+  "ceti": [
+    [
+      "BOE-A-2024-10237",
+      "title1",
+      "art-7",
+      "Artículo 7. Dirección General de Atención Humanitaria y"
+    ]
+  ],
+  "cerv": [
+    [
+      "BOE-A-2024-6087",
+      "title1",
+      "art-4",
+      "Artículo 4. Dirección General de Derechos Culturales."
+    ]
+  ],
+  "cespedes": [
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-28",
+      "Artículo 28."
+    ]
+  ],
+  "centroide": [
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-244-sexies",
+      "Artículo 244 sexies. Catálogo Nacional de Reservas Hidr"
+    ]
+  ],
+  "centroamerica": [
+    [
+      "BOE-A-2024-25789",
+      "title5",
+      "art-16",
+      "Artículo 16. Estructura básica."
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title5",
+      "art-18",
+      "Artículo 18. Dirección de Cooperación con América Latin"
     ]
   ]
 };

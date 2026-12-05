@@ -3571,6 +3571,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-11",
       "Artículo 11. Autorizaciones de nueva plantación."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-113",
+      "Artículo 113. Audiencia a los interesados."
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title9",
+      "art-57",
+      "Artículo 57. Presupuesto."
     ]
   ],
   "necesaria": [
@@ -9261,6 +9273,42 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title11",
       "art-114",
       "Artículo 114. Anualidades y compensación."
+    ],
+    [
+      "BOE-A-1996-4447",
+      "title4",
+      "art-57",
+      "Artículo 57. Efectos de la inscripción indebida del emp"
+    ],
+    [
+      "BOE-A-1996-4447",
+      "title4",
+      "art-58",
+      "Artículo 58. Efectos de las formalizaciones indebidas d"
+    ],
+    [
+      "BOE-A-1996-4447",
+      "title4",
+      "art-61",
+      "Artículo 61. Efectos de las bajas indebidas."
+    ],
+    [
+      "BOE-A-2022-17476",
+      "title2",
+      "art-13",
+      "Artículo 13. Impagos, penalizaciones y fraude."
+    ],
+    [
+      "BOE-A-2015-8147",
+      "title4",
+      "art-72",
+      "Artículo 72. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-8147",
+      "title4",
+      "art-73",
+      "Artículo 73. Infracciones graves."
     ]
   ],
   "negativa": [
@@ -10599,6 +10647,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title15",
       "art-176",
       "Artículo 176. Agentes de la Propiedad Industrial."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-179",
+      "Artículo 179. Recaudación y facturación."
+    ],
+    [
+      "BOE-A-2015-8147",
+      "title3",
+      "art-63",
+      "Artículo 63. Deber de colaboración con los Estados miem"
+    ],
+    [
+      "BOE-A-2015-8147",
+      "title3",
+      "art-67",
+      "Artículo 67. Coordinación con autoridades competentes d"
     ]
   ],
   "negra": [
@@ -11151,6 +11217,48 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-23",
       "Artículo 23. Dirección General de Fondos Europeos."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title3",
+      "art-20",
+      "Artículo 20. Comunicación pública."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title21",
+      "art-194",
+      "Artículo 194. Funciones de mediación, arbitraje, determ"
+    ],
+    [
+      "BOE-A-2022-11589",
+      "title2",
+      "art-20",
+      "Artículo 20. Derecho a la igualdad de trato y no discri"
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title5",
+      "art-13",
+      "Artículo 13. La Dirección."
+    ],
+    [
+      "BOE-A-2015-12301",
+      "title4",
+      "art-12",
+      "Artículo 12. Negociaciones y propuesta en la mediación."
+    ],
+    [
+      "BOE-A-2015-12301",
+      "title7",
+      "art-20",
+      "Artículo 20. Solicitud de determinación de tarifas."
+    ],
+    [
+      "BOE-A-2015-12301",
+      "title7",
+      "art-23",
+      "Artículo 23. Instrucción del procedimiento."
     ]
   ],
   "necrofaga": [
@@ -11403,6 +11511,30 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title28",
       "art-1389",
       "Artículo 1389."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title4",
+      "art-34",
+      "Artículo 34. Utilización de bases de datos por el usuar"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title4",
+      "art-37",
+      "Artículo 37. Reproducción, préstamo y consulta de obras"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title7",
+      "art-92",
+      "Artículo 92. Versión definitiva y sus modificaciones."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title21",
+      "art-195",
+      "Artículo 195. Función de salvaguarda de los derechos en"
     ]
   ],
   "negociados": [
@@ -11969,6 +12101,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-89",
       "Artículo 89. Normas sobre inversiones de las entidades "
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-174",
+      "Artículo 174. Tarifas."
     ]
   ],
   "negociadora": [
@@ -12217,6 +12355,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-32",
       "Artículo 32. Modificación de la Ley 8/1987, de 8 de jun"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title3",
+      "art-20",
+      "Artículo 20. Comunicación pública."
     ]
   ],
   "negociadoras": [
@@ -14337,6 +14481,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-25",
       "Artículo 25. Requisitos de los organismos notificados."
+    ],
+    [
+      "BOE-A-2021-9176",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "negociar": [
@@ -14807,6 +14957,36 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title12",
       "art-114",
       "Artículo 114. Sistemas y procesos de selección."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-163",
+      "Artículo 163. Concesión de autorizaciones no exclusivas"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-165",
+      "Artículo 165. Acuerdos sectoriales."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-174",
+      "Artículo 174. Tarifas."
+    ],
+    [
+      "BOE-A-2015-12301",
+      "title7",
+      "art-20",
+      "Artículo 20. Solicitud de determinación de tarifas."
+    ],
+    [
+      "BOE-A-2015-12301",
+      "title7",
+      "art-21",
+      "Artículo 21. Inicio del procedimiento."
     ]
   ],
   "neonato": [
@@ -16187,6 +16367,36 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-111-bis",
       "Artículo 111 bis. Utilización por registradores de sist"
+    ],
+    [
+      "BOE-A-2023-2628",
+      "title3",
+      "art-6",
+      "Artículo 6. Tarifas."
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title2",
+      "art-2",
+      "Artículo 2. Principios."
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title3",
+      "art-6",
+      "Artículo 6. Cuadro Nacional de Atribución de Frecuencia"
+    ],
+    [
+      "BOE-A-2015-12301",
+      "title3",
+      "art-4",
+      "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2008-3868",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones y ámbito."
     ]
   ],
   "negociarse": [
@@ -17861,6 +18071,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title38",
       "art-1811",
       "Artículo 1811."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title4",
+      "art-32",
+      "Artículo 32. Citas y reseñas e ilustración con fines ed"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title8",
+      "art-100",
+      "Artículo 100. Límites a los derechos de explotación."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-126",
+      "Artículo 126. Obras dentro y sobre el dominio público h"
     ]
   ],
   "negociadores": [
@@ -18095,6 +18323,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title12",
       "art-117",
       "Artículo 117. Legitimación para el ejercicio de las acc"
+    ],
+    [
+      "BOE-A-2019-2364",
+      "title5",
+      "art-13",
+      "Artículo 13. Legitimación para el ejercicio de las acci"
+    ],
+    [
+      "BOE-A-1982-15030",
+      "title3",
+      "art-24",
+      "Artículo 24."
     ]
   ],
   "necesitados": [
@@ -18193,6 +18433,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title16",
       "art-247-bis",
       "Artículo 247 bis. Extensión de efectos."
+    ],
+    [
+      "BOE-A-2022-11589",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito subjetivo de aplicación."
+    ],
+    [
+      "BOE-A-1982-15030",
+      "title2",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "negociara": [
@@ -18237,6 +18489,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title7",
       "art-172",
       "Artículo 172. Participación en los tributos estatales."
+    ],
+    [
+      "BOE-A-1982-15030",
+      "title5",
+      "art-47",
+      "Artículo 47."
     ]
   ],
   "negligentes": [
@@ -18349,6 +18607,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-29",
       "Artículo 29. Obligaciones de los expendedores."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title21",
+      "art-195",
+      "Artículo 195. Función de salvaguarda de los derechos en"
     ]
   ],
   "negocian": [
@@ -19225,6 +19489,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-149",
       "Artículo 149. Módulo de riesgo de suscripción del segur"
+    ],
+    [
+      "BOE-A-2023-10054",
+      "title5",
+      "art-20",
+      "Artículo 20. Resolución de autorización de la red de di"
     ]
   ],
   "necesiten": [
@@ -19581,6 +19851,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-21",
       "Artículo 21. Tasas por Inscripción y de Acreditación Ca"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title8",
+      "art-99",
+      "Artículo 99. Contenido de los derechos de explotación."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-82",
+      "Artículo 82. Acampadas colectivas."
     ]
   ],
   "netos": [
@@ -20069,6 +20351,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-38-ter",
       "Artículo 38 ter. Reducciones en la cotización a la Segu"
+    ],
+    [
+      "BOE-A-1996-4447",
+      "title3",
+      "art-30",
+      "Artículo 30. Solicitudes de alta y baja."
+    ],
+    [
+      "BOE-A-2020-4554",
+      "title5",
+      "art-23",
+      "Artículo 23. Normas sobre disponibilidad excepcional de"
     ]
   ],
   "negativos": [
@@ -20575,6 +20869,42 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-34",
       "Artículo 34. Obligación de información de los organismo"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title17",
+      "art-139",
+      "Artículo 139. Cese de la actividad ilícita."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-177",
+      "Artículo 177. Reparto, pago y prescripción de derechos."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title3",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-244-quater",
+      "Artículo 244 quáter. Protección de las reservas."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-259-quinquies",
+      "Artículo 259 quinquies. Plan integral de gestión del si"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-273-quater",
+      "Artículo 273 quater. Recarga artificial de acuíferos."
     ]
   ],
   "necesitadas": [
@@ -20687,6 +21017,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-24",
       "Artículo 24. Diligencias del agente de la autoridad."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-20",
+      "Artículo 20."
     ]
   ],
   "negada": [
@@ -20751,6 +21087,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-107",
       "Artículo 107. Implantación obligatoria de sistemas tele"
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title5",
+      "art-22",
+      "Artículo 22. Dirección de Acción Humanitaria."
     ]
   ],
   "negativas": [
@@ -21203,6 +21545,54 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title7",
       "art-74",
       "Artículo 74. Cálculo de los daños y perjuicios e indemn"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title17",
+      "art-140",
+      "Artículo 140. Indemnización."
+    ],
+    [
+      "BOE-A-2014-13613",
+      "title2",
+      "art-16",
+      "Artículo 16. Ámbito objetivo."
+    ],
+    [
+      "BOE-A-2014-13613",
+      "title2",
+      "art-21",
+      "Artículo 21. Ámbito objetivo."
+    ],
+    [
+      "BOE-A-2014-13613",
+      "title3",
+      "art-40",
+      "Artículo 40. Ámbito objetivo."
+    ],
+    [
+      "BOE-A-2022-16586",
+      "title2",
+      "art-9",
+      "Artículo 9. Normas específicas relativas a las interven"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-77-bis",
+      "Artículo 77 bis. Retirada de especies exóticas invasora"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-195-quater",
+      "Artículo 195 quáter. Efectos jurídicos de la inscripció"
+    ],
+    [
+      "BOE-A-2025-5409",
+      "title2",
+      "art-4",
+      "Artículo 4. Principios fundamentales para el cálculo de"
     ]
   ],
   "negare": [
@@ -21307,6 +21697,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title41",
       "art-1900",
       "Artículo 1900."
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title5",
+      "art-96",
+      "Artículo 96. Documentación de las actuaciones de contro"
     ]
   ],
   "negocial": [
@@ -21491,6 +21887,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title4",
+      "art-31-ter",
+      "Artículo 31 ter. Accesibilidad para personas con discap"
     ]
   ],
   "negar": [
@@ -21607,6 +22009,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-170",
       "Artículo 170. Excusa, negativa o resistencia a la actua"
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title6",
+      "art-125",
+      "Artículo 125. Negativa o resistencia a la actuación de "
     ]
   ],
   "negociable": [
@@ -21773,6 +22181,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-122",
       "Artículo 122. Normas internas de funcionamiento de los "
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-174",
+      "Artículo 174. Tarifas."
     ]
   ],
   "neutralizacion": [
@@ -21811,6 +22225,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-9",
       "Artículo 9. Componentes fundamentales de la Seguridad N"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title8",
+      "art-102",
+      "Artículo 102. Infracción de los derechos."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title17",
+      "art-139",
+      "Artículo 139. Cese de la actividad ilícita."
     ]
   ],
   "nes": [
@@ -22003,6 +22429,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title7",
       "art-101",
       "Artículo 101. Proceso monitorio."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title4",
+      "art-31",
+      "Artículo 31. Reproducciones provisionales y copia priva"
     ]
   ],
   "negros": [
@@ -22457,6 +22889,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-35",
       "Artículo 35. Garantías del derecho al trabajo."
+    ],
+    [
+      "BOE-A-2022-11589",
+      "title2",
+      "art-6",
+      "Artículo 6. Definiciones."
     ]
   ],
   "neonatal": [
@@ -22871,6 +23309,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-150",
       "Artículo 150. Módulo de riesgo de suscripción del segur"
+    ],
+    [
+      "BOE-A-2018-5890",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "necesitase": [
@@ -23083,6 +23527,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-10",
       "Artículo 10. Dirección General de Consumo."
+    ],
+    [
+      "BOE-A-2025-6004",
+      "title1",
+      "art-7",
+      "Artículo 7. Fase 1. Distribución de los múltiples digit"
     ]
   ],
   "nece": [
@@ -23343,6 +23793,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-17",
       "Artículo 17. Publicidad."
+    ],
+    [
+      "BOE-A-2020-17340",
+      "title4",
+      "art-45",
+      "Artículo 45. Régimen de control previo aplicable a los "
     ]
   ],
   "nep": [

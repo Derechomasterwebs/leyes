@@ -157,6 +157,36 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title2",
       "art-107",
       "Artículo 107. Medios de pago específicos."
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title2",
+      "art-21",
+      "Artículo 21. Medios de pago."
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title2",
+      "art-22",
+      "Artículo 22. Cheque."
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title2",
+      "art-24",
+      "Artículo 24. Otros medios de pago."
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title4",
+      "art-117",
+      "Artículo 117. Anuncio de subasta."
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title4",
+      "art-118",
+      "Artículo 118. Presentación de posturas en sobre cerrado"
     ]
   ],
   "cheques": [
@@ -309,6 +339,18 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title2",
       "art-107",
       "Artículo 107. Medios de pago específicos."
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title2",
+      "art-22",
+      "Artículo 22. Cheque."
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title4",
+      "art-117",
+      "Artículo 117. Anuncio de subasta."
     ]
   ],
   "chipre": [
@@ -337,6 +379,18 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title3",
       "art-10",
       "Artículo 10. Las charcas situadas en predios de propied"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title3",
+      "art-13",
+      "Artículo 13."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-240-bis",
+      "Artículo 240 bis. Inventario de cauces públicos y lagos"
     ]
   ],
   "champinon": [
@@ -573,6 +627,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-5890",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "chambel": [
@@ -623,6 +683,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title4",
       "art-76",
       "Art. 76. Emergencias. Clase 6.1."
+    ],
+    [
+      "BOE-A-2018-5890",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "chocolate": [
@@ -1545,6 +1611,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title20",
       "art-590",
       "Artículo 590."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title9",
+      "art-356",
+      "Artículo 356. Ámbito de aplicación."
     ]
   ],
   "chequeos": [
@@ -1641,6 +1713,14 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ]
+  ],
+  "charca": [
+    [
+      "BOE-A-1986-10638",
+      "title2",
+      "art-1-bis",
+      "Artículo 1 bis. Definiciones."
     ]
   ]
 };

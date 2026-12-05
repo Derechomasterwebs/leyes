@@ -481,6 +481,54 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-7",
       "Artículo 7. Obligaciones de los importadores."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title9",
+      "art-110-bis",
+      "Artículo 110 bis. Disposiciones relativas a la cesión d"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title14",
+      "art-129-bis",
+      "Artículo 129 bis. Derechos de las editoriales de public"
+    ],
+    [
+      "BOE-A-2009-20160",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2006-625",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2018-5890",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title2",
+      "art-1-bis",
+      "Artículo 1 bis. Definiciones."
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-10",
+      "Artículo 10. Tipos de uso del dominio público radioeléc"
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title7",
+      "art-140",
+      "Artículo 140. Funciones."
     ]
   ],
   "llevara": [
@@ -3097,6 +3145,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title4",
+      "art-97",
+      "Artículo 97. Embargo de créditos y derechos realizables"
     ]
   ],
   "llevaran": [
@@ -4409,6 +4463,24 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-9",
       "Artículo 9. Profesionales habilitados."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title4",
+      "art-37-bis",
+      "Artículo 37 bis. Obras huérfanas."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title2",
+      "art-1-bis",
+      "Artículo 1 bis. Definiciones."
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title8",
+      "art-90",
+      "Artículo 90. Modificación de los títulos habilitantes p"
     ]
   ],
   "llevarse": [
@@ -6883,6 +6955,30 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title12",
       "art-124",
       "Artículo 124. Práctica de las diligencias."
+    ],
+    [
+      "BOE-A-2024-10237",
+      "title1",
+      "art-3",
+      "Artículo 3. Dirección General de Ordenación de la Segur"
+    ],
+    [
+      "BOE-A-2015-8147",
+      "title3",
+      "art-63",
+      "Artículo 63. Deber de colaboración con los Estados miem"
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title5",
+      "art-109",
+      "Artículo 109. Deber de colaboración en el intercambio d"
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title5",
+      "art-114",
+      "Artículo 114. Deberes de comunicación."
     ]
   ],
   "llevan": [
@@ -7209,6 +7305,24 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-9",
       "Artículo 9. Organismos pagadores."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-44",
+      "Artículo 44."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-277",
+      "Artículo 277. Información sobre las zonas húmedas de do"
+    ],
+    [
+      "BOE-A-1991-6824",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ],
   "llamamiento": [
@@ -7831,6 +7945,30 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title12",
       "art-117",
       "Artículo 117. Legitimación para el ejercicio de las acc"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title3",
+      "art-20",
+      "Artículo 20. Comunicación pública."
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title2",
+      "art-6",
+      "Artículo 6. Desarrollo del procedimiento."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-259-bis",
+      "Artículo 259 bis. Vertidos en cauces con régimen interm"
+    ],
+    [
+      "BOE-A-2015-8147",
+      "title3",
+      "art-63",
+      "Artículo 63. Deber de colaboración con los Estados miem"
     ]
   ],
   "llevadas": [
@@ -8511,6 +8649,54 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-21",
       "Artículo 21. Comunicación de instalaciones"
+    ],
+    [
+      "BOE-A-2022-16586",
+      "title3",
+      "art-20",
+      "Artículo 20. Notificación del importe anual previsto."
+    ],
+    [
+      "BOE-A-2017-6015",
+      "title2",
+      "art-9",
+      "Artículo 9. Estructura, medios técnicos y humanos, y ac"
+    ],
+    [
+      "BOE-A-2017-6015",
+      "title4",
+      "art-26",
+      "Artículo 26. Retirada del reconocimiento."
+    ],
+    [
+      "BOE-A-2018-5890",
+      "title2",
+      "art-3",
+      "Artículo 3. Cálculo de la intensidad de las emisiones d"
+    ],
+    [
+      "BOE-A-2021-9176",
+      "title2",
+      "art-8",
+      "Artículo 8. Contenido de la Certificación de eficiencia"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-273",
+      "Artículo 273. Actuaciones de urgencia frente a la conta"
+    ],
+    [
+      "BOE-A-2020-4554",
+      "title2",
+      "art-7",
+      "Artículo 7. Condiciones básicas de la aceptación en rea"
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title5",
+      "art-96",
+      "Artículo 96. Documentación de las actuaciones de contro"
     ]
   ],
   "llevado": [
@@ -9203,6 +9389,90 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title6",
       "art-67",
       "Artículo 67. Protección provisional."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title4",
+      "art-37-bis",
+      "Artículo 37 bis. Obras huérfanas."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title21",
+      "art-195",
+      "Artículo 195. Función de salvaguarda de los derechos en"
+    ],
+    [
+      "BOE-A-1996-4447",
+      "title3",
+      "art-18",
+      "Artículo 18. Extinción de la empresa y cese en la activ"
+    ],
+    [
+      "BOE-A-1996-4447",
+      "title3",
+      "art-20",
+      "Artículo 20. Actuación de oficio."
+    ],
+    [
+      "BOE-A-1996-4447",
+      "title3",
+      "art-35",
+      "Artículo 35. Efectos especiales de las altas y bajas de"
+    ],
+    [
+      "BOE-A-2022-16586",
+      "title6",
+      "art-30",
+      "Artículo 30. Anticipos de la ayuda anual de la Unión."
+    ],
+    [
+      "BOE-A-2017-6015",
+      "title4",
+      "art-21",
+      "Artículo 21. Comunicaciones e informes de las organizac"
+    ],
+    [
+      "BOE-A-2022-21739",
+      "title1",
+      "art-4",
+      "Artículo 4. Certificación del emprendimiento innovador "
+    ],
+    [
+      "BOE-A-2015-12301",
+      "title3",
+      "art-4",
+      "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2015-8147",
+      "title2",
+      "art-5",
+      "Artículo 5. Informe de auditoría de cuentas anuales."
+    ],
+    [
+      "BOE-A-2015-8147",
+      "title3",
+      "art-63",
+      "Artículo 63. Deber de colaboración con los Estados miem"
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title4",
+      "art-34",
+      "Artículo 34. Dispensas y prórrogas."
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title4",
+      "art-74",
+      "Artículo 74. Protección de datos de carácter personal."
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title5",
+      "art-114",
+      "Artículo 114. Deberes de comunicación."
     ]
   ],
   "llevarla": [
@@ -10175,6 +10445,30 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-61",
       "Artículo 61. Infracciones graves."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title18",
+      "art-144",
+      "Artículo 144. Organización y funcionamiento."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-190",
+      "Artículo 190. La Oficina del Registro de Aguas."
+    ],
+    [
+      "BOE-A-2015-8147",
+      "title4",
+      "art-73",
+      "Artículo 73. Infracciones graves."
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title2",
+      "art-2",
+      "Artículo 2. Delimitación del ámbito de aplicación."
     ]
   ],
   "llega": [
@@ -10665,6 +10959,24 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-11",
       "Artículo 11. Solicitud de patente por persona no legiti"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-228",
+      "Artículo 228. Procedimiento de constitución de una comu"
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title4",
+      "art-69",
+      "Artículo 69. Archivo de auditoría y documentación del t"
+    ],
+    [
+      "BOE-A-2010-16131",
+      "title1",
+      "art-2",
+      "Artículo 2. Líneas de actuación y operaciones financiab"
     ]
   ],
   "llevaron": [
@@ -11035,6 +11347,30 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title16",
       "art-256",
       "Artículo 256. Administración judicial de los bienes emb"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-163",
+      "Artículo 163. Concesión de autorizaciones no exclusivas"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-180",
+      "Artículo 180. Reparto y pago."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-184",
+      "Artículo 184. Exactitud de la información sobre los rep"
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title4",
+      "art-41",
+      "Artículo 41. Aplicación de medidas de salvaguarda."
     ]
   ],
   "llegaren": [
@@ -11573,6 +11909,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-2025-6004",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "llamamientos": [
@@ -12599,6 +12941,24 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title12",
       "art-271",
       "Artículo 271."
+    ],
+    [
+      "BOE-A-2022-16586",
+      "title2",
+      "art-4",
+      "Artículo 4. Objetivos y tipos de intervención."
+    ],
+    [
+      "BOE-A-2022-16586",
+      "title2",
+      "art-12",
+      "Artículo 12. Normas específicas para los tipos de inter"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-73",
+      "Artículo 73. Plantaciones y corta de especies leñosas."
     ]
   ],
   "llevare": [
@@ -12847,6 +13207,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-61",
       "Artículo 61. Porcentajes de pérdidas."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title9",
+      "art-364",
+      "Artículo 364. Normas Técnicas de Seguridad de Presas y "
     ]
   ],
   "llull": [
@@ -12973,6 +13339,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title7",
       "art-43",
       "Artículo 43. Gestión, liquidación y recaudación."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title4",
+      "art-32",
+      "Artículo 32. Citas y reseñas e ilustración con fines ed"
     ]
   ],
   "llenadores": [
@@ -13293,6 +13665,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-38",
       "Artículo 38. Instalaciones."
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title4",
+      "art-102",
+      "Artículo 102. Embargo de los restantes bienes muebles y"
     ]
   ],
   "llevo": [
@@ -13615,6 +13993,36 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title7",
       "art-84",
       "Artículo 84. Compensación de los beneficios fiscales co"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title2",
+      "art-1-bis",
+      "Artículo 1 bis. Definiciones."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title3",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-246-bis",
+      "Artículo 246 bis. Contenido de la declaración de vertid"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-251",
+      "Artículo 251. Condicionado de las autorizaciones de ver"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-259-quinquies",
+      "Artículo 259 quinquies. Plan integral de gestión del si"
     ]
   ],
   "llego": [
@@ -13741,6 +14149,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-8",
       "Artículo 8. Transportes."
+    ],
+    [
+      "BOE-A-2024-10237",
+      "title1",
+      "art-7",
+      "Artículo 7. Dirección General de Atención Humanitaria y"
     ]
   ],
   "lleida": [
@@ -13987,6 +14401,42 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-43",
       "Artículo 43. Uso obligatorio."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title2",
+      "art-1-bis",
+      "Artículo 1 bis. Definiciones."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-246-bis",
+      "Artículo 246 bis. Contenido de la declaración de vertid"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-251",
+      "Artículo 251. Condicionado de las autorizaciones de ver"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-259-ter",
+      "Artículo 259 ter. Desbordamientos del sistema de saneam"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-259-quater",
+      "Artículo 259 quater. Requisitos de los vertidos por des"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-259-quinquies",
+      "Artículo 259 quinquies. Plan integral de gestión del si"
     ]
   ],
   "llevandolas": [
@@ -14061,6 +14511,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-73",
       "Artículo 73. Obligación de los demás conductores de fac"
+    ],
+    [
+      "BOE-A-2020-17340",
+      "title4",
+      "art-39",
+      "Artículo 39. Tramitación anticipada de expedientes de g"
     ]
   ],
   "llevaba": [
@@ -14223,6 +14679,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-92",
       "Artículo 92. Declaración de urgente ocupación de determ"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title3",
+      "art-9",
+      "Artículo 9. Zona de policía."
     ]
   ],
   "lleno": [

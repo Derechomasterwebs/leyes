@@ -1001,6 +1001,24 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-15",
       "Artículo 15.Organismos de Control."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-160",
+      "Artículo 160. Asamblea general."
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title2",
+      "art-28",
+      "Artículo 28. Tipos de garantía."
+    ],
+    [
+      "BOE-A-1991-6824",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ],
   "aval": [
@@ -1771,6 +1789,96 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title12",
       "art-129",
       "Artículo 129. Fianzas."
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title2",
+      "art-28",
+      "Artículo 28. Tipos de garantía."
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title2",
+      "art-29",
+      "Artículo 29. Aval genérico."
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title2",
+      "art-32",
+      "Artículo 32. Deudas con la Seguridad Social susceptible"
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title2",
+      "art-44",
+      "Artículo 44. Derecho a la devolución de ingresos indebi"
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title2",
+      "art-46",
+      "Artículo 46. Impugnación de los actos de gestión recaud"
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title3",
+      "art-66",
+      "Artículo 66. Plazos de ingreso de las actas de liquidac"
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title4",
+      "art-88",
+      "Artículo 88. Ejecución de garantías."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-76",
+      "Artículo 76. Autorizaciones de extracción de áridos."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-179",
+      "Artículo 179."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-182",
+      "Artículo 182."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-183",
+      "Artículo 183."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-255",
+      "Artículo 255. Normas generales sobre entidades colabora"
+    ],
+    [
+      "BOE-A-1982-15030",
+      "title3",
+      "art-19",
+      "Artículo 19."
+    ],
+    [
+      "BOE-A-2015-8147",
+      "title2",
+      "art-27",
+      "Artículo 27. Garantía financiera."
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title4",
+      "art-65",
+      "Artículo 65. Garantía financiera."
     ]
   ],
   "avanzada": [
@@ -2115,6 +2223,24 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title5",
       "art-115",
       "Artículo 115. Modificación de la Ley de 28 de mayo de 1"
+    ],
+    [
+      "BOE-A-2025-6004",
+      "title1",
+      "art-10",
+      "Artículo 10. Especificaciones técnicas de las emisiones"
+    ],
+    [
+      "BOE-A-2015-10922",
+      "title4",
+      "art-6",
+      "Artículo 6. Medidas de fomento de las entidades del Ter"
+    ],
+    [
+      "BOE-A-2014-13613",
+      "title4",
+      "art-55",
+      "Artículo 55. Registro electrónico de convenios entre Co"
     ]
   ],
   "aviso": [
@@ -2831,6 +2957,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-57",
       "Artículo 57. Reglas subsidiarias para las comunicacione"
+    ],
+    [
+      "BOE-A-2017-6015",
+      "title2",
+      "art-11",
+      "Artículo 11. Periodo mínimo de adhesión."
     ]
   ],
   "avalen": [
@@ -2907,6 +3039,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title7",
       "art-68",
       "Artículo 68."
+    ],
+    [
+      "BOE-A-1996-4447",
+      "title2",
+      "art-4",
+      "Artículo 4. Competencia orgánica: reglas generales."
     ]
   ],
   "avocado": [
@@ -3111,6 +3249,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title5",
       "art-29",
       "Artículo 29. Aprobación de una línea de avales para la "
+    ],
+    [
+      "BOE-A-2017-6015",
+      "title2",
+      "art-9",
+      "Artículo 9. Estructura, medios técnicos y humanos, y ac"
     ]
   ],
   "avalados": [
@@ -3347,6 +3491,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-16",
       "Artículo 16. Programa plurianual de controles oficiales"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-177",
+      "Artículo 177. Reparto, pago y prescripción de derechos."
     ]
   ],
   "avanzadas": [
@@ -3995,6 +4145,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title5",
       "art-115",
       "Artículo 115. Modificación de la Ley de 28 de mayo de 1"
+    ],
+    [
+      "BOE-A-2020-17340",
+      "title3",
+      "art-22",
+      "Artículo 22. Rendición de cuentas ante las Cortes Gener"
     ]
   ],
   "averias": [
@@ -5659,6 +5815,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title16",
       "art-276",
       "Artículo 276. Intervención del Fondo de Garantía Salari"
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title4",
+      "art-127",
+      "Artículo 127. Costas del procedimiento."
     ]
   ],
   "avenidas": [
@@ -5883,6 +6045,78 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title17",
       "art-413",
       "Artículo 413."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title2",
+      "art-1-bis",
+      "Artículo 1 bis. Definiciones."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title3",
+      "art-5",
+      "Artículo 5. Cauces de dominio privado."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title3",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title3",
+      "art-9",
+      "Artículo 9. Zona de policía."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title3",
+      "art-9-bis",
+      "Artículo 9 bis. Limitaciones a los usos en la zona de f"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title3",
+      "art-9-ter",
+      "Artículo 9 ter. Obras y construcciones en la zona de fl"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title3",
+      "art-9-quater",
+      "Artículo 9 quáter. Régimen especial en municipios con m"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title3",
+      "art-10",
+      "Artículo 10. Gestión de los episodios de avenidas e inu"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title3",
+      "art-14",
+      "Artículo 14."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-48",
+      "Artículo 48."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-126-quinquies",
+      "Artículo 126 quinquies. Conservación, mantenimiento e i"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-127",
+      "Artículo 127."
     ]
   ],
   "avance": [
@@ -6209,6 +6443,24 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title21",
+      "art-193",
+      "Artículo 193. Comisión de Propiedad Intelectual: compos"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-172",
+      "Artículo 172. Perímetros para la ordenación de las extr"
+    ],
+    [
+      "BOE-A-2006-9958",
+      "title2",
+      "art-34",
+      "Artículo 34. Presupuestos."
     ]
   ],
   "avanzados": [
@@ -6397,6 +6649,30 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
       "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
+    ],
+    [
+      "BOE-A-2025-6004",
+      "title1",
+      "art-6",
+      "Artículo 6. Regulación del proceso para la evolución te"
+    ],
+    [
+      "BOE-A-2018-5890",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2015-13208",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos de venta o consumo de biocarburan"
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title6",
+      "art-37",
+      "Artículo 37. Transformación digital, agilidad y trabajo"
     ]
   ],
   "avisar": [
@@ -6527,6 +6803,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title16",
       "art-247",
       "Artículo 247. Ejecución en conflictos colectivos."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-38",
+      "Artículo 38."
+    ],
+    [
+      "BOE-A-2015-12301",
+      "title4",
+      "art-13",
+      "Artículo 13. Terminación del procedimiento."
     ]
   ],
   "avenamiento": [
@@ -6535,6 +6823,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title6",
       "art-91",
       "Artículo 91. Otras comunidades de usuarios. Normas de a"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-231",
+      "Artículo 231."
     ]
   ],
   "averroes": [
@@ -6703,6 +6997,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title16",
       "art-250",
       "Artículo 250. Investigación judicial del patrimonio del"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-148",
+      "Artículo 148."
     ]
   ],
   "averiguar": [
@@ -7231,6 +7531,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-7",
       "Artículo 7. Señalización interior accesible."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title3",
+      "art-10",
+      "Artículo 10. Gestión de los episodios de avenidas e inu"
     ]
   ],
   "avisado": [
@@ -7997,6 +8303,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title5",
       "art-21",
       "Artículo 21. La gestión de los parques nacionales."
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title2",
+      "art-29",
+      "Artículo 29. Aval genérico."
     ]
   ],
   "avise": [
@@ -8283,6 +8595,42 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title23",
       "art-9-4",
       "Artículo 9. Régimen de caudales ecológicos."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title2",
+      "art-1-bis",
+      "Artículo 1 bis. Definiciones."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title3",
+      "art-9",
+      "Artículo 9. Zona de policía."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title3",
+      "art-9-ter",
+      "Artículo 9 ter. Obras y construcciones en la zona de fl"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title3",
+      "art-10",
+      "Artículo 10. Gestión de los episodios de avenidas e inu"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title3",
+      "art-14-bis",
+      "Artículo 14 bis. Limitaciones a los usos del suelo en l"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-126-ter",
+      "Artículo 126 ter. Criterios de diseño y conservación pa"
     ]
   ],
   "averiados": [
@@ -8477,6 +8825,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title10",
       "art-190",
       "Artículo 190. Determinados supuestos de contratación."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title7",
+      "art-326-bis",
+      "Artículo 326 bis. Valoración de daños al dominio públic"
     ]
   ],
   "averiguado": [
@@ -8571,6 +8925,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-3",
       "Artículo 3. Condiciones de uso."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-126-quinquies",
+      "Artículo 126 quinquies. Conservación, mantenimiento e i"
     ]
   ],
   "avd": [
@@ -8847,6 +9207,28 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title32",
       "art-1637",
       "Artículo 1637."
+    ]
+  ],
+  "avc": [
+    [
+      "BOE-A-2025-6004",
+      "title1",
+      "art-9",
+      "Artículo 9. Características de los aparatos receptores "
+    ],
+    [
+      "BOE-A-2025-6004",
+      "title1",
+      "art-10",
+      "Artículo 10. Especificaciones técnicas de las emisiones"
+    ]
+  ],
+  "avenirse": [
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-20",
+      "Artículo 20."
     ]
   ]
 };

@@ -895,6 +895,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-49",
       "Artículo 49. Creación de los Cuerpos Técnicos del Minis"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title21",
+      "art-195",
+      "Artículo 195. Función de salvaguarda de los derechos en"
     ]
   ],
   "valida": [
@@ -2669,6 +2675,30 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title15",
       "art-176",
       "Artículo 176. Agentes de la Propiedad Industrial."
+    ],
+    [
+      "BOE-A-2019-2364",
+      "title2",
+      "art-2",
+      "Artículo 2. Obtención, utilización y revelación lícitas"
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title2",
+      "art-22",
+      "Artículo 22. Cheque."
+    ],
+    [
+      "BOE-A-2023-2628",
+      "title4",
+      "art-14",
+      "Artículo 14. Funcionamiento del Consejo Rector."
+    ],
+    [
+      "BOE-A-2008-3868",
+      "title1",
+      "art-6",
+      "Artículo 6. Constitución y funcionamiento."
     ]
   ],
   "varios": [
@@ -8101,6 +8131,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title8",
       "art-97",
       "Artículo 97. Objeto y contenido de las inspecciones en "
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title3",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "vaya": [
@@ -11391,6 +11427,30 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title4",
+      "art-123-bis",
+      "Artículo 123 bis. Enajenación mediante adjudicación dir"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-154",
+      "Artículo 154."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-237",
+      "Artículo 237. Estudio para la evaluación de los efectos"
+    ],
+    [
+      "BOE-A-2022-21739",
+      "title1",
+      "art-4",
+      "Artículo 4. Certificación del emprendimiento innovador "
     ]
   ],
   "validados": [
@@ -11531,6 +11591,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-1",
       "Artículo 1. Conceptos y definiciones"
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title2",
+      "art-25",
+      "Artículo 25. Justificantes de pago y deber de informaci"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-126",
+      "Artículo 126. Obras dentro y sobre el dominio público h"
     ]
   ],
   "vayan": [
@@ -12873,6 +12945,42 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title14",
       "art-169",
       "Artículo 169. Tramitación de la solicitud internacional"
+    ],
+    [
+      "BOE-A-2020-17340",
+      "title4",
+      "art-46",
+      "Artículo 46. Seguimiento de los proyectos financiados a"
+    ],
+    [
+      "BOE-A-2017-6015",
+      "title1",
+      "art-2",
+      "Artículo 2. Órganos competentes en el reconocimiento de"
+    ],
+    [
+      "BOE-A-2018-5890",
+      "title2",
+      "art-3",
+      "Artículo 3. Cálculo de la intensidad de las emisiones d"
+    ],
+    [
+      "BOE-A-2021-9176",
+      "title4",
+      "art-18",
+      "Artículo 18. Objeto y funciones."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-242-bis",
+      "Artículo 242 bis. Proyecto de deslinde y resolución del"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-254-ter",
+      "Artículo 254 ter. Sistema informático de soporte al Cen"
     ]
   ],
   "validada": [
@@ -12977,6 +13085,36 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title29",
       "art-16-6",
       "Artículo 16. Perímetros de protección."
+    ],
+    [
+      "BOE-A-2022-16586",
+      "title2",
+      "art-10",
+      "Artículo 10. Normas específicas relativas al tipo de in"
+    ],
+    [
+      "BOE-A-2022-16586",
+      "title2",
+      "art-11",
+      "Artículo 11. Normas específicas sobre inversiones en ac"
+    ],
+    [
+      "BOE-A-2017-6015",
+      "title4",
+      "art-22",
+      "Artículo 22. Comunicaciones de las comunidades autónoma"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title3",
+      "art-14-ter",
+      "Artículo 14 ter. Procedimiento para la elaboración e in"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title7",
+      "art-88",
+      "Artículo 88. Superación de los límites en la cantidad d"
     ]
   ],
   "valorada": [
@@ -13301,6 +13439,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-9",
       "Artículo 9. Estructura del ciclo de grado superior de a"
+    ],
+    [
+      "BOE-A-2021-9176",
+      "title3",
+      "art-17",
+      "Artículo 17. Obligación relativa al certificado de efic"
     ]
   ],
   "valores": [
@@ -15817,6 +15961,30 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title8",
       "art-82",
       "Artículo 82. Principios generales."
+    ],
+    [
+      "BOE-A-1996-4447",
+      "title3",
+      "art-22",
+      "Artículo 22. Documento identificativo de situaciones en"
+    ],
+    [
+      "BOE-A-2018-17605",
+      "title3",
+      "art-8",
+      "Artículo 8. Comisión de control y seguimiento del cumpl"
+    ],
+    [
+      "BOE-A-1979-30177",
+      "title1",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-1991-6824",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ],
   "valorizarlas": [
@@ -17829,6 +17997,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-89",
       "Artículo 89. Modificación de la Ley 52/1980, de 16 de o"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title3",
+      "art-9",
+      "Artículo 9. Zona de policía."
     ]
   ],
   "valido": [
@@ -18653,6 +18827,36 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-30",
       "Artículo 30. Modificación de la Ley 230/1963, de 28 de "
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title6",
+      "art-71",
+      "Artículo 71. Contrato de edición musical."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-160",
+      "Artículo 160. Asamblea general."
+    ],
+    [
+      "BOE-A-1996-4447",
+      "title3",
+      "art-34",
+      "Artículo 34. Efectos de la afiliación: registro, número"
+    ],
+    [
+      "BOE-A-1991-6824",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
+    ],
+    [
+      "BOE-A-2015-12301",
+      "title7",
+      "art-20",
+      "Artículo 20. Solicitud de determinación de tarifas."
     ]
   ],
   "vacaciones": [
@@ -19117,6 +19321,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title11",
       "art-191",
       "Artículo 191. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1996-4447",
+      "title3",
+      "art-30",
+      "Artículo 30. Solicitudes de alta y baja."
+    ],
+    [
+      "BOE-A-1985-17303",
+      "title1",
+      "art-9",
+      "Artículo 9. Descansos y vacaciones."
     ]
   ],
   "vacantes": [
@@ -19989,6 +20205,36 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-57",
       "Artículo 57. Modificación de la Ley 42/1999, de 25 de n"
+    ],
+    [
+      "BOE-A-1979-30177",
+      "title3",
+      "art-35",
+      "Artículo 35."
+    ],
+    [
+      "BOE-A-1980-23778",
+      "title1",
+      "articulo-tercero",
+      "Artículo tercero."
+    ],
+    [
+      "BOE-A-1980-23778",
+      "title1",
+      "articulo-octavo",
+      "Artículo octavo."
+    ],
+    [
+      "BOE-A-2023-2628",
+      "title4",
+      "art-14",
+      "Artículo 14. Funcionamiento del Consejo Rector."
+    ],
+    [
+      "BOE-A-1982-15030",
+      "title4",
+      "art-37",
+      "Artículo 37."
     ]
   ],
   "valerse": [
@@ -20279,6 +20525,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title12",
       "art-119",
       "Artículo 119. Plazos en litigios en materia de patentes"
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title6",
+      "art-119",
+      "Artículo 119. Acuerdo de incoación."
     ]
   ],
   "valoraciones": [
@@ -20899,6 +21151,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-7",
       "Artículo 7. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title4",
+      "art-110",
+      "Artículo 110. Valoración de bienes."
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title4",
+      "art-127",
+      "Artículo 127. Costas del procedimiento."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-184",
+      "Artículo 184."
     ]
   ],
   "variable": [
@@ -22013,6 +22283,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-19",
       "Artículo 19. Instalaciones existentes que se incorporen"
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title7",
+      "art-48",
+      "Artículo 48. Régimen retributivo."
     ]
   ],
   "valorando": [
@@ -22267,6 +22543,48 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-28",
       "Artículo 28. El Comité Científico de parques nacionales"
+    ],
+    [
+      "BOE-A-2006-625",
+      "title2",
+      "art-9",
+      "Artículo 9. Designación de vocales en representación de"
+    ],
+    [
+      "BOE-A-1985-17303",
+      "title1",
+      "art-6",
+      "Artículo 6. Derechos y deberes de las partes."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-126-bis",
+      "Artículo 126 bis. Condiciones para garantizar la contin"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title6",
+      "art-292",
+      "Artículo 292. Importe para vertidos no autorizados."
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title5",
+      "art-11",
+      "Artículo 11. El Consejo Rector."
+    ],
+    [
+      "BOE-A-2015-12301",
+      "title8",
+      "art-28",
+      "Artículo 28. Inicio del procedimiento."
+    ],
+    [
+      "BOE-A-2010-16131",
+      "title1",
+      "art-2",
+      "Artículo 2. Líneas de actuación y operaciones financiab"
     ]
   ],
   "vagones": [
@@ -22611,6 +22929,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-1979-30177",
+      "title3",
+      "art-35",
+      "Artículo 35."
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title5",
+      "art-13",
+      "Artículo 13. La Dirección."
     ]
   ],
   "vasco": [
@@ -23057,6 +23387,306 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-79",
       "Artículo 79. Modificación de la Ley 27/1992, de 24 de n"
+    ],
+    [
+      "BOE-A-1979-30177",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-1979-30177",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-1979-30177",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-1979-30177",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-1979-30177",
+      "title1",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-1979-30177",
+      "title1",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-1979-30177",
+      "title1",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-1979-30177",
+      "title1",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-1979-30177",
+      "title1",
+      "art-9",
+      "Artículo 9."
+    ],
+    [
+      "BOE-A-1979-30177",
+      "title2",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-1979-30177",
+      "title2",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-1979-30177",
+      "title2",
+      "art-12",
+      "Artículo 12."
+    ],
+    [
+      "BOE-A-1979-30177",
+      "title2",
+      "art-13",
+      "Artículo 13."
+    ],
+    [
+      "BOE-A-1979-30177",
+      "title2",
+      "art-14",
+      "Artículo 14."
+    ],
+    [
+      "BOE-A-1979-30177",
+      "title2",
+      "art-15",
+      "Artículo 15."
+    ],
+    [
+      "BOE-A-1979-30177",
+      "title2",
+      "art-16",
+      "Artículo 16."
+    ],
+    [
+      "BOE-A-1979-30177",
+      "title2",
+      "art-17",
+      "Artículo 17."
+    ],
+    [
+      "BOE-A-1979-30177",
+      "title2",
+      "art-18",
+      "Artículo 18."
+    ],
+    [
+      "BOE-A-1979-30177",
+      "title2",
+      "art-19",
+      "Artículo 19."
+    ],
+    [
+      "BOE-A-1979-30177",
+      "title2",
+      "art-20",
+      "Artículo 20."
+    ],
+    [
+      "BOE-A-1979-30177",
+      "title2",
+      "art-21",
+      "Artículo 21."
+    ],
+    [
+      "BOE-A-1979-30177",
+      "title2",
+      "art-23",
+      "Artículo 23."
+    ],
+    [
+      "BOE-A-1979-30177",
+      "title3",
+      "art-24",
+      "Artículo 24."
+    ],
+    [
+      "BOE-A-1979-30177",
+      "title3",
+      "art-25",
+      "Artículo 25."
+    ],
+    [
+      "BOE-A-1979-30177",
+      "title3",
+      "art-26",
+      "Artículo 26."
+    ],
+    [
+      "BOE-A-1979-30177",
+      "title3",
+      "art-27",
+      "Artículo 27."
+    ],
+    [
+      "BOE-A-1979-30177",
+      "title3",
+      "art-28",
+      "Artículo 28."
+    ],
+    [
+      "BOE-A-1979-30177",
+      "title3",
+      "art-29",
+      "Artículo 29."
+    ],
+    [
+      "BOE-A-1979-30177",
+      "title3",
+      "art-31",
+      "Artículo 31."
+    ],
+    [
+      "BOE-A-1979-30177",
+      "title3",
+      "art-32",
+      "Artículo 32."
+    ],
+    [
+      "BOE-A-1979-30177",
+      "title3",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-1979-30177",
+      "title3",
+      "art-34",
+      "Artículo 34."
+    ],
+    [
+      "BOE-A-1979-30177",
+      "title3",
+      "art-35",
+      "Artículo 35."
+    ],
+    [
+      "BOE-A-1979-30177",
+      "title3",
+      "art-37",
+      "Artículo 37."
+    ],
+    [
+      "BOE-A-1979-30177",
+      "title3",
+      "art-38",
+      "Artículo 38."
+    ],
+    [
+      "BOE-A-1979-30177",
+      "title3",
+      "art-39",
+      "Artículo 39."
+    ],
+    [
+      "BOE-A-1979-30177",
+      "title4",
+      "art-40",
+      "Artículo 40."
+    ],
+    [
+      "BOE-A-1979-30177",
+      "title4",
+      "art-41",
+      "Artículo 41."
+    ],
+    [
+      "BOE-A-1979-30177",
+      "title4",
+      "art-42",
+      "Artículo 42."
+    ],
+    [
+      "BOE-A-1979-30177",
+      "title4",
+      "art-43",
+      "Artículo 43."
+    ],
+    [
+      "BOE-A-1979-30177",
+      "title4",
+      "art-44",
+      "Artículo 44."
+    ],
+    [
+      "BOE-A-1979-30177",
+      "title4",
+      "art-45",
+      "Artículo 45."
+    ],
+    [
+      "BOE-A-1979-30177",
+      "title5",
+      "art-46",
+      "Artículo 46."
+    ],
+    [
+      "BOE-A-1979-30177",
+      "title5",
+      "art-47",
+      "Artículo 47."
+    ],
+    [
+      "BOE-A-1980-23778",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ],
+    [
+      "BOE-A-1980-23778",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
+    ],
+    [
+      "BOE-A-1980-23778",
+      "title1",
+      "articulo-tercero",
+      "Artículo tercero."
+    ],
+    [
+      "BOE-A-1980-23778",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
+    ],
+    [
+      "BOE-A-1980-23778",
+      "title1",
+      "articulo-octavo",
+      "Artículo octavo."
+    ],
+    [
+      "BOE-A-2022-17476",
+      "title2",
+      "art-5",
+      "Artículo 5. Financiación de los tipos de intervención e"
     ]
   ],
   "validar": [
@@ -23409,6 +24039,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title12",
       "art-114",
       "Artículo 114. Sistemas y procesos de selección."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-168",
+      "Artículo 168."
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title3",
+      "art-10",
+      "Artículo 10. Obligación de emitir el informe de auditor"
     ]
   ],
   "valoren": [
@@ -23501,6 +24143,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-12",
       "Artículo 12. Instalaciones existentes que se incorporen"
+    ],
+    [
+      "BOE-A-2015-8147",
+      "title2",
+      "art-9",
+      "Artículo 9. Autorización e inscripción en el Registro O"
     ]
   ],
   "variar": [
@@ -23809,6 +24457,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-41",
       "Artículo 41. Autorizaciones de obras."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title3",
+      "art-5",
+      "Artículo 5. Cauces de dominio privado."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-46",
+      "Artículo 46."
     ]
   ],
   "valorativas": [
@@ -23945,6 +24605,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-33-ter",
       "Artículo 33 ter. Expedición de productos que circulan a"
+    ],
+    [
+      "BOE-A-2020-17340",
+      "title4",
+      "art-55",
+      "Artículo 55. Encargos a medios propios."
     ]
   ],
   "valer": [
@@ -24301,6 +24967,30 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title13",
       "art-146",
       "Artículo 146. Recursos."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-150",
+      "Artículo 150. Legitimación."
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title2",
+      "art-48",
+      "Artículo 48. Preferencia de créditos."
+    ],
+    [
+      "BOE-A-2014-13613",
+      "title3",
+      "art-45",
+      "Artículo 45. Condiciones fiscales aplicables a los muni"
+    ],
+    [
+      "BOE-A-2009-20890",
+      "title1",
+      "art-14",
+      "Artículo 14. Ámbito de actuación de la OADIS."
     ]
   ],
   "varien": [
@@ -24369,6 +25059,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-30",
       "Artículo 30. Normas."
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title3",
+      "art-6",
+      "Artículo 6. Cuadro Nacional de Atribución de Frecuencia"
     ]
   ],
   "validas": [
@@ -24695,6 +25391,42 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-115",
       "Artículo 115. Modificación de la Ley de 28 de mayo de 1"
+    ],
+    [
+      "BOE-A-1996-4447",
+      "title3",
+      "art-46",
+      "Artículo 46. En el Régimen Especial de los Trabajadores"
+    ],
+    [
+      "BOE-A-2022-16586",
+      "title6",
+      "art-30",
+      "Artículo 30. Anticipos de la ayuda anual de la Unión."
+    ],
+    [
+      "BOE-A-2022-16586",
+      "title6",
+      "art-31",
+      "Artículo 31. Pagos parciales de la ayuda anual de la Un"
+    ],
+    [
+      "BOE-A-2022-16586",
+      "title6",
+      "art-32",
+      "Artículo 32. Solicitud del saldo de la ayuda anual y de"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-190",
+      "Artículo 190. La Oficina del Registro de Aguas."
+    ],
+    [
+      "BOE-A-2015-8147",
+      "title1",
+      "art-2",
+      "Artículo 2. Normativa reguladora de la actividad de aud"
     ]
   ],
   "variantes": [
@@ -24883,6 +25615,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-92",
       "Artículo 92. Declaración de urgente ocupación de determ"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-198",
+      "Artículo 198. Normas generales."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-201",
+      "Artículo 201. Constitución de la Comunidad de usuarios."
     ]
   ],
   "variaran": [
@@ -25037,6 +25781,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-49",
       "Artículo 49. Creación de los Cuerpos Técnicos del Minis"
+    ],
+    [
+      "BOE-A-2015-12301",
+      "title2",
+      "art-3",
+      "Artículo 3. Composición, organización y funcionamiento "
     ]
   ],
   "valorados": [
@@ -25315,6 +26065,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-88",
       "Artículo 88. Modificación de la Ley 13/1986, de 14 de a"
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title4",
+      "art-109",
+      "Artículo 109. Derechos, deberes y responsabilidad del d"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-53",
+      "Artículo 53. Estudio previo de niveles de exposición ra"
     ]
   ],
   "valorizacion": [
@@ -25653,6 +26415,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2022-16586",
+      "title2",
+      "art-4",
+      "Artículo 4. Objetivos y tipos de intervención."
+    ],
+    [
+      "BOE-A-2017-6015",
+      "title3",
+      "art-18",
+      "Artículo 18. Actividades y funciones para las que podrá"
     ]
   ],
   "vaciados": [
@@ -25679,6 +26453,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title9",
       "art-115",
       "Artículo 115. Travesías."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title9",
+      "art-362",
+      "Artículo 362. Control de la seguridad de la presa y emb"
     ]
   ],
   "vacio": [
@@ -26911,6 +27691,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-47",
       "Artículo 47. Convocatoria."
+    ],
+    [
+      "BOE-A-2009-20890",
+      "title1",
+      "art-5",
+      "Artículo 5. Vicepresidencias."
+    ],
+    [
+      "BOE-A-2009-20890",
+      "title1",
+      "art-7",
+      "Artículo 7. Secretaría."
     ]
   ],
   "valora": [
@@ -26949,6 +27741,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-45",
       "Artículo 45. Protección efectiva de las víctimas en rie"
+    ],
+    [
+      "BOE-A-2021-9176",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "vacacional": [
@@ -27061,6 +27859,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-32",
       "Artículo 32. Cálculo de la cuantía de la ayuda."
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title2",
+      "art-25",
+      "Artículo 25. Justificantes de pago y deber de informaci"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-79",
+      "Artículo 79. Obras que alteren sensiblemente el relieve"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-272-bis",
+      "Artículo 272 bis. Valores genéricos de calidad de las a"
     ]
   ],
   "variabilidad": [
@@ -27195,6 +28011,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-13",
       "Artículo 13. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-64",
+      "Artículo 64."
     ]
   ],
   "valuable": [
@@ -27381,6 +28203,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title10",
       "art-127",
       "Artículo 127. Tramitación de las solicitudes de autoriz"
+    ],
+    [
+      "BOE-A-1996-4447",
+      "title3",
+      "art-46",
+      "Artículo 46. En el Régimen Especial de los Trabajadores"
     ]
   ],
   "variara": [
@@ -27747,6 +28575,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-180",
       "Artículo 180. Supervisión de la solvencia de grupo"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-148",
+      "Artículo 148."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-156",
+      "Artículo 156."
     ]
   ],
   "variedades": [
@@ -28313,6 +29153,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-5",
       "Artículo 5. Excepciones a la patentabilidad."
+    ],
+    [
+      "BOE-A-1985-17303",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1985-17303",
+      "title1",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "vapor": [
@@ -28453,6 +29305,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-10",
       "Artículo 10. Modificación de las Leyes 20/1991, de 7 de"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-205",
+      "Artículo 205."
     ]
   ],
   "variante": [
@@ -28575,6 +29433,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title25",
       "art-895",
       "Artículo 895."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title9",
+      "art-111",
+      "Artículo 111. Representante de colectivo."
     ]
   ],
   "valorarlos": [
@@ -28757,6 +29621,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-244-bis",
+      "Artículo 244 bis. Reservas hidrológicas. Concepto y tip"
     ]
   ],
   "vallado": [
@@ -28795,6 +29665,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones mínimas que deben reunir las ex"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-53",
+      "Artículo 53. Estudio previo de niveles de exposición ra"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title5",
+      "art-57",
+      "Artículo 57. Certificado de niveles de exposición radio"
     ]
   ],
   "valorizar": [
@@ -29907,6 +30789,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-25",
       "Artículo 25. Procedimiento general para la toma de mues"
+    ],
+    [
+      "BOE-A-2022-16586",
+      "title2",
+      "art-11",
+      "Artículo 11. Normas específicas sobre inversiones en ac"
     ]
   ],
   "vatios": [
@@ -29915,6 +30803,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-5",
       "Artículo 5. Evaluación de la significatividad de los mó"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-53",
+      "Artículo 53. Estudio previo de niveles de exposición ra"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title5",
+      "art-57",
+      "Artículo 57. Certificado de niveles de exposición radio"
     ]
   ],
   "valioso": [
@@ -29969,6 +30869,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-44",
       "Artículo 44. Cambio de suministrador."
+    ],
+    [
+      "BOE-A-2022-16586",
+      "title8",
+      "art-37",
+      "Artículo 37. Notificaciones de las organizaciones de pr"
     ]
   ],
   "validarlo": [
@@ -31035,6 +31941,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title20",
       "art-545",
       "Artículo 545."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-144",
+      "Artículo 144."
     ]
   ],
   "varaderos": [
@@ -31491,6 +32403,30 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-4",
       "Artículo 4. Créditos extraordinarios en el Ministerio d"
+    ],
+    [
+      "BOE-A-1979-30177",
+      "title1",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-1979-30177",
+      "title1",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-1979-30177",
+      "title1",
+      "art-9",
+      "Artículo 9."
+    ],
+    [
+      "BOE-A-1979-30177",
+      "title2",
+      "art-18",
+      "Artículo 18."
     ]
   ],
   "valija": [
@@ -31569,6 +32505,30 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title9",
       "art-29",
       "Artículo 29. Informes sobre planeamiento urbanístico y "
+    ],
+    [
+      "BOE-A-1979-30177",
+      "title1",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-1979-30177",
+      "title2",
+      "art-17",
+      "Artículo 17."
+    ],
+    [
+      "BOE-A-1979-30177",
+      "title3",
+      "art-36",
+      "Artículo 36."
+    ],
+    [
+      "BOE-A-1979-30177",
+      "title4",
+      "art-43",
+      "Artículo 43."
     ]
   ],
   "varela": [
@@ -31667,6 +32627,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title20",
       "art-575",
       "Artículo 575."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title3",
+      "art-9-bis",
+      "Artículo 9 bis. Limitaciones a los usos en la zona de f"
     ]
   ],
   "valiosa": [
@@ -32137,6 +33103,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-7",
       "Artículo 7. Otras enfermedades."
+    ],
+    [
+      "BOE-A-2022-17476",
+      "title1",
+      "art-3",
+      "Artículo 3. Tipos de Intervenciones subvencionables."
+    ],
+    [
+      "BOE-A-2022-17476",
+      "title2",
+      "art-5",
+      "Artículo 5. Financiación de los tipos de intervención e"
     ]
   ],
   "vasijas": [
@@ -32211,6 +33189,62 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ]
+  ],
+  "valgan": [
+    [
+      "BOE-A-1996-8930",
+      "title17",
+      "art-139",
+      "Artículo 139. Cese de la actividad ilícita."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title17",
+      "art-141",
+      "Artículo 141. Medidas cautelares."
+    ]
+  ],
+  "vaguadas": [
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-240-bis",
+      "Artículo 240 bis. Inventario de cauces públicos y lagos"
+    ]
+  ],
+  "vatio": [
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-51",
+      "Artículo 51. Procedimiento simplificado para aprobación"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title5",
+      "art-54",
+      "Artículo 54. Autorización para la puesta en servicio de"
+    ]
+  ],
+  "valdes": [
+    [
+      "BOE-A-1992-23429",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-1992-23429",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-1992-23429",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ]
 };

@@ -4311,6 +4311,96 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title5",
       "art-87",
       "Artículo 87. Modificación del Real Decreto-ley 7/2000, "
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title21",
+      "art-193",
+      "Artículo 193. Comisión de Propiedad Intelectual: compos"
+    ],
+    [
+      "BOE-A-2009-20160",
+      "title2",
+      "art-8",
+      "Artículo 8. De las vocalías."
+    ],
+    [
+      "BOE-A-2018-17605",
+      "title3",
+      "art-8",
+      "Artículo 8. Comisión de control y seguimiento del cumpl"
+    ],
+    [
+      "BOE-A-2006-625",
+      "title2",
+      "art-10",
+      "Artículo 10. Funciones de los vocales."
+    ],
+    [
+      "BOE-A-2006-625",
+      "title2",
+      "art-11",
+      "Artículo 11. Suplencia y duración del mandato de los vo"
+    ],
+    [
+      "BOE-A-2021-9176",
+      "title4",
+      "art-19",
+      "Artículo 19. Composición"
+    ],
+    [
+      "BOE-A-2023-2628",
+      "title4",
+      "art-12",
+      "Artículo 12. Nombramiento de vocales y Secretaría del C"
+    ],
+    [
+      "BOE-A-2023-2628",
+      "title4",
+      "art-14",
+      "Artículo 14. Funcionamiento del Consejo Rector."
+    ],
+    [
+      "BOE-A-2023-2628",
+      "title4",
+      "art-16",
+      "Artículo 16. Comisiones delegadas."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-216",
+      "Artículo 216."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-217",
+      "Artículo 217."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-219",
+      "Artículo 219."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-222",
+      "Artículo 222."
+    ],
+    [
+      "BOE-A-1991-6824",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
+    ],
+    [
+      "BOE-A-2008-3868",
+      "title1",
+      "art-9",
+      "Artículo 9. Vocales."
     ]
   ],
   "vocales": [
@@ -9315,6 +9405,60 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-18",
       "Artículo 18. Obligaciones de los titulares de las insta"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-167",
+      "Artículo 167. Obligaciones de los usuarios."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-171",
+      "Artículo 171. Capacidad para tramitar autorizaciones mu"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-179",
+      "Artículo 179. Recaudación y facturación."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-184",
+      "Artículo 184. Exactitud de la información sobre los rep"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title22",
+      "art-197",
+      "Artículo 197. Límites a la propiedad intelectual y medi"
+    ],
+    [
+      "BOE-A-1991-7354",
+      "title3",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title9",
+      "art-55",
+      "Artículo 55. Recursos económicos."
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title5",
+      "art-89",
+      "Artículo 89. Rendición de información."
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title5",
+      "art-101",
+      "Artículo 101. Criterios de las actuaciones de inspecció"
     ]
   ],
   "votacion": [
@@ -10495,6 +10639,66 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-35",
       "Artículo 35. Presidencia."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-183",
+      "Artículo 183. Información facilitada previa solicitud."
+    ],
+    [
+      "BOE-A-2009-20160",
+      "title2",
+      "art-5",
+      "Artículo 5. De la presidencia."
+    ],
+    [
+      "BOE-A-2007-17281",
+      "title2",
+      "art-5",
+      "Artículo 5. Presidencia."
+    ],
+    [
+      "BOE-A-2006-625",
+      "title2",
+      "art-5",
+      "Artículo 5. De la presidencia."
+    ],
+    [
+      "BOE-A-2006-625",
+      "title2",
+      "art-10",
+      "Artículo 10. Funciones de los vocales."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-201",
+      "Artículo 201. Constitución de la Comunidad de usuarios."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-218",
+      "Artículo 218. La Junta General."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-221",
+      "Artículo 221."
+    ],
+    [
+      "BOE-A-2015-12301",
+      "title2",
+      "art-3",
+      "Artículo 3. Composición, organización y funcionamiento "
+    ],
+    [
+      "BOE-A-2008-3868",
+      "title1",
+      "art-14",
+      "Artículo 14. Actas del Consejo y de la Comisión Permane"
     ]
   ],
   "voten": [
@@ -10963,6 +11167,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title6",
       "art-51",
       "Artículo 51. Escrutinio. Proclamación de los resultados"
+    ],
+    [
+      "BOE-A-1991-6824",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ],
   "vote": [
@@ -11049,6 +11259,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title6",
       "art-112",
       "Artículo 112"
+    ],
+    [
+      "BOE-A-1982-15030",
+      "title3",
+      "art-24",
+      "Artículo 24."
     ]
   ],
   "votada": [
@@ -11135,6 +11351,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title6",
       "art-51",
       "Artículo 51. Escrutinio. Proclamación de los resultados"
+    ],
+    [
+      "BOE-A-1982-15030",
+      "title3",
+      "art-24",
+      "Artículo 24."
+    ],
+    [
+      "BOE-A-1991-6824",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ],
   "voluntariado": [
@@ -11479,6 +11707,30 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-12",
       "Artículo 12. Prevención y sensibilización en el ámbito "
+    ],
+    [
+      "BOE-A-2015-10922",
+      "title2",
+      "art-4",
+      "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2015-10922",
+      "title4",
+      "art-7",
+      "Artículo 7. Programa de impulso de las entidades del Te"
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title3",
+      "art-5",
+      "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title5",
+      "art-20",
+      "Artículo 20. Dirección de Alianzas para el Desarrollo S"
     ]
   ],
   "vocalias": [
@@ -11961,6 +12213,132 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title6",
       "art-51",
       "Artículo 51. Escrutinio. Proclamación de los resultados"
+    ],
+    [
+      "BOE-A-2009-20160",
+      "title2",
+      "art-4",
+      "Artículo 4. Composición."
+    ],
+    [
+      "BOE-A-2009-20160",
+      "title2",
+      "art-5",
+      "Artículo 5. De la presidencia."
+    ],
+    [
+      "BOE-A-2009-20160",
+      "title2",
+      "art-6",
+      "Artículo 6. De las vicepresidencias."
+    ],
+    [
+      "BOE-A-2009-20160",
+      "title2",
+      "art-7",
+      "Artículo 7. De la secretaría."
+    ],
+    [
+      "BOE-A-2009-20160",
+      "title2",
+      "art-8",
+      "Artículo 8. De las vocalías."
+    ],
+    [
+      "BOE-A-2009-20160",
+      "title2",
+      "art-9",
+      "Artículo 9. Procedimiento de elección y duración del ma"
+    ],
+    [
+      "BOE-A-2009-20160",
+      "title3",
+      "art-10",
+      "Artículo 10. Pleno."
+    ],
+    [
+      "BOE-A-2009-20160",
+      "title3",
+      "art-12",
+      "Artículo 12. Comisión permanente."
+    ],
+    [
+      "BOE-A-2009-20890",
+      "title1",
+      "art-3",
+      "Artículo 3. Composición."
+    ],
+    [
+      "BOE-A-2009-20890",
+      "title1",
+      "art-5",
+      "Artículo 5. Vicepresidencias."
+    ],
+    [
+      "BOE-A-2009-20890",
+      "title1",
+      "art-6",
+      "Artículo 6. Vocales y personas asesoras expertas."
+    ],
+    [
+      "BOE-A-2009-20890",
+      "title1",
+      "art-10",
+      "Artículo 10. Comisión Permanente."
+    ],
+    [
+      "BOE-A-2009-20890",
+      "title1",
+      "art-16",
+      "Artículo 16. Duración del mandato."
+    ],
+    [
+      "BOE-A-2009-20890",
+      "title1",
+      "art-17",
+      "Artículo 17. Renovación del Consejo."
+    ],
+    [
+      "BOE-A-2009-20890",
+      "title1",
+      "art-18",
+      "Artículo 18. Cese de miembros del Consejo."
+    ],
+    [
+      "BOE-A-2007-17281",
+      "title2",
+      "art-4",
+      "Artículo 4. Composición del Consejo."
+    ],
+    [
+      "BOE-A-2007-17281",
+      "title3",
+      "art-13",
+      "Artículo 13. Composición, funcionamiento y funciones de"
+    ],
+    [
+      "BOE-A-2006-625",
+      "title2",
+      "art-4",
+      "Artículo 4. Composición."
+    ],
+    [
+      "BOE-A-2023-2628",
+      "title4",
+      "art-12",
+      "Artículo 12. Nombramiento de vocales y Secretaría del C"
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title5",
+      "art-11",
+      "Artículo 11. El Consejo Rector."
+    ],
+    [
+      "BOE-A-2008-3868",
+      "title1",
+      "art-5",
+      "Artículo 5. Composición y nombramiento."
     ]
   ],
   "vocabulario": [
@@ -12073,6 +12451,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-6",
       "Artículo 6. Objeto."
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title2",
+      "art-8",
+      "Artículo 8. Definiciones."
     ]
   ],
   "volcanicas": [
@@ -12245,6 +12629,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title7",
       "art-30",
       "Artículo 30. Cooperación financiera."
+    ],
+    [
+      "BOE-A-2015-12301",
+      "title3",
+      "art-4",
+      "Artículo 4. Principios rectores."
     ]
   ],
   "volado": [
@@ -12973,6 +13363,36 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title8",
       "art-79",
       "Artículo 79. Inscripción en el Registro de Patentes."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title21",
+      "art-195",
+      "Artículo 195. Función de salvaguarda de los derechos en"
+    ],
+    [
+      "BOE-A-2023-10054",
+      "title3",
+      "art-12",
+      "Artículo 12. Facturación de peajes, cargos y energía."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-218",
+      "Artículo 218. La Junta General."
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title5",
+      "art-11",
+      "Artículo 11. El Consejo Rector."
+    ],
+    [
+      "BOE-A-2008-3868",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones y ámbito."
     ]
   ],
   "volante": [
@@ -13115,6 +13535,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title6",
       "art-50",
       "Artículo 50. Votación."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-160",
+      "Artículo 160. Asamblea general."
+    ],
+    [
+      "BOE-A-1991-6824",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ],
   "votarse": [
@@ -13367,6 +13799,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title6",
       "art-50",
       "Artículo 50. Votación."
+    ],
+    [
+      "BOE-A-1991-6824",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ],
   "volantes": [
@@ -14203,6 +14641,108 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title5",
       "art-89",
       "Artículo 89. Modificación de la Ley 52/1980, de 16 de o"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title4",
+      "art-29",
+      "Artículo 29. Obras publicadas por partes."
+    ],
+    [
+      "BOE-A-2022-16586",
+      "title2",
+      "art-12",
+      "Artículo 12. Normas específicas para los tipos de inter"
+    ],
+    [
+      "BOE-A-2022-16586",
+      "title3",
+      "art-20",
+      "Artículo 20. Notificación del importe anual previsto."
+    ],
+    [
+      "BOE-A-2018-5890",
+      "title2",
+      "art-4",
+      "Artículo 4. Requisitos de información en relación con l"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-171",
+      "Artículo 171. Procedimiento para la declaración de una "
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-171-bis",
+      "Artículo 171 bis. Contenido del programa de actuación d"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-188",
+      "Artículo 188."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-193",
+      "Artículo 193. Características del aprovechamiento y det"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-255",
+      "Artículo 255. Normas generales sobre entidades colabora"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-259-quinquies",
+      "Artículo 259 quinquies. Plan integral de gestión del si"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title6",
+      "art-292",
+      "Artículo 292. Importe para vertidos no autorizados."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title7",
+      "art-315",
+      "Artículo 315. Infracciones administrativas leves."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title7",
+      "art-316",
+      "Artículo 316. Infracciones administrativas menos graves"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title7",
+      "art-326-bis",
+      "Artículo 326 bis. Valoración de daños al dominio públic"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title8",
+      "art-343",
+      "Artículo 343. Cesión de derechos."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title8",
+      "art-355",
+      "Artículo 355. La oferta pública de adquisición de derec"
+    ],
+    [
+      "BOE-A-2025-5409",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "volatilidad": [
@@ -14511,6 +15051,30 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-100",
       "Artículo 100. Devolución del impuesto."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-193",
+      "Artículo 193. Características del aprovechamiento y det"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title7",
+      "art-315",
+      "Artículo 315. Infracciones administrativas leves."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title7",
+      "art-316",
+      "Artículo 316. Infracciones administrativas menos graves"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title7",
+      "art-326-bis",
+      "Artículo 326 bis. Valoración de daños al dominio públic"
     ]
   ],
   "vocalia": [
@@ -14633,6 +15197,42 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-29",
       "Artículo 29. Composición."
+    ],
+    [
+      "BOE-A-2009-20160",
+      "title2",
+      "art-9",
+      "Artículo 9. Procedimiento de elección y duración del ma"
+    ],
+    [
+      "BOE-A-2009-20890",
+      "title1",
+      "art-6",
+      "Artículo 6. Vocales y personas asesoras expertas."
+    ],
+    [
+      "BOE-A-2009-20890",
+      "title1",
+      "art-18",
+      "Artículo 18. Cese de miembros del Consejo."
+    ],
+    [
+      "BOE-A-2007-17281",
+      "title2",
+      "art-4",
+      "Artículo 4. Composición del Consejo."
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title5",
+      "art-14",
+      "Artículo 14. La Comisión de control."
+    ],
+    [
+      "BOE-A-2008-3868",
+      "title1",
+      "art-5",
+      "Artículo 5. Composición y nombramiento."
     ]
   ],
   "voluminosos": [
@@ -14761,6 +15361,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-116",
       "Artículo 116. Porcentajes de pérdidas admisibles en los"
+    ],
+    [
+      "BOE-A-2025-5409",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "voltio": [
@@ -15163,6 +15769,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title6",
       "art-137",
       "Artículo 137. Revisión de los mecanismos de vigilancia "
+    ],
+    [
+      "BOE-A-2018-5890",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "volumetria": [
@@ -15297,6 +15909,14 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ]
+  ],
+  "volcada": [
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-242",
+      "Artículo 242. Instrucción del procedimiento de apeo y d"
     ]
   ]
 };

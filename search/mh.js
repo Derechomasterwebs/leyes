@@ -49,6 +49,18 @@ window.BOE_SEARCH_SHARDS["mh"] = {
       "title6",
       "art-87",
       "Artículo 87. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2025-6004",
+      "title1",
+      "art-1-2",
+      "Artículo 1. Banda de frecuencias."
+    ],
+    [
+      "BOE-A-2025-6004",
+      "title1",
+      "art-2-2",
+      "Artículo 2. Múltiples digitales."
     ]
   ],
   "mhb": [

@@ -619,6 +619,42 @@ window.BOE_SEARCH_SHARDS["um"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-2020-17340",
+      "title4",
+      "art-69",
+      "Artículo 69. Ejecución del Plan de Recuperación, Transf"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-49-quinquies",
+      "Artículo 49 quinquies. Control y seguimiento del régime"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-240-bis",
+      "Artículo 240 bis. Inventario de cauces públicos y lagos"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-259-quater",
+      "Artículo 259 quater. Requisitos de los vertidos por des"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-259-quinquies",
+      "Artículo 259 quinquies. Plan integral de gestión del si"
+    ],
+    [
+      "BOE-A-2025-5409",
+      "title3",
+      "art-8",
+      "Artículo 8. Modulaciones en vehículos pesados."
     ]
   ],
   "umbral": [
@@ -1209,6 +1245,30 @@ window.BOE_SEARCH_SHARDS["um"] = {
       "title1",
       "art-2",
       "Artículo 2. Exclusiones."
+    ],
+    [
+      "BOE-A-2020-17340",
+      "title4",
+      "art-52",
+      "Artículo 52. Procedimiento abierto simplificado ordinar"
+    ],
+    [
+      "BOE-A-2020-17340",
+      "title4",
+      "art-63",
+      "Artículo 63. Justificación de la aplicación de las subv"
+    ],
+    [
+      "BOE-A-2020-17340",
+      "title4",
+      "art-65",
+      "Artículo 65. Concesión de incentivos regionales."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-249",
+      "Artículo 249. Resolución."
     ]
   ],
   "umts": [

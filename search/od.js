@@ -195,6 +195,48 @@ window.BOE_SEARCH_SHARDS["od"] = {
       "title3",
       "art-14",
       "Artículo 14. Dirección de prevención, estudios y estadí"
+    ],
+    [
+      "BOE-A-2022-11589",
+      "title2",
+      "art-12",
+      "Artículo 12. Derecho a la igualdad de trato, a la no di"
+    ],
+    [
+      "BOE-A-2022-11589",
+      "title2",
+      "art-14",
+      "Artículo 14. Derecho a la igualdad de trato y no discri"
+    ],
+    [
+      "BOE-A-2022-11589",
+      "title3",
+      "art-32",
+      "Artículo 32. Del Ministerio Fiscal."
+    ],
+    [
+      "BOE-A-2022-11589",
+      "title3",
+      "art-33",
+      "Artículo 33. Promoción del derecho a la igualdad de tra"
+    ],
+    [
+      "BOE-A-2022-11589",
+      "title3",
+      "art-36",
+      "Artículo 36. Estadísticas y estudios."
+    ],
+    [
+      "BOE-A-2022-11589",
+      "title6",
+      "art-53",
+      "Artículo 53. Información, atención y medidas de apoyo a"
+    ],
+    [
+      "BOE-A-2022-11589",
+      "title6",
+      "art-54",
+      "Artículo 54. Campañas y apoyo a las organizaciones de v"
     ]
   ],
   "odontologo": [

@@ -2207,6 +2207,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-5",
       "Artículo 5. Excepciones a la patentabilidad."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-251",
+      "Artículo 251. Condicionado de las autorizaciones de ver"
     ]
   ],
   "bilateral": [
@@ -2635,6 +2641,72 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-19",
       "Artículo 19. Investigaciones de las instituciones de la"
+    ],
+    [
+      "BOE-A-2024-10237",
+      "title1",
+      "art-11",
+      "Artículo 11. Secretaría General Técnica."
+    ],
+    [
+      "BOE-A-1982-15030",
+      "title5",
+      "art-46",
+      "Artículo 46."
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title3",
+      "art-5",
+      "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title3",
+      "art-6",
+      "Artículo 6. Modalidades e instrumentos de actuación."
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title5",
+      "art-17",
+      "Artículo 17. Dirección de Cooperación Sectorial, Europe"
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title5",
+      "art-18",
+      "Artículo 18. Dirección de Cooperación con América Latin"
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title5",
+      "art-19",
+      "Artículo 19. Dirección de Cooperación con África, Mundo"
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title5",
+      "art-20",
+      "Artículo 20. Dirección de Alianzas para el Desarrollo S"
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title5",
+      "art-21",
+      "Artículo 21. Dirección de Relaciones Culturales y Cient"
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title5",
+      "art-23",
+      "Artículo 23. Dirección de Cooperación Financiera y Gere"
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title5",
+      "art-26",
+      "Artículo 26. Subdirección de Estrategia, Seguimiento y "
     ]
   ],
   "biodiversidad": [
@@ -3483,6 +3555,48 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title8",
       "art-46",
       "Artículo 46. Ayudas a la Comunidad Autónoma de Canarias"
+    ],
+    [
+      "BOE-A-2022-16586",
+      "title2",
+      "art-4",
+      "Artículo 4. Objetivos y tipos de intervención."
+    ],
+    [
+      "BOE-A-2017-6015",
+      "title3",
+      "art-18",
+      "Artículo 18. Actividades y funciones para las que podrá"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-77-bis",
+      "Artículo 77 bis. Retirada de especies exóticas invasora"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-244-septies",
+      "Artículo 244 septies. Estrategia Nacional de Restauraci"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-259-quinquies",
+      "Artículo 259 quinquies. Plan integral de gestión del si"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-276",
+      "Artículo 276. Coordinación con el Inventario Español de"
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title4",
+      "art-8",
+      "Artículo 8. Principios."
     ]
   ],
   "biomasa": [
@@ -3803,6 +3917,36 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-2015-13208",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos de venta o consumo de biocarburan"
+    ],
+    [
+      "BOE-A-2021-9176",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-49-bis",
+      "Artículo 49 bis. Orden de preferencia de usos privativo"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-52",
+      "Artículo 52. Declaración responsable en usos que no exc"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-78-bis",
+      "Artículo 78 bis. Declaración Responsable para actividad"
     ]
   ],
   "biologica": [
@@ -4491,6 +4635,36 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-30",
       "Artículo 30. Competencias."
+    ],
+    [
+      "BOE-A-2024-6087",
+      "title1",
+      "art-1",
+      "Artículo 1. Organización general del departamento."
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title3",
+      "art-5",
+      "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title5",
+      "art-18",
+      "Artículo 18. Dirección de Cooperación con América Latin"
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title5",
+      "art-19",
+      "Artículo 19. Dirección de Cooperación con África, Mundo"
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title5",
+      "art-23",
+      "Artículo 23. Dirección de Cooperación Financiera y Gere"
     ]
   ],
   "biologicas": [
@@ -4763,6 +4937,24 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-49",
       "Artículo 49. Rectificación de errores."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-77-bis",
+      "Artículo 77 bis. Retirada de especies exóticas invasora"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-277",
+      "Artículo 277. Información sobre las zonas húmedas de do"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-281",
+      "Artículo 281."
     ]
   ],
   "billete": [
@@ -5151,6 +5343,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-72",
       "Artículo 72. Modificación de la Ley 46/1998, de 17 de d"
+    ],
+    [
+      "BOE-A-2023-2628",
+      "title3",
+      "art-4",
+      "Artículo 4. Funciones y competencias."
     ]
   ],
   "bienal": [
@@ -5327,6 +5525,36 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title7",
       "art-27",
       "Artículo 27. Suspensiones de pagos."
+    ],
+    [
+      "BOE-A-2018-17605",
+      "title2",
+      "art-6",
+      "Artículo 6. Marco de prestación del servicio público de"
+    ],
+    [
+      "BOE-A-2018-17605",
+      "title2",
+      "art-7",
+      "Artículo 7. Contabilidad y auditoría."
+    ],
+    [
+      "BOE-A-2022-17476",
+      "title3",
+      "art-15",
+      "Artículo 15. Deber de información y seguimiento de indi"
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title3",
+      "art-30",
+      "Artículo 30. Convocatoria y tribunal."
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title3",
+      "art-31",
+      "Artículo 31. Autorización de auditores de cuentas de ot"
     ]
   ],
   "biblioteca": [
@@ -5605,6 +5833,24 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-31",
       "Artículo 31. Reivindicación de la prioridad."
+    ],
+    [
+      "BOE-A-2024-6087",
+      "title1",
+      "art-1",
+      "Artículo 1. Organización general del departamento."
+    ],
+    [
+      "BOE-A-2024-6087",
+      "title1",
+      "art-7",
+      "Artículo 7. Secretaría General Técnica."
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title5",
+      "art-21",
+      "Artículo 21. Dirección de Relaciones Culturales y Cient"
     ]
   ],
   "bibliotecas": [
@@ -6075,6 +6321,66 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title7",
       "art-82",
       "Artículo 82."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title4",
+      "art-37",
+      "Artículo 37. Reproducción, préstamo y consulta de obras"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title4",
+      "art-37-bis",
+      "Artículo 37 bis. Obras huérfanas."
+    ],
+    [
+      "BOE-A-1979-30177",
+      "title2",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-2024-10237",
+      "title1",
+      "art-10",
+      "Artículo 10. Subsecretaría de Inclusión, Seguridad Soci"
+    ],
+    [
+      "BOE-A-2024-6087",
+      "title1",
+      "art-1",
+      "Artículo 1. Organización general del departamento."
+    ],
+    [
+      "BOE-A-2024-6087",
+      "title1",
+      "art-2",
+      "Artículo 2. Secretaría de Estado de Cultura."
+    ],
+    [
+      "BOE-A-2024-6087",
+      "title1",
+      "art-3",
+      "Artículo 3. Dirección General del Libro, del Cómic y de"
+    ],
+    [
+      "BOE-A-2021-9176",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1982-15030",
+      "title2",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-1982-15030",
+      "title2",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "biotica": [
@@ -7123,6 +7429,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title13",
       "art-123",
       "Artículo 123. Cuantía y particularidades que afectan al"
+    ],
+    [
+      "BOE-A-2024-6087",
+      "title1",
+      "art-3",
+      "Artículo 3. Dirección General del Libro, del Cómic y de"
+    ],
+    [
+      "BOE-A-2024-6087",
+      "title1",
+      "art-5",
+      "Artículo 5. Dirección General de Patrimonio Cultural y "
     ]
   ],
   "bibliograficos": [
@@ -7611,6 +7929,48 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-2018-5890",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2018-5890",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2018-5890",
+      "title2",
+      "art-4",
+      "Artículo 4. Requisitos de información en relación con l"
+    ],
+    [
+      "BOE-A-2018-5890",
+      "title2",
+      "art-6",
+      "Artículo 6. Combustibles y energía suministrados en el "
+    ],
+    [
+      "BOE-A-2015-13208",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2015-13208",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos de venta o consumo de biocarburan"
+    ],
+    [
+      "BOE-A-2015-13208",
+      "title1",
+      "art-3",
+      "Artículo 3. Sujetos obligados a acreditar el cumplimien"
     ]
   ],
   "bingo": [
@@ -7833,6 +8193,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-45",
       "Artículo 45. Iniciativa sectorial de investigación en s"
+    ],
+    [
+      "BOE-A-2022-21739",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación y definiciones."
     ]
   ],
   "bim": [
@@ -8349,6 +8715,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-4",
       "Artículo 4. Invenciones patentables."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-234",
+      "Artículo 234."
     ]
   ],
   "bibliografia": [
@@ -8383,6 +8755,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines y funciones."
+    ],
+    [
+      "BOE-A-2024-6087",
+      "title1",
+      "art-3",
+      "Artículo 3. Dirección General del Libro, del Cómic y de"
     ]
   ],
   "bibliotecarias": [
@@ -9051,6 +9429,24 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-2018-5890",
+      "title2",
+      "art-5",
+      "Artículo 5. Sujetos obligados a la remisión de informac"
+    ],
+    [
+      "BOE-A-2015-13208",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos de venta o consumo de biocarburan"
+    ],
+    [
+      "BOE-A-2021-9176",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "biodegradable": [
@@ -9177,6 +9573,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-2018-5890",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "biocombustible": [
@@ -9293,6 +9695,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-11",
       "Artículo 11. Facturación de los cargos unitarios."
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title5",
+      "art-12",
+      "Artículo 12. La Comisión Permanente."
     ]
   ],
   "bimestre": [
@@ -9555,6 +9963,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-28",
       "Artículo 28. Biorresiduos."
+    ],
+    [
+      "BOE-A-2022-16586",
+      "title2",
+      "art-9",
+      "Artículo 9. Normas específicas relativas a las interven"
+    ],
+    [
+      "BOE-A-2022-16586",
+      "title2",
+      "art-10",
+      "Artículo 10. Normas específicas relativas al tipo de in"
     ]
   ],
   "bioproteccion": [
@@ -10217,6 +10637,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-29",
       "Artículo 29. Procedimientos específicos de la intervenc"
+    ],
+    [
+      "BOE-A-2018-17605",
+      "title2",
+      "art-6",
+      "Artículo 6. Marco de prestación del servicio público de"
     ]
   ],
   "biografia": [
@@ -10575,6 +11001,24 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title6",
       "art-36",
       "Artículo 36. Acreditación de la verificación de las car"
+    ],
+    [
+      "BOE-A-2018-5890",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2018-5890",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-13208",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos de venta o consumo de biocarburan"
     ]
   ],
   "bimestralmente": [
@@ -10583,6 +11027,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-52",
       "Artículo 52. Facturación del suministro a tarifas."
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-51",
+      "Artículo 51. Procedimiento simplificado para aprobación"
     ]
   ],
   "bimestrales": [
@@ -11227,6 +11677,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title13",
       "art-50",
       "Artículo 50. El Pleno."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-155",
+      "Artículo 155. Competencias de las Administraciones Públ"
     ]
   ],
   "bizkaia": [
@@ -11485,6 +11941,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-6",
       "Artículo 6. Ingredientes autorizados."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title2",
+      "art-1-bis",
+      "Artículo 1 bis. Definiciones."
     ]
   ],
   "bioacumule": [
@@ -12059,6 +12521,46 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-92",
       "Artículo 92. Declaración de urgente ocupación de determ"
+    ]
+  ],
+  "binario": [
+    [
+      "BOE-A-2025-6004",
+      "title1",
+      "art-5",
+      "Artículo 5. Número de canales de televisión en cada múl"
+    ]
+  ],
+  "bicrucifera": [
+    [
+      "BOE-A-1979-30177",
+      "title1",
+      "art-5",
+      "Artículo 5."
+    ]
+  ],
+  "bituminosa": [
+    [
+      "BOE-A-2018-5890",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "bitumen": [
+    [
+      "BOE-A-2018-5890",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "binomia": [
+    [
+      "BOE-A-1986-10638",
+      "title6",
+      "art-308",
+      "Artículo 308."
     ]
   ]
 };

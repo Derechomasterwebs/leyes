@@ -2409,6 +2409,36 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title2",
       "art-4",
       "Artículo 4. Invenciones patentables."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title7",
+      "art-88",
+      "Artículo 88. Presunción de cesión en exclusiva y límite"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title12",
+      "art-126",
+      "Artículo 126. Derechos exclusivos."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-191",
+      "Artículo 191. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-124",
+      "Artículo 124."
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title4",
+      "art-57",
+      "Artículo 57. Relaciones con posibles efectos o influenc"
     ]
   ],
   "aisladas": [
@@ -2681,6 +2711,24 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title2",
       "art-2",
       "Artículo 2. Identificación de los títulos de Técnico De"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title4",
+      "art-32",
+      "Artículo 32. Citas y reseñas e ilustración con fines ed"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-122",
+      "Artículo 122."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-125",
+      "Artículo 125."
     ]
   ],
   "aislando": [
@@ -3059,6 +3107,18 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title1",
       "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
       "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title4",
+      "art-32",
+      "Artículo 32. Citas y reseñas e ilustración con fines ed"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-253",
+      "Artículo 253. Declaración de vertido simplificada de nú"
     ]
   ],
   "aires": [
@@ -3205,6 +3265,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title3",
       "art-25",
       "Artículo 25. Grupos y subgrupos en la clasificación de "
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-180",
+      "Artículo 180. Condiciones que se imponen en la autoriza"
     ]
   ],
   "aireacion": [

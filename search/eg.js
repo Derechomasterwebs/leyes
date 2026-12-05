@@ -60,5 +60,13 @@ window.BOE_SEARCH_SHARDS["eg"] = {
       "art-13",
       "Artículo 13. Módulo económico de distribución de fondos"
     ]
+  ],
+  "egdpi": [
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-159",
+      "Artículo 159. Estatutos."
+    ]
   ]
 };

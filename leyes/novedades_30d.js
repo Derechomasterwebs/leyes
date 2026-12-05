@@ -1,9 +1,9 @@
 // Notificaciones de cambios normativos (últimos 30 días y vacatio legis próxima).
 window.BOE_NOVEDADES_30D = {
-  "generado": "2026-12-05T02:03:11.528481+00:00",
+  "generado": "2026-12-05T02:32:47.454168+00:00",
   "desde": "2026-11-05",
   "hasta": "2026-12-05",
-  "total": 88,
+  "total": 91,
   "items": [
     {
       "idBoe": "BOE-A-2026-24928",
@@ -328,6 +328,42 @@ window.BOE_NOVEDADES_30D = {
       "modificados": 0,
       "cambios": [],
       "indiceScript": "leyes/BOE-A-2022-22128/indice.js"
+    },
+    {
+      "idBoe": "BOE-A-2022-16586",
+      "titulo": "Real Decreto 857/2022, de 11 de octubre, por el que se regulan los fondos y programas operativos de las organizaciones de productores del sector de las frutas y hortalizas y de sus asociaciones en el marco de la intervención sectorial del Plan Estratégico de la Política Agrícola Común.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "tipo": "proxima_entrada_vigor",
+      "fecha": "2027-01-01",
+      "totalArticulos": 53,
+      "modificados": 0,
+      "cambios": [],
+      "indiceScript": "leyes/BOE-A-2022-16586/indice.js"
+    },
+    {
+      "idBoe": "BOE-A-2018-5890",
+      "titulo": "Real Decreto 235/2018, de 27 de abril, por el que se establecen métodos de cálculo y requisitos de información en relación con la intensidad de las emisiones de gases de efecto invernadero de los combustibles y la energía en el transporte; se modifica el Real Decreto 1597/2011, de 4 de noviembre, por el que se regulan los criterios de sostenibilidad de los biocarburantes y biolíquidos, el Sistema Nacional de Verificación de la Sostenibilidad y el doble valor de algunos biocarburantes a efectos de su cómputo; y se establece un objetivo indicativo de venta o consumo de biocarburantes avanzados.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "tipo": "proxima_entrada_vigor",
+      "fecha": "2027-01-01",
+      "totalArticulos": 6,
+      "modificados": 0,
+      "cambios": [],
+      "indiceScript": "leyes/BOE-A-2018-5890/indice.js"
+    },
+    {
+      "idBoe": "BOE-A-2015-13208",
+      "titulo": "Real Decreto 1085/2015, de 4 de diciembre, de fomento de los Biocarburantes.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "tipo": "proxima_entrada_vigor",
+      "fecha": "2027-01-01",
+      "totalArticulos": 3,
+      "modificados": 0,
+      "cambios": [],
+      "indiceScript": "leyes/BOE-A-2015-13208/indice.js"
     },
     {
       "idBoe": "BOE-A-2015-11724",

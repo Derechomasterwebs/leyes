@@ -1017,6 +1017,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title8",
       "art-26-2",
       "Artículo 26. Requisitos de los responsables de la march"
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title2",
+      "art-2",
+      "Artículo 2. Competencia y atribución de funciones."
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title9",
+      "art-96",
+      "Artículo 96. Facultades del personal de inspección del "
     ]
   ],
   "guias": [
@@ -1865,6 +1877,30 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title5",
       "art-86",
       "Artículo 86. Modificación de la Ley 11/1998, de 24 de a"
+    ],
+    [
+      "BOE-A-2021-9176",
+      "title2",
+      "art-4",
+      "Artículo 4. Documentos reconocidos para la certificació"
+    ],
+    [
+      "BOE-A-2021-9176",
+      "title2",
+      "art-4-bis",
+      "Artículo 4 bis. Requisitos para el ejercicio de la acti"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-170-bis",
+      "Artículo 170 bis. Construcción de captaciones de agua s"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-188-bis",
+      "Artículo 188 bis. Sellado de captaciones de agua subter"
     ]
   ],
   "guia": [
@@ -3733,6 +3769,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title10",
       "art-124",
       "Artículo 124. Tipos de expedientes de autorización de o"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-206",
+      "Artículo 206. Constitución de una Comunidad General."
     ]
   ],
   "guardadoras": [
@@ -5035,6 +5077,42 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-10",
       "Artículo 10. Deberes de los miembros."
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title4",
+      "art-120",
+      "Artículo 120. Celebración de subasta y adjudicación de "
+    ],
+    [
+      "BOE-A-2022-11589",
+      "title5",
+      "art-49",
+      "Artículo 49. Criterios de graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2015-8147",
+      "title2",
+      "art-28",
+      "Artículo 28. Organización interna."
+    ],
+    [
+      "BOE-A-2015-8147",
+      "title3",
+      "art-60",
+      "Artículo 60. Confidencialidad y deber de secreto."
+    ],
+    [
+      "BOE-A-2015-8147",
+      "title4",
+      "art-79",
+      "Artículo 79. Sanciones por infracciones cometidas por s"
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title4",
+      "art-41",
+      "Artículo 41. Aplicación de medidas de salvaguarda."
     ]
   ],
   "guarden": [
@@ -5475,6 +5553,30 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-5",
       "Artículo 5. Criterios y requisitos."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title4",
+      "art-31-ter",
+      "Artículo 31 ter. Accesibilidad para personas con discap"
+    ],
+    [
+      "BOE-A-2019-2364",
+      "title2",
+      "art-2",
+      "Artículo 2. Obtención, utilización y revelación lícitas"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-152",
+      "Artículo 152."
+    ],
+    [
+      "BOE-A-2015-12301",
+      "title7",
+      "art-23",
+      "Artículo 23. Instrucción del procedimiento."
     ]
   ],
   "gubernativas": [
@@ -5549,6 +5651,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title4",
       "art-82",
       "Art. 82."
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title4",
+      "art-102",
+      "Artículo 102. Embargo de los restantes bienes muebles y"
     ]
   ],
   "guarde": [
@@ -5719,6 +5827,24 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title5",
       "art-53",
       "Artículo 53. Restablecimiento de derechos."
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title8",
+      "art-50",
+      "Artículo 50. Contratación."
+    ],
+    [
+      "BOE-A-2015-12301",
+      "title4",
+      "art-11",
+      "Artículo 11. La solicitud de mediación."
+    ],
+    [
+      "BOE-A-2015-12301",
+      "title5",
+      "art-14",
+      "Artículo 14. La solicitud de arbitraje."
     ]
   ],
   "guie": [
@@ -6047,6 +6173,60 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-6",
       "Artículo 6. Red Nacional de la PAC."
+    ],
+    [
+      "BOE-A-2015-10922",
+      "title5",
+      "art-8",
+      "Artículo 8. Consejo Estatal de Organizaciones no Gubern"
+    ],
+    [
+      "BOE-A-2006-625",
+      "title2",
+      "art-8",
+      "Artículo 8. De los vocales."
+    ],
+    [
+      "BOE-A-2006-625",
+      "title2",
+      "art-9",
+      "Artículo 9. Designación de vocales en representación de"
+    ],
+    [
+      "BOE-A-2022-11589",
+      "title3",
+      "art-39",
+      "Artículo 39. Diálogo con las organizaciones no gubernam"
+    ],
+    [
+      "BOE-A-1980-23778",
+      "title1",
+      "articulo-quinto",
+      "Artículo quinto."
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title5",
+      "art-11",
+      "Artículo 11. El Consejo Rector."
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title5",
+      "art-15",
+      "Artículo 15. El Consejo Asesor."
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title5",
+      "art-16",
+      "Artículo 16. Estructura básica."
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title5",
+      "art-20",
+      "Artículo 20. Dirección de Alianzas para el Desarrollo S"
     ]
   ],
   "guerra": [
@@ -7115,6 +7295,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title4",
       "art-19",
       "Artículo 19. Examen CE de tipo."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title7",
+      "art-87",
+      "Artículo 87. Autores"
     ]
   ],
   "guarderia": [
@@ -7195,6 +7381,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title6",
       "art-61",
       "Artículo 61. Deducción por maternidad."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title7",
+      "art-328",
+      "Artículo 328. Inicio del procedimiento sancionador."
     ]
   ],
   "gubernamental": [
@@ -7277,6 +7469,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-10",
       "Artículo 10. Demarcaciones de los Juzgados Togados Mili"
+    ],
+    [
+      "BOE-A-1979-30177",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-1979-30177",
+      "title2",
+      "art-17",
+      "Artículo 17."
     ]
   ],
   "gubernativo": [
@@ -7713,6 +7917,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title5",
       "art-64",
       "Artículo 64. Facultad de someter a determinadas empresa"
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title5",
+      "art-9",
+      "Artículo 9. Órganos de gobierno."
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title6",
+      "art-37",
+      "Artículo 37. Transformación digital, agilidad y trabajo"
     ]
   ],
   "guiada": [
@@ -7947,6 +8163,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title8",
       "art-174",
       "Artículo 174."
+    ],
+    [
+      "BOE-A-1996-4447",
+      "title3",
+      "art-45",
+      "Artículo 45. En el Régimen Especial Agrario."
     ]
   ],
   "guinovart": [
@@ -7987,6 +8209,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1985-17303",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
     ]
   ],
   "guarderias": [
@@ -8031,6 +8259,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title6",
       "art-61",
       "Artículo 61. Deducción por maternidad."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-49-bis",
+      "Artículo 49 bis. Orden de preferencia de usos privativo"
     ]
   ],
   "guarismos": [
@@ -8069,6 +8303,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-25",
       "Artículo 25."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-192",
+      "Artículo 192. Contenido del Registro y código de identi"
     ]
   ],
   "guardarse": [
@@ -8113,6 +8353,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title33",
       "art-1687",
       "Artículo 1687."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-87",
+      "Artículo 87. Uso privativo de aguas subterráneas por di"
     ]
   ],
   "guardadas": [
@@ -8769,6 +9015,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title33",
       "art-1704",
       "Artículo 1704."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-191",
+      "Artículo 191. Características de la aplicación informát"
     ]
   ],
   "guardacostas": [
@@ -9555,6 +9807,14 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ]
+  ],
+  "guiando": [
+    [
+      "BOE-A-2024-25789",
+      "title6",
+      "art-39",
+      "Artículo 39. Gestión del conocimiento e innovación."
     ]
   ]
 };

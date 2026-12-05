@@ -4955,6 +4955,30 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title5",
       "art-72",
       "Artículo 72. Modificación de la Ley 46/1998, de 17 de d"
+    ],
+    [
+      "BOE-A-2025-5409",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2025-5409",
+      "title2",
+      "art-5",
+      "Artículo 5. Método de cálculo de los peajes."
+    ],
+    [
+      "BOE-A-2025-5409",
+      "title3",
+      "art-8",
+      "Artículo 8. Modulaciones en vehículos pesados."
+    ],
+    [
+      "BOE-A-2025-5409",
+      "title3",
+      "art-9",
+      "Artículo 9. Modulaciones en vehículos ligeros."
     ]
   ],
   "europa": [
@@ -5335,6 +5359,30 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title5",
       "art-26",
       "Artículo 26. Requisitos de acceso de los deportistas de"
+    ],
+    [
+      "BOE-A-2020-17340",
+      "title4",
+      "art-38",
+      "Artículo 38. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-2020-17340",
+      "title4",
+      "art-42",
+      "Artículo 42. Incorporaciones de crédito."
+    ],
+    [
+      "BOE-A-2020-17340",
+      "title4",
+      "art-43",
+      "Artículo 43. Flexibilización del calendario de cierre d"
+    ],
+    [
+      "BOE-A-2024-6087",
+      "title1",
+      "art-4",
+      "Artículo 4. Dirección General de Derechos Culturales."
     ]
   ],
   "euromediterranea": [
@@ -5679,6 +5727,12 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title1",
       "art-11",
       "Artículo 11. Estadística oficial."
+    ],
+    [
+      "BOE-A-2025-5409",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "eurocopa": [
@@ -5715,6 +5769,24 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title6",
       "art-13",
       "Artículo 13. Sistemas de explotación de recursos. Ámbit"
+    ],
+    [
+      "BOE-A-1979-30177",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-1979-30177",
+      "title1",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-1979-30177",
+      "title1",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "europe": [
@@ -5783,6 +5855,42 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ]
+  ],
+  "euskal": [
+    [
+      "BOE-A-1979-30177",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ]
+  ],
+  "euskera": [
+    [
+      "BOE-A-1979-30177",
+      "title1",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-1979-30177",
+      "title3",
+      "art-35",
+      "Artículo 35."
+    ],
+    [
+      "BOE-A-1980-23778",
+      "title1",
+      "articulo-octavo",
+      "Artículo octavo."
+    ]
+  ],
+  "euskaltzaindia": [
+    [
+      "BOE-A-1979-30177",
+      "title1",
+      "art-6",
+      "Artículo 6."
     ]
   ]
 };

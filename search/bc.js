@@ -67,6 +67,12 @@ window.BOE_SEARCH_SHARDS["bc"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-17476",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y régimen jurídico."
     ]
   ],
   "bcam8": [

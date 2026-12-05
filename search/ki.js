@@ -787,6 +787,12 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title8",
       "art-32-2",
       "Artículo 32. Participación de vehículos históricos. Com"
+    ],
+    [
+      "BOE-A-2023-10054",
+      "title1",
+      "art-3",
+      "Artículo 3. Red de distribución de energía eléctrica ce"
     ]
   ],
   "kilogramo": [
@@ -1077,6 +1083,12 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title5",
       "art-80",
       "Artículo 80. Modificación de la Ley 16/1987, de 30 de j"
+    ],
+    [
+      "BOE-A-2025-5409",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "kilotoneladas": [
@@ -1227,6 +1239,14 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title1",
       "art-14",
       "Artículo 14. Modificación del artículo 73 de la Ley 11/"
+    ]
+  ],
+  "kilovoltios": [
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-127",
+      "Artículo 127."
     ]
   ]
 };

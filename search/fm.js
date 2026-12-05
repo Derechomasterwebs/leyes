@@ -16,5 +16,19 @@ window.BOE_SEARCH_SHARDS["fm"] = {
       "art-23",
       "Artículo 23. Base liquidable en el almacenamiento centr"
     ]
+  ],
+  "fmnt": [
+    [
+      "BOE-A-2023-2628",
+      "title3",
+      "art-8",
+      "Artículo 8. Medidas de seguridad en el desarrollo de la"
+    ],
+    [
+      "BOE-A-2023-2628",
+      "title5",
+      "art-20",
+      "Artículo 20. Nombramiento, cese y estructura orgánica d"
+    ]
   ]
 };

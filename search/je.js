@@ -1293,6 +1293,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title3",
       "art-8",
       "Artículo 8. El Consejo Rector."
+    ],
+    [
+      "BOE-A-2022-16586",
+      "title5",
+      "art-23",
+      "Artículo 23. Especificidades de los tipos de programas "
     ]
   ],
   "jerarquica": [
@@ -1553,6 +1559,30 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title3",
       "art-7",
       "Artículo 7. Estructura orgánica de la Autoridad Indepen"
+    ],
+    [
+      "BOE-A-2007-17281",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza jurídica y adscripción."
+    ],
+    [
+      "BOE-A-2023-2628",
+      "title4",
+      "art-18",
+      "Artículo 18. Funciones de la persona titular de la Dire"
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title5",
+      "art-16",
+      "Artículo 16. Estructura básica."
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title4",
+      "art-43",
+      "Artículo 43. Desempeño de cargos."
     ]
   ],
   "jerarquicamente": [
@@ -1759,6 +1789,18 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title7",
       "art-80",
       "Artículo 80."
+    ],
+    [
+      "BOE-A-1996-4447",
+      "title2",
+      "art-4",
+      "Artículo 4. Competencia orgánica: reglas generales."
+    ],
+    [
+      "BOE-A-1980-23778",
+      "title1",
+      "articulo-octavo",
+      "Artículo octavo."
     ]
   ],
   "jerarquico": [
@@ -2121,6 +2163,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title6",
       "art-25",
       "Artículo 25. Lucha contra el fraude y conflicto de inte"
+    ],
+    [
+      "BOE-A-1996-4447",
+      "title2",
+      "art-4",
+      "Artículo 4. Competencia orgánica: reglas generales."
     ]
   ],
   "jefatura": [
@@ -4125,6 +4173,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title2",
       "art-25",
       "Artículo 25. Comprobación material de la inversión."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-195-quater",
+      "Artículo 195 quáter. Efectos jurídicos de la inscripció"
     ]
   ],
   "jefa": [
@@ -4387,6 +4441,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title2",
       "art-35",
       "Artículo 35. Pérdida de vigencia."
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title9",
+      "art-96",
+      "Artículo 96. Facultades del personal de inspección del "
     ]
   ],
   "jerez": [

@@ -24,5 +24,13 @@ window.BOE_SEARCH_SHARDS["32"] = {
       "art-30",
       "Artículo 30. Medidas organizativas en los centros docen"
     ]
+  ],
+  "32k": [
+    [
+      "BOE-A-2025-6004",
+      "title1",
+      "art-3-2",
+      "Artículo 3. Especificaciones técnicas de los transmisor"
+    ]
   ]
 };

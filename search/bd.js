@@ -55,6 +55,12 @@ window.BOE_SEARCH_SHARDS["bd"] = {
       "title3",
       "art-23",
       "Artículo 23. Solicitudes."
+    ],
+    [
+      "BOE-A-2020-17340",
+      "title4",
+      "art-46",
+      "Artículo 46. Seguimiento de los proyectos financiados a"
     ]
   ],
   "bda": [

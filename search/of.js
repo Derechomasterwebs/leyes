@@ -5801,6 +5801,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title8",
       "art-89",
       "Artículo 89. Obtención de licencias de pleno derecho."
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title2",
+      "art-35",
+      "Artículo 35. Procedimiento."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-116",
+      "Artículo 116. Resolución de la concesión."
     ]
   ],
   "oficiales": [
@@ -8923,6 +8935,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-9",
       "Artículo 9. Oficinas de información y atención al ciuda"
+    ],
+    [
+      "BOE-A-2018-10065",
+      "title1",
+      "art-2",
+      "Artículo 2. Actuaciones a desarrollar por las mutuas en"
+    ],
+    [
+      "BOE-A-2008-3868",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones y ámbito."
     ]
   ],
   "ofertados": [
@@ -10447,6 +10471,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-10",
       "Artículo 10. Modificación de las Leyes 20/1991, de 7 de"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title21",
+      "art-195",
+      "Artículo 195. Función de salvaguarda de los derechos en"
     ]
   ],
   "ofertan": [
@@ -10583,6 +10613,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-34",
       "Artículo 34. Derecho a la información."
+    ],
+    [
+      "BOE-A-2022-11589",
+      "title2",
+      "art-5",
+      "Artículo 5. Derechos a la información y al asesoramient"
     ]
   ],
   "ofertadas": [
@@ -10861,6 +10897,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title13",
       "art-119",
       "Artículo 119. Efectos de la evaluación del desempeño."
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title4",
+      "art-120",
+      "Artículo 120. Celebración de subasta y adjudicación de "
     ]
   ],
   "ofertada": [
@@ -11539,6 +11581,36 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title29",
       "art-1505",
       "Artículo 1505."
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title2",
+      "art-20",
+      "Artículo 20. Pago por consignación."
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title2",
+      "art-49",
+      "Artículo 49. Conflicto de procedimientos y concurrencia"
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title4",
+      "art-97",
+      "Artículo 97. Embargo de créditos y derechos realizables"
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title4",
+      "art-120",
+      "Artículo 120. Celebración de subasta y adjudicación de "
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-135",
+      "Artículo 135."
     ]
   ],
   "ofensas": [
@@ -12185,6 +12257,30 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title6",
       "art-60",
       "Artículo 60. Prohibición de explotación indirecta de la"
+    ],
+    [
+      "BOE-A-1996-4447",
+      "title4",
+      "art-51",
+      "Artículo 51. Libro de Matrícula."
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title4",
+      "art-123-bis",
+      "Artículo 123 bis. Enajenación mediante adjudicación dir"
+    ],
+    [
+      "BOE-A-2022-16586",
+      "title2",
+      "art-12",
+      "Artículo 12. Normas específicas para los tipos de inter"
+    ],
+    [
+      "BOE-A-2025-5409",
+      "title3",
+      "art-10",
+      "Artículo 10. Otras modulaciones."
     ]
   ],
   "ofrecida": [
@@ -12463,6 +12559,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title21",
+      "art-195",
+      "Artículo 195. Función de salvaguarda de los derechos en"
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title4",
+      "art-120",
+      "Artículo 120. Celebración de subasta y adjudicación de "
     ]
   ],
   "ofrecen": [
@@ -12849,6 +12957,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title15",
       "art-176",
       "Artículo 176. Agentes de la Propiedad Industrial."
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title4",
+      "art-107",
+      "Artículo 107. Lugares para el depósito."
+    ],
+    [
+      "BOE-A-2020-4554",
+      "title2",
+      "art-7",
+      "Artículo 7. Condiciones básicas de la aceptación en rea"
+    ],
+    [
+      "BOE-A-2015-8147",
+      "title2",
+      "art-5",
+      "Artículo 5. Informe de auditoría de cuentas anuales."
     ]
   ],
   "oferentes": [
@@ -13153,6 +13279,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title8",
       "art-31",
       "Artículo 31. Funciones de las autoridades regionales de"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-163",
+      "Artículo 163. Concesión de autorizaciones no exclusivas"
     ]
   ],
   "ofertado": [
@@ -13341,6 +13473,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-35",
       "Artículo 35. Reglas generales para la provisión de expe"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title4",
+      "art-32",
+      "Artículo 32. Citas y reseñas e ilustración con fines ed"
     ]
   ],
   "ofreceran": [
@@ -13547,6 +13685,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-9",
       "Artículo 9. Organismos pagadores."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-179",
+      "Artículo 179. Recaudación y facturación."
     ]
   ],
   "ofreciera": [
@@ -13895,6 +14039,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-7",
       "Artículo 7. Ventanilla Única Digital de Arrendamientos."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-163",
+      "Artículo 163. Concesión de autorizaciones no exclusivas"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title21",
+      "art-195",
+      "Artículo 195. Función de salvaguarda de los derechos en"
     ]
   ],
   "oficinales": [
@@ -14439,6 +14595,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-62",
       "Artículo 62. Competencia del letrado o letrada de la Ad"
+    ],
+    [
+      "BOE-A-2024-6087",
+      "title1",
+      "art-5",
+      "Artículo 5. Dirección General de Patrimonio Cultural y "
     ]
   ],
   "ofimaticos": [
@@ -14515,6 +14677,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-12",
       "Artículo 12. Subsecretaría de Hacienda."
+    ],
+    [
+      "BOE-A-2024-6087",
+      "title1",
+      "art-6",
+      "Artículo 6. Subsecretaría de Cultura."
     ]
   ],
   "oferente": [
@@ -15065,6 +15233,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-11589",
+      "title2",
+      "art-6",
+      "Artículo 6. Definiciones."
     ]
   ],
   "off": [
@@ -15105,6 +15279,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title10",
       "art-99",
       "Artículo 99. Sistema de precios seleccionados."
+    ],
+    [
+      "BOE-A-2022-17476",
+      "title2",
+      "art-9",
+      "Artículo 9. Modalidades de pago de la ayuda."
     ]
   ],
   "ofrecieran": [
@@ -15125,6 +15305,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-8",
       "Artículo 8. Subsanación de las declaraciones y causas d"
+    ],
+    [
+      "BOE-A-1996-4447",
+      "title3",
+      "art-36",
+      "Artículo 36. Situaciones asimiladas a la de alta."
     ]
   ],
   "ofreceria": [

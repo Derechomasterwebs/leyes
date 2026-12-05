@@ -1,0 +1,101 @@
+// Índice de artículos de BOE-A-1991-7736 agrupados por Título.
+window.BOE_INDICES = window.BOE_INDICES || {};
+window.BOE_INDICES["BOE-A-1991-7736"] = {
+  "idBoe": "BOE-A-1991-7736",
+  "titulo": "Ley 9/1991 por la que se modifican determinados artículos de la Ley 25/1983, de 26 de diciembre, de Incompatibilidades de Altos Cargos; de la Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local; de la Ley de Contratos del Estado y de la Ley 24/1988, de 28 de julio, del Mercado de Valores.",
+  "rango": "Ley",
+  "ambito": "Estatal",
+  "fechaDisposicion": "19910322",
+  "fechaPublicacion": "19910327",
+  "fechaVigencia": "19910328",
+  "fechaActualizacionBoe": "20260716T103307Z",
+  "estatusDerogacion": "",
+  "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
+  "vigenciaAgotada": "N",
+  "urlEli": "https://www.boe.es/eli/es/l/1991/03/22/9",
+  "actualizadoLocal": "2026-12-05",
+  "proximaVigenciaBoe": "",
+  "totalBloques": 1,
+  "articulos": [
+    {
+      "id": "art-1",
+      "titulo": "Artículo 1.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-1991-7736/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-2",
+      "titulo": "Artículo 2.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-1991-7736/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-3",
+      "titulo": "Artículo 3.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-1991-7736/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-4",
+      "titulo": "Artículo 4.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-1991-7736/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-5",
+      "titulo": "Artículo 5.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-1991-7736/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-6",
+      "titulo": "Artículo 6.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-1991-7736/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    }
+  ]
+};

@@ -1,0 +1,101 @@
+// Índice de artículos de BOE-A-2018-5890 agrupados por Título.
+window.BOE_INDICES = window.BOE_INDICES || {};
+window.BOE_INDICES["BOE-A-2018-5890"] = {
+  "idBoe": "BOE-A-2018-5890",
+  "titulo": "Real Decreto 235/2018, de 27 de abril, por el que se establecen métodos de cálculo y requisitos de información en relación con la intensidad de las emisiones de gases de efecto invernadero de los combustibles y la energía en el transporte; se modifica el Real Decreto 1597/2011, de 4 de noviembre, por el que se regulan los criterios de sostenibilidad de los biocarburantes y biolíquidos, el Sistema Nacional de Verificación de la Sostenibilidad y el doble valor de algunos biocarburantes a efectos de su cómputo; y se establece un objetivo indicativo de venta o consumo de biocarburantes avanzados.",
+  "rango": "Real Decreto",
+  "ambito": "Estatal",
+  "fechaDisposicion": "20180427",
+  "fechaPublicacion": "20180501",
+  "fechaVigencia": "20180502",
+  "fechaActualizacionBoe": "20260724T064544Z",
+  "estatusDerogacion": "",
+  "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
+  "vigenciaAgotada": "N",
+  "urlEli": "https://www.boe.es/eli/es/rd/2018/04/27/235",
+  "actualizadoLocal": "2026-12-05",
+  "proximaVigenciaBoe": "20270101",
+  "totalBloques": 2,
+  "articulos": [
+    {
+      "id": "art-1",
+      "titulo": "Artículo 1. Objeto.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2018-5890/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO I — Disposiciones generales",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-2",
+      "titulo": "Artículo 2. Definiciones.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2018-5890/title1.md",
+      "historial": true,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO I — Disposiciones generales",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-3",
+      "titulo": "Artículo 3. Cálculo de la intensidad de las emisiones de gases de efecto invernadero de los combustibles y la energía suministrados en el transporte.",
+      "bloque": "title2",
+      "archivo": "leyes/BOE-A-2018-5890/title2.md",
+      "historial": true,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO II — Información sobre la intensidad de emisiones de gases de efecto invernadero de los combustibles y la energía utilizados en el transporte",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-4",
+      "titulo": "Artículo 4. Requisitos de información en relación con la intensidad de las emisiones de gases de efecto invernadero de los combustibles y la energía suministrados en el transporte.",
+      "bloque": "title2",
+      "archivo": "leyes/BOE-A-2018-5890/title2.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO II — Información sobre la intensidad de emisiones de gases de efecto invernadero de los combustibles y la energía utilizados en el transporte",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-5",
+      "titulo": "Artículo 5. Sujetos obligados a la remisión de información relativa a la intensidad de las emisiones de gases de efecto invernadero de los combustibles y la energía suministrados en el transporte.",
+      "bloque": "title2",
+      "archivo": "leyes/BOE-A-2018-5890/title2.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO II — Información sobre la intensidad de emisiones de gases de efecto invernadero de los combustibles y la energía utilizados en el transporte",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-6",
+      "titulo": "Artículo 6. Combustibles y energía suministrados en el transporte a incluir en la remisión de información acerca de la intensidad de las emisiones de gases de efecto invernadero.",
+      "bloque": "title2",
+      "archivo": "leyes/BOE-A-2018-5890/title2.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO II — Información sobre la intensidad de emisiones de gases de efecto invernadero de los combustibles y la energía utilizados en el transporte",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    }
+  ]
+};

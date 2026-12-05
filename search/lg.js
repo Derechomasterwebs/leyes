@@ -133,6 +133,12 @@ window.BOE_SEARCH_SHARDS["lg"] = {
       "title2",
       "art-17",
       "Artículo 17. Legitimación."
+    ],
+    [
+      "BOE-A-2022-11589",
+      "title2",
+      "art-15",
+      "Artículo 15. Derecho a la igualdad de trato y no discri"
     ]
   ],
   "lgtbifobia": [
@@ -167,6 +173,14 @@ window.BOE_SEARCH_SHARDS["lg"] = {
       "title1",
       "art-2",
       "Artículo 2. Secretaría de Estado de Igualdad y para la "
+    ]
+  ],
+  "lgp": [
+    [
+      "BOE-A-2020-17340",
+      "title4",
+      "art-40",
+      "Artículo 40. Elevación de la limitación a los pagos ant"
     ]
   ]
 };

@@ -193,6 +193,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-14",
       "Artículo 14. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2020-4554",
+      "title2",
+      "art-7",
+      "Artículo 7. Condiciones básicas de la aceptación en rea"
     ]
   ],
   "razon": [
@@ -1691,6 +1697,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title33",
       "art-1683",
       "Artículo 1683."
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title2",
+      "art-28",
+      "Artículo 28. Tipos de garantía."
+    ],
+    [
+      "BOE-A-2020-4554",
+      "title2",
+      "art-7",
+      "Artículo 7. Condiciones básicas de la aceptación en rea"
     ]
   ],
   "razones": [
@@ -2715,6 +2733,78 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-87",
       "Artículo 87. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2025-6004",
+      "title1",
+      "art-4",
+      "Artículo 4. Utilización de canales radioeléctricos en l"
+    ],
+    [
+      "BOE-A-2025-6004",
+      "title1",
+      "art-1-2",
+      "Artículo 1. Banda de frecuencias."
+    ],
+    [
+      "BOE-A-2025-6004",
+      "title1",
+      "art-2-2",
+      "Artículo 2. Múltiples digitales."
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title2",
+      "art-2",
+      "Artículo 2. Principios."
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title2",
+      "art-4",
+      "Artículo 4. Administración del dominio público radioelé"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title3",
+      "art-7",
+      "Artículo 7. Planes técnicos nacionales de radiodifusión"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-14",
+      "Artículo 14. Conformidad de los equipos y de las instal"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-35",
+      "Artículo 35. Concepto de banda reservada."
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-37",
+      "Artículo 37. Título habilitante para el uso privativo d"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title5",
+      "art-60",
+      "Artículo 60. Ausencia de perturbaciones y cumplimiento "
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title9",
+      "art-96",
+      "Artículo 96. Facultades del personal de inspección del "
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title10",
+      "art-109",
+      "Artículo 109. Protección activa del dominio público rad"
     ]
   ],
   "radioelectronico": [
@@ -4291,6 +4381,60 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title8",
       "art-148",
       "Artículo 148. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-17281",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza jurídica y adscripción."
+    ],
+    [
+      "BOE-A-2007-17281",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2007-17281",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencias."
+    ],
+    [
+      "BOE-A-2007-17281",
+      "title2",
+      "art-4",
+      "Artículo 4. Composición del Consejo."
+    ],
+    [
+      "BOE-A-2007-17281",
+      "title3",
+      "art-11",
+      "Artículo 11. Funcionamiento del Consejo."
+    ],
+    [
+      "BOE-A-2007-17281",
+      "title3",
+      "art-12",
+      "Artículo 12. Convocatoria, sesiones y funciones del Ple"
+    ],
+    [
+      "BOE-A-2022-11589",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito subjetivo de aplicación."
+    ],
+    [
+      "BOE-A-2022-11589",
+      "title3",
+      "art-36",
+      "Artículo 36. Estadísticas y estudios."
+    ],
+    [
+      "BOE-A-2022-11589",
+      "title4",
+      "art-40",
+      "Artículo 40. Creación y funciones."
     ]
   ],
   "radial": [
@@ -5647,6 +5791,66 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-13",
       "Artículo 13. Modificación de la Ley 8/1991, de 25 de ma"
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title2",
+      "art-2",
+      "Artículo 2. Competencia y atribución de funciones."
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title2",
+      "art-14",
+      "Artículo 14. Responsables subsidiarios."
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title2",
+      "art-16",
+      "Artículo 16. Domicilio del responsable de pago."
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title4",
+      "art-115",
+      "Artículo 115. Competencia para acordar la enajenación."
+    ],
+    [
+      "BOE-A-2022-16586",
+      "title5",
+      "art-28",
+      "Artículo 28. Especificidades sobre la solicitud de la a"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-105",
+      "Artículo 105. Tramitación de la concesión administrativ"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-109",
+      "Artículo 109. Información pública para concesiones."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-163",
+      "Artículo 163. Tramitación de expedientes de extinción."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-165",
+      "Artículo 165."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-169",
+      "Artículo 169. Extinciones del derecho al uso privativo "
     ]
   ],
   "radique": [
@@ -6661,6 +6865,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title16",
       "art-259",
       "Artículo 259. Adopción de la traba."
+    ],
+    [
+      "BOE-A-2023-2628",
+      "title4",
+      "art-14",
+      "Artículo 14. Funcionamiento del Consejo Rector."
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title5",
+      "art-12",
+      "Artículo 12. La Comisión Permanente."
     ]
   ],
   "razonables": [
@@ -7775,6 +7991,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-74",
+      "Artículo 74. Normas complementarias de procedimiento en"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-81",
+      "Artículo 81. Plantaciones para aprovechamiento forestal"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title7",
+      "art-315",
+      "Artículo 315. Infracciones administrativas leves."
     ]
   ],
   "razonable": [
@@ -8715,6 +8949,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-25",
       "Artículo 25. Componentes de coste neto del servicio uni"
+    ],
+    [
+      "BOE-A-2015-8147",
+      "title4",
+      "art-70",
+      "Artículo 70. Responsabilidad administrativa."
     ]
   ],
   "razonado": [
@@ -9415,6 +9655,36 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2020-17340",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios de gestión."
+    ],
+    [
+      "BOE-A-2024-10237",
+      "title1",
+      "art-10",
+      "Artículo 10. Subsecretaría de Inclusión, Seguridad Soci"
+    ],
+    [
+      "BOE-A-2024-6087",
+      "title1",
+      "art-6",
+      "Artículo 6. Subsecretaría de Cultura."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-228",
+      "Artículo 228. Procedimiento de constitución de una comu"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title6",
+      "art-296",
+      "Artículo 296."
     ]
   ],
   "razonada": [
@@ -10071,6 +10341,30 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title7",
       "art-87",
       "Artículo 87. Práctica de la prueba en el acto de juicio"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-183",
+      "Artículo 183. Información facilitada previa solicitud."
+    ],
+    [
+      "BOE-A-2009-20160",
+      "title3",
+      "art-10",
+      "Artículo 10. Pleno."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-165-bis",
+      "Artículo 165 bis. Particularidades para los aprovechami"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-273",
+      "Artículo 273. Actuaciones de urgencia frente a la conta"
     ]
   ],
   "radicadas": [
@@ -11481,6 +11775,96 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-39",
       "Artículo 39. Cláusula de salvaguardia."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title2",
+      "art-4",
+      "Artículo 4. Divulgación y publicación."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title3",
+      "art-14",
+      "Artículo 14. Contenido y características del derecho mo"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title6",
+      "art-48-bis",
+      "Artículo 48 bis. Derecho de revocación."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title9",
+      "art-110-bis",
+      "Artículo 110 bis. Disposiciones relativas a la cesión d"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-159",
+      "Artículo 159. Estatutos."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-173",
+      "Artículo 173. Obligación de representación."
+    ],
+    [
+      "BOE-A-2019-2364",
+      "title4",
+      "art-9",
+      "Artículo 9. Acciones civiles."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-239",
+      "Artículo 239."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-259-quater",
+      "Artículo 259 quater. Requisitos de los vertidos por des"
+    ],
+    [
+      "BOE-A-2015-8147",
+      "title4",
+      "art-70",
+      "Artículo 70. Responsabilidad administrativa."
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title2",
+      "art-4",
+      "Artículo 4. Normas de control de calidad interno de los"
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title4",
+      "art-66",
+      "Artículo 66. Organización interna de los auditores de c"
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title4",
+      "art-67",
+      "Artículo 67. Sistema de control de calidad interno."
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title4",
+      "art-68",
+      "Artículo 68. Proporcionalidad y requisitos simplificado"
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title6",
+      "art-137",
+      "Artículo 137. Normas especiales."
     ]
   ],
   "ratificacion": [
@@ -11939,6 +12323,30 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-34",
       "Artículo 34. Comisión Ejecutiva."
+    ],
+    [
+      "BOE-A-2023-2628",
+      "title4",
+      "art-14",
+      "Artículo 14. Funcionamiento del Consejo Rector."
+    ],
+    [
+      "BOE-A-2023-2628",
+      "title4",
+      "art-18",
+      "Artículo 18. Funciones de la persona titular de la Dire"
+    ],
+    [
+      "BOE-A-2023-2628",
+      "title5",
+      "art-20",
+      "Artículo 20. Nombramiento, cese y estructura orgánica d"
+    ],
+    [
+      "BOE-A-2015-12301",
+      "title7",
+      "art-23",
+      "Artículo 23. Instrucción del procedimiento."
     ]
   ],
   "ratificado": [
@@ -12073,6 +12481,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-22",
       "Artículo 22. Tasa de aproximación."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-159",
+      "Artículo 159. Estatutos."
+    ],
+    [
+      "BOE-A-1996-4447",
+      "title3",
+      "art-42",
+      "Artículo 42. De la afiliación y alta de los extranjeros"
     ]
   ],
   "ratificar": [
@@ -12207,6 +12627,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-8",
       "Artículo 8. Procedimiento de actualización de la carter"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-160",
+      "Artículo 160. Asamblea general."
+    ],
+    [
+      "BOE-A-2023-2628",
+      "title4",
+      "art-13",
+      "Artículo 13. Funciones del Consejo Rector."
+    ],
+    [
+      "BOE-A-2015-12301",
+      "title7",
+      "art-23",
+      "Artículo 23. Instrucción del procedimiento."
     ]
   ],
   "rastrojeras": [
@@ -12505,6 +12943,210 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-14",
       "Artículo 14. Modificación del artículo 73 de la Ley 11/"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title3",
+      "art-20",
+      "Artículo 20. Comunicación pública."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title4",
+      "art-36",
+      "Artículo 36. Cable, satélite y grabaciones técnicas."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title4",
+      "art-37-bis",
+      "Artículo 37 bis. Obras huérfanas."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title6",
+      "art-84",
+      "Artículo 84. Disposiciones especiales para la cesión de"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title7",
+      "art-88",
+      "Artículo 88. Presunción de cesión en exclusiva y límite"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title7",
+      "art-92",
+      "Artículo 92. Versión definitiva y sus modificaciones."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title9",
+      "art-108",
+      "Artículo 108. Comunicación pública."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title12",
+      "art-126",
+      "Artículo 126. Derechos exclusivos."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title12",
+      "art-127",
+      "Artículo 127. Duración de los derechos de explotación."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-153",
+      "Artículo 153. Requisitos de los operadores de gestión i"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-159",
+      "Artículo 159. Estatutos."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-170",
+      "Artículo 170. Disposiciones generales."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title21",
+      "art-194",
+      "Artículo 194. Funciones de mediación, arbitraje, determ"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title22",
+      "art-198",
+      "Artículo 198. Protección de la información para la gest"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title23",
+      "art-200",
+      "Artículo 200. Artistas intérpretes o ejecutantes."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title23",
+      "art-202",
+      "Artículo 202. Entidades de radiodifusión."
+    ],
+    [
+      "BOE-A-1985-17303",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title3",
+      "art-5",
+      "Artículo 5. Planes de utilización del dominio público r"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title3",
+      "art-6",
+      "Artículo 6. Cuadro Nacional de Atribución de Frecuencia"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title3",
+      "art-7",
+      "Artículo 7. Planes técnicos nacionales de radiodifusión"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-29",
+      "Artículo 29. Títulos habilitantes para el uso privativo"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-31",
+      "Artículo 31. Documentación administrativa."
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-39",
+      "Artículo 39. Título habilitante para el uso del dominio"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-49",
+      "Artículo 49. Procedimiento para aprobación del proyecto"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-53",
+      "Artículo 53. Estudio previo de niveles de exposición ra"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title5",
+      "art-59",
+      "Artículo 59. Autorización para la puesta en servicio."
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title8",
+      "art-89",
+      "Artículo 89. Duración de los títulos habilitantes para "
+    ],
+    [
+      "BOE-A-1982-15030",
+      "title2",
+      "art-9",
+      "Artículo 9."
+    ],
+    [
+      "BOE-A-2006-9958",
+      "title2",
+      "art-7",
+      "Artículo 7. Estructura de la Corporación RTVE."
+    ],
+    [
+      "BOE-A-2015-12301",
+      "title5",
+      "art-14",
+      "Artículo 14. La solicitud de arbitraje."
+    ],
+    [
+      "BOE-A-2015-12301",
+      "title6",
+      "art-17",
+      "Artículo 17. Procedimiento aplicable."
+    ],
+    [
+      "BOE-A-2015-12301",
+      "title6",
+      "art-18",
+      "Artículo 18. Solicitud de arbitraje para fijar una cant"
+    ],
+    [
+      "BOE-A-2015-12301",
+      "title6",
+      "art-19",
+      "Artículo 19. Desarrollo del procedimiento."
+    ],
+    [
+      "BOE-A-2015-12301",
+      "title7",
+      "art-20",
+      "Artículo 20. Solicitud de determinación de tarifas."
     ]
   ],
   "radio": [
@@ -13197,6 +13839,138 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-7",
       "Artículo 7. Propaganda electoral."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title3",
+      "art-20",
+      "Artículo 20. Comunicación pública."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title9",
+      "art-110",
+      "Artículo 110. Contrato de trabajo y de arrendamiento de"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-170",
+      "Artículo 170. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2025-6004",
+      "title1",
+      "art-3",
+      "Artículo 3. Explotación de los múltiples digitales de l"
+    ],
+    [
+      "BOE-A-2025-6004",
+      "title1",
+      "art-5",
+      "Artículo 5. Número de canales de televisión en cada múl"
+    ],
+    [
+      "BOE-A-2025-6004",
+      "title1",
+      "art-7",
+      "Artículo 7. Fase 1. Distribución de los múltiples digit"
+    ],
+    [
+      "BOE-A-2025-6004",
+      "title1",
+      "art-8",
+      "Artículo 8. Fase 2. Condiciones e indicadores para su e"
+    ],
+    [
+      "BOE-A-1979-30177",
+      "title2",
+      "art-19",
+      "Artículo 19."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-243-quinquies",
+      "Artículo 243 quinquies. Zonificación de los perímetros "
+    ],
+    [
+      "BOE-A-1982-15030",
+      "title2",
+      "art-9",
+      "Artículo 9."
+    ],
+    [
+      "BOE-A-2006-9958",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2006-9958",
+      "title1",
+      "art-2",
+      "Artículo 2. Servicio público de radio y televisión del "
+    ],
+    [
+      "BOE-A-2006-9958",
+      "title1",
+      "art-3",
+      "Artículo 3. Encomienda del servicio público de radio y "
+    ],
+    [
+      "BOE-A-2006-9958",
+      "title2",
+      "art-5",
+      "Artículo 5. Naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2006-9958",
+      "title2",
+      "art-8",
+      "Artículo 8. Cooperación."
+    ],
+    [
+      "BOE-A-2006-9958",
+      "title2",
+      "art-16",
+      "Artículo 16. Competencias y funciones."
+    ],
+    [
+      "BOE-A-2006-9958",
+      "title2",
+      "art-20",
+      "Artículo 20. Competencia y funciones."
+    ],
+    [
+      "BOE-A-2006-9958",
+      "title2",
+      "art-25",
+      "Artículo 25. Principios de producción y programación."
+    ],
+    [
+      "BOE-A-2006-9958",
+      "title2",
+      "art-28",
+      "Artículo 28. Pluralismo y derecho de acceso."
+    ],
+    [
+      "BOE-A-2006-9958",
+      "title2",
+      "art-32",
+      "Artículo 32. Contrato-programa con el Estado."
+    ],
+    [
+      "BOE-A-2006-9958",
+      "title2",
+      "art-40",
+      "Artículo 40. La Corporación RTVE y la autoridad audiovi"
+    ],
+    [
+      "BOE-A-2006-9958",
+      "title2",
+      "art-43",
+      "Artículo 43. Transparencia y atención al ciudadano."
     ]
   ],
   "radicados": [
@@ -13469,6 +14243,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-102",
       "Artículo 102. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-43",
+      "Artículo 43. Documentación adicional."
     ]
   ],
   "racismo": [
@@ -13543,6 +14323,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-4",
       "Artículo 4. Dirección General para la Igualdad de Trato"
+    ],
+    [
+      "BOE-A-2007-17281",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencias."
+    ],
+    [
+      "BOE-A-2022-11589",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito objetivo de aplicación."
+    ],
+    [
+      "BOE-A-2024-10237",
+      "title1",
+      "art-5",
+      "Artículo 5. Secretaría de Estado de Migraciones."
     ]
   ],
   "racional": [
@@ -14181,6 +14979,48 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-4",
       "Artículo 4. Personal y centros autorizados."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title17",
+      "art-141",
+      "Artículo 141. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2022-16586",
+      "title2",
+      "art-4",
+      "Artículo 4. Objetivos y tipos de intervención."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-90",
+      "Artículo 90."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-93",
+      "Artículo 93."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-96",
+      "Artículo 96."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-244",
+      "Artículo 244. Protección de las aguas subterráneas fren"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title3",
+      "art-7",
+      "Artículo 7. Planes técnicos nacionales de radiodifusión"
     ]
   ],
   "ratificada": [
@@ -14279,6 +15119,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title8",
       "art-105",
       "Artículo 105. Posición de las partes."
+    ],
+    [
+      "BOE-A-2009-20890",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones."
     ]
   ],
   "ratifican": [
@@ -14793,6 +15639,30 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-32",
       "Artículo 32. Modificación de la Ley 8/1987, de 8 de jun"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title8",
+      "art-100",
+      "Artículo 100. Límites a los derechos de explotación."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-171",
+      "Artículo 171. Capacidad para tramitar autorizaciones mu"
+    ],
+    [
+      "BOE-A-2019-2364",
+      "title5",
+      "art-25",
+      "Artículo 25. Caución exigible al demandante."
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title6",
+      "art-37",
+      "Artículo 37. Transformación digital, agilidad y trabajo"
     ]
   ],
   "ratificadas": [
@@ -14861,6 +15731,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-50",
       "Artículo 50. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2024-6087",
+      "title1",
+      "art-5",
+      "Artículo 5. Dirección General de Patrimonio Cultural y "
+    ],
+    [
+      "BOE-A-2010-16131",
+      "title2",
+      "art-9",
+      "Artículo 9. Adjudicación de proyectos y programas."
     ]
   ],
   "ratificase": [
@@ -14979,6 +15861,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-87",
       "Artículo 87. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2006-9958",
+      "title1",
+      "art-3",
+      "Artículo 3. Encomienda del servicio público de radio y "
     ]
   ],
   "radiofonica": [
@@ -15283,6 +16171,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-10",
       "Artículo 10. Modificación de las Leyes 20/1991, de 7 de"
+    ],
+    [
+      "BOE-A-2021-9176",
+      "title2",
+      "art-4-bis",
+      "Artículo 4 bis. Requisitos para el ejercicio de la acti"
     ]
   ],
   "razonadamente": [
@@ -15411,6 +16305,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title7",
       "art-82",
       "Artículo 82. Señalamiento de los actos de conciliación "
+    ],
+    [
+      "BOE-A-2015-8147",
+      "title2",
+      "art-5",
+      "Artículo 5. Informe de auditoría de cuentas anuales."
+    ],
+    [
+      "BOE-A-2015-8147",
+      "title3",
+      "art-67",
+      "Artículo 67. Coordinación con autoridades competentes d"
     ]
   ],
   "ratio": [
@@ -16109,6 +17015,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title31",
       "art-1576",
       "Artículo 1576."
+    ],
+    [
+      "BOE-A-2019-2364",
+      "title5",
+      "art-15",
+      "Artículo 15. Tratamiento de la información que pueda co"
+    ],
+    [
+      "BOE-A-2022-17476",
+      "title2",
+      "art-13",
+      "Artículo 13. Impagos, penalizaciones y fraude."
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title6",
+      "art-116",
+      "Artículo 116. Denuncia."
     ]
   ],
   "racionalizar": [
@@ -16213,6 +17137,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-4-bis",
       "Artículo 4 bis. Dirección General de Armamento y Materi"
+    ],
+    [
+      "BOE-A-2022-17476",
+      "title1",
+      "art-3",
+      "Artículo 3. Tipos de Intervenciones subvencionables."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-99",
+      "Artículo 99."
     ]
   ],
   "ramos": [
@@ -16461,6 +17397,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title41",
       "art-1903",
       "Artículo 1903."
+    ],
+    [
+      "BOE-A-2020-4554",
+      "title2",
+      "art-7",
+      "Artículo 7. Condiciones básicas de la aceptación en rea"
     ]
   ],
   "radiologicas": [
@@ -16645,6 +17587,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title10",
       "art-124",
       "Artículo 124. Tipos de expedientes de autorización de o"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title3",
+      "art-9-bis",
+      "Artículo 9 bis. Limitaciones a los usos en la zona de f"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title3",
+      "art-9-ter",
+      "Artículo 9 ter. Obras y construcciones en la zona de fl"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-78-bis",
+      "Artículo 78 bis. Declaración Responsable para actividad"
     ]
   ],
   "razonamiento": [
@@ -17755,6 +18715,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title12",
       "art-128",
       "Artículo 128. Posibles medidas cautelares."
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title2",
+      "art-54",
+      "Artículo 54. Medidas cautelares."
     ]
   ],
   "razonar": [
@@ -18021,6 +18987,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-27",
       "Artículo 27. Presentación de alumnos a la realización d"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title2",
+      "art-1-bis",
+      "Artículo 1 bis. Definiciones."
     ]
   ],
   "radiotelevision": [
@@ -18707,6 +19679,462 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-13",
       "Artículo 13. Datos del servicio objeto de inscripción."
+    ],
+    [
+      "BOE-A-2025-6004",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title1",
+      "articulo-unico-aprobacion-del-reglamento",
+      "Artículo único. Aprobación del reglamento."
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title2",
+      "art-2",
+      "Artículo 2. Principios."
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title2",
+      "art-3",
+      "Artículo 3. Concepto de dominio público radioeléctrico."
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title2",
+      "art-4",
+      "Artículo 4. Administración del dominio público radioelé"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title3",
+      "art-5",
+      "Artículo 5. Planes de utilización del dominio público r"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title3",
+      "art-6",
+      "Artículo 6. Cuadro Nacional de Atribución de Frecuencia"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title3",
+      "art-7",
+      "Artículo 7. Planes técnicos nacionales de radiodifusión"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title3",
+      "art-8",
+      "Artículo 8. Registro Nacional de Frecuencias"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title3",
+      "art-9",
+      "Artículo 9. Registro Público de Concesiones."
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-10",
+      "Artículo 10. Tipos de uso del dominio público radioeléc"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-11",
+      "Artículo 11. Títulos habilitantes para el uso del domin"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-12",
+      "Artículo 12. Uso eficaz y uso eficiente del dominio púb"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-13",
+      "Artículo 13. Uso compartido del dominio público radioel"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-14",
+      "Artículo 14. Conformidad de los equipos y de las instal"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-15",
+      "Artículo 15. Estaciones que utilizan el dominio público"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-16",
+      "Artículo 16. Instalación de estaciones radioeléctricas."
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-17",
+      "Artículo 17. Instalación y operación de estaciones radi"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-18",
+      "Artículo 18. Otros requisitos previos para la instalaci"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-19",
+      "Artículo 19. Concepto de uso común del dominio público "
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-20",
+      "Artículo 20. Régimen jurídico del uso común del dominio"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-21",
+      "Artículo 21. Limitación de los derechos de uso común."
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-22",
+      "Artículo 22. Concepto de uso especial del dominio públi"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-23",
+      "Artículo 23. Título habilitante para el uso especial de"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-24",
+      "Artículo 24. Autorización general para el uso especial "
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-25",
+      "Artículo 25. Autorización individual para el uso especi"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-26",
+      "Artículo 26. Proyecto técnico y autorización para reali"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-27",
+      "Artículo 27. Limitación de los derechos de uso especial"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-28",
+      "Artículo 28. Concepto del uso privativo del dominio púb"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-29",
+      "Artículo 29. Títulos habilitantes para el uso privativo"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-30",
+      "Artículo 30. Procedimiento de obtención de título habil"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-31",
+      "Artículo 31. Documentación administrativa."
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-32",
+      "Artículo 32. Proyecto técnico y autorización para reali"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-33",
+      "Artículo 33. Resolución del procedimiento."
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-34",
+      "Artículo 34. Denegación de solicitudes."
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-35",
+      "Artículo 35. Concepto de banda reservada."
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-36",
+      "Artículo 36. Título habilitante para el uso del dominio"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-37",
+      "Artículo 37. Título habilitante para el uso privativo d"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-38",
+      "Artículo 38. Procedimiento de licitación."
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-39",
+      "Artículo 39. Título habilitante para el uso del dominio"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-40",
+      "Artículo 40. Recursos órbita-espectro: Concepto y natur"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-41",
+      "Artículo 41. Título habilitante para el uso privativo d"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-45",
+      "Artículo 45. Obligaciones específicas de los titulares "
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-47",
+      "Artículo 47. Concepto."
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-48",
+      "Artículo 48. Título habilitante para el uso privativo d"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-49",
+      "Artículo 49. Procedimiento para aprobación del proyecto"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-50",
+      "Artículo 50. Denegación de solicitudes."
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-51",
+      "Artículo 51. Procedimiento simplificado para aprobación"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-52",
+      "Artículo 52. Proyecto técnico."
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-53",
+      "Artículo 53. Estudio previo de niveles de exposición ra"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title5",
+      "art-54",
+      "Artículo 54. Autorización para la puesta en servicio de"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title5",
+      "art-55",
+      "Artículo 55. Reconocimiento técnico de las instalacione"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title5",
+      "art-56",
+      "Artículo 56. Certificaciones de instalación sustitutiva"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title5",
+      "art-57",
+      "Artículo 57. Certificado de niveles de exposición radio"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title5",
+      "art-59",
+      "Artículo 59. Autorización para la puesta en servicio."
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title5",
+      "art-60",
+      "Artículo 60. Ausencia de perturbaciones y cumplimiento "
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title6",
+      "art-61",
+      "Artículo 61. Uso del dominio público para la defensa na"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title6",
+      "art-62",
+      "Artículo 62. Título habilitante para el uso del dominio"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title6",
+      "art-63",
+      "Artículo 63. Derecho a la protección frente a interfere"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title6",
+      "art-64",
+      "Artículo 64. Comisión interministerial de los servicios"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title7",
+      "art-65",
+      "Artículo 65. Objeto y concepto."
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title7",
+      "art-67",
+      "Artículo 67. Exclusiones comunes."
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title7",
+      "art-68",
+      "Artículo 68. Requisitos."
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title7",
+      "art-69",
+      "Artículo 69. Normas comunes para la presentación y tram"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title7",
+      "art-70",
+      "Artículo 70. Denegación de solicitudes."
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title7",
+      "art-71",
+      "Artículo 71. Concepto y ámbito subjetivo."
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title7",
+      "art-72",
+      "Artículo 72. Subrogación de derechos y obligaciones."
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title7",
+      "art-73",
+      "Artículo 73. Autorización de la transferencia."
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title7",
+      "art-74",
+      "Artículo 74. Transferencias sucesivas."
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title7",
+      "art-75",
+      "Artículo 75. Concepto y ámbito subjetivo."
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title7",
+      "art-76",
+      "Artículo 76. Autorización de la cesión."
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title7",
+      "art-77",
+      "Artículo 77. Derechos y obligaciones específicos en la "
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title7",
+      "art-78",
+      "Artículo 78. Cesiones sucesivas."
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title7",
+      "art-79",
+      "Artículo 79. Revocación de la autorización de la cesión"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title7",
+      "art-80",
+      "Artículo 80. Concepto y ámbito objetivo."
     ]
   ],
   "radiologica": [
@@ -19137,6 +20565,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-16",
       "Artículo 16. Dirección General del Instituto Geográfico"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-15",
+      "Artículo 15. Estaciones que utilizan el dominio público"
     ]
   ],
   "raege": [
@@ -19347,6 +20781,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-7",
       "Art. 7.º Envasado y etiquetado."
+    ],
+    [
+      "BOE-A-2015-8147",
+      "title2",
+      "art-38",
+      "Artículo 38. Informe a las autoridades nacionales super"
     ]
   ],
   "racionalmente": [
@@ -19705,6 +21145,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-3",
       "Artículo 3. Ejercicio del alto cargo."
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title6",
+      "art-37",
+      "Artículo 37. Transformación digital, agilidad y trabajo"
     ]
   ],
   "ramon": [
@@ -20105,6 +21551,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-28",
+      "Artículo 28."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title7",
+      "art-315",
+      "Artículo 315. Infracciones administrativas leves."
     ]
   ],
   "radiactivos": [
@@ -21371,6 +22829,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-4",
       "Artículo 4. Ubicación de las Oficinas de Atención al Ci"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-52",
+      "Artículo 52. Declaración responsable en usos que no exc"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-56",
+      "Artículo 56. Establecimiento de embarcaderos, rampas, c"
     ]
   ],
   "radios": [
@@ -21519,6 +22989,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-14",
       "Artículo 14. Prestación de atención sociosanitaria."
+    ],
+    [
+      "BOE-A-2022-11589",
+      "title2",
+      "art-15",
+      "Artículo 15. Derecho a la igualdad de trato y no discri"
     ]
   ],
   "radioactivas": [
@@ -21565,6 +23041,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title28",
       "art-9-10",
       "Artículo 9. Definición, control y seguimiento del régim"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-49-quater",
+      "Artículo 49 quáter. Mantenimiento del régimen de caudal"
     ]
   ],
   "racista": [
@@ -21651,6 +23133,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-74",
       "Artículo 74. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-251",
+      "Artículo 251. Condicionado de las autorizaciones de ver"
     ]
   ],
   "razonando": [
@@ -21937,6 +23425,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-6015",
+      "title2",
+      "art-12",
+      "Artículo 12. Comercialización de la producción fuera de"
     ]
   ],
   "radican": [
@@ -21951,6 +23445,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-5",
       "Artículo 5.º"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-104",
+      "Artículo 104."
     ]
   ],
   "radioavisos": [
@@ -22087,6 +23587,246 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-14",
       "Artículo 14. Modificación del artículo 73 de la Ley 11/"
+    ],
+    [
+      "BOE-A-2025-6004",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-51-bis",
+      "Artículo 51 bis. Procedimientos generales en la tramita"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-78",
+      "Artículo 78. Procedimientos de tramitación de nuevas ac"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title2",
+      "art-3",
+      "Artículo 3. Concepto de dominio público radioeléctrico."
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title2",
+      "art-4",
+      "Artículo 4. Administración del dominio público radioelé"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-14",
+      "Artículo 14. Conformidad de los equipos y de las instal"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-15",
+      "Artículo 15. Estaciones que utilizan el dominio público"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-16",
+      "Artículo 16. Instalación de estaciones radioeléctricas."
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-17",
+      "Artículo 17. Instalación y operación de estaciones radi"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-18",
+      "Artículo 18. Otros requisitos previos para la instalaci"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-20",
+      "Artículo 20. Régimen jurídico del uso común del dominio"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-24",
+      "Artículo 24. Autorización general para el uso especial "
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-26",
+      "Artículo 26. Proyecto técnico y autorización para reali"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-32",
+      "Artículo 32. Proyecto técnico y autorización para reali"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-34",
+      "Artículo 34. Denegación de solicitudes."
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-35",
+      "Artículo 35. Concepto de banda reservada."
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-38",
+      "Artículo 38. Procedimiento de licitación."
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-49",
+      "Artículo 49. Procedimiento para aprobación del proyecto"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-51",
+      "Artículo 51. Procedimiento simplificado para aprobación"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-52",
+      "Artículo 52. Proyecto técnico."
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-53",
+      "Artículo 53. Estudio previo de niveles de exposición ra"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title5",
+      "art-54",
+      "Artículo 54. Autorización para la puesta en servicio de"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title5",
+      "art-55",
+      "Artículo 55. Reconocimiento técnico de las instalacione"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title5",
+      "art-57",
+      "Artículo 57. Certificado de niveles de exposición radio"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title5",
+      "art-59",
+      "Artículo 59. Autorización para la puesta en servicio."
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title5",
+      "art-60",
+      "Artículo 60. Ausencia de perturbaciones y cumplimiento "
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title6",
+      "art-62",
+      "Artículo 62. Título habilitante para el uso del dominio"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title6",
+      "art-63",
+      "Artículo 63. Derecho a la protección frente a interfere"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title6",
+      "art-64",
+      "Artículo 64. Comisión interministerial de los servicios"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title7",
+      "art-68",
+      "Artículo 68. Requisitos."
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title8",
+      "art-90",
+      "Artículo 90. Modificación de los títulos habilitantes p"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title8",
+      "art-95",
+      "Artículo 95. Revocación de los títulos habilitantes par"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title9",
+      "art-96",
+      "Artículo 96. Facultades del personal de inspección del "
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title9",
+      "art-97",
+      "Artículo 97. Acceso a las instalaciones de telecomunica"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title9",
+      "art-98",
+      "Artículo 98. Información relacionada con las instalacio"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title9",
+      "art-99",
+      "Artículo 99. Emisiones que perjudican o vulneran los pl"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title9",
+      "art-104",
+      "Artículo 104. Retirada de elementos transmisores de las"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title9",
+      "art-105",
+      "Artículo 105. Obligaciones después de la autorización p"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title10",
+      "art-106",
+      "Artículo 106. Limitaciones y servidumbres para la prote"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title10",
+      "art-107",
+      "Artículo 107. Concepto de limitaciones a la propiedad y"
     ]
   ],
   "rasantes": [
@@ -22263,6 +24003,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-26",
       "Art. 26. Obligaciones del Capitán."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-176",
+      "Artículo 176."
     ]
   ],
   "radicalmente": [
@@ -22521,6 +24267,156 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-25",
       "Artículo 25. Tasas por los Servicios de Inspección y Co"
+    ],
+    [
+      "BOE-A-2025-6004",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title2",
+      "art-3",
+      "Artículo 3. Concepto de dominio público radioeléctrico."
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title2",
+      "art-4",
+      "Artículo 4. Administración del dominio público radioelé"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title3",
+      "art-6",
+      "Artículo 6. Cuadro Nacional de Atribución de Frecuencia"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-15",
+      "Artículo 15. Estaciones que utilizan el dominio público"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-17",
+      "Artículo 17. Instalación y operación de estaciones radi"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-31",
+      "Artículo 31. Documentación administrativa."
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-33",
+      "Artículo 33. Resolución del procedimiento."
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-34",
+      "Artículo 34. Denegación de solicitudes."
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-48",
+      "Artículo 48. Título habilitante para el uso privativo d"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-49",
+      "Artículo 49. Procedimiento para aprobación del proyecto"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-51",
+      "Artículo 51. Procedimiento simplificado para aprobación"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-52",
+      "Artículo 52. Proyecto técnico."
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-53",
+      "Artículo 53. Estudio previo de niveles de exposición ra"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title5",
+      "art-55",
+      "Artículo 55. Reconocimiento técnico de las instalacione"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title5",
+      "art-57",
+      "Artículo 57. Certificado de niveles de exposición radio"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title5",
+      "art-58",
+      "Artículo 58. Solicitud de autorización para la puesta e"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title7",
+      "art-77",
+      "Artículo 77. Derechos y obligaciones específicos en la "
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title7",
+      "art-81",
+      "Artículo 81. Autorización de la mutualización de derech"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title8",
+      "art-94",
+      "Artículo 94. Extinción de los títulos habilitantes para"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title9",
+      "art-96",
+      "Artículo 96. Facultades del personal de inspección del "
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title9",
+      "art-100",
+      "Artículo 100. Interferencias perjudiciales sobre el ser"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title9",
+      "art-104",
+      "Artículo 104. Retirada de elementos transmisores de las"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title10",
+      "art-106",
+      "Artículo 106. Limitaciones y servidumbres para la prote"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title10",
+      "art-107",
+      "Artículo 107. Concepto de limitaciones a la propiedad y"
     ]
   ],
   "radiocomunicaciones": [
@@ -22703,6 +24599,114 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-31",
       "Artículo 31. Requisitos de titulación del personal de l"
+    ],
+    [
+      "BOE-A-2025-6004",
+      "title1",
+      "art-2-2",
+      "Artículo 2. Múltiples digitales."
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title2",
+      "art-4",
+      "Artículo 4. Administración del dominio público radioelé"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title3",
+      "art-6",
+      "Artículo 6. Cuadro Nacional de Atribución de Frecuencia"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-20",
+      "Artículo 20. Régimen jurídico del uso común del dominio"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-35",
+      "Artículo 35. Concepto de banda reservada."
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-40",
+      "Artículo 40. Recursos órbita-espectro: Concepto y natur"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-41",
+      "Artículo 41. Título habilitante para el uso privativo d"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-43",
+      "Artículo 43. Documentación adicional."
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-50",
+      "Artículo 50. Denegación de solicitudes."
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-52",
+      "Artículo 52. Proyecto técnico."
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-53",
+      "Artículo 53. Estudio previo de niveles de exposición ra"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title5",
+      "art-57",
+      "Artículo 57. Certificado de niveles de exposición radio"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title6",
+      "art-61",
+      "Artículo 61. Uso del dominio público para la defensa na"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title6",
+      "art-64",
+      "Artículo 64. Comisión interministerial de los servicios"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title8",
+      "art-90",
+      "Artículo 90. Modificación de los títulos habilitantes p"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title8",
+      "art-91",
+      "Artículo 91. Reasignación del uso de bandas de frecuenc"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title9",
+      "art-97",
+      "Artículo 97. Acceso a las instalaciones de telecomunica"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title9",
+      "art-98",
+      "Artículo 98. Información relacionada con las instalacio"
     ]
   ],
   "ralentizaran": [
@@ -22731,6 +24735,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-7-quater",
       "Artículo 7 quáter. Voluntariado en el ámbito de la prot"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-11",
+      "Artículo 11. Títulos habilitantes para el uso del domin"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-25",
+      "Artículo 25. Autorización individual para el uso especi"
     ]
   ],
   "radiofrecuencias": [
@@ -22763,6 +24779,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-99",
       "Artículo 99. Ministerio de Asuntos Económicos y Transfo"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title3",
+      "art-6",
+      "Artículo 6. Cuadro Nacional de Atribución de Frecuencia"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title7",
+      "art-87",
+      "Artículo 87. Venta o cesión de derechos de uso de radio"
     ]
   ],
   "radiocomunicacion": [
@@ -22783,6 +24811,30 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-15",
       "Artículo 15. Competencia sobre prensa, radio, televisió"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title3",
+      "art-6",
+      "Artículo 6. Cuadro Nacional de Atribución de Frecuencia"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-15",
+      "Artículo 15. Estaciones que utilizan el dominio público"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title9",
+      "art-96",
+      "Artículo 96. Facultades del personal de inspección del "
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title9",
+      "art-103",
+      "Artículo 103. Tratamiento de las interferencias peligro"
     ]
   ],
   "radioaficionado": [
@@ -22865,6 +24917,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-87",
       "Artículo 87. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-35",
+      "Artículo 35. Concepto de banda reservada."
     ]
   ],
   "radionavegacion": [
@@ -22937,6 +24995,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-87",
       "Artículo 87. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-53",
+      "Artículo 53. Estudio previo de niveles de exposición ra"
     ]
   ],
   "ram": [
@@ -23479,6 +25543,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "articulo-cincuenta-y-ocho",
       "Artículo cincuenta y ocho"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title7",
+      "art-94",
+      "Artículo 94. Obras radiofónicas."
     ]
   ],
   "raciones": [
@@ -23869,6 +25939,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title18",
       "art-42-7",
       "Artículo 42. Directrices de las actuaciones de depuraci"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-244-bis",
+      "Artículo 244 bis. Reservas hidrológicas. Concepto y tip"
     ]
   ],
   "rafael": [
@@ -24337,6 +26413,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-4",
       "Artículo 4. Especializaciones de los títulos de Técnico"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-49-bis",
+      "Artículo 49 bis. Orden de preferencia de usos privativo"
     ]
   ],
   "racionaliza": [
@@ -24447,6 +26529,172 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-38",
       "Artículo 38. Observaciones de terceros."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-154",
+      "Artículo 154. Facultades de supervisión de las Administ"
+    ]
+  ],
+  "raro": [
+    [
+      "BOE-A-1996-8930",
+      "title3",
+      "art-14",
+      "Artículo 14. Contenido y características del derecho mo"
+    ]
+  ],
+  "radiodifusora": [
+    [
+      "BOE-A-1996-8930",
+      "title3",
+      "art-20",
+      "Artículo 20. Comunicación pública."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title4",
+      "art-36",
+      "Artículo 36. Cable, satélite y grabaciones técnicas."
+    ]
+  ],
+  "radiodifundida": [
+    [
+      "BOE-A-1996-8930",
+      "title3",
+      "art-20",
+      "Artículo 20. Comunicación pública."
+    ]
+  ],
+  "radiodifusiones": [
+    [
+      "BOE-A-1996-8930",
+      "title3",
+      "art-20",
+      "Artículo 20. Comunicación pública."
+    ]
+  ],
+  "radiodifundidas": [
+    [
+      "BOE-A-1996-8930",
+      "title4",
+      "art-37-bis",
+      "Artículo 37 bis. Obras huérfanas."
+    ]
+  ],
+  "radiodifusoras": [
+    [
+      "BOE-A-1996-8930",
+      "title22",
+      "art-197",
+      "Artículo 197. Límites a la propiedad intelectual y medi"
+    ]
+  ],
+  "radicalizaciones": [
+    [
+      "BOE-A-2022-11589",
+      "title2",
+      "art-14",
+      "Artículo 14. Derecho a la igualdad de trato y no discri"
+    ],
+    [
+      "BOE-A-2022-11589",
+      "title3",
+      "art-33",
+      "Artículo 33. Promoción del derecho a la igualdad de tra"
+    ]
+  ],
+  "rapa": [
+    [
+      "BOE-A-1986-10638",
+      "title3",
+      "art-10",
+      "Artículo 10. Gestión de los episodios de avenidas e inu"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-171-bis",
+      "Artículo 171 bis. Contenido del programa de actuación d"
+    ]
+  ],
+  "rasas": [
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-275",
+      "Artículo 275."
+    ]
+  ],
+  "rastrillos": [
+    [
+      "BOE-A-1986-10638",
+      "title9",
+      "art-357",
+      "Artículo 357. Definiciones."
+    ]
+  ],
+  "radiada": [
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-51",
+      "Artículo 51. Procedimiento simplificado para aprobación"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-53",
+      "Artículo 53. Estudio previo de niveles de exposición ra"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title5",
+      "art-54",
+      "Artículo 54. Autorización para la puesta en servicio de"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title5",
+      "art-57",
+      "Artículo 57. Certificado de niveles de exposición radio"
+    ]
+  ],
+  "radiotelevisivo": [
+    [
+      "BOE-A-2006-9958",
+      "title2",
+      "art-16",
+      "Artículo 16. Competencias y funciones."
+    ]
+  ],
+  "radiometria": [
+    [
+      "BOE-A-1992-23429",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-1992-23429",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-1992-23429",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ]
+  ],
+  "radiofrecuencia": [
+    [
+      "BOE-A-2004-4513",
+      "title1",
+      "art-1",
+      "Artículo 1. Laboratorios asociados y depositarios de pa"
     ]
   ]
 };

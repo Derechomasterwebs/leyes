@@ -16,5 +16,13 @@ window.BOE_SEARCH_SHARDS["ke"] = {
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
     ]
+  ],
+  "kext": [
+    [
+      "BOE-A-1986-10638",
+      "title7",
+      "art-326-ter",
+      "Artículo 326 ter. Valoración de daños al dominio públic"
+    ]
   ]
 };

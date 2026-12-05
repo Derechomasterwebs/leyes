@@ -1913,6 +1913,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title5",
       "art-81",
       "Artículo 81. Control y seguimiento del consumo de medic"
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title4",
+      "art-98",
+      "Artículo 98. Embargo de títulos, valores u otros activo"
     ]
   ],
   "uso": [
@@ -3699,6 +3705,24 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-159",
+      "Artículo 159. Estatutos."
+    ],
+    [
+      "BOE-A-2022-11589",
+      "title2",
+      "art-17",
+      "Artículo 17. Derecho a la igualdad de trato y no discri"
+    ],
+    [
+      "BOE-A-2022-11589",
+      "title3",
+      "art-29",
+      "Artículo 29. Legitimación para la defensa del derecho a"
     ]
   ],
   "usar": [
@@ -4259,6 +4283,36 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-18",
       "Artículo 18. Obligaciones de los titulares de las insta"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-156",
+      "Artículo 156. Principios generales de representación de"
+    ],
+    [
+      "BOE-A-2022-11589",
+      "title3",
+      "art-38",
+      "Artículo 38. Formación."
+    ],
+    [
+      "BOE-A-1979-30177",
+      "title1",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-50",
+      "Artículo 50."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title8",
+      "art-344",
+      "Artículo 344. Formalización y contenido de los contrato"
     ]
   ],
   "usadas": [
@@ -5853,6 +5907,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title3",
       "art-14",
       "Artículo 14. Dirección de prevención, estudios y estadí"
+    ],
+    [
+      "BOE-A-2022-11589",
+      "title2",
+      "art-18",
+      "Artículo 18. Derecho a la igualdad de trato y no discri"
     ]
   ],
   "usufructo": [
@@ -6741,6 +6801,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title5",
       "art-25",
       "Artículo 25. Requisitos de los organismos notificados."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-49-bis",
+      "Artículo 49 bis. Orden de preferencia de usos privativo"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-198",
+      "Artículo 198. Normas generales."
     ]
   ],
   "usufructuario": [
@@ -7127,6 +7199,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title31",
       "art-1573",
       "Artículo 1573."
+    ],
+    [
+      "BOE-A-1996-4447",
+      "title3",
+      "art-46",
+      "Artículo 46. En el Régimen Especial de los Trabajadores"
     ]
   ],
   "usufructos": [
@@ -7197,6 +7275,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-7",
       "Artículo 7. Señalización interior accesible."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-49-bis",
+      "Artículo 49 bis. Orden de preferencia de usos privativo"
     ]
   ],
   "usado": [
@@ -7839,6 +7923,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-1",
       "Artículo 1. Ámbito objetivo."
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title2",
+      "art-18",
+      "Artículo 18. Legitimación para el cobro."
     ]
   ],
   "usurpados": [

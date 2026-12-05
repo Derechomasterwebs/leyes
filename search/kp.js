@@ -8,5 +8,13 @@ window.BOE_SEARCH_SHARDS["kp"] = {
       "art-16",
       "Artículo 16. Requisitos técnicos de las instalaciones q"
     ]
+  ],
+  "kpv": [
+    [
+      "BOE-A-1986-10638",
+      "title7",
+      "art-326-ter",
+      "Artículo 326 ter. Valoración de daños al dominio públic"
+    ]
   ]
 };

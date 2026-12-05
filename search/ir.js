@@ -561,6 +561,30 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title5",
       "art-94",
       "Artículo 94. Modificación de la Ley 25/1990, de 20 de d"
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title4",
+      "art-120",
+      "Artículo 120. Celebración de subasta y adjudicación de "
+    ],
+    [
+      "BOE-A-2022-11589",
+      "title5",
+      "art-48",
+      "Artículo 48. Sanciones."
+    ],
+    [
+      "BOE-A-2022-17476",
+      "title2",
+      "art-12",
+      "Artículo 12. Pago de la ayuda."
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title4",
+      "art-67",
+      "Artículo 67. Sistema de control de calidad interno."
     ]
   ],
   "ira": [
@@ -1361,6 +1385,48 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-9",
       "Artículo 9. Presentación de solicitudes."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title3",
+      "art-25",
+      "Artículo 25. Compensación equitativa por copia privada."
+    ],
+    [
+      "BOE-A-1996-4447",
+      "title3",
+      "art-17",
+      "Artículo 17. Comunicación de variaciones de datos."
+    ],
+    [
+      "BOE-A-2014-13613",
+      "title2",
+      "art-37",
+      "Artículo 37. Procedimiento de retención."
+    ],
+    [
+      "BOE-A-2014-13613",
+      "title3",
+      "art-51",
+      "Artículo 51. Adhesión al compartimento Fondo de Impulso"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-244-ter",
+      "Artículo 244 ter. Declaración de las reservas hidrológi"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title6",
+      "art-302",
+      "Artículo 302. Obras hidráulicas explotadas por el organ"
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title3",
+      "art-29",
+      "Artículo 29. Examen de aptitud."
     ]
   ],
   "irregular": [
@@ -2011,6 +2077,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title16",
       "art-281",
       "Artículo 281. Auto de resolución del incidente."
+    ],
+    [
+      "BOE-A-2022-17476",
+      "title2",
+      "art-8",
+      "Artículo 8. Instrucción, justificación y resolución."
     ]
   ],
   "irrecurrible": [
@@ -2075,6 +2147,54 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title24",
       "art-646",
       "Artículo 646."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title3",
+      "art-24",
+      "Artículo 24. Derecho de participación."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title3",
+      "art-25",
+      "Artículo 25. Compensación equitativa por copia privada."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title4",
+      "art-32",
+      "Artículo 32. Citas y reseñas e ilustración con fines ed"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title6",
+      "art-48-bis",
+      "Artículo 48 bis. Derecho de revocación."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title7",
+      "art-90",
+      "Artículo 90. Remuneración de los autores."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title9",
+      "art-108",
+      "Artículo 108. Comunicación pública."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title9",
+      "art-109",
+      "Artículo 109. Distribución."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title9",
+      "art-113",
+      "Artículo 113. Derechos morales."
     ]
   ],
   "irretroactividad": [
@@ -2789,6 +2909,48 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title13",
       "art-142",
       "Artículo 142. Asignación de fecha de presentación y exa"
+    ],
+    [
+      "BOE-A-2020-17340",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios de gestión."
+    ],
+    [
+      "BOE-A-2022-11589",
+      "title5",
+      "art-47",
+      "Artículo 47. Infracciones."
+    ],
+    [
+      "BOE-A-2022-17476",
+      "title2",
+      "art-13",
+      "Artículo 13. Impagos, penalizaciones y fraude."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-228",
+      "Artículo 228. Procedimiento de constitución de una comu"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title2",
+      "art-4",
+      "Artículo 4. Administración del dominio público radioelé"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title9",
+      "art-96",
+      "Artículo 96. Facultades del personal de inspección del "
+    ],
+    [
+      "BOE-A-1991-6824",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ],
   "irrevocables": [
@@ -3107,6 +3269,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title6",
       "art-25",
       "Artículo 25. Lucha contra el fraude y conflicto de inte"
+    ],
+    [
+      "BOE-A-2019-2364",
+      "title2",
+      "art-2",
+      "Artículo 2. Obtención, utilización y revelación lícitas"
     ]
   ],
   "irrevocable": [
@@ -3455,6 +3623,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title41",
       "art-1889",
       "Artículo 1889."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title3",
+      "art-14",
+      "Artículo 14. Contenido y características del derecho mo"
     ]
   ],
   "irregularmente": [
@@ -3689,6 +3863,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title6",
       "art-59",
       "Artículo 59. Concesión administrativa."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-154",
+      "Artículo 154."
     ]
   ],
   "irrenunciabilidad": [
@@ -3845,6 +4025,24 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-6",
       "Artículo 6. Naturaleza."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title3",
+      "art-14",
+      "Artículo 14. Contenido y características del derecho mo"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title6",
+      "art-55",
+      "Artículo 55. Beneficios irrenunciables."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title7",
+      "art-90",
+      "Artículo 90. Remuneración de los autores."
     ]
   ],
   "irrelevantes": [
@@ -3879,6 +4077,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-37",
       "Artículo 37. Estructura de la información de los regist"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-192",
+      "Artículo 192. Contenido del Registro y código de identi"
     ]
   ],
   "irrepetibilidad": [
@@ -4081,6 +4285,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title20",
       "art-569",
       "Artículo 569."
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title4",
+      "art-91",
+      "Artículo 91. Orden de prelación que se debe observar en"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-91",
+      "Artículo 91."
     ]
   ],
   "irun": [
@@ -4461,6 +4677,22 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title41",
       "art-1896",
       "Artículo 1896."
+    ]
+  ],
+  "irrefutable": [
+    [
+      "BOE-A-2022-17476",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "irreconciliables": [
+    [
+      "BOE-A-2015-12301",
+      "title4",
+      "art-13",
+      "Artículo 13. Terminación del procedimiento."
     ]
   ]
 };

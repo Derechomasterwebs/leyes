@@ -2035,6 +2035,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title13",
       "art-225",
       "Artículo 225. Decisión sobre la admisión del recurso."
+    ],
+    [
+      "BOE-A-1996-4447",
+      "title3",
+      "art-35",
+      "Artículo 35. Efectos especiales de las altas y bajas de"
     ]
   ],
   "omitir": [
@@ -2157,6 +2163,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title8",
       "art-137",
       "Artículo 137. Infracciones de los mutualistas y benefic"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title10",
+      "art-108",
+      "Artículo 108. Constitución de limitaciones y servidumbr"
     ]
   ],
   "omitido": [
@@ -2383,6 +2395,18 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title8",
       "art-182",
       "Artículo 182. Sentencia."
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title6",
+      "art-130",
+      "Artículo 130. Incumplimiento de la obligación de remisi"
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title6",
+      "art-134",
+      "Artículo 134. Información sustancialmente incorrecta o "
     ]
   ],
   "omite": [

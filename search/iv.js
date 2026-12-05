@@ -331,6 +331,12 @@ window.BOE_SEARCH_SHARDS["iv"] = {
       "title2",
       "art-112-bis",
       "Artículo 112 bis. Devolución del impuesto soportado en "
+    ],
+    [
+      "BOE-A-2022-17476",
+      "title2",
+      "art-10",
+      "Artículo 10. Admisibilidad del impuesto sobre el valor "
     ]
   ],
   "ive": [

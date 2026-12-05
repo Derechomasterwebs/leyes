@@ -2321,6 +2321,42 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title2",
       "art-33",
       "Artículo 33. Jornada de trabajo y descansos en los buqu"
+    ],
+    [
+      "BOE-A-1996-4447",
+      "title3",
+      "art-45",
+      "Artículo 45. En el Régimen Especial Agrario."
+    ],
+    [
+      "BOE-A-1996-4447",
+      "title3",
+      "art-48",
+      "Artículo 48. En el Sistema Especial para Trabajadores p"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-102",
+      "Artículo 102. Elementos de la concesión."
+    ],
+    [
+      "BOE-A-2018-10065",
+      "title1",
+      "art-2",
+      "Artículo 2. Actuaciones a desarrollar por las mutuas en"
+    ],
+    [
+      "BOE-A-2020-4554",
+      "title5",
+      "art-25",
+      "Artículo 25. Cotización en situación de inactividad en "
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title4",
+      "art-35",
+      "Artículo 35. Actividades de formación continuada."
     ]
   ],
   "joven": [
@@ -2461,6 +2497,12 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title11",
       "art-119",
       "Artículo 119. Obligaciones del titular de la práctica."
+    ],
+    [
+      "BOE-A-2022-17476",
+      "title2",
+      "art-6",
+      "Artículo 6. Criterios objetivos de otorgamiento de la s"
     ]
   ],
   "joyas": [
@@ -2707,6 +2749,14 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ]
+  ],
+  "jorge": [
+    [
+      "BOE-A-2023-2628",
+      "title2",
+      "art-3",
+      "Artículo 3. Denominación y domicilio institucional."
     ]
   ]
 };

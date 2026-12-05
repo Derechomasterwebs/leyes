@@ -1569,6 +1569,78 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title8",
       "art-82",
       "Artículo 82. Principios generales."
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title4",
+      "art-105",
+      "Artículo 105. Presentación de los mandamientos de embar"
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title4",
+      "art-111",
+      "Artículo 111. Fijación del tipo para la enajenación."
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title4",
+      "art-117",
+      "Artículo 117. Anuncio de subasta."
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title4",
+      "art-122",
+      "Artículo 122. Actuaciones posteriores a la adjudicación"
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title4",
+      "art-125",
+      "Artículo 125. Adjudicación de bienes inmuebles."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-103",
+      "Artículo 103."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-145",
+      "Artículo 145."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-146",
+      "Artículo 146."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-191",
+      "Artículo 191. Características de la aplicación informát"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-192",
+      "Artículo 192. Contenido del Registro y código de identi"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-193",
+      "Artículo 193. Características del aprovechamiento y det"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title6",
+      "art-287",
+      "Artículo 287. Base imponible y gravámenes."
     ]
   ],
   "grave": [
@@ -5353,6 +5425,78 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title7",
       "art-89",
       "Artículo 89. Documentación del acto de juicio."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title3",
+      "art-19",
+      "Artículo 19. Distribución."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title4",
+      "art-36",
+      "Artículo 36. Cable, satélite y grabaciones técnicas."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title7",
+      "art-90",
+      "Artículo 90. Remuneración de los autores."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title9",
+      "art-108",
+      "Artículo 108. Comunicación pública."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title9",
+      "art-109",
+      "Artículo 109. Distribución."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title11",
+      "art-120",
+      "Artículo 120. Definiciones."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title11",
+      "art-122",
+      "Artículo 122. Comunicación pública."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title11",
+      "art-123",
+      "Artículo 123. Distribución."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-153",
+      "Artículo 153. Requisitos de los operadores de gestión i"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title23",
+      "art-201",
+      "Artículo 201. Productores, realizadores de meras fotogr"
+    ],
+    [
+      "BOE-A-2019-2364",
+      "title5",
+      "art-15",
+      "Artículo 15. Tratamiento de la información que pueda co"
+    ],
+    [
+      "BOE-A-1985-17303",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
     ]
   ],
   "gravemente": [
@@ -6225,6 +6369,36 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-19",
       "Artículo 19. Competencias."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title7",
+      "art-90",
+      "Artículo 90. Remuneración de los autores."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-149",
+      "Artículo 149. Revocación de la autorización."
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title2",
+      "art-54",
+      "Artículo 54. Medidas cautelares."
+    ],
+    [
+      "BOE-A-1979-30177",
+      "title2",
+      "art-17",
+      "Artículo 17."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title9",
+      "art-358",
+      "Artículo 358. Clasificación de las presas y embalses."
     ]
   ],
   "graduacion": [
@@ -6779,6 +6953,36 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title8",
       "art-115",
       "Artículo 115. Contenido de la sentencia."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-192",
+      "Artículo 192. Sanciones."
+    ],
+    [
+      "BOE-A-2022-11589",
+      "title5",
+      "art-48",
+      "Artículo 48. Sanciones."
+    ],
+    [
+      "BOE-A-2022-11589",
+      "title5",
+      "art-49",
+      "Artículo 49. Criterios de graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title6",
+      "art-128",
+      "Artículo 128. Realización de trabajos de auditoría sin "
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title6",
+      "art-135",
+      "Artículo 135. Criterios de graduación de las sanciones."
     ]
   ],
   "gratuito": [
@@ -7929,6 +8133,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-18",
       "Artículo 18. Procedimientos no jurisdiccionales de solu"
+    ],
+    [
+      "BOE-A-2006-625",
+      "title2",
+      "art-13",
+      "Artículo 13. Gratuidad de las funciones y compensacione"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-46",
+      "Artículo 46. Derechos de gratuidad en los procedimiento"
     ]
   ],
   "gratuita": [
@@ -9225,6 +9441,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-6",
       "Artículo 6. Reglas de comportamiento del militar."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-251-bis",
+      "Artículo 251 bis. Determinación de los valores límite d"
     ]
   ],
   "grafica": [
@@ -9593,6 +9815,48 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-21",
       "Artículo 21. Tasas por Inscripción y de Acreditación Ca"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title7",
+      "art-89",
+      "Artículo 89. Presunción de cesión en caso de transforma"
+    ],
+    [
+      "BOE-A-2018-17605",
+      "title2",
+      "art-3",
+      "Artículo 3. Obligaciones de servicio público."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-86",
+      "Artículo 86. Uso privativo de aguas pluviales por dispo"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-87",
+      "Artículo 87. Uso privativo de aguas subterráneas por di"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-191",
+      "Artículo 191. Características de la aplicación informát"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-193",
+      "Artículo 193. Características del aprovechamiento y det"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-242-bis",
+      "Artículo 242 bis. Proyecto de deslinde y resolución del"
     ]
   ],
   "grosor": [
@@ -9905,6 +10169,90 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title16",
       "art-238",
       "Artículo 238. Cuestiones incidentales."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title7",
+      "art-90",
+      "Artículo 90. Remuneración de los autores."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title9",
+      "art-108",
+      "Artículo 108. Comunicación pública."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title9",
+      "art-109",
+      "Artículo 109. Distribución."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title9",
+      "art-110-bis",
+      "Artículo 110 bis. Disposiciones relativas a la cesión d"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title9",
+      "art-112",
+      "Artículo 112. Duración de los derechos de explotación."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title10",
+      "art-119",
+      "Artículo 119. Duración de los derechos."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title11",
+      "art-120",
+      "Artículo 120. Definiciones."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title11",
+      "art-121",
+      "Artículo 121. Reproducción."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title11",
+      "art-123",
+      "Artículo 123. Distribución."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title11",
+      "art-124",
+      "Artículo 124. Otros derechos de explotación."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title11",
+      "art-125",
+      "Artículo 125. Duración de los derechos de explotación."
+    ],
+    [
+      "BOE-A-1996-4447",
+      "title3",
+      "art-10",
+      "Artículo 10. Concepto de empresario en la Seguridad Soc"
+    ],
+    [
+      "BOE-A-1985-17303",
+      "title1",
+      "art-8",
+      "Artículo 8. Jornada."
+    ],
+    [
+      "BOE-A-2015-12301",
+      "title7",
+      "art-23",
+      "Artículo 23. Instrucción del procedimiento."
     ]
   ],
   "graduado": [
@@ -10725,6 +11073,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title7",
       "art-81",
       "Artículo 81. Admisión de la demanda."
+    ],
+    [
+      "BOE-A-2023-2628",
+      "title4",
+      "art-12",
+      "Artículo 12. Nombramiento de vocales y Secretaría del C"
     ]
   ],
   "grados": [
@@ -11895,6 +12249,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title17",
       "art-289",
       "Artículo 289. Abono de anticipos."
+    ],
+    [
+      "BOE-A-1991-6824",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ],
   "gran": [
@@ -16591,6 +16951,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-12",
       "Artículo 12. Subsecretaría de la Presidencia, Justicia "
+    ],
+    [
+      "BOE-A-1979-30177",
+      "title2",
+      "art-13",
+      "Artículo 13."
     ]
   ],
   "grava": [
@@ -16943,6 +17309,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-54",
       "Artículo 54. Comunicación edictal electrónica."
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title8",
+      "art-53",
+      "Artículo 53. Bienes adscritos."
     ]
   ],
   "graficos": [
@@ -17023,6 +17395,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-9",
       "Artículo 9. Sistemas interactivos de información."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title3",
+      "art-10",
+      "Artículo 10. Obras y títulos originales."
+    ],
+    [
+      "BOE-A-2024-6087",
+      "title1",
+      "art-5-bis",
+      "Artículo 5 bis. Dirección General de Artes Escénicas y "
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-193",
+      "Artículo 193. Características del aprovechamiento y det"
     ]
   ],
   "gratuitos": [
@@ -17283,6 +17673,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-61",
       "Artículo 61. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-1985-17303",
+      "title1",
+      "art-8",
+      "Artículo 8. Jornada."
     ]
   ],
   "gramos": [
@@ -18091,6 +18487,36 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-111-bis",
       "Artículo 111 bis. Utilización por registradores de sist"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title4",
+      "art-38",
+      "Artículo 38. Actos oficiales y ceremonias religiosas."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title6",
+      "art-67",
+      "Artículo 67. Derechos de autor en caso de venta en sald"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title6",
+      "art-78",
+      "Artículo 78. Obligaciones del cesionario."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-89",
+      "Artículo 89."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-254",
+      "Artículo 254. Censos de Vertidos Autorizados."
     ]
   ],
   "grabados": [
@@ -18159,6 +18585,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title3",
+      "art-24",
+      "Artículo 24. Derecho de participación."
     ]
   ],
   "gravados": [
@@ -18437,6 +18869,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title3",
+      "art-9",
+      "Artículo 9. Zona de policía."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title6",
+      "art-289",
+      "Artículo 289. Concepto y hecho imponible."
     ]
   ],
   "grasas": [
@@ -19401,6 +19845,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title20",
       "art-552",
       "Artículo 552."
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title4",
+      "art-122",
+      "Artículo 122. Actuaciones posteriores a la adjudicación"
     ]
   ],
   "granalla": [
@@ -19851,6 +20301,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-44",
       "Artículo 44. Órganos centralizados de prevención de inc"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title23",
+      "art-200",
+      "Artículo 200. Artistas intérpretes o ejecutantes."
     ]
   ],
   "graduara": [
@@ -20137,6 +20593,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title7",
       "art-89",
       "Artículo 89. Documentación del acto de juicio."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title3",
+      "art-10",
+      "Artículo 10. Obras y títulos originales."
+    ],
+    [
+      "BOE-A-2023-2628",
+      "title3",
+      "art-4",
+      "Artículo 4. Funciones y competencias."
     ]
   ],
   "graduandose": [
@@ -20379,6 +20847,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación de la Ley 41/1998, de 9 de dic"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title6",
+      "art-284",
+      "Artículo 284. Canon de utilización del dominio público "
     ]
   ],
   "grandezas": [
@@ -20473,6 +20947,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title11",
       "art-93",
       "Artículo 93. Régimen fiscal especial aplicable a los tr"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-212",
+      "Artículo 212."
     ]
   ],
   "gradualmente": [
@@ -20559,6 +21039,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-38",
       "Artículo 38. Del control financiero de las Entidades ge"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title6",
+      "art-301",
+      "Artículo 301."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title6",
+      "art-308",
+      "Artículo 308."
     ]
   ],
   "granjas": [
@@ -20609,6 +21101,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-18",
       "Artículo 18. Visitas y controles."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title3",
+      "art-9-bis",
+      "Artículo 9 bis. Limitaciones a los usos en la zona de f"
     ]
   ],
   "gravan": [
@@ -20755,6 +21253,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title7",
       "art-77",
       "Artículo 77. Exhibición previa de documentos."
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title6",
+      "art-122",
+      "Artículo 122. Resolución."
     ]
   ],
   "gravosas": [
@@ -20897,6 +21401,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-21",
       "Artículo 21. Tasas por Inscripción y de Acreditación Ca"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title3",
+      "art-10",
+      "Artículo 10. Obras y títulos originales."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title3",
+      "art-24",
+      "Artículo 24. Derecho de participación."
     ]
   ],
   "grande": [
@@ -21077,6 +21593,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
       "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
+    ],
+    [
+      "BOE-A-2018-17605",
+      "title2",
+      "art-3",
+      "Artículo 3. Obligaciones de servicio público."
+    ],
+    [
+      "BOE-A-2023-2628",
+      "title3",
+      "art-4",
+      "Artículo 4. Funciones y competencias."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-130",
+      "Artículo 130. Procedimiento para otorgar concesiones de"
     ]
   ],
   "granada": [
@@ -21437,6 +21971,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-4",
       "Artículo 4.º"
+    ],
+    [
+      "BOE-A-2022-16586",
+      "title2",
+      "art-9",
+      "Artículo 9. Normas específicas relativas a las interven"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title2",
+      "art-1-bis",
+      "Artículo 1 bis. Definiciones."
     ]
   ],
   "graciosa": [
@@ -21511,6 +22057,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-119",
       "Art. 119. Derrames."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title9",
+      "art-357",
+      "Artículo 357. Definiciones."
     ]
   ],
   "gruesas": [
@@ -21533,6 +22085,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-42",
       "Artículo 42. Procedimientos específicos de la intervenc"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title3",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "grasos": [
@@ -22097,6 +22655,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title30",
       "art-29-7",
       "Artículo 29. Condiciones para admitir el deterioro temp"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-259-quater",
+      "Artículo 259 quater. Requisitos de los vertidos por des"
     ]
   ],
   "gray": [
@@ -22405,6 +22969,22 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ]
+  ],
+  "graduandolas": [
+    [
+      "BOE-A-1986-10638",
+      "title9",
+      "art-364",
+      "Artículo 364. Normas Técnicas de Seguridad de Presas y "
+    ]
+  ],
+  "gri": [
+    [
+      "BOE-A-2008-3868",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones y ámbito."
     ]
   ]
 };

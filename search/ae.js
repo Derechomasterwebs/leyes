@@ -871,6 +871,36 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-28",
       "Artículo 28. Tasa de seguridad aeroportuaria."
+    ],
+    [
+      "BOE-A-1979-30177",
+      "title2",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-1979-30177",
+      "title2",
+      "art-12",
+      "Artículo 12."
+    ],
+    [
+      "BOE-A-1979-30177",
+      "title2",
+      "art-17",
+      "Artículo 17."
+    ],
+    [
+      "BOE-A-2021-9176",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1982-15030",
+      "title2",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "aerea": [
@@ -3171,6 +3201,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title6",
       "art-61",
       "Artículo 61. Límites generales y agotamiento del derech"
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title4",
+      "art-102",
+      "Artículo 102. Embargo de los restantes bienes muebles y"
     ]
   ],
   "aeropuerto": [
@@ -4981,6 +5017,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title4",
       "art-67",
       "Artículo 67. Régimen Jurídico de la Sociedad Estatal pa"
+    ],
+    [
+      "BOE-A-2018-5890",
+      "title2",
+      "art-6",
+      "Artículo 6. Combustibles y energía suministrados en el "
     ]
   ],
   "aeroportuaria": [
@@ -5833,6 +5875,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title4",
       "art-67",
       "Artículo 67. Régimen Jurídico de la Sociedad Estatal pa"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-78-bis",
+      "Artículo 78 bis. Declaración Responsable para actividad"
     ]
   ],
   "aeronautica": [
@@ -6425,6 +6473,18 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title4",
       "art-67",
       "Artículo 67. Régimen Jurídico de la Sociedad Estatal pa"
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title5",
+      "art-60",
+      "Artículo 60. Ausencia de perturbaciones y cumplimiento "
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title10",
+      "art-106",
+      "Artículo 106. Limitaciones y servidumbres para la prote"
     ]
   ],
   "aeroespaciales": [
@@ -6643,6 +6703,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title2",
       "art-20",
       "Artículo 20. Escala de oficiales."
+    ],
+    [
+      "BOE-A-2004-4513",
+      "title1",
+      "art-1",
+      "Artículo 1. Laboratorios asociados y depositarios de pa"
     ]
   ],
   "aerotermica": [
@@ -7735,6 +7801,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title7",
       "art-67-ter",
       "Artículo 67 ter. Análisis nacional de riesgos."
+    ],
+    [
+      "BOE-A-2023-2628",
+      "title6",
+      "art-26",
+      "Artículo 26. Recursos económicos."
     ]
   ],
   "aeronauticos": [
@@ -8329,6 +8401,336 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title5",
       "art-45",
       "Artículo 45. Del voluntariado en la cooperación para el"
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title1",
+      "articulo-unico-aprobacion-del-estatuto-de-la-agencia-estatal",
+      "Artículo único. Aprobación del Estatuto de la Agencia E"
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza, régimen jurídico, adscripción y"
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title2",
+      "art-2",
+      "Artículo 2. Objeto y fines."
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title2",
+      "art-3",
+      "Artículo 3. Potestades administrativas."
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title2",
+      "art-4",
+      "Artículo 4. Colaboración administrativa."
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title3",
+      "art-5",
+      "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title3",
+      "art-6",
+      "Artículo 6. Modalidades e instrumentos de actuación."
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title3",
+      "art-7",
+      "Artículo 7. Disposiciones."
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title4",
+      "art-8",
+      "Artículo 8. Principios."
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title5",
+      "art-9",
+      "Artículo 9. Órganos de gobierno."
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title5",
+      "art-10",
+      "Artículo 10. La Presidencia."
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title5",
+      "art-11",
+      "Artículo 11. El Consejo Rector."
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title5",
+      "art-12",
+      "Artículo 12. La Comisión Permanente."
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title5",
+      "art-13",
+      "Artículo 13. La Dirección."
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title5",
+      "art-14",
+      "Artículo 14. La Comisión de control."
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title5",
+      "art-15",
+      "Artículo 15. El Consejo Asesor."
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title5",
+      "art-16",
+      "Artículo 16. Estructura básica."
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title5",
+      "art-17",
+      "Artículo 17. Dirección de Cooperación Sectorial, Europe"
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title5",
+      "art-18",
+      "Artículo 18. Dirección de Cooperación con América Latin"
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title5",
+      "art-19",
+      "Artículo 19. Dirección de Cooperación con África, Mundo"
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title5",
+      "art-20",
+      "Artículo 20. Dirección de Alianzas para el Desarrollo S"
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title5",
+      "art-21",
+      "Artículo 21. Dirección de Relaciones Culturales y Cient"
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title5",
+      "art-22",
+      "Artículo 22. Dirección de Acción Humanitaria."
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title5",
+      "art-23",
+      "Artículo 23. Dirección de Cooperación Financiera y Gere"
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title5",
+      "art-24",
+      "Artículo 24. Secretaría General."
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title5",
+      "art-25",
+      "Artículo 25. Gabinete Técnico."
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title5",
+      "art-26",
+      "Artículo 26. Subdirección de Estrategia, Seguimiento y "
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title5",
+      "art-28",
+      "Artículo 28. Oficinas de la Cooperación Española con fu"
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title5",
+      "art-29",
+      "Artículo 29. Centros Culturales y Centros de Formación."
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title5",
+      "art-30",
+      "Artículo 30. Deber de cuidado respecto a la red exterio"
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title5",
+      "art-31",
+      "Artículo 31. Suplencia de los titulares de órganos dire"
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title6",
+      "art-33",
+      "Artículo 33. Planificación estratégica."
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title6",
+      "art-34",
+      "Artículo 34. Contrato de gestión."
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title6",
+      "art-35",
+      "Artículo 35. Plan de acción anual."
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title6",
+      "art-36",
+      "Artículo 36. Gestión orientada a resultados."
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title6",
+      "art-37",
+      "Artículo 37. Transformación digital, agilidad y trabajo"
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title6",
+      "art-38",
+      "Artículo 38. Tratamiento de datos de carácter personal."
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title6",
+      "art-39",
+      "Artículo 39. Gestión del conocimiento e innovación."
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title7",
+      "art-40",
+      "Artículo 40. Régimen de personal y política de recursos"
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title7",
+      "art-41",
+      "Artículo 41. Clases de personal."
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title7",
+      "art-42",
+      "Artículo 42. Acceso y selección."
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title7",
+      "art-43",
+      "Artículo 43. Previsión de necesidades de recursos human"
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title7",
+      "art-44",
+      "Artículo 44. Ordenación y provisión de puestos de traba"
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title7",
+      "art-45",
+      "Artículo 45. Carrera profesional y promoción."
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title7",
+      "art-46",
+      "Artículo 46. Movilidad."
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title7",
+      "art-47",
+      "Artículo 47. Personal directivo."
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title7",
+      "art-48",
+      "Artículo 48. Régimen retributivo."
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title7",
+      "art-49",
+      "Artículo 49. Comisiones paritarias."
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title8",
+      "art-50",
+      "Artículo 50. Contratación."
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title8",
+      "art-53",
+      "Artículo 53. Bienes adscritos."
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title9",
+      "art-55",
+      "Artículo 55. Recursos económicos."
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title9",
+      "art-56",
+      "Artículo 56. Participación en sociedades mercantiles o "
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title9",
+      "art-57",
+      "Artículo 57. Presupuesto."
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title9",
+      "art-58",
+      "Artículo 58. Contabilidad."
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title9",
+      "art-59",
+      "Artículo 59. Control."
     ]
   ],
   "aerodeslizadores": [
@@ -8405,6 +8807,14 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title2",
       "art-30",
       "Artículo 30. Normas."
+    ]
+  ],
+  "aerospacial": [
+    [
+      "BOE-A-2002-1754",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
     ]
   ]
 };

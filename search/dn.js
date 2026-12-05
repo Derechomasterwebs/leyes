@@ -121,6 +121,12 @@ window.BOE_SEARCH_SHARDS["dn"] = {
       "title6",
       "art-50",
       "Artículo 50. Votación."
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title4",
+      "art-31",
+      "Artículo 31. Documentación administrativa."
     ]
   ],
   "dnsh": [

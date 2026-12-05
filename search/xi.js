@@ -265,6 +265,18 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title5",
       "art-101",
       "Artículo 101. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2019-2364",
+      "title5",
+      "art-17",
+      "Artículo 17. Diligencias de comprobación de hechos."
+    ],
+    [
+      "BOE-A-2019-2364",
+      "title5",
+      "art-20",
+      "Artículo 20. Petición y régimen de las medidas cautelar"
     ]
   ],
   "xiv": [

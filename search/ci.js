@@ -3469,6 +3469,30 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-7",
       "Artículo 7. Efectos sobre indemnizaciones y restitucion"
+    ],
+    [
+      "BOE-A-2015-10922",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto."
+    ],
+    [
+      "BOE-A-2015-10922",
+      "title2",
+      "art-4",
+      "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2022-11589",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito objetivo de aplicación."
+    ],
+    [
+      "BOE-A-2022-11589",
+      "title2",
+      "art-18",
+      "Artículo 18. Derecho a la igualdad de trato y no discri"
     ]
   ],
   "ciudades": [
@@ -4523,6 +4547,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-32",
       "Artículo 32. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2006-9958",
+      "title2",
+      "art-13",
+      "Artículo 13. Cese."
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title4",
+      "art-37",
+      "Artículo 37. Principio general de independencia."
     ]
   ],
   "ciudadano": [
@@ -5095,6 +5131,30 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-14",
       "Artículo 14. Prestación de servicios de atención."
+    ],
+    [
+      "BOE-A-1996-4447",
+      "title3",
+      "art-21",
+      "Artículo 21. Número de la Seguridad Social."
+    ],
+    [
+      "BOE-A-2024-10237",
+      "title1",
+      "art-10",
+      "Artículo 10. Subsecretaría de Inclusión, Seguridad Soci"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-190",
+      "Artículo 190. La Oficina del Registro de Aguas."
+    ],
+    [
+      "BOE-A-2006-9958",
+      "title2",
+      "art-43",
+      "Artículo 43. Transparencia y atención al ciudadano."
     ]
   ],
   "circunstancia": [
@@ -7393,6 +7453,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-23",
       "Artículo 23. Publicación de información sobre los benef"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title6",
+      "art-56",
+      "Artículo 56. Transmisión de derechos a los propietarios"
+    ],
+    [
+      "BOE-A-1996-4447",
+      "title3",
+      "art-13",
+      "Artículo 13. Práctica de la inscripción."
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title3",
+      "art-80",
+      "Artículo 80. Reintegro de prestaciones indebidamente pe"
     ]
   ],
   "citados": [
@@ -9619,6 +9697,36 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-124",
       "Artículo 124. Deber particular de información en los se"
+    ],
+    [
+      "BOE-A-2022-16586",
+      "title8",
+      "art-36",
+      "Artículo 36. Notificaciones de las comunidades autónoma"
+    ],
+    [
+      "BOE-A-2006-9958",
+      "title2",
+      "art-13",
+      "Artículo 13. Cese."
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title4",
+      "art-52",
+      "Artículo 52. Importancia relativa e incidencia signific"
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title4",
+      "art-53",
+      "Artículo 53. Elaboración de información significativa."
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title4",
+      "art-55",
+      "Artículo 55. Carácter significativo de una entidad vinc"
     ]
   ],
   "cincuenta": [
@@ -20001,6 +20109,30 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-2021-9176",
+      "title2",
+      "art-4-bis",
+      "Artículo 4 bis. Requisitos para el ejercicio de la acti"
+    ],
+    [
+      "BOE-A-2021-9176",
+      "title4",
+      "art-19",
+      "Artículo 19. Composición"
+    ],
+    [
+      "BOE-A-2006-9958",
+      "title2",
+      "art-23",
+      "Artículo 23. El Consejo Asesor."
+    ],
+    [
+      "BOE-A-1991-6824",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ],
   "cierto": [
@@ -20363,6 +20495,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title16",
       "art-244",
       "Artículo 244. Supuestos de suspensión y aplazamiento de"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title6",
+      "art-75",
+      "Artículo 75. Modalidades y duración máxima del contrato"
+    ],
+    [
+      "BOE-A-1985-17303",
+      "title1",
+      "art-5",
+      "Artículo 5. Duración y modalidades del contrato de trab"
+    ],
+    [
+      "BOE-A-2006-9958",
+      "title2",
+      "art-24",
+      "Artículo 24. Los Consejos de Informativos."
     ]
   ],
   "citara": [
@@ -20677,6 +20827,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-101",
       "Artículo 101. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-111",
+      "Artículo 111."
     ]
   ],
   "ciertas": [
@@ -20979,6 +21135,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title33",
       "art-1687",
       "Artículo 1687."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-177",
+      "Artículo 177. Reparto, pago y prescripción de derechos."
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title3",
+      "art-70",
+      "Artículo 70. Plazo reglamentario de ingreso."
+    ],
+    [
+      "BOE-A-2014-13613",
+      "title2",
+      "art-35",
+      "Artículo 35. Certificación de obligaciones pendientes d"
     ]
   ],
   "circunscrita": [
@@ -21017,6 +21191,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "articulo-cuarto",
       "Artículo cuarto."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title4",
+      "art-32",
+      "Artículo 32. Citas y reseñas e ilustración con fines ed"
     ]
   ],
   "ciclica": [
@@ -21333,6 +21513,30 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-61",
       "Artículo 61. Nulidad de las comunicaciones."
+    ],
+    [
+      "BOE-A-2009-20160",
+      "title2",
+      "art-7",
+      "Artículo 7. De la secretaría."
+    ],
+    [
+      "BOE-A-2009-20890",
+      "title1",
+      "art-7",
+      "Artículo 7. Secretaría."
+    ],
+    [
+      "BOE-A-2006-625",
+      "title2",
+      "art-7",
+      "Artículo 7. De la secretaría del Foro."
+    ],
+    [
+      "BOE-A-2008-3868",
+      "title1",
+      "art-10",
+      "Artículo 10. Secretario."
     ]
   ],
   "ciencia": [
@@ -24289,6 +24493,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-2",
       "Artículo 2. Identificación del título de Técnico Deport"
+    ],
+    [
+      "BOE-A-1985-17303",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2006-9958",
+      "title2",
+      "art-15",
+      "Artículo 15. Estatuto personal de los miembros del Cons"
     ]
   ],
   "cigarritos": [
@@ -24817,6 +25033,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-11",
       "Artículo 11. Competencia territorial de las Salas de lo"
+    ],
+    [
+      "BOE-A-1979-30177",
+      "title3",
+      "art-37",
+      "Artículo 37."
+    ],
+    [
+      "BOE-A-1991-6824",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ],
   "circunscripcion": [
@@ -25521,6 +25749,30 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title16",
       "art-237",
       "Artículo 237. Competencia."
+    ],
+    [
+      "BOE-A-1979-30177",
+      "title3",
+      "art-26",
+      "Artículo 26."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-189",
+      "Artículo 189. El Registro de Aguas del Organismo de cue"
+    ],
+    [
+      "BOE-A-1982-15030",
+      "title3",
+      "art-17",
+      "Artículo 17."
+    ],
+    [
+      "BOE-A-1991-6824",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ],
   "civico": [
@@ -25787,6 +26039,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
       "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
+    ],
+    [
+      "BOE-A-1985-17303",
+      "title1",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "circo": [
@@ -25825,6 +26083,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1985-17303",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1985-17303",
+      "title1",
+      "art-12",
+      "Artículo 12."
+    ],
+    [
+      "BOE-A-2024-6087",
+      "title1",
+      "art-5-bis",
+      "Artículo 5 bis. Dirección General de Artes Escénicas y "
     ]
   ],
   "cibir": [
@@ -27569,6 +27845,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-101",
       "Artículo 101. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title3",
+      "art-7",
+      "Artículo 7. Disposiciones."
     ]
   ],
   "cimentacion": [
@@ -27631,6 +27913,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title10",
       "art-124",
       "Artículo 124. Tipos de expedientes de autorización de o"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title9",
+      "art-357",
+      "Artículo 357. Definiciones."
     ]
   ],
   "citacion": [
@@ -28137,6 +28425,36 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title8",
       "art-181",
       "Artículo 181. Conciliación y juicio."
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title4",
+      "art-122",
+      "Artículo 122. Actuaciones posteriores a la adjudicación"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-148",
+      "Artículo 148."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-164",
+      "Artículo 164. Extinción del derecho por transcurso del "
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-206",
+      "Artículo 206. Constitución de una Comunidad General."
+    ],
+    [
+      "BOE-A-2008-3868",
+      "title1",
+      "art-13",
+      "Artículo 13. Convocatorias y orden del día."
     ]
   ],
   "cilindrada": [
@@ -28393,6 +28711,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-58",
       "Artículo 58. Modificación de la Ley 26/1994, de 29 de s"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title22",
+      "art-197",
+      "Artículo 197. Límites a la propiedad intelectual y medi"
     ]
   ],
   "cinematograficas": [
@@ -28599,6 +28923,54 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-38",
       "Artículo 38. Límites de la acumulación de las ayudas."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title3",
+      "art-10",
+      "Artículo 10. Obras y títulos originales."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title3",
+      "art-20",
+      "Artículo 20. Comunicación pública."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title4",
+      "art-28",
+      "Artículo 28. Duración y cómputo de las obras en colabor"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title4",
+      "art-37-bis",
+      "Artículo 37 bis. Obras huérfanas."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title7",
+      "art-86",
+      "Artículo 86. Concepto."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title7",
+      "art-88",
+      "Artículo 88. Presunción de cesión en exclusiva y límite"
+    ],
+    [
+      "BOE-A-2024-6087",
+      "title1",
+      "art-1",
+      "Artículo 1. Organización general del departamento."
+    ],
+    [
+      "BOE-A-2006-9958",
+      "title2",
+      "art-23",
+      "Artículo 23. El Consejo Asesor."
     ]
   ],
   "ciegos": [
@@ -28819,6 +29191,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-23",
       "Artículo 23. Reparación de instalaciones."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title17",
+      "art-139",
+      "Artículo 139. Cese de la actividad ilícita."
+    ],
+    [
+      "BOE-A-2024-6087",
+      "title1",
+      "art-5-bis",
+      "Artículo 5 bis. Dirección General de Artes Escénicas y "
     ]
   ],
   "cigarrillos": [
@@ -30139,6 +30523,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-2022-16586",
+      "title2",
+      "art-11",
+      "Artículo 11. Normas específicas sobre inversiones en ac"
     ]
   ],
   "cientificas": [
@@ -31343,6 +31733,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2025-6004",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title2",
+      "art-1",
+      "Artículo 1. Concepto y objeto de la gestión recaudatori"
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title3",
+      "art-69",
+      "Artículo 69. Prestaciones y capitales coste de pensione"
     ]
   ],
   "circos": [
@@ -31747,6 +32155,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-19",
       "Artículo 19. Acceso a los bienes y servicios a disposic"
+    ],
+    [
+      "BOE-A-2021-9176",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "cif": [
@@ -31933,6 +32347,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-11",
       "Artículo 11. Derechos de preferencia."
+    ],
+    [
+      "BOE-A-2006-9958",
+      "title1",
+      "art-3",
+      "Artículo 3. Encomienda del servicio público de radio y "
     ]
   ],
   "circuito": [
@@ -32199,6 +32619,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-15",
       "Artículo 15. Responsabilidad de la empresa frigorista."
+    ],
+    [
+      "BOE-A-2022-16586",
+      "title2",
+      "art-10",
+      "Artículo 10. Normas específicas relativas al tipo de in"
+    ],
+    [
+      "BOE-A-2024-6087",
+      "title1",
+      "art-4",
+      "Artículo 4. Dirección General de Derechos Culturales."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-193",
+      "Artículo 193. Características del aprovechamiento y det"
     ]
   ],
   "circunstanciada": [
@@ -32605,6 +33043,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-87",
       "Artículo 87. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-243-quinquies",
+      "Artículo 243 quinquies. Zonificación de los perímetros "
     ]
   ],
   "cinematografia": [
@@ -32751,6 +33195,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-69",
       "Artículo 69. Deducción por inversiones en producciones "
+    ],
+    [
+      "BOE-A-2024-6087",
+      "title1",
+      "art-1",
+      "Artículo 1. Organización general del departamento."
     ]
   ],
   "circunscriban": [
@@ -32777,6 +33227,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "articulo-setenta-y-tres",
       "Artículo setenta y tres."
+    ],
+    [
+      "BOE-A-1982-15030",
+      "title2",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "ciclista": [
@@ -33041,6 +33497,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-33-sexies",
       "Artículo 33 sexies. Procedimiento de recepción de produ"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title3",
+      "art-15",
+      "Artículo 15. Dominio público hidráulico de los acuífero"
     ]
   ],
   "circunscribiran": [
@@ -33073,6 +33535,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title8",
       "art-52",
       "Artículo 52. Suspensión del suministro."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-244-bis",
+      "Artículo 244 bis. Reservas hidrológicas. Concepto y tip"
     ]
   ],
   "circulen": [
@@ -33573,6 +34041,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-116",
       "Artículo 116. Porcentajes de pérdidas admisibles en los"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-50",
+      "Artículo 50."
     ]
   ],
   "circenses": [
@@ -33959,6 +34433,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-43",
+      "Artículo 43."
     ]
   ],
   "cisterna": [
@@ -34485,6 +34965,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title32",
       "art-1643",
       "Artículo 1643."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title4",
+      "art-32",
+      "Artículo 32. Citas y reseñas e ilustración con fines ed"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title22",
+      "art-197",
+      "Artículo 197. Límites a la propiedad intelectual y medi"
+    ],
+    [
+      "BOE-A-1980-23778",
+      "title1",
+      "articulo-tercero",
+      "Artículo tercero."
     ]
   ],
   "cite": [
@@ -34655,6 +35153,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title16",
       "art-287",
       "Artículo 287. Cumplimiento de la sentencia por Entes pú"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title4",
+      "art-33",
+      "Artículo 33. Trabajos sobre temas de actualidad."
     ]
   ],
   "circula": [
@@ -35251,6 +35755,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-10",
       "Artículo 10. Medidas de lucha contra las especies exóti"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-155",
+      "Artículo 155. Competencias de las Administraciones Públ"
     ]
   ],
   "circulados": [
@@ -35521,6 +36031,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-30",
       "Art. 30."
+    ],
+    [
+      "BOE-A-2020-17340",
+      "title3",
+      "art-23",
+      "Artículo 23. Instrumento de planificación estratégica p"
+    ],
+    [
+      "BOE-A-1991-6824",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ],
   "cic": [
@@ -35529,6 +36051,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-51",
       "Artículo 51. Contenido de la resolución del procedimien"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title7",
+      "art-326-ter",
+      "Artículo 326 ter. Valoración de daños al dominio públic"
     ]
   ],
   "cidead": [
@@ -35853,6 +36381,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-47",
       "Artículo 47. Cierres temporales de expendedurías."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title3",
+      "art-9-bis",
+      "Artículo 9 bis. Limitaciones a los usos en la zona de f"
     ]
   ],
   "ciemat": [
@@ -35873,6 +36407,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-46",
       "Artículo 46. Integración de personal laboral del Centro"
+    ],
+    [
+      "BOE-A-2002-1754",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
     ]
   ],
   "cie": [
@@ -36087,6 +36627,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-48",
       "Artículo 48. Principios generales para el ejercicio de "
+    ],
+    [
+      "BOE-A-2024-10237",
+      "title1",
+      "art-9",
+      "Artículo 9. Secretaría General de Inclusión."
     ]
   ],
   "ciomc": [
@@ -36145,6 +36691,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title4",
+      "art-31-ter",
+      "Artículo 31 ter. Accesibilidad para personas con discap"
     ]
   ],
   "cibelina": [
@@ -36777,6 +37329,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-3",
       "Artículo 3. Dirección General de Estrategia Industrial "
+    ],
+    [
+      "BOE-A-2022-21739",
+      "title2",
+      "art-9",
+      "Artículo 9. Requisitos de identificación de inversores "
     ]
   ],
   "circulaciones": [
@@ -36989,6 +37547,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title7",
       "art-131",
       "Artículo 131. Activación de reservistas voluntarios."
+    ],
+    [
+      "BOE-A-2015-8147",
+      "title4",
+      "art-73",
+      "Artículo 73. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-8147",
+      "title4",
+      "art-74",
+      "Artículo 74. Infracciones leves."
     ]
   ],
   "cinturones": [
@@ -37195,6 +37765,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title11",
       "art-196",
       "Artículo 196. Escrito de interposición."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-165",
+      "Artículo 165."
     ]
   ],
   "ciberincidente": [
@@ -37275,6 +37851,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1985-17303",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
     ]
   ],
   "cistierna": [
@@ -38043,6 +38625,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-26",
       "Artículo 26. Medidas específicas que deben cumplir los "
+    ],
+    [
+      "BOE-A-2017-6015",
+      "title2",
+      "art-5",
+      "Artículo 5. Categorías de reconocimiento."
     ]
   ],
   "ciruelas": [
@@ -38293,6 +38881,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-59",
       "Artículo 59. Atención y servicios no presenciales."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title4",
+      "art-32",
+      "Artículo 32. Citas y reseñas e ilustración con fines ed"
     ]
   ],
   "ciertamente": [
@@ -38349,6 +38943,44 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ]
+  ],
+  "circulos": [
+    [
+      "BOE-A-2019-2364",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2019-2364",
+      "title5",
+      "art-15",
+      "Artículo 15. Tratamiento de la información que pueda co"
+    ]
+  ],
+  "circense": [
+    [
+      "BOE-A-2024-6087",
+      "title1",
+      "art-5-bis",
+      "Artículo 5 bis. Dirección General de Artes Escénicas y "
+    ]
+  ],
+  "cion": [
+    [
+      "BOE-A-1991-7736",
+      "title1",
+      "art-6",
+      "Artículo 6."
+    ]
+  ],
+  "circunscribirse": [
+    [
+      "BOE-A-2015-12301",
+      "title7",
+      "art-20",
+      "Artículo 20. Solicitud de determinación de tarifas."
     ]
   ]
 };

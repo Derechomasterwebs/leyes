@@ -19,6 +19,18 @@ window.BOE_SEARCH_SHARDS["kv"] = {
       "title18",
       "art-46-6",
       "Artículo 46. Limitaciones a los plazos concesionales."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-128",
+      "Artículo 128. Concesiones sujetas al procedimiento simp"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-193",
+      "Artículo 193. Características del aprovechamiento y det"
     ]
   ]
 };

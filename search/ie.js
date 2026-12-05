@@ -97,6 +97,24 @@ window.BOE_SEARCH_SHARDS["ie"] = {
       "title1",
       "art-7",
       "Artículo 7. Ensayos de aptitud."
+    ],
+    [
+      "BOE-A-2025-6004",
+      "title1",
+      "art-10",
+      "Artículo 10. Especificaciones técnicas de las emisiones"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-255",
+      "Artículo 255. Normas generales sobre entidades colabora"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title7",
+      "art-326-quater",
+      "Artículo 326 quáter. Normas sobre toma de muestras."
     ]
   ],
   "iet": [
@@ -163,6 +181,12 @@ window.BOE_SEARCH_SHARDS["ie"] = {
       "title7",
       "art-50",
       "Artículo 50. El Instituto Español de Oceanografía."
+    ],
+    [
+      "BOE-A-2002-1754",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
     ]
   ],
   "ief": [

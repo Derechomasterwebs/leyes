@@ -506,5 +506,19 @@ window.BOE_SEARCH_SHARDS["ei"] = {
       "art-25",
       "Artículo 25. Tasas por los Servicios de Inspección y Co"
     ]
+  ],
+  "eit": [
+    [
+      "BOE-A-2023-2628",
+      "title3",
+      "art-4",
+      "Artículo 4. Funciones y competencias."
+    ],
+    [
+      "BOE-A-2023-2628",
+      "title4",
+      "art-18",
+      "Artículo 18. Funciones de la persona titular de la Dire"
+    ]
   ]
 };

@@ -829,6 +829,30 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title7",
       "art-26",
       "Artículo 26. Reducciones de pagos y correcciones financ"
+    ],
+    [
+      "BOE-A-2023-10054",
+      "title4",
+      "art-16",
+      "Artículo 16. Capacidad económica."
+    ],
+    [
+      "BOE-A-2015-13208",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos de venta o consumo de biocarburan"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title2",
+      "art-1-bis",
+      "Artículo 1 bis. Definiciones."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-193",
+      "Artículo 193. Características del aprovechamiento y det"
     ]
   ],
   "brote": [
@@ -1105,6 +1129,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title3",
       "art-12",
       "Artículo 12. La Subdirección General para la Igualdad e"
+    ],
+    [
+      "BOE-A-2022-21739",
+      "title7",
+      "art-20",
+      "Artículo 20. Acciones prioritarias."
     ]
   ],
   "breve": [
@@ -1593,6 +1623,24 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title5",
       "art-96",
       "Artículo 96. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2022-21739",
+      "title3",
+      "art-11",
+      "Artículo 11. Inscripción de actos y acuerdos en el Regi"
+    ],
+    [
+      "BOE-A-2015-12301",
+      "title7",
+      "art-23",
+      "Artículo 23. Instrucción del procedimiento."
+    ],
+    [
+      "BOE-A-2015-8147",
+      "title2",
+      "art-21",
+      "Artículo 21. Periodo de vigencia de las incompatibilida"
     ]
   ],
   "brasil": [
@@ -2111,6 +2159,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title4",
       "art-57",
       "Artículo 57. Reglas subsidiarias para las comunicacione"
+    ],
+    [
+      "BOE-A-2015-8147",
+      "title3",
+      "art-64",
+      "Artículo 64. Comisión de Órganos Europeos de Supervisió"
     ]
   ],
   "brigada": [
@@ -2459,6 +2513,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title7",
       "art-26",
       "Artículo 26. Reducciones de pagos y correcciones financ"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title9",
+      "art-110-bis",
+      "Artículo 110 bis. Disposiciones relativas a la cesión d"
     ]
   ],
   "bruta": [
@@ -2713,6 +2773,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title4",
       "art-64",
       "Artículo 64. Modificación de la Ley 31/1990, de 27 de d"
+    ],
+    [
+      "BOE-A-2022-17476",
+      "title2",
+      "art-14",
+      "Artículo 14. Compatibilidad de las ayudas."
     ]
   ],
   "brinda": [
@@ -2777,6 +2843,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title7",
       "art-85",
       "Artículo 85. Celebración del juicio."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title14",
+      "art-129-bis",
+      "Artículo 129 bis. Derechos de las editoriales de public"
     ]
   ],
   "brillo": [
@@ -2889,6 +2961,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title3",
       "art-12",
       "Artículo 12. La Subdirección General para la Igualdad e"
+    ],
+    [
+      "BOE-A-2022-21739",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos generales."
     ]
   ],
   "brinden": [
@@ -3243,6 +3321,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title3",
       "art-12",
       "Artículo 12. Disponibilidad de documentos e impresos."
+    ],
+    [
+      "BOE-A-2022-11589",
+      "title2",
+      "art-5",
+      "Artículo 5. Derechos a la información y al asesoramient"
     ]
   ],
   "brea": [
@@ -3963,6 +4047,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title7",
       "art-24",
       "Artículo 24. Exención del módulo de formación práctica."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-49-bis",
+      "Artículo 49 bis. Orden de preferencia de usos privativo"
     ]
   ],
   "broza": [

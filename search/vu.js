@@ -133,6 +133,24 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title2",
       "art-6",
       "Artículo 6. Derecho a la no discriminación y garantía d"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title4",
+      "art-31",
+      "Artículo 31. Reproducciones provisionales y copia priva"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title4",
+      "art-40",
+      "Artículo 40. Tutela del derecho de acceso a la cultura."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title21",
+      "art-195",
+      "Artículo 195. Función de salvaguarda de los derechos en"
     ]
   ],
   "vulnerar": [
@@ -299,6 +317,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title7",
       "art-69",
       "Artículo 69. Efectos de las sanciones."
+    ],
+    [
+      "BOE-A-2009-20890",
+      "title1",
+      "art-14",
+      "Artículo 14. Ámbito de actuación de la OADIS."
     ]
   ],
   "vuelva": [
@@ -439,6 +463,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title5",
       "art-55",
       "Artículo 55. Consulta de expedientes."
+    ],
+    [
+      "BOE-A-2014-13613",
+      "title3",
+      "art-47",
+      "Artículo 47. Condiciones fiscales de las Entidades Loca"
     ]
   ],
   "vulnera": [
@@ -929,6 +959,30 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title16",
       "art-240",
       "Artículo 240. Partes y sujetos de la ejecución."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title20",
+      "art-178",
+      "Artículo 178. Función social y desarrollo de la oferta "
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title21",
+      "art-193",
+      "Artículo 193. Comisión de Propiedad Intelectual: compos"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title21",
+      "art-195",
+      "Artículo 195. Función de salvaguarda de los derechos en"
+    ],
+    [
+      "BOE-A-2022-11589",
+      "title2",
+      "art-14",
+      "Artículo 14. Derecho a la igualdad de trato y no discri"
     ]
   ],
   "vulneraciones": [
@@ -955,6 +1009,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title5",
       "art-80",
       "Artículo 80. Objeto de las infracciones."
+    ],
+    [
+      "BOE-A-2022-11589",
+      "title2",
+      "art-4",
+      "Artículo 4. El derecho a la igualdad de trato y no disc"
+    ],
+    [
+      "BOE-A-2022-11589",
+      "title3",
+      "art-28",
+      "Artículo 28. Tutela judicial del derecho a la igualdad "
     ]
   ],
   "vulnerables": [
@@ -1773,6 +1839,72 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title9",
       "art-61",
       "Artículo 61. Mesa de coordinación estatal sobre violenc"
+    ],
+    [
+      "BOE-A-2015-10922",
+      "title4",
+      "art-6",
+      "Artículo 6. Medidas de fomento de las entidades del Ter"
+    ],
+    [
+      "BOE-A-2015-10922",
+      "title4",
+      "art-7",
+      "Artículo 7. Programa de impulso de las entidades del Te"
+    ],
+    [
+      "BOE-A-2015-10922",
+      "title5",
+      "art-9",
+      "Artículo 9. Comisión para el Diálogo Civil con la Plata"
+    ],
+    [
+      "BOE-A-2022-11589",
+      "title2",
+      "art-16",
+      "Artículo 16. Derecho a la igualdad de trato y no discri"
+    ],
+    [
+      "BOE-A-2022-11589",
+      "title2",
+      "art-19",
+      "Artículo 19. Derecho a la igualdad de trato y no discri"
+    ],
+    [
+      "BOE-A-2022-11589",
+      "title3",
+      "art-37",
+      "Artículo 37. Subvenciones públicas y contratación."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title3",
+      "art-9",
+      "Artículo 9. Zona de policía."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title3",
+      "art-9-bis",
+      "Artículo 9 bis. Limitaciones a los usos en la zona de f"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title3",
+      "art-9-ter",
+      "Artículo 9 ter. Obras y construcciones en la zona de fl"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title3",
+      "art-9-quater",
+      "Artículo 9 quáter. Régimen especial en municipios con m"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-106",
+      "Artículo 106. Documentación necesaria."
     ]
   ],
   "vuelos": [
@@ -2371,6 +2503,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title1",
       "art-27",
       "Artículo 27. Modificación de la tarifa H de la tasa por"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title3",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "vulneran": [
@@ -2385,6 +2523,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title5",
       "art-95",
       "Artículo 95."
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title9",
+      "art-99",
+      "Artículo 99. Emisiones que perjudican o vulneran los pl"
     ]
   ],
   "vuelta": [
@@ -2555,6 +2699,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title1",
       "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
       "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
+    ],
+    [
+      "BOE-A-2006-9958",
+      "title2",
+      "art-11",
+      "Artículo 11. Elección."
     ]
   ],
   "vulnerabilidad": [
@@ -3611,6 +3761,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title3",
       "art-45",
       "Artículo 45. Obligación de información de determinados "
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title21",
+      "art-195",
+      "Artículo 195. Función de salvaguarda de los derechos en"
     ]
   ],
   "vuelvan": [
@@ -3703,6 +3859,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title5",
       "art-38-bis",
       "Artículo 38 bis. Bonificación a las trabajadoras autóno"
+    ],
+    [
+      "BOE-A-2022-11589",
+      "title3",
+      "art-25",
+      "Artículo 25. Medidas de protección y reparación frente "
+    ],
+    [
+      "BOE-A-2017-2460",
+      "title7",
+      "art-88",
+      "Artículo 88. Superación de los límites en la cantidad d"
     ]
   ],
   "vuelen": [
@@ -3953,6 +4121,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title2",
       "art-11",
       "Artículo 11. Tipo impositivo aplicable del Impuesto sob"
+    ],
+    [
+      "BOE-A-2023-10054",
+      "title3",
+      "art-12",
+      "Artículo 12. Facturación de peajes, cargos y energía."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title7",
+      "art-326-ter",
+      "Artículo 326 ter. Valoración de daños al dominio públic"
     ]
   ],
   "vui": [
@@ -4001,6 +4181,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title8",
       "art-182",
       "Artículo 182. Sentencia."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title21",
+      "art-195",
+      "Artículo 195. Función de salvaguarda de los derechos en"
     ]
   ],
   "vulnerabilidades": [

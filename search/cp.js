@@ -178,5 +178,13 @@ window.BOE_SEARCH_SHARDS["cp"] = {
       "art-161",
       "Artículo 161. Anualidades."
     ]
+  ],
+  "cpll": [
+    [
+      "BOE-A-2024-10237",
+      "title1",
+      "art-7",
+      "Artículo 7. Dirección General de Atención Humanitaria y"
+    ]
   ]
 };

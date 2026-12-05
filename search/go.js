@@ -2411,6 +2411,48 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title8",
       "art-29",
       "Artículo 29. Estructura de gobernanza del Instrumento F"
+    ],
+    [
+      "BOE-A-2020-17340",
+      "title3",
+      "art-15",
+      "Artículo 15. Comité Técnico para el Plan de Recuperació"
+    ],
+    [
+      "BOE-A-2020-17340",
+      "title3",
+      "art-17",
+      "Artículo 17. Foros de participación y grupos de alto ni"
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title5",
+      "art-16",
+      "Artículo 16. Estructura básica."
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title5",
+      "art-17",
+      "Artículo 17. Dirección de Cooperación Sectorial, Europe"
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title6",
+      "art-37",
+      "Artículo 37. Transformación digital, agilidad y trabajo"
+    ],
+    [
+      "BOE-A-2015-8147",
+      "title2",
+      "art-9",
+      "Artículo 9. Autorización e inscripción en el Registro O"
+    ],
+    [
+      "BOE-A-2021-1351",
+      "title4",
+      "art-67",
+      "Artículo 67. Sistema de control de calidad interno."
     ]
   ],
   "gozando": [
@@ -2485,6 +2527,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title42",
       "art-1928",
       "Artículo 1928."
+    ],
+    [
+      "BOE-A-1982-15030",
+      "title5",
+      "art-57",
+      "Artículo 57."
     ]
   ],
   "gozar": [
@@ -2963,6 +3011,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title2",
       "art-9",
       "Artículo 9. Oficinas de información y atención al ciuda"
+    ],
+    [
+      "BOE-A-2024-25789",
+      "title4",
+      "art-8",
+      "Artículo 8. Principios."
     ]
   ],
   "goce": [
@@ -3277,6 +3331,18 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-10",
       "Artículo 10. Modificación de las Leyes 20/1991, de 7 de"
+    ],
+    [
+      "BOE-A-2022-11589",
+      "title2",
+      "art-6",
+      "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-121",
+      "Artículo 121."
     ]
   ],
   "gozara": [
@@ -3669,6 +3735,36 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title3",
       "art-11",
       "Artículo 11. Solicitud de patente por persona no legiti"
+    ],
+    [
+      "BOE-A-2020-17340",
+      "title4",
+      "art-45",
+      "Artículo 45. Régimen de control previo aplicable a los "
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-190",
+      "Artículo 190. La Oficina del Registro de Aguas."
+    ],
+    [
+      "BOE-A-1982-15030",
+      "title4",
+      "art-31",
+      "Artículo 31."
+    ],
+    [
+      "BOE-A-1982-15030",
+      "title5",
+      "art-52",
+      "Artículo 52."
+    ],
+    [
+      "BOE-A-2006-9958",
+      "title2",
+      "art-5",
+      "Artículo 5. Naturaleza jurídica."
     ]
   ],
   "gozan": [
@@ -4055,6 +4151,66 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title5",
       "art-115",
       "Artículo 115. Modificación de la Ley de 28 de mayo de 1"
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title12",
+      "art-126",
+      "Artículo 126. Derechos exclusivos."
+    ],
+    [
+      "BOE-A-2020-17340",
+      "title4",
+      "art-58",
+      "Artículo 58. Recurso especial en materia de contratació"
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title2",
+      "art-7",
+      "Artículo 7. Presunción de legalidad."
+    ],
+    [
+      "BOE-A-2004-11836",
+      "title2",
+      "art-48",
+      "Artículo 48. Preferencia de créditos."
+    ],
+    [
+      "BOE-A-1982-15030",
+      "title1",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-1991-6824",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
+    ],
+    [
+      "BOE-A-2015-8147",
+      "title2",
+      "art-17",
+      "Artículo 17. Extensiones subjetivas a entidades vincula"
+    ],
+    [
+      "BOE-A-2015-8147",
+      "title2",
+      "art-18",
+      "Artículo 18. Incompatibilidades derivadas de situacione"
+    ],
+    [
+      "BOE-A-2015-8147",
+      "title2",
+      "art-19",
+      "Artículo 19. Incompatibilidades derivadas de situacione"
+    ],
+    [
+      "BOE-A-2015-8147",
+      "title2",
+      "art-20",
+      "Artículo 20. Incompatibilidades derivadas de situacione"
     ]
   ],
   "goza": [
@@ -4177,6 +4333,24 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title39",
       "art-1836",
       "Artículo 1836."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title9",
+      "art-113",
+      "Artículo 113. Derechos morales."
+    ],
+    [
+      "BOE-A-1996-8930",
+      "title13",
+      "art-128",
+      "Artículo 128. De las meras fotografías."
+    ],
+    [
+      "BOE-A-2015-8147",
+      "title2",
+      "art-16",
+      "Artículo 16. Causas de incompatibilidad."
     ]
   ],
   "gocen": [
@@ -4545,6 +4719,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title42",
       "art-1929",
       "Artículo 1929."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-80",
+      "Artículo 80. Autorización para la extracción de áridos."
     ]
   ],
   "gob": [
@@ -4989,6 +5169,18 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title25",
       "art-788",
       "Artículo 788."
+    ],
+    [
+      "BOE-A-1991-7736",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-2010-16131",
+      "title2",
+      "art-10",
+      "Artículo 10. Suscripción de acuerdos con organismos int"
     ]
   ],
   "goma": [
@@ -5469,6 +5661,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title2",
       "art-9",
       "Artículo 9. Oficinas de información y atención al ciuda"
+    ],
+    [
+      "BOE-A-1991-7736",
+      "title1",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "gorgojo": [
@@ -5783,6 +5981,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title15",
       "art-30-11",
       "Artículo 30. Dotaciones de agua para uso industrial."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-49-bis",
+      "Artículo 49 bis. Orden de preferencia de usos privativo"
     ]
   ],
   "gonzalo": [
@@ -5899,6 +6103,14 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ]
+  ],
+  "gobernadora": [
+    [
+      "BOE-A-2010-16131",
+      "title2",
+      "art-10",
+      "Artículo 10. Suscripción de acuerdos con organismos int"
     ]
   ]
 };

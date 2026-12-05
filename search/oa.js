@@ -36,5 +36,55 @@ window.BOE_SEARCH_SHARDS["oa"] = {
       "art-8",
       "Artículo 8. Secretaría General Técnica."
     ]
+  ],
+  "oadis": [
+    [
+      "BOE-A-2009-20890",
+      "title1",
+      "art-8",
+      "Artículo 8. Funcionamiento."
+    ],
+    [
+      "BOE-A-2009-20890",
+      "title1",
+      "art-9",
+      "Artículo 9. Pleno."
+    ],
+    [
+      "BOE-A-2009-20890",
+      "title1",
+      "art-10",
+      "Artículo 10. Comisión Permanente."
+    ],
+    [
+      "BOE-A-2009-20890",
+      "title1",
+      "art-11",
+      "Artículo 11. Oficina de Atención a la Discapacidad (OAD"
+    ],
+    [
+      "BOE-A-2009-20890",
+      "title1",
+      "art-12",
+      "Artículo 12. Estructura y medios de la OADIS."
+    ],
+    [
+      "BOE-A-2009-20890",
+      "title1",
+      "art-13",
+      "Artículo 13. Funciones de la OADIS."
+    ],
+    [
+      "BOE-A-2009-20890",
+      "title1",
+      "art-14",
+      "Artículo 14. Ámbito de actuación de la OADIS."
+    ],
+    [
+      "BOE-A-2009-20890",
+      "title1",
+      "art-15",
+      "Artículo 15. Funcionamiento de la OADIS."
+    ]
   ]
 };

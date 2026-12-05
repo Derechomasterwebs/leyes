@@ -8,5 +8,13 @@ window.BOE_SEARCH_SHARDS["hb"] = {
       "art-2",
       "Artículo 2. Definiciones."
     ]
+  ],
+  "hbbtv": [
+    [
+      "BOE-A-2025-6004",
+      "title1",
+      "art-9",
+      "Artículo 9. Características de los aparatos receptores "
+    ]
   ]
 };

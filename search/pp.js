@@ -132,5 +132,13 @@ window.BOE_SEARCH_SHARDS["pp"] = {
       "art-2-ter",
       "Artículo 2 ter. Intensidad de ayuda y cofinanciación."
     ]
+  ],
+  "ppme": [
+    [
+      "BOE-A-2010-16131",
+      "title1",
+      "art-2",
+      "Artículo 2. Líneas de actuación y operaciones financiab"
+    ]
   ]
 };

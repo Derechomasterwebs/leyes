@@ -347,6 +347,12 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title37",
       "art-1798",
       "Artículo 1798."
+    ],
+    [
+      "BOE-A-2023-2628",
+      "title3",
+      "art-4",
+      "Artículo 4. Funciones y competencias."
     ]
   ],
   "azucares": [
@@ -487,6 +493,12 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title2",
       "art-90",
       "Artículo 90. Porcentajes de pérdidas."
+    ],
+    [
+      "BOE-A-2015-13208",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos de venta o consumo de biocarburan"
     ]
   ],
   "azul": [
@@ -677,6 +689,36 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title43",
       "art-20-12",
       "Artículo 20. Dispositivos de franqueo para peces en azu"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-52",
+      "Artículo 52. Declaración responsable en usos que no exc"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-62",
+      "Artículo 62."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-67",
+      "Artículo 67."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-75",
+      "Artículo 75. Autorizaciones para navegación y estableci"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-193",
+      "Artículo 193. Características del aprovechamiento y det"
     ]
   ],
   "azucarado": [
@@ -925,6 +967,12 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-13208",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos de venta o consumo de biocarburan"
     ]
   ],
   "azagadores": [
@@ -975,6 +1023,12 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title22",
       "art-31-3",
       "Artículo 31. Reutilización de aguas residuales y retorn"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-245",
+      "Artículo 245. Autorización."
     ]
   ],
   "azuebar": [

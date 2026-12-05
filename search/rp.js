@@ -937,6 +937,26 @@ window.BOE_SEARCH_SHARDS["rp"] = {
       "title38",
       "art-30-9",
       "Artículo 30. Definición del Programa de medidas."
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title4",
+      "art-49-quater",
+      "Artículo 49 quáter. Mantenimiento del régimen de caudal"
+    ],
+    [
+      "BOE-A-1986-10638",
+      "title5",
+      "art-259-ter",
+      "Artículo 259 ter. Desbordamientos del sistema de saneam"
+    ]
+  ],
+  "rpt": [
+    [
+      "BOE-A-2024-25789",
+      "title7",
+      "art-44",
+      "Artículo 44. Ordenación y provisión de puestos de traba"
     ]
   ]
 };

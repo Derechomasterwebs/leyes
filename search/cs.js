@@ -19,6 +19,12 @@ window.BOE_SEARCH_SHARDS["cs"] = {
       "title1",
       "art-3",
       "Artículo 3. La Secretaría General de Investigación."
+    ],
+    [
+      "BOE-A-2002-1754",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
     ]
   ],
   "csp": [
@@ -99,6 +105,14 @@ window.BOE_SEARCH_SHARDS["cs"] = {
       "title1",
       "art-7",
       "Artículo 7. Mecanismos de coordinación y gestión de cri"
+    ]
+  ],
+  "csrd": [
+    [
+      "BOE-A-2008-3868",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones y ámbito."
     ]
   ]
 };

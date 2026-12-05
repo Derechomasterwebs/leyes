@@ -92,5 +92,13 @@ window.BOE_SEARCH_SHARDS["sp"] = {
       "art-69",
       "Artículo 69. Modificación de la disposición adicional v"
     ]
+  ],
+  "spinoff": [
+    [
+      "BOE-A-2022-21739",
+      "title6",
+      "art-18",
+      "Artículo 18. Universidades, entidades y empresas basada"
+    ]
   ]
 };
