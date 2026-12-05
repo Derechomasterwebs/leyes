@@ -211,6 +211,18 @@ window.BOE_SEARCH_SHARDS["sm"] = {
       "title2",
       "art-14",
       "Artículo 14. Medidas para facilitar la ejecución del Re"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-55",
+      "Artículo 55. Obligación de servicio público Alicante-Mu"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-56",
+      "Artículo 56. Reducción del precio de abonos y títulos m"
     ]
   ],
   "smn": [

@@ -2727,6 +2727,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-19",
       "Artículo 19. Integración de la información."
+    ],
+    [
+      "BOE-A-2022-16583",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones de la Mesa Nacional del Regadío."
     ]
   ],
   "duplo": [
@@ -3691,6 +3697,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-15",
       "Artículo 15. Abstención y recusación de los órganos arb"
+    ],
+    [
+      "BOE-A-2022-19403",
+      "title2",
+      "art-4",
+      "Artículo 4. Sujeción al Código de Buenas Prácticas."
+    ],
+    [
+      "BOE-A-2022-15286",
+      "title1",
+      "art-5",
+      "Artículo 5. Pericia en vuelo."
     ]
   ],
   "durara": [
@@ -3831,6 +3849,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title14",
       "art-311",
       "Artículo 311."
+    ],
+    [
+      "BOE-A-2022-19912",
+      "title3",
+      "art-18",
+      "Artículo 18. Puntos de salida de la Unión Europea."
     ]
   ],
   "duradero": [
@@ -4523,6 +4547,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-7",
       "Artículo 7. Disposiciones generales sobre las moratoria"
+    ],
+    [
+      "BOE-A-2022-19403",
+      "title2",
+      "art-5",
+      "Artículo 5. Formalización de las operaciones de novació"
     ]
   ],
   "duplicados": [
@@ -4759,6 +4789,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-9",
       "Artículo 9. Expedición de duplicados."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title5",
+      "art-94",
+      "Artículo 94. Beneficios fiscales."
     ]
   ],
   "duda": [
@@ -7201,6 +7237,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-4",
       "Artículo 4. Número de operador registrado."
+    ],
+    [
+      "BOE-A-2022-14274",
+      "title1",
+      "art-6",
+      "Artículo 6. Código de identificación."
     ]
   ],
   "duraran": [
@@ -7655,6 +7697,24 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación del calendario."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title6",
+      "art-103",
+      "Artículo 103. Modificación del Real Decreto-ley 20/2012"
+    ],
+    [
+      "BOE-A-2022-17101",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-28-1990-de-26-de-dicie",
+      "Artículo único. Modificación de la Ley 28/1990, de 26 d"
+    ],
+    [
+      "BOE-A-2022-10852",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-de",
+      "Artículo único. Modificación del texto refundido de la "
     ]
   ],
   "duplicadas": [
@@ -8167,6 +8227,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title6",
       "art-82",
       "Artículo 82. Procedimiento de inscripción de cesiones, "
+    ],
+    [
+      "BOE-A-2022-20184",
+      "title2",
+      "art-6",
+      "Artículo 6. Concesión de la licencia."
     ]
   ],
   "dulce": [
@@ -8725,6 +8791,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title7",
       "art-38",
       "Artículo 38. Gases medicinales."
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-14",
+      "Artículo 14. Acceso de animales a los establecimientos "
     ]
   ],
   "duplicaran": [
@@ -9393,6 +9465,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-46",
       "Artículo 46. Reducciones de la ayuda adicionales en la "
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-13",
+      "Artículo 13. Obligaciones de marcado y de información."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-23",
+      "Artículo 23. Alcance general de la contribución financi"
     ]
   ],
   "duraderos": [

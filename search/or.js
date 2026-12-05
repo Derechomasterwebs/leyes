@@ -14967,6 +14967,30 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title6",
       "art-24",
       "Artículo 24. Contenido del modelo del contrato."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-40",
+      "Artículo 40. Financiación de las operaciones de gestión"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-45",
+      "Artículo 45. Financiación de las operaciones de gestión"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-46",
+      "Artículo 46. Establecimiento obligatorio del sistema de"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-47",
+      "Artículo 47. Establecimiento obligatorio del sistema de"
     ]
   ],
   "organizativos": [
@@ -15653,6 +15677,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto, naturaleza y régimen jurídico."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-21",
+      "Artículo 21. Obligaciones generales de los sistemas de "
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-32",
+      "Artículo 32. Obligaciones de las entidades locales."
+    ],
+    [
+      "BOE-A-2022-12927",
+      "title13",
+      "art-37",
+      "Artículo 37. Gestión, ordenación y funcionamiento del R"
     ]
   ],
   "ordinarios": [
@@ -22153,6 +22195,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title5",
       "art-13",
       "Artículo 13. Medidas de carácter provisional relativas "
+    ],
+    [
+      "BOE-A-2022-23045",
+      "title3",
+      "art-28",
+      "Artículo 28. Asignación de derechos de la reserva nacio"
     ]
   ],
   "orientada": [
@@ -22575,6 +22623,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-19918",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones de las Oficinas de Transferencia "
     ]
   ],
   "organolepticas": [
@@ -23083,6 +23137,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-3",
       "Artículo 3. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title2",
+      "art-24",
+      "Artículo 24. Ayuda extraordinaria y temporal para sufra"
     ]
   ],
   "ordenados": [
@@ -24747,6 +24807,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-21",
+      "Artículo 21. Obligaciones generales de los sistemas de "
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-36",
+      "Artículo 36. Obligaciones de los sistemas de responsabi"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-42",
+      "Artículo 42. Obligaciones de los sistemas de responsabi"
     ]
   ],
   "organizativas": [
@@ -32897,6 +32975,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title1",
+      "art-7",
+      "Artículo 7. Medidas de prevención."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title4",
+      "art-74",
+      "Artículo 74. Nueva Línea directa de ayuda a personas fí"
     ]
   ],
   "orientados": [
@@ -33433,6 +33523,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-9",
       "Artículo 9. Del Centro Nacional de Dosimetría del INGES"
+    ],
+    [
+      "BOE-A-2022-15763",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "ordinariamente": [
@@ -33609,6 +33705,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title10",
       "art-138",
       "Artículo 138"
+    ],
+    [
+      "BOE-A-2022-12930",
+      "title4",
+      "art-11",
+      "Artículo 11. El Consejo Académico. Composición y funcio"
     ]
   ],
   "ordenarle": [
@@ -33967,6 +34069,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title6",
       "art-28",
       "Artículo 28. Modificación del asiento registral."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title6",
+      "art-105",
+      "Artículo 105. Modificación de la Disposición adicional "
     ]
   ],
   "origino": [
@@ -34239,6 +34347,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-6",
       "Artículo 6. Tratamiento de créditos fiscales."
+    ],
+    [
+      "BOE-A-2022-19918",
+      "title1",
+      "art-11",
+      "Artículo 11. Actualización de los datos del Registro y "
     ]
   ],
   "organiza": [
@@ -35781,6 +35895,42 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-7",
       "Artículo 7. Órganos rectores."
+    ],
+    [
+      "BOE-A-2022-21680",
+      "title1",
+      "art-7",
+      "Artículo 7. Organización administrativa del Registro de"
+    ],
+    [
+      "BOE-A-2022-16198",
+      "title1",
+      "art-6",
+      "Artículo 6. Órganos directivos y otros órganos."
+    ],
+    [
+      "BOE-A-2022-16198",
+      "title1",
+      "art-11",
+      "Artículo 11. Delegaciones del INE."
+    ],
+    [
+      "BOE-A-2022-15763",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza."
+    ],
+    [
+      "BOE-A-2022-12927",
+      "title7",
+      "art-13",
+      "Artículo 13. Conductores de vehículos oficiales."
+    ],
+    [
+      "BOE-A-2022-12930",
+      "title4",
+      "art-8",
+      "Artículo 8. El Consejo Rector. Composición y funciones."
     ]
   ],
   "ordenan": [
@@ -36355,6 +36505,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-2",
       "Artículo 2. Asignaturas que constituyen el currículo."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-26",
+      "Artículo 26. Autorización y organización de los Servici"
     ]
   ],
   "originaria": [
@@ -38757,6 +38913,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-9",
       "Artículo 9. Del Centro Nacional de Dosimetría del INGES"
+    ],
+    [
+      "BOE-A-2022-14058",
+      "title4",
+      "art-17",
+      "Artículo 17. Solicitudes de información."
+    ],
+    [
+      "BOE-A-2022-11511",
+      "title2",
+      "art-6",
+      "Artículo 6. Condiciones de elegibilidad para el acceso "
     ]
   ],
   "originarios": [
@@ -42307,6 +42475,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-4",
       "Artículo 4. Bachillerato."
+    ],
+    [
+      "BOE-A-2022-16198",
+      "title1",
+      "art-5",
+      "Artículo 5. El Consejo de Dirección."
     ]
   ],
   "ordenadores": [
@@ -42683,6 +42857,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-15",
       "Artículo 15. Regulación de usos que puedan dar lugar a "
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos específicos para los productos d"
     ]
   ],
   "organizado": [
@@ -43237,6 +43417,36 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-9",
       "Artículo 9. Del Centro Nacional de Dosimetría del INGES"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-30",
+      "Artículo 30. Obligaciones de comerciantes y distribuido"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-37",
+      "Artículo 37. Obligaciones de los distribuidores de prod"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-43",
+      "Artículo 43. Obligaciones de los distribuidores de prod"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title1",
+      "art-9",
+      "Artículo 9. Uso de los almacenamientos subterráneos bás"
     ]
   ],
   "orfandad": [
@@ -44645,6 +44855,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-24",
       "Artículo 24. Farmacéutico responsable."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title2",
+      "art-24",
+      "Artículo 24. Ayuda extraordinaria y temporal para sufra"
     ]
   ],
   "ordenador": [
@@ -45441,6 +45657,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title6",
       "art-63",
       "Artículo 63. Normas para la adjudicación de los subcont"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title6",
+      "art-105",
+      "Artículo 105. Modificación de la Disposición adicional "
+    ],
+    [
+      "BOE-A-2022-12644",
+      "title3",
+      "art-10",
+      "Artículo 10. Intercambio de información financiera y an"
     ]
   ],
   "ordenaran": [
@@ -46329,6 +46557,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-12",
       "Artículo 12. Liquidación definitiva."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title2",
+      "art-5",
+      "Artículo 5. Responsabilidad."
     ]
   ],
   "originan": [
@@ -47837,6 +48071,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title5",
       "art-51",
       "Artículo 51. Adopción de medidas."
+    ],
+    [
+      "BOE-A-2022-19912",
+      "title2",
+      "art-13",
+      "Artículo 13. Registros sobre transporte de animales."
+    ],
+    [
+      "BOE-A-2022-19912",
+      "title2",
+      "art-15",
+      "Artículo 15. Obligaciones de los organizadores."
     ]
   ],
   "origina": [
@@ -49091,6 +49337,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title5",
       "art-51",
       "Artículo 51. Adopción de medidas."
+    ],
+    [
+      "BOE-A-2022-19912",
+      "title2",
+      "art-15",
+      "Artículo 15. Obligaciones de los organizadores."
+    ],
+    [
+      "BOE-A-2022-19912",
+      "title2",
+      "art-16",
+      "Artículo 16. Obligaciones de otros operadores."
+    ],
+    [
+      "BOE-A-2022-19912",
+      "title4",
+      "art-24",
+      "Artículo 24. Régimen sancionador."
     ]
   ],
   "ordenante": [
@@ -49395,6 +49659,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title6",
       "art-25",
       "Artículo 25. Forma y contenido de la inscripción regist"
+    ],
+    [
+      "BOE-A-2022-15763",
+      "title1",
+      "art-5",
+      "Artículo 5. Mandato y cese de las vocalías."
     ]
   ],
   "ordinal": [
@@ -49667,6 +49937,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title5",
       "art-21",
       "Artículo 21. Información sobre la estructura del grupo "
+    ],
+    [
+      "BOE-A-2022-15763",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición."
     ]
   ],
   "originarias": [
@@ -50661,6 +50937,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-36",
       "Artículo 36. Penalización por incumplimiento del método"
+    ],
+    [
+      "BOE-A-2022-12644",
+      "title3",
+      "art-9",
+      "Artículo 9. Intercambio de información financiera relat"
     ]
   ],
   "orense": [
@@ -51185,6 +51467,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-7",
       "Artículo 7. Principios generales."
+    ],
+    [
+      "BOE-A-2022-14058",
+      "title3",
+      "art-16",
+      "Artículo 16. Informe del análisis de las quejas."
     ]
   ],
   "ordeno": [
@@ -52855,6 +53143,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-11",
       "Artículo 11. Reducción de emisiones en la explotación."
+    ],
+    [
+      "BOE-A-2022-14058",
+      "title1",
+      "art-5",
+      "Artículo 5. Naturaleza y efectos de las comunicaciones "
     ]
   ],
   "ornamentales": [
@@ -53329,6 +53623,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-5",
       "Artículo 5. Planificación y programación."
+    ],
+    [
+      "BOE-A-2022-12644",
+      "title3",
+      "art-7",
+      "Artículo 7. Solicitudes de información dirigidas al Ser"
     ]
   ],
   "oriente": [
@@ -53891,6 +54191,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-26",
       "Artículo 26. Manual de Instrucción."
+    ],
+    [
+      "BOE-A-2022-19918",
+      "title1",
+      "art-6",
+      "Artículo 6. Requisitos."
     ]
   ],
   "orquestas": [
@@ -54639,6 +54945,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-30",
       "Artículo 30. Ayudas a los servicios de transporte marít"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-33",
+      "Artículo 33. Ayudas a los servicios de transporte marít"
     ]
   ],
   "orograficas": [
@@ -55845,6 +56157,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "articulo-sexto",
       "Artículo sexto."
+    ],
+    [
+      "BOE-A-2022-12927",
+      "title3",
+      "art-7",
+      "Artículo 7. Servicios Generales."
     ]
   ],
   "ordenarte": [
@@ -57055,6 +57373,22 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ]
+  ],
+  "orinen": [
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-14",
+      "Artículo 14. Acceso de animales a los establecimientos "
+    ]
+  ],
+  "orientales": [
+    [
+      "BOE-A-2022-16019",
+      "title1",
+      "art-1",
+      "Artículo 1."
     ]
   ]
 };

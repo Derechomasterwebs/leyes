@@ -247,6 +247,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title4",
       "art-9",
       "Artículo 9. Régimen de comunicaciones de información."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-56",
+      "Artículo 56. Reducción del precio de abonos y títulos m"
     ]
   ],
   "rural": [
@@ -1595,6 +1601,24 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title4",
       "art-9",
       "Artículo 9. Régimen de comunicaciones de información."
+    ],
+    [
+      "BOE-A-2022-19912",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-19912",
+      "title2",
+      "art-10",
+      "Artículo 10. Documentos del transporte de animales."
+    ],
+    [
+      "BOE-A-2022-12927",
+      "title3",
+      "art-8",
+      "Artículo 8. Servicios extraordinarios."
     ]
   ],
   "ruct": [
@@ -1911,6 +1935,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title4",
       "art-15",
       "Artículo 15. Convocatorias y sesiones."
+    ],
+    [
+      "BOE-A-2022-15760",
+      "title3",
+      "art-8",
+      "Artículo 8. Derechos y deberes relativos al desarrollo "
+    ],
+    [
+      "BOE-A-2022-12508",
+      "title1",
+      "art-6",
+      "Artículo 6. Vocalías."
     ]
   ],
   "rubrica": [
@@ -2237,6 +2273,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2010-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2010,"
+    ],
+    [
+      "BOE-A-2022-21800",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-10-1995-de-",
+      "Artículo primero. Modificación de la Ley Orgánica 10/19"
     ]
   ],
   "rurales": [
@@ -4659,6 +4701,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title2",
       "art-5",
       "Artículo 5. Condiciones sobre infraestructuras, equipam"
+    ],
+    [
+      "BOE-A-2022-19914",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "rubi": [
@@ -5129,6 +5177,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title2",
       "art-11",
       "Artículo 11. Bienestar e higiene."
+    ],
+    [
+      "BOE-A-2022-15286",
+      "title2",
+      "art-10",
+      "Artículo 10. Publicidad de las restricciones operativas"
     ]
   ],
   "rumores": [
@@ -5783,6 +5837,48 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title4",
       "art-24",
       "Artículo 24. Objetos prohibidos para circular como enví"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title2",
+      "art-26",
+      "Artículo 26. Cumplimiento de la normativa de ayudas de "
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title2",
+      "art-29",
+      "Artículo 29. Ayudas de Estado por consumo de gasóleo a "
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-34",
+      "Artículo 34. Objeto, ámbito de aplicación y régimen jur"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-36",
+      "Artículo 36. Cumplimiento de la normativa de ayudas de "
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-38",
+      "Artículo 38. Objeto, ámbito de aplicación y régimen jur"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-40",
+      "Artículo 40. Cumplimiento de la normativa de ayudas de "
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-59",
+      "Artículo 59. Línea de ayudas para la compensación de lo"
     ]
   ],
   "rubricara": [
@@ -6589,6 +6685,14 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-5",
       "Artículo 5. Excepciones relativas a la producción y uso"
+    ]
+  ],
+  "ruvettus": [
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos específicos para los productos d"
     ]
   ]
 };

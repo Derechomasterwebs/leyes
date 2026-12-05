@@ -2131,6 +2131,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-30-ter",
       "Artículo 30 ter. Peaje de carga de GNL a buque."
+    ],
+    [
+      "BOE-A-2022-19912",
+      "title2",
+      "art-15",
+      "Artículo 15. Obligaciones de los organizadores."
     ]
   ],
   "atribuido": [
@@ -10605,6 +10611,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-7",
       "Artículo 7. Estudios comprendidos, cuantías y umbral de"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-33",
+      "Artículo 33. Ayudas a los servicios de transporte marít"
     ]
   ],
   "atiendan": [
@@ -12399,6 +12411,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-4",
       "Artículo 4. Obligaciones del o la titular."
+    ],
+    [
+      "BOE-A-2022-14058",
+      "title3",
+      "art-15",
+      "Artículo 15. Finalización."
+    ],
+    [
+      "BOE-A-2022-12927",
+      "title3",
+      "art-8",
+      "Artículo 8. Servicios extraordinarios."
     ]
   ],
   "atenuar": [
@@ -13771,6 +13795,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-22",
       "Artículo 22."
+    ],
+    [
+      "BOE-A-2022-23045",
+      "title1",
+      "art-8",
+      "Artículo 8. Base territorial de las regiones."
+    ],
+    [
+      "BOE-A-2022-23045",
+      "title2",
+      "art-14",
+      "Artículo 14. Establecimiento de la región de los derech"
     ]
   ],
   "atribuyen": [
@@ -19773,6 +19809,30 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-6",
       "Artículo 6. Forma de acceso a la información contenida "
+    ],
+    [
+      "BOE-A-2022-23045",
+      "title3",
+      "art-21",
+      "Artículo 21. Acceso a la reserva nacional."
+    ],
+    [
+      "BOE-A-2022-23045",
+      "title3",
+      "art-26",
+      "Artículo 26. Establecimiento del sistema de asignación "
+    ],
+    [
+      "BOE-A-2022-19918",
+      "title1",
+      "art-8",
+      "Artículo 8. Procedimiento de inscripción."
+    ],
+    [
+      "BOE-A-2022-12508",
+      "title1",
+      "art-10",
+      "Artículo 10. Régimen económico."
     ]
   ],
   "atengan": [
@@ -19999,6 +20059,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-5",
       "Artículo 5. Características y requisitos específicos de"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-53",
+      "Artículo 53. Reducción del precio de los títulos multiv"
     ]
   ],
   "atribuibles": [
@@ -21405,6 +21471,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-21",
       "Artículo 21. Apoyo técnico y gestión del FES-CO2."
+    ],
+    [
+      "BOE-A-2022-12644",
+      "title2",
+      "art-4",
+      "Artículo 4. Acceso y consulta al Fichero de Titularidad"
     ]
   ],
   "atribuyendola": [
@@ -23105,6 +23177,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-7",
       "Artículo 7. Estudios comprendidos, cuantías y umbral de"
+    ],
+    [
+      "BOE-A-2022-19403",
+      "title5",
+      "art-15",
+      "Artículo 15. Autorización para el otorgamiento de avale"
+    ],
+    [
+      "BOE-A-2022-11511",
+      "title4",
+      "art-22",
+      "Artículo 22. Comisión de coordinación."
     ]
   ],
   "atribuyendoles": [
@@ -23315,6 +23399,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-90",
       "Artículo 90. Clasificación de las faltas."
+    ],
+    [
+      "BOE-A-2022-14057",
+      "title1",
+      "art-7",
+      "Artículo 7. Conservación y acceso a las grabaciones del"
     ]
   ],
   "atendran": [
@@ -24537,6 +24627,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title7",
       "art-31",
       "Artículo 31. Condiciones para la realización de actuaci"
+    ],
+    [
+      "BOE-A-2022-12644",
+      "title1",
+      "art-3",
+      "Artículo 3. Autoridades competentes."
     ]
   ],
   "atentar": [
@@ -28211,6 +28307,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title6",
       "art-347",
       "Artículo 347."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "atacados": [
@@ -30483,6 +30585,30 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title7",
       "art-38",
       "Artículo 38. Gases medicinales."
+    ],
+    [
+      "BOE-A-2022-19912",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos específicos para la autorización"
+    ],
+    [
+      "BOE-A-2022-14057",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-14057",
+      "title1",
+      "art-3",
+      "Artículo 3. Sistema de Videovigilancia del Bienestar de"
+    ],
+    [
+      "BOE-A-2022-14057",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos para la instalación y funcionami"
     ]
   ],
   "atmb": [
@@ -30581,6 +30707,14 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-2",
       "Artículo 2. Composición del Órgano de coordinación del "
+    ]
+  ],
+  "ato": [
+    [
+      "BOE-A-2022-15286",
+      "title1",
+      "art-3",
+      "Artículo 3. Licencia de mecánico de a bordo."
     ]
   ]
 };

@@ -3577,6 +3577,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title2",
+      "art-27",
+      "Artículo 27. Crédito extraordinario en el Ministerio de"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title2",
+      "art-28",
+      "Artículo 28. Crédito extraordinario en el Ministerio de"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-37",
+      "Artículo 37. Crédito extraordinario en el Ministerio de"
     ]
   ],
   "gestionados": [
@@ -5785,6 +5803,36 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-9",
       "Artículo 9. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2022-21680",
+      "title1",
+      "art-10",
+      "Artículo 10. Alta de los sujetos obligados."
+    ],
+    [
+      "BOE-A-2022-21680",
+      "title1",
+      "art-14",
+      "Artículo 14. Otras funcionalidades de la aplicación ele"
+    ],
+    [
+      "BOE-A-2022-16019",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2022-11511",
+      "title3",
+      "art-14",
+      "Artículo 14. Finalización anticipada de la participació"
+    ],
+    [
+      "BOE-A-2022-11511",
+      "title3",
+      "art-16",
+      "Artículo 16. Derecho de desistimiento de los participan"
     ]
   ],
   "gestores": [
@@ -9093,6 +9141,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-16",
       "Artículo 16. Gestión de las ofertas de empleo."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-19",
+      "Artículo 19. Medidas en los lugares de trabajo."
+    ],
+    [
+      "BOE-A-2022-16583",
+      "title1",
+      "art-6",
+      "Artículo 6. Creación del Observatorio de la Sostenibili"
     ]
   ],
   "genere": [
@@ -15549,6 +15609,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-46",
       "Artículo 46. Efectos."
+    ],
+    [
+      "BOE-A-2022-22131",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "geografico": [
@@ -16983,6 +17049,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-62",
       "Artículo 62. Sistema de Información Nacional de Agua de"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2022-19912",
+      "title3",
+      "art-18",
+      "Artículo 18. Puntos de salida de la Unión Europea."
+    ],
+    [
+      "BOE-A-2022-19918",
+      "title1",
+      "art-3",
+      "Artículo 3. Oficinas de Transferencia de Conocimiento."
     ]
   ],
   "genitales": [
@@ -19179,6 +19263,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2022-14274",
+      "title1",
+      "art-1",
+      "Artículo 1. Supuestos de no sujeción y exenciones."
     ]
   ],
   "generador": [
@@ -20531,6 +20627,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-13",
       "Artículo 13. De las Áreas de Salud de las ciudades de C"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-35",
+      "Artículo 35. Obligaciones de los productores."
     ]
   ],
   "generan": [
@@ -28027,6 +28129,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-3",
       "Artículo 3. La colección."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2022-21136",
+      "title1",
+      "art-4",
+      "Artículo 4. Controles y actuaciones."
     ]
   ],
   "generadoras": [
@@ -28173,6 +28287,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-28",
       "Artículo 28. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2022-19918",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito subjetivo."
+    ],
+    [
+      "BOE-A-2022-19918",
+      "title1",
+      "art-3",
+      "Artículo 3. Oficinas de Transferencia de Conocimiento."
     ]
   ],
   "generadora": [
@@ -28313,6 +28439,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-18",
       "Artículo 18. Modificación de la Ley 24/2013, de 26 de d"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-34",
+      "Artículo 34. Financiación de las operaciones de gestión"
+    ],
+    [
+      "BOE-A-2022-19918",
+      "title1",
+      "art-3",
+      "Artículo 3. Oficinas de Transferencia de Conocimiento."
     ]
   ],
   "gestiones": [
@@ -30553,6 +30691,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-7",
       "Artículo 7. Sistemas informáticos del REA."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-56",
+      "Artículo 56. Reducción del precio de abonos y títulos m"
+    ],
+    [
+      "BOE-A-2022-12644",
+      "title2",
+      "art-6",
+      "Artículo 6. Seguimiento del acceso y la consulta."
     ]
   ],
   "generico": [
@@ -31133,6 +31283,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title12",
       "art-347",
       "Artículo 347. Plataforma de Contratación del Sector Púb"
+    ],
+    [
+      "BOE-A-2022-12927",
+      "title13",
+      "art-37",
+      "Artículo 37. Gestión, ordenación y funcionamiento del R"
     ]
   ],
   "generosos": [
@@ -31611,6 +31767,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-17",
       "Artículo 17. Resolución del procedimiento de concurrenc"
+    ],
+    [
+      "BOE-A-2022-19918",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones de las Oficinas de Transferencia "
     ]
   ],
   "gerencia": [
@@ -33235,6 +33397,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-22",
       "Artículo 22. Dirección Gerencia de la Fundación."
+    ],
+    [
+      "BOE-A-2022-23045",
+      "title3",
+      "art-22",
+      "Artículo 22. Condiciones generales para el acceso a la "
     ]
   ],
   "genericos": [
@@ -34111,6 +34279,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-10",
       "Artículo 10. Evaluación de la protección del puerto."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2022-19912",
+      "title3",
+      "art-18",
+      "Artículo 18. Puntos de salida de la Unión Europea."
+    ],
+    [
+      "BOE-A-2022-12927",
+      "title3",
+      "art-3",
+      "Artículo 3. Objeto."
+    ],
+    [
+      "BOE-A-2022-12927",
+      "title9",
+      "art-28",
+      "Artículo 28. Gestión de servicios comunes."
     ]
   ],
   "geograficamente": [
@@ -34345,6 +34537,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2022-21740",
+      "title2",
+      "art-16",
+      "Artículo 16. Sistema de coordinación nacional de Euroju"
     ]
   ],
   "generalidad": [
@@ -34587,6 +34785,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-24",
       "Artículo 24. Garantías de procedimiento en casos especi"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-56",
+      "Artículo 56. Reducción del precio de abonos y títulos m"
     ]
   ],
   "gerencias": [
@@ -35053,6 +35257,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-6",
       "Artículo 6. El Registro Autonómico de Explotaciones Agr"
+    ],
+    [
+      "BOE-A-2022-19918",
+      "title1",
+      "art-3",
+      "Artículo 3. Oficinas de Transferencia de Conocimiento."
     ]
   ],
   "gestoria": [
@@ -36183,6 +36393,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-35",
       "Artículo 35."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title6",
+      "art-62",
+      "Artículo 62. Evacuación de efluentes radiactivos y resi"
     ]
   ],
   "geologicos": [
@@ -36983,6 +37199,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-6",
       "Artículo 6. Plan MECUIDA."
+    ],
+    [
+      "BOE-A-2022-11511",
+      "title2",
+      "art-10",
+      "Artículo 10. Protocolo de pruebas."
     ]
   ],
   "generaron": [
@@ -37551,6 +37773,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title7",
       "art-39",
       "Artículo 39. Notificación electrónica de prescripciones"
+    ],
+    [
+      "BOE-A-2022-19912",
+      "title2",
+      "art-14",
+      "Artículo 14. Base de datos nacional sobre transporte de"
+    ],
+    [
+      "BOE-A-2022-19914",
+      "title1",
+      "art-9",
+      "Artículo 9. Supuestos de subsanación."
     ]
   ],
   "germenes": [
@@ -37669,6 +37903,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-90",
       "Artículo 90. Situación de excedencia."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title1",
+      "art-14",
+      "Artículo 14. Destino de un eventual superávit del Secto"
     ]
   ],
   "geotermicas": [
@@ -38599,6 +38839,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-19",
       "Artículo 19. Distribución y venta."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "gerontologica": [
@@ -41547,6 +41793,14 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-59",
       "Artículo 59. Plan Sanitario del Agua."
+    ]
+  ],
+  "gempylidae": [
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos específicos para los productos d"
     ]
   ]
 };

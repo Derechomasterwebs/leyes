@@ -13,6 +13,12 @@ window.BOE_SEARCH_SHARDS["mg"] = {
       "title2",
       "art-9",
       "Artículo 9. Etiquetado."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-33",
+      "Artículo 33. Ayudas a los servicios de transporte marít"
     ]
   ]
 };

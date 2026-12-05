@@ -31,6 +31,12 @@ window.BOE_SEARCH_SHARDS["mm"] = {
       "title4",
       "art-25",
       "Artículo 25. Ayuda extraordinaria y temporal para sufra"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-38",
+      "Artículo 38. Objeto, ámbito de aplicación y régimen jur"
     ]
   ],
   "mms": [

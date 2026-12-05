@@ -6877,6 +6877,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-11",
       "Artículo 11. Investigación y restauración."
+    ],
+    [
+      "BOE-A-2022-16019",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "ecosistemas": [
@@ -7707,6 +7713,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-16019",
+      "title1",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "economias": [
@@ -8043,6 +8055,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title6",
       "art-62",
       "Artículo 62. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title6",
+      "art-62",
+      "Artículo 62. Evacuación de efluentes radiactivos y resi"
     ]
   ],
   "ecologicos": [
@@ -9675,6 +9693,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-6",
       "Artículo 6. Seguimiento y notificación adicional del se"
+    ],
+    [
+      "BOE-A-2022-16019",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "economizando": [
@@ -9845,6 +9869,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-2",
       "Artículo 2. Composición del Órgano de coordinación del "
+    ],
+    [
+      "BOE-A-2022-16583",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición de la Mesa Nacional del Regadío"
     ]
   ],
   "ecodiseno": [
@@ -9889,6 +9919,24 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title2",
       "art-10",
       "Artículo 10. Planes empresariales de prevención de resi"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-17",
+      "Artículo 17. Obligaciones generales del productor del p"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-18",
+      "Artículo 18. Planes empresariales de prevención y ecodi"
     ]
   ],
   "eci": [
@@ -10061,6 +10109,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-16019",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "ecoinnovacion": [
@@ -10753,6 +10807,36 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title2",
       "art-10",
       "Artículo 10. Criterios de valoración."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title4",
+      "art-63",
+      "Artículo 63. Concesión directa de subvención a la Comun"
+    ],
+    [
+      "BOE-A-2022-16019",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-2022-16019",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-2022-16019",
+      "title1",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-2022-16019",
+      "title1",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "ecr": [

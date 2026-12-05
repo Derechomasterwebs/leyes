@@ -25,6 +25,12 @@ window.BOE_SEARCH_SHARDS["ox"] = {
       "title4",
       "art-49-quater",
       "Artículo 49 quáter. Mantenimiento del régimen de caudal"
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos específicos para los productos d"
     ]
   ],
   "oxodegradable": [
@@ -161,6 +167,12 @@ window.BOE_SEARCH_SHARDS["ox"] = {
       "title4",
       "articulo-veinticuatro",
       "Artículo veinticuatro."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-12",
+      "Artículo 12. Diseño del producto, requisitos y condicio"
     ]
   ],
   "oxigeno": [

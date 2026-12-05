@@ -199,6 +199,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-6",
       "Artículo 6. Composición y funciones de la Comisión de C"
+    ],
+    [
+      "BOE-A-2022-12927",
+      "title13",
+      "art-38",
+      "Artículo 38. Adquisición de vehículos."
+    ],
+    [
+      "BOE-A-2022-12927",
+      "title13",
+      "art-40",
+      "Artículo 40. Comisión de Adquisición e Inventario de Ve"
     ]
   ],
   "horizonte": [
@@ -651,6 +663,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-15",
       "Artículo 15. Ámbitos de inversión."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-12",
+      "Artículo 12. Diseño del producto, requisitos y condicio"
     ]
   ],
   "homologaciones": [
@@ -875,6 +893,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title6",
       "art-72",
       "Artículo 72. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-2022-19912",
+      "title2",
+      "art-12",
+      "Artículo 12. Formación en materia de protección de los "
     ]
   ],
   "homologacion": [
@@ -2427,6 +2451,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-9",
       "Artículo 9. Requisitos de la colegiación."
+    ],
+    [
+      "BOE-A-2022-19912",
+      "title2",
+      "art-12",
+      "Artículo 12. Formación en materia de protección de los "
+    ],
+    [
+      "BOE-A-2022-19914",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "hospital": [
@@ -2681,6 +2717,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title7",
       "art-32",
       "Artículo 32. Indemnización por daños y perjuicios."
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "hora": [
@@ -5207,6 +5249,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-3",
       "Artículo 3. Clasificación de las explotaciones de ganad"
+    ],
+    [
+      "BOE-A-2022-19914",
+      "title1",
+      "art-4",
+      "Artículo 4. Control previo al despacho a libre práctica"
+    ],
+    [
+      "BOE-A-2022-19914",
+      "title1",
+      "art-9",
+      "Artículo 9. Supuestos de subsanación."
     ]
   ],
   "homogeneo": [
@@ -7045,6 +7099,30 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title6",
       "art-23",
       "Artículo 23. Homologación del contrato."
+    ],
+    [
+      "BOE-A-2022-20184",
+      "title2",
+      "art-4",
+      "Artículo 4. Licencias."
+    ],
+    [
+      "BOE-A-2022-20184",
+      "title3",
+      "art-13",
+      "Artículo 13. Medidas de seguridad y conservación."
+    ],
+    [
+      "BOE-A-2022-20184",
+      "title4",
+      "art-16",
+      "Artículo 16. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2022-20184",
+      "title4",
+      "art-17",
+      "Artículo 17. Infracciones graves."
     ]
   ],
   "homologara": [
@@ -7949,6 +8027,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-4",
       "Artículo 4. Cuantías de las becas y ayudas al estudio d"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-55",
+      "Artículo 55. Obligación de servicio público Alicante-Mu"
     ]
   ],
   "hoja": [
@@ -10589,6 +10673,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-7",
       "Artículo 7. Condiciones mínimas del derecho de acceso, "
+    ],
+    [
+      "BOE-A-2022-14680",
+      "title1",
+      "articulo-quinto-modificacion-del-real-decreto-1620-2011-de-1",
+      "Artículo quinto. Modificación del Real Decreto 1620/201"
     ]
   ],
   "honor": [
@@ -13901,6 +13991,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-15",
       "Artículo 15. Ámbitos de inversión."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-30",
+      "Artículo 30. Disposiciones específicas para los Servici"
     ]
   ],
   "hospitalizado": [
@@ -14235,6 +14331,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-23",
       "Artículo 23. Comisión de coordinación."
+    ],
+    [
+      "BOE-A-2022-11511",
+      "title4",
+      "art-22",
+      "Artículo 22. Comisión de coordinación."
     ]
   ],
   "homogenea": [
@@ -14717,6 +14819,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-18",
       "Artículo 18. Controles oficiales y mecanismos de coordi"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-33",
+      "Artículo 33. Estimación de las dosis de los trabajadore"
+    ],
+    [
+      "BOE-A-2022-15763",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2022-12927",
+      "title3",
+      "art-7",
+      "Artículo 7. Servicios Generales."
     ]
   ],
   "homogeneizar": [
@@ -14815,6 +14935,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-7",
       "Artículo 7. Departamentos Docentes."
+    ],
+    [
+      "BOE-A-2022-15763",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "hoteles": [
@@ -15349,6 +15475,48 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-10",
       "Artículo 10. Promoción del agua de grifo."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title1",
+      "art-7",
+      "Artículo 7. Medidas de prevención."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title1",
+      "art-8",
+      "Artículo 8. Objetivos de reutilización."
+    ],
+    [
+      "BOE-A-2022-22131",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos específicos para los productos d"
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-14",
+      "Artículo 14. Acceso de animales a los establecimientos "
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-18",
+      "Artículo 18. Empleo de recipientes reutilizables aptos "
     ]
   ],
   "homofobia": [
@@ -15689,6 +15857,36 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-11",
       "Artículo 11. Obligaciones específicas para las administ"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-19403",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2022-16198",
+      "title1",
+      "art-8",
+      "Artículo 8. Dirección General de Estadísticas de la Pob"
+    ],
+    [
+      "BOE-A-2022-16198",
+      "title1",
+      "art-9-bis",
+      "Artículo 9 bis. Dirección General de Cuentas Nacionales"
     ]
   ],
   "honorabilidad": [
@@ -21011,6 +21209,36 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title1",
+      "art-7",
+      "Artículo 7. Medidas de prevención."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-47",
+      "Artículo 47. Establecimiento obligatorio del sistema de"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title4",
+      "art-72",
+      "Artículo 72.Tipo impositivo aplicable temporalmente del"
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-13",
+      "Artículo 13. Suministro directo de alimentos preparados"
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-17",
+      "Artículo 17. Alimentos con defectos que no afectan a la"
     ]
   ],
   "hospedaje": [
@@ -22267,6 +22495,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-38",
       "Artículo 38. Red de distribución."
+    ],
+    [
+      "BOE-A-2022-12930",
+      "title4",
+      "art-12",
+      "Artículo 12. Estructura."
+    ],
+    [
+      "BOE-A-2022-12509",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "honorario": [
@@ -23155,6 +23395,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-118",
       "Artículo 118. Prohibiciones de uso."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title2",
+      "art-24",
+      "Artículo 24. Ayuda extraordinaria y temporal para sufra"
     ]
   ],
   "horcajadas": [
@@ -25785,6 +26031,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-10",
       "Artículo 10. Obligaciones adicionales para otros agente"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title1",
+      "art-8",
+      "Artículo 8. Objetivos de reutilización."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-31",
+      "Artículo 31. Obligaciones de los consumidores."
     ]
   ],
   "hosp": [

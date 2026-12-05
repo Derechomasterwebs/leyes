@@ -40,5 +40,13 @@ window.BOE_SEARCH_SHARDS["nr"] = {
       "art-60",
       "Artículo 60. Requisitos de los edificios objeto de las "
     ]
+  ],
+  "nrbq": [
+    [
+      "BOE-A-2022-21682",
+      "title10",
+      "art-84",
+      "Artículo 84. Autoridades competentes."
+    ]
   ]
 };

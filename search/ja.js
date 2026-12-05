@@ -1117,6 +1117,42 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title4",
       "art-15",
       "Artículo 15. Registro electrónico de transacciones y op"
+    ],
+    [
+      "BOE-A-2022-21740",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2022-21740",
+      "title2",
+      "art-16",
+      "Artículo 16. Sistema de coordinación nacional de Euroju"
+    ],
+    [
+      "BOE-A-2022-21740",
+      "title2",
+      "art-22",
+      "Artículo 22. Transmisión de información a Eurojust."
+    ],
+    [
+      "BOE-A-2022-20184",
+      "title2",
+      "art-6",
+      "Artículo 6. Concesión de la licencia."
+    ],
+    [
+      "BOE-A-2022-12644",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-12644",
+      "title1",
+      "art-3",
+      "Artículo 3. Autoridades competentes."
     ]
   ],
   "javier": [
@@ -1173,6 +1209,12 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title6",
       "art-83",
       "Artículo 83. Tasa de aproximación."
+    ],
+    [
+      "BOE-A-2022-16019",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "jable": [
@@ -1193,6 +1235,12 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title4",
       "art-30",
       "Artículo 30. Ayudas a los servicios de transporte marít"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-33",
+      "Artículo 33. Ayudas a los servicios de transporte marít"
     ]
   ],
   "japonicus": [
@@ -1571,6 +1619,12 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title1",
       "articulo-unico-aprobacion",
       "Artículo único. Aprobación."
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-13",
+      "Artículo 13. Suministro directo de alimentos preparados"
     ]
   ],
   "jar": [

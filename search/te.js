@@ -28073,6 +28073,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-49",
       "Artículo 49. Oposición para el ingreso en el Cuerpo de "
+    ],
+    [
+      "BOE-A-2022-19912",
+      "title3",
+      "art-20",
+      "Artículo 20. Puntos de Entrada de Viajeros."
+    ],
+    [
+      "BOE-A-2022-15286",
+      "title1",
+      "art-6",
+      "Artículo 6. Habilitaciones de tipo y habilitación de in"
     ]
   ],
   "testigos": [
@@ -33549,6 +33561,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-19",
       "Artículo 19. Atención a la salud integral de las person"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "tendones": [
@@ -39347,6 +39365,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-26",
       "Artículo 26. Derechos académicos del alumnado."
+    ],
+    [
+      "BOE-A-2022-15286",
+      "title1",
+      "art-6",
+      "Artículo 6. Habilitaciones de tipo y habilitación de in"
     ]
   ],
   "teorica": [
@@ -41823,6 +41847,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-57",
       "Artículo 57. Medidas de gestión de riesgos en las zonas"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-22",
+      "Artículo 22. Obligaciones adicionales de los sistemas c"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title2",
+      "art-29",
+      "Artículo 29. Ayudas de Estado por consumo de gasóleo a "
     ]
   ],
   "tesis": [
@@ -42073,6 +42109,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-71",
       "Artículo 71. Personas LGTBI con discapacidad o en situa"
+    ],
+    [
+      "BOE-A-2022-19403",
+      "title2",
+      "art-6",
+      "Artículo 6. Seguimiento del cumplimiento del Código de "
     ]
   ],
   "tenido": [
@@ -45641,6 +45683,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-32",
       "Artículo 32. Dinamización del desarrollo económico loca"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-58",
+      "Artículo 58. Carné radiológico."
     ]
   ],
   "terminado": [
@@ -54423,6 +54477,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title7",
       "art-75",
       "Artículo 75. Competencias sobre la Cuenca del Duero y l"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title8",
+      "art-75",
+      "Artículo 75. Obligaciones del titular."
     ]
   ],
   "television": [
@@ -67535,6 +67595,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2022-22131",
+      "title2",
+      "art-7",
+      "Artículo 7. Consejo de Gestores de Reservas de la Biosf"
+    ],
+    [
+      "BOE-A-2022-16198",
+      "title1",
+      "art-11",
+      "Artículo 11. Delegaciones del INE."
     ]
   ],
   "termica": [
@@ -68409,6 +68481,36 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-7",
       "Artículo 7. Requisitos de bienestar animal de las explo"
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos específicos para las carnes fres"
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos específicos para los productos d"
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-9",
+      "Artículo 9. Requisitos específicos para los alimentos e"
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-13",
+      "Artículo 13. Suministro directo de alimentos preparados"
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-16",
+      "Artículo 16. Donación de alimentos."
     ]
   ],
   "tesorero": [
@@ -69173,6 +69275,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-12",
       "Artículo 12. Eficiencia energética, energías renovables"
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-4",
+      "Artículo 4. Requisitos de temperatura de los productos "
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-12",
+      "Artículo 12. Responsabilidades de los operadores de máq"
+    ],
+    [
+      "BOE-A-2022-19912",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones de los transportistas."
     ]
   ],
   "temperatura": [
@@ -69697,6 +69817,60 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-7",
       "Artículo 7. Requisitos de bienestar animal de las explo"
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-4",
+      "Artículo 4. Requisitos de temperatura de los productos "
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-5",
+      "Artículo 5. Operaciones de congelación, descongelación "
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos específicos para las carnes fres"
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos específicos para los productos d"
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-9",
+      "Artículo 9. Requisitos específicos para los alimentos e"
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-13",
+      "Artículo 13. Suministro directo de alimentos preparados"
+    ],
+    [
+      "BOE-A-2022-19912",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones de los transportistas."
+    ],
+    [
+      "BOE-A-2022-19912",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos específicos para la autorización"
+    ],
+    [
+      "BOE-A-2022-19912",
+      "title2",
+      "art-15",
+      "Artículo 15. Obligaciones de los organizadores."
     ]
   ],
   "tendido": [
@@ -72343,6 +72517,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-29",
       "Artículo 29. Cancelación por incumplimiento de la inscr"
+    ],
+    [
+      "BOE-A-2022-19914",
+      "title1",
+      "art-6",
+      "Artículo 6. Notificación de las importaciones."
+    ],
+    [
+      "BOE-A-2022-11511",
+      "title4",
+      "art-23",
+      "Artículo 23. Aprendizaje regulatorio."
     ]
   ],
   "testamentaria": [
@@ -73093,6 +73279,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title7",
       "art-68",
       "Artículo 68."
+    ],
+    [
+      "BOE-A-2022-21740",
+      "title2",
+      "art-6",
+      "Artículo 6. Selección y nombramiento del miembro nacion"
     ]
   ],
   "teniente": [
@@ -74197,6 +74389,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-27",
       "Artículo 27. Contenido de la solicitud de modificación "
+    ],
+    [
+      "BOE-A-2022-16194",
+      "title1",
+      "art-12",
+      "Artículo 12. Profesorado en otras situaciones administr"
     ]
   ],
   "teatral": [
@@ -75235,6 +75433,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-14",
       "Artículo 14. Información para la vigilancia."
+    ],
+    [
+      "BOE-A-2022-16019",
+      "title1",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "teledeteccion": [
@@ -76725,6 +76929,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-9",
       "Artículo 9. Importe de las ayudas por paralización defi"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title2",
+      "art-29",
+      "Artículo 29. Ayudas de Estado por consumo de gasóleo a "
     ]
   ],
   "telegrafica": [
@@ -77131,6 +77341,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-7",
       "Artículo 7. Requisitos de bienestar animal de las explo"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "telefonico": [
@@ -78141,6 +78357,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-36",
       "Artículo 36. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-14",
+      "Artículo 14. Acceso de animales a los establecimientos "
     ]
   ],
   "terraplenes": [
@@ -78247,6 +78469,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-18",
       "Artículo 18."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title1",
+      "art-22",
+      "Artículo 22. Procedimiento de determinación de afección"
     ]
   ],
   "tendria": [
@@ -81321,6 +81549,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title15",
       "art-25-11",
       "Artículo 25. Sistema Vinalopó-Alacantí."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-18",
+      "Artículo 18. Planes empresariales de prevención y ecodi"
     ]
   ],
   "teledisparo": [
@@ -82703,6 +82943,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-57",
       "Artículo 57. Requisitos de diseño para recipientes de p"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title1",
+      "art-11",
+      "Artículo 11. Medidas para la promoción del reciclado de"
     ]
   ],
   "termoplastico": [
@@ -83043,6 +83289,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-9",
       "Artículo 9. Del Centro Nacional de Dosimetría del INGES"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-51",
+      "Artículo 51. Medidas adicionales."
     ]
   ],
   "teorias": [
@@ -83675,6 +83927,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-48",
       "Artículo 48. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-33",
+      "Artículo 33. Ayudas a los servicios de transporte marít"
     ]
   ],
   "termia": [
@@ -86441,6 +86699,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title7",
       "art-72",
       "Artículo 72."
+    ],
+    [
+      "BOE-A-2022-12927",
+      "title7",
+      "art-15",
+      "Artículo 15. Prohibición de fumar en los vehículos ofic"
     ]
   ],
   "tenirlos": [
@@ -86501,6 +86765,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-31",
       "Artículo 31. Incumplimiento de los requisitos de subven"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title1",
+      "art-11",
+      "Artículo 11. Medidas para la promoción del reciclado de"
     ]
   ],
   "televisivos": [
@@ -88617,6 +88893,36 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-59",
       "Artículo 59. Protocolos de actuación en el ámbito de la"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title1",
+      "art-10",
+      "Artículo 10. Objetivos de reciclado y valorización."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-21",
+      "Artículo 21. Obligaciones generales de los sistemas de "
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-29",
+      "Artículo 29. Obligaciones de los sistemas de responsabi"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-36",
+      "Artículo 36. Obligaciones de los sistemas de responsabi"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-42",
+      "Artículo 42. Obligaciones de los sistemas de responsabi"
     ]
   ],
   "telepeaje": [
@@ -89411,6 +89717,22 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-7",
       "Artículo 7. Importe total del ajuste por impuestos dife"
+    ]
+  ],
+  "tenderetes": [
+    [
+      "BOE-A-2022-21681",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "tecnificar": [
+    [
+      "BOE-A-2022-16583",
+      "title1",
+      "art-7",
+      "Artículo 7. Funcionalidades del Observatorio de la Sost"
     ]
   ]
 };

@@ -145,6 +145,12 @@ window.BOE_SEARCH_SHARDS["eo"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title1",
+      "art-22",
+      "Artículo 22. Procedimiento de determinación de afección"
     ]
   ],
   "eolicas": [

@@ -829,6 +829,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-12509",
+      "title1",
+      "art-4",
+      "Artículo 4. Tipologías del Sello de Inclusión Social."
     ]
   ],
   "etiquetado": [
@@ -3301,6 +3307,36 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title2",
       "art-8",
       "Artículo 8. Fórmulas magistrales y preparados oficinale"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-13",
+      "Artículo 13. Obligaciones de marcado y de información."
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-4",
+      "Artículo 4. Requisitos de temperatura de los productos "
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-5",
+      "Artículo 5. Operaciones de congelación, descongelación "
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos específicos para los productos d"
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-11",
+      "Artículo 11. Identificación de los productos elaborados"
     ]
   ],
   "etapas": [
@@ -6937,6 +6973,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2022-15763",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "etilico": [
@@ -8763,6 +8805,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-19",
       "Artículo 19. Clasificación, envasado y etiquetado de bi"
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-11",
+      "Artículo 11. Identificación de los productos elaborados"
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-13",
+      "Artículo 13. Suministro directo de alimentos preparados"
     ]
   ],
   "etu": [

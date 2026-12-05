@@ -7303,6 +7303,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-23",
       "Artículo 23. Comunicación de eventos de carácter urgent"
+    ],
+    [
+      "BOE-A-2022-20184",
+      "title4",
+      "art-16",
+      "Artículo 16. Infracciones muy graves."
     ]
   ],
   "ampararse": [
@@ -7847,6 +7853,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-15",
       "Artículo 15. Condiciones para el arrendamiento de inmue"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title2",
+      "art-27",
+      "Artículo 27. Crédito extraordinario en el Ministerio de"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-37",
+      "Artículo 37. Crédito extraordinario en el Ministerio de"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title4",
+      "art-74",
+      "Artículo 74. Nueva Línea directa de ayuda a personas fí"
     ]
   ],
   "ambientales": [
@@ -10235,6 +10259,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-28",
       "Artículo 28. Ayudas de Estado."
+    ],
+    [
+      "BOE-A-2022-20184",
+      "title2",
+      "art-4",
+      "Artículo 4. Licencias."
+    ],
+    [
+      "BOE-A-2022-20184",
+      "title4",
+      "art-16",
+      "Artículo 16. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2022-20184",
+      "title4",
+      "art-17",
+      "Artículo 17. Infracciones graves."
     ]
   ],
   "ampliar": [
@@ -12027,6 +12069,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-6",
       "Artículo 6. Procedimiento de negociación de las medidas"
+    ],
+    [
+      "BOE-A-2022-19403",
+      "title5",
+      "art-15",
+      "Artículo 15. Autorización para el otorgamiento de avale"
     ]
   ],
   "ampare": [
@@ -12173,6 +12221,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-11",
       "Artículo 11. Condiciones generales del uso de las aguas"
+    ],
+    [
+      "BOE-A-2022-20184",
+      "title2",
+      "art-4",
+      "Artículo 4. Licencias."
+    ],
+    [
+      "BOE-A-2022-20184",
+      "title4",
+      "art-16",
+      "Artículo 16. Infracciones muy graves."
     ]
   ],
   "ampliaciones": [
@@ -13327,6 +13387,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-31",
       "Artículo 31. Exacción del impuesto."
+    ],
+    [
+      "BOE-A-2022-17101",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-28-1990-de-26-de-dicie",
+      "Artículo único. Modificación de la Ley 28/1990, de 26 d"
     ]
   ],
   "amplien": [
@@ -14331,6 +14397,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-49",
       "Artículo 49. Reducciones de la ayuda en la intervención"
+    ],
+    [
+      "BOE-A-2022-15760",
+      "title3",
+      "art-9",
+      "Artículo 9. Derecho de acceso a la información."
+    ],
+    [
+      "BOE-A-2022-11511",
+      "title2",
+      "art-9",
+      "Artículo 9. Evaluación previa de las solicitudes."
     ]
   ],
   "amortizacion": [
@@ -15985,6 +16063,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-4",
       "Artículo 4. Línea de ayudas directas a empresas y profe"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-38",
+      "Artículo 38. Objeto, ámbito de aplicación y régimen jur"
     ]
   ],
   "ampliados": [
@@ -17125,6 +17209,246 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-13",
       "Artículo 13. Prórroga."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title1",
+      "art-10",
+      "Artículo 10. Objetivos de reciclado y valorización."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title1",
+      "art-11",
+      "Artículo 11. Medidas para la promoción del reciclado de"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-13",
+      "Artículo 13. Obligaciones de marcado y de información."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-15",
+      "Artículo 15. Inscripción en el Registro de Productores "
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-16",
+      "Artículo 16. Obligaciones de información en materia de "
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-17",
+      "Artículo 17. Obligaciones generales del productor del p"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-18",
+      "Artículo 18. Planes empresariales de prevención y ecodi"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-19",
+      "Artículo 19. Constitución, comunicación y funcionamient"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-20",
+      "Artículo 20. Constitución, autorización y funcionamient"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-21",
+      "Artículo 21. Obligaciones generales de los sistemas de "
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-22",
+      "Artículo 22. Obligaciones adicionales de los sistemas c"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-23",
+      "Artículo 23. Alcance general de la contribución financi"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-24",
+      "Artículo 24. Suscripción, alcance y cuantía de las gara"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-25",
+      "Artículo 25. Garantías financieras de los sistemas indi"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-26",
+      "Artículo 26. Garantías financieras de los sistemas cole"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-28",
+      "Artículo 28. Obligaciones de los productores."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-29",
+      "Artículo 29. Obligaciones de los sistemas de responsabi"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-30",
+      "Artículo 30. Obligaciones de comerciantes y distribuido"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-31",
+      "Artículo 31. Obligaciones de los consumidores."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-32",
+      "Artículo 32. Obligaciones de las entidades locales."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-33",
+      "Artículo 33. Convenios de las administraciones públicas"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-34",
+      "Artículo 34. Financiación de las operaciones de gestión"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-35",
+      "Artículo 35. Obligaciones de los productores."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-36",
+      "Artículo 36. Obligaciones de los sistemas de responsabi"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-37",
+      "Artículo 37. Obligaciones de los distribuidores de prod"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-38",
+      "Artículo 38. Obligaciones de los poseedores finales de "
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-39",
+      "Artículo 39. Obligaciones de las entidades locales."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-40",
+      "Artículo 40. Financiación de las operaciones de gestión"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-41",
+      "Artículo 41. Obligaciones de los productores."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-42",
+      "Artículo 42. Obligaciones de los sistemas de responsabi"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-43",
+      "Artículo 43. Obligaciones de los distribuidores de prod"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-44",
+      "Artículo 44. Obligaciones de los poseedores finales de "
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-45",
+      "Artículo 45. Financiación de las operaciones de gestión"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-46",
+      "Artículo 46. Establecimiento obligatorio del sistema de"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-47",
+      "Artículo 47. Establecimiento obligatorio del sistema de"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-48",
+      "Artículo 48. Establecimiento voluntario del sistema de "
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title3",
+      "art-50",
+      "Artículo 50. Información a los consumidores, usuarios, "
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title4",
+      "art-52",
+      "Artículo 52. Control, seguimiento y supervisión por las"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title4",
+      "art-53",
+      "Artículo 53. Vigilancia e Inspección."
     ]
   ],
   "amplio": [
@@ -17421,6 +17745,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-9",
       "Artículo 9. Inscripción, actualización y baja en el reg"
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-3",
+      "Artículo 3. Suministro de alimentos de producción propi"
     ]
   ],
   "amparandose": [
@@ -19791,6 +20121,36 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-17",
       "Artículo 17. Principios generales."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title2",
+      "art-27",
+      "Artículo 27. Crédito extraordinario en el Ministerio de"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-37",
+      "Artículo 37. Crédito extraordinario en el Ministerio de"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title4",
+      "art-74",
+      "Artículo 74. Nueva Línea directa de ayuda a personas fí"
+    ],
+    [
+      "BOE-A-2022-19403",
+      "title5",
+      "art-15",
+      "Artículo 15. Autorización para el otorgamiento de avale"
+    ],
+    [
+      "BOE-A-2022-14057",
+      "title1",
+      "art-5",
+      "Artículo 5. Procedimiento normalizado de trabajo."
     ]
   ],
   "amenazados": [
@@ -20225,6 +20585,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-24",
       "Artículo 24. Distribución y venta."
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "amenazada": [
@@ -21771,6 +22137,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-3",
       "Artículo 3. Objetivos del SIEX."
+    ],
+    [
+      "BOE-A-2022-19403",
+      "title2",
+      "art-5",
+      "Artículo 5. Formalización de las operaciones de novació"
     ]
   ],
   "amplios": [
@@ -22093,6 +22465,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-36",
       "Artículo 36. Concepto."
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "amparar": [
@@ -22359,6 +22737,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2022-20184",
+      "title2",
+      "art-4",
+      "Artículo 4. Licencias."
     ]
   ],
   "amenace": [
@@ -23223,6 +23607,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-8",
       "Artículo 8. Condiciones sobre ubicación y separación sa"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title1",
+      "art-22",
+      "Artículo 22. Procedimiento de determinación de afección"
     ]
   ],
   "america": [
@@ -24459,6 +24849,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title8",
       "art-41",
       "Artículo 41. Centro de Operaciones de Seguridad 5G de r"
+    ],
+    [
+      "BOE-A-2022-15286",
+      "title1",
+      "art-5",
+      "Artículo 5. Pericia en vuelo."
+    ],
+    [
+      "BOE-A-2022-12644",
+      "title2",
+      "art-5",
+      "Artículo 5. Condiciones para el acceso y la consulta."
     ]
   ],
   "amparan": [
@@ -25053,6 +25455,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-12",
       "Artículo 12. Medidas de buenas prácticas a desempeñar p"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title1",
+      "art-10",
+      "Artículo 10. Objetivos de reciclado y valorización."
+    ],
+    [
+      "BOE-A-2022-22131",
+      "title3",
+      "art-10",
+      "Artículo 10. Requisitos y documentación necesaria para "
     ]
   ],
   "amplificacion": [

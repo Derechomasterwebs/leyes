@@ -16669,6 +16669,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos específicos para los productos d"
+    ],
+    [
+      "BOE-A-2022-16198",
+      "title1",
+      "art-8",
+      "Artículo 8. Dirección General de Estadísticas de la Pob"
+    ],
+    [
+      "BOE-A-2022-16198",
+      "title1",
+      "art-9-bis",
+      "Artículo 9 bis. Dirección General de Cuentas Nacionales"
     ]
   ],
   "eliminar": [
@@ -19033,6 +19051,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-13",
       "Artículo 13. Información al paciente."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-22",
+      "Artículo 22. Obligaciones adicionales de los sistemas c"
     ]
   ],
   "elaborada": [
@@ -24699,6 +24723,30 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos específicos para las carnes fres"
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-10",
+      "Artículo 10. Zonas de degustación en el comercio al por"
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-13",
+      "Artículo 13. Suministro directo de alimentos preparados"
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-18",
+      "Artículo 18. Empleo de recipientes reutilizables aptos "
     ]
   ],
   "elegir": [
@@ -26307,6 +26355,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-10",
       "Artículo 10. Personas Académicas Correspondientes Extra"
+    ],
+    [
+      "BOE-A-2022-16583",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición de la Mesa Nacional del Regadío"
+    ],
+    [
+      "BOE-A-2022-15763",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición."
     ]
   ],
   "electorales": [
@@ -27487,6 +27547,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-10",
       "Artículo 10. Planes empresariales de prevención de resi"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-18",
+      "Artículo 18. Planes empresariales de prevención y ecodi"
+    ],
+    [
+      "BOE-A-2022-21740",
+      "title2",
+      "art-6",
+      "Artículo 6. Selección y nombramiento del miembro nacion"
     ]
   ],
   "electoral": [
@@ -29285,6 +29357,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-26",
       "Artículo 26."
+    ],
+    [
+      "BOE-A-2022-15760",
+      "title3",
+      "art-6",
+      "Artículo 6. Ausencias puntuales y temporales de las per"
     ]
   ],
   "elecciones": [
@@ -31469,6 +31547,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-44",
       "Artículo 44. Proceso electoral."
+    ],
+    [
+      "BOE-A-2022-15760",
+      "title3",
+      "art-5",
+      "Artículo 5. Pérdida de la condición de vocal."
     ]
   ],
   "elige": [
@@ -33543,6 +33627,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-16198",
+      "title1",
+      "art-7",
+      "Artículo 7. Dirección General de Planificación Estadíst"
     ]
   ],
   "elevada": [
@@ -34301,6 +34391,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-27",
       "Artículo 27. Acuerdo para las dotaciones del Fondo RED "
+    ],
+    [
+      "BOE-A-2022-19918",
+      "title1",
+      "art-8",
+      "Artículo 8. Procedimiento de inscripción."
     ]
   ],
   "elegira": [
@@ -34819,6 +34915,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-12",
       "Artículo 12. Composición del Pleno."
+    ],
+    [
+      "BOE-A-2022-12930",
+      "title4",
+      "art-11",
+      "Artículo 11. El Consejo Académico. Composición y funcio"
     ]
   ],
   "els": [
@@ -36371,6 +36473,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-9",
       "Artículo 9. Exposiciones accidentales y no intencionada"
+    ],
+    [
+      "BOE-A-2022-15763",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "eleven": [
@@ -36849,6 +36957,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-36",
       "Artículo 36. Penalización por incumplimiento del método"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title2",
+      "art-30",
+      "Artículo 30. Ayudas de Estado por el incremento de los "
+    ],
+    [
+      "BOE-A-2022-19403",
+      "title2",
+      "art-7",
+      "Artículo 7. Consecuencias de la solicitud indebida por "
+    ],
+    [
+      "BOE-A-2022-15760",
+      "title3",
+      "art-5",
+      "Artículo 5. Pérdida de la condición de vocal."
     ]
   ],
   "elevaran": [
@@ -37319,6 +37445,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-11",
       "Artículo 11. Régimen común de las autorizaciones."
+    ],
+    [
+      "BOE-A-2022-14058",
+      "title3",
+      "art-14",
+      "Artículo 14. Tramitación."
     ]
   ],
   "elevado": [
@@ -41961,6 +42093,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-20184",
+      "title3",
+      "art-12",
+      "Artículo 12. Notificación de transacciones sospechosas,"
     ]
   ],
   "elevando": [
@@ -42553,6 +42691,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-8",
       "Artículo 8. Actuaciones de reducción de emisiones."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-59",
+      "Artículo 59. Línea de ayudas para la compensación de lo"
     ]
   ],
   "electrico": [
@@ -44797,6 +44941,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-38",
       "Artículo 38. Red de distribución."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-29",
+      "Artículo 29. Obligaciones de los sistemas de responsabi"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-36",
+      "Artículo 36. Obligaciones de los sistemas de responsabi"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-42",
+      "Artículo 42. Obligaciones de los sistemas de responsabi"
     ]
   ],
   "elegibilidad": [
@@ -45147,6 +45309,36 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-34",
       "Artículo 34. Penalización por importes no subvencionabl"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title1",
+      "art-21",
+      "Artículo 21. Modificación de aspectos puntuales de los "
+    ],
+    [
+      "BOE-A-2022-19403",
+      "title2",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación y desarrollo mediante "
+    ],
+    [
+      "BOE-A-2022-19403",
+      "title2",
+      "art-4",
+      "Artículo 4. Sujeción al Código de Buenas Prácticas."
+    ],
+    [
+      "BOE-A-2022-11511",
+      "title2",
+      "art-6",
+      "Artículo 6. Condiciones de elegibilidad para el acceso "
+    ],
+    [
+      "BOE-A-2022-11511",
+      "title3",
+      "art-15",
+      "Artículo 15. Cese definitivo de las pruebas."
     ]
   ],
   "elusion": [
@@ -45801,6 +45993,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title7",
       "art-35",
       "Artículo 35. Contenido de la receta veterinaria."
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-11",
+      "Artículo 11. Identificación de los productos elaborados"
     ]
   ],
   "electroliticos": [
@@ -46247,6 +46445,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-24",
       "Artículo 24. Abogados o Abogadas del Estado coordinador"
+    ],
+    [
+      "BOE-A-2022-12930",
+      "title4",
+      "art-10",
+      "Artículo 10. La Dirección."
     ]
   ],
   "electrificado": [
@@ -46415,6 +46619,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-28",
       "Artículo 28. Condiciones de venta a distancia de medica"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-21",
+      "Artículo 21. Obligaciones generales de los sistemas de "
     ]
   ],
   "eliminado": [
@@ -47349,6 +47565,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-12",
       "Artículo 12. Limitaciones de construcción y de alturas."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "elaboradores": [
@@ -47469,6 +47691,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-23",
       "Artículo 23. Prórroga del mecanismo de apoyo para garan"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title1",
+      "art-7",
+      "Artículo 7. Prórroga del mecanismo de apoyo para garant"
     ]
   ],
   "elaboraciones": [
@@ -47507,6 +47735,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos específicos para las carnes fres"
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos específicos para los productos d"
     ]
   ],
   "electromovilidad": [
@@ -47531,6 +47771,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-11",
       "Artículo 11. Normas para la presentación imparcial de l"
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-13",
+      "Artículo 13. Suministro directo de alimentos preparados"
     ]
   ],
   "eligiendo": [
@@ -47977,6 +48223,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-48-ter",
       "Artículo 48 ter. Provisión de gestión de riesgos deriva"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title1",
+      "art-7",
+      "Artículo 7. Prórroga del mecanismo de apoyo para garant"
     ]
   ],
   "electroquimico": [
@@ -48715,6 +48967,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "articulo-unico-modificacion-del-real-decreto-347-2019-de-17-",
       "Artículo único. Modificación del Real Decreto 347/2019,"
+    ],
+    [
+      "BOE-A-2022-17101",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-28-1990-de-26-de-dicie",
+      "Artículo único. Modificación de la Ley 28/1990, de 26 d"
     ]
   ],
   "eligio": [
@@ -49607,6 +49865,22 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-49",
       "Artículo 49. Oposición para el ingreso en el Cuerpo de "
+    ]
+  ],
+  "electrificada": [
+    [
+      "BOE-A-2022-12927",
+      "title9",
+      "art-25",
+      "Artículo 25. Subdirección General de Movilidad Oficial."
+    ]
+  ],
+  "electrolinera": [
+    [
+      "BOE-A-2022-12927",
+      "title9",
+      "art-25",
+      "Artículo 25. Subdirección General de Movilidad Oficial."
     ]
   ]
 };

@@ -2501,6 +2501,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "articulo-unico-presentacion-de-nuevas-coberturas-para-la-exe",
       "Artículo único. Presentación de nuevas coberturas para "
+    ],
+    [
+      "BOE-A-2022-21740",
+      "title2",
+      "art-23",
+      "Artículo 23. Remisión a España de las actuaciones penal"
     ]
   ],
   "identicas": [
@@ -3079,6 +3085,24 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-7",
       "Artículo 7. Obligaciones contables."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title4",
+      "art-74",
+      "Artículo 74. Nueva Línea directa de ayuda a personas fí"
+    ],
+    [
+      "BOE-A-2022-14058",
+      "title3",
+      "art-16",
+      "Artículo 16. Informe del análisis de las quejas."
+    ],
+    [
+      "BOE-A-2022-12927",
+      "title3",
+      "art-6",
+      "Artículo 6. Servicios de representación a los Directore"
     ]
   ],
   "identificara": [
@@ -3849,6 +3873,24 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-18",
+      "Artículo 18. Planes empresariales de prevención y ecodi"
+    ],
+    [
+      "BOE-A-2022-22131",
+      "title4",
+      "art-19",
+      "Artículo 19. Incumplimiento de las obligaciones y condi"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-19",
+      "Artículo 19. Medidas en los lugares de trabajo."
     ]
   ],
   "identificados": [
@@ -5515,6 +5557,30 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-53",
       "Artículo 53. Caracterización de las zonas de captación."
+    ],
+    [
+      "BOE-A-2022-23045",
+      "title1",
+      "art-8",
+      "Artículo 8. Base territorial de las regiones."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-33",
+      "Artículo 33. Convenios de las administraciones públicas"
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-5",
+      "Artículo 5. Operaciones de congelación, descongelación "
+    ],
+    [
+      "BOE-A-2022-19912",
+      "title2",
+      "art-6",
+      "Artículo 6. Autorización de los medios de transporte y "
     ]
   ],
   "identificar": [
@@ -9659,6 +9725,36 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title6",
       "art-29",
       "Artículo 29. Exportación."
+    ],
+    [
+      "BOE-A-2022-23045",
+      "title3",
+      "art-29",
+      "Artículo 29. Procedimientos de revisión de la asignació"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title2",
+      "art-30",
+      "Artículo 30. Ayudas de Estado por el incremento de los "
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-36",
+      "Artículo 36. Cumplimiento de la normativa de ayudas de "
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-40",
+      "Artículo 40. Cumplimiento de la normativa de ayudas de "
+    ],
+    [
+      "BOE-A-2022-19912",
+      "title2",
+      "art-6",
+      "Artículo 6. Autorización de los medios de transporte y "
     ]
   ],
   "idioma": [
@@ -10531,6 +10627,24 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-14",
       "Artículo 14. Requisitos específicos de la solicitud par"
+    ],
+    [
+      "BOE-A-2022-21740",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos para la candidatura del miembro "
+    ],
+    [
+      "BOE-A-2022-21740",
+      "title4",
+      "art-27",
+      "Artículo 27. Nombramiento y cese de los puntos de conta"
+    ],
+    [
+      "BOE-A-2022-15286",
+      "title1",
+      "art-3",
+      "Artículo 3. Licencia de mecánico de a bordo."
     ]
   ],
   "identico": [
@@ -12679,6 +12793,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title7",
       "art-31",
       "Artículo 31. Acceso a los ejemplares identificativos de"
+    ],
+    [
+      "BOE-A-2022-12509",
+      "title2",
+      "art-5",
+      "Artículo 5. Solicitud del Sello de Inclusión Social."
+    ],
+    [
+      "BOE-A-2022-12509",
+      "title4",
+      "art-14",
+      "Artículo 14. Seguimiento del Sello de Inclusión Social."
     ]
   ],
   "ideas": [
@@ -13505,6 +13631,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-30",
       "Artículo 30. Depósito de los convenios o acuerdos de co"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-53",
+      "Artículo 53. Reducción del precio de los títulos multiv"
     ]
   ],
   "idoneos": [
@@ -15323,6 +15455,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-43",
       "Artículo 43. Sustancias y medios filtrantes para el tra"
+    ],
+    [
+      "BOE-A-2022-23045",
+      "title2",
+      "art-14",
+      "Artículo 14. Establecimiento de la región de los derech"
     ]
   ],
   "identificativa": [
@@ -15631,6 +15769,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title7",
       "art-37",
       "Artículo 37. Prescripción y uso de medicamentos en el e"
+    ],
+    [
+      "BOE-A-2022-14274",
+      "title1",
+      "art-6",
+      "Artículo 6. Código de identificación."
     ]
   ],
   "idoneo": [
@@ -15975,6 +16119,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-6",
       "Artículo 6. Actos de confusión."
+    ],
+    [
+      "BOE-A-2022-15760",
+      "title2",
+      "art-2",
+      "Artículo 2. Composición del Consejo."
     ]
   ],
   "ideologicas": [
@@ -16255,6 +16405,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-30",
       "Artículo 30. Instalaciones renovables marinas innovador"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title6",
+      "art-104",
+      "Artículo 104. Modificación del Real Decreto 18/2014, de"
     ]
   ],
   "idoneas": [
@@ -17345,6 +17501,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "articulo-unico-presentacion-de-nuevas-coberturas-para-la-exe",
       "Artículo único. Presentación de nuevas coberturas para "
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-12644",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "identificable": [
@@ -18839,6 +19007,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title5",
       "art-19",
       "Artículo 19. Identificación y trazabilidad de los produ"
+    ],
+    [
+      "BOE-A-2022-12644",
+      "title2",
+      "art-6",
+      "Artículo 6. Seguimiento del acceso y la consulta."
     ]
   ],
   "identificables": [
@@ -19305,6 +19479,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-4",
       "Artículo 4. Reducción del precio del billete para jóven"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-44",
+      "Artículo 44. Beneficiarios."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-56",
+      "Artículo 56. Reducción del precio de abonos y títulos m"
     ]
   ],
   "idoneamente": [
@@ -20337,6 +20523,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-51",
       "Artículo 51. Adecuación de documentos al cambio de nomb"
+    ],
+    [
+      "BOE-A-2022-19912",
+      "title2",
+      "art-5",
+      "Artículo 5. Autorización de los transportistas."
+    ],
+    [
+      "BOE-A-2022-19912",
+      "title2",
+      "art-6",
+      "Artículo 6. Autorización de los medios de transporte y "
     ]
   ],
   "identificandose": [
@@ -20857,6 +21055,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-4",
       "Artículo 4. Número de operador registrado."
+    ],
+    [
+      "BOE-A-2022-19912",
+      "title2",
+      "art-5",
+      "Artículo 5. Autorización de los transportistas."
+    ],
+    [
+      "BOE-A-2022-14274",
+      "title1",
+      "art-6",
+      "Artículo 6. Código de identificación."
     ]
   ],
   "identification": [
@@ -21487,6 +21697,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-26",
       "Artículo 26. Requisitos formales de los justificantes d"
+    ],
+    [
+      "BOE-A-2022-22131",
+      "title3",
+      "art-10",
+      "Artículo 10. Requisitos y documentación necesaria para "
     ]
   ],
   "ideologico": [

@@ -679,6 +679,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title2",
       "art-6",
       "Artículo 6. Condiciones higiénico-sanitarias y de biose"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title8",
+      "art-80",
+      "Artículo 80. Obligaciones de los suministradores de mat"
     ]
   ],
   "aire": [
@@ -2201,6 +2207,18 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title7",
       "art-35",
       "Artículo 35. Contenido de la receta veterinaria."
+    ],
+    [
+      "BOE-A-2022-22131",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-12509",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos."
     ]
   ],
   "aisladamente": [
@@ -2419,6 +2437,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title1",
       "art-10",
       "Artículo 10. Compatibilidad y acumulación de las subven"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title4",
+      "art-63",
+      "Artículo 63. Concesión directa de subvención a la Comun"
     ]
   ],
   "aislada": [
@@ -3129,6 +3153,18 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title4",
       "art-22",
       "Artículo 22. Elección y procedimiento."
+    ],
+    [
+      "BOE-A-2022-19403",
+      "title2",
+      "art-2",
+      "Artículo 2. Establecimiento del nuevo Código de Buenas "
+    ],
+    [
+      "BOE-A-2022-19403",
+      "title2",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación y desarrollo mediante "
     ]
   ],
   "aisladas": [
@@ -4257,6 +4293,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title3",
       "art-38",
       "Artículo 38. Red de distribución."
+    ],
+    [
+      "BOE-A-2022-19912",
+      "title3",
+      "art-20",
+      "Artículo 20. Puntos de Entrada de Viajeros."
     ]
   ],
   "airef": [
@@ -4493,6 +4535,24 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title1",
       "art-4",
       "Artículo 4. Secretaría General de Recursos Agrarios y S"
+    ],
+    [
+      "BOE-A-2022-21680",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2022-21680",
+      "title1",
+      "art-9",
+      "Artículo 9. Aplicación electrónica «Registro de Contrat"
+    ],
+    [
+      "BOE-A-2022-21680",
+      "title1",
+      "art-10",
+      "Artículo 10. Alta de los sujetos obligados."
     ]
   ],
   "aisle": [

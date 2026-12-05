@@ -433,6 +433,24 @@ window.BOE_SEARCH_SHARDS["ww"] = {
       "title1",
       "art-19",
       "Artículo 19. Justificación de los gastos y solicitudes "
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title2",
+      "art-30",
+      "Artículo 30. Ayudas de Estado por el incremento de los "
+    ],
+    [
+      "BOE-A-2022-21680",
+      "title1",
+      "art-9",
+      "Artículo 9. Aplicación electrónica «Registro de Contrat"
+    ],
+    [
+      "BOE-A-2022-21680",
+      "title1",
+      "art-10",
+      "Artículo 10. Alta de los sujetos obligados."
     ]
   ]
 };

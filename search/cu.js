@@ -20363,6 +20363,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-4",
       "Artículo 4. Ascensos."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-46",
+      "Artículo 46. Establecimiento obligatorio del sistema de"
     ]
   ],
   "cuadro": [
@@ -27951,6 +27957,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title6",
       "art-16",
       "Artículo 16. Procedimiento para el establecimiento del "
+    ],
+    [
+      "BOE-A-2022-23045",
+      "title3",
+      "art-26",
+      "Artículo 26. Establecimiento del sistema de asignación "
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-58",
+      "Artículo 58. Carné radiológico."
     ]
   ],
   "cumplen": [
@@ -28951,6 +28969,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-7",
       "Artículo 7. Obligaciones contables."
+    ],
+    [
+      "BOE-A-2022-16198",
+      "title1",
+      "art-10",
+      "Artículo 10. Funciones de las demás unidades de la estr"
     ]
   ],
   "cumplan": [
@@ -31215,6 +31239,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-10",
       "Artículo 10. Sistemas informáticos del CUE."
+    ],
+    [
+      "BOE-A-2022-20184",
+      "title2",
+      "art-6",
+      "Artículo 6. Concesión de la licencia."
+    ],
+    [
+      "BOE-A-2022-19912",
+      "title2",
+      "art-10",
+      "Artículo 10. Documentos del transporte de animales."
     ]
   ],
   "cumpliendo": [
@@ -39395,6 +39431,42 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-4",
       "Artículo 4. Responsabilidades en materia de formación, "
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-28",
+      "Artículo 28. Obligaciones de los productores."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-35",
+      "Artículo 35. Obligaciones de los productores."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-41",
+      "Artículo 41. Obligaciones de los productores."
+    ],
+    [
+      "BOE-A-2022-21680",
+      "title1",
+      "art-9",
+      "Artículo 9. Aplicación electrónica «Registro de Contrat"
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-5",
+      "Artículo 5. Operaciones de congelación, descongelación "
+    ],
+    [
+      "BOE-A-2022-19912",
+      "title2",
+      "art-16",
+      "Artículo 16. Obligaciones de otros operadores."
     ]
   ],
   "custodia": [
@@ -41911,6 +41983,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-10",
       "Artículo 10. Deducciones de la renta familiar."
+    ],
+    [
+      "BOE-A-2022-21740",
+      "title3",
+      "art-24",
+      "Artículo 24. Solicitud de contacto a la autoridad compe"
     ]
   ],
   "cuentan": [
@@ -42231,6 +42309,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-13",
       "Artículo 13. Las áreas."
+    ],
+    [
+      "BOE-A-2022-15760",
+      "title4",
+      "art-15",
+      "Artículo 15. De las Comisiones."
     ]
   ],
   "cursadas": [
@@ -42539,6 +42623,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-4",
       "Artículo 4. Bachillerato."
+    ],
+    [
+      "BOE-A-2022-12644",
+      "title4",
+      "art-14",
+      "Artículo 14. Elaboración de estadísticas."
     ]
   ],
   "cursados": [
@@ -43143,6 +43233,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2022-19918",
+      "title1",
+      "art-6",
+      "Artículo 6. Requisitos."
     ]
   ],
   "cultural": [
@@ -46645,6 +46741,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-10",
       "Artículo 10. Sistemas informáticos del CUE."
+    ],
+    [
+      "BOE-A-2022-19918",
+      "title1",
+      "art-8",
+      "Artículo 8. Procedimiento de inscripción."
+    ],
+    [
+      "BOE-A-2022-12509",
+      "title2",
+      "art-5",
+      "Artículo 5. Solicitud del Sello de Inclusión Social."
     ]
   ],
   "cumplimentar": [
@@ -47385,6 +47493,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-6",
       "Artículo 6. El Registro Autonómico de Explotaciones Agr"
+    ],
+    [
+      "BOE-A-2022-21680",
+      "title1",
+      "art-12",
+      "Artículo 12. Procedimiento de inscripción de contratos "
+    ],
+    [
+      "BOE-A-2022-20184",
+      "title4",
+      "art-17",
+      "Artículo 17. Infracciones graves."
+    ],
+    [
+      "BOE-A-2022-15760",
+      "title4",
+      "art-25",
+      "Artículo 25. Sesiones a distancia."
     ]
   ],
   "cumplimentara": [
@@ -47967,6 +48093,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-3",
       "Artículo 3. Ofertas públicas de contratación electrónic"
+    ],
+    [
+      "BOE-A-2022-11511",
+      "title3",
+      "art-14",
+      "Artículo 14. Finalización anticipada de la participació"
     ]
   ],
   "curriculo": [
@@ -50369,6 +50501,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-4",
       "Artículo 4. Bachillerato."
+    ],
+    [
+      "BOE-A-2022-21740",
+      "title3",
+      "art-25",
+      "Artículo 25. Respuesta a la solicitud de contacto recib"
     ]
   ],
   "cuidado": [
@@ -53539,6 +53677,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-20",
       "Artículo 20. Acciones formativas vinculadas a los benef"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title5",
+      "art-96",
+      "Artículo 96. Prórroga de los expedientes de regulación "
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title5",
+      "art-98",
+      "Artículo 98. Exenciones en la cotización aplicables en "
+    ],
+    [
+      "BOE-A-2022-12578",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
     ]
   ],
   "cubrira": [
@@ -53997,6 +54153,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-18",
       "Artículo 18. Anticipos de pagos."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-48",
+      "Artículo 48. Afectación de los recursos."
     ]
   ],
   "cualificados": [
@@ -54803,6 +54965,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-5",
       "Artículo 5. Garantías sanitarias de los productos."
+    ],
+    [
+      "BOE-A-2022-22131",
+      "title2",
+      "art-8",
+      "Artículo 8. Reservas de la Biosfera."
     ]
   ],
   "cuarto": [
@@ -59243,6 +59411,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title6",
       "art-25",
       "Artículo 25. Forma y contenido de la inscripción regist"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "cuantias": [
@@ -60683,6 +60857,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-26",
       "Artículo 26. Tesorería."
+    ],
+    [
+      "BOE-A-2022-15760",
+      "title4",
+      "art-11",
+      "Artículo 11. Funciones de la Secretaría del Consejo."
     ]
   ],
   "cuadros": [
@@ -64001,6 +64181,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title6",
       "art-75",
       "Artículo 75. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title1",
+      "art-7",
+      "Artículo 7. Medidas de prevención."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title1",
+      "art-9",
+      "Artículo 9. Medidas de reutilización."
     ]
   ],
   "custodiara": [
@@ -64683,6 +64875,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-14",
       "Artículo 14. Obligaciones."
+    ],
+    [
+      "BOE-A-2022-12509",
+      "title3",
+      "art-12",
+      "Artículo 12. Compromisos del Ministerio de Inclusión, S"
     ]
   ],
   "culmina": [
@@ -65299,6 +65497,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-16583",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición de la Mesa Nacional del Regadío"
     ]
   ],
   "cumple": [
@@ -66695,6 +66899,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-16",
       "Artículo 16. Convocatorias ordinarias."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-53",
+      "Artículo 53. Reducción del precio de los títulos multiv"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-54",
+      "Artículo 54. Liquidación a los concesionarios de servic"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-56",
+      "Artículo 56. Reducción del precio de abonos y títulos m"
     ]
   ],
   "cumplimentarse": [
@@ -66933,6 +67155,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title6",
       "art-152",
       "Artículo 152. Infracciones graves."
+    ],
+    [
+      "BOE-A-2022-20184",
+      "title4",
+      "art-17",
+      "Artículo 17. Infracciones graves."
     ]
   ],
   "cuartas": [
@@ -68685,6 +68913,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-7",
       "Artículo 7. Principios generales."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title1",
+      "art-22",
+      "Artículo 22. Procedimiento de determinación de afección"
     ]
   ],
   "cumplimento": [
@@ -68975,6 +69209,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-7",
       "Artículo 7. Punto de cumplimiento."
+    ],
+    [
+      "BOE-A-2022-12509",
+      "title4",
+      "art-15",
+      "Artículo 15. Evaluación del Sello de Inclusión Social."
     ]
   ],
   "cumplirlos": [
@@ -73053,6 +73293,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-5",
       "Artículo 5. Condiciones sobre infraestructuras, equipam"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title5",
+      "art-97",
+      "Artículo 97. Prórroga de las medidas extraordinarias de"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-27",
+      "Artículo 27. Acreditación y obligaciones del Jefe de Se"
+    ],
+    [
+      "BOE-A-2022-16194",
+      "title1",
+      "art-7",
+      "Artículo 7. Efectos de la resolución de integración."
     ]
   ],
   "cuantificandolos": [
@@ -73111,6 +73369,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-2",
       "Artículo 2. Formación de la matrícula."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-18",
+      "Artículo 18. Planes empresariales de prevención y ecodi"
     ]
   ],
   "cubren": [
@@ -75825,6 +76089,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-9",
       "Artículo 9. Definición de la situación de vulnerabilida"
+    ],
+    [
+      "BOE-A-2022-19912",
+      "title2",
+      "art-10",
+      "Artículo 10. Documentos del transporte de animales."
     ]
   ],
   "culto": [
@@ -76473,6 +76743,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-13",
       "Artículo 13. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2022-19918",
+      "title1",
+      "art-8",
+      "Artículo 8. Procedimiento de inscripción."
     ]
   ],
   "cubriran": [
@@ -78733,6 +79009,36 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-9",
       "Artículo 9. El Cuaderno Digital de Explotación Agrícola"
+    ],
+    [
+      "BOE-A-2022-23045",
+      "title1",
+      "art-4",
+      "Artículo 4. Beneficiarios y requisitos."
+    ],
+    [
+      "BOE-A-2022-19912",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-19912",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos específicos para la autorización"
+    ],
+    [
+      "BOE-A-2022-19912",
+      "title2",
+      "art-10",
+      "Artículo 10. Documentos del transporte de animales."
+    ],
+    [
+      "BOE-A-2022-19912",
+      "title2",
+      "art-15",
+      "Artículo 15. Obligaciones de los organizadores."
     ]
   ],
   "curativas": [
@@ -79933,6 +80239,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title7",
       "art-91",
       "Artículo 91. Información a suministrar por las Corporac"
+    ],
+    [
+      "BOE-A-2022-16194",
+      "title1",
+      "art-7",
+      "Artículo 7. Efectos de la resolución de integración."
     ]
   ],
   "cumplirla": [
@@ -81547,6 +81859,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title8",
       "art-36",
       "Artículo 36. Productos implantables, tarjeta de implant"
+    ],
+    [
+      "BOE-A-2022-20184",
+      "title3",
+      "art-9",
+      "Artículo 9. Comprobación en el momento de la venta."
     ]
   ],
   "curativos": [
@@ -82445,6 +82763,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-43",
       "Artículo 43. Canal presencial o digital alternativo."
+    ],
+    [
+      "BOE-A-2022-16198",
+      "title1",
+      "art-7",
+      "Artículo 7. Dirección General de Planificación Estadíst"
     ]
   ],
   "cunicultura": [
@@ -82811,6 +83135,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-5",
       "Artículo 5. Dirección General de Patrimonio Cultural y "
+    ],
+    [
+      "BOE-A-2022-14057",
+      "title1",
+      "art-7",
+      "Artículo 7. Conservación y acceso a las grabaciones del"
     ]
   ],
   "cumplirlo": [
@@ -83075,6 +83405,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-18",
       "Artículo 18. Modalidad de buceo recreativo en técnica d"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title8",
+      "art-75",
+      "Artículo 75. Obligaciones del titular."
     ]
   ],
   "cuantificara": [
@@ -83241,6 +83577,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-14",
       "Artículo 14. Dirección General para Iberoamérica y el C"
+    ],
+    [
+      "BOE-A-2022-12927",
+      "title3",
+      "art-8",
+      "Artículo 8. Servicios extraordinarios."
+    ],
+    [
+      "BOE-A-2022-12927",
+      "title3",
+      "art-8-bis",
+      "Artículo 8 bis. Servicios especiales."
     ]
   ],
   "cumplimientos": [
@@ -83547,6 +83895,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-6",
       "Artículo 6. Formas de presentación."
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-4",
+      "Artículo 4. Requisitos de temperatura de los productos "
     ]
   ],
   "cuestan": [
@@ -83695,6 +84049,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-2",
       "Artículo 2. Programa de garantía de calidad y seguridad"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2022-19912",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones de los transportistas."
+    ],
+    [
+      "BOE-A-2022-19912",
+      "title2",
+      "art-12",
+      "Artículo 12. Formación en materia de protección de los "
     ]
   ],
   "cundo": [
@@ -84003,6 +84375,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-80",
       "Artículo 80. Exenciones en la cotización aplicables en "
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title5",
+      "art-96",
+      "Artículo 96. Prórroga de los expedientes de regulación "
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title5",
+      "art-97",
+      "Artículo 97. Prórroga de las medidas extraordinarias de"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title5",
+      "art-98",
+      "Artículo 98. Exenciones en la cotización aplicables en "
     ]
   ],
   "cuatrienio": [
@@ -84191,6 +84581,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-8",
       "Artículo 8. Estado de salud de los buceadores."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-33",
+      "Artículo 33. Ayudas a los servicios de transporte marít"
+    ],
+    [
+      "BOE-A-2022-20184",
+      "title3",
+      "art-9",
+      "Artículo 9. Comprobación en el momento de la venta."
     ]
   ],
   "cumpliesen": [
@@ -84497,6 +84899,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-5",
       "Artículo 5. Grasas anhidras."
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos específicos para los productos d"
     ]
   ],
   "culinaria": [
@@ -86197,6 +86605,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title6",
       "art-87",
       "Artículo 87. Condiciones para el ejercicio profesional "
+    ],
+    [
+      "BOE-A-2022-19912",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "cutanea": [
@@ -86205,6 +86619,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-74",
       "Art. 74. Clasificación."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title4",
+      "art-11",
+      "Artículo 11. Límites de dosis para los trabajadores exp"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title4",
+      "art-13",
+      "Artículo 13. Límite de dosis para personas en formación"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title4",
+      "art-15",
+      "Artículo 15. Límites de dosis para los miembros del púb"
     ]
   ],
   "cuernos": [
@@ -87803,6 +88235,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title6",
       "art-58",
       "Artículo 58."
+    ],
+    [
+      "BOE-A-2022-16019",
+      "title1",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "cuerno": [

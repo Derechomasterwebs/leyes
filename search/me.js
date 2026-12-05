@@ -4199,6 +4199,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-5",
       "Artículo 5. Realización del mantenimiento."
+    ],
+    [
+      "BOE-A-2022-22131",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-15286",
+      "title1",
+      "art-6",
+      "Artículo 6. Habilitaciones de tipo y habilitación de in"
     ]
   ],
   "medio": [
@@ -21105,6 +21117,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-8",
       "Artículo 8. Dirección General de la Economía Social y d"
+    ],
+    [
+      "BOE-A-2022-12509",
+      "title1",
+      "art-4",
+      "Artículo 4. Tipologías del Sello de Inclusión Social."
     ]
   ],
   "mecanismos": [
@@ -35031,6 +35049,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-38",
+      "Artículo 38. Objeto, ámbito de aplicación y régimen jur"
     ]
   ],
   "metodos": [
@@ -38821,6 +38845,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title11",
       "art-252",
       "Artículo 252."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-17",
+      "Artículo 17. Obligaciones generales del productor del p"
     ]
   ],
   "mensajes": [
@@ -40655,6 +40685,30 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-11",
       "Artículo 11. La coordinación de institutos."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title3",
+      "art-49",
+      "Artículo 49. Información a las administraciones pública"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title3",
+      "art-50",
+      "Artículo 50. Información a los consumidores, usuarios, "
+    ],
+    [
+      "BOE-A-2022-12927",
+      "title9",
+      "art-20",
+      "Artículo 20. Funciones del Consejo Rector."
+    ],
+    [
+      "BOE-A-2022-12927",
+      "title9",
+      "art-22",
+      "Artículo 22. Funciones."
     ]
   ],
   "merezcan": [
@@ -50197,6 +50251,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-31",
       "Artículo 31."
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-14",
+      "Artículo 14. Acceso de animales a los establecimientos "
+    ],
+    [
+      "BOE-A-2022-12927",
+      "title3",
+      "art-5",
+      "Artículo 5. Servicios de representación."
     ]
   ],
   "mediara": [
@@ -50307,6 +50373,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title14",
       "art-313",
       "Artículo 313."
+    ],
+    [
+      "BOE-A-2022-21740",
+      "title3",
+      "art-24",
+      "Artículo 24. Solicitud de contacto a la autoridad compe"
+    ],
+    [
+      "BOE-A-2022-21740",
+      "title3",
+      "art-25",
+      "Artículo 25. Respuesta a la solicitud de contacto recib"
     ]
   ],
   "meras": [
@@ -52065,6 +52143,30 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-14",
       "Artículo 14. Residuos valorizables: valor agronómico y "
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title1",
+      "art-10",
+      "Artículo 10. Objetivos de reciclado y valorización."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title1",
+      "art-11",
+      "Artículo 11. Medidas para la promoción del reciclado de"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-12",
+      "Artículo 12. Diseño del producto, requisitos y condicio"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-29",
+      "Artículo 29. Obligaciones de los sistemas de responsabi"
     ]
   ],
   "medicos": [
@@ -56067,6 +56169,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title6",
+      "art-62",
+      "Artículo 62. Evacuación de efluentes radiactivos y resi"
     ]
   ],
   "meteorologia": [
@@ -61405,6 +61513,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-3",
       "Artículo 3. Composición."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-60",
+      "Artículo 60. Crédito extraordinario en el Ministerio de"
+    ],
+    [
+      "BOE-A-2022-12508",
+      "title1",
+      "art-6",
+      "Artículo 6. Vocalías."
     ]
   ],
   "mediadores": [
@@ -62509,6 +62629,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-38",
       "Artículo 38. Red de distribución."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-35",
+      "Artículo 35. Estimaciones especiales de dosis."
     ]
   ],
   "metro": [
@@ -63087,6 +63213,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-38",
       "Artículo 38. Red de distribución."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title6",
+      "art-66",
+      "Artículo 66. Equipamiento en relación con los efluentes"
     ]
   ],
   "merezca": [
@@ -63343,6 +63475,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-11",
       "Artículo 11. Régimen común de las autorizaciones."
+    ],
+    [
+      "BOE-A-2022-11511",
+      "title3",
+      "art-17",
+      "Artículo 17. Responsabilidad."
     ]
   ],
   "mencionar": [
@@ -63583,6 +63721,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-66",
       "Artículo 66. Criterios de adjudicación del contrato."
+    ],
+    [
+      "BOE-A-2022-14058",
+      "title2",
+      "art-10",
+      "Artículo 10. Análisis y estudio."
+    ],
+    [
+      "BOE-A-2022-14058",
+      "title3",
+      "art-13",
+      "Artículo 13. Inicio del procedimiento de queja."
     ]
   ],
   "merma": [
@@ -64053,6 +64203,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-71",
       "Artículo 71. Personas LGTBI con discapacidad o en situa"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title1",
+      "art-7",
+      "Artículo 7. Medidas de prevención."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-48",
+      "Artículo 48. Afectación de los recursos."
     ]
   ],
   "mencionaran": [
@@ -65633,6 +65795,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-57",
       "Artículo 57. Medidas de gestión de riesgos en las zonas"
+    ],
+    [
+      "BOE-A-2022-19912",
+      "title2",
+      "art-5",
+      "Artículo 5. Autorización de los transportistas."
     ]
   ],
   "medicamentos": [
@@ -66771,6 +66939,60 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-9",
       "Artículo 9. Concepto de modificación."
+    ],
+    [
+      "BOE-A-2022-15286",
+      "title1",
+      "art-1",
+      "Artículo 1. Títulos."
+    ],
+    [
+      "BOE-A-2022-15286",
+      "title1",
+      "art-2",
+      "Artículo 2. Tarjeta de alumno de mecánico de a bordo."
+    ],
+    [
+      "BOE-A-2022-15286",
+      "title1",
+      "art-3",
+      "Artículo 3. Licencia de mecánico de a bordo."
+    ],
+    [
+      "BOE-A-2022-15286",
+      "title1",
+      "art-4",
+      "Artículo 4. Experiencia."
+    ],
+    [
+      "BOE-A-2022-15286",
+      "title1",
+      "art-5",
+      "Artículo 5. Pericia en vuelo."
+    ],
+    [
+      "BOE-A-2022-15286",
+      "title1",
+      "art-6",
+      "Artículo 6. Habilitaciones de tipo y habilitación de in"
+    ],
+    [
+      "BOE-A-2022-15286",
+      "title1",
+      "art-7",
+      "Artículo 7. Mantenimiento en vigor de la licencia de me"
+    ],
+    [
+      "BOE-A-2022-15286",
+      "title1",
+      "art-8",
+      "Artículo 8. Disminución de la aptitud física y uso de s"
+    ],
+    [
+      "BOE-A-2022-15286",
+      "title1",
+      "art-9",
+      "Artículo 9. Validez de las licencias y habilitaciones e"
     ]
   ],
   "mentalmente": [
@@ -67799,6 +68021,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-11",
       "Artículo 11."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title4",
+      "art-84",
+      "Artículo 84. Modificación del texto refundido de la Ley"
     ]
   ],
   "mentales": [
@@ -68094,6 +68322,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
     ],
     [
       "BOE-A-2022-23053",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-22690",
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
@@ -68479,6 +68713,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-59",
       "Artículo 59. Plan Sanitario del Agua."
+    ],
+    [
+      "BOE-A-2022-16198",
+      "title1",
+      "art-9-bis",
+      "Artículo 9 bis. Dirección General de Cuentas Nacionales"
     ]
   ],
   "medias": [
@@ -69301,6 +69541,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-16",
       "Artículo 16. Mezcla y fraccionamiento."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "mediare": [
@@ -70439,6 +70685,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-26",
       "Art. 26. Pago de las prestaciones."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title4",
+      "art-82",
+      "Artículo 82. Prórroga del aplazamiento del pago de cuot"
     ]
   ],
   "mediadora": [
@@ -70907,6 +71159,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-6",
       "Artículo 6. Línea de ayudas directas a empresas ferrovi"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-34",
+      "Artículo 34. Objeto, ámbito de aplicación y régimen jur"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-38",
+      "Artículo 38. Objeto, ámbito de aplicación y régimen jur"
     ]
   ],
   "merman": [
@@ -72305,6 +72569,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-44",
       "Artículo 44. Materiales que entren en contacto con el a"
+    ],
+    [
+      "BOE-A-2022-20184",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-20184",
+      "title1",
+      "art-3",
+      "Artículo 3. Punto de Contacto Nacional."
     ]
   ],
   "mejorando": [
@@ -72647,6 +72923,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title7",
       "art-108",
       "Artículo 108. Participación de los Municipios en los Tr"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-56",
+      "Artículo 56. Reducción del precio de abonos y títulos m"
     ]
   ],
   "metas": [
@@ -72865,6 +73147,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-23",
+      "Artículo 23. Alcance general de la contribución financi"
     ]
   ],
   "mediatica": [
@@ -74487,6 +74775,42 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-19",
       "Artículo 19. Atención a la salud integral de las person"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title4",
+      "art-8",
+      "Artículo 8. Prohibiciones y requisitos especiales."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title4",
+      "art-10",
+      "Artículo 10. Aplicación."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-30",
+      "Artículo 30. Disposiciones específicas para los Servici"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title10",
+      "art-84",
+      "Artículo 84. Autoridades competentes."
     ]
   ],
   "megavatios": [
@@ -75459,6 +75783,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-141",
       "Artículo 141. Gastos de asistencia sanitaria."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-48",
+      "Artículo 48. Clasificación médica."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-56",
+      "Artículo 56. Obligaciones del titular de la instalación"
     ]
   ],
   "mediato": [
@@ -75793,6 +76129,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-108-bis",
       "Artículo 108 bis. Productos a los que se refieren los a"
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos específicos para los productos d"
     ]
   ],
   "medicinal": [
@@ -76559,6 +76901,24 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-10",
       "Artículo 10. Gestión de estiércoles de la explotación."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-47",
+      "Artículo 47. Establecimiento obligatorio del sistema de"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title4",
+      "art-16",
+      "Artículo 16. Criterios de estimación de dosis."
+    ],
+    [
+      "BOE-A-2022-20184",
+      "title3",
+      "art-11",
+      "Artículo 11. Comunicación de transacciones con particul"
     ]
   ],
   "metalurgicos": [
@@ -76731,6 +77091,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-127",
       "Artículo 127. Medidas de seguridad aplicables."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-34",
+      "Artículo 34. Financiación de las operaciones de gestión"
     ]
   ],
   "metal": [
@@ -77397,6 +77763,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-21",
       "Artículo 21. Dirección General del Servicio Exterior."
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-10",
+      "Artículo 10. Zonas de degustación en el comercio al por"
     ]
   ],
   "mejorado": [
@@ -80473,6 +80845,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-5",
       "Artículo 5. Propuesta de modificación de los límites."
+    ],
+    [
+      "BOE-A-2022-16019",
+      "title1",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "medallones": [
@@ -80669,6 +81047,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-9",
       "Artículo 9. Arbitrio sobre Importaciones y Entregas de "
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-13",
+      "Artículo 13. Suministro directo de alimentos preparados"
     ]
   ],
   "medidores": [
@@ -80795,6 +81179,36 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title1",
+      "art-10",
+      "Artículo 10. Objetivos de reciclado y valorización."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title1",
+      "art-11",
+      "Artículo 11. Medidas para la promoción del reciclado de"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-29",
+      "Artículo 29. Obligaciones de los sistemas de responsabi"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-32",
+      "Artículo 32. Obligaciones de las entidades locales."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-40",
+      "Artículo 40. Financiación de las operaciones de gestión"
     ]
   ],
   "mercurio": [
@@ -80815,6 +81229,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-8-2",
       "Artículo 8. Valores umbral en masas de agua subterránea"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-12",
+      "Artículo 12. Diseño del producto, requisitos y condicio"
     ]
   ],
   "membrete": [
@@ -80867,6 +81287,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-2",
       "Artículo 2. Reducción del precio del billete para jóven"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-55",
+      "Artículo 55. Obligación de servicio público Alicante-Mu"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-56",
+      "Artículo 56. Reducción del precio de abonos y títulos m"
     ]
   ],
   "mejoradas": [
@@ -81521,6 +81953,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-2",
       "Art. 2. Horchatas de chufa."
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos específicos para las carnes fres"
     ]
   ],
   "metanfetaminas": [
@@ -81765,6 +82203,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-8",
       "Artículo 8. Obligaciones específicas para las empresas "
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos específicos para los productos d"
     ]
   ],
   "mediodia": [
@@ -82735,6 +83179,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-52",
       "Artículo 52. Vinculación y transferencia final de los b"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-23",
+      "Artículo 23. Alcance general de la contribución financi"
     ]
   ],
   "mentalidad": [
@@ -83029,6 +83479,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-19912",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-19912",
+      "title2",
+      "art-5",
+      "Artículo 5. Autorización de los transportistas."
     ]
   ],
   "mejorante": [
@@ -84325,6 +84787,22 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-14",
       "Artículo 14. Requisitos específicos de la solicitud par"
+    ]
+  ],
+  "melones": [
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-4",
+      "Artículo 4. Requisitos de temperatura de los productos "
+    ]
+  ],
+  "messiniense": [
+    [
+      "BOE-A-2022-16019",
+      "title1",
+      "art-1",
+      "Artículo 1."
     ]
   ]
 };

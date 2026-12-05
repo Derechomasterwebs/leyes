@@ -307,6 +307,12 @@ window.BOE_SEARCH_SHARDS["dn"] = {
       "title7",
       "art-37",
       "Artículo 37. Prescripción y uso de medicamentos en el e"
+    ],
+    [
+      "BOE-A-2022-21680",
+      "title1",
+      "art-10",
+      "Artículo 10. Alta de los sujetos obligados."
     ]
   ],
   "dnsh": [
@@ -339,6 +345,12 @@ window.BOE_SEARCH_SHARDS["dn"] = {
       "title2",
       "art-4",
       "Artículo 4. Actuaciones financiables con cargo al FES-C"
+    ],
+    [
+      "BOE-A-2022-16583",
+      "title1",
+      "art-7",
+      "Artículo 7. Funcionalidades del Observatorio de la Sost"
     ]
   ],
   "dns": [

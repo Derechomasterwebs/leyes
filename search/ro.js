@@ -259,6 +259,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title6",
       "art-62",
       "Artículo 62. Exenciones."
+    ],
+    [
+      "BOE-A-2022-15763",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición."
     ]
   ],
   "rol": [
@@ -1033,6 +1039,24 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-27",
       "Artículo 27. Mecanismos para reducir el riesgo de fraud"
+    ],
+    [
+      "BOE-A-2022-19912",
+      "title3",
+      "art-20",
+      "Artículo 20. Puntos de Entrada de Viajeros."
+    ],
+    [
+      "BOE-A-2022-15763",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición."
+    ],
+    [
+      "BOE-A-2022-15763",
+      "title1",
+      "art-8",
+      "Artículo 8. Comisión permanente."
     ]
   ],
   "roles": [
@@ -1311,6 +1335,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-11",
       "Artículo 11. La Comisión de Seguimiento."
+    ],
+    [
+      "BOE-A-2022-21740",
+      "title4",
+      "art-29",
+      "Artículo 29. Del coordinador nacional de la Red Judicia"
+    ],
+    [
+      "BOE-A-2022-15763",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición."
     ]
   ],
   "robos": [
@@ -1821,6 +1857,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-6",
       "Artículo 6. Condiciones higiénico-sanitarias y de biose"
+    ],
+    [
+      "BOE-A-2022-19912",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos específicos para la autorización"
     ]
   ],
   "ropas": [
@@ -3531,6 +3573,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "articulo-undecimo",
       "Artículo undécimo."
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-11",
+      "Artículo 11. Identificación de los productos elaborados"
     ]
   ],
   "rotaciones": [
@@ -3605,6 +3653,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title7",
       "art-37",
       "Artículo 37. Fase del módulo de formación práctica en p"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-18",
+      "Artículo 18. Planes empresariales de prevención y ecodi"
     ]
   ],
   "romper": [
@@ -4027,6 +4087,24 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-7",
       "Artículo 7. Navegaciones de interés público."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-33",
+      "Artículo 33. Ayudas a los servicios de transporte marít"
+    ],
+    [
+      "BOE-A-2022-19912",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones de los transportistas."
+    ],
+    [
+      "BOE-A-2022-19912",
+      "title2",
+      "art-16",
+      "Artículo 16. Obligaciones de otros operadores."
     ]
   ],
   "rodantes": [
@@ -4467,6 +4545,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title7",
       "art-55",
       "Artículo 55. Composición."
+    ],
+    [
+      "BOE-A-2022-15763",
+      "title1",
+      "art-8",
+      "Artículo 8. Comisión permanente."
     ]
   ],
   "roland": [
@@ -4979,6 +5063,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-20",
       "Artículo 20. Reducción del precio de abonos y títulos m"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-56",
+      "Artículo 56. Reducción del precio de abonos y títulos m"
     ]
   ],
   "robots": [
@@ -5087,6 +5177,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title6",
       "art-20",
       "Artículo 20. Prohibiciones y limitaciones en la utiliza"
+    ],
+    [
+      "BOE-A-2022-12927",
+      "title8",
+      "art-16",
+      "Artículo 16. Autorizaciones especiales de uso de espaci"
     ]
   ],
   "roce": [
@@ -5167,6 +5263,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-26",
       "Artículo 26. Marcas fiscales."
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos específicos para los productos d"
     ]
   ],
   "rompiese": [
@@ -5635,6 +5737,28 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-13",
       "Artículo 13. Composición del Patronato."
+    ]
+  ],
+  "roto": [
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-12",
+      "Artículo 12. Responsabilidades de los operadores de máq"
+    ]
+  ],
+  "rohs": [
+    [
+      "BOE-A-2022-19914",
+      "title1",
+      "art-6",
+      "Artículo 6. Notificación de las importaciones."
+    ],
+    [
+      "BOE-A-2022-19914",
+      "title1",
+      "art-8",
+      "Artículo 8. Resultado de las actuaciones de control."
     ]
   ]
 };

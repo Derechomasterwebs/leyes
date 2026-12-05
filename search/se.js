@@ -12005,6 +12005,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-7",
       "Artículo 7. Administraciones de radiofármacos con fines"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-18",
+      "Artículo 18. Planes empresariales de prevención y ecodi"
+    ],
+    [
+      "BOE-A-2022-19914",
+      "title1",
+      "art-6",
+      "Artículo 6. Notificación de las importaciones."
     ]
   ],
   "sentido": [
@@ -32837,6 +32849,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-del-dominio-pub",
       "Artículo primero. Modificación del Reglamento del Domin"
+    ],
+    [
+      "BOE-A-2022-14581",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-14-2011-de-1-de-junio-",
+      "Artículo único. Modificación de la Ley 14/2011, de 1 de"
     ]
   ],
   "septies": [
@@ -36681,6 +36699,30 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-15",
       "Artículo 15. Funciones de la persona titular de la pres"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-30",
+      "Artículo 30. Obligaciones de comerciantes y distribuido"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-31",
+      "Artículo 31. Obligaciones de los consumidores."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-38",
+      "Artículo 38. Obligaciones de los poseedores finales de "
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-44",
+      "Artículo 44. Obligaciones de los poseedores finales de "
     ]
   ],
   "semana": [
@@ -37337,6 +37379,30 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-7",
       "Artículo 7. Estudios comprendidos, cuantías y umbral de"
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-3",
+      "Artículo 3. Suministro de alimentos de producción propi"
+    ],
+    [
+      "BOE-A-2022-19912",
+      "title3",
+      "art-18",
+      "Artículo 18. Puntos de salida de la Unión Europea."
+    ],
+    [
+      "BOE-A-2022-14057",
+      "title1",
+      "art-5",
+      "Artículo 5. Procedimiento normalizado de trabajo."
+    ],
+    [
+      "BOE-A-2022-12927",
+      "title3",
+      "art-6",
+      "Artículo 6. Servicios de representación a los Directore"
     ]
   ],
   "secretaria": [
@@ -43889,6 +43955,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-14",
       "Artículo 14. Obligaciones de los organismos acreditados"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title4",
+      "art-8",
+      "Artículo 8. Prohibiciones y requisitos especiales."
     ]
   ],
   "sesgo": [
@@ -44675,6 +44747,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-43",
       "Artículo 43. Canal presencial o digital alternativo."
+    ],
+    [
+      "BOE-A-2022-12644",
+      "title3",
+      "art-9",
+      "Artículo 9. Intercambio de información financiera relat"
+    ],
+    [
+      "BOE-A-2022-12644",
+      "title3",
+      "art-10",
+      "Artículo 10. Intercambio de información financiera y an"
     ]
   ],
   "secundarias": [
@@ -44797,6 +44881,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-4",
       "Artículo 4. Principio de calidad en la arquitectura."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-18",
+      "Artículo 18. Planes empresariales de prevención y ecodi"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-23",
+      "Artículo 23. Alcance general de la contribución financi"
     ]
   ],
   "servidores": [
@@ -47647,6 +47743,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-14274",
+      "title1",
+      "art-6",
+      "Artículo 6. Código de identificación."
     ]
   ],
   "semipresencial": [
@@ -49171,6 +49273,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title7",
       "art-37",
       "Artículo 37. I+D+i en ciberseguridad 5G."
+    ],
+    [
+      "BOE-A-2022-23045",
+      "title3",
+      "art-22",
+      "Artículo 22. Condiciones generales para el acceso a la "
+    ],
+    [
+      "BOE-A-2022-12927",
+      "title8",
+      "art-16",
+      "Artículo 16. Autorizaciones especiales de uso de espaci"
+    ],
+    [
+      "BOE-A-2022-12930",
+      "title3",
+      "art-5",
+      "Artículo 5. Funciones."
     ]
   ],
   "serie": [
@@ -52985,6 +53105,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-9",
       "Artículo 9. Requisitos para las entidades inscribibles."
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-13",
+      "Artículo 13. Suministro directo de alimentos preparados"
     ]
   ],
   "semestral": [
@@ -53527,6 +53653,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-9",
       "Artículo 9. Consejo de Participación de las Personas LG"
+    ],
+    [
+      "BOE-A-2022-19403",
+      "title2",
+      "art-6",
+      "Artículo 6. Seguimiento del cumplimiento del Código de "
     ]
   ],
   "seria": [
@@ -55461,6 +55593,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-11",
       "Artículo 11. Contenido mínimo y condiciones esenciales "
+    ],
+    [
+      "BOE-A-2022-12927",
+      "title3",
+      "art-7",
+      "Artículo 7. Servicios Generales."
     ]
   ],
   "senalar": [
@@ -59051,6 +59189,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-7",
       "Artículo 7. Requisitos de bienestar animal de las explo"
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-9",
+      "Artículo 9. Requisitos específicos para los alimentos e"
     ]
   ],
   "secretos": [
@@ -59707,6 +59851,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-5",
       "Artículo 5. Accesibilidad."
+    ],
+    [
+      "BOE-A-2022-12509",
+      "title4",
+      "art-16",
+      "Artículo 16. Protección de datos de carácter personal."
+    ],
+    [
+      "BOE-A-2022-11511",
+      "title2",
+      "art-10",
+      "Artículo 10. Protocolo de pruebas."
+    ],
+    [
+      "BOE-A-2022-11511",
+      "title2",
+      "art-11",
+      "Artículo 11. Acuerdo de adscripción."
     ]
   ],
   "setecientos": [
@@ -60509,6 +60671,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-63",
       "Artículo 63. Actuación administrativa contra la discrim"
+    ],
+    [
+      "BOE-A-2022-20184",
+      "title4",
+      "art-19",
+      "Artículo 19. Responsabilidad de los sujetos obligados."
     ]
   ],
   "secreta": [
@@ -63921,6 +64089,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "articulo-unico-reordenacion-organica-de-los-archivos-histori",
       "Artículo único. Reordenación orgánica de los archivos h"
+    ],
+    [
+      "BOE-A-2022-12930",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza, régimen jurídico, adscripción, "
+    ],
+    [
+      "BOE-A-2022-12930",
+      "title4",
+      "art-8",
+      "Artículo 8. El Consejo Rector. Composición y funciones."
+    ],
+    [
+      "BOE-A-2022-12930",
+      "title4",
+      "art-9",
+      "Artículo 9. La Presidencia."
     ]
   ],
   "sellos": [
@@ -65107,6 +65293,54 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title6",
       "art-25",
       "Artículo 25. Forma y contenido de la inscripción regist"
+    ],
+    [
+      "BOE-A-2022-20184",
+      "title3",
+      "art-9",
+      "Artículo 9. Comprobación en el momento de la venta."
+    ],
+    [
+      "BOE-A-2022-12509",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2022-12509",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición del Sello de Inclusión Social."
+    ],
+    [
+      "BOE-A-2022-12509",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos."
+    ],
+    [
+      "BOE-A-2022-12509",
+      "title1",
+      "art-4",
+      "Artículo 4. Tipologías del Sello de Inclusión Social."
+    ],
+    [
+      "BOE-A-2022-12509",
+      "title2",
+      "art-5",
+      "Artículo 5. Solicitud del Sello de Inclusión Social."
+    ],
+    [
+      "BOE-A-2022-12509",
+      "title2",
+      "art-6",
+      "Artículo 6. Tramitación."
+    ],
+    [
+      "BOE-A-2022-12509",
+      "title2",
+      "art-7",
+      "Artículo 7. Concesión acompañada de convenio.."
     ]
   ],
   "septima": [
@@ -68385,6 +68619,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-3",
       "Artículo 3. Celebración conjunta de dos o más Conferenc"
+    ],
+    [
+      "BOE-A-2022-21740",
+      "title4",
+      "art-30",
+      "Artículo 30. Funciones del coordinador nacional de la R"
+    ],
+    [
+      "BOE-A-2022-16198",
+      "title1",
+      "art-7",
+      "Artículo 7. Dirección General de Planificación Estadíst"
     ]
   ],
   "selectivas": [
@@ -72187,6 +72433,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title6",
       "art-16",
       "Artículo 16. Procedimiento para el establecimiento del "
+    ],
+    [
+      "BOE-A-2022-20184",
+      "title3",
+      "art-10",
+      "Artículo 10. Conservación de la documentación comercial"
+    ],
+    [
+      "BOE-A-2022-12927",
+      "title11",
+      "art-30",
+      "Artículo 30. Patrimonio y recursos económicos."
+    ],
+    [
+      "BOE-A-2022-12930",
+      "title7",
+      "art-23",
+      "Artículo 23. Financiación."
     ]
   ],
   "seleccionan": [
@@ -73363,6 +73627,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-13",
+      "Artículo 13. Obligaciones de marcado y de información."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-31",
+      "Artículo 31. Obligaciones de los consumidores."
     ]
   ],
   "separase": [
@@ -74389,6 +74671,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-13",
       "Artículo 13. Estiércoles: valor agronómico y aplicación"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-20",
+      "Artículo 20. Requisitos de las zonas."
     ]
   ],
   "senalizada": [
@@ -79365,6 +79653,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-10",
       "Artículo 10. Prohibición de la circulación de vegetales"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title4",
+      "art-72",
+      "Artículo 72.Tipo impositivo aplicable temporalmente del"
     ]
   ],
   "sensibilizacion": [
@@ -81781,6 +82075,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title7",
       "art-33",
       "Artículo 33. Prescripción y uso de medicamentos antimic"
+    ],
+    [
+      "BOE-A-2022-14057",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "senalaran": [
@@ -89335,6 +89635,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-21",
       "Artículo 21. Estudios y guías."
+    ],
+    [
+      "BOE-A-2022-16583",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-15760",
+      "title4",
+      "art-25",
+      "Artículo 25. Sesiones a distancia."
     ]
   ],
   "secuencia": [
@@ -89493,6 +89805,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "seleccionadas": [
@@ -89969,6 +90287,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-6",
       "Artículo 6. Administración de radiofármacos."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-59",
+      "Artículo 59. Línea de ayudas para la compensación de lo"
     ]
   ],
   "segundas": [
@@ -92049,6 +92373,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-37",
       "Artículo 37. Procedimiento a seguir respecto de los obj"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title1",
+      "art-10",
+      "Artículo 10. Objetivos de reciclado y valorización."
     ]
   ],
   "secundaria": [
@@ -94073,6 +94403,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones del Órgano de coordinación del Si"
+    ],
+    [
+      "BOE-A-2022-11511",
+      "title2",
+      "art-11",
+      "Artículo 11. Acuerdo de adscripción."
     ]
   ],
   "separador": [
@@ -94263,6 +94599,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-9",
       "Artículo 9. Derecho a un lenguaje claro en los actos, r"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-30",
+      "Artículo 30. Obligaciones de comerciantes y distribuido"
     ]
   ],
   "selladas": [
@@ -94483,6 +94825,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title11",
       "art-39",
       "Artículo 39. Supuestos especiales de aplazamiento y fra"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title1",
+      "art-12",
+      "Artículo 12. Estimación del precio de los combustibles "
     ]
   ],
   "servi": [
@@ -95237,6 +95585,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-4",
       "Artículo 4. Número de operador registrado."
+    ],
+    [
+      "BOE-A-2022-14274",
+      "title1",
+      "art-6",
+      "Artículo 6. Código de identificación."
+    ],
+    [
+      "BOE-A-2022-10852",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-de",
+      "Artículo único. Modificación del texto refundido de la "
     ]
   ],
   "servian": [
@@ -97131,6 +97491,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title8",
       "art-40",
       "Artículo 40. Uso prudente de medicamentos."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title6",
+      "art-66",
+      "Artículo 66. Equipamiento en relación con los efluentes"
     ]
   ],
   "sendos": [
@@ -97247,6 +97613,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title7",
       "art-156",
       "Artículo 156."
+    ],
+    [
+      "BOE-A-2022-21740",
+      "title2",
+      "art-6",
+      "Artículo 6. Selección y nombramiento del miembro nacion"
+    ],
+    [
+      "BOE-A-2022-19403",
+      "title4",
+      "art-13",
+      "Artículo 13. Iniciativas para la promoción de la educac"
     ]
   ],
   "seleccionaran": [
@@ -98449,6 +98827,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-8",
       "Artículo 8. Extensión de normas."
+    ],
+    [
+      "BOE-A-2022-19403",
+      "title2",
+      "art-6",
+      "Artículo 6. Seguimiento del cumplimiento del Código de "
     ]
   ],
   "senala": [
@@ -100791,6 +101175,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-5",
       "Artículo 5. Requisitos de comercialización."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title4",
+      "art-63",
+      "Artículo 63. Concesión directa de subvención a la Comun"
     ]
   ],
   "securities": [
@@ -101903,6 +102293,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title7",
       "art-26",
       "Artículo 26. Planes de fomento de reutilización del agu"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title1",
+      "art-15",
+      "Artículo 15. Modificación del Real Decreto-ley 18/2022,"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title4",
+      "art-82",
+      "Artículo 82. Prórroga del aplazamiento del pago de cuot"
     ]
   ],
   "sebastian": [
@@ -102097,6 +102499,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "articulo-unico-reordenacion-organica-de-los-archivos-histori",
       "Artículo único. Reordenación orgánica de los archivos h"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-33",
+      "Artículo 33. Ayudas a los servicios de transporte marít"
     ]
   ],
   "semestres": [
@@ -102775,6 +103183,36 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-40",
       "Artículo 40. Requisitos y modo de utilización de la cam"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title1",
+      "art-11",
+      "Artículo 11. Medidas para la promoción del reciclado de"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-23",
+      "Artículo 23. Alcance general de la contribución financi"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-29",
+      "Artículo 29. Obligaciones de los sistemas de responsabi"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-32",
+      "Artículo 32. Obligaciones de las entidades locales."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-34",
+      "Artículo 34. Financiación de las operaciones de gestión"
     ]
   ],
   "secundariamente": [
@@ -103137,6 +103575,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-87",
       "Artículo 87. Uso privativo de aguas subterráneas por di"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "sentenciar": [
@@ -103371,6 +103815,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title6",
       "art-139",
       "Artículo 139."
+    ],
+    [
+      "BOE-A-2022-15286",
+      "title1",
+      "art-5",
+      "Artículo 5. Pericia en vuelo."
     ]
   ],
   "sentenciador": [
@@ -104623,6 +105073,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-6",
       "Artículo 6. Cálculo de los precios de los términos de p"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title1",
+      "art-9",
+      "Artículo 9. Medidas de reutilización."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "severos": [
@@ -105453,6 +105915,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-16",
       "Artículo 16. Usos de la historia clínica."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-31",
+      "Artículo 31. Obligaciones de los consumidores."
     ]
   ],
   "sencillos": [
@@ -105599,6 +106067,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-10",
       "Artículo 10. Obligación de resolución de reclamaciones "
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-20",
+      "Artículo 20. Constitución, autorización y funcionamient"
     ]
   ],
   "sensato": [
@@ -107345,6 +107819,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-4",
       "Artículo 4. Composición."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title6",
+      "art-99",
+      "Artículo 99. Autorización para que la Sociedad Estatal "
     ]
   ],
   "secundara": [
@@ -108619,6 +109099,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-26",
       "Artículo 26. Inscripción de fincas rústicas."
+    ],
+    [
+      "BOE-A-2022-23045",
+      "title1",
+      "art-11",
+      "Artículo 11. Cálculo del valor medio regional planifica"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title2",
+      "art-30",
+      "Artículo 30. Ayudas de Estado por el incremento de los "
     ]
   ],
   "sebo": [
@@ -108645,6 +109137,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-30",
       "Artículo 30. Ayudas a los servicios de transporte marít"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-33",
+      "Artículo 33. Ayudas a los servicios de transporte marít"
     ]
   ],
   "seriada": [
@@ -110187,6 +110685,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-6",
       "Artículo 6. Condiciones higiénico-sanitarias y de biose"
+    ],
+    [
+      "BOE-A-2022-19912",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos específicos para la autorización"
     ]
   ],
   "semen": [
@@ -110779,6 +111283,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-7",
       "Artículo 7. Espacios públicos urbanizados, infraestruct"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-19",
+      "Artículo 19. Medidas en los lugares de trabajo."
     ]
   ],
   "secaderos": [
@@ -111137,6 +111647,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title6",
       "art-197-bis",
       "Artículo 197 bis. Actuaciones a seguir en caso de exist"
+    ],
+    [
+      "BOE-A-2022-11511",
+      "title3",
+      "art-16",
+      "Artículo 16. Derecho de desistimiento de los participan"
     ]
   ],
   "seismos": [
@@ -111219,6 +111735,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-2",
       "Artículo 2. Secretaría de Estado de Agricultura y Alime"
+    ],
+    [
+      "BOE-A-2022-16583",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición de la Mesa Nacional del Regadío"
     ]
   ],
   "sedia": [
@@ -112135,6 +112657,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-3",
       "Artículo 3. Requisitos para la financiación e inclusión"
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-14",
+      "Artículo 14. Acceso de animales a los establecimientos "
     ]
   ],
   "secuenciacio": [
@@ -114381,6 +114909,22 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-73",
       "Artículo 73. Personas mayores LGTBI."
+    ]
+  ],
+  "servirlos": [
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-15",
+      "Artículo 15. Establecimientos con perros o gatos propio"
+    ]
+  ],
+  "semidesintegracion": [
+    [
+      "BOE-A-2022-21682",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ]
 };

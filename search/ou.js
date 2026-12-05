@@ -61,6 +61,12 @@ window.BOE_SEARCH_SHARDS["ou"] = {
       "title2",
       "art-20",
       "Artículo 20. Reducción del precio de abonos y títulos m"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-56",
+      "Artículo 56. Reducción del precio de abonos y títulos m"
     ]
   ],
   "outes": [

@@ -13427,6 +13427,48 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-79",
       "Artículo 79. Infracciones."
+    ],
+    [
+      "BOE-A-2022-14058",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito material de aplicación."
+    ],
+    [
+      "BOE-A-2022-14058",
+      "title1",
+      "art-6",
+      "Artículo 6. Causas de inadmisión."
+    ],
+    [
+      "BOE-A-2022-14058",
+      "title1",
+      "art-8",
+      "Artículo 8. Plazos e informes."
+    ],
+    [
+      "BOE-A-2022-14058",
+      "title2",
+      "art-9",
+      "Artículo 9. Presentación de propuestas y sugerencias."
+    ],
+    [
+      "BOE-A-2022-14058",
+      "title3",
+      "art-13",
+      "Artículo 13. Inicio del procedimiento de queja."
+    ],
+    [
+      "BOE-A-2022-14058",
+      "title3",
+      "art-14",
+      "Artículo 14. Tramitación."
+    ],
+    [
+      "BOE-A-2022-14058",
+      "title3",
+      "art-15",
+      "Artículo 15. Finalización."
     ]
   ],
   "quinto": [
@@ -14495,6 +14537,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-11",
       "Artículo 11. Evaluación de la Red."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-18",
+      "Artículo 18. Planes empresariales de prevención y ecodi"
     ]
   ],
   "quintos": [
@@ -14743,6 +14791,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-16",
       "Artículo 16. Convocatoria y reuniones del Patronato."
+    ],
+    [
+      "BOE-A-2022-15760",
+      "title4",
+      "art-15",
+      "Artículo 15. De las Comisiones."
     ]
   ],
   "quieran": [
@@ -15231,6 +15285,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-8",
       "Artículo 8. Conservador/a de ascensores."
+    ],
+    [
+      "BOE-A-2022-22131",
+      "title2",
+      "art-8",
+      "Artículo 8. Reservas de la Biosfera."
     ]
   ],
   "quebrantos": [
@@ -16713,6 +16773,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-19",
       "Artículo 19. Liquidación a los concesionarios de servic"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-54",
+      "Artículo 54. Liquidación a los concesionarios de servic"
     ]
   ],
   "quirofano": [
@@ -16819,6 +16885,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-12",
+      "Artículo 12. Diseño del producto, requisitos y condicio"
     ]
   ],
   "quimicos": [
@@ -17523,6 +17595,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-55",
       "Artículo 55. Control adecuado de las aguas en las zonas"
+    ],
+    [
+      "BOE-A-2022-22131",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "quesos": [
@@ -17567,6 +17645,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title6",
       "art-78",
       "Artículo 78. Tipos impositivos."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title4",
+      "art-72",
+      "Artículo 72.Tipo impositivo aplicable temporalmente del"
     ]
   ],
   "quinque": [
@@ -19345,6 +19429,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-55",
       "Artículo 55. Fase de instrucción."
+    ],
+    [
+      "BOE-A-2022-21740",
+      "title2",
+      "art-23",
+      "Artículo 23. Remisión a España de las actuaciones penal"
     ]
   ],
   "quebrantamiento": [
@@ -20501,6 +20591,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-7",
       "Artículo 7. Requisitos de bienestar animal de las explo"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-18",
+      "Artículo 18. Planes empresariales de prevención y ecodi"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title10",
+      "art-84",
+      "Artículo 84. Autoridades competentes."
     ]
   ],
   "quimico": [
@@ -21025,6 +21133,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-20",
       "Artículo 20. Muestreos, laboratorios y métodos de análi"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-31",
+      "Artículo 31. Vigilancia radiológica de los lugares de t"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title6",
+      "art-64",
+      "Artículo 64. Estimación de las dosis recibidas por los "
     ]
   ],
   "quiebra": [

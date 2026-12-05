@@ -146,5 +146,13 @@ window.BOE_SEARCH_SHARDS["ct"] = {
       "art-19",
       "Artículo 19. Rectificación de deficiencias e inmoviliza"
     ]
+  ],
+  "ctn": [
+    [
+      "BOE-A-2022-16583",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición de la Mesa Nacional del Regadío"
+    ]
   ]
 };

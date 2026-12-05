@@ -1403,6 +1403,12 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title3",
       "art-46",
       "Artículo 46. Aparatos de tratamiento en instalaciones i"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title8",
+      "art-76",
+      "Artículo 76. Estimación del promedio anual de la concen"
     ]
   ],
   "isla": [
@@ -2131,6 +2137,72 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title4",
       "art-11",
       "Artículo 11. Otros umbrales indicativos."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación del Real Decreto-ley 11/2022, "
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title1",
+      "art-8",
+      "Artículo 8. Ampliación del alcance temporal de la limit"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title4",
+      "art-82",
+      "Artículo 82. Prórroga del aplazamiento del pago de cuot"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title5",
+      "art-86",
+      "Artículo 86. Modificación del Real Decreto-ley 20/2021,"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title5",
+      "art-87",
+      "Artículo 87. Modificación del Real Decreto-ley 20/2021,"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title5",
+      "art-88",
+      "Artículo 88. Régimen de aplicación de la modificación d"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title5",
+      "art-92",
+      "Artículo 92. Modificación del Real Decreto-Ley 20/2021,"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title5",
+      "art-93",
+      "Artículo 93. Prórroga de los beneficios fiscales establ"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title5",
+      "art-96",
+      "Artículo 96. Prórroga de los expedientes de regulación "
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title5",
+      "art-97",
+      "Artículo 97. Prórroga de las medidas extraordinarias de"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title5",
+      "art-98",
+      "Artículo 98. Exenciones en la cotización aplicables en "
     ]
   ],
   "islenos": [
@@ -3597,6 +3669,14 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title1",
       "art-8",
       "Artículo 8. Procedimiento de autorización de uso de los"
+    ]
+  ],
+  "isotonicas": [
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-47",
+      "Artículo 47. Establecimiento obligatorio del sistema de"
     ]
   ]
 };

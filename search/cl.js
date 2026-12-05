@@ -223,6 +223,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-3",
       "Artículo 3. Clasificación de las explotaciones de ganad"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-22",
+      "Artículo 22. Clasificación de trabajadores expuestos."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-48",
+      "Artículo 48. Clasificación médica."
     ]
   ],
   "clasificacion": [
@@ -11835,6 +11847,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-3",
       "Artículo 3. Clasificación de las explotaciones de ganad"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-48",
+      "Artículo 48. Clasificación médica."
     ]
   ],
   "clases": [
@@ -13429,6 +13447,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-12",
       "Artículo 12. Documentación a depositar."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "clandestinamente": [
@@ -16725,6 +16749,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-6",
       "Artículo 6. Comunicaciones con la organización colegial"
+    ],
+    [
+      "BOE-A-2022-14274",
+      "title1",
+      "art-6",
+      "Artículo 6. Código de identificación."
     ]
   ],
   "clave": [
@@ -18789,6 +18819,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-16",
       "Artículo 16. Autorización de nuevas explotaciones o amp"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-45",
+      "Artículo 45. Exámenes de salud."
+    ],
+    [
+      "BOE-A-2022-15760",
+      "title3",
+      "art-9",
+      "Artículo 9. Derecho de acceso a la información."
     ]
   ],
   "clasificado": [
@@ -19475,6 +19517,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-16",
       "Artículo 16. Piezas de imposible o difícil obtención."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-48",
+      "Artículo 48. Clasificación médica."
+    ],
+    [
+      "BOE-A-2022-21136",
+      "title1",
+      "art-4",
+      "Artículo 4. Controles y actuaciones."
     ]
   ],
   "clasificadoras": [
@@ -19647,6 +19701,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-33",
       "Artículo 33. Selección de contratista y adjudicación de"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-18",
+      "Artículo 18. Evaluación y clasificación de zonas."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-19",
+      "Artículo 19. Medidas en los lugares de trabajo."
     ]
   ],
   "claros": [
@@ -20027,6 +20093,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-6",
       "Artículo 6. Apertura, traslado o ampliación de establec"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-46",
+      "Artículo 46. Establecimiento obligatorio del sistema de"
     ]
   ],
   "claro": [
@@ -20485,6 +20557,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-52",
       "Artículo 52. Estrategia estatal para la inclusión socia"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-21",
+      "Artículo 21. Obligaciones generales de los sistemas de "
     ]
   ],
   "clinicos": [
@@ -21979,6 +22057,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title7",
       "art-34",
       "Artículo 34. Investigaciones clínicas realizadas con pr"
+    ],
+    [
+      "BOE-A-2022-19912",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "cliches": [
@@ -22703,6 +22787,36 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-15",
       "Artículo 15. Pruebas de aceptación del equipamiento."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-39",
+      "Artículo 39. Historial dosimétrico y registros adiciona"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-43",
+      "Artículo 43. Archivo de documentación."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-46",
+      "Artículo 46. Examen de salud previo."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-47",
+      "Artículo 47. Exámenes de salud periódicos."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-49",
+      "Artículo 49. Historial clínico-laboral."
     ]
   ],
   "clientelares": [
@@ -23313,6 +23427,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-29",
       "Artículo 29. Penalizaciones en los regímenes en favor d"
+    ],
+    [
+      "BOE-A-2022-23045",
+      "title2",
+      "art-15",
+      "Artículo 15. Establecimiento del valor inicial de los d"
+    ],
+    [
+      "BOE-A-2022-11511",
+      "title2",
+      "art-6",
+      "Artículo 6. Condiciones de elegibilidad para el acceso "
     ]
   ],
   "clientela": [
@@ -24491,6 +24617,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-3",
       "Artículo 3. Clasificación de las explotaciones de ganad"
+    ],
+    [
+      "BOE-A-2022-19912",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos específicos para la autorización"
+    ],
+    [
+      "BOE-A-2022-19912",
+      "title2",
+      "art-15",
+      "Artículo 15. Obligaciones de los organizadores."
     ]
   ],
   "climaticamente": [
@@ -25863,6 +26001,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-5",
       "Artículo 5. Prueba."
+    ],
+    [
+      "BOE-A-2022-14058",
+      "title2",
+      "art-10",
+      "Artículo 10. Análisis y estudio."
+    ],
+    [
+      "BOE-A-2022-14058",
+      "title3",
+      "art-13",
+      "Artículo 13. Inicio del procedimiento de queja."
     ]
   ],
   "cluster": [
@@ -26247,6 +26397,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title5",
       "art-354",
       "Artículo 354."
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos específicos para los productos d"
     ]
   ],
   "clavaban": [
@@ -26847,6 +27003,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-15",
       "Artículo 15. Análisis de riesgo y registro y análisis d"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "cloracion": [
@@ -27277,6 +27439,14 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-32",
       "Artículo 32. Toma de captación."
+    ]
+  ],
+  "clupeidae": [
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos específicos para los productos d"
     ]
   ]
 };

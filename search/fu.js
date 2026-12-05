@@ -2441,6 +2441,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title6",
+      "art-60",
+      "Artículo 60. Principios generales."
     ]
   ],
   "fuera": [
@@ -6357,6 +6363,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-1",
       "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title4",
+      "art-63",
+      "Artículo 63. Concesión directa de subvención a la Comun"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title3",
+      "art-6",
+      "Artículo 6. Principios generales."
+    ],
+    [
+      "BOE-A-2022-14058",
+      "title2",
+      "art-9",
+      "Artículo 9. Presentación de propuestas y sugerencias."
     ]
   ],
   "futuro": [
@@ -19023,6 +19047,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-5",
       "Artículo 5. Accesibilidad."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-50",
+      "Artículo 50. Vigilancia especial de la salud."
     ]
   ],
   "fundadas": [
@@ -25279,6 +25309,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-14",
       "Artículo 14. De las Gerencias de Atención Sanitaria de "
+    ],
+    [
+      "BOE-A-2022-21740",
+      "title2",
+      "art-2",
+      "Artículo 2. Miembro nacional de España en Eurojust."
+    ],
+    [
+      "BOE-A-2022-12927",
+      "title7",
+      "art-13",
+      "Artículo 13. Conductores de vehículos oficiales."
     ]
   ],
   "funcionario": [
@@ -30329,6 +30371,36 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-43",
       "Artículo 43. Canal presencial o digital alternativo."
+    ],
+    [
+      "BOE-A-2022-21680",
+      "title1",
+      "art-9",
+      "Artículo 9. Aplicación electrónica «Registro de Contrat"
+    ],
+    [
+      "BOE-A-2022-21680",
+      "title1",
+      "art-14",
+      "Artículo 14. Otras funcionalidades de la aplicación ele"
+    ],
+    [
+      "BOE-A-2022-16583",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-16583",
+      "title1",
+      "art-6",
+      "Artículo 6. Creación del Observatorio de la Sostenibili"
+    ],
+    [
+      "BOE-A-2022-16583",
+      "title1",
+      "art-7",
+      "Artículo 7. Funcionalidades del Observatorio de la Sost"
     ]
   ],
   "funcionar": [
@@ -30661,6 +30733,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-36",
       "Artículo 36. Tratamiento de potabilización."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "fumando": [
@@ -31021,6 +31099,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-10",
       "Artículo 10. Obligaciones adicionales para otros agente"
+    ],
+    [
+      "BOE-A-2022-12927",
+      "title7",
+      "art-15",
+      "Artículo 15. Prohibición de fumar en los vehículos ofic"
     ]
   ],
   "funiculares": [
@@ -31615,6 +31699,30 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-2",
       "Artículo 2. Composición del Órgano de coordinación del "
+    ],
+    [
+      "BOE-A-2022-16583",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición de la Mesa Nacional del Regadío"
+    ],
+    [
+      "BOE-A-2022-16198",
+      "title1",
+      "art-5",
+      "Artículo 5. El Consejo de Dirección."
+    ],
+    [
+      "BOE-A-2022-16198",
+      "title1",
+      "art-11",
+      "Artículo 11. Delegaciones del INE."
+    ],
+    [
+      "BOE-A-2022-15763",
+      "title1",
+      "art-6",
+      "Artículo 6. Funcionamiento."
     ]
   ],
   "fuesen": [
@@ -34123,6 +34231,30 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-18",
       "Artículo 18. Comisiones Ejecutivas Territoriales."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title8",
+      "art-78",
+      "Artículo 78. Comité del Plan Nacional contra el Radón."
+    ],
+    [
+      "BOE-A-2022-19918",
+      "title1",
+      "art-8",
+      "Artículo 8. Procedimiento de inscripción."
+    ],
+    [
+      "BOE-A-2022-16583",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición de la Mesa Nacional del Regadío"
+    ],
+    [
+      "BOE-A-2022-16583",
+      "title1",
+      "art-5",
+      "Artículo 5. Funcionamiento de la Mesa Nacional del Rega"
     ]
   ],
   "funerario": [
@@ -36539,6 +36671,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-66",
       "Artículo 66. Reglas relativas a la carga de la prueba."
+    ],
+    [
+      "BOE-A-2022-20184",
+      "title2",
+      "art-6",
+      "Artículo 6. Concesión de la licencia."
+    ],
+    [
+      "BOE-A-2022-20184",
+      "title2",
+      "art-7",
+      "Artículo 7. Revocación de la licencia."
     ]
   ],
   "funcionalidad": [
@@ -37081,6 +37225,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-10",
       "Artículo 10. Sistemas informáticos del CUE."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-46",
+      "Artículo 46. Establecimiento obligatorio del sistema de"
     ]
   ],
   "fundamentara": [
@@ -37185,6 +37335,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-26",
       "Artículo 26. Incentivos fiscales a las actividades de i"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-59",
+      "Artículo 59. Línea de ayudas para la compensación de lo"
     ]
   ],
   "funerales": [
@@ -38493,6 +38649,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-4",
       "Artículo 4. Bachillerato."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title4",
+      "art-7",
+      "Artículo 7. Justificación de las prácticas."
     ]
   ],
   "funcionaran": [
@@ -38597,6 +38759,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title13",
       "art-275",
       "Artículo 275."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "fundamentaran": [
@@ -38859,6 +39027,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-18",
       "Artículo 18. Funciones de la Comisión de Juntas Arbitra"
+    ],
+    [
+      "BOE-A-2022-11511",
+      "title4",
+      "art-22",
+      "Artículo 22. Comisión de coordinación."
     ]
   ],
   "fundamentadas": [
@@ -38939,6 +39113,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-29",
       "Artículo 29. Comité de Gestión del Fondo RED de Flexibi"
+    ],
+    [
+      "BOE-A-2022-15760",
+      "title4",
+      "art-23",
+      "Artículo 23. Del orden del día."
     ]
   ],
   "fundamentarlo": [
@@ -39485,6 +39665,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-30",
       "Artículo 30. Composición y funcionamiento."
+    ],
+    [
+      "BOE-A-2022-19918",
+      "title1",
+      "art-8",
+      "Artículo 8. Procedimiento de inscripción."
     ]
   ],
   "funcionarial": [
@@ -39703,6 +39889,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-3",
       "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2022-12930",
+      "title6",
+      "art-20",
+      "Artículo 20. Ordenación de los puestos de trabajo."
     ]
   ],
   "fundarse": [
@@ -40465,6 +40657,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "art-75",
       "Artículo 75. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "funerarias": [
@@ -41209,6 +41407,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-21",
       "Artículo 21. Modificación de la resolución de otorgamie"
+    ],
+    [
+      "BOE-A-2022-23045",
+      "title3",
+      "art-32",
+      "Artículo 32. Retenciones aplicables a las cesiones de d"
+    ],
+    [
+      "BOE-A-2022-23045",
+      "title3",
+      "art-33",
+      "Artículo 33. Comunicación de las cesiones de derechos a"
     ]
   ],
   "funcionariado": [
@@ -41253,6 +41463,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-2",
       "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2022-12930",
+      "title3",
+      "art-6",
+      "Artículo 6. Principios básicos de actuación."
     ]
   ],
   "fundo": [
@@ -41665,6 +41881,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-7",
       "Artículo 7. Modificación del ámbito objetivo del Impues"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-33",
+      "Artículo 33. Ayudas a los servicios de transporte marít"
     ]
   ],
   "fumado": [
@@ -42671,6 +42893,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-21",
       "Artículo 21. Inventario."
+    ],
+    [
+      "BOE-A-2022-12930",
+      "title5",
+      "art-17",
+      "Artículo 17. Inventario."
     ]
   ],
   "fumadoras": [
@@ -42929,6 +43157,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-6",
       "Artículo 6. Cuantías adicionales."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-33",
+      "Artículo 33. Ayudas a los servicios de transporte marít"
     ]
   ],
   "fundador": [
@@ -43277,6 +43511,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title7",
       "art-57",
       "Artículo 57. Contención o separación preventiva de inte"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title6",
+      "art-66",
+      "Artículo 66. Equipamiento en relación con los efluentes"
     ]
   ],
   "fuerte": [
@@ -43615,6 +43855,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-4",
       "Artículo 4. Línea de ayudas directas a empresas y profe"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-38",
+      "Artículo 38. Objeto, ámbito de aplicación y régimen jur"
     ]
   ],
   "fuel": [

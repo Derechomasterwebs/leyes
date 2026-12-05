@@ -757,6 +757,24 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title3",
       "art-6",
       "Artículo 6. Tratamiento de créditos fiscales."
+    ],
+    [
+      "BOE-A-2022-19912",
+      "title3",
+      "art-18",
+      "Artículo 18. Puntos de salida de la Unión Europea."
+    ],
+    [
+      "BOE-A-2022-14057",
+      "title1",
+      "art-6",
+      "Artículo 6. Medidas a adoptar ante incumplimientos dete"
+    ],
+    [
+      "BOE-A-2022-14057",
+      "title1",
+      "art-9",
+      "Artículo 9. Medidas a adoptar ante incumplimientos dete"
     ]
   ],
   "vulnera": [
@@ -1565,6 +1583,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title5",
       "art-79",
       "Artículo 79. Infracciones."
+    ],
+    [
+      "BOE-A-2022-14274",
+      "title1",
+      "art-3-bis",
+      "Artículo 3 bis. Autoliquidaciones rectificativas."
     ]
   ],
   "vulneraciones": [
@@ -3011,6 +3035,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-15286",
+      "title1",
+      "art-2",
+      "Artículo 2. Tarjeta de alumno de mecánico de a bordo."
     ]
   ],
   "vuelo": [
@@ -4277,6 +4307,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title1",
       "art-4",
       "Artículo 4. Reducción del precio del billete para jóven"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-44",
+      "Artículo 44. Beneficiarios."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-56",
+      "Artículo 56. Reducción del precio de abonos y títulos m"
     ]
   ],
   "vulnerabilidad": [
@@ -5399,6 +5441,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-16019",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2022-16019",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "vuelvan": [

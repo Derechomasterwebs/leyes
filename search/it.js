@@ -2389,6 +2389,12 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title1",
       "articulo-septimo-modificacion-del-reglamento-sobre-condicion",
       "Artículo séptimo. Modificación del Reglamento sobre con"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title1",
+      "art-23",
+      "Artículo 23. Procedimientos simplificados de autorizaci"
     ]
   ],
   "italianos": [

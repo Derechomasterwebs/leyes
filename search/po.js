@@ -26363,6 +26363,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-9",
       "Artículo 9. Obligaciones específicas para las empresas "
+    ],
+    [
+      "BOE-A-2022-23045",
+      "title3",
+      "art-29",
+      "Artículo 29. Procedimientos de revisión de la asignació"
     ]
   ],
   "portal": [
@@ -29669,6 +29675,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-19912",
+      "title2",
+      "art-9",
+      "Artículo 9. Aplicación de las excepciones previstas en "
+    ],
+    [
+      "BOE-A-2022-19912",
+      "title2",
+      "art-12",
+      "Artículo 12. Formación en materia de protección de los "
     ]
   ],
   "post": [
@@ -29953,6 +29971,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title8",
       "art-88",
       "Artículo 88."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-47",
+      "Artículo 47. Exámenes de salud periódicos."
     ]
   ],
   "porciones": [
@@ -30093,6 +30117,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-8",
       "Artículo 8."
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-10",
+      "Artículo 10. Zonas de degustación en el comercio al por"
     ]
   ],
   "porcion": [
@@ -31635,6 +31665,30 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-6",
       "Artículo 6. Actuaciones objeto de subvención y gastos s"
+    ],
+    [
+      "BOE-A-2022-19912",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2022-19912",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-19912",
+      "title2",
+      "art-6",
+      "Artículo 6. Autorización de los medios de transporte y "
+    ],
+    [
+      "BOE-A-2022-19912",
+      "title3",
+      "art-19",
+      "Artículo 19. Puntos de entrada designados de vehículos "
     ]
   ],
   "porcino": [
@@ -31883,6 +31937,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-14057",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos para la instalación y funcionami"
     ]
   ],
   "porcinas": [
@@ -34057,6 +34117,24 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-17",
       "Artículo 17. Diversificación en la cadena de suministro"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title2",
+      "art-29",
+      "Artículo 29. Ayudas de Estado por consumo de gasóleo a "
+    ],
+    [
+      "BOE-A-2022-15760",
+      "title3",
+      "art-9",
+      "Artículo 9. Derecho de acceso a la información."
+    ],
+    [
+      "BOE-A-2022-12930",
+      "title8",
+      "art-28",
+      "Artículo 28. Actuación administrativa."
     ]
   ],
   "pondran": [
@@ -46695,6 +46773,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-16019",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "positos": [
@@ -47601,6 +47685,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-15",
       "Artículo 15. Devolución del salvoconducto."
+    ],
+    [
+      "BOE-A-2022-12644",
+      "title1",
+      "art-3",
+      "Artículo 3. Autoridades competentes."
     ]
   ],
   "pobreza": [
@@ -47999,6 +48089,24 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-11",
       "Artículo 11. Acceso al agua y población vulnerable."
+    ],
+    [
+      "BOE-A-2022-12508",
+      "title1",
+      "art-6",
+      "Artículo 6. Vocalías."
+    ],
+    [
+      "BOE-A-2022-12509",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición del Sello de Inclusión Social."
+    ],
+    [
+      "BOE-A-2022-12509",
+      "title1",
+      "art-4",
+      "Artículo 4. Tipologías del Sello de Inclusión Social."
     ]
   ],
   "populares": [
@@ -50939,6 +51047,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-21740",
+      "title2",
+      "art-12",
+      "Artículo 12. Acceso e intercambio de información con el"
     ]
   ],
   "posibilita": [
@@ -55277,6 +55391,36 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-27",
       "Artículo 27. Criterios para la designación de LNR."
+    ],
+    [
+      "BOE-A-2022-23045",
+      "title3",
+      "art-22",
+      "Artículo 22. Condiciones generales para el acceso a la "
+    ],
+    [
+      "BOE-A-2022-23045",
+      "title3",
+      "art-26",
+      "Artículo 26. Establecimiento del sistema de asignación "
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title2",
+      "art-26",
+      "Artículo 26. Cumplimiento de la normativa de ayudas de "
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-36",
+      "Artículo 36. Cumplimiento de la normativa de ayudas de "
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-40",
+      "Artículo 40. Cumplimiento de la normativa de ayudas de "
     ]
   ],
   "ponderado": [
@@ -57397,6 +57541,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title6",
       "art-71",
       "Artículo 71. Exenciones en el ámbito de la empresa alim"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title1",
+      "art-7",
+      "Artículo 7. Medidas de prevención."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title6",
+      "art-64",
+      "Artículo 64. Estimación de las dosis recibidas por los "
     ]
   ],
   "ponerlo": [
@@ -57747,6 +57903,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-21740",
+      "title4",
+      "art-27",
+      "Artículo 27. Nombramiento y cese de los puntos de conta"
     ]
   ],
   "podrian": [
@@ -58235,6 +58397,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-54",
       "Artículo 54. Detección de peligros y eventos peligrosos"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2022-14058",
+      "title3",
+      "art-13",
+      "Artículo 13. Inicio del procedimiento de queja."
     ]
   ],
   "postal": [
@@ -59625,6 +59799,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-3",
       "Artículo 3. Medidas aplicables."
+    ],
+    [
+      "BOE-A-2022-23045",
+      "title3",
+      "art-20",
+      "Artículo 20. Constitución de la reserva nacional."
     ]
   ],
   "podria": [
@@ -60413,6 +60593,24 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-34",
       "Artículo 34. Penalización por importes no subvencionabl"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2022-12644",
+      "title3",
+      "art-7",
+      "Artículo 7. Solicitudes de información dirigidas al Ser"
+    ],
+    [
+      "BOE-A-2022-12644",
+      "title3",
+      "art-11",
+      "Artículo 11. Intercambio de información con Europol."
     ]
   ],
   "ponderaciones": [
@@ -60899,6 +61097,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-5",
       "Artículo 5. Cumplimiento de las prescripciones."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2022-21136",
+      "title1",
+      "art-3",
+      "Artículo 3. Cálculo del consumo habitual y trimestral p"
     ]
   ],
   "pormenorizado": [
@@ -61763,6 +61973,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-10",
       "Artículo 10. Proyectos de construcción e implantación."
+    ],
+    [
+      "BOE-A-2022-15760",
+      "title4",
+      "art-19",
+      "Artículo 19. De la Comisión de Normativa y del Estatuto"
     ]
   ],
   "postor": [
@@ -64883,6 +65099,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-7",
       "Artículo 7. Requisitos de bienestar animal de las explo"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title4",
+      "art-72",
+      "Artículo 72.Tipo impositivo aplicable temporalmente del"
     ]
   ],
   "porrata": [
@@ -67019,6 +67241,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title7",
       "art-36",
       "Artículo 36. Sistemas de emisión de la receta veterinar"
+    ],
+    [
+      "BOE-A-2022-12644",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "poseido": [
@@ -68675,6 +68903,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-23",
       "Artículo 23. Cálculo de las penalizaciones."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-33",
+      "Artículo 33. Estimación de las dosis de los trabajadore"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title6",
+      "art-60",
+      "Artículo 60. Principios generales."
     ]
   ],
   "podre": [
@@ -70287,6 +70527,42 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-7",
       "Artículo 7. Licencia previa de funcionamiento de instal"
+    ],
+    [
+      "BOE-A-2022-23045",
+      "title3",
+      "art-29",
+      "Artículo 29. Procedimientos de revisión de la asignació"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-21",
+      "Artículo 21. Obligaciones generales de los sistemas de "
+    ],
+    [
+      "BOE-A-2022-16198",
+      "title1",
+      "art-16",
+      "Artículo 16. Recursos contra actos de la persona titula"
+    ],
+    [
+      "BOE-A-2022-12927",
+      "title10",
+      "art-29",
+      "Artículo 29. Fin de la vía administrativa."
+    ],
+    [
+      "BOE-A-2022-12930",
+      "title8",
+      "art-28",
+      "Artículo 28. Actuación administrativa."
+    ],
+    [
+      "BOE-A-2022-12509",
+      "title2",
+      "art-6",
+      "Artículo 6. Tramitación."
     ]
   ],
   "poblada": [
@@ -71193,6 +71469,36 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-23",
+      "Artículo 23. Alcance general de la contribución financi"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-33",
+      "Artículo 33. Convenios de las administraciones públicas"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-34",
+      "Artículo 34. Financiación de las operaciones de gestión"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "posgrado": [
@@ -71905,6 +72211,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title16",
       "art-325",
       "Art. 325."
+    ],
+    [
+      "BOE-A-2022-14058",
+      "title2",
+      "art-10",
+      "Artículo 10. Análisis y estudio."
     ]
   ],
   "posicionamiento": [
@@ -73101,6 +73413,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-12",
       "Artículo 12. Medidas de buenas prácticas a desempeñar p"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "portamerica": [
@@ -73651,6 +73969,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title7",
       "art-100",
       "Artículo 100. Cesión de la recaudación líquida por Impu"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "porosas": [
@@ -74953,6 +75277,66 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-17",
       "Artículo 17. Obligaciones de los productores y poseedor"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-21",
+      "Artículo 21. Obligaciones generales de los sistemas de "
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-31",
+      "Artículo 31. Obligaciones de los consumidores."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-36",
+      "Artículo 36. Obligaciones de los sistemas de responsabi"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-37",
+      "Artículo 37. Obligaciones de los distribuidores de prod"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-38",
+      "Artículo 38. Obligaciones de los poseedores finales de "
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-40",
+      "Artículo 40. Financiación de las operaciones de gestión"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-42",
+      "Artículo 42. Obligaciones de los sistemas de responsabi"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-43",
+      "Artículo 43. Obligaciones de los distribuidores de prod"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-44",
+      "Artículo 44. Obligaciones de los poseedores finales de "
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-46",
+      "Artículo 46. Establecimiento obligatorio del sistema de"
     ]
   ],
   "postores": [
@@ -75993,6 +76377,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "articulo-octavo-modificacion-del-reglamento-tecnico-de-distr",
       "Artículo octavo. Modificación del Reglamento técnico de"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title1",
+      "art-11",
+      "Artículo 11. Medidas para la promoción del reciclado de"
     ]
   ],
   "postsecundarios": [
@@ -76185,6 +76575,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title5",
       "art-34-ter",
       "Artículo 34 ter. Certificación en relación con países n"
+    ],
+    [
+      "BOE-A-2022-21740",
+      "title2",
+      "art-20",
+      "Artículo 20. Actuaciones a instancia de Eurojust."
+    ],
+    [
+      "BOE-A-2022-21740",
+      "title3",
+      "art-24",
+      "Artículo 24. Solicitud de contacto a la autoridad compe"
     ]
   ],
   "polo": [
@@ -78087,6 +78489,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2022-14057",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos para la instalación y funcionami"
     ]
   ],
   "poquer": [
@@ -78223,6 +78631,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title5",
+      "art-98",
+      "Artículo 98. Exenciones en la cotización aplicables en "
     ]
   ],
   "postergara": [
@@ -80689,6 +81103,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title9",
       "art-135",
       "Artículo 135. Tramitación."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-42",
+      "Artículo 42. Modificación temporal de la fórmula aplica"
     ]
   ],
   "polvos": [
@@ -81981,6 +82401,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-11",
       "Artículo 11. Medios de identificación de las aves de co"
+    ],
+    [
+      "BOE-A-2022-19912",
+      "title2",
+      "art-16",
+      "Artículo 16. Obligaciones de otros operadores."
     ]
   ],
   "portara": [
@@ -82259,6 +82685,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title5",
       "art-13",
       "Artículo 13. Registro General de establecimientos y dis"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-17",
+      "Artículo 17. Obligaciones generales del productor del p"
     ]
   ],
   "porterias": [
@@ -83337,6 +83769,14 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title7",
       "art-28",
       "Artículo 28. Sección primera: Registro de Organismos Ac"
+    ]
+  ],
+  "pomatomidae": [
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos específicos para los productos d"
     ]
   ]
 };

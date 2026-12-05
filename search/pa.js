@@ -14949,6 +14949,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-33",
+      "Artículo 33. Ayudas a los servicios de transporte marít"
     ]
   ],
   "pabellon": [
@@ -19631,6 +19637,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-14",
       "Artículo 14. Personas obligadas a recibir la formación "
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "paisajisticos": [
@@ -30769,6 +30781,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-21",
       "Artículo 21. Reglas para la denominación de venta de lo"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-12",
+      "Artículo 12. Diseño del producto, requisitos y condicio"
     ]
   ],
   "parciales": [
@@ -35891,6 +35909,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-36",
       "Artículo 36. Acción exterior."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-59",
+      "Artículo 59. Línea de ayudas para la compensación de lo"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title8",
+      "art-78",
+      "Artículo 78. Comité del Plan Nacional contra el Radón."
+    ],
+    [
+      "BOE-A-2022-11511",
+      "title4",
+      "art-22",
+      "Artículo 22. Comisión de coordinación."
     ]
   ],
   "parametros": [
@@ -37793,6 +37829,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-18",
       "Artículo 18. Pasarela de acceso a la actividad."
+    ],
+    [
+      "BOE-A-2022-21680",
+      "title1",
+      "art-10",
+      "Artículo 10. Alta de los sujetos obligados."
     ]
   ],
   "partiendo": [
@@ -40069,6 +40111,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-56",
+      "Artículo 56. Reducción del precio de abonos y títulos m"
     ]
   ],
   "participaciones": [
@@ -43969,6 +44017,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-15",
       "Artículo 15. Igualdad y no discriminación LGTBI en las "
+    ],
+    [
+      "BOE-A-2022-21680",
+      "title1",
+      "art-5",
+      "Artículo 5. Objeto de la inscripción."
     ]
   ],
   "pactada": [
@@ -45955,6 +46009,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-15",
       "Artículo 15. Convocatorias y sesiones."
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-5",
+      "Artículo 5. Operaciones de congelación, descongelación "
     ]
   ],
   "pactado": [
@@ -53005,6 +53065,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-23",
+      "Artículo 23. Alcance general de la contribución financi"
     ]
   ],
   "pagar": [
@@ -54149,6 +54215,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-25",
       "Artículo 25. Presentación fuera de plazo de una solicit"
+    ],
+    [
+      "BOE-A-2022-23045",
+      "title1",
+      "art-9",
+      "Artículo 9. Asignación financiera nacional para la ayud"
     ]
   ],
   "pagandose": [
@@ -55165,6 +55237,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-37",
       "Artículo 37. Familias del personal LGTBI del servicio e"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title4",
+      "art-74",
+      "Artículo 74. Nueva Línea directa de ayuda a personas fí"
     ]
   ],
   "parto": [
@@ -58909,6 +58987,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title7",
       "art-112",
       "Artículo 112. Información a suministrar por las Corpora"
+    ],
+    [
+      "BOE-A-2022-16198",
+      "title1",
+      "art-8",
+      "Artículo 8. Dirección General de Estadísticas de la Pob"
     ]
   ],
   "participando": [
@@ -59193,6 +59277,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-2",
       "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2022-19912",
+      "title3",
+      "art-20",
+      "Artículo 20. Puntos de Entrada de Viajeros."
     ]
   ],
   "patrocinios": [
@@ -59249,6 +59339,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-14",
       "Artículo 14. Recursos económicos."
+    ],
+    [
+      "BOE-A-2022-16198",
+      "title1",
+      "art-13",
+      "Artículo 13. Recursos económicos y patrimonio."
     ]
   ],
   "patrocinio": [
@@ -59671,6 +59767,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title9",
       "art-32",
       "Artículo 32. Recursos económicos y su gestión."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title1",
+      "art-7",
+      "Artículo 7. Medidas de prevención."
+    ],
+    [
+      "BOE-A-2022-12930",
+      "title7",
+      "art-23",
+      "Artículo 23. Financiación."
     ]
   ],
   "pase": [
@@ -62281,6 +62389,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-49",
       "Artículo 49. Reducciones de la ayuda en la intervención"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title2",
+      "art-29",
+      "Artículo 29. Ayudas de Estado por consumo de gasóleo a "
+    ],
+    [
+      "BOE-A-2022-14274",
+      "title1",
+      "art-2",
+      "Artículo 2. Devoluciones y deducciones."
     ]
   ],
   "patronato": [
@@ -65127,6 +65247,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-14",
       "Artículo 14. Nombramiento y cese."
+    ],
+    [
+      "BOE-A-2022-23045",
+      "title2",
+      "art-13",
+      "Artículo 13. Conversión de derechos de pago básico en d"
+    ],
+    [
+      "BOE-A-2022-21740",
+      "title2",
+      "art-7",
+      "Artículo 7. Situación administrativa, independencia fun"
     ]
   ],
   "paris": [
@@ -68677,6 +68809,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-11",
       "Artículo 11. Inspecciones."
+    ],
+    [
+      "BOE-A-2022-14057",
+      "title1",
+      "art-3",
+      "Artículo 3. Sistema de Videovigilancia del Bienestar de"
     ]
   ],
   "paralelo": [
@@ -69455,6 +69593,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-47",
+      "Artículo 47. Establecimiento obligatorio del sistema de"
     ]
   ],
   "parlamentaria": [
@@ -72295,6 +72439,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-3",
       "Artículo 3. Clasificación de las explotaciones de ganad"
+    ],
+    [
+      "BOE-A-2022-23045",
+      "title3",
+      "art-22",
+      "Artículo 22. Condiciones generales para el acceso a la "
+    ],
+    [
+      "BOE-A-2022-23045",
+      "title3",
+      "art-32",
+      "Artículo 32. Retenciones aplicables a las cesiones de d"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title2",
+      "art-30",
+      "Artículo 30. Ayudas de Estado por el incremento de los "
     ]
   ],
   "parlamentarias": [
@@ -73395,6 +73557,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-29",
       "Articulo 29"
+    ],
+    [
+      "BOE-A-2022-15763",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición."
     ]
   ],
   "paisajistico": [
@@ -74229,6 +74397,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-12",
       "Artículo 12. Permutas de fincas rústicas."
+    ],
+    [
+      "BOE-A-2022-23045",
+      "title1",
+      "art-8",
+      "Artículo 8. Base territorial de las regiones."
+    ],
+    [
+      "BOE-A-2022-23045",
+      "title3",
+      "art-32",
+      "Artículo 32. Retenciones aplicables a las cesiones de d"
     ]
   ],
   "pasen": [
@@ -74921,6 +75101,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-3",
       "Artículo 3. Clasificación de las explotaciones de ganad"
+    ],
+    [
+      "BOE-A-2022-15760",
+      "title3",
+      "art-6",
+      "Artículo 6. Ausencias puntuales y temporales de las per"
     ]
   ],
   "participativas": [
@@ -76557,6 +76743,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-42",
       "Artículo 42. Zonas geográficas de UAS generales por raz"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-13",
+      "Artículo 13. Obligaciones de marcado y de información."
     ]
   ],
   "pasado": [
@@ -79213,6 +79405,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-11",
       "Artículo 11. Reducción de emisiones en la explotación."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-21",
+      "Artículo 21. Obligaciones generales de los sistemas de "
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-22",
+      "Artículo 22. Obligaciones adicionales de los sistemas c"
     ]
   ],
   "participo": [
@@ -79909,6 +80113,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-14",
       "Artículo 14. Reglas específicas en materia de suscripci"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title2",
+      "art-26",
+      "Artículo 26. Cumplimiento de la normativa de ayudas de "
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-36",
+      "Artículo 36. Cumplimiento de la normativa de ayudas de "
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-40",
+      "Artículo 40. Cumplimiento de la normativa de ayudas de "
     ]
   ],
   "pagaderas": [
@@ -81187,6 +81409,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-80",
       "Artículo 80. Cánones ferroviarios."
+    ],
+    [
+      "BOE-A-2022-21740",
+      "title3",
+      "art-26",
+      "Artículo 26. Decisión en relación con el conflicto de j"
     ]
   ],
   "padecidos": [
@@ -81629,6 +81857,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-56",
       "Artículo 56. Modificación de la Ley 66/1997, de 30 de d"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title6",
+      "art-105",
+      "Artículo 105. Modificación de la Disposición adicional "
     ]
   ],
   "paladio": [
@@ -82293,6 +82527,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-33",
       "Artículo 33. Mantenimiento de la condición de convenido"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title4",
+      "art-85",
+      "Artículo 85. Modificación del Real Decreto-ley 6/2021, "
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title6",
+      "art-105",
+      "Artículo 105. Modificación de la Disposición adicional "
     ]
   ],
   "parir": [
@@ -83183,6 +83429,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-78",
       "Artículo 78. Tipos impositivos."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title4",
+      "art-72",
+      "Artículo 72.Tipo impositivo aplicable temporalmente del"
     ]
   ],
   "pasterizada": [
@@ -83215,6 +83467,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-78",
       "Artículo 78. Tipos impositivos."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title4",
+      "art-72",
+      "Artículo 72.Tipo impositivo aplicable temporalmente del"
     ]
   ],
   "pan": [
@@ -83391,6 +83649,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-78",
       "Artículo 78. Tipos impositivos."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title4",
+      "art-72",
+      "Artículo 72.Tipo impositivo aplicable temporalmente del"
     ]
   ],
   "partituras": [
@@ -84727,6 +84991,42 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-31",
       "Artículo 31. Competencias de control y seguimiento."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-34",
+      "Artículo 34. Objeto, ámbito de aplicación y régimen jur"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-38",
+      "Artículo 38. Objeto, ámbito de aplicación y régimen jur"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title4",
+      "art-74",
+      "Artículo 74. Nueva Línea directa de ayuda a personas fí"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2022-15763",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2022-14058",
+      "title3",
+      "art-13",
+      "Artículo 13. Inicio del procedimiento de queja."
     ]
   ],
   "parlamentariamente": [
@@ -90569,6 +90869,72 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-11",
       "Artículo 11. Otros umbrales indicativos."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación del Real Decreto-ley 11/2022, "
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title1",
+      "art-8",
+      "Artículo 8. Ampliación del alcance temporal de la limit"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title4",
+      "art-82",
+      "Artículo 82. Prórroga del aplazamiento del pago de cuot"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title5",
+      "art-86",
+      "Artículo 86. Modificación del Real Decreto-ley 20/2021,"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title5",
+      "art-87",
+      "Artículo 87. Modificación del Real Decreto-ley 20/2021,"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title5",
+      "art-88",
+      "Artículo 88. Régimen de aplicación de la modificación d"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title5",
+      "art-92",
+      "Artículo 92. Modificación del Real Decreto-Ley 20/2021,"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title5",
+      "art-93",
+      "Artículo 93. Prórroga de los beneficios fiscales establ"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title5",
+      "art-96",
+      "Artículo 96. Prórroga de los expedientes de regulación "
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title5",
+      "art-97",
+      "Artículo 97. Prórroga de las medidas extraordinarias de"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title5",
+      "art-98",
+      "Artículo 98. Exenciones en la cotización aplicables en "
     ]
   ],
   "patologico": [
@@ -91951,6 +92317,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-17",
       "Artículo 17."
+    ],
+    [
+      "BOE-A-2022-16198",
+      "title1",
+      "art-8",
+      "Artículo 8. Dirección General de Estadísticas de la Pob"
     ]
   ],
   "parejas": [
@@ -93427,6 +93799,36 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-7",
       "Artículo 7. Medidas ante la presencia de HLB sin presen"
+    ],
+    [
+      "BOE-A-2022-12927",
+      "title1",
+      "articulo-unico-aprobacion-de-los-estatutos-del-organismo-aut",
+      "Artículo único. Aprobación de los Estatutos del Organis"
+    ],
+    [
+      "BOE-A-2022-12927",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza y adscripción."
+    ],
+    [
+      "BOE-A-2022-12927",
+      "title2",
+      "art-2",
+      "Artículo 2. Régimen jurídico y autonomía de gestión."
+    ],
+    [
+      "BOE-A-2022-12927",
+      "title3",
+      "art-3",
+      "Artículo 3. Objeto."
+    ],
+    [
+      "BOE-A-2022-12927",
+      "title3",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "pavimentacion": [
@@ -93929,6 +94331,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-46",
       "Artículo 46. Efectos."
+    ],
+    [
+      "BOE-A-2022-21800",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-10-1995-de-",
+      "Artículo primero. Modificación de la Ley Orgánica 10/19"
+    ],
+    [
+      "BOE-A-2022-12578",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
     ]
   ],
   "pacifico": [
@@ -98329,6 +98743,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-48",
       "Artículo 48. Reducciones de la ayuda en la intervención"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title2",
+      "art-29",
+      "Artículo 29. Ayudas de Estado por consumo de gasóleo a "
     ]
   ],
   "padecida": [
@@ -98845,6 +99265,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-6",
       "Artículo 6. Condiciones higiénico-sanitarias y de biose"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "pala": [
@@ -99769,6 +100195,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-18",
       "Artículo 18. Anticipos de pagos."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-47",
+      "Artículo 47. Establecimiento obligatorio del sistema de"
     ]
   ],
   "pagare": [
@@ -100367,6 +100799,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-1",
       "Artículo 1. Normas sobre determinación y revalorización"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "partirse": [
@@ -100593,6 +101031,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title19",
       "art-574",
       "Artículo 574. Ejecución en casos de intereses variables"
+    ],
+    [
+      "BOE-A-2022-16198",
+      "title1",
+      "art-9",
+      "Artículo 9. Dirección General de Estadísticas Económica"
     ]
   ],
   "pagarlos": [
@@ -101737,6 +102181,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-10",
       "Artículo 10. Presentación y priorización de las solicit"
+    ],
+    [
+      "BOE-A-2022-19912",
+      "title3",
+      "art-18",
+      "Artículo 18. Puntos de salida de la Unión Europea."
+    ],
+    [
+      "BOE-A-2022-19912",
+      "title3",
+      "art-19",
+      "Artículo 19. Puntos de entrada designados de vehículos "
+    ],
+    [
+      "BOE-A-2022-19912",
+      "title3",
+      "art-20",
+      "Artículo 20. Puntos de Entrada de Viajeros."
     ]
   ],
   "patio": [
@@ -102871,6 +103333,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-14",
       "Artículo 14. Requisitos adicionales para los huevos pro"
+    ],
+    [
+      "BOE-A-2022-19914",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "patines": [
@@ -103127,6 +103595,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-16",
       "Artículo 16. Materiales no considerados residuos."
+    ],
+    [
+      "BOE-A-2022-19912",
+      "title3",
+      "art-19",
+      "Artículo 19. Puntos de entrada designados de vehículos "
     ]
   ],
   "palos": [
@@ -103153,6 +103627,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-5",
       "Artículo 5. Propuesta de modificación de los límites."
+    ],
+    [
+      "BOE-A-2022-16019",
+      "title1",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "pacas": [
@@ -105619,6 +106099,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-9",
       "Artículo 9. El Cuaderno Digital de Explotación Agrícola"
+    ],
+    [
+      "BOE-A-2022-23045",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title2",
+      "art-30",
+      "Artículo 30. Ayudas de Estado por el incremento de los "
     ]
   ],
   "pagadores": [
@@ -106175,6 +106667,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-4",
       "Artículo 4. Responsabilidades en materia de formación, "
+    ],
+    [
+      "BOE-A-2022-23045",
+      "title3",
+      "art-32",
+      "Artículo 32. Retenciones aplicables a las cesiones de d"
     ]
   ],
   "pastan": [
@@ -106557,6 +107055,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-26",
       "Artículo 26. Contenido del informe sobre el estado de l"
+    ],
+    [
+      "BOE-A-2022-20184",
+      "title3",
+      "art-12",
+      "Artículo 12. Notificación de transacciones sospechosas,"
     ]
   ],
   "pasasen": [
@@ -107451,6 +107955,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-8",
       "Artículo 8. Obligaciones de servicio público."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-33",
+      "Artículo 33. Ayudas a los servicios de transporte marít"
     ]
   ],
   "palinurus": [
@@ -108153,6 +108663,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-17",
       "Artículo 17. Ministerio de Derechos Sociales, Consumo y"
+    ],
+    [
+      "BOE-A-2022-16583",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición de la Mesa Nacional del Regadío"
     ]
   ],
   "pae": [
@@ -109059,6 +109575,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-6",
       "Artículo 6. Formas de presentación."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title4",
+      "art-72",
+      "Artículo 72.Tipo impositivo aplicable temporalmente del"
     ]
   ],
   "pasamanerias": [
@@ -110033,6 +110555,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos específicos para los productos d"
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-14",
+      "Artículo 14. Acceso de animales a los establecimientos "
     ]
   ],
   "paramagnetica": [
@@ -110245,6 +110779,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-32",
       "Artículo 32. Vigilantes de seguridad y su especialidad."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-17",
+      "Artículo 17. Obligaciones generales del productor del p"
     ]
   ],
   "paramilitar": [
@@ -110843,6 +111383,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title15",
       "art-13-10",
       "Artículo 13. Asignación de recursos para usos y demanda"
+    ],
+    [
+      "BOE-A-2022-16019",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "pantano": [
@@ -111217,6 +111763,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-6",
       "Artículo 6. Calificación sanitaria de las muestras de a"
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos específicos para los productos d"
     ]
   ],
   "parafina": [
@@ -111933,6 +112485,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "articulo-setenta-y-ocho-impuesto-sobre-actividades-economica",
       "Artículo setenta y ocho. Impuesto sobre Actividades Eco"
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-4",
+      "Artículo 4. Requisitos de temperatura de los productos "
     ]
   ],
   "panaderia": [
@@ -111941,6 +112499,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-13",
+      "Artículo 13. Suministro directo de alimentos preparados"
     ]
   ],
   "palautordera": [
@@ -113063,6 +113627,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2022-23045",
+      "title1",
+      "art-11",
+      "Artículo 11. Cálculo del valor medio regional planifica"
     ]
   ],
   "parciarios": [
@@ -113229,6 +113799,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-6",
       "Artículo 6. Denominaciones del pan especial."
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-10",
+      "Artículo 10. Zonas de degustación en el comercio al por"
     ]
   ],
   "panaria": [
@@ -113309,6 +113885,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-7",
       "Artículo 7. Derivados cárnicos pasteurizados."
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-4",
+      "Artículo 4. Requisitos de temperatura de los productos "
     ]
   ],
   "pavo": [
@@ -113569,6 +114151,22 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-30",
       "Artículo 30. Declaración de situación de excepción de c"
+    ]
+  ],
+  "pales": [
+    [
+      "BOE-A-2022-22690",
+      "title1",
+      "art-11",
+      "Artículo 11. Medidas para la promoción del reciclado de"
+    ]
+  ],
+  "papayas": [
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-4",
+      "Artículo 4. Requisitos de temperatura de los productos "
     ]
   ]
 };

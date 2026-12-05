@@ -22681,6 +22681,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title7",
       "art-73",
       "Artículo 73. Infracciones y sanciones en materia de sal"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-21",
+      "Artículo 21. Obligaciones generales de los sistemas de "
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-4",
+      "Artículo 4. Requisitos de temperatura de los productos "
     ]
   ],
   "automatico": [
@@ -31147,6 +31159,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-47",
+      "Artículo 47. Establecimiento obligatorio del sistema de"
+    ],
+    [
+      "BOE-A-2022-19912",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos específicos para la autorización"
     ]
   ],
   "audiovisual": [
@@ -32375,6 +32399,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-6",
       "Artículo 6. Forma de acceso a la información contenida "
+    ],
+    [
+      "BOE-A-2022-21680",
+      "title1",
+      "art-10",
+      "Artículo 10. Alta de los sujetos obligados."
     ]
   ],
   "aulas": [
@@ -33745,6 +33775,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-20",
       "Artículo 20. Principios generales."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-46",
+      "Artículo 46. Establecimiento obligatorio del sistema de"
     ]
   ],
   "auxiliar": [
@@ -34895,6 +34931,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title13",
       "art-292",
       "Artículo 292."
+    ],
+    [
+      "BOE-A-2022-15760",
+      "title3",
+      "art-6",
+      "Artículo 6. Ausencias puntuales y temporales de las per"
+    ],
+    [
+      "BOE-A-2022-12927",
+      "title7",
+      "art-13",
+      "Artículo 13. Conductores de vehículos oficiales."
     ]
   ],
   "ausentarse": [
@@ -36567,6 +36615,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-12",
       "Artículo 12. Organización básica."
+    ],
+    [
+      "BOE-A-2022-15760",
+      "title4",
+      "art-25",
+      "Artículo 25. Sesiones a distancia."
     ]
   ],
   "autenticidad": [
@@ -38487,6 +38541,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-5",
       "Artículo 5. Estructura central."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-47",
+      "Artículo 47. Establecimiento obligatorio del sistema de"
+    ],
+    [
+      "BOE-A-2022-12930",
+      "title7",
+      "art-25",
+      "Artículo 25. Cuentas anuales."
     ]
   ],
   "autoricen": [
@@ -40487,6 +40553,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-18",
       "Artículo 18. Moratoria temporal en el pago del principa"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-38",
+      "Artículo 38. Objeto, ámbito de aplicación y régimen jur"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-41",
+      "Artículo 41. Crédito extraordinario en el Ministerio de"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-53",
+      "Artículo 53. Reducción del precio de los títulos multiv"
     ]
   ],
   "autentico": [
@@ -43267,6 +43351,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-9",
       "Artículo 9. Funciones de la Subdirección General de Con"
+    ],
+    [
+      "BOE-A-2022-19918",
+      "title1",
+      "art-8",
+      "Artículo 8. Procedimiento de inscripción."
     ]
   ],
   "aumentar": [
@@ -45253,6 +45343,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-5",
       "Artículo 5. Obligaciones de los laboratorios farmacéuti"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-47",
+      "Artículo 47. Establecimiento obligatorio del sistema de"
     ]
   ],
   "automoviles": [
@@ -48611,6 +48707,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-25",
       "Artículo 25. Condiciones de reequilibrio económico de l"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-51",
+      "Artículo 51. Subvención extraordinaria y temporal de la"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-52",
+      "Artículo 52. Crédito extraordinario para la financiació"
+    ],
+    [
+      "BOE-A-2022-12927",
+      "title3",
+      "art-8",
+      "Artículo 8. Servicios extraordinarios."
     ]
   ],
   "autoconsumo": [
@@ -49435,6 +49549,36 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-10",
       "Artículo 10. Suministro de medicamentos veterinarios pa"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Real Decreto-ley 29/2021, "
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title1",
+      "art-18",
+      "Artículo 18. Modificación del Real Decreto 244/2019, de"
+    ],
+    [
+      "BOE-A-2022-21136",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-16583",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones de la Mesa Nacional del Regadío."
+    ],
+    [
+      "BOE-A-2022-16583",
+      "title1",
+      "art-7",
+      "Artículo 7. Funcionalidades del Observatorio de la Sost"
     ]
   ],
   "autoconsumos": [
@@ -49721,6 +49865,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-67",
       "Artículo 67. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title5",
+      "art-94",
+      "Artículo 94. Beneficios fiscales."
     ]
   ],
   "audio": [
@@ -50511,6 +50661,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title7",
       "art-32",
       "Artículo 32. Autoliquidación."
+    ],
+    [
+      "BOE-A-2022-14274",
+      "title1",
+      "art-3-bis",
+      "Artículo 3 bis. Autoliquidaciones rectificativas."
     ]
   ],
   "autoturismos": [
@@ -51569,6 +51725,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-20",
       "Artículo 20. Principios generales."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-20",
+      "Artículo 20. Constitución, autorización y funcionamient"
+    ],
+    [
+      "BOE-A-2022-19912",
+      "title2",
+      "art-6",
+      "Artículo 6. Autorización de los medios de transporte y "
     ]
   ],
   "autorizo": [
@@ -51787,6 +51955,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-12",
       "Artículo 12. Cuentas de situación de fondos destinadas "
+    ],
+    [
+      "BOE-A-2022-19912",
+      "title2",
+      "art-15",
+      "Artículo 15. Obligaciones de los organizadores."
+    ],
+    [
+      "BOE-A-2022-19912",
+      "title4",
+      "art-24",
+      "Artículo 24. Régimen sancionador."
     ]
   ],
   "ausentado": [
@@ -52099,6 +52279,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-31",
       "Artículo 31. Entrega de envíos postales en entornos esp"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-38",
+      "Artículo 38. Objeto, ámbito de aplicación y régimen jur"
     ]
   ],
   "autotutela": [
@@ -52341,6 +52527,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-14",
       "Artículo 14. Servicio de asistencia sanitaria."
+    ],
+    [
+      "BOE-A-2022-12930",
+      "title4",
+      "art-8",
+      "Artículo 8. El Consejo Rector. Composición y funciones."
     ]
   ],
   "auditiva": [
@@ -53333,6 +53525,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-148",
       "Artículo 148. Definición y nombramiento."
+    ],
+    [
+      "BOE-A-2022-15760",
+      "title4",
+      "art-12",
+      "Artículo 12. Órgano de apoyo al Consejo."
     ]
   ],
   "autoadministre": [
@@ -53439,6 +53637,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-11",
       "Artículo 11. De las limitaciones presupuestarias."
+    ],
+    [
+      "BOE-A-2022-15763",
+      "title1",
+      "art-6",
+      "Artículo 6. Funcionamiento."
     ]
   ],
   "autoctona": [
@@ -53983,6 +54187,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-3",
       "Artículo 3. Medidas urgentes para hacer frente a las pe"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-48",
+      "Artículo 48. Afectación de los recursos."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title4",
+      "art-66",
+      "Artículo 66. Oferta extraordinaria en la Escala de func"
+    ],
+    [
+      "BOE-A-2022-11511",
+      "title2",
+      "art-10",
+      "Artículo 10. Protocolo de pruebas."
     ]
   ],
   "auditada": [
@@ -54635,6 +54857,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-5",
       "Artículo 5. Subcontratación."
+    ],
+    [
+      "BOE-A-2022-12509",
+      "title1",
+      "art-4",
+      "Artículo 4. Tipologías del Sello de Inclusión Social."
     ]
   ],
   "autoliquidaran": [
@@ -54699,6 +54927,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "articulo-segundo",
       "Artículo segundo."
+    ],
+    [
+      "BOE-A-2022-23045",
+      "title3",
+      "art-26",
+      "Artículo 26. Establecimiento del sistema de asignación "
     ]
   ],
   "autoevaluacion": [
@@ -54931,6 +55165,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-51",
       "Artículo 51. Actividades esenciales de la vida ordinari"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-22",
+      "Artículo 22. Obligaciones adicionales de los sistemas c"
     ]
   ],
   "automatizacion": [
@@ -56759,6 +56999,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-2",
       "Artículo 2. Programa de garantía de calidad y seguridad"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-21",
+      "Artículo 21. Obligaciones generales de los sistemas de "
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-22",
+      "Artículo 22. Obligaciones adicionales de los sistemas c"
     ]
   ],
   "autoconsumidos": [
@@ -57101,6 +57353,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "articulo-ochenta-y-seis-recaudacion-en-via-de-apremio",
       "Artículo ochenta y seis. Recaudación en vía de apremio."
+    ],
+    [
+      "BOE-A-2022-14274",
+      "title1",
+      "art-3-bis",
+      "Artículo 3 bis. Autoliquidaciones rectificativas."
     ]
   ],
   "aumentada": [
@@ -57519,6 +57777,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-40",
       "Artículo 40. Notificación de inclusión."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-13",
+      "Artículo 13. Obligaciones de marcado y de información."
     ]
   ],
   "autogenerada": [
@@ -57871,6 +58135,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-72",
       "Artículo 72. Préstamos del Estado al Crédito Oficial."
+    ],
+    [
+      "BOE-A-2022-23045",
+      "title2",
+      "art-17",
+      "Artículo 17. Convergencia."
     ]
   ],
   "autenticos": [
@@ -58397,6 +58667,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-12",
       "Artículo 12. Funcionamiento, mantenimiento y modificaci"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title7",
+      "art-68",
+      "Artículo 68. Intervención en caso de emergencia nuclear"
     ]
   ],
   "autoestima": [
@@ -59163,6 +59439,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title4",
+      "art-64",
+      "Artículo 64. Concesión de créditos extraordinarios para"
+    ],
+    [
+      "BOE-A-2022-12927",
+      "title9",
+      "art-25",
+      "Artículo 25. Subdirección General de Movilidad Oficial."
     ]
   ],
   "autoinmunes": [
@@ -60261,6 +60549,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-14",
       "Artículo 14. Ultimación del régimen suspensivo."
+    ],
+    [
+      "BOE-A-2022-14057",
+      "title1",
+      "art-7",
+      "Artículo 7. Conservación y acceso a las grabaciones del"
     ]
   ],
   "automatismo": [
@@ -60919,6 +61213,36 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title8",
       "art-146",
       "Artículo 146. Catálogo de acontecimientos de interés ge"
+    ],
+    [
+      "BOE-A-2022-12927",
+      "title3",
+      "art-3",
+      "Artículo 3. Objeto."
+    ],
+    [
+      "BOE-A-2022-12927",
+      "title3",
+      "art-8",
+      "Artículo 8. Servicios extraordinarios."
+    ],
+    [
+      "BOE-A-2022-12927",
+      "title4",
+      "art-9",
+      "Artículo 9. Aspectos generales del servicio automovilís"
+    ],
+    [
+      "BOE-A-2022-12927",
+      "title5",
+      "art-10",
+      "Artículo 10. Homologación de servicios."
+    ],
+    [
+      "BOE-A-2022-12927",
+      "title13",
+      "art-40",
+      "Artículo 40. Comisión de Adquisición e Inventario de Ve"
     ]
   ],
   "autoctono": [
@@ -61765,6 +62089,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-32",
       "Artículo 32. Garantías de autenticidad y trazabilidad d"
+    ],
+    [
+      "BOE-A-2022-14057",
+      "title1",
+      "art-7",
+      "Artículo 7. Conservación y acceso a las grabaciones del"
     ]
   ],
   "auditivos": [
@@ -62383,6 +62713,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-149",
       "Artículo 149. Sistemas comunes de información para la p"
+    ],
+    [
+      "BOE-A-2022-12927",
+      "title4",
+      "art-9",
+      "Artículo 9. Aspectos generales del servicio automovilís"
     ]
   ],
   "auriculares": [
@@ -62535,6 +62871,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-1-bis",
       "Artículo 1 bis. Definición de vehículo a motor y hecho "
+    ],
+    [
+      "BOE-A-2022-12927",
+      "title3",
+      "art-6",
+      "Artículo 6. Servicios de representación a los Directore"
+    ],
+    [
+      "BOE-A-2022-12927",
+      "title9",
+      "art-25",
+      "Artículo 25. Subdirección General de Movilidad Oficial."
     ]
   ],
   "autoentrenamiento": [
@@ -62693,6 +63041,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-193",
       "Artículo 193. Características del aprovechamiento y det"
+    ],
+    [
+      "BOE-A-2022-14057",
+      "title1",
+      "art-7",
+      "Artículo 7. Conservación y acceso a las grabaciones del"
     ]
   ],
   "autocaravana": [

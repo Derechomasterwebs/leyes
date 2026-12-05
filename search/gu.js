@@ -6555,6 +6555,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-4",
       "Artículo 4. Derechos de las personas cooperantes."
+    ],
+    [
+      "BOE-A-2022-20184",
+      "title5",
+      "art-25",
+      "Artículo 25. Acciones de formación y sensibilización."
+    ],
+    [
+      "BOE-A-2022-11511",
+      "title2",
+      "art-5",
+      "Artículo 5. Promotores."
     ]
   ],
   "gubernativas": [
@@ -7841,6 +7853,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-5",
       "Artículo 5. Características y requisitos específicos de"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title3",
+      "art-50",
+      "Artículo 50. Información a los consumidores, usuarios, "
     ]
   ],
   "guerra": [
@@ -13485,6 +13503,22 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title5",
       "art-18",
       "Artículo 18. Número y placas de matrícula."
+    ]
+  ],
+  "guardianas": [
+    [
+      "BOE-A-2022-16019",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ]
+  ],
+  "guardianes": [
+    [
+      "BOE-A-2022-16019",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ]
 };

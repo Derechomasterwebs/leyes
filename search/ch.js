@@ -2253,6 +2253,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title3",
       "art-6",
       "Artículo 6. Ordenación de los niveles Intermedio y Avan"
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos específicos para los productos d"
     ]
   ],
   "chimpance": [
@@ -2459,6 +2465,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title2",
       "art-6",
       "Artículo 6. Restricciones al uso de antimicrobianos."
+    ],
+    [
+      "BOE-A-2022-21136",
+      "title1",
+      "art-4",
+      "Artículo 4. Controles y actuaciones."
     ]
   ],
   "chillida": [
@@ -2467,6 +2479,14 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title1",
       "art-3",
       "Artículo 3. Elementos básicos de la imagen corporativa "
+    ]
+  ],
+  "charcuterias": [
+    [
+      "BOE-A-2022-21681",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

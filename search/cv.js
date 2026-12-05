@@ -31,6 +31,12 @@ window.BOE_SEARCH_SHARDS["cv"] = {
       "title2",
       "art-6",
       "Artículo 6. Restricciones al uso de antimicrobianos."
+    ],
+    [
+      "BOE-A-2022-21136",
+      "title1",
+      "art-4",
+      "Artículo 4. Controles y actuaciones."
     ]
   ]
 };

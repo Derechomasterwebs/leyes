@@ -1979,6 +1979,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title4",
       "art-18",
       "Artículo 18. Medidas preventivas y técnicas de cultivo "
+    ],
+    [
+      "BOE-A-2022-19403",
+      "title5",
+      "art-15",
+      "Artículo 15. Autorización para el otorgamiento de avale"
     ]
   ],
   "uso": [
@@ -5559,6 +5565,48 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title4",
       "art-15",
       "Artículo 15. Ámbitos de inversión."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title1",
+      "art-9",
+      "Artículo 9. Medidas de reutilización."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-21",
+      "Artículo 21. Obligaciones generales de los sistemas de "
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-23",
+      "Artículo 23. Alcance general de la contribución financi"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-46",
+      "Artículo 46. Establecimiento obligatorio del sistema de"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title3",
+      "art-50",
+      "Artículo 50. Información a los consumidores, usuarios, "
+    ],
+    [
+      "BOE-A-2022-21136",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "usuario": [
@@ -6655,6 +6703,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title10",
       "art-43",
       "Artículo 43. Inspecciones y medidas cautelares."
+    ],
+    [
+      "BOE-A-2022-19912",
+      "title2",
+      "art-9",
+      "Artículo 9. Aplicación de las excepciones previstas en "
     ]
   ],
   "usando": [
@@ -6777,6 +6831,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title6",
       "art-53",
       "Artículo 53. Cambio de apellidos mediante declaración d"
+    ],
+    [
+      "BOE-A-2022-12930",
+      "title3",
+      "art-6",
+      "Artículo 6. Principios básicos de actuación."
     ]
   ],
   "usufructo": [
@@ -7511,6 +7571,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-20",
       "Artículo 20. Beneficios fiscales especiales."
+    ],
+    [
+      "BOE-A-2022-23045",
+      "title1",
+      "art-4",
+      "Artículo 4. Beneficiarios y requisitos."
     ]
   ],
   "usualmente": [
@@ -7673,6 +7739,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-54",
       "Artículo 54. Uniforme e insignias."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-31",
+      "Artículo 31. Vigilancia radiológica de los lugares de t"
     ]
   ],
   "usuaria": [
@@ -8265,6 +8337,24 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title4",
       "art-14",
       "Artículo 14. Franqueo y pago de los servicios postales."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-22131",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-16583",
+      "title1",
+      "art-7",
+      "Artículo 7. Funcionalidades del Observatorio de la Sost"
     ]
   ],
   "usufructuario": [
@@ -9089,6 +9179,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title5",
       "art-13",
       "Artículo 13. Inspecciones periódicas."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-46",
+      "Artículo 46. Establecimiento obligatorio del sistema de"
+    ],
+    [
+      "BOE-A-2022-21136",
+      "title1",
+      "art-3",
+      "Artículo 3. Cálculo del consumo habitual y trimestral p"
     ]
   ],
   "usual": [

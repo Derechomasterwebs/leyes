@@ -6339,6 +6339,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title5",
       "art-40",
       "Artículo 40. Zonas geográficas de UAS generales por raz"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-56",
+      "Artículo 56. Reducción del precio de abonos y títulos m"
     ]
   ],
   "numericos": [
@@ -13359,6 +13365,24 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-10",
       "Artículo 10. Gestión de estiércoles de la explotación."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title1",
+      "art-7",
+      "Artículo 7. Medidas de prevención."
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title4",
+      "art-22",
+      "Artículo 22. Régimen sancionador."
     ]
   ],
   "numerador": [
@@ -14311,6 +14335,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-5",
       "Artículo 5. Objeto y funciones de Enaire, E.P.E."
+    ],
+    [
+      "BOE-A-2022-12644",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "nucleares": [
@@ -16245,6 +16275,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-29",
       "Artículo 29. Cancelación por incumplimiento de la inscr"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title1",
+      "art-13",
+      "Artículo 13. Ordenación de las tramitaciones en nudos s"
     ]
   ],
   "numeral": [
@@ -16373,6 +16409,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2022-21800",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-10-1995-de-",
+      "Artículo primero. Modificación de la Ley Orgánica 10/19"
+    ],
+    [
+      "BOE-A-2022-12579",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
     ]
   ],
   "numerales": [
@@ -16447,6 +16495,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2022-21800",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-10-1995-de-",
+      "Artículo primero. Modificación de la Ley Orgánica 10/19"
+    ],
+    [
+      "BOE-A-2022-12579",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
     ]
   ],
   "nudos": [
@@ -16749,6 +16809,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-23",
       "Artículo 23. Adjudicación de la capacidad de acceso."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title1",
+      "art-13",
+      "Artículo 13. Ordenación de las tramitaciones en nudos s"
     ]
   ],
   "numericamente": [
@@ -18573,6 +18639,14 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-6",
       "Artículo 6. El Registro Autonómico de Explotaciones Agr"
+    ]
+  ],
+  "nucleido": [
+    [
+      "BOE-A-2022-21682",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ]
 };

@@ -3529,6 +3529,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-19",
       "Artículo 19. Lista de observación."
+    ],
+    [
+      "BOE-A-2022-19914",
+      "title1",
+      "art-10",
+      "Artículo 10. Puntos habilitados para los controles y pe"
+    ],
+    [
+      "BOE-A-2022-12930",
+      "title2",
+      "art-3",
+      "Artículo 3. Potestades administrativas."
     ]
   ],
   "ejercera": [
@@ -16115,6 +16127,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-41",
       "Artículo 41. Ejecución de obligaciones de hacer, no hac"
+    ],
+    [
+      "BOE-A-2022-19403",
+      "title5",
+      "art-15",
+      "Artículo 15. Autorización para el otorgamiento de avale"
     ]
   ],
   "ejercido": [
@@ -24361,6 +24379,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-27",
       "Artículo 27. Patentes, marcas, propiedad industrial, in"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title6",
+      "art-105",
+      "Artículo 105. Modificación de la Disposición adicional "
+    ],
+    [
+      "BOE-A-2022-16019",
+      "title1",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "ejemplo": [
@@ -25089,6 +25119,30 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-9",
       "Artículo 9. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-21",
+      "Artículo 21. Obligaciones generales de los sistemas de "
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-59",
+      "Artículo 59. Línea de ayudas para la compensación de lo"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2022-12509",
+      "title1",
+      "art-4",
+      "Artículo 4. Tipologías del Sello de Inclusión Social."
     ]
   ],
   "ejemplares": [
@@ -27139,6 +27193,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-8",
       "Artículo 8. Protección de datos personales."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title2",
+      "art-25",
+      "Artículo 25. Administración competente para la tramitac"
     ]
   ],
   "ejecuten": [
@@ -29557,6 +29617,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-45",
       "Artículo 45. Reducciones adicionales de la ayuda en la "
+    ],
+    [
+      "BOE-A-2022-23045",
+      "title3",
+      "art-23",
+      "Artículo 23. Condiciones específicas de acceso a la res"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title6",
+      "art-105",
+      "Artículo 105. Modificación de la Disposición adicional "
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-56",
+      "Artículo 56. Obligaciones del titular de la instalación"
     ]
   ],
   "ejecutara": [
@@ -35149,6 +35227,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-26",
       "Artículo 26. Declaración de independencia, transparenci"
+    ],
+    [
+      "BOE-A-2022-11511",
+      "title2",
+      "art-10",
+      "Artículo 10. Protocolo de pruebas."
     ]
   ],
   "ejercitados": [
@@ -35617,6 +35701,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-3",
       "Artículo 3. Contenido de la descripción."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-19403",
+      "title4",
+      "art-13",
+      "Artículo 13. Iniciativas para la promoción de la educac"
     ]
   ],
   "ejercerian": [

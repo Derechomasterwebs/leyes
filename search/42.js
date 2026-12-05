@@ -25,6 +25,12 @@ window.BOE_SEARCH_SHARDS["42"] = {
       "title1",
       "art-4",
       "Artículo 4. Refuerzo presupuestario para el Bono Social"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title1",
+      "art-9",
+      "Artículo 9. Uso de los almacenamientos subterráneos bás"
     ]
   ],
   "422b": [
@@ -39,6 +45,18 @@ window.BOE_SEARCH_SHARDS["42"] = {
       "title2",
       "art-35",
       "Artículo 35. Concesión de un suplemento de crédito en e"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-60",
+      "Artículo 60. Crédito extraordinario en el Ministerio de"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title4",
+      "art-64",
+      "Artículo 64. Concesión de créditos extraordinarios para"
     ]
   ]
 };

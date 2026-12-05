@@ -1281,6 +1281,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title4",
       "art-15",
       "Artículo 15. Ámbitos de inversión."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-47",
+      "Artículo 47. Establecimiento obligatorio del sistema de"
+    ],
+    [
+      "BOE-A-2022-12930",
+      "title4",
+      "art-8",
+      "Artículo 8. El Consejo Rector. Composición y funciones."
     ]
   ],
   "lograr": [
@@ -2559,6 +2571,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-10",
       "Artículo 10. Aplicación de estiércoles, productos ferti"
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-3",
+      "Artículo 3. Suministro de alimentos de producción propi"
     ]
   ],
   "localizacion": [
@@ -5371,6 +5389,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-7",
       "Artículo 7. Medidas ante la presencia de HLB sin presen"
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos específicos para los productos d"
     ]
   ],
   "longitudinalmente": [
@@ -6153,6 +6177,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-3",
       "Artículo 3. Clasificación de las explotaciones de ganad"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title1",
+      "art-7",
+      "Artículo 7. Medidas de prevención."
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos específicos para los productos d"
     ]
   ],
   "lonchas": [
@@ -6391,6 +6427,30 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-3",
       "Artículo 3. Elementos básicos de la imagen corporativa "
+    ],
+    [
+      "BOE-A-2022-22131",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto, titularidad y aspectos básicos de l"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title4",
+      "art-63",
+      "Artículo 63. Concesión directa de subvención a la Comun"
+    ],
+    [
+      "BOE-A-2022-12509",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición del Sello de Inclusión Social."
+    ],
+    [
+      "BOE-A-2022-12509",
+      "title3",
+      "art-11",
+      "Artículo 11. Facultades y compromisos de las personas f"
     ]
   ],
   "localizara": [
@@ -8523,6 +8583,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title3",
+      "art-50",
+      "Artículo 50. Información a los consumidores, usuarios, "
     ]
   ],
   "logistico": [
@@ -8795,6 +8861,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-22131",
+      "title1",
+      "art-3",
+      "Artículo 3. Función y alcance de la marca."
+    ],
+    [
+      "BOE-A-2022-22131",
+      "title3",
+      "art-11",
+      "Artículo 11. Valoración de la solicitud."
     ]
   ],
   "localizarse": [
@@ -9125,6 +9203,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title6",
       "art-23",
       "Artículo 23. Recursos económicos."
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "localizadas": [
@@ -9425,6 +9509,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title8",
       "art-200",
       "Artículo 200."
+    ],
+    [
+      "BOE-A-2022-21740",
+      "title3",
+      "art-26",
+      "Artículo 26. Decisión en relación con el conflicto de j"
     ]
   ],
   "logisticas": [
@@ -9601,6 +9691,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-12",
       "Artículo 12. Constitución, autorización y funcionamient"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-20",
+      "Artículo 20. Constitución, autorización y funcionamient"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-47",
+      "Artículo 47. Establecimiento obligatorio del sistema de"
     ]
   ],
   "logren": [
@@ -9651,6 +9753,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-15",
       "Artículo 15. Alcance de la contribución financiera de l"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-23",
+      "Artículo 23. Alcance general de la contribución financi"
     ]
   ],
   "loterias": [
@@ -10753,6 +10861,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title13",
       "art-275",
       "Artículo 275."
+    ],
+    [
+      "BOE-A-2022-19403",
+      "title2",
+      "art-2",
+      "Artículo 2. Establecimiento del nuevo Código de Buenas "
+    ],
+    [
+      "BOE-A-2022-19403",
+      "title2",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación y desarrollo mediante "
     ]
   ],
   "localicen": [
@@ -11571,6 +11691,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-9",
       "Artículo 9. Fabricación de productos por hospitales par"
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-3",
+      "Artículo 3. Suministro de alimentos de producción propi"
     ]
   ],
   "longitud": [
@@ -12197,6 +12329,24 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-7",
       "Artículo 7. Requisitos de bienestar animal de las explo"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title1",
+      "art-22",
+      "Artículo 22. Procedimiento de determinación de afección"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2022-19912",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos específicos para la autorización"
     ]
   ],
   "logrados": [
@@ -14909,6 +15059,14 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title4",
       "art-10",
       "Artículo 10. Proyectos de construcción e implantación."
+    ]
+  ],
+  "lopdgdd": [
+    [
+      "BOE-A-2022-12509",
+      "title4",
+      "art-16",
+      "Artículo 16. Protección de datos de carácter personal."
     ]
   ]
 };

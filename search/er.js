@@ -3051,6 +3051,18 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title2",
       "art-6",
       "Artículo 6. Medidas ante la presencia de organismos vec"
+    ],
+    [
+      "BOE-A-2022-15763",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza."
+    ],
+    [
+      "BOE-A-2022-15763",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "eran": [
@@ -3161,6 +3173,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title3",
       "art-25",
       "Artículo 25. Declaraciones de cumplimiento del diseño."
+    ],
+    [
+      "BOE-A-2022-19912",
+      "title4",
+      "art-24",
+      "Artículo 24. Régimen sancionador."
     ]
   ],
   "erupciones": [
@@ -3343,6 +3361,48 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title4",
       "art-11",
       "Artículo 11. Otros umbrales indicativos."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title4",
+      "art-82",
+      "Artículo 82. Prórroga del aplazamiento del pago de cuot"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title5",
+      "art-86",
+      "Artículo 86. Modificación del Real Decreto-ley 20/2021,"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title5",
+      "art-87",
+      "Artículo 87. Modificación del Real Decreto-ley 20/2021,"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title5",
+      "art-88",
+      "Artículo 88. Régimen de aplicación de la modificación d"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title5",
+      "art-92",
+      "Artículo 92. Modificación del Real Decreto-Ley 20/2021,"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title5",
+      "art-93",
+      "Artículo 93. Prórroga de los beneficios fiscales establ"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title5",
+      "art-97",
+      "Artículo 97. Prórroga de las medidas extraordinarias de"
     ]
   ],
   "erario": [
@@ -4315,6 +4375,24 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title4",
       "art-80",
       "Artículo 80. Exenciones en la cotización aplicables en "
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title5",
+      "art-96",
+      "Artículo 96. Prórroga de los expedientes de regulación "
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title5",
+      "art-97",
+      "Artículo 97. Prórroga de las medidas extraordinarias de"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title5",
+      "art-98",
+      "Artículo 98. Exenciones en la cotización aplicables en "
     ]
   ],
   "erigidos": [

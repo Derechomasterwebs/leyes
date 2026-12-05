@@ -8731,6 +8731,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-5",
       "Artículo 5. Condiciones generales de aplicación de las "
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title1",
+      "art-9",
+      "Artículo 9. Uso de los almacenamientos subterráneos bás"
     ]
   ],
   "facultativo": [
@@ -13231,6 +13237,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-29",
       "Artículo 29. Administración."
+    ],
+    [
+      "BOE-A-2022-21740",
+      "title2",
+      "art-11",
+      "Artículo 11. Ejercicio de las competencias del miembro "
     ]
   ],
   "faciliten": [
@@ -26585,6 +26597,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title8",
       "art-35",
       "Artículo 35. Sistema de vigilancia."
+    ],
+    [
+      "BOE-A-2022-21680",
+      "title1",
+      "art-10",
+      "Artículo 10. Alta de los sujetos obligados."
     ]
   ],
   "facilitado": [
@@ -27355,6 +27373,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-7",
       "Artículo 7. Requisitos de bienestar animal de las explo"
+    ],
+    [
+      "BOE-A-2022-12644",
+      "title3",
+      "art-10",
+      "Artículo 10. Intercambio de información financiera y an"
     ]
   ],
   "familia": [
@@ -31425,6 +31449,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-8",
       "Artículo 8. Del soporte y la conservación de los asient"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-23",
+      "Artículo 23. Alcance general de la contribución financi"
     ]
   ],
   "falsa": [
@@ -32601,6 +32631,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-6",
       "Artículo 6. Facilitar datos falsos o información incorr"
+    ],
+    [
+      "BOE-A-2022-20184",
+      "title4",
+      "art-16",
+      "Artículo 16. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2022-20184",
+      "title4",
+      "art-17",
+      "Artículo 17. Infracciones graves."
     ]
   ],
   "favorecida": [
@@ -39621,6 +39663,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "favoritismo": [
@@ -42755,6 +42803,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-31",
       "Artículo 31. Funciones de la Secretaría y Vicesecretarí"
+    ],
+    [
+      "BOE-A-2022-12927",
+      "title13",
+      "art-37",
+      "Artículo 37. Gestión, ordenación y funcionamiento del R"
     ]
   ],
   "facilitadas": [
@@ -43699,6 +43753,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-9",
       "Artículo 9. Fabricación de productos por hospitales par"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "facturacion": [
@@ -47045,6 +47105,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title6",
+      "art-105",
+      "Artículo 105. Modificación de la Disposición adicional "
+    ],
+    [
+      "BOE-A-2022-11511",
+      "title2",
+      "art-10",
+      "Artículo 10. Protocolo de pruebas."
     ]
   ],
   "farmacia": [
@@ -50995,6 +51067,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title7",
       "art-13",
       "Artículo 13. Accidentes e incidentes."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2022-15286",
+      "title1",
+      "art-6",
+      "Artículo 6. Habilitaciones de tipo y habilitación de in"
+    ],
+    [
+      "BOE-A-2022-11511",
+      "title3",
+      "art-17",
+      "Artículo 17. Responsabilidad."
     ]
   ],
   "facilitados": [
@@ -51753,6 +51843,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-5",
       "Artículo 5. Funciones del registro central."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-17",
+      "Artículo 17. Obligaciones generales del productor del p"
     ]
   ],
   "fallado": [
@@ -53513,6 +53609,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-43",
       "Artículo 43. Petición de limitación estando pendiente u"
+    ],
+    [
+      "BOE-A-2022-22131",
+      "title4",
+      "art-19",
+      "Artículo 19. Incumplimiento de las obligaciones y condi"
     ]
   ],
   "facilitan": [
@@ -54271,6 +54373,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title10",
       "art-105",
       "Artículo 105. Procedimiento."
+    ],
+    [
+      "BOE-A-2022-21740",
+      "title3",
+      "art-25",
+      "Artículo 25. Respuesta a la solicitud de contacto recib"
     ]
   ],
   "facilitarlo": [
@@ -56801,6 +56909,48 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title7",
       "art-30",
       "Artículo 30. Investigaciones clínicas realizadas para d"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title1",
+      "art-11",
+      "Artículo 11. Medidas para la promoción del reciclado de"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-12",
+      "Artículo 12. Diseño del producto, requisitos y condicio"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-13",
+      "Artículo 13. Obligaciones de marcado y de información."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-31",
+      "Artículo 31. Obligaciones de los consumidores."
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-10",
+      "Artículo 10. Zonas de degustación en el comercio al por"
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-18",
+      "Artículo 18. Empleo de recipientes reutilizables aptos "
     ]
   ],
   "fabricadas": [
@@ -58441,6 +58591,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-5",
       "Artículo 5. Condiciones generales de aplicación de las "
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title1",
+      "art-9",
+      "Artículo 9. Uso de los almacenamientos subterráneos bás"
     ]
   ],
   "farmacologico": [
@@ -58807,6 +58963,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-22",
       "Artículo 22. Capacidad disponible en nudos reservados a"
+    ],
+    [
+      "BOE-A-2022-14057",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos para la instalación y funcionami"
     ]
   ],
   "fabrique": [
@@ -60723,6 +60885,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-5",
       "Artículo 5. Condiciones generales de aplicación de las "
+    ],
+    [
+      "BOE-A-2022-12927",
+      "title3",
+      "art-8",
+      "Artículo 8. Servicios extraordinarios."
     ]
   ],
   "favorecedores": [
@@ -60973,6 +61141,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-5",
       "Artículo 5. Declaración de las inversiones extranjeras "
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-47",
+      "Artículo 47. Exámenes de salud periódicos."
     ]
   ],
   "facilitarlos": [
@@ -61789,6 +61963,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2022-14057",
+      "title1",
+      "art-7",
+      "Artículo 7. Conservación y acceso a las grabaciones del"
     ]
   ],
   "faene": [
@@ -62991,6 +63171,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title12",
       "art-109",
       "Artículo 109. Prueba de aptitud."
+    ],
+    [
+      "BOE-A-2022-20184",
+      "title3",
+      "art-12",
+      "Artículo 12. Notificación de transacciones sospechosas,"
     ]
   ],
   "familiarizarse": [
@@ -63867,6 +64053,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-6",
       "Artículo 6. Animales subvencionables y requisitos."
+    ],
+    [
+      "BOE-A-2022-14057",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos para la instalación y funcionami"
     ]
   ],
   "favorecieren": [
@@ -64227,6 +64419,14 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title7",
       "art-35",
       "Artículo 35. Contenido de la receta veterinaria."
+    ]
+  ],
+  "fausilla": [
+    [
+      "BOE-A-2022-16019",
+      "title1",
+      "art-1",
+      "Artículo 1."
     ]
   ]
 };

@@ -5761,6 +5761,42 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-14",
       "Artículo 14. Requisitos específicos de la solicitud par"
+    ],
+    [
+      "BOE-A-2022-15760",
+      "title4",
+      "art-27",
+      "Artículo 27. Acta de la sesión."
+    ],
+    [
+      "BOE-A-2022-14057",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos para la instalación y funcionami"
+    ],
+    [
+      "BOE-A-2022-14057",
+      "title1",
+      "art-5",
+      "Artículo 5. Procedimiento normalizado de trabajo."
+    ],
+    [
+      "BOE-A-2022-14057",
+      "title1",
+      "art-7",
+      "Artículo 7. Conservación y acceso a las grabaciones del"
+    ],
+    [
+      "BOE-A-2022-14057",
+      "title1",
+      "art-10",
+      "Artículo 10. Derecho de uso de las grabaciones."
+    ],
+    [
+      "BOE-A-2022-12927",
+      "title8",
+      "art-16",
+      "Artículo 16. Autorizaciones especiales de uso de espaci"
     ]
   ],
   "gravemente": [
@@ -7433,6 +7469,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-80",
       "Artículo 80. Sanciones y criterios de graduación."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title4",
+      "art-63",
+      "Artículo 63. Concesión directa de subvención a la Comun"
+    ],
+    [
+      "BOE-A-2022-20184",
+      "title4",
+      "art-21",
+      "Artículo 21. Graduación de las sanciones."
     ]
   ],
   "gratuito": [
@@ -8709,6 +8757,30 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-43",
       "Artículo 43. Canal presencial o digital alternativo."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-50",
+      "Artículo 50. Especialidades en la gestión de las ayudas"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-53",
+      "Artículo 53. Reducción del precio de los títulos multiv"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-55",
+      "Artículo 55. Obligación de servicio público Alicante-Mu"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-56",
+      "Artículo 56. Reducción del precio de abonos y títulos m"
     ]
   ],
   "gratuita": [
@@ -9859,6 +9931,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-9",
       "Art. 9. Prácticas permitidas."
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos específicos para los productos d"
     ]
   ],
   "gradual": [
@@ -11109,6 +11187,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-42",
       "Artículo 42. Servicios de videovigilancia."
+    ],
+    [
+      "BOE-A-2022-14057",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos para la instalación y funcionami"
+    ],
+    [
+      "BOE-A-2022-14057",
+      "title1",
+      "art-5",
+      "Artículo 5. Procedimiento normalizado de trabajo."
     ]
   ],
   "grabacion": [
@@ -11741,6 +11831,42 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-14",
       "Artículo 14. Requisitos específicos de la solicitud par"
+    ],
+    [
+      "BOE-A-2022-15760",
+      "title4",
+      "art-27",
+      "Artículo 27. Acta de la sesión."
+    ],
+    [
+      "BOE-A-2022-14057",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-14057",
+      "title1",
+      "art-3",
+      "Artículo 3. Sistema de Videovigilancia del Bienestar de"
+    ],
+    [
+      "BOE-A-2022-14057",
+      "title1",
+      "art-5",
+      "Artículo 5. Procedimiento normalizado de trabajo."
+    ],
+    [
+      "BOE-A-2022-14057",
+      "title1",
+      "art-7",
+      "Artículo 7. Conservación y acceso a las grabaciones del"
+    ],
+    [
+      "BOE-A-2022-14057",
+      "title1",
+      "art-8",
+      "Artículo 8. Control oficial del cumplimiento de la norm"
     ]
   ],
   "graduado": [
@@ -15573,6 +15699,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-10",
       "Artículo 10. Actas."
+    ],
+    [
+      "BOE-A-2022-15760",
+      "title4",
+      "art-27",
+      "Artículo 27. Acta de la sesión."
     ]
   ],
   "graduaciones": [
@@ -18685,6 +18817,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-120",
       "Artículo 120. Medidas de seguridad concretas."
+    ],
+    [
+      "BOE-A-2022-14057",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos para la instalación y funcionami"
     ]
   ],
   "gracias": [
@@ -19355,6 +19493,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title1",
+      "art-7",
+      "Artículo 7. Medidas de prevención."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title1",
+      "art-9",
+      "Artículo 9. Medidas de reutilización."
     ]
   ],
   "gracia": [
@@ -19749,6 +19905,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-1",
       "Artículo 1. Naturaleza y objeto."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title2",
+      "art-24",
+      "Artículo 24. Ayuda extraordinaria y temporal para sufra"
     ]
   ],
   "gratuitas": [
@@ -20123,6 +20285,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-2",
       "Artículo 2. Solicitudes de asignación gratuita de derec"
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-10",
+      "Artículo 10. Zonas de degustación en el comercio al por"
     ]
   ],
   "graficos": [
@@ -20281,6 +20449,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-3",
       "Artículo 3. Elementos básicos de la imagen corporativa "
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-17",
+      "Artículo 17. Alimentos con defectos que no afectan a la"
     ]
   ],
   "gratuitos": [
@@ -21793,6 +21967,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title7",
       "art-30",
       "Artículo 30. Investigaciones clínicas realizadas para d"
+    ],
+    [
+      "BOE-A-2022-19403",
+      "title2",
+      "art-5",
+      "Artículo 5. Formalización de las operaciones de novació"
     ]
   ],
   "grabados": [
@@ -23387,6 +23567,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-12",
       "Artículo 12. Prueba del ejercicio de la actividad."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-56",
+      "Artículo 56. Reducción del precio de abonos y títulos m"
     ]
   ],
   "gravado": [
@@ -24887,6 +25073,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-14",
       "Artículo 14. Incumplimiento y reintegro."
+    ],
+    [
+      "BOE-A-2022-20184",
+      "title4",
+      "art-21",
+      "Artículo 21. Graduación de las sanciones."
     ]
   ],
   "grabado": [
@@ -26375,6 +26567,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-8",
       "Artículo 8. Convocatoria, instrucción, resolución y pag"
+    ],
+    [
+      "BOE-A-2022-12509",
+      "title3",
+      "art-11",
+      "Artículo 11. Facultades y compromisos de las personas f"
     ]
   ],
   "grande": [
@@ -27013,6 +27211,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title7",
       "art-66",
       "Artículo 66. Circuito cerrado de televisión."
+    ],
+    [
+      "BOE-A-2022-14057",
+      "title1",
+      "art-3",
+      "Artículo 3. Sistema de Videovigilancia del Bienestar de"
     ]
   ],
   "gruas": [
@@ -27409,6 +27613,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-16",
       "Artículo 16. Capitalidad y circunscripción de los Regis"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-33",
+      "Artículo 33. Ayudas a los servicios de transporte marít"
     ]
   ],
   "graduando": [
@@ -28267,6 +28477,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-80",
       "Art. 80. Definiciones."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "grafia": [

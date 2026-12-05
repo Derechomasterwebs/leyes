@@ -87,6 +87,12 @@ window.BOE_SEARCH_SHARDS["41"] = {
       "title3",
       "art-16",
       "Artículo 16. Ampliación temporal de la ayuda extraordin"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title2",
+      "art-28",
+      "Artículo 28. Crédito extraordinario en el Ministerio de"
     ]
   ],
   "415b": [
@@ -131,6 +137,12 @@ window.BOE_SEARCH_SHARDS["41"] = {
       "title1",
       "art-6",
       "Artículo 6. Financiación."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title2",
+      "art-31",
+      "Artículo 31. Créditos extraordinarios en el Ministerio "
     ]
   ],
   "412m": [
@@ -169,6 +181,12 @@ window.BOE_SEARCH_SHARDS["41"] = {
       "title3",
       "art-19",
       "Artículo 19. Financiación de la ayuda extraordinaria po"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title2",
+      "art-31",
+      "Artículo 31. Créditos extraordinarios en el Ministerio "
     ]
   ],
   "41a": [

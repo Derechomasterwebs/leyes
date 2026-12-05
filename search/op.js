@@ -2941,6 +2941,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title6",
       "art-50",
       "Artículo 50. Cancelación y suspensión de la inscripción"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-23",
+      "Artículo 23. Información y formación."
+    ],
+    [
+      "BOE-A-2022-11511",
+      "title2",
+      "art-10",
+      "Artículo 10. Protocolo de pruebas."
     ]
   ],
   "optimas": [
@@ -3545,6 +3557,96 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title1",
+      "art-7",
+      "Artículo 7. Medidas de prevención."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title3",
+      "art-6",
+      "Artículo 6. Principios generales."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title4",
+      "art-9",
+      "Artículo 9. Restricciones de dosis."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-17",
+      "Artículo 17. Principios de protección ocupacional de lo"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-18",
+      "Artículo 18. Evaluación y clasificación de zonas."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-19",
+      "Artículo 19. Medidas en los lugares de trabajo."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-28",
+      "Artículo 28. Funciones del Servicio o Unidad Técnica de"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-30",
+      "Artículo 30. Disposiciones específicas para los Servici"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title7",
+      "art-67",
+      "Artículo 67. Principios generales."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title8",
+      "art-71",
+      "Artículo 71. Optimización de la protección."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title8",
+      "art-75",
+      "Artículo 75. Obligaciones del titular."
+    ],
+    [
+      "BOE-A-2022-21136",
+      "title1",
+      "art-3",
+      "Artículo 3. Cálculo del consumo habitual y trimestral p"
+    ],
+    [
+      "BOE-A-2022-12927",
+      "title4",
+      "art-9",
+      "Artículo 9. Aspectos generales del servicio automovilís"
     ]
   ],
   "operen": [
@@ -9505,6 +9607,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title3",
+      "art-49",
+      "Artículo 49. Información a las administraciones pública"
+    ],
+    [
+      "BOE-A-2022-19912",
+      "title2",
+      "art-17",
+      "Artículo 17. Condiciones de los operadores que manejen "
     ]
   ],
   "operador": [
@@ -19227,6 +19341,24 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-4",
       "Artículo 4. Cuantías de las becas y ayudas al estudio d"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title1",
+      "art-7",
+      "Artículo 7. Medidas de prevención."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-19",
+      "Artículo 19. Constitución, comunicación y funcionamient"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-26",
+      "Artículo 26. Garantías financieras de los sistemas cole"
     ]
   ],
   "opta": [
@@ -20413,6 +20545,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-4",
       "Artículo 4. Bachillerato."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-25",
+      "Artículo 25. Garantías financieras de los sistemas indi"
     ]
   ],
   "opiniones": [
@@ -20991,6 +21129,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-24",
       "Artículo 24. Informe anual de supervisión de la contrat"
+    ],
+    [
+      "BOE-A-2022-15760",
+      "title3",
+      "art-8",
+      "Artículo 8. Derechos y deberes relativos al desarrollo "
     ]
   ],
   "oportunidad": [
@@ -24191,6 +24335,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-49",
       "Artículo 49. Oposición para el ingreso en el Cuerpo de "
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title6",
+      "art-105",
+      "Artículo 105. Modificación de la Disposición adicional "
     ]
   ],
   "operaran": [
@@ -26611,6 +26761,30 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-12",
       "Artículo 12. Objeto de control y vigilancia."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-56",
+      "Artículo 56. Obligaciones del titular de la instalación"
+    ],
+    [
+      "BOE-A-2022-19912",
+      "title2",
+      "art-5",
+      "Artículo 5. Autorización de los transportistas."
+    ],
+    [
+      "BOE-A-2022-15286",
+      "title1",
+      "art-3",
+      "Artículo 3. Licencia de mecánico de a bordo."
+    ],
+    [
+      "BOE-A-2022-15286",
+      "title1",
+      "art-4",
+      "Artículo 4. Experiencia."
     ]
   ],
   "operativas": [
@@ -28117,6 +28291,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-31",
       "Artículo 31. Autorizaciones de vuelo."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-33",
+      "Artículo 33. Ayudas a los servicios de transporte marít"
     ]
   ],
   "opcionalmente": [
@@ -28921,6 +29101,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-21",
       "Artículo 21. Apoyo a los procesos de recolocación."
+    ],
+    [
+      "BOE-A-2022-21740",
+      "title2",
+      "art-11",
+      "Artículo 11. Ejercicio de las competencias del miembro "
     ]
   ],
   "optase": [
@@ -31763,6 +31949,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "articulo-decimo-modificacion-de-la-instruccion-tecnica-compl",
       "Artículo décimo. Modificación de la instrucción técnica"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-33",
+      "Artículo 33. Ayudas a los servicios de transporte marít"
+    ],
+    [
+      "BOE-A-2022-19912",
+      "title3",
+      "art-18",
+      "Artículo 18. Puntos de salida de la Unión Europea."
     ]
   ],
   "operadora": [
@@ -32231,6 +32429,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "articulo-cuarenta-y-uno",
       "Artículo cuarenta y uno."
+    ],
+    [
+      "BOE-A-2022-19403",
+      "title2",
+      "art-4",
+      "Artículo 4. Sujeción al Código de Buenas Prácticas."
     ]
   ],
   "opondra": [
@@ -32339,6 +32543,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-19",
       "Artículo 19. Suministro de información sobre la protecc"
+    ],
+    [
+      "BOE-A-2022-15286",
+      "title1",
+      "art-3",
+      "Artículo 3. Licencia de mecánico de a bordo."
     ]
   ],
   "opis": [
@@ -32751,6 +32961,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-42",
       "Artículo 42. Expediente laboral personalizado único."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title6",
+      "art-61",
+      "Artículo 61. Responsabilidades."
     ]
   ],
   "opusieron": [
@@ -34537,6 +34753,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-37",
       "Artículo 37. Requisitos para el ejercicio de la activid"
+    ],
+    [
+      "BOE-A-2022-14057",
+      "title1",
+      "art-6",
+      "Artículo 6. Medidas a adoptar ante incumplimientos dete"
     ]
   ],
   "opinar": [
@@ -35255,6 +35477,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-5",
       "Artículo 5. Procedimientos en medicina nuclear."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title7",
+      "art-67",
+      "Artículo 67. Principios generales."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title8",
+      "art-73",
+      "Artículo 73. Principios generales."
     ]
   ],
   "optometrista": [
@@ -35293,6 +35527,14 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-26",
       "Artículo 26. Incidencia tipo O."
+    ]
+  ],
+  "optimizara": [
+    [
+      "BOE-A-2022-21682",
+      "title3",
+      "art-6",
+      "Artículo 6. Principios generales."
     ]
   ]
 };

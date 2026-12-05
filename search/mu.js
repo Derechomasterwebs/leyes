@@ -8835,6 +8835,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-20",
       "Artículo 20. Obras y mejoras a cargo del arrendatario."
+    ],
+    [
+      "BOE-A-2022-19912",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos específicos para la autorización"
+    ],
+    [
+      "BOE-A-2022-19912",
+      "title2",
+      "art-15",
+      "Artículo 15. Obligaciones de los organizadores."
     ]
   ],
   "muladares": [
@@ -9983,6 +9995,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-32",
       "Artículo 32. Requisitos para la expedición de las autor"
+    ],
+    [
+      "BOE-A-2022-16583",
+      "title1",
+      "art-7",
+      "Artículo 7. Funcionalidades del Observatorio de la Sost"
     ]
   ],
   "multidisciplinar": [
@@ -15073,6 +15091,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-80",
       "Artículo 80. Sanciones y criterios de graduación."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title4",
+      "art-7",
+      "Artículo 7. Justificación de las prácticas."
     ]
   ],
   "muerte": [
@@ -25195,6 +25219,30 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-7",
       "Artículo 7. La Dirección."
+    ],
+    [
+      "BOE-A-2022-19918",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones de las Oficinas de Transferencia "
+    ],
+    [
+      "BOE-A-2022-16583",
+      "title1",
+      "art-7",
+      "Artículo 7. Funcionalidades del Observatorio de la Sost"
+    ],
+    [
+      "BOE-A-2022-16198",
+      "title1",
+      "art-8",
+      "Artículo 8. Dirección General de Estadísticas de la Pob"
+    ],
+    [
+      "BOE-A-2022-16198",
+      "title1",
+      "art-10",
+      "Artículo 10. Funciones de las demás unidades de la estr"
     ]
   ],
   "multiplex": [
@@ -29321,6 +29369,42 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-55",
+      "Artículo 55. Obligación de servicio público Alicante-Mu"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-56",
+      "Artículo 56. Reducción del precio de abonos y títulos m"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title5",
+      "art-94",
+      "Artículo 94. Beneficios fiscales."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title5",
+      "art-95",
+      "Artículo 95. Reducciones fiscales especiales para las a"
+    ],
+    [
+      "BOE-A-2022-16019",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-2022-12492",
+      "title1",
+      "articulo-unico-modificacion-del-real-decreto-165-2008-de-8-d",
+      "Artículo único. Modificación del Real Decreto 165/2008,"
     ]
   ],
   "musical": [
@@ -32609,6 +32693,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-9",
       "Artículo 9. Garantía."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "multiplicadores": [
@@ -35779,6 +35869,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-52",
       "Artículo 52. Penalizaciones por incumplimiento de los r"
+    ],
+    [
+      "BOE-A-2022-23045",
+      "title2",
+      "art-17",
+      "Artículo 17. Convergencia."
     ]
   ],
   "mutandis": [
@@ -36135,6 +36231,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-52",
       "Artículo 52. Penalizaciones por incumplimiento de los r"
+    ],
+    [
+      "BOE-A-2022-23045",
+      "title2",
+      "art-17",
+      "Artículo 17. Convergencia."
     ]
   ],
   "muestrear": [
@@ -36477,6 +36579,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-4",
       "Artículo 4. Línea de ayudas directas a empresas y profe"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-38",
+      "Artículo 38. Objeto, ámbito de aplicación y régimen jur"
     ]
   ],
   "multimodales": [
@@ -36521,6 +36629,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-63",
       "Artículo 63. Régimen transitorio."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-44",
+      "Artículo 44. Beneficiarios."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-56",
+      "Artículo 56. Reducción del precio de abonos y títulos m"
     ]
   ],
   "multiviaje": [
@@ -36679,6 +36805,48 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-8",
       "Artículo 8. Creación de títulos multiviaje y bonificaci"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-44",
+      "Artículo 44. Beneficiarios."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-46",
+      "Artículo 46. Gestión de las ayudas."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-49",
+      "Artículo 49. Compatibilidad de las medidas de apoyo."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-50",
+      "Artículo 50. Especialidades en la gestión de las ayudas"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-53",
+      "Artículo 53. Reducción del precio de los títulos multiv"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-55",
+      "Artículo 55. Obligación de servicio público Alicante-Mu"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-56",
+      "Artículo 56. Reducción del precio de abonos y títulos m"
     ]
   ],
   "multinacional": [
@@ -37355,6 +37523,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-70",
       "Artículo 70. Muestreo, laboratorios y métodos de anális"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-29",
+      "Artículo 29. Obligaciones de los sistemas de responsabi"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-36",
+      "Artículo 36. Obligaciones de los sistemas de responsabi"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-42",
+      "Artículo 42. Obligaciones de los sistemas de responsabi"
     ]
   ],
   "mudas": [
@@ -37551,6 +37737,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito objetivo de aplicación."
+    ],
+    [
+      "BOE-A-2022-19914",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "mutacion": [
@@ -39709,6 +39901,14 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-6",
       "Artículo 6. Multirrepresentación."
+    ]
+  ],
+  "muela": [
+    [
+      "BOE-A-2022-16019",
+      "title1",
+      "art-1",
+      "Artículo 1."
     ]
   ]
 };

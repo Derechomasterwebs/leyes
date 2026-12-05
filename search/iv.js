@@ -547,6 +547,12 @@ window.BOE_SEARCH_SHARDS["iv"] = {
       "title4",
       "art-8",
       "Artículo 8. Documentos de circulación del tabaco crudo."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title5",
+      "art-97",
+      "Artículo 97. Prórroga de las medidas extraordinarias de"
     ]
   ],
   "ive": [

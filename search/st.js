@@ -215,6 +215,12 @@ window.BOE_SEARCH_SHARDS["st"] = {
       "title6",
       "art-88",
       "Artículo 88. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-33",
+      "Artículo 33. Ayudas a los servicios de transporte marít"
     ]
   ],
   "stock": [
@@ -301,6 +307,12 @@ window.BOE_SEARCH_SHARDS["st"] = {
       "title1",
       "art-5-bis",
       "Artículo 5 bis. Mecanismo de optimización."
+    ],
+    [
+      "BOE-A-2022-20184",
+      "title4",
+      "art-17",
+      "Artículo 17. Infracciones graves."
     ]
   ],
   "statu": [

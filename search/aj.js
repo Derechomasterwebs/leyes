@@ -6589,6 +6589,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto, naturaleza y régimen jurídico."
+    ],
+    [
+      "BOE-A-2022-12927",
+      "title9",
+      "art-19",
+      "Artículo 19. El Consejo Rector."
     ]
   ],
   "ajustes": [
@@ -9181,6 +9187,24 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title1",
       "art-9",
       "Artículo 9. Comunicación Nacional de España e Informe b"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title1",
+      "art-8",
+      "Artículo 8. Objetivos de reutilización."
+    ],
+    [
+      "BOE-A-2022-14058",
+      "title3",
+      "art-15",
+      "Artículo 15. Finalización."
+    ],
+    [
+      "BOE-A-2022-12509",
+      "title3",
+      "art-11",
+      "Artículo 11. Facultades y compromisos de las personas f"
     ]
   ],
   "ajustados": [
@@ -12907,6 +12931,24 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title1",
       "articulo-unico-presentacion-de-nuevas-coberturas-para-la-exe",
       "Artículo único. Presentación de nuevas coberturas para "
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title8",
+      "art-76",
+      "Artículo 76. Estimación del promedio anual de la concen"
+    ],
+    [
+      "BOE-A-2022-16583",
+      "title1",
+      "art-6",
+      "Artículo 6. Creación del Observatorio de la Sostenibili"
+    ],
+    [
+      "BOE-A-2022-14058",
+      "title3",
+      "art-13",
+      "Artículo 13. Inicio del procedimiento de queja."
     ]
   ],
   "ajuar": [

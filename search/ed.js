@@ -8191,6 +8191,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-23",
       "Artículo 23. Material didáctico respetuoso con la diver"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title4",
+      "art-13",
+      "Artículo 13. Límite de dosis para personas en formación"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-53",
+      "Artículo 53. Protección para personas en formación y es"
     ]
   ],
   "edificio": [
@@ -10983,6 +10995,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-14",
       "Artículo 14. Requisitos específicos de la solicitud par"
+    ],
+    [
+      "BOE-A-2022-12927",
+      "title9",
+      "art-24",
+      "Artículo 24. Secretaría General."
     ]
   ],
   "editor": [
@@ -13667,6 +13685,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-34",
       "Artículo 34. Instituto de la Juventud O.A."
+    ],
+    [
+      "BOE-A-2022-16019",
+      "title1",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "edu": [

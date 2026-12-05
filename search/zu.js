@@ -103,6 +103,18 @@ window.BOE_SEARCH_SHARDS["zu"] = {
       "title6",
       "art-69",
       "Artículo 69. Tipos impositivos reducidos."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-47",
+      "Artículo 47. Establecimiento obligatorio del sistema de"
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-4",
+      "Artículo 4. Requisitos de temperatura de los productos "
     ]
   ],
   "zumo": [

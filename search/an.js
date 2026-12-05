@@ -7737,6 +7737,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-10",
       "Artículo 10. De la Gerencia del Centro Nacional de Dosi"
+    ],
+    [
+      "BOE-A-2022-12927",
+      "title9",
+      "art-22",
+      "Artículo 22. Funciones."
+    ],
+    [
+      "BOE-A-2022-12927",
+      "title9",
+      "art-26",
+      "Artículo 26. Subdirección General de Gestión Económica."
     ]
   ],
   "anuales": [
@@ -17285,6 +17297,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-7",
       "Artículo 7. Medidas ante la presencia de HLB sin presen"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-23",
+      "Artículo 23. Alcance general de la contribución financi"
+    ],
+    [
+      "BOE-A-2022-22131",
+      "title4",
+      "art-16",
+      "Artículo 16. Obligaciones del licenciatario."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title1",
+      "art-22",
+      "Artículo 22. Procedimiento de determinación de afección"
     ]
   ],
   "anticipar": [
@@ -22583,6 +22613,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title7",
       "art-32",
       "Artículo 32. Receta veterinaria."
+    ],
+    [
+      "BOE-A-2022-15286",
+      "title1",
+      "art-8",
+      "Artículo 8. Disminución de la aptitud física y uso de s"
     ]
   ],
   "anuncio": [
@@ -30673,6 +30709,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-9",
       "Artículo 9. Concepto de modificación."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title1",
+      "art-11",
+      "Artículo 11. Medidas para la promoción del reciclado de"
     ]
   ],
   "anulabilidad": [
@@ -31251,6 +31293,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-4",
       "Artículo 4. Responsabilidades en materia de formación, "
+    ],
+    [
+      "BOE-A-2022-15286",
+      "title1",
+      "art-4",
+      "Artículo 4. Experiencia."
     ]
   ],
   "anualidades": [
@@ -36305,6 +36353,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "articulo-unico-modificacion-del-real-decreto-347-2019-de-17-",
       "Artículo único. Modificación del Real Decreto 347/2019,"
+    ],
+    [
+      "BOE-A-2022-17101",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-28-1990-de-26-de-dicie",
+      "Artículo único. Modificación de la Ley 28/1990, de 26 d"
     ]
   ],
   "andenes": [
@@ -45123,6 +45177,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title7",
       "art-35",
       "Artículo 35. Contenido de la receta veterinaria."
+    ],
+    [
+      "BOE-A-2022-15286",
+      "title1",
+      "art-6",
+      "Artículo 6. Habilitaciones de tipo y habilitación de in"
     ]
   ],
   "anejas": [
@@ -46697,6 +46757,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-5",
       "Artículo 5. Declaración de las inversiones extranjeras "
+    ],
+    [
+      "BOE-A-2022-14058",
+      "title2",
+      "art-11",
+      "Artículo 11. Finalización de las propuestas y sugerenci"
     ]
   ],
   "antieconomica": [
@@ -48693,6 +48759,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-33",
       "Artículo 33. Selección de contratista y adjudicación de"
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-14",
+      "Artículo 14. Acceso de animales a los establecimientos "
+    ],
+    [
+      "BOE-A-2022-15286",
+      "title1",
+      "art-4",
+      "Artículo 4. Experiencia."
+    ],
+    [
+      "BOE-A-2022-15286",
+      "title1",
+      "art-6",
+      "Artículo 6. Habilitaciones de tipo y habilitación de in"
     ]
   ],
   "anadirse": [
@@ -49891,6 +49975,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-7",
       "Artículo 7. Medidas ante la presencia de HLB sin presen"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-20",
+      "Artículo 20. Constitución, autorización y funcionamient"
     ]
   ],
   "antiguedades": [
@@ -50509,6 +50599,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-18",
       "Artículo 18. Anticipos de pagos."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-54",
+      "Artículo 54. Liquidación a los concesionarios de servic"
     ]
   ],
   "anticipadas": [
@@ -50929,6 +51025,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-14",
       "Artículo 14. Instrucción del procedimiento de concesión"
+    ],
+    [
+      "BOE-A-2022-14058",
+      "title3",
+      "art-16",
+      "Artículo 16. Informe del análisis de las quejas."
     ]
   ],
   "anadidos": [
@@ -51905,6 +52007,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-17",
       "Artículo 17. Ajuste por el Impuesto sobre los Gases Flu"
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos específicos para los productos d"
     ]
   ],
   "anadirla": [
@@ -52305,6 +52413,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-23",
       "Artículo 23. Actuaciones generales ante incidencias."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-54",
+      "Artículo 54. Liquidación a los concesionarios de servic"
+    ],
+    [
+      "BOE-A-2022-12927",
+      "title9",
+      "art-26",
+      "Artículo 26. Subdirección General de Gestión Económica."
     ]
   ],
   "angulo": [
@@ -53245,6 +53365,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-7",
       "Artículo 7. Obligaciones contables."
+    ],
+    [
+      "BOE-A-2022-19912",
+      "title2",
+      "art-16",
+      "Artículo 16. Obligaciones de otros operadores."
     ]
   ],
   "anotada": [
@@ -53349,6 +53475,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-3",
       "Artículo 3. Infracciones en materia de protección al co"
+    ],
+    [
+      "BOE-A-2022-15286",
+      "title1",
+      "art-3",
+      "Artículo 3. Licencia de mecánico de a bordo."
     ]
   ],
   "antiguos": [
@@ -56653,6 +56785,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-31",
       "Artículo 31. La Estrategia Nacional de Contratación Púb"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-47",
+      "Artículo 47. Establecimiento obligatorio del sistema de"
     ]
   ],
   "antarticas": [
@@ -57645,6 +57783,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title17",
       "art-26-10",
       "Artículo 26. Masas de agua para las que se prorroga el "
+    ],
+    [
+      "BOE-A-2022-16019",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "anomalas": [
@@ -58953,6 +59097,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-46",
       "Artículo 46."
+    ],
+    [
+      "BOE-A-2022-19403",
+      "title3",
+      "art-10",
+      "Artículo 10. Modificación del Real Decreto-ley 6/2012, "
     ]
   ],
   "antieconomicos": [
@@ -59481,6 +59631,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-64",
       "Artículo 64. Intercambio de información."
+    ],
+    [
+      "BOE-A-2022-19912",
+      "title2",
+      "art-16",
+      "Artículo 16. Obligaciones de otros operadores."
     ]
   ],
   "analcoholica": [
@@ -59871,6 +60027,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-55",
+      "Artículo 55. Obligación de servicio público Alicante-Mu"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-56",
+      "Artículo 56. Reducción del precio de abonos y títulos m"
     ]
   ],
   "anclajes": [
@@ -60733,6 +60901,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-13",
       "Artículo 13. Obligaciones generales de los sistemas de "
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-21",
+      "Artículo 21. Obligaciones generales de los sistemas de "
     ]
   ],
   "anillas": [
@@ -62681,6 +62855,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title7",
       "art-30",
       "Artículo 30. Publicidad de los expedientes."
+    ],
+    [
+      "BOE-A-2022-14058",
+      "title1",
+      "art-6",
+      "Artículo 6. Causas de inadmisión."
     ]
   ],
   "anidacion": [
@@ -64285,6 +64465,30 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-21136",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-21136",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-21136",
+      "title1",
+      "art-3",
+      "Artículo 3. Cálculo del consumo habitual y trimestral p"
+    ],
+    [
+      "BOE-A-2022-21136",
+      "title1",
+      "art-4",
+      "Artículo 4. Controles y actuaciones."
     ]
   ],
   "antropizacion": [
@@ -64469,6 +64673,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-14057",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "anteponiendo": [
@@ -66219,6 +66429,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-10",
       "Artículo 10. Grupo de Trabajo de Consejeros del Interio"
+    ],
+    [
+      "BOE-A-2022-21740",
+      "title2",
+      "art-15",
+      "Artículo 15. Funciones del corresponsal nacional para a"
+    ],
+    [
+      "BOE-A-2022-21740",
+      "title2",
+      "art-22",
+      "Artículo 22. Transmisión de información a Eurojust."
     ]
   ],
   "anticipara": [
@@ -66667,6 +66889,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-11",
       "Artículo 11. Denominación."
+    ],
+    [
+      "BOE-A-2022-19914",
+      "title1",
+      "art-8",
+      "Artículo 8. Resultado de las actuaciones de control."
     ]
   ],
   "anularen": [
@@ -66949,6 +67177,46 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-38",
       "Artículo 38. Red de distribución."
+    ]
+  ],
+  "anaqueles": [
+    [
+      "BOE-A-2022-22690",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "anisakis": [
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos específicos para los productos d"
+    ]
+  ],
+  "anguilas": [
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos específicos para los productos d"
+    ]
+  ],
+  "antebrazos": [
+    [
+      "BOE-A-2022-21682",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ]
+  ],
+  "antibiotico": [
+    [
+      "BOE-A-2022-21136",
+      "title1",
+      "art-3",
+      "Artículo 3. Cálculo del consumo habitual y trimestral p"
     ]
   ]
 };

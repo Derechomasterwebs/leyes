@@ -186,5 +186,13 @@ window.BOE_SEARCH_SHARDS["vl"] = {
       "art-42",
       "Artículo 42. Zonas geográficas de UAS generales por raz"
     ]
+  ],
+  "vlsfo": [
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-33",
+      "Artículo 33. Ayudas a los servicios de transporte marít"
+    ]
   ]
 };

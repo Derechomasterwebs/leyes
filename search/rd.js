@@ -826,5 +826,19 @@ window.BOE_SEARCH_SHARDS["rd"] = {
       "art-8",
       "Artículo 8. Equipo investigador."
     ]
+  ],
+  "rdl": [
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-37",
+      "Artículo 37. Crédito extraordinario en el Ministerio de"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-52",
+      "Artículo 52. Crédito extraordinario para la financiació"
+    ]
   ]
 };

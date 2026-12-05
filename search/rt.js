@@ -297,6 +297,12 @@ window.BOE_SEARCH_SHARDS["rt"] = {
       "title5",
       "art-49",
       "Artículo 49. Asunción por el Estado de Deuda del Ente P"
+    ],
+    [
+      "BOE-A-2022-15763",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición."
     ]
   ],
   "rtc": [

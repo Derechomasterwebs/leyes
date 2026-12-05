@@ -481,6 +481,108 @@ window.BOE_SEARCH_SHARDS["io"] = {
       "title3",
       "art-9",
       "Artículo 9. Del Centro Nacional de Dosimetría del INGES"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title1",
+      "articulo-unico-aprobacion-del-reglamento",
+      "Artículo único. Aprobación del reglamento."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title3",
+      "art-6",
+      "Artículo 6. Principios generales."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title4",
+      "art-7",
+      "Artículo 7. Justificación de las prácticas."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title4",
+      "art-8",
+      "Artículo 8. Prohibiciones y requisitos especiales."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-19",
+      "Artículo 19. Medidas en los lugares de trabajo."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-23",
+      "Artículo 23. Información y formación."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-29",
+      "Artículo 29. Técnico en protección radiológica."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-30",
+      "Artículo 30. Disposiciones específicas para los Servici"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-47",
+      "Artículo 47. Exámenes de salud periódicos."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-48",
+      "Artículo 48. Clasificación médica."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-55",
+      "Artículo 55. Obligaciones de la empresa externa."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-57",
+      "Artículo 57. Obligaciones de los trabajadores externos."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title6",
+      "art-66",
+      "Artículo 66. Equipamiento en relación con los efluentes"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title9",
+      "art-82",
+      "Artículo 82. Régimen de inspección."
     ]
   ],
   "ion": [
@@ -595,6 +697,18 @@ window.BOE_SEARCH_SHARDS["io"] = {
       "title1",
       "articulo-segundo-definiciones",
       "Artículo segundo. Definiciones."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-18",
+      "Artículo 18. Evaluación y clasificación de zonas."
     ]
   ],
   "iones": [
@@ -615,6 +729,12 @@ window.BOE_SEARCH_SHARDS["io"] = {
       "title1",
       "articulo-segundo-definiciones",
       "Artículo segundo. Definiciones."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "iocales": [

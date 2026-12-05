@@ -3225,6 +3225,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title6",
+      "art-66",
+      "Artículo 66. Equipamiento en relación con los efluentes"
     ]
   ],
   "evaluar": [
@@ -6941,6 +6947,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-8",
       "Artículo 8. Condiciones sobre ubicación y separación sa"
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-14",
+      "Artículo 14. Acceso de animales a los establecimientos "
     ]
   ],
   "evaluara": [
@@ -9697,6 +9709,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-18",
       "Artículo 18. Deberes de los internos."
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-12",
+      "Artículo 12. Responsabilidades de los operadores de máq"
     ]
   ],
   "evento": [
@@ -10071,6 +10089,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-23",
       "Artículo 23. Comunicación de eventos de carácter urgent"
+    ],
+    [
+      "BOE-A-2022-20184",
+      "title4",
+      "art-24",
+      "Artículo 24. Expedientes sancionadores y medidas provis"
     ]
   ],
   "evaluado": [
@@ -10571,6 +10595,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-31",
       "Artículo 31. Exámenes de conocimientos teóricos y evalu"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title3",
+      "art-49",
+      "Artículo 49. Información a las administraciones pública"
+    ],
+    [
+      "BOE-A-2022-12509",
+      "title4",
+      "art-15",
+      "Artículo 15. Evaluación del Sello de Inclusión Social."
     ]
   ],
   "evaluativo": [
@@ -12669,6 +12705,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-31",
       "Artículo 31. Incumplimiento de los requisitos de subven"
+    ],
+    [
+      "BOE-A-2022-11511",
+      "title2",
+      "art-9",
+      "Artículo 9. Evaluación previa de las solicitudes."
     ]
   ],
   "evaluaciones": [
@@ -13957,6 +13999,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-10",
       "Artículo 10. Gestión de estiércoles de la explotación."
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-5",
+      "Artículo 5. Operaciones de congelación, descongelación "
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-10",
+      "Artículo 10. Zonas de degustación en el comercio al por"
     ]
   ],
   "evaluada": [
@@ -14273,6 +14327,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title7",
       "art-138",
       "Artículo 138."
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title4",
+      "art-21",
+      "Artículo 21. Controles oficiales."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "evidentes": [
@@ -14311,6 +14377,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-7",
       "Artículo 7. Condiciones mínimas del derecho de acceso, "
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-14",
+      "Artículo 14. Acceso de animales a los establecimientos "
     ]
   ],
   "evaluen": [
@@ -15949,6 +16021,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title6",
       "art-78",
       "Artículo 78. Tipos impositivos."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title4",
+      "art-72",
+      "Artículo 72.Tipo impositivo aplicable temporalmente del"
     ]
   ],
   "evaluados": [
@@ -16569,6 +16647,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-16",
       "Artículo 16. Control de calidad."
+    ],
+    [
+      "BOE-A-2022-12930",
+      "title7",
+      "art-27",
+      "Artículo 27. Control de eficacia y supervisión."
     ]
   ],
   "evitarla": [
@@ -16583,6 +16667,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title10",
       "art-124",
       "Artículo 124. Tipos de expedientes de autorización de o"
+    ],
+    [
+      "BOE-A-2022-20184",
+      "title4",
+      "art-24",
+      "Artículo 24. Expedientes sancionadores y medidas provis"
     ]
   ],
   "evacuaran": [
@@ -17123,6 +17213,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-10",
       "Artículo 10. Gestión de estiércoles de la explotación."
+    ],
+    [
+      "BOE-A-2022-20184",
+      "title3",
+      "art-13",
+      "Artículo 13. Medidas de seguridad y conservación."
     ]
   ],
   "evitarse": [
@@ -17841,6 +17937,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title8",
       "art-64",
       "Artículo 64. Normas sobre procedimiento administrativo "
+    ],
+    [
+      "BOE-A-2022-15286",
+      "title1",
+      "art-3",
+      "Artículo 3. Licencia de mecánico de a bordo."
     ]
   ],
   "evitable": [
@@ -18343,6 +18445,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-5",
       "Artículo 5. Procedimientos en medicina nuclear."
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-4",
+      "Artículo 4. Requisitos de temperatura de los productos "
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title10",
+      "art-84",
+      "Artículo 84. Autoridades competentes."
     ]
   ],
   "evolucionar": [
@@ -18381,6 +18495,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-8",
       "Artículo 8. Fase 2. Condiciones e indicadores para su e"
+    ],
+    [
+      "BOE-A-2022-16019",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "evidencien": [
@@ -19591,6 +19711,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-18",
       "Artículo 18. Análisis de riesgos por los operadores 5G."
+    ],
+    [
+      "BOE-A-2022-12930",
+      "title3",
+      "art-6",
+      "Artículo 6. Principios básicos de actuación."
     ]
   ],
   "evacue": [
@@ -19909,6 +20035,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-7",
       "Artículo 7. Funciones de las administraciones públicas "
+    ],
+    [
+      "BOE-A-2022-19403",
+      "title2",
+      "art-6",
+      "Artículo 6. Seguimiento del cumplimiento del Código de "
+    ],
+    [
+      "BOE-A-2022-11511",
+      "title3",
+      "art-19",
+      "Artículo 19. Evaluación de resultados."
     ]
   ],
   "evaluadoras": [
@@ -20283,6 +20421,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-14",
       "Artículo 14. Itinerario o plan de actuación."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title2",
+      "art-30",
+      "Artículo 30. Ayudas de Estado por el incremento de los "
     ]
   ],
   "eventualidad": [
@@ -20321,6 +20465,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-6",
       "Artículo 6. Medidas a considerar en la planificación de"
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-12",
+      "Artículo 12. Responsabilidades de los operadores de máq"
     ]
   ],
   "evacuarse": [
@@ -20921,6 +21071,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-35",
       "Artículo 35."
+    ],
+    [
+      "BOE-A-2022-22131",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "evocacion": [
@@ -20961,6 +21117,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-47",
       "Artículo 47. Control de fugas estructurales."
+    ],
+    [
+      "BOE-A-2022-14057",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "evacuo": [
@@ -21233,6 +21395,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-12",
       "Artículo 12. Condiciones de pago."
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos específicos para las carnes fres"
     ]
   ],
   "evaporaciones": [
@@ -21355,6 +21523,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-45",
       "Artículo 45. Retraso, negativa y falta de localización "
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-13",
+      "Artículo 13. Obligaciones de marcado y de información."
     ]
   ],
   "evadirse": [

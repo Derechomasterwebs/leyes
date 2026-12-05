@@ -171,6 +171,12 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title2",
       "art-6",
       "Artículo 6. Cuantías adicionales."
+    ],
+    [
+      "BOE-A-2022-16019",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "iberico": [
@@ -1033,6 +1039,12 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title1",
       "art-14",
       "Artículo 14. Dirección General para Iberoamérica y el C"
+    ],
+    [
+      "BOE-A-2022-21740",
+      "title5",
+      "art-33",
+      "Artículo 33. Adquisición de la condición de punto de co"
     ]
   ],
   "iberoamericanas": [

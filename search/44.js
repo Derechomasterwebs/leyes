@@ -25,6 +25,12 @@ window.BOE_SEARCH_SHARDS["44"] = {
       "title4",
       "art-30",
       "Artículo 30. Ayudas a los servicios de transporte marít"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-33",
+      "Artículo 33. Ayudas a los servicios de transporte marít"
     ]
   ],
   "441m": [
@@ -213,6 +219,24 @@ window.BOE_SEARCH_SHARDS["44"] = {
       "title1",
       "art-8",
       "Artículo 8. Creación de títulos multiviaje y bonificaci"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-45",
+      "Artículo 45. Créditos extraordinarios."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-53",
+      "Artículo 53. Reducción del precio de los títulos multiv"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-56",
+      "Artículo 56. Reducción del precio de abonos y títulos m"
     ]
   ]
 };

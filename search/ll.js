@@ -5099,6 +5099,30 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-47",
       "Artículo 47. Control de fugas estructurales."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-33",
+      "Artículo 33. Convenios de las administraciones públicas"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-34",
+      "Artículo 34. Financiación de las operaciones de gestión"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title4",
+      "art-52",
+      "Artículo 52. Control, seguimiento y supervisión por las"
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos específicos para los productos d"
     ]
   ],
   "llevarse": [
@@ -7831,6 +7855,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-5",
       "Artículo 5. Características y requisitos específicos de"
+    ],
+    [
+      "BOE-A-2022-15286",
+      "title1",
+      "art-6",
+      "Artículo 6. Habilitaciones de tipo y habilitación de in"
     ]
   ],
   "llevan": [
@@ -8337,6 +8367,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-75",
       "Artículo 75. Personas LGTBI en situación de sinhogarism"
+    ],
+    [
+      "BOE-A-2022-14057",
+      "title1",
+      "art-5",
+      "Artículo 5. Procedimiento normalizado de trabajo."
     ]
   ],
   "llamamiento": [
@@ -11455,6 +11491,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-8",
       "Artículo 8. Declaración de las inversiones españolas en"
+    ],
+    [
+      "BOE-A-2022-14058",
+      "title2",
+      "art-10",
+      "Artículo 10. Análisis y estudio."
     ]
   ],
   "llegasen": [
@@ -13965,6 +14007,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-7",
       "Artículo 7. Actos sujetos a inscripción de la Sección b"
+    ],
+    [
+      "BOE-A-2022-19912",
+      "title2",
+      "art-6",
+      "Artículo 6. Autorización de los medios de transporte y "
     ]
   ],
   "llamada": [
@@ -14961,6 +15009,30 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-6",
       "Artículo 6. Medidas ante la presencia de organismos vec"
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-13",
+      "Artículo 13. Suministro directo de alimentos preparados"
+    ],
+    [
+      "BOE-A-2022-14057",
+      "title1",
+      "art-5",
+      "Artículo 5. Procedimiento normalizado de trabajo."
+    ],
+    [
+      "BOE-A-2022-14057",
+      "title1",
+      "art-8",
+      "Artículo 8. Control oficial del cumplimiento de la norm"
+    ],
+    [
+      "BOE-A-2022-12927",
+      "title6",
+      "art-11",
+      "Artículo 11. Vehículos oficiales."
     ]
   ],
   "llamados": [
@@ -15719,6 +15791,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title6",
       "art-11",
       "Artículo 11. Inspecciones."
+    ],
+    [
+      "BOE-A-2022-21740",
+      "title2",
+      "art-10",
+      "Artículo 10. Memoria de actividades."
     ]
   ],
   "llamaran": [
@@ -16309,6 +16387,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-28",
       "Artículo 28. Certificado de mantenimiento."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title1",
+      "art-9",
+      "Artículo 9. Uso de los almacenamientos subterráneos bás"
     ]
   ],
   "llull": [
@@ -17323,6 +17413,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-7",
       "Artículo 7. Gestión de restos de Posidonia oceanica y C"
+    ],
+    [
+      "BOE-A-2022-19912",
+      "title2",
+      "art-15",
+      "Artículo 15. Obligaciones de los organizadores."
     ]
   ],
   "llubi": [
@@ -17519,6 +17615,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-215",
       "Artículo 215."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "llenen": [
@@ -18257,6 +18359,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-11",
       "Artículo 11. Identificación del contenido de los recipi"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "llapices": [
@@ -18455,6 +18563,14 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-6",
       "Artículo 6. Seguimiento y notificación adicional del se"
+    ]
+  ],
+  "llima": [
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos específicos para los productos d"
     ]
   ]
 };

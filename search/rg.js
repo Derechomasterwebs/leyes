@@ -49,6 +49,12 @@ window.BOE_SEARCH_SHARDS["rg"] = {
       "title1",
       "art-19",
       "Artículo 19. Protección de datos de carácter personal."
+    ],
+    [
+      "BOE-A-2022-12509",
+      "title4",
+      "art-16",
+      "Artículo 16. Protección de datos de carácter personal."
     ]
   ],
   "rgfp": [
@@ -79,6 +85,12 @@ window.BOE_SEARCH_SHARDS["rg"] = {
       "title1",
       "art-4",
       "Artículo 4. Registro general de establecimientos en el "
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-3",
+      "Artículo 3. Suministro de alimentos de producción propi"
     ]
   ],
   "rge1": [

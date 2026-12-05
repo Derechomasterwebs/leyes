@@ -2563,6 +2563,24 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title4",
       "art-16",
       "Artículo 16. Autorización de nuevas explotaciones o amp"
+    ],
+    [
+      "BOE-A-2022-21136",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-21136",
+      "title1",
+      "art-3",
+      "Artículo 3. Cálculo del consumo habitual y trimestral p"
+    ],
+    [
+      "BOE-A-2022-21136",
+      "title1",
+      "art-4",
+      "Artículo 4. Controles y actuaciones."
     ]
   ],
   "zootecnico": [
@@ -3469,6 +3487,18 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title2",
       "art-4",
       "Artículo 4. Responsabilidades en materia de formación, "
+    ],
+    [
+      "BOE-A-2022-21136",
+      "title1",
+      "art-4",
+      "Artículo 4. Controles y actuaciones."
+    ],
+    [
+      "BOE-A-2022-19912",
+      "title3",
+      "art-19",
+      "Artículo 19. Puntos de entrada designados de vehículos "
     ]
   ],
   "zoonoticos": [
@@ -3621,6 +3651,18 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title7",
       "art-32",
       "Artículo 32. Receta veterinaria."
+    ],
+    [
+      "BOE-A-2022-21136",
+      "title1",
+      "art-3",
+      "Artículo 3. Cálculo del consumo habitual y trimestral p"
+    ],
+    [
+      "BOE-A-2022-21136",
+      "title1",
+      "art-5",
+      "Artículo 5. Responsabilidad."
     ]
   ],
   "zone": [

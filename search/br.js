@@ -3047,6 +3047,36 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title7",
       "art-27",
       "Artículo 27. Informes de planes o instrumentos de orden"
+    ],
+    [
+      "BOE-A-2022-21740",
+      "title2",
+      "art-11",
+      "Artículo 11. Ejercicio de las competencias del miembro "
+    ],
+    [
+      "BOE-A-2022-12644",
+      "title3",
+      "art-7",
+      "Artículo 7. Solicitudes de información dirigidas al Ser"
+    ],
+    [
+      "BOE-A-2022-12644",
+      "title3",
+      "art-8",
+      "Artículo 8. Solicitudes de información dirigidas a las "
+    ],
+    [
+      "BOE-A-2022-12644",
+      "title3",
+      "art-9",
+      "Artículo 9. Intercambio de información financiera relat"
+    ],
+    [
+      "BOE-A-2022-12644",
+      "title3",
+      "art-11",
+      "Artículo 11. Intercambio de información con Europol."
     ]
   ],
   "brigada": [
@@ -4261,6 +4291,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title3",
       "art-47",
       "Artículo 47. Control de fugas estructurales."
+    ],
+    [
+      "BOE-A-2022-16198",
+      "title1",
+      "art-9-bis",
+      "Artículo 9 bis. Dirección General de Cuentas Nacionales"
     ]
   ],
   "brinda": [
@@ -4575,6 +4611,18 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title2",
       "art-11",
       "Artículo 11. Tipo impositivo aplicable del Impuesto sob"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title1",
+      "art-1",
+      "Artículo 1. Tipo del Impuesto sobre el Valor Añadido ap"
+    ],
+    [
+      "BOE-A-2022-15354",
+      "title3",
+      "art-6",
+      "Artículo 6. Tipo del Impuesto sobre el Valor Añadido ap"
     ]
   ],
   "brent": [
@@ -5949,6 +5997,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title4",
       "art-14",
       "Artículo 14. Régimen jurídico aplicable a los procedimi"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title6",
+      "art-99",
+      "Artículo 99. Autorización para que la Sociedad Estatal "
     ]
   ],
   "britanicas": [

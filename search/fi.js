@@ -13517,6 +13517,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-34",
       "Artículo 34. Penalización por importes no subvencionabl"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title1",
+      "art-6",
+      "Artículo 6. Aportación extraordinaria al sector eléctri"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title4",
+      "art-63",
+      "Artículo 63. Concesión directa de subvención a la Comun"
     ]
   ],
   "fijados": [
@@ -22245,6 +22257,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-8",
       "Artículo 8. Umbrales de renta familiar."
+    ],
+    [
+      "BOE-A-2022-23045",
+      "title2",
+      "art-17",
+      "Artículo 17. Convergencia."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-34",
+      "Artículo 34. Financiación de las operaciones de gestión"
+    ],
+    [
+      "BOE-A-2022-12930",
+      "title7",
+      "art-23",
+      "Artículo 23. Financiación."
     ]
   ],
   "financieros": [
@@ -31187,6 +31217,48 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-8",
       "Artículo 8. Umbrales de renta familiar."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-34",
+      "Artículo 34. Financiación de las operaciones de gestión"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-40",
+      "Artículo 40. Financiación de las operaciones de gestión"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-45",
+      "Artículo 45. Financiación de las operaciones de gestión"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title2",
+      "art-31",
+      "Artículo 31. Créditos extraordinarios en el Ministerio "
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-45",
+      "Artículo 45. Créditos extraordinarios."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-53",
+      "Artículo 53. Reducción del precio de los títulos multiv"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-56",
+      "Artículo 56. Reducción del precio de abonos y títulos m"
     ]
   ],
   "fijaran": [
@@ -35469,6 +35541,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "articulo-unico-presentacion-de-nuevas-coberturas-para-la-exe",
       "Artículo único. Presentación de nuevas coberturas para "
+    ],
+    [
+      "BOE-A-2022-19918",
+      "title1",
+      "art-8",
+      "Artículo 8. Procedimiento de inscripción."
+    ],
+    [
+      "BOE-A-2022-15760",
+      "title4",
+      "art-11",
+      "Artículo 11. Funciones de la Secretaría del Consejo."
     ]
   ],
   "fileteado": [
@@ -39751,6 +39835,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-3",
       "Artículo 3. Finalización de la formación militar."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-46",
+      "Artículo 46. Establecimiento obligatorio del sistema de"
     ]
   ],
   "firmeza": [
@@ -44485,6 +44575,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-3",
       "Artículo 3. Tratamiento de la información almacenada."
+    ],
+    [
+      "BOE-A-2022-16583",
+      "title1",
+      "art-6",
+      "Artículo 6. Creación del Observatorio de la Sostenibili"
     ]
   ],
   "fiel": [
@@ -45093,6 +45189,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title6",
       "art-31",
       "Artículo 31. Elaboración de las cuentas anuales, plan d"
+    ],
+    [
+      "BOE-A-2022-16198",
+      "title1",
+      "art-11",
+      "Artículo 11. Delegaciones del INE."
+    ],
+    [
+      "BOE-A-2022-12930",
+      "title7",
+      "art-24",
+      "Artículo 24. Contabilidad."
     ]
   ],
   "finalizado": [
@@ -53103,6 +53211,42 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-12",
       "Artículo 12. Elaboración de un perfil individualizado."
+    ],
+    [
+      "BOE-A-2022-23045",
+      "title3",
+      "art-32",
+      "Artículo 32. Retenciones aplicables a las cesiones de d"
+    ],
+    [
+      "BOE-A-2022-23045",
+      "title3",
+      "art-33",
+      "Artículo 33. Comunicación de las cesiones de derechos a"
+    ],
+    [
+      "BOE-A-2022-22131",
+      "title4",
+      "art-19",
+      "Artículo 19. Incumplimiento de las obligaciones y condi"
+    ],
+    [
+      "BOE-A-2022-16194",
+      "title1",
+      "art-8",
+      "Artículo 8. Reconocimiento del derecho una vez concluid"
+    ],
+    [
+      "BOE-A-2022-12927",
+      "title3",
+      "art-5",
+      "Artículo 5. Servicios de representación."
+    ],
+    [
+      "BOE-A-2022-12927",
+      "title3",
+      "art-6",
+      "Artículo 6. Servicios de representación a los Directore"
     ]
   ],
   "finalice": [
@@ -54567,6 +54711,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-15",
       "Artículo 15. Obstáculos de gran altura e instalaciones "
+    ],
+    [
+      "BOE-A-2022-11511",
+      "title3",
+      "art-18",
+      "Artículo 18. Sistema de garantías."
     ]
   ],
   "finiquito": [
@@ -55801,6 +55951,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-9",
       "Artículo 9. Actuación del Servicio Técnico de Vehículos"
+    ],
+    [
+      "BOE-A-2022-23045",
+      "title3",
+      "art-32",
+      "Artículo 32. Retenciones aplicables a las cesiones de d"
     ]
   ],
   "fijando": [
@@ -56649,6 +56805,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title7",
       "art-30",
       "Artículo 30. Endeudamiento y su autorización."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title5",
+      "art-97",
+      "Artículo 97. Prórroga de las medidas extraordinarias de"
     ]
   ],
   "firmen": [
@@ -58883,6 +59045,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-44",
       "Artículo 44. Proceso electoral."
+    ],
+    [
+      "BOE-A-2022-15760",
+      "title4",
+      "art-27",
+      "Artículo 27. Acta de la sesión."
     ]
   ],
   "financieramente": [
@@ -60639,6 +60807,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-5",
       "Artículo 5. Características y requisitos específicos de"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title1",
+      "art-21",
+      "Artículo 21. Modificación de aspectos puntuales de los "
     ]
   ],
   "financie": [
@@ -61287,6 +61461,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title6",
       "art-17",
       "Artículo 17. Infracciones."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title4",
+      "art-63",
+      "Artículo 63. Concesión directa de subvención a la Comun"
     ]
   ],
   "fiscalizadora": [
@@ -61557,6 +61737,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-5",
       "Artículo 5. Obtención de información."
+    ],
+    [
+      "BOE-A-2022-14274",
+      "title1",
+      "art-1",
+      "Artículo 1. Supuestos de no sujeción y exenciones."
     ]
   ],
   "figuras": [
@@ -62153,6 +62339,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-9",
       "Artículo 9. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2022-16019",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "fiscalia": [
@@ -63543,6 +63735,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title14",
       "art-296",
       "Artículo 296."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-54",
+      "Artículo 54. Liquidación a los concesionarios de servic"
+    ],
+    [
+      "BOE-A-2022-16019",
+      "title1",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "firman": [
@@ -63787,6 +63991,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-33",
       "Artículo 33. Funciones de la Intervención de Cuentas."
+    ],
+    [
+      "BOE-A-2022-16198",
+      "title1",
+      "art-9",
+      "Artículo 9. Dirección General de Estadísticas Económica"
     ]
   ],
   "financiarlas": [
@@ -65115,6 +65325,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-2",
       "Artículo 2. Formación militar y concesión de empleos ev"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title1",
+      "art-23",
+      "Artículo 23. Procedimientos simplificados de autorizaci"
+    ],
+    [
+      "BOE-A-2022-11511",
+      "title3",
+      "art-14",
+      "Artículo 14. Finalización anticipada de la participació"
     ]
   ],
   "fiabilidad": [
@@ -67859,6 +68081,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-5",
       "Artículo 5. Características y requisitos específicos de"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title4",
+      "art-63",
+      "Artículo 63. Concesión directa de subvención a la Comun"
     ]
   ],
   "figurando": [
@@ -69591,6 +69819,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title7",
       "art-30",
       "Artículo 30. Aeródromos e instalaciones militares."
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos específicos para los productos d"
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-15",
+      "Artículo 15. Establecimientos con perros o gatos propio"
     ]
   ],
   "financien": [
@@ -72815,6 +73055,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-3",
       "Artículo 3. Objetivos del SIEX."
+    ],
+    [
+      "BOE-A-2022-23045",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title1",
+      "art-21",
+      "Artículo 21. Modificación de aspectos puntuales de los "
     ]
   ],
   "finca": [
@@ -74803,6 +75055,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-13",
       "Artículo 13. Entidad matriz última transparente."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title5",
+      "art-97",
+      "Artículo 97. Prórroga de las medidas extraordinarias de"
     ]
   ],
   "firmadas": [
@@ -77499,6 +77757,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-12644",
+      "title4",
+      "art-12",
+      "Artículo 12. Protección de datos de carácter personal."
     ]
   ],
   "finalizare": [
@@ -79491,6 +79755,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-7",
       "Artículo 7. Procedimiento de integración obligatoria pa"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title5",
+      "art-97",
+      "Artículo 97. Prórroga de las medidas extraordinarias de"
     ]
   ],
   "figuracion": [
@@ -80383,6 +80653,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-8",
       "Artículo 8. Régimen excepcional de formalización de las"
+    ],
+    [
+      "BOE-A-2022-19403",
+      "title2",
+      "art-5",
+      "Artículo 5. Formalización de las operaciones de novació"
     ]
   ],
   "filtros": [
@@ -80749,6 +81025,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-4",
       "Artículo 4. Modificaciones de la Ley 34/2002, de 11 de "
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos específicos para los productos d"
     ]
   ],
   "fisiologicas": [
@@ -81239,6 +81521,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "figurarla": [
@@ -85231,6 +85519,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-11",
       "Artículo 11. Obligaciones de las empresas."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title4",
+      "art-63",
+      "Artículo 63. Concesión directa de subvención a la Comun"
     ]
   ],
   "fieles": [
@@ -85609,6 +85903,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title11",
       "art-115",
       "Artículo 115. Desclasificación de materiales residuales"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "fingiendose": [
@@ -86355,6 +86655,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-5",
       "Artículo 5. Obligaciones generales."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title6",
+      "art-66",
+      "Artículo 66. Equipamiento en relación con los efluentes"
     ]
   ],
   "figatells": [
@@ -86427,6 +86733,30 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-36",
       "Artículo 36. Tratamiento de potabilización."
+    ]
+  ],
+  "fisible": [
+    [
+      "BOE-A-2022-21682",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ]
+  ],
+  "filamento": [
+    [
+      "BOE-A-2022-19914",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ]
+  ],
+  "fiu": [
+    [
+      "BOE-A-2022-12644",
+      "title3",
+      "art-11",
+      "Artículo 11. Intercambio de información con Europol."
     ]
   ]
 };

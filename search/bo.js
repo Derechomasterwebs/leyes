@@ -3183,6 +3183,30 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-10",
       "Artículo 10. Gestión de estiércoles de la explotación."
+    ],
+    [
+      "BOE-A-2022-19912",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2022-19912",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-19912",
+      "title2",
+      "art-6",
+      "Artículo 6. Autorización de los medios de transporte y "
+    ],
+    [
+      "BOE-A-2022-19912",
+      "title3",
+      "art-19",
+      "Artículo 19. Puntos de entrada designados de vehículos "
     ]
   ],
   "bonos": [
@@ -4159,6 +4183,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title5",
       "art-63",
       "Artículo 63. Transparencia y acceso a la información."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-33",
+      "Artículo 33. Convenios de las administraciones públicas"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title3",
+      "art-50",
+      "Artículo 50. Información a los consumidores, usuarios, "
     ]
   ],
   "bolsa": [
@@ -5111,6 +5147,36 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-13",
       "Artículo 13. Tutorización individual, asesoramiento con"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title1",
+      "art-7",
+      "Artículo 7. Medidas de prevención."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title1",
+      "art-9",
+      "Artículo 9. Medidas de reutilización."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-14",
+      "Artículo 14. Creación de la sección de envases en el Re"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-47",
+      "Artículo 47. Establecimiento obligatorio del sistema de"
     ]
   ],
   "bonificacion": [
@@ -6669,6 +6735,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-11",
       "Artículo 11. Acceso al agua y población vulnerable."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-54",
+      "Artículo 54. Liquidación a los concesionarios de servic"
     ]
   ],
   "botanicos": [
@@ -7165,6 +7237,48 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title6",
       "art-66",
       "Artículo 66. Punto de cumplimiento en la empresa alimen"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title1",
+      "art-6",
+      "Artículo 6. Objetivos de prevención."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title1",
+      "art-9",
+      "Artículo 9. Medidas de reutilización."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title1",
+      "art-10",
+      "Artículo 10. Objetivos de reciclado y valorización."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-29",
+      "Artículo 29. Obligaciones de los sistemas de responsabi"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-47",
+      "Artículo 47. Establecimiento obligatorio del sistema de"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title3",
+      "art-49",
+      "Artículo 49. Información a las administraciones pública"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title4",
+      "art-52",
+      "Artículo 52. Control, seguimiento y supervisión por las"
     ]
   ],
   "borja": [
@@ -7303,6 +7417,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title4",
       "art-27",
       "Artículo 27. Composición."
+    ],
+    [
+      "BOE-A-2022-15760",
+      "title3",
+      "art-9",
+      "Artículo 9. Derecho de acceso a la información."
     ]
   ],
   "borrara": [
@@ -7613,6 +7733,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-8",
       "Artículo 8. Solicitudes de alta, baja o modificación de"
+    ],
+    [
+      "BOE-A-2022-15760",
+      "title4",
+      "art-22",
+      "Artículo 22. De la convocatoria."
     ]
   ],
   "bonificara": [
@@ -9895,6 +10021,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title4",
       "art-80",
       "Artículo 80. Exenciones en la cotización aplicables en "
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title5",
+      "art-98",
+      "Artículo 98. Exenciones en la cotización aplicables en "
     ]
   ],
   "bodega": [
@@ -10257,6 +10389,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-16-ter",
       "Artículo 16 ter. Formalización en escritura pública de "
+    ],
+    [
+      "BOE-A-2022-19403",
+      "title2",
+      "art-4",
+      "Artículo 4. Sujeción al Código de Buenas Prácticas."
     ]
   ],
   "bomba": [
@@ -10931,6 +11069,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-5",
       "Artículo 5. Condiciones sobre infraestructuras, equipam"
+    ],
+    [
+      "BOE-A-2022-19912",
+      "title2",
+      "art-12",
+      "Artículo 12. Formación en materia de protección de los "
     ]
   ],
   "boleto": [
@@ -11311,6 +11455,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title1",
+      "art-11",
+      "Artículo 11. Medidas para la promoción del reciclado de"
     ]
   ],
   "boro": [
@@ -12425,6 +12575,28 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-5",
       "Artículo 5. Clasificación profesional."
+    ]
+  ],
+  "bompus": [
+    [
+      "BOE-A-2022-19912",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-19912",
+      "title2",
+      "art-5",
+      "Artículo 5. Autorización de los transportistas."
+    ]
+  ],
+  "bombillas": [
+    [
+      "BOE-A-2022-19914",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ]
 };

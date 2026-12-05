@@ -3147,6 +3147,18 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title3",
       "art-11",
       "Artículo 11. Ajustes para determinar las ganancias o pé"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-13",
+      "Artículo 13. Obligaciones de marcado y de información."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title3",
+      "art-6",
+      "Artículo 6. Principios generales."
     ]
   ],
   "ayuntamiento": [

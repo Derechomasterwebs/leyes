@@ -5311,6 +5311,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-9",
       "Artículo 9. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-5",
+      "Artículo 5. Operaciones de congelación, descongelación "
     ]
   ],
   "lavado": [
@@ -6883,6 +6889,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-33",
+      "Artículo 33. Convenios de las administraciones públicas"
     ]
   ],
   "laudos": [
@@ -7853,6 +7865,36 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-5",
       "Artículo 5. Procedimientos en medicina nuclear."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title4",
+      "art-12",
+      "Artículo 12. Límite de dosis durante el embarazo y de a"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title4",
+      "art-14",
+      "Artículo 14. Exposición especialmente autorizada."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-23",
+      "Artículo 23. Información y formación."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-28",
+      "Artículo 28. Funciones del Servicio o Unidad Técnica de"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title7",
+      "art-69",
+      "Artículo 69. Exposición del personal de intervención en"
     ]
   ],
   "lactante": [
@@ -7999,6 +8041,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-5",
       "Artículo 5. Procedimientos en medicina nuclear."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-23",
+      "Artículo 23. Información y formación."
     ]
   ],
   "laborables": [
@@ -8151,6 +8199,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-12927",
+      "title3",
+      "art-6",
+      "Artículo 6. Servicios de representación a los Directore"
+    ],
+    [
+      "BOE-A-2022-12927",
+      "title3",
+      "art-8",
+      "Artículo 8. Servicios extraordinarios."
     ]
   ],
   "laborable": [
@@ -11209,6 +11269,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-47",
+      "Artículo 47. Establecimiento obligatorio del sistema de"
     ]
   ],
   "lanzarote": [
@@ -11439,6 +11505,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-6",
       "Artículo 6. Cuantías adicionales."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-33",
+      "Artículo 33. Ayudas a los servicios de transporte marít"
     ]
   ],
   "lanzamientos": [
@@ -13359,6 +13431,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title6",
       "art-65",
       "Artículo 65."
+    ],
+    [
+      "BOE-A-2022-19912",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-19912",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones de los transportistas."
     ]
   ],
   "latentes": [
@@ -13635,6 +13719,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-11",
       "Artículo 11. Materias primas y otros ingredientes."
+    ],
+    [
+      "BOE-A-2022-21680",
+      "title1",
+      "art-4",
+      "Artículo 4. Sujetos obligados."
     ]
   ],
   "lactea": [
@@ -14249,6 +14339,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos específicos para los productos d"
     ]
   ],
   "lazaretos": [
@@ -14349,6 +14445,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-11",
       "Artículo 11. Disposiciones comunes."
+    ],
+    [
+      "BOE-A-2022-19912",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos específicos para la autorización"
     ]
   ],
   "lapiz": [
@@ -14419,6 +14521,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title31",
       "art-1586",
       "Artículo 1586."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "lanzadera": [
@@ -14737,6 +14845,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-5",
       "Artículo 5. Condiciones sobre bioseguridad, infraestruc"
+    ],
+    [
+      "BOE-A-2022-12927",
+      "title3",
+      "art-8",
+      "Artículo 8. Servicios extraordinarios."
     ]
   ],
   "laboratorial": [
@@ -14851,6 +14965,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "articulo-sexto-modificacion-del-reglamento-sobre-condiciones",
       "Artículo sexto. Modificación del Reglamento sobre condi"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title1",
+      "art-23",
+      "Artículo 23. Procedimientos simplificados de autorizaci"
     ]
   ],
   "labajos": [
@@ -15135,6 +15255,24 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title7",
       "art-70",
       "Artículo 70. Procedimiento de suspensión y revocación a"
+    ],
+    [
+      "BOE-A-2022-16019",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-2022-16019",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-2022-16019",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "lanos": [
@@ -15219,6 +15357,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title21",
       "art-13-11",
       "Artículo 13. Requerimientos hídricos de lagos y zonas h"
+    ],
+    [
+      "BOE-A-2022-16019",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "lavables": [
@@ -15961,6 +16105,14 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-13",
       "Artículo 13. Requisitos de las solicitudes en supuestos"
+    ]
+  ],
+  "lagomorfos": [
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-4",
+      "Artículo 4. Requisitos de temperatura de los productos "
     ]
   ]
 };

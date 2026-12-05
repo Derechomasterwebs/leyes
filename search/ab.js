@@ -6111,6 +6111,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-9",
       "Artículo 9. Obligaciones del productor de neumáticos."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-17",
+      "Artículo 17. Obligaciones generales del productor del p"
     ]
   ],
   "abandonado": [
@@ -14037,6 +14043,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title6",
       "art-32",
       "Artículo 32. Contribuciones de los colegios."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-46",
+      "Artículo 46. Gestión de las ayudas."
     ]
   ],
   "abonara": [
@@ -16593,6 +16605,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-6",
       "Artículo 6. Empresas conservadoras de ascensores. Decla"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title5",
+      "art-88",
+      "Artículo 88. Régimen de aplicación de la modificación d"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title5",
+      "art-90",
+      "Artículo 90. Régimen de aplicación de la modificación d"
     ]
   ],
   "abonando": [
@@ -17563,6 +17587,24 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-13",
       "Artículo 13. Información al paciente."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-13",
+      "Artículo 13. Obligaciones de marcado y de información."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-31",
+      "Artículo 31. Obligaciones de los consumidores."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-54",
+      "Artículo 54. Liquidación a los concesionarios de servic"
     ]
   ],
   "abuso": [
@@ -20321,6 +20363,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-16",
       "Artículo 16. Régimen de suplencia."
+    ],
+    [
+      "BOE-A-2022-21740",
+      "title2",
+      "art-8",
+      "Artículo 8. Incompatibilidades del miembro nacional, de"
+    ],
+    [
+      "BOE-A-2022-15760",
+      "title4",
+      "art-27",
+      "Artículo 27. Acta de la sesión."
     ]
   ],
   "abstengan": [
@@ -20395,6 +20449,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-91",
       "Artículo 91. Intervención en la liquidación."
+    ],
+    [
+      "BOE-A-2022-15760",
+      "title4",
+      "art-26",
+      "Artículo 26. Forma de adoptar acuerdos."
     ]
   ],
   "abstendran": [
@@ -21173,6 +21233,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-4",
       "Artículo 4. Penalizaciones."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-23",
+      "Artículo 23. Alcance general de la contribución financi"
     ]
   ],
   "abogacia": [
@@ -26359,6 +26425,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title7",
       "art-31",
       "Art. 31. Responsabilidad empresarial."
+    ],
+    [
+      "BOE-A-2022-23045",
+      "title2",
+      "art-19",
+      "Artículo 19. Aplicación de la cláusula de beneficio ine"
     ]
   ],
   "absorbidas": [
@@ -27383,6 +27455,24 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-8",
       "Artículo 8. Convocatoria, instrucción, resolución y pag"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-44",
+      "Artículo 44. Beneficiarios."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-46",
+      "Artículo 46. Gestión de las ayudas."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-49",
+      "Artículo 49. Compatibilidad de las medidas de apoyo."
     ]
   ],
   "abarcando": [
@@ -30213,6 +30303,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-13",
       "Artículo 13. Publicidad y forma de acceso a la informac"
+    ],
+    [
+      "BOE-A-2022-22131",
+      "title4",
+      "art-18",
+      "Artículo 18. Condiciones de uso de la marca."
+    ],
+    [
+      "BOE-A-2022-22131",
+      "title4",
+      "art-19",
+      "Artículo 19. Incumplimiento de las obligaciones y condi"
     ]
   ],
   "absolucion": [
@@ -31127,6 +31229,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-76",
       "Artículo 76. Objeto y ámbito de aplicación de este títu"
+    ],
+    [
+      "BOE-A-2022-15286",
+      "title1",
+      "art-8",
+      "Artículo 8. Disminución de la aptitud física y uso de s"
     ]
   ],
   "absolutoria": [
@@ -33007,6 +33115,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-16",
       "Artículo 16. Control de calidad."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "abreviaturas": [
@@ -33129,6 +33243,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-9",
       "Artículo 9. Garantía."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-13",
+      "Artículo 13. Obligaciones de marcado y de información."
     ]
   ],
   "abrevadero": [
@@ -33217,6 +33337,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-119",
       "Artículo 119."
+    ],
+    [
+      "BOE-A-2022-19912",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos específicos para la autorización"
     ]
   ],
   "absolutamente": [
@@ -35221,6 +35347,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-15",
       "Artículo 15. Subdirección General de Coordinación y Apo"
+    ],
+    [
+      "BOE-A-2022-14057",
+      "title1",
+      "art-3",
+      "Artículo 3. Sistema de Videovigilancia del Bienestar de"
     ]
   ],
   "abrazaderas": [
@@ -35591,6 +35723,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-16",
       "Artículo 16. Las unidades."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title1",
+      "art-22",
+      "Artículo 22. Procedimiento de determinación de afección"
     ]
   ],
   "absolvire": [
@@ -36349,6 +36487,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-3",
       "Artículo 3. Dirección General de Política Exterior y de"
+    ],
+    [
+      "BOE-A-2022-14058",
+      "title3",
+      "art-16",
+      "Artículo 16. Informe del análisis de las quejas."
     ]
   ],
   "aborden": [
@@ -38281,6 +38425,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title6",
       "art-291",
       "Artículo 291."
+    ],
+    [
+      "BOE-A-2022-19912",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-19912",
+      "title2",
+      "art-5",
+      "Artículo 5. Autorización de los transportistas."
     ]
   ],
   "abordado": [
@@ -38911,6 +39067,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-6",
       "Artículo 6. Suministros directos de setas por parte del"
+    ],
+    [
+      "BOE-A-2022-19912",
+      "title2",
+      "art-9",
+      "Artículo 9. Aplicación de las excepciones previstas en "
     ]
   ],
   "abiotico": [
@@ -39165,6 +39327,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-91",
       "Artículo 91."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-38",
+      "Artículo 38. Obligaciones de los poseedores finales de "
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-44",
+      "Artículo 44. Obligaciones de los poseedores finales de "
     ]
   ],
   "abrirlas": [
@@ -39783,6 +39957,28 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-7",
       "Artículo 7. Requisitos de bienestar animal de las explo"
+    ]
+  ],
+  "abombamiento": [
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-17",
+      "Artículo 17. Alimentos con defectos que no afectan a la"
+    ]
+  ],
+  "abejorros": [
+    [
+      "BOE-A-2022-19912",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-19912",
+      "title2",
+      "art-5",
+      "Artículo 5. Autorización de los transportistas."
     ]
   ]
 };

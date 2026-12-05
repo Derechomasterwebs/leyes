@@ -1671,6 +1671,24 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title2",
+      "art-25",
+      "Artículo 25. Administración competente para la tramitac"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-35",
+      "Artículo 35. Administración competente para la tramitac"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-39",
+      "Artículo 39. Administración competente para la tramitac"
     ]
   ],
   "ubicados": [
@@ -5591,6 +5609,18 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-19912",
+      "title4",
+      "art-24",
+      "Artículo 24. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2022-15760",
+      "title4",
+      "art-25",
+      "Artículo 25. Sesiones a distancia."
     ]
   ],
   "ubicarla": [
@@ -6281,6 +6311,18 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-19912",
+      "title2",
+      "art-5",
+      "Artículo 5. Autorización de los transportistas."
     ]
   ],
   "ubicaran": [
@@ -6515,6 +6557,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title2",
       "art-13",
       "Artículo 13. Puntos de Atención al Emprendedor."
+    ],
+    [
+      "BOE-A-2022-23045",
+      "title2",
+      "art-14",
+      "Artículo 14. Establecimiento de la región de los derech"
     ]
   ],
   "ubicuidad": [
@@ -6523,6 +6571,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title4",
       "art-40",
       "Artículo 40. Componentes de coste neto del servicio uni"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "ubeda": [

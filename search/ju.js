@@ -15977,6 +15977,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-16",
       "Artículo 16. Obligaciones de la agrupación beneficiaria"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title4",
+      "art-63",
+      "Artículo 63. Concesión directa de subvención a la Comun"
     ]
   ],
   "jurisdiccional": [
@@ -25041,6 +25047,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-20184",
+      "title2",
+      "art-6",
+      "Artículo 6. Concesión de la licencia."
+    ],
+    [
+      "BOE-A-2022-15760",
+      "title3",
+      "art-8",
+      "Artículo 8. Derechos y deberes relativos al desarrollo "
     ]
   ],
   "jubilacion": [
@@ -26197,6 +26215,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-36",
       "Artículo 36. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title4",
+      "art-84",
+      "Artículo 84. Modificación del texto refundido de la Ley"
     ]
   ],
   "justifique": [
@@ -28141,6 +28165,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-20",
       "Artículo 20. Revocación."
+    ],
+    [
+      "BOE-A-2022-12930",
+      "title7",
+      "art-27",
+      "Artículo 27. Control de eficacia y supervisión."
     ]
   ],
   "justificado": [
@@ -30969,6 +30999,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-5",
       "Artículo 5. Condiciones sobre infraestructuras, equipam"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title3",
+      "art-6",
+      "Artículo 6. Principios generales."
+    ],
+    [
+      "BOE-A-2022-12508",
+      "title1",
+      "art-6",
+      "Artículo 6. Vocalías."
     ]
   ],
   "justificandolo": [
@@ -33079,6 +33121,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-47",
       "Artículo 47. Control de fugas estructurales."
+    ],
+    [
+      "BOE-A-2022-22131",
+      "title3",
+      "art-12",
+      "Artículo 12. Concesión de la licencia de uso de la marc"
+    ],
+    [
+      "BOE-A-2022-20184",
+      "title4",
+      "art-24",
+      "Artículo 24. Expedientes sancionadores y medidas provis"
+    ],
+    [
+      "BOE-A-2022-11511",
+      "title2",
+      "art-11",
+      "Artículo 11. Acuerdo de adscripción."
     ]
   ],
   "justificados": [
@@ -39025,6 +39085,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-34",
       "Artículo 34. Instituto de la Juventud O.A."
+    ],
+    [
+      "BOE-A-2022-15763",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición."
+    ],
+    [
+      "BOE-A-2022-15763",
+      "title1",
+      "art-8",
+      "Artículo 8. Comisión permanente."
     ]
   ],
   "juristas": [
@@ -40907,6 +40979,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title6",
       "art-69",
       "Artículo 69. Tipos de análisis y frecuencia de los cont"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-23",
+      "Artículo 23. Alcance general de la contribución financi"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title4",
+      "art-7",
+      "Artículo 7. Justificación de las prácticas."
     ]
   ],
   "justificandose": [
@@ -41225,6 +41309,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-15",
       "Artículo 15. Reserva de matrícula."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title5",
+      "art-97",
+      "Artículo 97. Prórroga de las medidas extraordinarias de"
     ]
   ],
   "justificante": [
@@ -43807,6 +43897,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-45",
       "Artículo 45. Zonas geográficas de UAS particulares por "
+    ],
+    [
+      "BOE-A-2022-23045",
+      "title1",
+      "art-10",
+      "Artículo 10. Distribución regional de la asignación fin"
+    ],
+    [
+      "BOE-A-2022-23045",
+      "title1",
+      "art-11",
+      "Artículo 11. Cálculo del valor medio regional planifica"
     ]
   ],
   "justificaciones": [
@@ -44283,6 +44385,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-8",
       "Artículo 8. Procedimiento de autorización de uso de los"
+    ],
+    [
+      "BOE-A-2022-22131",
+      "title3",
+      "art-11",
+      "Artículo 11. Valoración de la solicitud."
     ]
   ],
   "justificase": [
@@ -44625,6 +44733,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-23",
       "Artículo 23. Informe trienal de supervisión de la contr"
+    ],
+    [
+      "BOE-A-2022-16019",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "juveniles": [
@@ -44723,6 +44837,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-34",
       "Artículo 34. Instituto de la Juventud O.A."
+    ],
+    [
+      "BOE-A-2022-16019",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "juridic": [
@@ -46681,6 +46801,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios generales."
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos específicos para los productos d"
     ]
   ],
   "juzgar": [
@@ -47697,6 +47823,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-47",
       "Artículo 47. Administración y gestión ordinaria del per"
+    ],
+    [
+      "BOE-A-2022-23045",
+      "title3",
+      "art-32",
+      "Artículo 32. Retenciones aplicables a las cesiones de d"
+    ],
+    [
+      "BOE-A-2022-23045",
+      "title3",
+      "art-33",
+      "Artículo 33. Comunicación de las cesiones de derechos a"
     ]
   ],
   "juzgada": [
@@ -48331,6 +48469,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-7",
       "Artículo 7. Edades mínimas de los pilotos a distancia e"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title4",
+      "art-8",
+      "Artículo 8. Prohibiciones y requisitos especiales."
+    ],
+    [
+      "BOE-A-2022-20184",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "justos": [

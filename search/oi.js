@@ -3799,6 +3799,12 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title2",
       "art-51",
       "Artículo 51. Normas relativas a los Abogados del Estado"
+    ],
+    [
+      "BOE-A-2022-21740",
+      "title3",
+      "art-26",
+      "Artículo 26. Decisión en relación con el conflicto de j"
     ]
   ],
   "oiran": [

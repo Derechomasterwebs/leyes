@@ -11359,6 +11359,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title12",
       "art-54",
       "Artículo 54. Derechos y obligaciones de las Sociedades "
+    ],
+    [
+      "BOE-A-2022-22131",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-12",
+      "Artículo 12. Responsabilidades de los operadores de máq"
     ]
   ],
   "ofertan": [
@@ -14967,6 +14979,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title6",
       "art-25",
       "Artículo 25. Funciones de seguimiento y control."
+    ],
+    [
+      "BOE-A-2022-12927",
+      "title13",
+      "art-38",
+      "Artículo 38. Adquisición de vehículos."
     ]
   ],
   "oferentes": [
@@ -15433,6 +15451,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-38",
       "Artículo 38. Prestación y difusión de los servicios."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-23",
+      "Artículo 23. Información y formación."
     ]
   ],
   "ofertado": [
@@ -16031,6 +16055,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-3",
       "Artículo 3. Objetivos del SIEX."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title1",
+      "art-7",
+      "Artículo 7. Medidas de prevención."
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-10",
+      "Artículo 10. Zonas de degustación en el comercio al por"
     ]
   ],
   "ofreciera": [
@@ -16559,6 +16595,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-36",
       "Artículo 36. Derecho de resolución de determinados cont"
+    ],
+    [
+      "BOE-A-2022-19403",
+      "title2",
+      "art-5",
+      "Artículo 5. Formalización de las operaciones de novació"
     ]
   ],
   "oficinales": [
@@ -18773,6 +18815,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "articulo-sexto",
       "Artículo sexto."
+    ],
+    [
+      "BOE-A-2022-21740",
+      "title3",
+      "art-26",
+      "Artículo 26. Decisión en relación con el conflicto de j"
     ]
   ],
   "offices": [
@@ -18947,6 +18995,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-76",
       "Artículo 76. Acceso abierto a internet."
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-16",
+      "Artículo 16. Donación de alimentos."
     ]
   ],
   "ofimatica": [
@@ -19413,6 +19467,14 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ]
+  ],
+  "oficialias": [
+    [
+      "BOE-A-2022-12927",
+      "title4",
+      "art-9",
+      "Artículo 9. Aspectos generales del servicio automovilís"
     ]
   ]
 };

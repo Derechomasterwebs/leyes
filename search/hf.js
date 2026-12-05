@@ -179,6 +179,30 @@ window.BOE_SEARCH_SHARDS["hf"] = {
       "title3",
       "art-8",
       "Artículo 8. Declaración de las inversiones españolas en"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-34",
+      "Artículo 34. Objeto, ámbito de aplicación y régimen jur"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title5",
+      "art-95",
+      "Artículo 95. Reducciones fiscales especiales para las a"
+    ],
+    [
+      "BOE-A-2022-12509",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2022-11511",
+      "title2",
+      "art-4",
+      "Artículo 4. Régimen jurídico de aplicación."
     ]
   ]
 };

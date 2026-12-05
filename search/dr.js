@@ -1045,6 +1045,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-16019",
+      "title1",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "dragados": [

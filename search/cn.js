@@ -361,6 +361,30 @@ window.BOE_SEARCH_SHARDS["cn"] = {
       "title1",
       "art-8",
       "Artículo 8. Cambios en la estructura de la CNAE-2025."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title2",
+      "art-29",
+      "Artículo 29. Ayudas de Estado por consumo de gasóleo a "
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-38",
+      "Artículo 38. Objeto, ámbito de aplicación y régimen jur"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title4",
+      "art-82",
+      "Artículo 82. Prórroga del aplazamiento del pago de cuot"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title5",
+      "art-97",
+      "Artículo 97. Prórroga de las medidas extraordinarias de"
     ]
   ],
   "cnig": [
@@ -1433,6 +1457,30 @@ window.BOE_SEARCH_SHARDS["cn"] = {
       "title2",
       "art-3",
       "Artículo 3. Mandatos a la Comisión Nacional de los Merc"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title1",
+      "art-5",
+      "Artículo 5. Determinación de la base imponible y del im"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title1",
+      "art-6",
+      "Artículo 6. Aportación extraordinaria al sector eléctri"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title1",
+      "art-7",
+      "Artículo 7. Prórroga del mecanismo de apoyo para garant"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title1",
+      "art-9",
+      "Artículo 9. Uso de los almacenamientos subterráneos bás"
     ]
   ],
   "cnvm": [

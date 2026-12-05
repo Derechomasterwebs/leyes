@@ -61,6 +61,24 @@ window.BOE_SEARCH_SHARDS["cm"] = {
       "title2",
       "art-8",
       "Artículo 8. Medidas de control y erradicación."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title4",
+      "art-11",
+      "Artículo 11. Límites de dosis para los trabajadores exp"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title4",
+      "art-13",
+      "Artículo 13. Límite de dosis para personas en formación"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title4",
+      "art-15",
+      "Artículo 15. Límites de dosis para los miembros del púb"
     ]
   ],
   "cmt": [

@@ -451,6 +451,30 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title3",
       "art-5",
       "Artículo 5. Ordenación de las enseñanzas de grado y más"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-33",
+      "Artículo 33. Convenios de las administraciones públicas"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-34",
+      "Artículo 34. Financiación de las operaciones de gestión"
+    ],
+    [
+      "BOE-A-2022-10852",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-de",
+      "Artículo único. Modificación del texto refundido de la "
+    ],
+    [
+      "BOE-A-2022-12509",
+      "title4",
+      "art-14",
+      "Artículo 14. Seguimiento del Sello de Inclusión Social."
     ]
   ],
   "xiv": [
@@ -735,6 +759,12 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title7",
       "art-30",
       "Artículo 30. Investigaciones clínicas realizadas para d"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title9",
+      "art-83",
+      "Artículo 83. Infracciones y sanciones."
     ]
   ],
   "xiii": [

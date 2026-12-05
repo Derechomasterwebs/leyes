@@ -823,6 +823,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title3",
       "art-44",
       "Artículo 44. Procedimiento para la rectificación regist"
+    ],
+    [
+      "BOE-A-2022-19403",
+      "title5",
+      "art-15",
+      "Artículo 15. Autorización para el otorgamiento de avale"
     ]
   ],
   "otorgado": [
@@ -6511,6 +6517,24 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title4",
       "art-30",
       "Artículo 30. Validez de los certificados de aeronavegab"
+    ],
+    [
+      "BOE-A-2022-23045",
+      "title3",
+      "art-23",
+      "Artículo 23. Condiciones específicas de acceso a la res"
+    ],
+    [
+      "BOE-A-2022-23045",
+      "title3",
+      "art-24",
+      "Artículo 24. Condiciones específicas de acceso a la res"
+    ],
+    [
+      "BOE-A-2022-23045",
+      "title3",
+      "art-25",
+      "Artículo 25. Condiciones específicas de acceso a la res"
     ]
   ],
   "otorgue": [
@@ -9587,6 +9611,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-7",
       "Artículo 7. Licencia previa de funcionamiento de instal"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-20",
+      "Artículo 20. Constitución, autorización y funcionamient"
     ]
   ],
   "otorgaron": [
@@ -9885,6 +9915,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title7",
       "art-28",
       "Artículo 28. Sección primera: Registro de Organismos Ac"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-22",
+      "Artículo 22. Obligaciones adicionales de los sistemas c"
     ]
   ],
   "otorgandole": [
@@ -9971,6 +10007,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title5",
       "art-36",
       "Artículo 36. Comprobación de existencia de convenio arb"
+    ],
+    [
+      "BOE-A-2022-22131",
+      "title4",
+      "art-19",
+      "Artículo 19. Incumplimiento de las obligaciones y condi"
     ]
   ],
   "otorgantes": [
@@ -11073,6 +11115,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title5",
       "art-82",
       "Artículo 82. Prohibición de ayudas a asociaciones que c"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-46",
+      "Artículo 46. Gestión de las ayudas."
     ]
   ],
   "otorgarlos": [
@@ -12307,6 +12355,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title12",
       "art-111",
       "Artículo 111. Inscripción de Sociedades Profesionales e"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title2",
+      "art-29",
+      "Artículo 29. Ayudas de Estado por consumo de gasóleo a "
     ]
   ],
   "otorgaren": [
@@ -12493,6 +12547,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-25",
       "Artículo 25."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title2",
+      "art-25",
+      "Artículo 25. Administración competente para la tramitac"
     ]
   ],
   "otc": [
@@ -12531,6 +12591,90 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title3",
       "art-4",
       "Artículo 4. Número de operador registrado."
+    ],
+    [
+      "BOE-A-2022-19918",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2022-19918",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito subjetivo."
+    ],
+    [
+      "BOE-A-2022-19918",
+      "title1",
+      "art-3",
+      "Artículo 3. Oficinas de Transferencia de Conocimiento."
+    ],
+    [
+      "BOE-A-2022-19918",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones de las Oficinas de Transferencia "
+    ],
+    [
+      "BOE-A-2022-19918",
+      "title1",
+      "art-5",
+      "Artículo 5. Naturaleza del Registro."
+    ],
+    [
+      "BOE-A-2022-19918",
+      "title1",
+      "art-6",
+      "Artículo 6. Requisitos."
+    ],
+    [
+      "BOE-A-2022-19918",
+      "title1",
+      "art-8",
+      "Artículo 8. Procedimiento de inscripción."
+    ],
+    [
+      "BOE-A-2022-19918",
+      "title1",
+      "art-9",
+      "Artículo 9. Contenido de la inscripción."
+    ],
+    [
+      "BOE-A-2022-19918",
+      "title1",
+      "art-10",
+      "Artículo 10. Efectos derivados de la inscripción en el "
+    ],
+    [
+      "BOE-A-2022-19918",
+      "title1",
+      "art-11",
+      "Artículo 11. Actualización de los datos del Registro y "
+    ],
+    [
+      "BOE-A-2022-19918",
+      "title1",
+      "art-12",
+      "Artículo 12. Acceso al Registro."
+    ],
+    [
+      "BOE-A-2022-19918",
+      "title1",
+      "art-13",
+      "Artículo 13. Validez de la inscripción."
+    ],
+    [
+      "BOE-A-2022-19918",
+      "title1",
+      "art-14",
+      "Artículo 14. Pérdida del reconocimiento y cancelación d"
+    ],
+    [
+      "BOE-A-2022-19918",
+      "title1",
+      "art-16",
+      "Artículo 16. Reconocimiento de una distinción de la efi"
     ]
   ],
   "otorgarlo": [
@@ -12695,6 +12839,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title4",
       "art-61",
       "Artículo 61. Oposiciones."
+    ],
+    [
+      "BOE-A-2022-22131",
+      "title4",
+      "art-19",
+      "Artículo 19. Incumplimiento de las obligaciones y condi"
     ]
   ],
   "otorgaba": [

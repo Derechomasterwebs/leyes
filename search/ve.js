@@ -2419,6 +2419,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-17",
       "Artículo 17. Dirección General de Políticas de Desarrol"
+    ],
+    [
+      "BOE-A-2022-16019",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "velar": [
@@ -11187,6 +11193,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-6",
       "Artículo 6. Cuantías adicionales."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title5",
+      "art-97",
+      "Artículo 97. Prórroga de las medidas extraordinarias de"
     ]
   ],
   "vendran": [
@@ -12409,6 +12421,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-26",
       "Artículo 26. Incidencia tipo O."
+    ],
+    [
+      "BOE-A-2022-11511",
+      "title3",
+      "art-13",
+      "Artículo 13. Seguimiento de la participación de los pro"
     ]
   ],
   "verificacion": [
@@ -14713,6 +14731,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-48",
       "Artículo 48. Reducciones de la ayuda en la intervención"
+    ],
+    [
+      "BOE-A-2022-23045",
+      "title2",
+      "art-15",
+      "Artículo 15. Establecimiento del valor inicial de los d"
+    ],
+    [
+      "BOE-A-2022-16198",
+      "title1",
+      "art-9",
+      "Artículo 9. Dirección General de Estadísticas Económica"
     ]
   ],
   "verificado": [
@@ -15489,6 +15519,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-7",
       "Artículo 7. Licencia previa de funcionamiento de instal"
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos específicos para los productos d"
     ]
   ],
   "vencimiento": [
@@ -17291,6 +17327,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-21",
       "Artículo 21. Modificación de la resolución de otorgamie"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-23",
+      "Artículo 23. Alcance general de la contribución financi"
+    ],
+    [
+      "BOE-A-2022-19918",
+      "title1",
+      "art-11",
+      "Artículo 11. Actualización de los datos del Registro y "
+    ],
+    [
+      "BOE-A-2022-15286",
+      "title1",
+      "art-4",
+      "Artículo 4. Experiencia."
     ]
   ],
   "veterinarios": [
@@ -21219,6 +21273,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-4",
       "Artículo 4. Cobertura de riesgos por cuenta del Estado "
+    ],
+    [
+      "BOE-A-2022-11511",
+      "title3",
+      "art-17",
+      "Artículo 17. Responsabilidad."
     ]
   ],
   "veinticinco": [
@@ -22693,6 +22753,30 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2010-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2010,"
+    ],
+    [
+      "BOE-A-2022-21574",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-38-2015-de-29-de-sep",
+      "Artículo primero. Modificación de la Ley 38/2015, de 29"
+    ],
+    [
+      "BOE-A-2022-17101",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-28-1990-de-26-de-dicie",
+      "Artículo único. Modificación de la Ley 28/1990, de 26 d"
+    ],
+    [
+      "BOE-A-2022-21800",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-10-1995-de-",
+      "Artículo primero. Modificación de la Ley Orgánica 10/19"
+    ],
+    [
+      "BOE-A-2022-14581",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-14-2011-de-1-de-junio-",
+      "Artículo único. Modificación de la Ley 14/2011, de 1 de"
     ]
   ],
   "venian": [
@@ -24615,6 +24699,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-24",
       "Artículo 24. Supuestos de inaplicación de las penalizac"
+    ],
+    [
+      "BOE-A-2022-21680",
+      "title1",
+      "art-14",
+      "Artículo 14. Otras funcionalidades de la aplicación ele"
+    ],
+    [
+      "BOE-A-2022-16019",
+      "title1",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "ventas": [
@@ -26541,6 +26637,30 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2010-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2010,"
+    ],
+    [
+      "BOE-A-2022-21574",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-38-2015-de-29-de-sep",
+      "Artículo primero. Modificación de la Ley 38/2015, de 29"
+    ],
+    [
+      "BOE-A-2022-17101",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-28-1990-de-26-de-dicie",
+      "Artículo único. Modificación de la Ley 28/1990, de 26 d"
+    ],
+    [
+      "BOE-A-2022-21800",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-10-1995-de-",
+      "Artículo primero. Modificación de la Ley Orgánica 10/19"
+    ],
+    [
+      "BOE-A-2022-14581",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-14-2011-de-1-de-junio-",
+      "Artículo único. Modificación de la Ley 14/2011, de 1 de"
     ]
   ],
   "verificara": [
@@ -28605,6 +28725,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación del Real Decreto-ley 11/2020, "
+    ],
+    [
+      "BOE-A-2022-20184",
+      "title4",
+      "art-24",
+      "Artículo 24. Expedientes sancionadores y medidas provis"
     ]
   ],
   "veintiuno": [
@@ -29171,6 +29297,30 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2010-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2010,"
+    ],
+    [
+      "BOE-A-2022-21574",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-38-2015-de-29-de-sep",
+      "Artículo primero. Modificación de la Ley 38/2015, de 29"
+    ],
+    [
+      "BOE-A-2022-17101",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-28-1990-de-26-de-dicie",
+      "Artículo único. Modificación de la Ley 28/1990, de 26 d"
+    ],
+    [
+      "BOE-A-2022-21800",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-10-1995-de-",
+      "Artículo primero. Modificación de la Ley Orgánica 10/19"
+    ],
+    [
+      "BOE-A-2022-14581",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-14-2011-de-1-de-junio-",
+      "Artículo único. Modificación de la Ley 14/2011, de 1 de"
     ]
   ],
   "vencido": [
@@ -31091,6 +31241,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title1",
+      "art-9",
+      "Artículo 9. Medidas de reutilización."
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos específicos para los productos d"
     ]
   ],
   "veintisiete": [
@@ -31579,6 +31741,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-del-dominio-pub",
       "Artículo primero. Modificación del Reglamento del Domin"
+    ],
+    [
+      "BOE-A-2022-21574",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-38-2015-de-29-de-sep",
+      "Artículo primero. Modificación de la Ley 38/2015, de 29"
+    ],
+    [
+      "BOE-A-2022-17101",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-28-1990-de-26-de-dicie",
+      "Artículo único. Modificación de la Ley 28/1990, de 26 d"
+    ],
+    [
+      "BOE-A-2022-14581",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-14-2011-de-1-de-junio-",
+      "Artículo único. Modificación de la Ley 14/2011, de 1 de"
     ]
   ],
   "veintiseis": [
@@ -32175,6 +32355,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2010-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2010,"
+    ],
+    [
+      "BOE-A-2022-21574",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-38-2015-de-29-de-sep",
+      "Artículo primero. Modificación de la Ley 38/2015, de 29"
+    ],
+    [
+      "BOE-A-2022-17101",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-28-1990-de-26-de-dicie",
+      "Artículo único. Modificación de la Ley 28/1990, de 26 d"
+    ],
+    [
+      "BOE-A-2022-14581",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-14-2011-de-1-de-junio-",
+      "Artículo único. Modificación de la Ley 14/2011, de 1 de"
     ]
   ],
   "ventilacion": [
@@ -32683,6 +32881,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-3",
       "Artículo 3. Sujetos inscribibles."
+    ],
+    [
+      "BOE-A-2022-16019",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "veguerias": [
@@ -33199,6 +33403,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-5",
       "Artículo 5. Garantías sanitarias de los productos."
+    ],
+    [
+      "BOE-A-2022-22131",
+      "title4",
+      "art-19",
+      "Artículo 19. Incumplimiento de las obligaciones y condi"
+    ],
+    [
+      "BOE-A-2022-19914",
+      "title1",
+      "art-5",
+      "Artículo 5. Obligaciones de los importadores."
+    ],
+    [
+      "BOE-A-2022-19914",
+      "title1",
+      "art-7",
+      "Artículo 7. Realización de los controles."
     ]
   ],
   "vela": [
@@ -37423,6 +37645,30 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-13",
       "Artículo 13. Actividades de reprocesamiento en hospital"
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-12",
+      "Artículo 12. Responsabilidades de los operadores de máq"
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-17",
+      "Artículo 17. Alimentos con defectos que no afectan a la"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "verdadera": [
@@ -37653,6 +37899,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-12",
       "Artículo 12. Explotación de la reputación ajena."
+    ],
+    [
+      "BOE-A-2022-22131",
+      "title4",
+      "art-18",
+      "Artículo 18. Condiciones de uso de la marca."
+    ],
+    [
+      "BOE-A-2022-16019",
+      "title1",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "vencimientos": [
@@ -39071,6 +39329,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-31",
       "Artículo 31. Títulos nobiliarios."
+    ],
+    [
+      "BOE-A-2022-21740",
+      "title2",
+      "art-20",
+      "Artículo 20. Actuaciones a instancia de Eurojust."
     ]
   ],
   "vendedores": [
@@ -40415,6 +40679,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-7",
       "Artículo 7. Autorizaciones de uso de los elementos bási"
+    ],
+    [
+      "BOE-A-2022-14058",
+      "title1",
+      "art-6",
+      "Artículo 6. Causas de inadmisión."
     ]
   ],
   "ventajas": [
@@ -42705,6 +42975,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-24",
       "Artículo 24. Distribución y venta."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-38",
+      "Artículo 38. Objeto, ámbito de aplicación y régimen jur"
     ]
   ],
   "verificables": [
@@ -47679,6 +47955,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-10",
       "Artículo 10. Prohibición de la circulación de vegetales"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "veterinario": [
@@ -48625,6 +48907,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title6",
       "art-78",
       "Artículo 78. Tipos impositivos."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title1",
+      "art-7",
+      "Artículo 7. Medidas de prevención."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title4",
+      "art-72",
+      "Artículo 72.Tipo impositivo aplicable temporalmente del"
     ]
   ],
   "vestibulo": [
@@ -50301,6 +50595,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-20",
       "Artículo 20. Tratamiento de neumáticos al final de su v"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-34",
+      "Artículo 34. Financiación de las operaciones de gestión"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-40",
+      "Artículo 40. Financiación de las operaciones de gestión"
     ]
   ],
   "veintinueve": [
@@ -50801,6 +51107,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-del-dominio-pub",
       "Artículo primero. Modificación del Reglamento del Domin"
+    ],
+    [
+      "BOE-A-2022-21574",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-38-2015-de-29-de-sep",
+      "Artículo primero. Modificación de la Ley 38/2015, de 29"
+    ],
+    [
+      "BOE-A-2022-17101",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-28-1990-de-26-de-dicie",
+      "Artículo único. Modificación de la Ley 28/1990, de 26 d"
+    ],
+    [
+      "BOE-A-2022-14581",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-14-2011-de-1-de-junio-",
+      "Artículo único. Modificación de la Ley 14/2011, de 1 de"
     ]
   ],
   "veintiocho": [
@@ -51313,6 +51637,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-del-dominio-pub",
       "Artículo primero. Modificación del Reglamento del Domin"
+    ],
+    [
+      "BOE-A-2022-21574",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-38-2015-de-29-de-sep",
+      "Artículo primero. Modificación de la Ley 38/2015, de 29"
+    ],
+    [
+      "BOE-A-2022-17101",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-28-1990-de-26-de-dicie",
+      "Artículo único. Modificación de la Ley 28/1990, de 26 d"
+    ],
+    [
+      "BOE-A-2022-14581",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-14-2011-de-1-de-junio-",
+      "Artículo único. Modificación de la Ley 14/2011, de 1 de"
     ]
   ],
   "verosimilitud": [
@@ -52167,6 +52509,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-22",
       "Artículo 22. Prácticas señuelo y prácticas promocionale"
+    ],
+    [
+      "BOE-A-2022-23045",
+      "title1",
+      "art-4",
+      "Artículo 4. Beneficiarios y requisitos."
     ]
   ],
   "veintiun": [
@@ -52445,6 +52793,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-35",
       "Artículo 35. Admisión e inadmisión de las solicitudes d"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title5",
+      "art-97",
+      "Artículo 97. Prórroga de las medidas extraordinarias de"
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-16",
+      "Artículo 16. Donación de alimentos."
     ]
   ],
   "venza": [
@@ -54743,6 +55103,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-9",
       "Artículo 9. Base imponible."
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-5",
+      "Artículo 5. Operaciones de congelación, descongelación "
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos específicos para los productos d"
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-11",
+      "Artículo 11. Identificación de los productos elaborados"
     ]
   ],
   "vegetacion": [
@@ -55781,6 +56159,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-8",
       "Artículo 8. Medidas ante la presencia de HLB y de los o"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "veleros": [
@@ -56363,6 +56747,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "articulo-unico-presentacion-de-nuevas-coberturas-para-la-exe",
       "Artículo único. Presentación de nuevas coberturas para "
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos específicos para los productos d"
     ]
   ],
   "venderla": [
@@ -56625,6 +57015,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-24",
       "Artículo 24. Distribución y venta."
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-17",
+      "Artículo 17. Alimentos con defectos que no afectan a la"
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-18",
+      "Artículo 18. Empleo de recipientes reutilizables aptos "
     ]
   ],
   "ventanillas": [
@@ -57209,6 +57611,48 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title7",
       "art-26",
       "Artículo 26. Planes de fomento de reutilización del agu"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-23",
+      "Artículo 23. Alcance general de la contribución financi"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-34",
+      "Artículo 34. Financiación de las operaciones de gestión"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-40",
+      "Artículo 40. Financiación de las operaciones de gestión"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-45",
+      "Artículo 45. Financiación de las operaciones de gestión"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-46",
+      "Artículo 46. Establecimiento obligatorio del sistema de"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-47",
+      "Artículo 47. Establecimiento obligatorio del sistema de"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title3",
+      "art-50",
+      "Artículo 50. Información a los consumidores, usuarios, "
     ]
   ],
   "vertedero": [
@@ -57361,6 +57805,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-20",
       "Artículo 20. Tratamiento de neumáticos al final de su v"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-34",
+      "Artículo 34. Financiación de las operaciones de gestión"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-40",
+      "Artículo 40. Financiación de las operaciones de gestión"
     ]
   ],
   "veterinaria": [
@@ -59729,6 +60185,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-6",
       "Artículo 6. Restricciones al uso de antimicrobianos."
+    ],
+    [
+      "BOE-A-2022-21136",
+      "title1",
+      "art-4",
+      "Artículo 4. Controles y actuaciones."
     ]
   ],
   "vetar": [
@@ -60255,6 +60717,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title1",
+      "art-7",
+      "Artículo 7. Medidas de prevención."
     ]
   ],
   "vertices": [
@@ -61619,6 +62087,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-4",
       "Artículo 4. Compatibilidad reglamentaria."
+    ],
+    [
+      "BOE-A-2022-14057",
+      "title1",
+      "art-3",
+      "Artículo 3. Sistema de Videovigilancia del Bienestar de"
     ]
   ],
   "velocipedos": [
@@ -62257,6 +62731,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title8",
       "art-41",
       "Artículo 41. Registro de tratamientos con medicamentos "
+    ],
+    [
+      "BOE-A-2022-21136",
+      "title1",
+      "art-3",
+      "Artículo 3. Cálculo del consumo habitual y trimestral p"
+    ],
+    [
+      "BOE-A-2022-19912",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "vertebrado": [
@@ -62277,6 +62763,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title28",
       "art-340-ter",
       "Artículo 340 ter."
+    ],
+    [
+      "BOE-A-2022-14057",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "vertebrados": [
@@ -62363,6 +62855,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-19912",
+      "title2",
+      "art-12",
+      "Artículo 12. Formación en materia de protección de los "
+    ],
+    [
+      "BOE-A-2022-19912",
+      "title3",
+      "art-18",
+      "Artículo 18. Puntos de salida de la Unión Europea."
     ]
   ],
   "vejatorios": [
@@ -62809,6 +63313,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-20184",
+      "title3",
+      "art-12",
+      "Artículo 12. Notificación de transacciones sospechosas,"
     ]
   ],
   "vegas": [

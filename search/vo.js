@@ -11565,6 +11565,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-12",
       "Artículo 12. Adopción de acuerdos."
+    ],
+    [
+      "BOE-A-2022-15760",
+      "title4",
+      "art-26",
+      "Artículo 26. Forma de adoptar acuerdos."
     ]
   ],
   "volviendo": [
@@ -14421,6 +14427,48 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-11",
       "Artículo 11. Otros umbrales indicativos."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title4",
+      "art-82",
+      "Artículo 82. Prórroga del aplazamiento del pago de cuot"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title5",
+      "art-86",
+      "Artículo 86. Modificación del Real Decreto-ley 20/2021,"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title5",
+      "art-87",
+      "Artículo 87. Modificación del Real Decreto-ley 20/2021,"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title5",
+      "art-88",
+      "Artículo 88. Régimen de aplicación de la modificación d"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title5",
+      "art-92",
+      "Artículo 92. Modificación del Real Decreto-Ley 20/2021,"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title5",
+      "art-93",
+      "Artículo 93. Prórroga de los beneficios fiscales establ"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title5",
+      "art-97",
+      "Artículo 97. Prórroga de las medidas extraordinarias de"
     ]
   ],
   "voluntariedad": [
@@ -15781,6 +15829,36 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-1",
       "Artículo 1. Definición y objeto del Registro."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title1",
+      "art-7",
+      "Artículo 7. Medidas de prevención."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title1",
+      "art-9",
+      "Artículo 9. Medidas de reutilización."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-48",
+      "Artículo 48. Establecimiento voluntario del sistema de "
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title3",
+      "art-6",
+      "Artículo 6. Principios generales."
     ]
   ],
   "volante": [
@@ -16103,6 +16181,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title6",
       "art-23",
       "Artículo 23. Composición y régimen electoral."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title6",
+      "art-105",
+      "Artículo 105. Modificación de la Disposición adicional "
     ]
   ],
   "votarse": [
@@ -16751,6 +16835,24 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-80",
       "Artículo 80. Exenciones en la cotización aplicables en "
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title5",
+      "art-96",
+      "Artículo 96. Prórroga de los expedientes de regulación "
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title5",
+      "art-97",
+      "Artículo 97. Prórroga de las medidas extraordinarias de"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title5",
+      "art-98",
+      "Artículo 98. Exenciones en la cotización aplicables en "
     ]
   ],
   "volumenes": [
@@ -18467,6 +18569,30 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-30",
       "Artículo 30. Composición y funcionamiento."
+    ],
+    [
+      "BOE-A-2022-15760",
+      "title4",
+      "art-15",
+      "Artículo 15. De las Comisiones."
+    ],
+    [
+      "BOE-A-2022-15763",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición."
+    ],
+    [
+      "BOE-A-2022-12927",
+      "title9",
+      "art-19",
+      "Artículo 19. El Consejo Rector."
+    ],
+    [
+      "BOE-A-2022-12508",
+      "title1",
+      "art-6",
+      "Artículo 6. Vocalías."
     ]
   ],
   "voluminosos": [
@@ -18493,6 +18619,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-110",
       "Artículo 110."
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-4",
+      "Artículo 4. Requisitos de temperatura de los productos "
     ]
   ],
   "volviendose": [
@@ -18845,6 +18977,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title6",
       "art-11",
       "Artículo 11. Inspecciones."
+    ],
+    [
+      "BOE-A-2022-23045",
+      "title3",
+      "art-26",
+      "Artículo 26. Establecimiento del sistema de asignación "
     ]
   ],
   "volanta": [
@@ -19083,6 +19221,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-12",
       "Artículo 12. Situaciones de incumplimiento."
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-14",
+      "Artículo 14. Acceso de animales a los establecimientos "
     ]
   ],
   "votados": [
@@ -19587,6 +19731,22 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-71",
       "Artículo 71. Personas LGTBI con discapacidad o en situa"
+    ]
+  ],
+  "voltaje": [
+    [
+      "BOE-A-2022-22685",
+      "title1",
+      "art-22",
+      "Artículo 22. Procedimiento de determinación de afección"
+    ]
+  ],
+  "vomiten": [
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-14",
+      "Artículo 14. Acceso de animales a los establecimientos "
     ]
   ]
 };

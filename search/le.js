@@ -2661,6 +2661,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-5",
       "Artículo 5. Confirmación oficial y acciones inmediatas."
+    ],
+    [
+      "BOE-A-2022-20184",
+      "title2",
+      "art-5",
+      "Artículo 5. Autoridad competente y autoridades de inspe"
     ]
   ],
   "legales": [
@@ -11321,6 +11327,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-8",
       "Artículo 8. Obligación de identificación de los operado"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-13",
+      "Artículo 13. Obligaciones de marcado y de información."
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-12",
+      "Artículo 12. Responsabilidades de los operadores de máq"
     ]
   ],
   "legitimo": [
@@ -13187,6 +13205,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-7",
       "Artículo 7. Estudios comprendidos, cuantías y umbral de"
+    ],
+    [
+      "BOE-A-2022-11511",
+      "title2",
+      "art-11",
+      "Artículo 11. Acuerdo de adscripción."
     ]
   ],
   "lectivos": [
@@ -13557,6 +13581,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-36",
       "Artículo 36. Compromisos de las personas demandantes de"
+    ],
+    [
+      "BOE-A-2022-23045",
+      "title3",
+      "art-22",
+      "Artículo 22. Condiciones generales para el acceso a la "
+    ],
+    [
+      "BOE-A-2022-23045",
+      "title3",
+      "art-25",
+      "Artículo 25. Condiciones específicas de acceso a la res"
     ]
   ],
   "legitimada": [
@@ -14033,6 +14069,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-44",
       "Artículo 44. Procedimiento para la rectificación regist"
+    ],
+    [
+      "BOE-A-2022-16019",
+      "title1",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "lesiona": [
@@ -17165,6 +17207,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-36",
       "Artículo 36. Consecuencias de la exclusión del Registro"
+    ],
+    [
+      "BOE-A-2022-20184",
+      "title2",
+      "art-6",
+      "Artículo 6. Concesión de la licencia."
     ]
   ],
   "legitimacion": [
@@ -23161,6 +23209,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-30",
       "Artículo 30. Atribuciones del Decano o Decana."
+    ],
+    [
+      "BOE-A-2022-16198",
+      "title1",
+      "art-13",
+      "Artículo 13. Recursos económicos y patrimonio."
+    ],
+    [
+      "BOE-A-2022-12927",
+      "title11",
+      "art-30",
+      "Artículo 30. Patrimonio y recursos económicos."
+    ],
+    [
+      "BOE-A-2022-12930",
+      "title7",
+      "art-23",
+      "Artículo 23. Financiación."
     ]
   ],
   "lesivas": [
@@ -28189,6 +28255,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title7",
       "art-28",
       "Artículo 28. Sección primera: Registro de Organismos Ac"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title5",
+      "art-97",
+      "Artículo 97. Prórroga de las medidas extraordinarias de"
+    ],
+    [
+      "BOE-A-2022-20184",
+      "title2",
+      "art-7",
+      "Artículo 7. Revocación de la licencia."
     ]
   ],
   "legalizados": [
@@ -29285,6 +29363,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-6",
       "Artículo 6. Tramitación y requisitos."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-13",
+      "Artículo 13. Obligaciones de marcado y de información."
     ]
   ],
   "legumbres": [
@@ -29383,6 +29467,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-72",
       "Artículo 72. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title4",
+      "art-72",
+      "Artículo 72.Tipo impositivo aplicable temporalmente del"
     ]
   ],
   "leche": [
@@ -30177,6 +30267,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-14",
       "Artículo 14. Registro de las explotaciones de ganado bo"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title4",
+      "art-72",
+      "Artículo 72.Tipo impositivo aplicable temporalmente del"
+    ],
+    [
+      "BOE-A-2022-21680",
+      "title1",
+      "art-4",
+      "Artículo 4. Sujetos obligados."
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-4",
+      "Artículo 4. Requisitos de temperatura de los productos "
     ]
   ],
   "legibilidad": [
@@ -34965,6 +35073,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-19",
       "Artículo 19. Valor probatorio de las actas levantadas p"
+    ],
+    [
+      "BOE-A-2022-20184",
+      "title4",
+      "art-24",
+      "Artículo 24. Expedientes sancionadores y medidas provis"
     ]
   ],
   "legalizada": [
@@ -35681,6 +35795,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-6",
       "Artículo 6. Actuaciones objeto de subvención y gastos s"
+    ],
+    [
+      "BOE-A-2022-12927",
+      "title13",
+      "art-38",
+      "Artículo 38. Adquisición de vehículos."
     ]
   ],
   "lectivas": [
@@ -35935,6 +36055,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-3",
       "Artículo 3. Cuantías de las becas y ayudas al estudio d"
+    ],
+    [
+      "BOE-A-2022-23045",
+      "title3",
+      "art-22",
+      "Artículo 22. Condiciones generales para el acceso a la "
     ]
   ],
   "lechos": [
@@ -37655,6 +37781,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-38",
       "Artículo 38. Derechos de las asociaciones."
+    ],
+    [
+      "BOE-A-2022-20184",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-20184",
+      "title4",
+      "art-16",
+      "Artículo 16. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2022-20184",
+      "title4",
+      "art-17",
+      "Artículo 17. Infracciones graves."
     ]
   ],
   "legitiman": [
@@ -39659,6 +39803,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-14",
       "Artículo 14. Información alimentaria voluntaria."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title1",
+      "art-1",
+      "Artículo 1. Tipo del Impuesto sobre el Valor Añadido ap"
+    ],
+    [
+      "BOE-A-2022-15354",
+      "title3",
+      "art-6",
+      "Artículo 6. Tipo del Impuesto sobre el Valor Añadido ap"
     ]
   ],
   "ley38": [
@@ -42497,6 +42653,14 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ]
+  ],
+  "lepidocybium": [
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos específicos para los productos d"
     ]
   ]
 };

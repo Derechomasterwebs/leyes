@@ -2501,6 +2501,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title6",
       "art-75",
       "Artículo 75. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "onr": [
@@ -2875,6 +2881,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title3",
       "art-12",
       "Artículo 12. Limitaciones de construcción y de alturas."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "ondeara": [

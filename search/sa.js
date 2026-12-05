@@ -14001,6 +14001,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-57",
       "Artículo 57. Medidas de gestión de riesgos en las zonas"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-22",
+      "Artículo 22. Obligaciones adicionales de los sistemas c"
+    ],
+    [
+      "BOE-A-2022-19403",
+      "title2",
+      "art-4",
+      "Artículo 4. Sujeción al Código de Buenas Prácticas."
     ]
   ],
   "sancionadas": [
@@ -19035,6 +19047,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-19",
       "Artículo 19. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2022-21136",
+      "title1",
+      "art-6",
+      "Artículo 6. Régimen sancionador."
     ]
   ],
   "salazones": [
@@ -19333,6 +19351,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-4",
       "Artículo 4. Actividad subvencionable."
+    ],
+    [
+      "BOE-A-2022-14057",
+      "title1",
+      "art-5",
+      "Artículo 5. Procedimiento normalizado de trabajo."
     ]
   ],
   "sacrificio": [
@@ -20211,6 +20235,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-19",
       "Artículo 19. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2022-19912",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-14057",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "sacrificado": [
@@ -20289,6 +20325,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-14057",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-14057",
+      "title1",
+      "art-3",
+      "Artículo 3. Sistema de Videovigilancia del Bienestar de"
     ]
   ],
   "salazon": [
@@ -20357,6 +20405,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-21",
       "Artículo 21. Reglas para la denominación de venta de lo"
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos específicos para los productos d"
     ]
   ],
   "sal": [
@@ -31317,6 +31377,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-15",
       "Artículo 15. Alcance de la contribución financiera de l"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-23",
+      "Artículo 23. Alcance general de la contribución financi"
     ]
   ],
   "satisfechos": [
@@ -32153,6 +32219,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-45",
       "Artículo 45. Zonas geográficas de UAS particulares por "
+    ],
+    [
+      "BOE-A-2022-19403",
+      "title2",
+      "art-4",
+      "Artículo 4. Sujeción al Código de Buenas Prácticas."
     ]
   ],
   "sabado": [
@@ -33631,6 +33703,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-76",
       "Artículo 76. Objeto y ámbito de aplicación de este títu"
+    ],
+    [
+      "BOE-A-2022-20184",
+      "title4",
+      "art-20",
+      "Artículo 20. Sanciones."
     ]
   ],
   "satisfactoria": [
@@ -35089,6 +35167,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-80",
       "Artículo 80. Sanciones y criterios de graduación."
+    ],
+    [
+      "BOE-A-2022-16019",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "sanguesa": [
@@ -36901,6 +36985,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-7",
       "Artículo 7. Obligaciones generales de los operadores po"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-18",
+      "Artículo 18. Planes empresariales de prevención y ecodi"
     ]
   ],
   "satisfacerla": [
@@ -39013,6 +39103,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-49",
       "Artículo 49. Inscripción y actualización de datos regis"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "satisface": [
@@ -40049,6 +40145,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-10",
       "Artículo 10. Socios individuales de pleno derecho."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title8",
+      "art-80",
+      "Artículo 80. Obligaciones de los suministradores de mat"
     ]
   ],
   "sanguineo": [
@@ -40323,6 +40425,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-5",
       "Artículo 5. Excepciones relativas a la producción y uso"
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "sanatorios": [
@@ -40417,6 +40525,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-21",
       "Artículo 21. Modificación de la resolución de otorgamie"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title7",
+      "art-69",
+      "Artículo 69. Exposición del personal de intervención en"
     ]
   ],
   "salgan": [
@@ -41327,6 +41447,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title7",
       "art-72",
       "Artículo 72. Infracciones."
+    ],
+    [
+      "BOE-A-2022-19403",
+      "title2",
+      "art-8",
+      "Artículo 8. Régimen sancionador."
     ]
   ],
   "satisfara": [
@@ -42459,6 +42585,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-16019",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "sancionar": [
@@ -42905,6 +43037,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-26",
       "Artículo 26. Control, seguimiento y evaluación de la ca"
+    ],
+    [
+      "BOE-A-2022-15763",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "sabados": [
@@ -43081,6 +43219,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-40",
       "Artículo 40. Recursos contra actos del Consejo General."
+    ],
+    [
+      "BOE-A-2022-12927",
+      "title3",
+      "art-8",
+      "Artículo 8. Servicios extraordinarios."
     ]
   ],
   "sancione": [
@@ -43397,6 +43541,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "articulo-unico-presentacion-de-nuevas-coberturas-para-la-exe",
       "Artículo único. Presentación de nuevas coberturas para "
+    ],
+    [
+      "BOE-A-2022-15760",
+      "title3",
+      "art-4",
+      "Artículo 4. Duración del mandato."
     ]
   ],
   "salientes": [
@@ -43483,6 +43633,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-10",
       "Artículo 10. Junta electoral."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title3",
+      "art-49",
+      "Artículo 49. Información a las administraciones pública"
     ]
   ],
   "salvaguardia": [
@@ -45331,6 +45487,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-75",
       "Artículo 75. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2022-19912",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones de los transportistas."
+    ],
+    [
+      "BOE-A-2022-16198",
+      "title1",
+      "art-9",
+      "Artículo 9. Dirección General de Estadísticas Económica"
     ]
   ],
   "saludables": [
@@ -45749,6 +45917,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-32",
       "Artículo 32. Procedimiento de revocación de la autoriza"
+    ],
+    [
+      "BOE-A-2022-16198",
+      "title1",
+      "art-10",
+      "Artículo 10. Funciones de las demás unidades de la estr"
     ]
   ],
   "satisfactorios": [
@@ -47029,6 +47203,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title15",
       "art-13-10",
       "Artículo 13. Asignación de recursos para usos y demanda"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title1",
+      "art-14",
+      "Artículo 14. Destino de un eventual superávit del Secto"
     ]
   ],
   "sacarse": [
@@ -47305,6 +47485,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-21",
       "Artículo 21. Dirección General del Servicio Exterior."
+    ],
+    [
+      "BOE-A-2022-11511",
+      "title2",
+      "art-10",
+      "Artículo 10. Protocolo de pruebas."
     ]
   ],
   "sabores": [
@@ -49567,6 +49753,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-56",
+      "Artículo 56. Reducción del precio de abonos y títulos m"
     ]
   ],
   "satisfaciendose": [
@@ -49845,6 +50037,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-61",
       "Artículo 61. Infracciones graves."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title1",
+      "art-11",
+      "Artículo 11. Medidas para la promoción del reciclado de"
     ]
   ],
   "salvas": [
@@ -50573,6 +50771,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-12",
       "Artículo 12. Otras condiciones."
+    ],
+    [
+      "BOE-A-2022-14057",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos para la instalación y funcionami"
     ]
   ],
   "saunas": [
@@ -51153,6 +51357,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-17",
       "Artículo 17. La Dirección de Prestación de Infraestruct"
+    ],
+    [
+      "BOE-A-2022-12927",
+      "title13",
+      "art-37",
+      "Artículo 37. Gestión, ordenación y funcionamiento del R"
     ]
   ],
   "salina": [
@@ -51929,6 +52139,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-9",
       "Artículo 9. Consideración como contingencia profesional"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del Real Decreto-ley 8/2021, d"
     ]
   ],
   "salvarlos": [
@@ -53469,6 +53685,30 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-7",
       "Artículo 7. Elaboración de listas públicas."
+    ]
+  ],
+  "salchicherias": [
+    [
+      "BOE-A-2022-21681",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "salchicheria": [
+    [
+      "BOE-A-2022-21681",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "sandias": [
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-4",
+      "Artículo 4. Requisitos de temperatura de los productos "
     ]
   ]
 };

@@ -1,0 +1,101 @@
+// Índice de artículos de BOE-A-2022-21136 agrupados por Título.
+window.BOE_INDICES = window.BOE_INDICES || {};
+window.BOE_INDICES["BOE-A-2022-21136"] = {
+  "idBoe": "BOE-A-2022-21136",
+  "titulo": "Real Decreto 992/2022, de 29 de noviembre, por el que se establece el marco de actuación para un uso sostenible de antibióticos en especies de interés ganadero.",
+  "rango": "Real Decreto",
+  "ambito": "Estatal",
+  "fechaDisposicion": "20221129",
+  "fechaPublicacion": "20221214",
+  "fechaVigencia": "20230102",
+  "fechaActualizacionBoe": "20251220T151420Z",
+  "estatusDerogacion": "",
+  "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
+  "vigenciaAgotada": "N",
+  "urlEli": "https://www.boe.es/eli/es/rd/2022/11/29/992",
+  "actualizadoLocal": "2026-12-05",
+  "proximaVigenciaBoe": "",
+  "totalBloques": 1,
+  "articulos": [
+    {
+      "id": "art-1",
+      "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2022-21136/title1.md",
+      "historial": true,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-2",
+      "titulo": "Artículo 2. Definiciones.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2022-21136/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-3",
+      "titulo": "Artículo 3. Cálculo del consumo habitual y trimestral por explotación y del indicador de referencia nacional en PRESVET.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2022-21136/title1.md",
+      "historial": true,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-4",
+      "titulo": "Artículo 4. Controles y actuaciones.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2022-21136/title1.md",
+      "historial": true,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-5",
+      "titulo": "Artículo 5. Responsabilidad.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2022-21136/title1.md",
+      "historial": true,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-6",
+      "titulo": "Artículo 6. Régimen sancionador.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2022-21136/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    }
+  ]
+};

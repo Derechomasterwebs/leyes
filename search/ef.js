@@ -23021,6 +23021,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title1",
       "articulo-segundo",
       "Artículo segundo."
+    ],
+    [
+      "BOE-A-2022-12644",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "eficientes": [
@@ -23849,6 +23855,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title3",
       "art-46",
       "Artículo 46. Obligaciones de información."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-34",
+      "Artículo 34. Financiación de las operaciones de gestión"
     ]
   ],
   "efectuaron": [
@@ -24343,6 +24355,48 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title1",
       "art-5",
       "Artículo 5. Requisitos de los proyectos de inversión."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-28",
+      "Artículo 28. Funciones del Servicio o Unidad Técnica de"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title6",
+      "art-60",
+      "Artículo 60. Principios generales."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title6",
+      "art-62",
+      "Artículo 62. Evacuación de efluentes radiactivos y resi"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title6",
+      "art-63",
+      "Artículo 63. Niveles de emisión de efluentes radiactivo"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title6",
+      "art-66",
+      "Artículo 66. Equipamiento en relación con los efluentes"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title10",
+      "art-84",
+      "Artículo 84. Autoridades competentes."
     ]
   ],
   "efectuarle": [

@@ -142,5 +142,13 @@ window.BOE_SEARCH_SHARDS["if"] = {
       "art-2",
       "Artículo 2. Autorización para la creación del Consorcio"
     ]
+  ],
+  "ifcm": [
+    [
+      "BOE-A-2022-19914",
+      "title1",
+      "art-10",
+      "Artículo 10. Puntos habilitados para los controles y pe"
+    ]
   ]
 };

@@ -1,0 +1,101 @@
+// Índice de artículos de BOE-A-2022-14680 agrupados por Título.
+window.BOE_INDICES = window.BOE_INDICES || {};
+window.BOE_INDICES["BOE-A-2022-14680"] = {
+  "idBoe": "BOE-A-2022-14680",
+  "titulo": "Real Decreto-ley 16/2022, de 6 de septiembre, para la mejora de las condiciones de trabajo y de Seguridad Social de las personas trabajadoras al servicio del hogar.",
+  "rango": "Real Decreto-ley",
+  "ambito": "Estatal",
+  "fechaDisposicion": "20220906",
+  "fechaPublicacion": "20220908",
+  "fechaVigencia": "20220909",
+  "fechaActualizacionBoe": "20251220T151350Z",
+  "estatusDerogacion": "",
+  "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
+  "vigenciaAgotada": "N",
+  "urlEli": "https://www.boe.es/eli/es/rdl/2022/09/06/16",
+  "actualizadoLocal": "2026-12-05",
+  "proximaVigenciaBoe": "",
+  "totalBloques": 1,
+  "articulos": [
+    {
+      "id": "articulo-primero-modificacion-de-la-ley-31-1995-de-8-de-novi",
+      "titulo": "Artículo primero. Modificación de la Ley 31/1995, de 8 de noviembre, de prevención de Riesgos Laborales.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2022-14680/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
+      "titulo": "Artículo segundo. Modificación del texto refundido de la Ley del Estatuto de los Trabajadores, aprobado por el Real Decreto Legislativo 2/2015, de 23 de octubre.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2022-14680/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
+      "titulo": "Artículo tercero. Modificación del texto refundido de la Ley General de Seguridad Social, aprobado por el Real Decreto Legislativo 8/2015, de 30 de octubre.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2022-14680/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "articulo-cuarto-modificacion-del-real-decreto-505-1985-de-6-",
+      "titulo": "Artículo cuarto. Modificación del Real Decreto 505/1985, de 6 de marzo, sobre organización y funcionamiento del Fondo de Garantía Salarial.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2022-14680/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "articulo-quinto-modificacion-del-real-decreto-1620-2011-de-1",
+      "titulo": "Artículo quinto. Modificación del Real Decreto 1620/2011, de 14 de noviembre, por el que se regula la relación laboral de carácter especial del servicio del hogar familiar.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2022-14680/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "articulo-sexto-modificacion-del-reglamento-general-sobre-ins",
+      "titulo": "Artículo sexto. Modificación del Reglamento General sobre inscripción de empresas y afiliación, altas, bajas y variaciones de datos de trabajadores en la Seguridad Social, aprobado por el Real Decreto 84/1996, de 26 de enero.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2022-14680/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    }
+  ]
+};

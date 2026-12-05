@@ -1,0 +1,101 @@
+// Índice de artículos de BOE-A-2022-15354 agrupados por Título.
+window.BOE_INDICES = window.BOE_INDICES || {};
+window.BOE_INDICES["BOE-A-2022-15354"] = {
+  "idBoe": "BOE-A-2022-15354",
+  "titulo": "Real Decreto-ley 17/2022, de 20 de septiembre, por el que se adoptan medidas urgentes en el ámbito de la energía, en la aplicación del régimen retributivo a las instalaciones de cogeneración y se reduce temporalmente el tipo del Impuesto sobre el Valor Añadido aplicable a las entregas, importaciones y adquisiciones intracomunitarias de determinados combustibles.",
+  "rango": "Real Decreto-ley",
+  "ambito": "Estatal",
+  "fechaDisposicion": "20220920",
+  "fechaPublicacion": "20220921",
+  "fechaVigencia": "20220922",
+  "fechaActualizacionBoe": "20251220T151351Z",
+  "estatusDerogacion": "",
+  "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
+  "vigenciaAgotada": "N",
+  "urlEli": "https://www.boe.es/eli/es/rdl/2022/09/20/17",
+  "actualizadoLocal": "2026-12-05",
+  "proximaVigenciaBoe": "",
+  "totalBloques": 3,
+  "articulos": [
+    {
+      "id": "art-1",
+      "titulo": "Artículo 1. Renuncia de las cogeneraciones al régimen retributivo específico a los efectos de la aplicación del mecanismo regulado en el Real Decreto-ley 10/2022, de 13 de mayo.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2022-15354/title1.md",
+      "historial": true,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO I — Renuncia al régimen retributivo específico de las cogeneraciones a los efectos de la aplicación del mecanismo regulado en el Real Decreto-ley 10/2022, de 13 de mayo",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-2",
+      "titulo": "Artículo 2. Modificación del Real Decreto 1955/2000, de 1 de diciembre, por el que se regulan las actividades de transporte, distribución, comercialización, suministro y procedimientos de autorización de instalaciones de energía eléctrica.",
+      "bloque": "title2",
+      "archivo": "leyes/BOE-A-2022-15354/title2.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO II — Impulso a la tramitación, puesta en servicio y evacuación de la generación renovable",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-3",
+      "titulo": "Artículo 3. Modificación del Real Decreto 413/2014, de 6 de junio, por el que se regula la actividad de producción de energía eléctrica a partir de fuentes de energía renovables, cogeneración y residuos.",
+      "bloque": "title2",
+      "archivo": "leyes/BOE-A-2022-15354/title2.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO II — Impulso a la tramitación, puesta en servicio y evacuación de la generación renovable",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-4",
+      "titulo": "Artículo 4. Establecimiento de los niveles admisibles de carga en la red de transporte de energía eléctrica.",
+      "bloque": "title2",
+      "archivo": "leyes/BOE-A-2022-15354/title2.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO II — Impulso a la tramitación, puesta en servicio y evacuación de la generación renovable",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-5",
+      "titulo": "Artículo 5. Tipo del Impuesto sobre el Valor Añadido aplicable temporalmente a las entregas, importaciones y adquisiciones intracomunitarias de gas natural.",
+      "bloque": "title3",
+      "archivo": "leyes/BOE-A-2022-15354/title3.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO III — Medidas urgentes de reducción del tipo aplicable del Impuesto sobre el Valor Añadido a las entregas, importaciones y adquisiciones intracomunitarias de determinados combustibles",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-6",
+      "titulo": "Artículo 6. Tipo del Impuesto sobre el Valor Añadido aplicable temporalmente a las entregas, importaciones y adquisiciones intracomunitarias de briquetas y pellets procedentes de la biomasa y a la madera para leña.",
+      "bloque": "title3",
+      "archivo": "leyes/BOE-A-2022-15354/title3.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO III — Medidas urgentes de reducción del tipo aplicable del Impuesto sobre el Valor Añadido a las entregas, importaciones y adquisiciones intracomunitarias de determinados combustibles",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    }
+  ]
+};

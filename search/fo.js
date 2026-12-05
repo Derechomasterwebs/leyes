@@ -13377,6 +13377,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-44",
       "Artículo 44. Procedimiento para la rectificación regist"
+    ],
+    [
+      "BOE-A-2022-19403",
+      "title2",
+      "art-4",
+      "Artículo 4. Sujeción al Código de Buenas Prácticas."
     ]
   ],
   "formulados": [
@@ -25449,6 +25455,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-34",
       "Artículo 34. Penalización por importes no subvencionabl"
+    ],
+    [
+      "BOE-A-2022-23045",
+      "title3",
+      "art-32",
+      "Artículo 32. Retenciones aplicables a las cesiones de d"
+    ],
+    [
+      "BOE-A-2022-11511",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "folletos": [
@@ -26619,6 +26637,24 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-70",
       "Artículo 70. Notificaciones, citaciones, emplazamientos"
+    ],
+    [
+      "BOE-A-2022-16583",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones de la Mesa Nacional del Regadío."
+    ],
+    [
+      "BOE-A-2022-15763",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2022-15763",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición."
     ]
   ],
   "fomentaran": [
@@ -33615,6 +33651,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-7",
       "Artículo 7. Requisitos de bienestar animal de las explo"
+    ],
+    [
+      "BOE-A-2022-16583",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición de la Mesa Nacional del Regadío"
+    ],
+    [
+      "BOE-A-2022-16198",
+      "title1",
+      "art-6",
+      "Artículo 6. Órganos directivos y otros órganos."
     ]
   ],
   "formule": [
@@ -37199,6 +37247,24 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-21",
       "Artículo 21. Compromiso de mantenimiento del empleo."
+    ],
+    [
+      "BOE-A-2022-21680",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-20184",
+      "title3",
+      "art-12",
+      "Artículo 12. Notificación de transacciones sospechosas,"
+    ],
+    [
+      "BOE-A-2022-14058",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito material de aplicación."
     ]
   ],
   "formalice": [
@@ -44517,6 +44583,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-74",
       "Artículo 74. Consulta a la Dirección General de lo Cont"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-33",
+      "Artículo 33. Ayudas a los servicios de transporte marít"
     ]
   ],
   "formulan": [
@@ -45147,6 +45219,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-9",
       "Artículo 9. Distribución territorial de las subvencione"
+    ],
+    [
+      "BOE-A-2022-19918",
+      "title1",
+      "art-8",
+      "Artículo 8. Procedimiento de inscripción."
     ]
   ],
   "foral": [
@@ -46777,6 +46855,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-1",
       "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title4",
+      "art-74",
+      "Artículo 74. Nueva Línea directa de ayuda a personas fí"
     ]
   ],
   "forestales": [
@@ -49119,6 +49203,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-36",
       "Artículo 36. Acción exterior."
+    ],
+    [
+      "BOE-A-2022-16198",
+      "title1",
+      "art-4",
+      "Artículo 4. La Presidencia."
     ]
   ],
   "fomentara": [
@@ -52279,6 +52369,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-88",
       "Artículo 88. Ejercicio de acciones y disposición de la "
+    ],
+    [
+      "BOE-A-2022-21680",
+      "title1",
+      "art-4",
+      "Artículo 4. Sujetos obligados."
     ]
   ],
   "formalizaran": [
@@ -55097,6 +55193,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title5",
       "art-62",
       "Artículo 62. Sistema de Información Nacional de Agua de"
+    ],
+    [
+      "BOE-A-2022-12509",
+      "title2",
+      "art-5",
+      "Artículo 5. Solicitud del Sello de Inclusión Social."
     ]
   ],
   "fotograficas": [
@@ -57325,6 +57427,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title8",
       "art-210",
       "Artículo 210."
+    ],
+    [
+      "BOE-A-2022-19918",
+      "title1",
+      "art-8",
+      "Artículo 8. Procedimiento de inscripción."
     ]
   ],
   "forzadas": [
@@ -60295,6 +60403,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title12",
       "art-271",
       "Artículo 271."
+    ],
+    [
+      "BOE-A-2022-12927",
+      "title3",
+      "art-8",
+      "Artículo 8. Servicios extraordinarios."
     ]
   ],
   "forzosas": [
@@ -60497,6 +60611,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title5",
       "art-237",
       "Artículo 237. Estudio para la evaluación de los efectos"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title1",
+      "art-22",
+      "Artículo 22. Procedimiento de determinación de afección"
     ]
   ],
   "fotovoltaico": [
@@ -62661,6 +62781,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-75",
       "Artículo 75. Personas LGTBI en situación de sinhogarism"
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos específicos para los productos d"
     ]
   ],
   "fortaleciendo": [
@@ -63009,6 +63135,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-5",
       "Artículo 5. Definición de potencia instalada a efectos "
+    ],
+    [
+      "BOE-A-2022-19914",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "focal": [
@@ -65417,6 +65549,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-20",
       "Artículo 20. Pago por consignación."
+    ],
+    [
+      "BOE-A-2022-20184",
+      "title3",
+      "art-11",
+      "Artículo 11. Comunicación de transacciones con particul"
     ]
   ],
   "fondeos": [
@@ -65731,6 +65869,14 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-15",
       "Artículo 15. Ámbitos de inversión."
+    ]
+  ],
+  "fotones": [
+    [
+      "BOE-A-2022-21682",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ]
 };

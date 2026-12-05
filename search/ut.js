@@ -5551,6 +5551,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title2",
       "art-14",
       "Artículo 14. Uso de las marcas de calidad."
+    ],
+    [
+      "BOE-A-2022-20184",
+      "title2",
+      "art-6",
+      "Artículo 6. Concesión de la licencia."
     ]
   ],
   "utiles": [
@@ -6291,6 +6297,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title5",
       "art-20",
       "Artículo 20. Innecesariedad de bienes."
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-14",
+      "Artículo 14. Acceso de animales a los establecimientos "
     ]
   ],
   "utilizaran": [
@@ -8885,6 +8897,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title1",
       "art-3",
       "Artículo 3. Clasificación de las explotaciones de ganad"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "utilicen": [
@@ -10739,6 +10757,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title1",
       "art-10",
       "Artículo 10. Actas."
+    ],
+    [
+      "BOE-A-2022-15760",
+      "title4",
+      "art-27",
+      "Artículo 27. Acta de la sesión."
     ]
   ],
   "utilizada": [
@@ -14899,6 +14923,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title6",
       "art-72",
       "Artículo 72. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-10",
+      "Artículo 10. Zonas de degustación en el comercio al por"
     ]
   ],
   "utilizo": [
@@ -15697,6 +15727,18 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title6",
       "art-66",
       "Artículo 66. Punto de cumplimiento en la empresa alimen"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "utilizandolas": [
@@ -15961,6 +16003,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title6",
       "art-63",
       "Artículo 63. Rendimientos del trabajo."
+    ],
+    [
+      "BOE-A-2022-21680",
+      "title1",
+      "art-9",
+      "Artículo 9. Aplicación electrónica «Registro de Contrat"
     ]
   ],
   "utilizable": [
@@ -16687,6 +16735,22 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title3",
       "art-8",
       "Artículo 8."
+    ]
+  ],
+  "utilitarias": [
+    [
+      "BOE-A-2022-22131",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "utpr": [
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-25",
+      "Artículo 25. Servicios y Unidades Técnicas de Protecció"
     ]
   ]
 };

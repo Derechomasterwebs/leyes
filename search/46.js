@@ -237,6 +237,12 @@ window.BOE_SEARCH_SHARDS["46"] = {
       "title1",
       "art-10",
       "Artículo 10. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title4",
+      "art-64",
+      "Artículo 64. Concesión de créditos extraordinarios para"
     ]
   ],
   "467g": [

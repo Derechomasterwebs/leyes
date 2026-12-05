@@ -241,6 +241,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-8",
       "Artículo 8. Condiciones sobre ubicación y separación sa"
+    ],
+    [
+      "BOE-A-2022-14057",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos para la instalación y funcionami"
     ]
   ],
   "ilicitas": [
@@ -1629,6 +1635,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title3",
       "art-27",
       "Artículo 27. Patentes, marcas, propiedad industrial, in"
+    ],
+    [
+      "BOE-A-2022-20184",
+      "title1",
+      "art-3",
+      "Artículo 3. Punto de Contacto Nacional."
     ]
   ],
   "ilicito": [
@@ -2153,6 +2165,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-23",
       "Artículo 23. Actuaciones generales ante incidencias."
+    ],
+    [
+      "BOE-A-2022-12644",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "ilegalidad": [
@@ -5211,6 +5229,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title22",
       "art-197",
       "Artículo 197. Límites a la propiedad intelectual y medi"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "ilocalizable": [

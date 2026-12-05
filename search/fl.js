@@ -655,6 +655,24 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title3",
       "art-7",
       "Artículo 7. Publicidad."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title2",
+      "art-29",
+      "Artículo 29. Ayudas de Estado por consumo de gasóleo a "
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title5",
+      "art-97",
+      "Artículo 97. Prórroga de las medidas extraordinarias de"
+    ],
+    [
+      "BOE-A-2022-12927",
+      "title9",
+      "art-25",
+      "Artículo 25. Subdirección General de Movilidad Oficial."
     ]
   ],
   "flotante": [
@@ -1949,6 +1967,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones del Órgano de coordinación del Si"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-47",
+      "Artículo 47. Establecimiento obligatorio del sistema de"
     ]
   ],
   "flexibilizar": [
@@ -2053,6 +2077,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title3",
       "art-30",
       "Artículo 30. Ampliación del límite de endeudamiento net"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title2",
+      "art-29",
+      "Artículo 29. Ayudas de Estado por consumo de gasóleo a "
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "flexibilidad": [
@@ -2553,6 +2589,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title4",
       "art-30",
       "Artículo 30. Comisión Social de Seguimiento del Fondo R"
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title3",
+      "art-20",
+      "Artículo 20. Flexibilidad del sistema de Análisis de Pe"
     ]
   ],
   "flexible": [
@@ -4783,6 +4825,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title3",
+      "art-51",
+      "Artículo 51. Cooperación administrativa e intercambio d"
     ]
   ],
   "fluviales": [
@@ -5815,6 +5869,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title4",
       "art-27",
       "Artículo 27. Acuerdo para las dotaciones del Fondo RED "
+    ],
+    [
+      "BOE-A-2022-19403",
+      "title2",
+      "art-7",
+      "Artículo 7. Consecuencias de la solicitud indebida por "
     ]
   ],
   "flexibles": [
@@ -6511,6 +6571,54 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title5",
       "art-17",
       "Artículo 17. Ajuste por el Impuesto sobre los Gases Flu"
+    ],
+    [
+      "BOE-A-2022-14274",
+      "title1",
+      "articulo-unico-aprobacion-del-reglamento-del-impuesto-sobre-",
+      "Artículo único. Aprobación del Reglamento del Impuesto "
+    ],
+    [
+      "BOE-A-2022-14274",
+      "title1",
+      "art-1",
+      "Artículo 1. Supuestos de no sujeción y exenciones."
+    ],
+    [
+      "BOE-A-2022-14274",
+      "title1",
+      "art-3",
+      "Artículo 3. Liquidación y pago del impuesto."
+    ],
+    [
+      "BOE-A-2022-14274",
+      "title1",
+      "art-3-bis",
+      "Artículo 3 bis. Autoliquidaciones rectificativas."
+    ],
+    [
+      "BOE-A-2022-14274",
+      "title1",
+      "art-4",
+      "Artículo 4. Registro territorial del Impuesto sobre los"
+    ],
+    [
+      "BOE-A-2022-14274",
+      "title1",
+      "art-5",
+      "Artículo 5. Autorización de almacenistas de gases fluor"
+    ],
+    [
+      "BOE-A-2022-14274",
+      "title1",
+      "art-6",
+      "Artículo 6. Código de identificación."
+    ],
+    [
+      "BOE-A-2022-14274",
+      "title1",
+      "art-7",
+      "Artículo 7. Cese de la actividad y revocación."
     ]
   ],
   "fluorado": [
@@ -6537,6 +6645,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title6",
       "art-85",
       "Artículo 85. Tipo Impositivo."
+    ],
+    [
+      "BOE-A-2022-14274",
+      "title1",
+      "art-3",
+      "Artículo 3. Liquidación y pago del impuesto."
     ]
   ],
   "fluor": [
@@ -7905,6 +8019,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-14057",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "flagrancia": [
@@ -7921,6 +8047,14 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "flavobrunneum": [
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos específicos para los productos d"
     ]
   ]
 };

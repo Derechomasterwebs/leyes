@@ -2669,6 +2669,18 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title1",
       "art-3",
       "Artículo 3. Medidas aplicables."
+    ],
+    [
+      "BOE-A-2022-12509",
+      "title3",
+      "art-11",
+      "Artículo 11. Facultades y compromisos de las personas f"
+    ],
+    [
+      "BOE-A-2022-12509",
+      "title3",
+      "art-13",
+      "Artículo 13. Premios y jornadas de inclusión social."
     ]
   ],
   "joven": [
@@ -3145,6 +3157,12 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title4",
       "art-11",
       "Artículo 11. Otros umbrales indicativos."
+    ],
+    [
+      "BOE-A-2022-23045",
+      "title3",
+      "art-23",
+      "Artículo 23. Condiciones específicas de acceso a la res"
     ]
   ],
   "joyas": [

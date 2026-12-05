@@ -4355,6 +4355,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-22131",
+      "title1",
+      "art-3",
+      "Artículo 3. Función y alcance de la marca."
+    ],
+    [
+      "BOE-A-2022-19403",
+      "title2",
+      "art-6",
+      "Artículo 6. Seguimiento del cumplimiento del Código de "
     ]
   ],
   "datos": [
@@ -6385,6 +6397,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title5",
       "art-28",
       "Artículo 28. Condiciones de venta a distancia de medica"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title5",
+      "art-94",
+      "Artículo 94. Beneficios fiscales."
     ]
   ],
   "dato": [
@@ -12241,6 +12259,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title5",
       "art-47",
       "Artículo 47. Recepción de entregas y paquetes."
+    ],
+    [
+      "BOE-A-2022-15760",
+      "title4",
+      "art-11",
+      "Artículo 11. Funciones de la Secretaría del Consejo."
     ]
   ],
   "dandosele": [
@@ -12835,6 +12859,30 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-8",
       "Artículo 8. Solicitudes de alta, baja o modificación de"
+    ],
+    [
+      "BOE-A-2022-23045",
+      "title1",
+      "art-11",
+      "Artículo 11. Cálculo del valor medio regional planifica"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title4",
+      "art-74",
+      "Artículo 74. Nueva Línea directa de ayuda a personas fí"
+    ],
+    [
+      "BOE-A-2022-21680",
+      "title1",
+      "art-9",
+      "Artículo 9. Aplicación electrónica «Registro de Contrat"
+    ],
+    [
+      "BOE-A-2022-12927",
+      "title13",
+      "art-40",
+      "Artículo 40. Comisión de Adquisición e Inventario de Ve"
     ]
   ],
   "darles": [
@@ -13345,6 +13393,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-21",
       "Artículo 21. Modificación de la resolución de otorgamie"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-12",
+      "Artículo 12. Diseño del producto, requisitos y condicio"
     ]
   ],
   "danando": [
@@ -14141,6 +14195,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-3",
       "Artículo 3. Régimen excepcional en materia de endeudami"
+    ],
+    [
+      "BOE-A-2022-19403",
+      "title2",
+      "art-2",
+      "Artículo 2. Establecimiento del nuevo Código de Buenas "
+    ],
+    [
+      "BOE-A-2022-19403",
+      "title2",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación y desarrollo mediante "
     ]
   ],
   "dandoseles": [
@@ -14367,6 +14433,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title4",
       "art-32",
       "Artículo 32. Funciones de la Tesorería."
+    ],
+    [
+      "BOE-A-2022-14058",
+      "title2",
+      "art-9",
+      "Artículo 9. Presentación de propuestas y sugerencias."
     ]
   ],
   "danen": [
@@ -15737,6 +15809,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title7",
       "art-70",
       "Artículo 70. Documentación justificativa."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-18",
+      "Artículo 18. Planes empresariales de prevención y ecodi"
     ]
   ],
   "dap": [

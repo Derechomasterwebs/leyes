@@ -1,0 +1,12 @@
+<!-- ART:art-6 -->
+# Artículo 6. Principios generales.
+
+El control de todas las situaciones de exposición a las radiaciones ionizantes se fundamenta en un sistema de protección radiológica basado en los siguientes principios:
+
+a) Justificación: las decisiones que introduzcan una práctica deberán justificarse mediante un análisis que asegure que el beneficio individual o social que resulte de la práctica compense el detrimento de la salud que esta pueda causar. Las decisiones que introduzcan o alteren una vía de exposición para situaciones de exposición existentes y de emergencia deberán justificarse demostrando que la nueva situación es más beneficiosa que perjudicial.
+
+b) Optimización: la protección radiológica de las personas sometidas a exposición ocupacional o como miembros del público se optimizará con el objetivo de mantener la magnitud de las dosis individuales, la probabilidad de exposición y el número de personas expuestas lo más bajos que sea razonablemente posible teniendo en cuenta el estado actual de los conocimientos técnicos y factores económicos y sociales. Este principio se aplicará no solo en cuanto a la dosis efectiva sino también, cuando proceda, en cuanto a las dosis equivalentes, como medida de precaución para tener en cuenta las incertidumbres en lo que se refiere a la existencia de perjuicios para la salud por debajo del umbral en que se producen reacciones tisulares.
+
+c) Limitación de dosis: en situaciones de exposición planificada, la suma de las dosis recibidas por cualquier persona no superará los límites de dosis establecidos, tanto para la exposición ocupacional como para la de los miembros del público. Los límites de dosis se aplican a la suma de las dosis procedentes de las exposiciones externas en el período especificado y las dosis comprometidas a cincuenta años (hasta setenta años en el caso de niños) a causa de las incorporaciones producidas en el mismo período. En su cómputo no se incluirá la dosis debida al fondo radiactivo natural salvo en las actividades consideradas en el artículo 75, ni la exposición sufrida como consecuencia de exámenes y tratamientos médicos.
+
+Sin perjuicio de lo anterior, este principio no se aplicará a la exposición deliberada y voluntaria de personas, cuando ello no constituya parte de su ocupación, para ayudar o aliviar a pacientes en diagnóstico o tratamiento médico; ni a la exposición de voluntarios que participen en programas de investigación médica y biomédica.

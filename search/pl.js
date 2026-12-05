@@ -9723,6 +9723,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-17",
       "Artículo 17. Otros órganos ejecutivos."
+    ],
+    [
+      "BOE-A-2022-19912",
+      "title2",
+      "art-15",
+      "Artículo 15. Obligaciones de los organizadores."
+    ],
+    [
+      "BOE-A-2022-12927",
+      "title9",
+      "art-22",
+      "Artículo 22. Funciones."
     ]
   ],
   "planeamiento": [
@@ -11745,6 +11757,42 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-40",
       "Artículo 40. Zonas geográficas de UAS generales por raz"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-23",
+      "Artículo 23. Alcance general de la contribución financi"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-34",
+      "Artículo 34. Financiación de las operaciones de gestión"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-40",
+      "Artículo 40. Financiación de las operaciones de gestión"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-45",
+      "Artículo 45. Financiación de las operaciones de gestión"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-46",
+      "Artículo 46. Establecimiento obligatorio del sistema de"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-47",
+      "Artículo 47. Establecimiento obligatorio del sistema de"
     ]
   ],
   "pleno": [
@@ -14145,6 +14193,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-16",
       "Artículo 16. Procedimiento para el establecimiento del "
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title5",
+      "art-97",
+      "Artículo 97. Prórroga de las medidas extraordinarias de"
+    ],
+    [
+      "BOE-A-2022-19403",
+      "title2",
+      "art-5",
+      "Artículo 5. Formalización de las operaciones de novació"
+    ],
+    [
+      "BOE-A-2022-12927",
+      "title3",
+      "art-5",
+      "Artículo 5. Servicios de representación."
     ]
   ],
   "plenamente": [
@@ -16721,6 +16787,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-79",
       "Artículo 79. Actuaciones complementarias y resolución."
+    ],
+    [
+      "BOE-A-2022-15760",
+      "title2",
+      "art-3",
+      "Artículo 3. Funciones del Consejo de la Guardia Civil."
     ]
   ],
   "plurianuales": [
@@ -17491,6 +17563,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-32",
       "Artículo 32. Retirada de la ayuda."
+    ],
+    [
+      "BOE-A-2022-16198",
+      "title1",
+      "art-9-bis",
+      "Artículo 9 bis. Dirección General de Cuentas Nacionales"
+    ],
+    [
+      "BOE-A-2022-12930",
+      "title4",
+      "art-8",
+      "Artículo 8. El Consejo Rector. Composición y funciones."
     ]
   ],
   "plantillas": [
@@ -18669,6 +18753,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-8",
       "Artículo 8. Naturaleza de los órganos arbitrales."
+    ],
+    [
+      "BOE-A-2022-14058",
+      "title1",
+      "art-5",
+      "Artículo 5. Naturaleza y efectos de las comunicaciones "
     ]
   ],
   "plantearse": [
@@ -19471,6 +19561,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-59",
       "Artículo 59. Plan Sanitario del Agua."
+    ],
+    [
+      "BOE-A-2022-14058",
+      "title2",
+      "art-9",
+      "Artículo 9. Presentación de propuestas y sugerencias."
     ]
   ],
   "planteada": [
@@ -19839,6 +19935,30 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-21",
       "Artículo 21. Modificación de la resolución de otorgamie"
+    ],
+    [
+      "BOE-A-2022-14058",
+      "title2",
+      "art-10",
+      "Artículo 10. Análisis y estudio."
+    ],
+    [
+      "BOE-A-2022-14058",
+      "title2",
+      "art-11",
+      "Artículo 11. Finalización de las propuestas y sugerenci"
+    ],
+    [
+      "BOE-A-2022-14058",
+      "title3",
+      "art-13",
+      "Artículo 13. Inicio del procedimiento de queja."
+    ],
+    [
+      "BOE-A-2022-14058",
+      "title3",
+      "art-14",
+      "Artículo 14. Tramitación."
     ]
   ],
   "pluralidad": [
@@ -21331,6 +21451,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-54",
       "Artículo 54. Detección de peligros y eventos peligrosos"
+    ],
+    [
+      "BOE-A-2022-12508",
+      "title1",
+      "art-6",
+      "Artículo 6. Vocalías."
     ]
   ],
   "pluriprovinciales": [
@@ -25235,6 +25361,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-10",
       "Artículo 10. El consejo de dirección."
+    ],
+    [
+      "BOE-A-2022-12927",
+      "title3",
+      "art-8-bis",
+      "Artículo 8 bis. Servicios especiales."
     ]
   ],
   "plurales": [
@@ -25599,6 +25731,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-35",
       "Artículo 35. Admisión e inadmisión de las solicitudes d"
+    ],
+    [
+      "BOE-A-2022-21740",
+      "title3",
+      "art-24",
+      "Artículo 24. Solicitud de contacto a la autoridad compe"
+    ],
+    [
+      "BOE-A-2022-21740",
+      "title3",
+      "art-26",
+      "Artículo 26. Decisión en relación con el conflicto de j"
+    ],
+    [
+      "BOE-A-2022-14058",
+      "title1",
+      "art-6",
+      "Artículo 6. Causas de inadmisión."
     ]
   ],
   "planos": [
@@ -26855,6 +27005,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-45",
       "Artículo 45. Tuberías de plomo."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-12",
+      "Artículo 12. Diseño del producto, requisitos y condicio"
     ]
   ],
   "plasticos": [
@@ -27007,6 +27163,30 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-13",
       "Artículo 13. Periodo de mantenimiento de las inversione"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-12",
+      "Artículo 12. Diseño del producto, requisitos y condicio"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-13",
+      "Artículo 13. Obligaciones de marcado y de información."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-16",
+      "Artículo 16. Obligaciones de información en materia de "
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-21",
+      "Artículo 21. Obligaciones generales de los sistemas de "
     ]
   ],
   "plasma": [
@@ -27565,6 +27745,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-79",
       "Artículo 79. Infracciones."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title4",
+      "art-63",
+      "Artículo 63. Concesión directa de subvención a la Comun"
+    ],
+    [
+      "BOE-A-2022-12927",
+      "title6",
+      "art-12",
+      "Artículo 12. Registro de matrículas y documentación de "
     ]
   ],
   "plastico": [
@@ -27951,6 +28143,102 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-16",
       "Artículo 16. Ajuste por el impuesto especial sobre los "
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title1",
+      "art-6",
+      "Artículo 6. Objetivos de prevención."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title1",
+      "art-9",
+      "Artículo 9. Medidas de reutilización."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title1",
+      "art-10",
+      "Artículo 10. Objetivos de reciclado y valorización."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title1",
+      "art-11",
+      "Artículo 11. Medidas para la promoción del reciclado de"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-12",
+      "Artículo 12. Diseño del producto, requisitos y condicio"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-13",
+      "Artículo 13. Obligaciones de marcado y de información."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-14",
+      "Artículo 14. Creación de la sección de envases en el Re"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-18",
+      "Artículo 18. Planes empresariales de prevención y ecodi"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-21",
+      "Artículo 21. Obligaciones generales de los sistemas de "
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-29",
+      "Artículo 29. Obligaciones de los sistemas de responsabi"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-47",
+      "Artículo 47. Establecimiento obligatorio del sistema de"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title3",
+      "art-49",
+      "Artículo 49. Información a las administraciones pública"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title3",
+      "art-50",
+      "Artículo 50. Información a los consumidores, usuarios, "
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title4",
+      "art-52",
+      "Artículo 52. Control, seguimiento y supervisión por las"
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-10",
+      "Artículo 10. Zonas de degustación en el comercio al por"
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-18",
+      "Artículo 18. Empleo de recipientes reutilizables aptos "
     ]
   ],
   "plaguicidas": [
@@ -31269,6 +31557,30 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-74",
       "Artículo 74. Traslados intraempresariales de grupos de "
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title3",
+      "art-6",
+      "Artículo 6. Principios generales."
     ]
   ],
   "pluripatologias": [
@@ -31779,6 +32091,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title7",
       "art-54",
       "Artículo 54. Procedimiento de concesión."
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-11",
+      "Artículo 11. Identificación de los productos elaborados"
     ]
   ],
   "pleito": [
@@ -33061,6 +33379,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-38",
       "Artículo 38. Red de distribución."
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-13",
+      "Artículo 13. Suministro directo de alimentos preparados"
+    ],
+    [
+      "BOE-A-2022-16019",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-2022-14057",
+      "title1",
+      "art-5",
+      "Artículo 5. Procedimiento normalizado de trabajo."
     ]
   ],
   "planificara": [
@@ -33573,6 +33909,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-23",
       "Artículo 23. Participación política."
+    ],
+    [
+      "BOE-A-2022-21740",
+      "title2",
+      "art-17",
+      "Artículo 17. Funcionamiento del Sistema de coordinación"
     ]
   ],
   "plenarios": [
@@ -34369,6 +34711,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-44",
       "Artículo 44. Excepciones en las zonas geográficas de UA"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title8",
+      "art-73",
+      "Artículo 73. Principios generales."
+    ],
+    [
+      "BOE-A-2022-11511",
+      "title2",
+      "art-10",
+      "Artículo 10. Protocolo de pruebas."
     ]
   ],
   "pluviales": [
@@ -34613,6 +34973,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-4",
       "Artículo 4. Elaboración y aprobación del Inventario Nac"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-19",
+      "Artículo 19. Medidas en los lugares de trabajo."
     ]
   ],
   "planificador": [
@@ -35239,6 +35605,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-11",
       "Artículo 11. Placa de Normas Básicas de Seguridad."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-33",
+      "Artículo 33. Ayudas a los servicios de transporte marít"
     ]
   ],
   "plastica": [
@@ -36289,6 +36661,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-19",
       "Artículo 19. Justificación de los gastos y solicitudes "
+    ],
+    [
+      "BOE-A-2022-23045",
+      "title1",
+      "art-9",
+      "Artículo 9. Asignación financiera nacional para la ayud"
+    ],
+    [
+      "BOE-A-2022-23045",
+      "title1",
+      "art-11",
+      "Artículo 11. Cálculo del valor medio regional planifica"
+    ],
+    [
+      "BOE-A-2022-23045",
+      "title1",
+      "art-12",
+      "Artículo 12. Establecimiento de los valores regionales "
     ]
   ],
   "pleamar": [
@@ -37273,6 +37663,30 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-15",
       "Artículo 15. Igualdad y no discriminación LGTBI en las "
+    ],
+    [
+      "BOE-A-2022-23045",
+      "title1",
+      "art-11",
+      "Artículo 11. Cálculo del valor medio regional planifica"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title4",
+      "art-9",
+      "Artículo 9. Restricciones de dosis."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title10",
+      "art-84",
+      "Artículo 84. Autoridades competentes."
     ]
   ],
   "plasencia": [
@@ -37466,6 +37880,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
     ],
     [
       "BOE-A-2011-14252",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-21681",
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
@@ -37949,6 +38375,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-2",
       "Artículo 2. Exclusiones."
+    ],
+    [
+      "BOE-A-2022-15286",
+      "title1",
+      "art-1",
+      "Artículo 1. Títulos."
     ]
   ],
   "plantearle": [
@@ -38275,6 +38707,14 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "articulo-unico-modificacion-del-real-decreto-347-2019-de-17-",
       "Artículo único. Modificación del Real Decreto 347/2019,"
+    ]
+  ],
+  "plioceno": [
+    [
+      "BOE-A-2022-16019",
+      "title1",
+      "art-1",
+      "Artículo 1."
     ]
   ]
 };

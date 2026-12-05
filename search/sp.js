@@ -109,6 +109,18 @@ window.BOE_SEARCH_SHARDS["sp"] = {
       "title2",
       "art-4",
       "Artículo 4. Prospecciones y controles sistemáticos."
+    ],
+    [
+      "BOE-A-2022-19912",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-19912",
+      "title2",
+      "art-5",
+      "Artículo 5. Autorización de los transportistas."
     ]
   ],
   "spas": [
@@ -223,6 +235,14 @@ window.BOE_SEARCH_SHARDS["sp"] = {
       "title6",
       "art-24",
       "Artículo 24. Gestión de seguridad por los suministrador"
+    ]
+  ],
+  "spr": [
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-25",
+      "Artículo 25. Servicios y Unidades Técnicas de Protecció"
     ]
   ]
 };

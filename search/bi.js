@@ -4481,6 +4481,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-15",
       "Artículo 15. Sistema de seguimiento, verificación y not"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title1",
+      "art-1",
+      "Artículo 1. Tipo del Impuesto sobre el Valor Añadido ap"
+    ],
+    [
+      "BOE-A-2022-15354",
+      "title3",
+      "art-6",
+      "Artículo 6. Tipo del Impuesto sobre el Valor Añadido ap"
     ]
   ],
   "biologica": [
@@ -4897,6 +4909,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title7",
       "art-33",
       "Artículo 33. Prescripción y uso de medicamentos antimic"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title10",
+      "art-84",
+      "Artículo 84. Autoridades competentes."
     ]
   ],
   "bilaterales": [
@@ -6149,6 +6167,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "billete": [
@@ -6445,6 +6469,24 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-4",
       "Artículo 4. Reducción del precio del billete para jóven"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-44",
+      "Artículo 44. Beneficiarios."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-45",
+      "Artículo 45. Créditos extraordinarios."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-53",
+      "Artículo 53. Reducción del precio de los títulos multiv"
     ]
   ],
   "billetes": [
@@ -7005,6 +7047,24 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-15",
       "Artículo 15. Ámbitos de inversión."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-49",
+      "Artículo 49. Compatibilidad de las medidas de apoyo."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-53",
+      "Artículo 53. Reducción del precio de los títulos multiv"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-54",
+      "Artículo 54. Liquidación a los concesionarios de servic"
     ]
   ],
   "bienal": [
@@ -7385,6 +7445,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-9",
       "Artículo 9. Exposiciones accidentales y no intencionada"
+    ],
+    [
+      "BOE-A-2022-15763",
+      "title1",
+      "art-8",
+      "Artículo 8. Comisión permanente."
     ]
   ],
   "biblioteca": [
@@ -11757,6 +11823,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-43",
       "Artículo 43. Sustancias y medios filtrantes para el tra"
+    ],
+    [
+      "BOE-A-2022-16019",
+      "title1",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "bibliografia": [
@@ -12083,6 +12155,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-91",
       "Artículo 91. Requisitos de los envases."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title1",
+      "art-11",
+      "Artículo 11. Medidas para la promoción del reciclado de"
     ]
   ],
   "biometanol": [
@@ -13227,6 +13305,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title1",
+      "art-11",
+      "Artículo 11. Medidas para la promoción del reciclado de"
     ]
   ],
   "bisfenol": [
@@ -13293,6 +13377,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-10",
       "Artículo 10. Normas específicas relativas al tipo de in"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-12",
+      "Artículo 12. Diseño del producto, requisitos y condicio"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-13",
+      "Artículo 13. Obligaciones de marcado y de información."
     ]
   ],
   "bioproteccion": [
@@ -13931,6 +14027,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-11",
       "Artículo 11. Investigación clínica."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title3",
+      "art-6",
+      "Artículo 6. Principios generales."
     ]
   ],
   "bilingue": [
@@ -14811,6 +14919,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-6",
       "Artículo 6. Condiciones higiénico-sanitarias y de biose"
+    ],
+    [
+      "BOE-A-2022-19912",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos específicos para la autorización"
     ]
   ],
   "bifobico": [
@@ -15205,6 +15319,114 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title8",
       "art-44",
       "Artículo 44. Ayudas destinadas a recuperar el entorno s"
+    ],
+    [
+      "BOE-A-2022-22131",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto, titularidad y aspectos básicos de l"
+    ],
+    [
+      "BOE-A-2022-22131",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-22131",
+      "title1",
+      "art-3",
+      "Artículo 3. Función y alcance de la marca."
+    ],
+    [
+      "BOE-A-2022-22131",
+      "title1",
+      "art-4",
+      "Artículo 4. Licenciatario."
+    ],
+    [
+      "BOE-A-2022-22131",
+      "title1",
+      "art-5",
+      "Artículo 5. Categorías, productos y servicios turístico"
+    ],
+    [
+      "BOE-A-2022-22131",
+      "title2",
+      "art-6",
+      "Artículo 6. Organismo Autónomo Parques Nacionales."
+    ],
+    [
+      "BOE-A-2022-22131",
+      "title2",
+      "art-7",
+      "Artículo 7. Consejo de Gestores de Reservas de la Biosf"
+    ],
+    [
+      "BOE-A-2022-22131",
+      "title2",
+      "art-8",
+      "Artículo 8. Reservas de la Biosfera."
+    ],
+    [
+      "BOE-A-2022-22131",
+      "title3",
+      "art-9",
+      "Artículo 9. Solicitud."
+    ],
+    [
+      "BOE-A-2022-22131",
+      "title3",
+      "art-10",
+      "Artículo 10. Requisitos y documentación necesaria para "
+    ],
+    [
+      "BOE-A-2022-22131",
+      "title3",
+      "art-11",
+      "Artículo 11. Valoración de la solicitud."
+    ],
+    [
+      "BOE-A-2022-22131",
+      "title3",
+      "art-12",
+      "Artículo 12. Concesión de la licencia de uso de la marc"
+    ],
+    [
+      "BOE-A-2022-22131",
+      "title3",
+      "art-13",
+      "Artículo 13. Validez de la licencia."
+    ],
+    [
+      "BOE-A-2022-22131",
+      "title3",
+      "art-15",
+      "Artículo 15. Confidencialidad."
+    ],
+    [
+      "BOE-A-2022-22131",
+      "title4",
+      "art-16",
+      "Artículo 16. Obligaciones del licenciatario."
+    ],
+    [
+      "BOE-A-2022-22131",
+      "title4",
+      "art-17",
+      "Artículo 17. Control y seguimiento del uso correcto de "
+    ],
+    [
+      "BOE-A-2022-22131",
+      "title4",
+      "art-18",
+      "Artículo 18. Condiciones de uso de la marca."
+    ],
+    [
+      "BOE-A-2022-22131",
+      "title4",
+      "art-19",
+      "Artículo 19. Incumplimiento de las obligaciones y condi"
     ]
   ],
   "bilbao": [
@@ -16265,6 +16487,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-5",
       "Artículo 5. Propuesta de modificación de los límites."
+    ],
+    [
+      "BOE-A-2022-16019",
+      "title1",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "big": [
@@ -16651,6 +16879,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title10",
       "art-84",
       "Artículo 84. Funciones."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title8",
+      "art-78",
+      "Artículo 78. Comité del Plan Nacional contra el Radón."
     ]
   ],
   "bisabuelo": [
@@ -17055,6 +17289,28 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ]
+  ],
+  "bivalvos": [
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-4",
+      "Artículo 4. Requisitos de temperatura de los productos "
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos específicos para los productos d"
+    ]
+  ],
+  "birf": [
+    [
+      "BOE-A-2022-19403",
+      "title5",
+      "art-15",
+      "Artículo 15. Autorización para el otorgamiento de avale"
     ]
   ]
 };

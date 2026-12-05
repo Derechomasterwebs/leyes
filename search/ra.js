@@ -259,6 +259,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title9",
       "art-39",
       "Artículo 39. Medidas de protección de la salud."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-38",
+      "Artículo 38. Superación de los límites de dosis."
     ]
   ],
   "razon": [
@@ -5257,6 +5263,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-12509",
+      "title1",
+      "art-4",
+      "Artículo 4. Tipologías del Sello de Inclusión Social."
     ]
   ],
   "radial": [
@@ -9671,6 +9683,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2022-12930",
+      "title4",
+      "art-12",
+      "Artículo 12. Estructura."
     ]
   ],
   "razonable": [
@@ -11761,6 +11779,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-8",
       "Artículo 8. La dirección del instituto."
+    ],
+    [
+      "BOE-A-2022-12927",
+      "title9",
+      "art-27",
+      "Artículo 27. Subdirección General de Recursos Humanos."
+    ],
+    [
+      "BOE-A-2022-12927",
+      "title13",
+      "art-34",
+      "Artículo 34. Objeto."
+    ],
+    [
+      "BOE-A-2022-12927",
+      "title13",
+      "art-37",
+      "Artículo 37. Gestión, ordenación y funcionamiento del R"
     ]
   ],
   "razonada": [
@@ -15185,6 +15221,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-28",
       "Artículo 28. Elección de la Presidencia."
+    ],
+    [
+      "BOE-A-2022-20184",
+      "title3",
+      "art-14",
+      "Artículo 14. Facultades de la inspección."
     ]
   ],
   "ratificado": [
@@ -19169,6 +19211,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-44",
       "Artículo 44. Procedimiento para la rectificación regist"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title8",
+      "art-80",
+      "Artículo 80. Obligaciones de los suministradores de mat"
     ]
   ],
   "ratifican": [
@@ -19851,6 +19899,30 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-21740",
+      "title2",
+      "art-11",
+      "Artículo 11. Ejercicio de las competencias del miembro "
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-12",
+      "Artículo 12. Responsabilidades de los operadores de máq"
+    ],
+    [
+      "BOE-A-2022-20184",
+      "title4",
+      "art-24",
+      "Artículo 24. Expedientes sancionadores y medidas provis"
+    ],
+    [
+      "BOE-A-2022-19914",
+      "title1",
+      "art-8",
+      "Artículo 8. Resultado de las actuaciones de control."
     ]
   ],
   "ratificadas": [
@@ -19985,6 +20057,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title11",
       "art-250",
       "Artículo 250."
+    ],
+    [
+      "BOE-A-2022-20184",
+      "title4",
+      "art-24",
+      "Artículo 24. Expedientes sancionadores y medidas provis"
     ]
   ],
   "ratificase": [
@@ -20775,6 +20853,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-49",
       "Artículo 49. Oposición para el ingreso en el Cuerpo de "
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title4",
+      "art-14",
+      "Artículo 14. Exposición especialmente autorizada."
     ]
   ],
   "ratio": [
@@ -21797,6 +21881,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-8",
       "Artículo 8. Medidas ante la presencia de HLB y de los o"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-34",
+      "Artículo 34. Objeto, ámbito de aplicación y régimen jur"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-38",
+      "Artículo 38. Objeto, ámbito de aplicación y régimen jur"
+    ],
+    [
+      "BOE-A-2022-14057",
+      "title1",
+      "art-8",
+      "Artículo 8. Control oficial del cumplimiento de la norm"
     ]
   ],
   "racionalizar": [
@@ -22547,6 +22649,36 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-14",
       "Artículo 14. Especialista en radiofísica hospitalaria."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-18",
+      "Artículo 18. Evaluación y clasificación de zonas."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title7",
+      "art-68",
+      "Artículo 68. Intervención en caso de emergencia nuclear"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title7",
+      "art-69",
+      "Artículo 69. Exposición del personal de intervención en"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title10",
+      "art-84",
+      "Artículo 84. Autoridades competentes."
     ]
   ],
   "rasante": [
@@ -22777,6 +22909,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title8",
       "art-48",
       "Artículo 48. Requisitos de las áreas de regeneración y "
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title8",
+      "art-75",
+      "Artículo 75. Obligaciones del titular."
     ]
   ],
   "razonamiento": [
@@ -23671,6 +23809,72 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-22",
       "Artículo 22. Tipos de incidencia."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title2",
+      "art-3",
+      "Artículo 3. Normativa aplicable a las autorizaciones."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title4",
+      "art-8",
+      "Artículo 8. Prohibiciones y requisitos especiales."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-25",
+      "Artículo 25. Servicios y Unidades Técnicas de Protecció"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-31",
+      "Artículo 31. Vigilancia radiológica de los lugares de t"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-55",
+      "Artículo 55. Obligaciones de la empresa externa."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title6",
+      "art-64",
+      "Artículo 64. Estimación de las dosis recibidas por los "
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title7",
+      "art-68",
+      "Artículo 68. Intervención en caso de emergencia nuclear"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title9",
+      "art-82",
+      "Artículo 82. Régimen de inspección."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title10",
+      "art-84",
+      "Artículo 84. Autoridades competentes."
     ]
   ],
   "racistas": [
@@ -27301,6 +27505,132 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title3",
+      "art-6",
+      "Artículo 6. Principios generales."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title4",
+      "art-8",
+      "Artículo 8. Prohibiciones y requisitos especiales."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title4",
+      "art-9",
+      "Artículo 9. Restricciones de dosis."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title4",
+      "art-14",
+      "Artículo 14. Exposición especialmente autorizada."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-19",
+      "Artículo 19. Medidas en los lugares de trabajo."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-20",
+      "Artículo 20. Requisitos de las zonas."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-23",
+      "Artículo 23. Información y formación."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-24",
+      "Artículo 24. Aplicación de las medidas de protección ra"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-25",
+      "Artículo 25. Servicios y Unidades Técnicas de Protecció"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-26",
+      "Artículo 26. Autorización y organización de los Servici"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-27",
+      "Artículo 27. Acreditación y obligaciones del Jefe de Se"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-28",
+      "Artículo 28. Funciones del Servicio o Unidad Técnica de"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-29",
+      "Artículo 29. Técnico en protección radiológica."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-30",
+      "Artículo 30. Disposiciones específicas para los Servici"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-31",
+      "Artículo 31. Vigilancia radiológica de los lugares de t"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-34",
+      "Artículo 34. Estimación de las dosis de los trabajadore"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-35",
+      "Artículo 35. Estimaciones especiales de dosis."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-39",
+      "Artículo 39. Historial dosimétrico y registros adiciona"
     ]
   ],
   "radioastronomia": [
@@ -27579,6 +27909,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title8",
       "art-41",
       "Artículo 41. Centro de Operaciones de Seguridad 5G de r"
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos específicos para las carnes fres"
     ]
   ],
   "racionalmente": [
@@ -29575,6 +29911,54 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-28",
+      "Artículo 28. Funciones del Servicio o Unidad Técnica de"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title6",
+      "art-60",
+      "Artículo 60. Principios generales."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title6",
+      "art-62",
+      "Artículo 62. Evacuación de efluentes radiactivos y resi"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title6",
+      "art-63",
+      "Artículo 63. Niveles de emisión de efluentes radiactivo"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title6",
+      "art-66",
+      "Artículo 66. Equipamiento en relación con los efluentes"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title10",
+      "art-84",
+      "Artículo 84. Autoridades competentes."
     ]
   ],
   "rating": [
@@ -30149,6 +30533,114 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-9",
       "Artículo 9. Del Centro Nacional de Dosimetría del INGES"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title1",
+      "articulo-unico-aprobacion-del-reglamento",
+      "Artículo único. Aprobación del reglamento."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title3",
+      "art-6",
+      "Artículo 6. Principios generales."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title4",
+      "art-7",
+      "Artículo 7. Justificación de las prácticas."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title4",
+      "art-8",
+      "Artículo 8. Prohibiciones y requisitos especiales."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-19",
+      "Artículo 19. Medidas en los lugares de trabajo."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-23",
+      "Artículo 23. Información y formación."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-29",
+      "Artículo 29. Técnico en protección radiológica."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-30",
+      "Artículo 30. Disposiciones específicas para los Servici"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-31",
+      "Artículo 31. Vigilancia radiológica de los lugares de t"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-47",
+      "Artículo 47. Exámenes de salud periódicos."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-48",
+      "Artículo 48. Clasificación médica."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-55",
+      "Artículo 55. Obligaciones de la empresa externa."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-57",
+      "Artículo 57. Obligaciones de los trabajadores externos."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title6",
+      "art-66",
+      "Artículo 66. Equipamiento en relación con los efluentes"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title9",
+      "art-82",
+      "Artículo 82. Régimen de inspección."
     ]
   ],
   "radiacion": [
@@ -30427,6 +30919,132 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-11",
       "Artículo 11. Reprocesamiento de productos de un solo us"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title4",
+      "art-8",
+      "Artículo 8. Prohibiciones y requisitos especiales."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title4",
+      "art-9",
+      "Artículo 9. Restricciones de dosis."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title4",
+      "art-13",
+      "Artículo 13. Límite de dosis para personas en formación"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title4",
+      "art-16",
+      "Artículo 16. Criterios de estimación de dosis."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-18",
+      "Artículo 18. Evaluación y clasificación de zonas."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-19",
+      "Artículo 19. Medidas en los lugares de trabajo."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-23",
+      "Artículo 23. Información y formación."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-24",
+      "Artículo 24. Aplicación de las medidas de protección ra"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-28",
+      "Artículo 28. Funciones del Servicio o Unidad Técnica de"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-29",
+      "Artículo 29. Técnico en protección radiológica."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title6",
+      "art-60",
+      "Artículo 60. Principios generales."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title6",
+      "art-64",
+      "Artículo 64. Estimación de las dosis recibidas por los "
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title7",
+      "art-69",
+      "Artículo 69. Exposición del personal de intervención en"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title8",
+      "art-72",
+      "Artículo 72. Niveles de referencia."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title8",
+      "art-73",
+      "Artículo 73. Principios generales."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title8",
+      "art-80",
+      "Artículo 80. Obligaciones de los suministradores de mat"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title8",
+      "art-81",
+      "Artículo 81. Obligaciones de las compañías aéreas."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title10",
+      "art-84",
+      "Artículo 84. Autoridades competentes."
     ]
   ],
   "rastreo": [
@@ -30835,6 +31453,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "articulo-septimo-modificacion-del-reglamento-sobre-condicion",
       "Artículo séptimo. Modificación del Reglamento sobre con"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title1",
+      "art-23",
+      "Artículo 23. Procedimientos simplificados de autorizaci"
     ]
   ],
   "radicar": [
@@ -34005,6 +34629,36 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title18",
       "art-282-bis",
       "Artículo 282 bis."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title3",
+      "art-6",
+      "Artículo 6. Principios generales."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-28",
+      "Artículo 28. Funciones del Servicio o Unidad Técnica de"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title6",
+      "art-66",
+      "Artículo 66. Equipamiento en relación con los efluentes"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title8",
+      "art-80",
+      "Artículo 80. Obligaciones de los suministradores de mat"
     ]
   ],
   "radiactiva": [
@@ -34151,6 +34805,54 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title4",
+      "art-12",
+      "Artículo 12. Límite de dosis durante el embarazo y de a"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-18",
+      "Artículo 18. Evaluación y clasificación de zonas."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-23",
+      "Artículo 23. Información y formación."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title6",
+      "art-61",
+      "Artículo 61. Responsabilidades."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title6",
+      "art-65",
+      "Artículo 65. Archivo de documentación e información a l"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title7",
+      "art-69",
+      "Artículo 69. Exposición del personal de intervención en"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title10",
+      "art-84",
+      "Artículo 84. Autoridades competentes."
     ]
   ],
   "radiofaros": [
@@ -34275,6 +34977,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title2",
+      "art-3",
+      "Artículo 3. Normativa aplicable a las autorizaciones."
     ]
   ],
   "rastreos": [
@@ -34383,6 +35097,90 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-36",
       "Artículo 36. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title4",
+      "art-10",
+      "Artículo 10. Aplicación."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-19",
+      "Artículo 19. Medidas en los lugares de trabajo."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-31",
+      "Artículo 31. Vigilancia radiológica de los lugares de t"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-40",
+      "Artículo 40. Contenido del historial dosimétrico indivi"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title8",
+      "art-72",
+      "Artículo 72. Niveles de referencia."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title8",
+      "art-75",
+      "Artículo 75. Obligaciones del titular."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title8",
+      "art-76",
+      "Artículo 76. Estimación del promedio anual de la concen"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title8",
+      "art-77",
+      "Artículo 77. Establecimiento del Plan Nacional contra e"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title8",
+      "art-78",
+      "Artículo 78. Comité del Plan Nacional contra el Radón."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title8",
+      "art-79",
+      "Artículo 79. Listado de términos municipales de actuaci"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title9",
+      "art-82",
+      "Artículo 82. Régimen de inspección."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title10",
+      "art-84",
+      "Artículo 84. Autoridades competentes."
     ]
   ],
   "rapidos": [
@@ -34911,6 +35709,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-32",
       "Artículo 32. Toma de captación."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "radionucleidos": [
@@ -35003,6 +35807,78 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title4",
+      "art-12",
+      "Artículo 12. Límite de dosis durante el embarazo y de a"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title4",
+      "art-14",
+      "Artículo 14. Exposición especialmente autorizada."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title4",
+      "art-16",
+      "Artículo 16. Criterios de estimación de dosis."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-23",
+      "Artículo 23. Información y formación."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-32",
+      "Artículo 32. Vigilancia individual."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-41",
+      "Artículo 41. Registro de las dosis por exposición espec"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title6",
+      "art-63",
+      "Artículo 63. Niveles de emisión de efluentes radiactivo"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title6",
+      "art-64",
+      "Artículo 64. Estimación de las dosis recibidas por los "
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title6",
+      "art-65",
+      "Artículo 65. Archivo de documentación e información a l"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title10",
+      "art-84",
+      "Artículo 84. Autoridades competentes."
     ]
   ],
   "rambla": [
@@ -35089,6 +35965,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title17",
       "art-407",
       "Artículo 407."
+    ],
+    [
+      "BOE-A-2022-16019",
+      "title1",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "radicular": [
@@ -35295,6 +36177,84 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-9",
       "Artículo 9. Del Centro Nacional de Dosimetría del INGES"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-17",
+      "Artículo 17. Principios de protección ocupacional de lo"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-19",
+      "Artículo 19. Medidas en los lugares de trabajo."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-22",
+      "Artículo 22. Clasificación de trabajadores expuestos."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-25",
+      "Artículo 25. Servicios y Unidades Técnicas de Protecció"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-42",
+      "Artículo 42. Comunicación de dosis."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-55",
+      "Artículo 55. Obligaciones de la empresa externa."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-56",
+      "Artículo 56. Obligaciones del titular de la instalación"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-58",
+      "Artículo 58. Carné radiológico."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title6",
+      "art-66",
+      "Artículo 66. Equipamiento en relación con los efluentes"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title7",
+      "art-68",
+      "Artículo 68. Intervención en caso de emergencia nuclear"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title8",
+      "art-74",
+      "Artículo 74. Intervención en zonas contaminadas."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title10",
+      "art-84",
+      "Artículo 84. Autoridades competentes."
     ]
   ],
   "radionucleido": [
@@ -35321,6 +36281,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-48",
       "Artículo 48. Requisitos específicos de la autorización "
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title4",
+      "art-16",
+      "Artículo 16. Criterios de estimación de dosis."
     ]
   ],
   "radioactive": [
@@ -35329,6 +36301,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "radiologicamente": [
@@ -35423,6 +36401,36 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-14",
       "Artículo 14. Información para la vigilancia."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-18",
+      "Artículo 18. Evaluación y clasificación de zonas."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-20",
+      "Artículo 20. Requisitos de las zonas."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-29",
+      "Artículo 29. Técnico en protección radiológica."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title7",
+      "art-70",
+      "Artículo 70. Exposición de los miembros del público en "
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title8",
+      "art-81",
+      "Artículo 81. Obligaciones de las compañías aéreas."
     ]
   ],
   "radiofisica": [
@@ -35581,6 +36589,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-17",
       "Artículo 17. Programa de mantenimiento."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-30",
+      "Artículo 30. Disposiciones específicas para los Servici"
     ]
   ],
   "radioisotopos": [
@@ -37101,6 +38115,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-4",
+      "Artículo 4. Requisitos de temperatura de los productos "
     ]
   ],
   "rasve": [
@@ -37143,6 +38163,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title7",
       "art-61",
       "Artículo 61. Cooperación entre Administraciones Pública"
+    ],
+    [
+      "BOE-A-2022-19914",
+      "title1",
+      "art-8",
+      "Artículo 8. Resultado de las actuaciones de control."
     ]
   ],
   "radioinmunoanalisis": [
@@ -37219,6 +38245,28 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-3",
       "Artículo 3. Directrices para la planificación y conserv"
+    ]
+  ],
+  "rasposo": [
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos específicos para los productos d"
+    ]
+  ],
+  "raees": [
+    [
+      "BOE-A-2022-19914",
+      "title1",
+      "art-6",
+      "Artículo 6. Notificación de las importaciones."
+    ],
+    [
+      "BOE-A-2022-19914",
+      "title1",
+      "art-8",
+      "Artículo 8. Resultado de las actuaciones de control."
     ]
   ]
 };

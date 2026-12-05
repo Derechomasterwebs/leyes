@@ -23417,6 +23417,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title10",
       "art-37",
       "Artículo 37. Anuncios."
+    ],
+    [
+      "BOE-A-2022-12927",
+      "title13",
+      "art-38",
+      "Artículo 38. Adquisición de vehículos."
     ]
   ],
   "publicacion": [
@@ -24723,6 +24729,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title10",
       "art-44",
       "Artículo 44. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2022-19912",
+      "title2",
+      "art-8",
+      "Artículo 8. Validez de las autorizaciones."
+    ],
+    [
+      "BOE-A-2022-19912",
+      "title2",
+      "art-12",
+      "Artículo 12. Formación en materia de protección de los "
     ]
   ],
   "publicado": [
@@ -28203,6 +28221,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-14",
       "Artículo 14. Itinerario o plan de actuación."
+    ],
+    [
+      "BOE-A-2022-15760",
+      "title3",
+      "art-6",
+      "Artículo 6. Ausencias puntuales y temporales de las per"
+    ],
+    [
+      "BOE-A-2022-15760",
+      "title4",
+      "art-10",
+      "Artículo 10. Funciones de la Presidencia."
+    ],
+    [
+      "BOE-A-2022-15760",
+      "title4",
+      "art-15",
+      "Artículo 15. De las Comisiones."
     ]
   ],
   "puestas": [
@@ -31933,6 +31969,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-9",
       "Artículo 9. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2022-23045",
+      "title3",
+      "art-29",
+      "Artículo 29. Procedimientos de revisión de la asignació"
     ]
   ],
   "punibles": [
@@ -33781,6 +33823,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-41",
       "Artículo 41. Medidas extraordinarias aplicables al func"
+    ],
+    [
+      "BOE-A-2022-11511",
+      "title3",
+      "art-17",
+      "Artículo 17. Responsabilidad."
     ]
   ],
   "publicarlas": [
@@ -35499,6 +35547,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto, naturaleza y régimen jurídico."
+    ],
+    [
+      "BOE-A-2022-19403",
+      "title2",
+      "art-4",
+      "Artículo 4. Sujeción al Código de Buenas Prácticas."
     ]
   ],
   "puentes": [
@@ -35753,6 +35807,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-39",
       "Artículo 39. Zonas geográficas de UAS generales por raz"
+    ],
+    [
+      "BOE-A-2022-12927",
+      "title3",
+      "art-8",
+      "Artículo 8. Servicios extraordinarios."
     ]
   ],
   "publicitarios": [
@@ -37211,6 +37271,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title6",
       "art-20",
       "Artículo 20. Iniciativa para para la aprobación de las "
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title1",
+      "art-21",
+      "Artículo 21. Modificación de aspectos puntuales de los "
+    ],
+    [
+      "BOE-A-2022-15760",
+      "title3",
+      "art-6",
+      "Artículo 6. Ausencias puntuales y temporales de las per"
+    ],
+    [
+      "BOE-A-2022-15763",
+      "title1",
+      "art-9",
+      "Artículo 9. Grupos de trabajo."
     ]
   ],
   "punible": [
@@ -37839,6 +37917,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-11",
       "Artículo 11. Diligencias."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title4",
+      "art-74",
+      "Artículo 74. Nueva Línea directa de ayuda a personas fí"
     ]
   ],
   "pudiere": [
@@ -39813,6 +39897,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-13",
       "Artículo 13. Facultades."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title4",
+      "art-72",
+      "Artículo 72.Tipo impositivo aplicable temporalmente del"
     ]
   ],
   "publicitar": [
@@ -39869,6 +39959,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-4",
       "Artículo 4. Centro Nacional de Referencia de bienestar "
+    ],
+    [
+      "BOE-A-2022-12509",
+      "title3",
+      "art-12",
+      "Artículo 12. Compromisos del Ministerio de Inclusión, S"
     ]
   ],
   "publicandolas": [
@@ -40243,6 +40339,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-12",
       "Artículo 12. Los grupos de trabajo."
+    ],
+    [
+      "BOE-A-2022-12927",
+      "title8",
+      "art-16",
+      "Artículo 16. Autorizaciones especiales de uso de espaci"
     ]
   ],
   "puntuaciones": [
@@ -40897,6 +40999,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-67",
       "Artículo 67. Gestión de las ayudas."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-46",
+      "Artículo 46. Gestión de las ayudas."
     ]
   ],
   "puntal": [
@@ -41717,6 +41825,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-17",
       "Artículo 17. Publicidad."
+    ],
+    [
+      "BOE-A-2022-22131",
+      "title4",
+      "art-19",
+      "Artículo 19. Incumplimiento de las obligaciones y condi"
     ]
   ],
   "pusieron": [
@@ -42481,6 +42595,26 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-6",
       "Artículo 6. Tramitación y requisitos."
+    ]
+  ],
+  "pue": [
+    [
+      "BOE-A-2022-19914",
+      "title1",
+      "art-6",
+      "Artículo 6. Notificación de las importaciones."
+    ],
+    [
+      "BOE-A-2022-19914",
+      "title1",
+      "art-8",
+      "Artículo 8. Resultado de las actuaciones de control."
+    ],
+    [
+      "BOE-A-2022-19914",
+      "title1",
+      "art-9",
+      "Artículo 9. Supuestos de subsanación."
     ]
   ]
 };

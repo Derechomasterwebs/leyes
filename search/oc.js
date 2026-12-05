@@ -1493,6 +1493,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-26-bis",
       "Artículo 26 bis. Creación de los Centros Nacionales Ins"
+    ],
+    [
+      "BOE-A-2022-16019",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "ocasionados": [
@@ -2955,6 +2961,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-4",
       "Artículo 4. Derechos de las personas cooperantes."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-34",
+      "Artículo 34. Objeto, ámbito de aplicación y régimen jur"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-38",
+      "Artículo 38. Objeto, ámbito de aplicación y régimen jur"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title4",
+      "art-74",
+      "Artículo 74. Nueva Línea directa de ayuda a personas fí"
     ]
   ],
   "octubre": [
@@ -6967,6 +6991,72 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios de la prestación de servicios ga"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title3",
+      "art-6",
+      "Artículo 6. Principios generales."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title4",
+      "art-7",
+      "Artículo 7. Justificación de las prácticas."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title4",
+      "art-10",
+      "Artículo 10. Aplicación."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title4",
+      "art-13",
+      "Artículo 13. Límite de dosis para personas en formación"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-17",
+      "Artículo 17. Principios de protección ocupacional de lo"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-47",
+      "Artículo 47. Exámenes de salud periódicos."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-53",
+      "Artículo 53. Protección para personas en formación y es"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-54",
+      "Artículo 54. Protección ocupacional de los trabajadores"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-56",
+      "Artículo 56. Obligaciones del titular de la instalación"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-58",
+      "Artículo 58. Carné radiológico."
     ]
   ],
   "ocupaciones": [
@@ -7731,6 +7821,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-17",
       "Artículo 17. Información y asesoramiento sobre la contr"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title4",
+      "art-14",
+      "Artículo 14. Exposición especialmente autorizada."
     ]
   ],
   "ocupadas": [
@@ -8231,6 +8327,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-29",
       "Artículo 29. Comité de Gestión del Fondo RED de Flexibi"
+    ],
+    [
+      "BOE-A-2022-15763",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición."
     ]
   ],
   "octies": [
@@ -9147,6 +9249,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-11",
       "Artículo 11. Puestos de trabajo relacionados directamen"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title1",
+      "art-20",
+      "Artículo 20. Prórroga de las actuaciones de las Adminis"
     ]
   ],
   "ocasional": [
@@ -10387,6 +10495,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-22",
       "Artículo 22. Dirección Gerencia de la Fundación."
+    ],
+    [
+      "BOE-A-2022-15760",
+      "title3",
+      "art-7",
+      "Artículo 7. Baja definitiva de vocales de las asociacio"
+    ],
+    [
+      "BOE-A-2022-12927",
+      "title6",
+      "art-12",
+      "Artículo 12. Registro de matrículas y documentación de "
+    ],
+    [
+      "BOE-A-2022-12508",
+      "title1",
+      "art-5",
+      "Artículo 5. La Vicepresidencia."
     ]
   ],
   "ocupe": [
@@ -11603,6 +11729,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-13",
+      "Artículo 13. Suministro directo de alimentos preparados"
     ]
   ],
   "ochenta": [
@@ -13561,6 +13693,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-8",
       "Artículo 8. Umbrales de renta familiar."
+    ],
+    [
+      "BOE-A-2022-14274",
+      "title1",
+      "art-6",
+      "Artículo 6. Código de identificación."
+    ],
+    [
+      "BOE-A-2022-10852",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-de",
+      "Artículo único. Modificación del texto refundido de la "
     ]
   ],
   "ocupen": [
@@ -16433,6 +16577,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-24",
       "Artículo 24."
+    ],
+    [
+      "BOE-A-2022-14058",
+      "title3",
+      "art-13",
+      "Artículo 13. Inicio del procedimiento de queja."
     ]
   ],
   "ocupando": [
@@ -16765,6 +16915,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-8",
       "Artículo 8. Efectos comunes de la integración."
+    ],
+    [
+      "BOE-A-2022-14058",
+      "title2",
+      "art-9",
+      "Artículo 9. Presentación de propuestas y sugerencias."
     ]
   ],
   "oculten": [
@@ -17677,6 +17833,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-73",
       "Artículo 73. Personas mayores LGTBI."
+    ],
+    [
+      "BOE-A-2022-22131",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "octava": [
@@ -18483,6 +18645,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-20",
       "Artículo 20. Muestreos, laboratorios y métodos de análi"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title4",
+      "art-82",
+      "Artículo 82. Prórroga del aplazamiento del pago de cuot"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title6",
+      "art-105",
+      "Artículo 105. Modificación de la Disposición adicional "
+    ],
+    [
+      "BOE-A-2022-17101",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-28-1990-de-26-de-dicie",
+      "Artículo único. Modificación de la Ley 28/1990, de 26 d"
     ]
   ],
   "ochocientos": [
@@ -18669,6 +18849,30 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-1",
       "Artículo 1. Concesión de un suplemento de crédito en el"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title4",
+      "art-9",
+      "Artículo 9. Restricciones de dosis."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title4",
+      "art-10",
+      "Artículo 10. Aplicación."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title4",
+      "art-14",
+      "Artículo 14. Exposición especialmente autorizada."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title10",
+      "art-84",
+      "Artículo 84. Autoridades competentes."
     ]
   ],
   "occitano": [
@@ -20801,6 +21005,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-32",
       "Artículo 32. Requisitos para la expedición de las autor"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title8",
+      "art-80",
+      "Artículo 80. Obligaciones de los suministradores de mat"
     ]
   ],
   "ocasionadas": [
@@ -21159,6 +21375,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-33",
       "Artículo 33. Mantenimiento de la condición de convenido"
+    ],
+    [
+      "BOE-A-2022-19912",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos específicos para la autorización"
     ]
   ],
   "ocultando": [
@@ -24149,6 +24371,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "oculte": [
@@ -24499,6 +24727,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-26-bis",
       "Artículo 26 bis. Creación de los Centros Nacionales Ins"
+    ],
+    [
+      "BOE-A-2022-16019",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "oceanicae": [

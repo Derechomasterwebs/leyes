@@ -45,6 +45,78 @@ window.BOE_SEARCH_SHARDS["ms"] = {
       "title10",
       "art-106",
       "Artículo 106. Implantación por las compañías aéreas de "
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title4",
+      "art-11",
+      "Artículo 11. Límites de dosis para los trabajadores exp"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title4",
+      "art-12",
+      "Artículo 12. Límite de dosis durante el embarazo y de a"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title4",
+      "art-13",
+      "Artículo 13. Límite de dosis para personas en formación"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title4",
+      "art-15",
+      "Artículo 15. Límites de dosis para los miembros del púb"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-18",
+      "Artículo 18. Evaluación y clasificación de zonas."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-19",
+      "Artículo 19. Medidas en los lugares de trabajo."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-22",
+      "Artículo 22. Clasificación de trabajadores expuestos."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title7",
+      "art-69",
+      "Artículo 69. Exposición del personal de intervención en"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title7",
+      "art-70",
+      "Artículo 70. Exposición de los miembros del público en "
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title8",
+      "art-71",
+      "Artículo 71. Optimización de la protección."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title8",
+      "art-72",
+      "Artículo 72. Niveles de referencia."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title8",
+      "art-81",
+      "Artículo 81. Obligaciones de las compañías aéreas."
     ]
   ],
   "msa": [

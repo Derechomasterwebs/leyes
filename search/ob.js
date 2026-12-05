@@ -20673,6 +20673,78 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title6",
       "art-22",
       "Artículo 22. Los institutos como fuente de información."
+    ],
+    [
+      "BOE-A-2022-16583",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-16583",
+      "title1",
+      "art-6",
+      "Artículo 6. Creación del Observatorio de la Sostenibili"
+    ],
+    [
+      "BOE-A-2022-16583",
+      "title1",
+      "art-7",
+      "Artículo 7. Funcionalidades del Observatorio de la Sost"
+    ],
+    [
+      "BOE-A-2022-15763",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2022-15763",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza."
+    ],
+    [
+      "BOE-A-2022-15763",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2022-15763",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición."
+    ],
+    [
+      "BOE-A-2022-15763",
+      "title1",
+      "art-5",
+      "Artículo 5. Mandato y cese de las vocalías."
+    ],
+    [
+      "BOE-A-2022-15763",
+      "title1",
+      "art-6",
+      "Artículo 6. Funcionamiento."
+    ],
+    [
+      "BOE-A-2022-15763",
+      "title1",
+      "art-7",
+      "Artículo 7. Pleno."
+    ],
+    [
+      "BOE-A-2022-15763",
+      "title1",
+      "art-8",
+      "Artículo 8. Comisión permanente."
+    ],
+    [
+      "BOE-A-2022-15763",
+      "title1",
+      "art-9",
+      "Artículo 9. Grupos de trabajo."
     ]
   ],
   "obtencion": [
@@ -26369,6 +26441,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-47",
       "Artículo 47. Control de fugas estructurales."
+    ],
+    [
+      "BOE-A-2022-23045",
+      "title3",
+      "art-21",
+      "Artículo 21. Acceso a la reserva nacional."
     ]
   ],
   "obran": [
@@ -30007,6 +30085,30 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-5",
       "Artículo 5. Accesibilidad."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-38",
+      "Artículo 38. Objeto, ámbito de aplicación y régimen jur"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title5",
+      "art-97",
+      "Artículo 97. Prórroga de las medidas extraordinarias de"
+    ],
+    [
+      "BOE-A-2022-21136",
+      "title1",
+      "art-3",
+      "Artículo 3. Cálculo del consumo habitual y trimestral p"
+    ],
+    [
+      "BOE-A-2022-20184",
+      "title2",
+      "art-6",
+      "Artículo 6. Concesión de la licencia."
     ]
   ],
   "observar": [
@@ -32257,6 +32359,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-5",
       "Artículo 5. Deberes de las personas cooperantes."
+    ],
+    [
+      "BOE-A-2022-12930",
+      "title7",
+      "art-24",
+      "Artículo 24. Contabilidad."
     ]
   ],
   "obedezca": [
@@ -38087,6 +38195,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-38",
       "Artículo 38. Red de distribución."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title8",
+      "art-73",
+      "Artículo 73. Principios generales."
     ]
   ],
   "obsta": [
@@ -41785,6 +41899,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-62",
       "Artículo 62. Examen de las oposiciones."
+    ],
+    [
+      "BOE-A-2022-23045",
+      "title3",
+      "art-33",
+      "Artículo 33. Comunicación de las cesiones de derechos a"
     ]
   ],
   "obligarse": [
@@ -43865,6 +43985,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title7",
       "art-62",
       "Artículo 62. Sanciones al personal."
+    ],
+    [
+      "BOE-A-2022-20184",
+      "title4",
+      "art-20",
+      "Artículo 20. Sanciones."
     ]
   ],
   "obtuviese": [
@@ -44451,6 +44577,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-22131",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-15286",
+      "title1",
+      "art-1",
+      "Artículo 1. Títulos."
     ]
   ],
   "observara": [
@@ -45191,6 +45329,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-7",
       "Artículo 7. Medidas ante la presencia de HLB sin presen"
+    ],
+    [
+      "BOE-A-2022-12930",
+      "title3",
+      "art-6",
+      "Artículo 6. Principios básicos de actuación."
+    ],
+    [
+      "BOE-A-2022-12644",
+      "title2",
+      "art-5",
+      "Artículo 5. Condiciones para el acceso y la consulta."
     ]
   ],
   "observan": [
@@ -45907,6 +46057,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-3",
       "Artículo 3. Tratamiento de la información almacenada."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title7",
+      "art-67",
+      "Artículo 67. Principios generales."
     ]
   ],
   "obre": [
@@ -46365,6 +46521,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-9",
       "Artículo 9. Actuaciones de la autoridad laboral durante"
+    ],
+    [
+      "BOE-A-2022-12644",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "obstara": [
@@ -46897,6 +47059,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-10",
       "Artículo 10. Competencias y régimen jurídico del Consej"
+    ],
+    [
+      "BOE-A-2022-12930",
+      "title4",
+      "art-8",
+      "Artículo 8. El Consejo Rector. Composición y funciones."
     ]
   ],
   "objetivamente": [
@@ -47541,6 +47709,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-6",
       "Artículo 6. Funciones de las Juntas Arbitrales de Consu"
+    ],
+    [
+      "BOE-A-2022-11511",
+      "title3",
+      "art-14",
+      "Artículo 14. Finalización anticipada de la participació"
     ]
   ],
   "obtenerlos": [
@@ -48619,6 +48793,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-59",
       "Artículo 59. Deberes de las personas colegiadas."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title5",
+      "art-94",
+      "Artículo 94. Beneficios fiscales."
     ]
   ],
   "observaren": [
@@ -49327,6 +49507,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title7",
       "art-59",
       "Artículo 59. Infracciones de los usuarios y centros de "
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "obstaculicen": [
@@ -50345,6 +50531,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-12",
       "Artículo 12. Constitución, autorización y funcionamient"
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title2",
+      "art-20",
+      "Artículo 20. Constitución, autorización y funcionamient"
     ]
   ],
   "observase": [
@@ -51769,6 +51961,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-44",
       "Artículo 44. Procedimiento para la rectificación regist"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title2",
+      "art-29",
+      "Artículo 29. Ayudas de Estado por consumo de gasóleo a "
     ]
   ],
   "objetivadas": [
@@ -52197,6 +52395,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-77",
       "Artículo 77. Competencia."
+    ],
+    [
+      "BOE-A-2022-19403",
+      "title5",
+      "art-15",
+      "Artículo 15. Autorización para el otorgamiento de avale"
     ]
   ],
   "obtendria": [
@@ -52515,6 +52719,24 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title6",
       "articulo-ochenta-y-cuatro-numero-de-identificacion-fiscal",
       "Artículo ochenta y cuatro. Número de Identificación Fis"
+    ],
+    [
+      "BOE-A-2022-21740",
+      "title2",
+      "art-22",
+      "Artículo 22. Transmisión de información a Eurojust."
+    ],
+    [
+      "BOE-A-2022-21740",
+      "title3",
+      "art-24",
+      "Artículo 24. Solicitud de contacto a la autoridad compe"
+    ],
+    [
+      "BOE-A-2022-21740",
+      "title3",
+      "art-25",
+      "Artículo 25. Respuesta a la solicitud de contacto recib"
     ]
   ],
   "obstar": [
@@ -54173,6 +54395,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos específicos para las carnes fres"
     ]
   ],
   "obtenerlas": [
@@ -54273,6 +54507,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-12",
       "Artículo 12. Política de seguridad y requisitos mínimos"
+    ],
+    [
+      "BOE-A-2022-22131",
+      "title3",
+      "art-10",
+      "Artículo 10. Requisitos y documentación necesaria para "
     ]
   ],
   "obsoletos": [
@@ -54879,6 +55119,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-9",
       "Artículo 9. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "obstaculizadas": [
@@ -55179,6 +55425,26 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "obrador": [
+    [
+      "BOE-A-2022-21681",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-3",
+      "Artículo 3. Suministro de alimentos de producción propi"
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos específicos para las carnes fres"
     ]
   ]
 };

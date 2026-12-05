@@ -58,5 +58,61 @@ window.BOE_SEARCH_SHARDS["sv"] = {
       "art-3",
       "Artículo 3. Supuestos bajo los que se pueden conceder e"
     ]
+  ],
+  "svba": [
+    [
+      "BOE-A-2022-14057",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-14057",
+      "title1",
+      "art-3",
+      "Artículo 3. Sistema de Videovigilancia del Bienestar de"
+    ],
+    [
+      "BOE-A-2022-14057",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos para la instalación y funcionami"
+    ],
+    [
+      "BOE-A-2022-14057",
+      "title1",
+      "art-5",
+      "Artículo 5. Procedimiento normalizado de trabajo."
+    ],
+    [
+      "BOE-A-2022-14057",
+      "title1",
+      "art-6",
+      "Artículo 6. Medidas a adoptar ante incumplimientos dete"
+    ],
+    [
+      "BOE-A-2022-14057",
+      "title1",
+      "art-7",
+      "Artículo 7. Conservación y acceso a las grabaciones del"
+    ],
+    [
+      "BOE-A-2022-14057",
+      "title1",
+      "art-8",
+      "Artículo 8. Control oficial del cumplimiento de la norm"
+    ],
+    [
+      "BOE-A-2022-14057",
+      "title1",
+      "art-9",
+      "Artículo 9. Medidas a adoptar ante incumplimientos dete"
+    ],
+    [
+      "BOE-A-2022-14057",
+      "title1",
+      "art-10",
+      "Artículo 10. Derecho de uso de las grabaciones."
+    ]
   ]
 };

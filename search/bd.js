@@ -188,5 +188,13 @@ window.BOE_SEARCH_SHARDS["bd"] = {
       "art-11",
       "Artículo 11. Inspecciones."
     ]
+  ],
+  "bdn": [
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-32",
+      "Artículo 32. Vigilancia individual."
+    ]
   ]
 };

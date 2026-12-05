@@ -5243,6 +5243,12 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title1",
       "art-6",
       "Artículo 6. Cálculo de los precios de los términos de p"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-33",
+      "Artículo 33. Ayudas a los servicios de transporte marít"
     ]
   ],
   "europa": [
@@ -5989,6 +5995,12 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title4",
       "art-70",
       "Artículo 70. Generación de crédito del Ministerio de Ju"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title2",
+      "art-24",
+      "Artículo 24. Ayuda extraordinaria y temporal para sufra"
     ]
   ],
   "euromediterraneo": [
@@ -6253,6 +6265,30 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2022-21740",
+      "title2",
+      "art-17",
+      "Artículo 17. Funcionamiento del Sistema de coordinación"
+    ],
+    [
+      "BOE-A-2022-12644",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-12644",
+      "title3",
+      "art-11",
+      "Artículo 11. Intercambio de información con Europol."
+    ],
+    [
+      "BOE-A-2022-12644",
+      "title4",
+      "art-12",
+      "Artículo 12. Protección de datos de carácter personal."
     ]
   ],
   "eurotaxi": [
@@ -6743,6 +6779,134 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title3",
       "art-5",
       "Artículo 5. Competencias."
+    ]
+  ],
+  "eurojust": [
+    [
+      "BOE-A-2022-21740",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2022-21740",
+      "title2",
+      "art-2",
+      "Artículo 2. Miembro nacional de España en Eurojust."
+    ],
+    [
+      "BOE-A-2022-21740",
+      "title2",
+      "art-3",
+      "Artículo 3. Adjunto del miembro nacional."
+    ],
+    [
+      "BOE-A-2022-21740",
+      "title2",
+      "art-4",
+      "Artículo 4. Asistente del miembro nacional."
+    ],
+    [
+      "BOE-A-2022-21740",
+      "title2",
+      "art-6",
+      "Artículo 6. Selección y nombramiento del miembro nacion"
+    ],
+    [
+      "BOE-A-2022-21740",
+      "title2",
+      "art-7",
+      "Artículo 7. Situación administrativa, independencia fun"
+    ],
+    [
+      "BOE-A-2022-21740",
+      "title2",
+      "art-9",
+      "Artículo 9. Cese del miembro nacional, del adjunto y de"
+    ],
+    [
+      "BOE-A-2022-21740",
+      "title2",
+      "art-11",
+      "Artículo 11. Ejercicio de las competencias del miembro "
+    ],
+    [
+      "BOE-A-2022-21740",
+      "title2",
+      "art-13",
+      "Artículo 13. Corresponsales nacionales de Eurojust."
+    ],
+    [
+      "BOE-A-2022-21740",
+      "title2",
+      "art-14",
+      "Artículo 14. Funciones de los corresponsales nacionales"
+    ],
+    [
+      "BOE-A-2022-21740",
+      "title2",
+      "art-15",
+      "Artículo 15. Funciones del corresponsal nacional para a"
+    ],
+    [
+      "BOE-A-2022-21740",
+      "title2",
+      "art-16",
+      "Artículo 16. Sistema de coordinación nacional de Euroju"
+    ],
+    [
+      "BOE-A-2022-21740",
+      "title2",
+      "art-17",
+      "Artículo 17. Funcionamiento del Sistema de coordinación"
+    ],
+    [
+      "BOE-A-2022-21740",
+      "title2",
+      "art-18",
+      "Artículo 18. Funciones del coordinador nacional de Euro"
+    ],
+    [
+      "BOE-A-2022-21740",
+      "title2",
+      "art-19",
+      "Artículo 19. Deber de colaboración."
+    ],
+    [
+      "BOE-A-2022-21740",
+      "title2",
+      "art-20",
+      "Artículo 20. Actuaciones a instancia de Eurojust."
+    ],
+    [
+      "BOE-A-2022-21740",
+      "title2",
+      "art-21",
+      "Artículo 21. Solicitud de intervención de Eurojust."
+    ],
+    [
+      "BOE-A-2022-21740",
+      "title2",
+      "art-22",
+      "Artículo 22. Transmisión de información a Eurojust."
+    ],
+    [
+      "BOE-A-2022-21740",
+      "title2",
+      "art-23",
+      "Artículo 23. Remisión a España de las actuaciones penal"
+    ],
+    [
+      "BOE-A-2022-21740",
+      "title3",
+      "art-24",
+      "Artículo 24. Solicitud de contacto a la autoridad compe"
+    ],
+    [
+      "BOE-A-2022-21740",
+      "title3",
+      "art-26",
+      "Artículo 26. Decisión en relación con el conflicto de j"
     ]
   ]
 };

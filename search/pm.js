@@ -112,5 +112,13 @@ window.BOE_SEARCH_SHARDS["pm"] = {
       "art-13",
       "Artículo 13. Registro de transacciones de biocidas."
     ]
+  ],
+  "pme": [
+    [
+      "BOE-A-2022-12927",
+      "title6",
+      "art-12",
+      "Artículo 12. Registro de matrículas y documentación de "
+    ]
   ]
 };

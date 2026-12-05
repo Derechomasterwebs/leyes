@@ -5801,6 +5801,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title5",
       "art-19",
       "Artículo 19. Normas de circulación."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title1",
+      "art-8",
+      "Artículo 8. Objetivos de reutilización."
+    ],
+    [
+      "BOE-A-2022-12930",
+      "title7",
+      "art-27",
+      "Artículo 27. Control de eficacia y supervisión."
     ]
   ],
   "lucrativas": [

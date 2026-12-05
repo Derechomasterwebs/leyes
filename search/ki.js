@@ -621,6 +621,36 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title4",
       "art-9",
       "Artículo 9. Régimen de comunicaciones de información."
+    ],
+    [
+      "BOE-A-2022-22690",
+      "title1",
+      "art-7",
+      "Artículo 7. Medidas de prevención."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-42",
+      "Artículo 42. Modificación temporal de la fórmula aplica"
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-13",
+      "Artículo 13. Suministro directo de alimentos preparados"
+    ],
+    [
+      "BOE-A-2022-14274",
+      "title1",
+      "art-3",
+      "Artículo 3. Liquidación y pago del impuesto."
+    ],
+    [
+      "BOE-A-2022-14274",
+      "title1",
+      "art-5",
+      "Artículo 5. Autorización de almacenistas de gases fluor"
     ]
   ],
   "kilovatio": [
@@ -1311,6 +1341,12 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title6",
       "art-103",
       "Artículo 103. Tipos impositivos de los Impuestos Especi"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "kioto": [
@@ -1605,6 +1641,12 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title3",
       "art-38",
       "Artículo 38. Red de distribución."
+    ],
+    [
+      "BOE-A-2022-12927",
+      "title3",
+      "art-8",
+      "Artículo 8. Servicios extraordinarios."
     ]
   ],
   "kilotoneladas": [
@@ -1769,6 +1811,12 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title1",
       "art-23",
       "Artículo 23. Canon por utilización de las infraestructu"
+    ],
+    [
+      "BOE-A-2022-12927",
+      "title3",
+      "art-8",
+      "Artículo 8. Servicios extraordinarios."
     ]
   ],
   "kit": [
@@ -1799,6 +1847,12 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title4",
       "art-127",
       "Artículo 127."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "kilometrica": [

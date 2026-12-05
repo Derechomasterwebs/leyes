@@ -6509,6 +6509,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-17",
       "Artículo 17. Obligaciones de los titulares de las explo"
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos específicos para los productos d"
+    ],
+    [
+      "BOE-A-2022-16019",
+      "title1",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "garantizara": [
@@ -10593,6 +10605,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-52",
       "Artículo 52. Estrategia estatal para la inclusión socia"
+    ],
+    [
+      "BOE-A-2022-19918",
+      "title1",
+      "art-14",
+      "Artículo 14. Pérdida del reconocimiento y cancelación d"
     ]
   ],
   "garantizando": [
@@ -13149,6 +13167,30 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-15",
       "Artículo 15. Libro de registro."
+    ],
+    [
+      "BOE-A-2022-23045",
+      "title3",
+      "art-32",
+      "Artículo 32. Retenciones aplicables a las cesiones de d"
+    ],
+    [
+      "BOE-A-2022-21136",
+      "title1",
+      "art-4",
+      "Artículo 4. Controles y actuaciones."
+    ],
+    [
+      "BOE-A-2022-21136",
+      "title1",
+      "art-5",
+      "Artículo 5. Responsabilidad."
+    ],
+    [
+      "BOE-A-2022-19912",
+      "title3",
+      "art-19",
+      "Artículo 19. Puntos de entrada designados de vehículos "
     ]
   ],
   "ganado": [
@@ -16541,6 +16583,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-3",
       "Artículo 3. Clasificación de las explotaciones de ganad"
+    ],
+    [
+      "BOE-A-2022-21136",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-21136",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "garantiza": [
@@ -25031,6 +25085,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title5",
       "art-42",
       "Artículo 42. Servicios de videovigilancia."
+    ],
+    [
+      "BOE-A-2022-12927",
+      "title3",
+      "art-8",
+      "Artículo 8. Servicios extraordinarios."
     ]
   ],
   "galvanicos": [
@@ -26659,6 +26719,24 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "articulo-unico-aprobacion-de-la-revision-y-actualizacion-del",
       "Artículo único. Aprobación de la revisión y actualizaci"
+    ],
+    [
+      "BOE-A-2022-22682",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-17-2010-de-16-de-julio",
+      "Artículo único. Modificación de la Ley 17/2010, de 16 d"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title5",
+      "art-94",
+      "Artículo 94. Beneficios fiscales."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title5",
+      "art-95",
+      "Artículo 95. Reducciones fiscales especiales para las a"
     ]
   ],
   "gallego": [
@@ -27553,6 +27631,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title5",
       "art-119",
       "Artículo 119. Perjuicio patrimonial por el incremento d"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "gananciales": [
@@ -27921,6 +28005,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-22",
       "Artículo 22. Procesos matrimoniales y de familia."
+    ],
+    [
+      "BOE-A-2022-23045",
+      "title3",
+      "art-27",
+      "Artículo 27. Condiciones generales aplicables a los der"
     ]
   ],
   "gastronomia": [
@@ -28499,6 +28589,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title6",
       "art-104",
       "Artículo 104. Tasas."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-38",
+      "Artículo 38. Objeto, ámbito de aplicación y régimen jur"
     ]
   ],
   "gasoleo": [
@@ -28951,6 +29047,72 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title6",
       "art-102",
       "Artículo 102. Impuestos Especiales."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title2",
+      "art-24",
+      "Artículo 24. Ayuda extraordinaria y temporal para sufra"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title2",
+      "art-25",
+      "Artículo 25. Administración competente para la tramitac"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title2",
+      "art-26",
+      "Artículo 26. Cumplimiento de la normativa de ayudas de "
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title2",
+      "art-27",
+      "Artículo 27. Crédito extraordinario en el Ministerio de"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title2",
+      "art-29",
+      "Artículo 29. Ayudas de Estado por consumo de gasóleo a "
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-33",
+      "Artículo 33. Ayudas a los servicios de transporte marít"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-34",
+      "Artículo 34. Objeto, ámbito de aplicación y régimen jur"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-35",
+      "Artículo 35. Administración competente para la tramitac"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-37",
+      "Artículo 37. Crédito extraordinario en el Ministerio de"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-38",
+      "Artículo 38. Objeto, ámbito de aplicación y régimen jur"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-42",
+      "Artículo 42. Modificación temporal de la fórmula aplica"
     ]
   ],
   "gaseoso": [
@@ -29943,6 +30105,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "gasoducto": [
@@ -30925,6 +31093,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-31-ter",
       "Artículo 31 ter. Normativa aplicable y exacción de los "
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "gatos": [
@@ -31113,6 +31287,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-26",
       "Artículo 26. Otros canales de venta de determinados med"
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-15",
+      "Artículo 15. Establecimientos con perros o gatos propio"
     ]
   ],
   "gala": [
@@ -32203,6 +32383,50 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-4",
       "Artículo 4. Código distintivo del marcado de los huevos"
+    ]
+  ],
+  "garrafas": [
+    [
+      "BOE-A-2022-22690",
+      "title1",
+      "art-11",
+      "Artículo 11. Medidas para la promoción del reciclado de"
+    ]
+  ],
+  "gastrointestinales": [
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos específicos para los productos d"
+    ]
+  ],
+  "gamma": [
+    [
+      "BOE-A-2022-21682",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title8",
+      "art-72",
+      "Artículo 72. Niveles de referencia."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title8",
+      "art-80",
+      "Artículo 80. Obligaciones de los suministradores de mat"
+    ]
+  ],
+  "ganchos": [
+    [
+      "BOE-A-2022-14057",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos para la instalación y funcionami"
     ]
   ]
 };

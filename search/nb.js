@@ -8,5 +8,13 @@ window.BOE_SEARCH_SHARDS["nb"] = {
       "art-22",
       "Artículo 22. Subdirección General de Sistemas Terrestre"
     ]
+  ],
+  "nbq": [
+    [
+      "BOE-A-2022-21682",
+      "title10",
+      "art-84",
+      "Artículo 84. Autoridades competentes."
+    ]
   ]
 };

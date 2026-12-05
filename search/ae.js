@@ -2105,6 +2105,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title7",
       "art-35",
       "Artículo 35. Verificación, vigilancia y salvaguarda del"
+    ],
+    [
+      "BOE-A-2022-19912",
+      "title3",
+      "art-18",
+      "Artículo 18. Puntos de salida de la Unión Europea."
     ]
   ],
   "aereas": [
@@ -2755,6 +2761,18 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title7",
       "art-29",
       "Artículo 29. Exenciones relativas al requisito de infor"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title1",
+      "art-22",
+      "Artículo 22. Procedimiento de determinación de afección"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title8",
+      "art-81",
+      "Artículo 81. Obligaciones de las compañías aéreas."
     ]
   ],
   "aeronaves": [
@@ -4397,6 +4415,24 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title7",
       "art-29",
       "Artículo 29. Exenciones relativas al requisito de infor"
+    ],
+    [
+      "BOE-A-2022-19912",
+      "title2",
+      "art-17",
+      "Artículo 17. Condiciones de los operadores que manejen "
+    ],
+    [
+      "BOE-A-2022-19912",
+      "title3",
+      "art-18",
+      "Artículo 18. Puntos de salida de la Unión Europea."
+    ],
+    [
+      "BOE-A-2022-19912",
+      "title3",
+      "art-20",
+      "Artículo 20. Puntos de Entrada de Viajeros."
     ]
   ],
   "aeroportuarios": [
@@ -8361,6 +8397,30 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title3",
       "art-5",
       "Artículo 5. Objeto y funciones de Enaire, E.P.E."
+    ],
+    [
+      "BOE-A-2022-15286",
+      "title1",
+      "art-2",
+      "Artículo 2. Tarjeta de alumno de mecánico de a bordo."
+    ],
+    [
+      "BOE-A-2022-15286",
+      "title1",
+      "art-3",
+      "Artículo 3. Licencia de mecánico de a bordo."
+    ],
+    [
+      "BOE-A-2022-15286",
+      "title1",
+      "art-9",
+      "Artículo 9. Validez de las licencias y habilitaciones e"
+    ],
+    [
+      "BOE-A-2022-15286",
+      "title2",
+      "art-10",
+      "Artículo 10. Publicidad de las restricciones operativas"
     ]
   ],
   "aerodromo": [
@@ -9767,6 +9827,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title5",
+      "art-31",
+      "Artículo 31. Vigilancia radiológica de los lugares de t"
     ]
   ],
   "aeepp": [
@@ -10117,6 +10183,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title4",
       "art-15",
       "Artículo 15. Ámbitos de inversión."
+    ],
+    [
+      "BOE-A-2022-20184",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "aerotermica": [
@@ -11589,6 +11661,18 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title12",
       "art-53",
       "Artículo 53. Del ejercicio profesional bajo forma socie"
+    ],
+    [
+      "BOE-A-2022-15286",
+      "title1",
+      "art-3",
+      "Artículo 3. Licencia de mecánico de a bordo."
+    ],
+    [
+      "BOE-A-2022-15286",
+      "title1",
+      "art-5",
+      "Artículo 5. Pericia en vuelo."
     ]
   ],
   "aeronautico": [
@@ -12313,6 +12397,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title5",
       "art-35",
       "Artículo 35. Equipamiento."
+    ],
+    [
+      "BOE-A-2022-15286",
+      "title1",
+      "art-3",
+      "Artículo 3. Licencia de mecánico de a bordo."
     ]
   ],
   "aeroclubes": [
@@ -12629,6 +12719,42 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title2",
       "art-1",
       "Artículo 1. Naturaleza, régimen jurídico, adscripción, "
+    ],
+    [
+      "BOE-A-2022-19914",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y fin."
+    ],
+    [
+      "BOE-A-2022-19914",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-19914",
+      "title1",
+      "art-4",
+      "Artículo 4. Control previo al despacho a libre práctica"
+    ],
+    [
+      "BOE-A-2022-19914",
+      "title1",
+      "art-5",
+      "Artículo 5. Obligaciones de los importadores."
+    ],
+    [
+      "BOE-A-2022-19914",
+      "title1",
+      "art-6",
+      "Artículo 6. Notificación de las importaciones."
+    ],
+    [
+      "BOE-A-2022-19914",
+      "title1",
+      "art-9",
+      "Artículo 9. Supuestos de subsanación."
     ]
   ],
   "aecid": [
@@ -13117,6 +13243,18 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-19",
       "Artículo 19. Protección de datos de carácter personal."
+    ],
+    [
+      "BOE-A-2022-16583",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones de la Mesa Nacional del Regadío."
+    ],
+    [
+      "BOE-A-2022-16583",
+      "title1",
+      "art-7",
+      "Artículo 7. Funcionalidades del Observatorio de la Sost"
     ]
   ],
   "aerodeslizadores": [
@@ -13681,6 +13819,20 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title5",
       "art-47",
       "Artículo 47. Disposiciones comunes sobre procedimiento."
+    ]
+  ],
+  "aemc": [
+    [
+      "BOE-A-2022-15286",
+      "title1",
+      "art-2",
+      "Artículo 2. Tarjeta de alumno de mecánico de a bordo."
+    ],
+    [
+      "BOE-A-2022-15286",
+      "title1",
+      "art-3",
+      "Artículo 3. Licencia de mecánico de a bordo."
     ]
   ]
 };

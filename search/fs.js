@@ -30,5 +30,13 @@ window.BOE_SEARCH_SHARDS["fs"] = {
       "art-18",
       "Artículo 18. Dirección de Programación y Seguimiento Ec"
     ]
+  ],
+  "fss": [
+    [
+      "BOE-A-2022-22685",
+      "title6",
+      "art-99",
+      "Artículo 99. Autorización para que la Sociedad Estatal "
+    ]
   ]
 };

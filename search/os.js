@@ -4085,6 +4085,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "art-8",
       "Artículo 8. Protección de datos personales."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title8",
+      "art-78",
+      "Artículo 78. Comité del Plan Nacional contra el Radón."
     ]
   ],
   "ostenta": [
@@ -5469,6 +5475,60 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title2",
       "art-5",
       "Artículo 5. Accesibilidad."
+    ],
+    [
+      "BOE-A-2022-15760",
+      "title2",
+      "art-1",
+      "Artículo 1. Consejo de la Guardia Civil."
+    ],
+    [
+      "BOE-A-2022-15760",
+      "title3",
+      "art-6",
+      "Artículo 6. Ausencias puntuales y temporales de las per"
+    ],
+    [
+      "BOE-A-2022-15760",
+      "title3",
+      "art-8",
+      "Artículo 8. Derechos y deberes relativos al desarrollo "
+    ],
+    [
+      "BOE-A-2022-15760",
+      "title3",
+      "art-9",
+      "Artículo 9. Derecho de acceso a la información."
+    ],
+    [
+      "BOE-A-2022-15760",
+      "title4",
+      "art-12",
+      "Artículo 12. Órgano de apoyo al Consejo."
+    ],
+    [
+      "BOE-A-2022-15760",
+      "title4",
+      "art-16",
+      "Artículo 16. De la asistencia de personas expertas y as"
+    ],
+    [
+      "BOE-A-2022-15760",
+      "title4",
+      "art-21",
+      "Artículo 21. Sesiones del Pleno."
+    ],
+    [
+      "BOE-A-2022-15760",
+      "title4",
+      "art-24",
+      "Artículo 24. Requisitos de constitución."
+    ],
+    [
+      "BOE-A-2022-15760",
+      "title4",
+      "art-25",
+      "Artículo 25. Sesiones a distancia."
     ]
   ],
   "ostentando": [
@@ -6751,6 +6811,14 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title3",
       "art-8",
       "Artículo 8. Personas Académicas Numerarias."
+    ]
+  ],
+  "osp": [
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-55",
+      "Artículo 55. Obligación de servicio público Alicante-Mu"
     ]
   ]
 };

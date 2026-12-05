@@ -5957,6 +5957,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title6",
       "art-18",
       "Artículo 18. Requisitos generales para la acreditación."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "nivelacion": [
@@ -6169,6 +6175,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title7",
       "art-13",
       "Artículo 13. Accidentes e incidentes."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "niquel": [
@@ -6707,6 +6719,36 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title3",
       "art-9",
       "Artículo 9. Requisitos para las entidades inscribibles."
+    ],
+    [
+      "BOE-A-2022-23045",
+      "title1",
+      "art-6",
+      "Artículo 6. Sistema de identificación y registro de los"
+    ],
+    [
+      "BOE-A-2022-23045",
+      "title3",
+      "art-27",
+      "Artículo 27. Condiciones generales aplicables a los der"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title3",
+      "art-38",
+      "Artículo 38. Objeto, ámbito de aplicación y régimen jur"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title4",
+      "art-74",
+      "Artículo 74. Nueva Línea directa de ayuda a personas fí"
+    ],
+    [
+      "BOE-A-2022-20184",
+      "title3",
+      "art-9",
+      "Artículo 9. Comprobación en el momento de la venta."
     ]
   ],
   "nie": [
@@ -6925,6 +6967,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title4",
       "art-42",
       "Artículo 42. Expediente laboral personalizado único."
+    ],
+    [
+      "BOE-A-2022-23045",
+      "title3",
+      "art-27",
+      "Artículo 27. Condiciones generales aplicables a los der"
     ]
   ],
   "nietos": [
@@ -7793,6 +7841,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "art-5",
       "Artículo 5. Procedimiento para la reubicación y el tras"
+    ],
+    [
+      "BOE-A-2022-12509",
+      "title1",
+      "art-4",
+      "Artículo 4. Tipologías del Sello de Inclusión Social."
     ]
   ],
   "nina": [
@@ -9453,6 +9507,14 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title2",
       "art-4",
       "Artículo 4. Prospecciones y controles sistemáticos."
+    ]
+  ],
+  "nitida": [
+    [
+      "BOE-A-2022-14057",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos para la instalación y funcionami"
     ]
   ]
 };

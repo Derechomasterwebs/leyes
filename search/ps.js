@@ -1433,6 +1433,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title7",
       "art-26",
       "Artículo 26. Actividades de formación, docencia e inves"
+    ],
+    [
+      "BOE-A-2022-15763",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición."
     ]
   ],
   "psicologico": [
@@ -2743,6 +2749,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-8",
       "Artículo 8. Resultado de los reconocimientos médicos de"
+    ],
+    [
+      "BOE-A-2022-15286",
+      "title1",
+      "art-8",
+      "Artículo 8. Disminución de la aptitud física y uso de s"
     ]
   ],
   "psicofisicas": [
@@ -3737,6 +3749,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title9",
       "art-84",
       "Artículo 84. Estructuras de soporte para el uso raciona"
+    ],
+    [
+      "BOE-A-2022-15286",
+      "title1",
+      "art-8",
+      "Artículo 8. Disminución de la aptitud física y uso de s"
     ]
   ],
   "psicotropicos": [
@@ -4805,6 +4823,14 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-6",
       "Artículo 6. Medidas ante la presencia de organismos vec"
+    ]
+  ],
+  "psicoactiva": [
+    [
+      "BOE-A-2022-15286",
+      "title1",
+      "art-8",
+      "Artículo 8. Disminución de la aptitud física y uso de s"
     ]
   ]
 };

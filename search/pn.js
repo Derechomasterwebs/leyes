@@ -157,6 +157,12 @@ window.BOE_SEARCH_SHARDS["pn"] = {
       "title5",
       "art-40",
       "Artículo 40. Comisión Nacional de Coordinación del Plan"
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title4",
+      "art-21",
+      "Artículo 21. Controles oficiales."
     ]
   ],
   "pnj": [

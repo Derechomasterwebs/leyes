@@ -66,5 +66,13 @@ window.BOE_SEARCH_SHARDS["rn"] = {
       "articulo-quinto-tasa-por-prestacion-de-servicios-y-realizaci",
       "Artículo quinto. Tasa por prestación de servicios y rea"
     ]
+  ],
+  "rnt": [
+    [
+      "BOE-A-2022-19918",
+      "title1",
+      "art-8",
+      "Artículo 8. Procedimiento de inscripción."
+    ]
   ]
 };

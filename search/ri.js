@@ -2329,6 +2329,24 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-3",
       "Artículo 3. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title1",
+      "art-22",
+      "Artículo 22. Procedimiento de determinación de afección"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title1",
+      "art-23",
+      "Artículo 23. Procedimientos simplificados de autorizaci"
+    ],
+    [
+      "BOE-A-2022-12927",
+      "title2",
+      "art-2",
+      "Artículo 2. Régimen jurídico y autonomía de gestión."
     ]
   ],
   "rinones": [
@@ -3527,6 +3545,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
     [
       "BOE-A-2023-6082",
       "title4",
+      "art-6",
+      "Artículo 6. Principios básicos de actuación."
+    ],
+    [
+      "BOE-A-2022-12930",
+      "title3",
       "art-6",
       "Artículo 6. Principios básicos de actuación."
     ]
@@ -8383,6 +8407,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title7",
       "art-24",
       "Artículo 24. Fomento de la reutilización del agua a tra"
+    ],
+    [
+      "BOE-A-2022-16583",
+      "title1",
+      "art-6",
+      "Artículo 6. Creación del Observatorio de la Sostenibili"
     ]
   ],
   "riberas": [
@@ -9217,6 +9247,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title5",
       "art-240-ter",
       "Artículo 240 ter. Delimitación cartográfica del dominio"
+    ],
+    [
+      "BOE-A-2022-16019",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-2022-16019",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "rigurosos": [
@@ -10241,6 +10283,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title5",
       "art-35",
       "Artículo 35. Asistentes y no publicidad de la audiencia"
+    ],
+    [
+      "BOE-A-2022-12509",
+      "title4",
+      "art-16",
+      "Artículo 16. Protección de datos de carácter personal."
     ]
   ],
   "rina": [
@@ -10815,6 +10863,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title7",
       "art-102",
       "Artículo 102. Liquidación definitiva."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title5",
+      "art-94",
+      "Artículo 94. Beneficios fiscales."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title5",
+      "art-95",
+      "Artículo 95. Reducciones fiscales especiales para las a"
     ]
   ],
   "rico": [

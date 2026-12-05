@@ -157,6 +157,48 @@ window.BOE_SEARCH_SHARDS["00"] = {
       "title1",
       "art-7",
       "Artículo 7. Principios generales."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title1",
+      "art-5",
+      "Artículo 5. Determinación de la base imponible y del im"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title1",
+      "art-6",
+      "Artículo 6. Aportación extraordinaria al sector eléctri"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title1",
+      "art-7",
+      "Artículo 7. Prórroga del mecanismo de apoyo para garant"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title1",
+      "art-9",
+      "Artículo 9. Uso de los almacenamientos subterráneos bás"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title2",
+      "art-31",
+      "Artículo 31. Créditos extraordinarios en el Ministerio "
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title4",
+      "art-78",
+      "Artículo 78. Concesión de un suplemento de crédito para"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title4",
+      "art-80",
+      "Artículo 80. Concesión de un suplemento de crédito para"
     ]
   ]
 };

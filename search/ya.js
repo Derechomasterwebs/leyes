@@ -661,6 +661,12 @@ window.BOE_SEARCH_SHARDS["ya"] = {
       "title3",
       "art-31-quinquies",
       "Artículo 31 quinquies. Normativa aplicable y exacción d"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "yacijas": [

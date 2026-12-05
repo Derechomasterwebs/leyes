@@ -1843,6 +1843,12 @@ window.BOE_SEARCH_SHARDS["um"] = {
       "title1",
       "art-2",
       "Artículo 2. Fuerzas Armadas."
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title10",
+      "art-84",
+      "Artículo 84. Autoridades competentes."
     ]
   ],
   "umbria": [

@@ -199,6 +199,12 @@ window.BOE_SEARCH_SHARDS["ie"] = {
       "title3",
       "art-46",
       "Artículo 46. Aparatos de tratamiento en instalaciones i"
+    ],
+    [
+      "BOE-A-2022-21682",
+      "title8",
+      "art-76",
+      "Artículo 76. Estimación del promedio anual de la concen"
     ]
   ],
   "iet": [
@@ -261,6 +267,12 @@ window.BOE_SEARCH_SHARDS["ie"] = {
       "title1",
       "art-4",
       "Artículo 4. Garantía de suministro de agua y energía a "
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title1",
+      "art-12",
+      "Artículo 12. Estimación del precio de los combustibles "
     ]
   ],
   "ie2004": [

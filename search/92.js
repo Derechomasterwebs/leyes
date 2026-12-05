@@ -91,6 +91,12 @@ window.BOE_SEARCH_SHARDS["92"] = {
       "title1",
       "art-1",
       "Artículo 1. Aprobación de una línea de avales para la c"
+    ],
+    [
+      "BOE-A-2022-19403",
+      "title5",
+      "art-15",
+      "Artículo 15. Autorización para el otorgamiento de avale"
     ]
   ],
   "923m": [
@@ -129,6 +135,12 @@ window.BOE_SEARCH_SHARDS["92"] = {
       "title1",
       "art-5",
       "Artículo 5. Línea de ayudas directas a empresas del sec"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title4",
+      "art-74",
+      "Artículo 74. Nueva Línea directa de ayuda a personas fí"
     ]
   ],
   "923p": [

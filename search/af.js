@@ -14735,6 +14735,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title7",
       "art-140",
       "Artículo 140."
+    ],
+    [
+      "BOE-A-2022-22131",
+      "title4",
+      "art-16",
+      "Artículo 16. Obligaciones del licenciatario."
     ]
   ],
   "afiliado": [
@@ -15161,6 +15167,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-65",
       "Artículo 65. Legitimación para la defensa del derecho a"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title5",
+      "art-97",
+      "Artículo 97. Prórroga de las medidas extraordinarias de"
     ]
   ],
   "afirmativo": [
@@ -16061,6 +16073,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-6",
       "Artículo 6. Requisitos para solicitar los reconocimient"
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title5",
+      "art-97",
+      "Artículo 97. Prórroga de las medidas extraordinarias de"
     ]
   ],
   "afectarles": [
@@ -17025,6 +17043,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-46",
       "Artículo 46. Aparatos de tratamiento en instalaciones i"
+    ],
+    [
+      "BOE-A-2022-11511",
+      "title2",
+      "art-4",
+      "Artículo 4. Régimen jurídico de aplicación."
     ]
   ],
   "afectiva": [
@@ -20313,6 +20337,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title1",
+      "art-22",
+      "Artículo 22. Procedimiento de determinación de afección"
     ]
   ],
   "afectarla": [
@@ -22897,6 +22927,14 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-11",
       "Artículo 11. Reprocesamiento de productos de un solo us"
+    ]
+  ],
+  "afincado": [
+    [
+      "BOE-A-2022-19914",
+      "title1",
+      "art-5",
+      "Artículo 5. Obligaciones de los importadores."
     ]
   ]
 };

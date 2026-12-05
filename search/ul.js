@@ -5201,6 +5201,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title3",
       "art-14",
       "Artículo 14. Designación de los órganos arbitrales."
+    ],
+    [
+      "BOE-A-2022-22685",
+      "title6",
+      "art-105",
+      "Artículo 105. Modificación de la Disposición adicional "
     ]
   ],
   "ultimaran": [
@@ -6703,6 +6709,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title1",
       "art-11",
       "Art. 11. Toma de muestras y métodos analíticos."
+    ],
+    [
+      "BOE-A-2022-21681",
+      "title2",
+      "art-4",
+      "Artículo 4. Requisitos de temperatura de los productos "
     ]
   ],
   "ultimandose": [
