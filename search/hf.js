@@ -311,6 +311,18 @@ window.BOE_SEARCH_SHARDS["hf"] = {
       "title1",
       "art-1",
       "Artículo 1. Coeficientes de actualización de valores ca"
+    ],
+    [
+      "BOE-A-2014-8494",
+      "title1",
+      "art-13-bis",
+      "Artículo 13 bis. Modificaciones."
+    ],
+    [
+      "BOE-A-2014-8494",
+      "title1",
+      "art-13-ter",
+      "Artículo 13 ter. Obligaciones vinculadas al Plan de Rec"
     ]
   ]
 };

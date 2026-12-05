@@ -10321,6 +10321,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "articulo-segundo-modificacion-del-codigo-civil",
       "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title7",
+      "art-191",
+      "Artículo 191. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title7",
+      "art-201",
+      "Artículo 201. Multas por infracciones graves."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title9",
+      "art-422",
+      "Artículo 422. Existencia de riesgo."
     ]
   ],
   "certificado": [
@@ -12787,6 +12805,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-3",
       "Artículo 3. Sistema unificado de información del sector"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title4",
+      "art-114",
+      "Artículo 114. Modificación de la Ley 56/2003, de 16 de "
     ]
   ],
   "cerdas": [
@@ -17449,6 +17473,30 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-64",
       "Artículo 64. Documentos que deben adjuntarse a la solic"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-84",
+      "Artículo 84. Disposición por la Administración del domi"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title11",
+      "art-520",
+      "Artículo 520. Publicación del requerimiento y sobreseim"
+    ],
+    [
+      "BOE-A-2014-7533",
+      "title2",
+      "art-8",
+      "Artículo 8. Sindicato de tenedores de bonos."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-22",
+      "Artículo 22. Garantías para el mantenimiento de la red "
     ]
   ],
   "certificara": [
@@ -18629,6 +18677,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-21",
       "Artículo 21. Competencias del Secretario."
+    ],
+    [
+      "BOE-A-2014-13621",
+      "title1",
+      "art-5",
+      "Artículo 5. Obligaciones generales y responsabilidad."
     ]
   ],
   "celebradas": [
@@ -18955,6 +19009,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-14",
       "Artículo 14. Votaciones."
+    ],
+    [
+      "BOE-A-2014-13248",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-19-1994-de-6-de-julio-",
+      "Artículo único. Modificación de la Ley 19/1994, de 6 de"
     ]
   ],
   "cedidas": [
@@ -24683,6 +24743,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
       "Artículo primero. Modificación de la Ley Orgánica 1/199"
+    ],
+    [
+      "BOE-A-2014-7684",
+      "title1",
+      "art-6",
+      "Artículo 6. Propuestas de alta médica formuladas por la"
     ]
   ],
   "cesionaria": [
@@ -28579,6 +28645,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-20",
       "Artículo 20. Oferta de Empleo Público u otro instrument"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title3",
+      "art-21",
+      "Artículo 21. Oferta de Empleo Público u otro instrument"
     ]
   ],
   "cerradas": [
@@ -28899,6 +28971,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title40",
       "art-20-7",
       "Artículo 20. Recipientes de almacenamiento."
+    ],
+    [
+      "BOE-A-2014-10874",
+      "title3",
+      "art-18",
+      "Artículo 18. Presentación de candidaturas para la elecc"
     ]
   ],
   "cerrado": [
@@ -31011,6 +31089,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-41",
       "Artículo 41. Vigencia de los cargos."
+    ],
+    [
+      "BOE-A-2014-10874",
+      "title3",
+      "art-23",
+      "Artículo 23. Cese."
     ]
   ],
   "cesado": [
@@ -32801,6 +32885,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-6",
       "Artículo 6. Pruebas relativas al grado de integración e"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-69",
+      "Artículo 69. Ocupaciones en los tramos urbanos de las p"
     ]
   ],
   "celebra": [
@@ -33757,6 +33847,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-17",
       "Artículo 17. Asamblea General."
+    ],
+    [
+      "BOE-A-2014-10874",
+      "title3",
+      "art-9",
+      "Artículo 9. Funciones de la Asamblea General."
+    ],
+    [
+      "BOE-A-2014-10874",
+      "title3",
+      "art-23",
+      "Artículo 23. Cese."
+    ],
+    [
+      "BOE-A-2014-10874",
+      "title3",
+      "art-24",
+      "Artículo 24. Moción de censura."
     ]
   ],
   "cesara": [
@@ -35123,6 +35231,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "articulo-tercero-modificacion-de-la-ley-15-2007-de-3-de-juli",
       "Artículo tercero. Modificación de la Ley 15/2007, de 3 "
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title9",
+      "art-432",
+      "Artículo 432. Daños y perjuicios excluidos."
     ]
   ],
   "cesa": [
@@ -35479,6 +35593,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-20",
       "Artículo 20. Oferta de Empleo Público u otro instrument"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title3",
+      "art-21",
+      "Artículo 21. Oferta de Empleo Público u otro instrument"
     ]
   ],
   "cedido": [
@@ -36303,6 +36423,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-4",
       "Artículo 4. Modificación de la Ley 35/2006, de 28 de no"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title5",
+      "art-53",
+      "Artículo 53. Avales para garantizar valores de renta fi"
+    ],
+    [
+      "BOE-A-2014-13302",
+      "title5",
+      "art-25",
+      "Artículo 25. Retribución del Agente Gestor."
     ]
   ],
   "cede": [
@@ -36725,6 +36857,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title5",
+      "art-53",
+      "Artículo 53. Avales para garantizar valores de renta fi"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-307",
+      "Artículo 307. Concepto."
     ]
   ],
   "certificaran": [
@@ -38737,6 +38881,42 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-4",
       "Artículo 4. Potencia de las instalaciones hidroeléctric"
+    ],
+    [
+      "BOE-A-2014-13621",
+      "title3",
+      "art-12",
+      "Artículo 12. Sistema auditado de autocontroles."
+    ],
+    [
+      "BOE-A-2014-13249",
+      "title1",
+      "art-3",
+      "Artículo 3. Obligaciones de activación."
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title6",
+      "art-115",
+      "Artículo 115. Documentación de la resolución sobre medi"
+    ],
+    [
+      "BOE-A-2014-8132",
+      "title3",
+      "art-8",
+      "Artículo 8. Inicio del procedimiento."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-69",
+      "Artículo 69. Bienes inscribibles."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-87",
+      "Artículo 87. Publicidad de los libros."
     ]
   ],
   "celebrando": [
@@ -39145,6 +39325,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-7",
       "Artículo 7. Acuerdos de ayuda financiera dentro de un g"
+    ],
+    [
+      "BOE-A-2014-13359",
+      "title5",
+      "art-18",
+      "Artículo 18. Registro de Control Metrológico."
     ]
   ],
   "cederan": [
@@ -41437,6 +41623,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "articulo-tercero-modificacion-de-la-ley-15-2007-de-3-de-juli",
       "Artículo tercero. Modificación de la Ley 15/2007, de 3 "
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title9",
+      "art-422",
+      "Artículo 422. Existencia de riesgo."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title9",
+      "art-441",
+      "Artículo 441. Comienzo y fin de la cobertura en el segu"
     ]
   ],
   "ceda": [
@@ -41727,6 +41925,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 35/2006, de 28 de no"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title5",
+      "art-53",
+      "Artículo 53. Avales para garantizar valores de renta fi"
     ]
   ],
   "cedulas": [
@@ -42005,6 +42209,96 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-42",
       "Artículo 42. Pasivos obligatoriamente excluidos de la r"
+    ],
+    [
+      "BOE-A-2014-7533",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2014-7533",
+      "title1",
+      "art-2",
+      "Artículo 2. Emisores de cédulas y bonos de internaciona"
+    ],
+    [
+      "BOE-A-2014-7533",
+      "title2",
+      "art-3",
+      "Artículo 3. Información que deben contener las cédulas "
+    ],
+    [
+      "BOE-A-2014-7533",
+      "title2",
+      "art-4",
+      "Artículo 4. Información que deben contener los bonos de"
+    ],
+    [
+      "BOE-A-2014-7533",
+      "title2",
+      "art-5",
+      "Artículo 5. Normas generales de emisión."
+    ],
+    [
+      "BOE-A-2014-7533",
+      "title2",
+      "art-6",
+      "Artículo 6. Emisión de cédulas de internacionalización."
+    ],
+    [
+      "BOE-A-2014-7533",
+      "title2",
+      "art-9",
+      "Artículo 9. Instrumentos financieros derivados vinculad"
+    ],
+    [
+      "BOE-A-2014-7533",
+      "title2",
+      "art-10",
+      "Artículo 10. Registro contable especial."
+    ],
+    [
+      "BOE-A-2014-7533",
+      "title2",
+      "art-11",
+      "Artículo 11. Extinción y prescripción."
+    ],
+    [
+      "BOE-A-2014-7533",
+      "title2",
+      "art-13",
+      "Artículo 13. Límites de emisión de las cédulas de inter"
+    ],
+    [
+      "BOE-A-2014-7533",
+      "title2",
+      "art-14",
+      "Artículo 14. Restablecimiento de la proporción."
+    ],
+    [
+      "BOE-A-2014-7533",
+      "title3",
+      "art-15",
+      "Artículo 15. Modos de transmisión."
+    ],
+    [
+      "BOE-A-2014-7533",
+      "title3",
+      "art-16",
+      "Artículo 16. Admisión en mercados regulados o en sistem"
+    ],
+    [
+      "BOE-A-2014-7533",
+      "title3",
+      "art-17",
+      "Artículo 17. Operaciones sobre cédulas y bonos de inter"
+    ],
+    [
+      "BOE-A-2014-7533",
+      "title4",
+      "art-18",
+      "Artículo 18. Competencias de supervisión."
     ]
   ],
   "cedula": [
@@ -42601,6 +42895,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-1-2000-de-7-de-enero",
       "Artículo primero. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2014-7533",
+      "title2",
+      "art-3",
+      "Artículo 3. Información que deben contener las cédulas "
     ]
   ],
   "cesen": [
@@ -43289,6 +43589,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-11",
       "Artículo 11. Espacios y equipamientos."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title4",
+      "art-47",
+      "Artículo 47. Actuaciones sujetas a autorización."
     ]
   ],
   "cerveza": [
@@ -43837,6 +44143,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-95",
       "Artículo 95. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title7",
+      "art-75",
+      "Artículo 75. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title7",
+      "art-83",
+      "Artículo 83. Cesión de la recaudación líquida por Impue"
     ]
   ],
   "ceremonias": [
@@ -44549,6 +44867,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación del título VI de la Ley 34/199"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title3",
+      "art-71",
+      "Artículo 71. Cumplimiento de las obligaciones y Certifi"
     ]
   ],
   "cesionarios": [
@@ -44857,6 +45181,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
       "Artículo primero. Modificación de la Ley Orgánica 1/199"
+    ],
+    [
+      "BOE-A-2014-13248",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-19-1994-de-6-de-julio-",
+      "Artículo único. Modificación de la Ley 19/1994, de 6 de"
     ]
   ],
   "cedan": [
@@ -45015,6 +45345,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-46",
       "Artículo 46. Inscripción."
+    ],
+    [
+      "BOE-A-2014-13359",
+      "title5",
+      "art-18",
+      "Artículo 18. Registro de Control Metrológico."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title3",
+      "art-67",
+      "Artículo 67. Modificación de la Ley 34/1998, de 7 de oc"
     ]
   ],
   "cero": [
@@ -46137,6 +46479,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-17",
       "Artículo 17. Aplicación de remanentes de tesorería en e"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title2",
+      "art-18",
+      "Artículo 18. Aplicación de remanentes de Tesorería en e"
     ]
   ],
   "certifique": [
@@ -46529,6 +46877,30 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-31",
       "Artículo 31. Expedición de certificados de aprobación p"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title3",
+      "art-21",
+      "Artículo 21. Procedimiento."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title3",
+      "art-36",
+      "Artículo 36. Normas aplicables a las segundas y posteri"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title6",
+      "art-182",
+      "Artículo 182. Supuestos de reducción del canon."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title1",
+      "art-3",
+      "Artículo 3. Cancelación de las operaciones de préstamo "
     ]
   ],
   "centesima": [
@@ -47193,6 +47565,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title8",
       "art-41",
       "Artículo 41. Obligaciones comunes a los sistemas indivi"
+    ],
+    [
+      "BOE-A-2014-7685",
+      "title1",
+      "art-12",
+      "Artículo 12. La Junta de Gobierno."
     ]
   ],
   "censal": [
@@ -48471,6 +48849,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2014-10874",
+      "title3",
+      "art-23",
+      "Artículo 23. Cese."
     ]
   ],
   "cervantes": [
@@ -49083,6 +49467,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-39",
       "Artículo 39. Pérdida de la condición de colegiado."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title3",
+      "art-29",
+      "Artículo 29. Terrenos en situación de regresión grave."
     ]
   ],
   "cesaron": [
@@ -49677,6 +50067,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-26",
       "Artículo 26. Medidas de protección para menores, person"
+    ],
+    [
+      "BOE-A-2014-13359",
+      "title3",
+      "art-7",
+      "Artículo 7. Control metrológico del Estado."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title10",
+      "art-482",
+      "Artículo 482. Plazo y contenido de la notificación."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title4",
+      "art-95",
+      "Artículo 95. Conjunto de datos."
     ]
   ],
   "censales": [
@@ -50609,6 +51017,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-72",
       "Artículo 72. Canon por utilización de las instalaciones"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-123",
+      "Artículo 123. Medios para prevenir y combatir la contam"
     ]
   ],
   "cef": [
@@ -51261,6 +51675,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios del sistema."
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title1",
+      "art-8",
+      "Artículo 8. Personal de radiocomunicaciones y servicios"
     ]
   ],
   "centenario": [
@@ -51639,6 +52059,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title8",
       "art-115",
       "Artículo 115. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title8",
+      "art-103",
+      "Artículo 103. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "cercas": [
@@ -52587,6 +53013,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-93",
       "Artículo 93. Cerramiento y vigilancia de los depósitos."
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title2",
+      "art-21",
+      "Artículo 21. Marcas en la obra muerta del buque."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title2",
+      "art-27",
+      "Artículo 27. Reglas de rumbo y gobierno y navegación en"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title4",
+      "art-98",
+      "Artículo 98. Procedimiento para la inscripción."
     ]
   ],
   "cercarlo": [
@@ -52881,6 +53325,36 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-4",
       "Artículo 4. Servicios comunes en el área de Oficialía M"
+    ],
+    [
+      "BOE-A-2014-11713",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligación de información sobre las condena"
+    ],
+    [
+      "BOE-A-2014-11713",
+      "title2",
+      "art-7-bis",
+      "Artículo 7 bis. Contenido de la información a remitir a"
+    ],
+    [
+      "BOE-A-2014-11713",
+      "title2",
+      "art-8",
+      "Artículo 8. Plazos para las notificaciones."
+    ],
+    [
+      "BOE-A-2014-11713",
+      "title2",
+      "art-10",
+      "Artículo 10. Consultas sobre antecedentes penales."
+    ],
+    [
+      "BOE-A-2014-11713",
+      "title2",
+      "art-13",
+      "Artículo 13. Condiciones de uso de los datos solicitado"
     ]
   ],
   "celestes": [
@@ -53175,6 +53649,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-58",
       "Artículo 58."
+    ],
+    [
+      "BOE-A-2014-8061",
+      "title1",
+      "art-7",
+      "Artículo 7. Diseño y personalización gráfica."
     ]
   ],
   "cercanos": [
@@ -53643,6 +54123,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-12",
       "Artículo 12. Requisitos para la organización de los cur"
+    ],
+    [
+      "BOE-A-2014-13621",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "certifica": [
@@ -53735,6 +54221,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-106",
+      "Artículo 106. Función y responsabilidad de las sociedad"
     ]
   ],
   "certificat": [
@@ -54037,6 +54529,42 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-11",
       "Artículo 11. Autorización de clasificadores de canales "
+    ],
+    [
+      "BOE-A-2014-13621",
+      "title1",
+      "art-5",
+      "Artículo 5. Obligaciones generales y responsabilidad."
+    ],
+    [
+      "BOE-A-2014-13621",
+      "title2",
+      "art-7",
+      "Artículo 7. Solicitud de emisión del certificado veteri"
+    ],
+    [
+      "BOE-A-2014-13621",
+      "title2",
+      "art-8",
+      "Artículo 8. Acreditación de los requisitos exigidos en "
+    ],
+    [
+      "BOE-A-2014-13621",
+      "title2",
+      "art-10",
+      "Artículo 10. Emisión de certificados veterinarios de ex"
+    ],
+    [
+      "BOE-A-2014-13621",
+      "title4",
+      "art-17",
+      "Artículo 17. Registros."
+    ],
+    [
+      "BOE-A-2014-13621",
+      "title4",
+      "art-18",
+      "Artículo 18. Medidas cautelares."
     ]
   ],
   "cen": [
@@ -54129,6 +54657,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2014-8061",
+      "title1",
+      "art-6",
+      "Artículo 6. Normas y estándares internacionales."
+    ],
+    [
+      "BOE-A-2014-8061",
+      "title1",
+      "art-10",
+      "Artículo 10. Chip y personalización de las estructuras "
     ]
   ],
   "centralidad": [
@@ -54181,6 +54721,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-27",
       "Artículo 27. Espectáculos y actividades recreativas."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-66",
+      "Artículo 66. Eventos de interés general con repercusión"
     ]
   ],
   "cerrara": [
@@ -54493,6 +55039,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title8",
       "art-78",
       "Artículo 78. Comité del Plan Nacional contra el Radón."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title9",
+      "art-423",
+      "Artículo 423. Declaración del riesgo."
     ]
   ],
   "certidumbre": [
@@ -54737,6 +55289,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title4",
+      "art-44",
+      "Artículo 44. Extensión de la zona de servidumbre de pro"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title4",
+      "art-186",
+      "Artículo 186. Obligación de comunicar accidentes."
     ]
   ],
   "cederlas": [
@@ -54977,6 +55541,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-74",
       "Artículo 74. Tasas."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-65",
+      "Artículo 65. Tasas."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title1",
+      "art-11",
+      "Artículo 11. Límites máximos a las tasas de intercambio"
     ]
   ],
   "centralizando": [
@@ -55091,6 +55667,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title14",
       "art-22-2",
       "Artículo 22. Trasvase a/o desde equipos de transporte."
+    ],
+    [
+      "BOE-A-2015-850",
+      "title1",
+      "art-5",
+      "Artículo 5. Informes."
     ]
   ],
   "cepas": [
@@ -55513,6 +56095,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-22",
       "Artículo 22. Clasificación de las modificaciones del di"
+    ],
+    [
+      "BOE-A-2014-8061",
+      "title1",
+      "art-7",
+      "Artículo 7. Diseño y personalización gráfica."
     ]
   ],
   "centesimas": [
@@ -56487,6 +57075,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-11",
       "Artículo 11. Medidas para la promoción del reciclado de"
+    ],
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-66",
+      "Artículo 66. Bases imponibles, tipos de gravamen y cuot"
     ]
   ],
   "cestones": [
@@ -56605,6 +57199,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title16",
       "art-10-6",
       "Artículo 10. Comportamiento ante un incendio en un loca"
+    ],
+    [
+      "BOE-A-2014-8495",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito."
+    ],
+    [
+      "BOE-A-2014-8495",
+      "title1",
+      "art-4",
+      "Artículo 4. Beneficiarios."
     ]
   ],
   "cepilleria": [
@@ -56641,6 +57247,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-2014-13248",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-19-1994-de-6-de-julio-",
+      "Artículo único. Modificación de la Ley 19/1994, de 6 de"
     ]
   ],
   "ceramicos": [
@@ -57377,6 +57989,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-104",
       "Artículo 104. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title7",
+      "art-92",
+      "Artículo 92. Subvenciones a las Entidades locales por s"
     ]
   ],
   "cerradura": [
@@ -59161,6 +59779,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-14",
       "Artículo 14. Control oficial durante la producción de p"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title4",
+      "art-167",
+      "Artículo 167. Obligaciones de los armadores."
     ]
   ],
   "cerciore": [
@@ -59181,6 +59805,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-5",
       "Artículo 5. Selección de los organismos de ejecución y "
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-95",
+      "Artículo 95. Comienzo y cese del abanderamiento tempora"
     ]
   ],
   "cenirse": [
@@ -60225,6 +60855,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-20",
       "Artículo 20."
+    ],
+    [
+      "BOE-A-2014-13261",
+      "title1",
+      "art-6",
+      "Artículo 6. Mecanismo de transferencia de fondos entre "
     ]
   ],
   "cesiona": [
@@ -60545,6 +61181,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-8",
       "Artículo 8. Fases del control en la recepción del cemen"
+    ],
+    [
+      "BOE-A-2014-13621",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2014-13621",
+      "title1",
+      "art-5",
+      "Artículo 5. Obligaciones generales y responsabilidad."
+    ],
+    [
+      "BOE-A-2014-13621",
+      "title2",
+      "art-8",
+      "Artículo 8. Acreditación de los requisitos exigidos en "
     ]
   ],
   "cep": [
@@ -61557,6 +62211,74 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-50",
       "Artículo 50. Secretaría y Vicesecretaría."
+    ]
+  ],
+  "cexgan": [
+    [
+      "BOE-A-2014-13621",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2014-13621",
+      "title1",
+      "art-5",
+      "Artículo 5. Obligaciones generales y responsabilidad."
+    ],
+    [
+      "BOE-A-2014-13621",
+      "title2",
+      "art-6",
+      "Artículo 6. Tipos de certificados y requisitos de expor"
+    ],
+    [
+      "BOE-A-2014-13621",
+      "title2",
+      "art-7",
+      "Artículo 7. Solicitud de emisión del certificado veteri"
+    ],
+    [
+      "BOE-A-2014-13621",
+      "title2",
+      "art-8",
+      "Artículo 8. Acreditación de los requisitos exigidos en "
+    ],
+    [
+      "BOE-A-2014-13621",
+      "title2",
+      "art-9",
+      "Artículo 9. Actuaciones de los Servicios de Inspección "
+    ],
+    [
+      "BOE-A-2014-13621",
+      "title2",
+      "art-10",
+      "Artículo 10. Emisión de certificados veterinarios de ex"
+    ],
+    [
+      "BOE-A-2014-13621",
+      "title3",
+      "art-11",
+      "Artículo 11. Listas de establecimientos."
+    ],
+    [
+      "BOE-A-2014-13621",
+      "title3",
+      "art-14",
+      "Artículo 14. Organismos independientes de control."
+    ],
+    [
+      "BOE-A-2014-13621",
+      "title4",
+      "art-17",
+      "Artículo 17. Registros."
+    ],
+    [
+      "BOE-A-2014-13621",
+      "title4",
+      "art-18",
+      "Artículo 18. Medidas cautelares."
     ]
   ]
 };

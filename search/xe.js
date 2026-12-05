@@ -295,6 +295,12 @@ window.BOE_SEARCH_SHARDS["xe"] = {
       "title4",
       "art-27",
       "Artículo 27. Espectáculos y actividades recreativas."
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title2",
+      "art-20",
+      "Artículo 20. Ausencia de control de la doble tipificaci"
     ]
   ],
   "xenofobos": [

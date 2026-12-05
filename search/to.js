@@ -325,6 +325,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-2",
       "Artículo 2. Especialidades."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-94",
+      "Artículo 94. Cambio temporal de pabellón."
     ]
   ],
   "totalidad": [
@@ -2545,6 +2551,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title8",
       "art-115",
       "Artículo 115. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title8",
+      "art-103",
+      "Artículo 103. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "toxicas": [
@@ -3027,6 +3039,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-49",
       "Artículo 49. Medidas de carácter provisional."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-391",
+      "Artículo 391. Aplicación preferente de los convenios in"
     ]
   ],
   "totalmente": [
@@ -5211,6 +5229,24 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-27",
       "Artículo 27. Creación del Organismo Estatal Inspección "
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title4",
+      "art-44",
+      "Artículo 44. Extensión de la zona de servidumbre de pro"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title2",
+      "art-31",
+      "Artículo 31. Normas especiales para artefactos navales "
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title4",
+      "art-114",
+      "Artículo 114. Modificación de la Ley 56/2003, de 16 de "
     ]
   ],
   "torax": [
@@ -5883,6 +5919,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-36",
       "Artículo 36. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-12561",
+      "title1",
+      "art-3",
+      "Artículo 3. Autoridades competentes."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-53",
+      "Artículo 53. Modificación de la Ley 21/2003, de 7 de ju"
     ]
   ],
   "totalizara": [
@@ -7149,6 +7197,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-hipotecaria-en-su-re",
       "Artículo primero. Modificación de la Ley Hipotecaria en"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title11",
+      "art-208",
+      "Artículo 208. Procedimiento para el reconocimiento y la"
     ]
   ],
   "tomo": [
@@ -9979,6 +10033,24 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-7",
       "Artículo 7. Personal docente e investigador."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title3",
+      "art-31",
+      "Artículo 31. Rectificación de las situaciones jurídicas"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-230",
+      "Artículo 230. Flete sobre vacío."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-48",
+      "Artículo 48. Modificación de los anexos."
     ]
   ],
   "tomaran": [
@@ -11759,6 +11831,24 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-24",
       "Artículo 24. Enmiendas."
+    ],
+    [
+      "BOE-A-2014-13302",
+      "title4",
+      "art-17",
+      "Artículo 17. Cuantía de la indemnización."
+    ],
+    [
+      "BOE-A-2014-11713",
+      "title3",
+      "art-14",
+      "Artículo 14. Efectos jurídicos de las resoluciones cond"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title8",
+      "art-396",
+      "Artículo 396. Reclamaciones sujetas a limitación."
     ]
   ],
   "toxinas": [
@@ -12405,6 +12495,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-11",
       "Artículo 11. Modificación de La Ley 10/2012, de 20 de n"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title3",
+      "art-29",
+      "Artículo 29. Retribuciones de los miembros de las Carre"
     ]
   ],
   "toponimos": [
@@ -13207,6 +13303,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-31",
       "Artículo 31. Normas concursales."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 66/1997, de 30 de di"
     ]
   ],
   "toman": [
@@ -15401,6 +15503,30 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-hipotecaria-en-su-re",
       "Artículo primero. Modificación de la Ley Hipotecaria en"
+    ],
+    [
+      "BOE-A-2014-12101",
+      "title2",
+      "art-6",
+      "Artículo 6. Estatutos y control democrático."
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title3",
+      "art-52",
+      "Artículo 52. Decisión sobre el traslado temporal o toma"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title3",
+      "art-21",
+      "Artículo 21. Procedimiento."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title7",
+      "art-199",
+      "Artículo 199. Notificación al Registro de la Propiedad "
     ]
   ],
   "tomen": [
@@ -15931,6 +16057,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title9",
       "art-91",
       "Artículo 91. Nombramiento temporal de miembros del órga"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title2",
+      "art-36",
+      "Artículo 36. Detenciones injustificadas e indemnización"
     ]
   ],
   "toxicomanos": [
@@ -16127,6 +16259,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-4",
       "Artículo 4. Contenido del proyecto de la instalación."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title3",
+      "art-21",
+      "Artículo 21. Procedimiento."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title3",
+      "art-24",
+      "Artículo 24. Proyecto de deslinde."
     ]
   ],
   "toneladas": [
@@ -16831,6 +16975,36 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title10",
       "art-54",
       "Artículo 54. Funciones de coordinación de RAEE."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-67",
+      "Artículo 67. Tasa de aproximación."
+    ],
+    [
+      "BOE-A-2014-12101",
+      "title2",
+      "art-3",
+      "Artículo 3. Finalidades y requisitos de las organizacio"
+    ],
+    [
+      "BOE-A-2014-12101",
+      "title6",
+      "art-23",
+      "Artículo 23. Declaración de las empresas de primera tra"
+    ],
+    [
+      "BOE-A-2014-12101",
+      "title6",
+      "art-24",
+      "Artículo 24. Comunicaciones de las comunidades autónoma"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title8",
+      "art-399",
+      "Artículo 399. Límites especiales."
     ]
   ],
   "torturas": [
@@ -17379,6 +17553,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2014-12561",
+      "title1",
+      "art-3",
+      "Artículo 3. Autoridades competentes."
     ]
   ],
   "toxicologicas": [
@@ -18013,6 +18193,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2005-de-9-de-marzo-p",
       "Artículo único. Modificación de la Ley 1/2005, de 9 de "
+    ],
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-66",
+      "Artículo 66. Bases imponibles, tipos de gravamen y cuot"
     ]
   ],
   "toponimia": [
@@ -18107,6 +18293,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-88",
+      "Artículo 88. Documentos a aportar con el proyecto básic"
     ]
   ],
   "topograficas": [
@@ -18461,6 +18653,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title6",
       "art-41",
       "Artículo 41. Pasivos susceptibles de recapitalización i"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-66",
+      "Artículo 66. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title3",
+      "art-68",
+      "Artículo 68. Modificación de la Ley 22/1973, de 21 de j"
     ]
   ],
   "toxicos": [
@@ -18987,6 +19191,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-46",
       "Artículo 46. Pensiones del extinguido Seguro Obligatori"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title4",
+      "art-47",
+      "Artículo 47. Pensiones del extinguido Seguro Obligatori"
     ]
   ],
   "totalizar": [
@@ -19249,6 +19459,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title8",
       "art-115",
       "Artículo 115. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title8",
+      "art-103",
+      "Artículo 103. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "toxicidad": [
@@ -19663,6 +19879,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title8",
       "art-115",
       "Artículo 115. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title8",
+      "art-103",
+      "Artículo 103. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "toldos": [
@@ -20703,6 +20925,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-21",
       "Artículo 21. Canon de superficie."
+    ],
+    [
+      "BOE-A-2014-7685",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza y adscripción del Museo Naval y "
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-53",
+      "Artículo 53. Modificación de la Ley 21/2003, de 7 de ju"
     ]
   ],
   "tomarlos": [
@@ -20951,6 +21185,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title8",
       "art-115",
       "Artículo 115. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title8",
+      "art-103",
+      "Artículo 103. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "tomare": [
@@ -21223,6 +21463,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-12",
       "Artículo 12. Compensaciones al transporte marítimo de r"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-69",
+      "Artículo 69. Bienes inscribibles."
     ]
   ],
   "toleren": [
@@ -22105,6 +22351,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-46",
       "Artículo 46. Pensiones del extinguido Seguro Obligatori"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title4",
+      "art-47",
+      "Artículo 47. Pensiones del extinguido Seguro Obligatori"
     ]
   ],
   "tocar": [
@@ -24265,6 +24517,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-17",
       "Artículo 17. Extensión y límites del carácter reservado"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title3",
+      "art-38",
+      "Artículo 38. Toma de declaración previa a la emisión de"
     ]
   ],
   "torna": [

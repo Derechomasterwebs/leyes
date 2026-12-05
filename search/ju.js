@@ -24457,6 +24457,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-10",
       "Artículo 10. Procedimiento para el pago."
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title2",
+      "art-32",
+      "Artículo 32. Motivos generales para la denegación del r"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-63",
+      "Artículo 63. Adquisición del buque."
     ]
   ],
   "justifican": [
@@ -26557,6 +26569,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-37",
       "Artículo 37. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title4",
+      "art-38",
+      "Artículo 38. Determinación inicial de las pensiones del"
     ]
   ],
   "justifique": [
@@ -28313,6 +28331,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title5",
+      "art-49",
+      "Artículo 49. Operaciones de crédito autorizadas a organ"
     ]
   ],
   "justificaron": [
@@ -28723,6 +28747,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-10",
       "Artículo 10. Intervención o sustitución provisional de "
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-103",
+      "Artículo 103. Utilización o explotación de las zonas de"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-109",
+      "Artículo 109. Reversión de bienes de dominio público ma"
     ]
   ],
   "justificado": [
@@ -34027,6 +34063,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-49",
       "Artículo 49. Medidas de carácter provisional."
+    ],
+    [
+      "BOE-A-2014-13621",
+      "title2",
+      "art-9",
+      "Artículo 9. Actuaciones de los Servicios de Inspección "
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title11",
+      "art-191",
+      "Artículo 191. Solicitud de participación de la autorida"
+    ],
+    [
+      "BOE-A-2014-8494",
+      "title1",
+      "art-13-bis",
+      "Artículo 13 bis. Modificaciones."
     ]
   ],
   "justificados": [
@@ -35243,6 +35297,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-9",
       "Artículo 9. Organización del Establecimiento Penitencia"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-112",
+      "Artículo 112. Revocación de autorizaciones y retirada d"
     ]
   ],
   "jueces": [
@@ -37571,6 +37631,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-2",
       "Artículo 2. Naturaleza y composición."
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title1",
+      "art-5",
+      "Artículo 5. Régimen aplicable a los buques."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-84",
+      "Artículo 84. Disposición por la Administración del domi"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title4",
+      "art-182",
+      "Artículo 182. Obligaciones técnicas del capitán."
     ]
   ],
   "juvenil": [
@@ -37981,6 +38059,156 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-8",
       "Artículo 8. Mínimo exento de cotización a la Seguridad "
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title4",
+      "art-87",
+      "Artículo 87. Objeto."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title4",
+      "art-88",
+      "Artículo 88. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title4",
+      "art-89",
+      "Artículo 89. Principios generales."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title4",
+      "art-90",
+      "Artículo 90. Objetivos."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title4",
+      "art-91",
+      "Artículo 91. Necesidad de inscripción."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title4",
+      "art-92",
+      "Artículo 92. Creación y naturaleza."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title4",
+      "art-93",
+      "Artículo 93. Funciones del fichero."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title4",
+      "art-94",
+      "Artículo 94. Soporte."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title4",
+      "art-95",
+      "Artículo 95. Conjunto de datos."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title4",
+      "art-96",
+      "Artículo 96. Objeto de la inscripción."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title4",
+      "art-97",
+      "Artículo 97. Requisitos para la inscripción."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title4",
+      "art-98",
+      "Artículo 98. Procedimiento para la inscripción."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title4",
+      "art-99",
+      "Artículo 99. Lista única de demanda."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title4",
+      "art-100",
+      "Artículo 100. Obligaciones relativas a los datos."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title4",
+      "art-101",
+      "Artículo 101. Modificación de los datos y baja en el si"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title4",
+      "art-103",
+      "Artículo 103. Cesión de datos."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title4",
+      "art-104",
+      "Artículo 104. Objeto."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title4",
+      "art-105",
+      "Artículo 105. Requisitos y proceso de atención."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title4",
+      "art-107",
+      "Artículo 107. Bonificación por la contratación de perso"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title4",
+      "art-108",
+      "Artículo 108. Modificación de la Ley 11/2013, de 26 de "
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title4",
+      "art-109",
+      "Artículo 109. Contrato para la formación y el aprendiza"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title4",
+      "art-110",
+      "Artículo 110. Revisión de las bonificaciones."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title4",
+      "art-111",
+      "Artículo 111. Creación de un fichero de datos de caráct"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title4",
+      "art-112",
+      "Artículo 112. Coordinación y seguimiento."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title4",
+      "art-113",
+      "Artículo 113. Normas aplicables a los procedimientos re"
     ]
   ],
   "junta": [
@@ -39413,6 +39641,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-2",
       "Artículo 2. Procedimiento."
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title11",
+      "art-216",
+      "Artículo 216. Ejecución de una orden europea de investi"
     ]
   ],
   "juventud": [
@@ -40279,6 +40513,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-7",
       "Artículo 7. Composición."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title4",
+      "art-112",
+      "Artículo 112. Coordinación y seguimiento."
     ]
   ],
   "juristas": [
@@ -40849,6 +41089,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-1-2000-de-7-de-enero",
       "Artículo primero. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-138",
+      "Artículo 138. Ocupación o expropiación forzosa de biene"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-146",
+      "Artículo 146. Renuncia a la ocupación de parte del domi"
     ]
   ],
   "judicialmente": [
@@ -42281,6 +42533,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title7",
       "art-108",
       "Artículo 108. Normas de gestión presupuestaria de deter"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title7",
+      "art-96",
+      "Artículo 96. Normas de gestión presupuestaria de determ"
     ]
   ],
   "justificandose": [
@@ -42435,6 +42693,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios generales de evaluación de certi"
+    ],
+    [
+      "BOE-A-2014-13621",
+      "title2",
+      "art-7",
+      "Artículo 7. Solicitud de emisión del certificado veteri"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-34",
+      "Artículo 34. Establecimiento de las tarifas aeroportuar"
     ]
   ],
   "jurada": [
@@ -44483,6 +44753,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-35",
       "Artículo 35. Régimen de contabilidad y control de cuent"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title11",
+      "art-520",
+      "Artículo 520. Publicación del requerimiento y sobreseim"
+    ],
+    [
+      "BOE-A-2014-7684",
+      "title1",
+      "art-9",
+      "Artículo 9. Requerimientos a los trabajadores para reco"
     ]
   ],
   "justificables": [
@@ -45691,6 +45973,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios rectores de la acción de los pod"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-351",
+      "Artículo 351. Causación culposa de la situación de peli"
+    ],
+    [
+      "BOE-A-2014-7684",
+      "title1",
+      "art-9",
+      "Artículo 9. Requerimientos a los trabajadores para reco"
     ]
   ],
   "justificaciones": [
@@ -46731,6 +47025,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-18",
       "Artículo 18. Obstáculos a la resolubilidad de grupos."
+    ],
+    [
+      "BOE-A-2014-10874",
+      "title3",
+      "art-15",
+      "Artículo 15. Funciones de la Presidencia del Consejo Ge"
     ]
   ],
   "juveniles": [
@@ -46971,6 +47271,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-37-2007-de-16-de-novie",
       "Artículo único. Modificación de la Ley 37/2007, de 16 d"
+    ],
+    [
+      "BOE-A-2015-1159",
+      "title2",
+      "art-9",
+      "Artículo 9. Publicidad del Registro."
     ]
   ],
   "juezas": [
@@ -48425,6 +48731,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2014-10874",
+      "title3",
+      "art-15",
+      "Artículo 15. Funciones de la Presidencia del Consejo Ge"
     ]
   ],
   "jubilados": [
@@ -48909,6 +49221,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title12",
       "art-59",
       "Artículo 59. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2014-7684",
+      "title1",
+      "art-9",
+      "Artículo 9. Requerimientos a los trabajadores para reco"
     ]
   ],
   "jubilarse": [
@@ -49561,6 +49879,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-53",
       "Artículo 53. Comunicaciones entre los Colegios y el Con"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-294",
+      "Artículo 294. Deberes del porteador con respecto al equ"
     ]
   ],
   "juzguen": [
@@ -49773,6 +50097,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title6",
       "art-37",
       "Artículo 37. Publicaciones."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title9",
+      "art-407",
+      "Artículo 407. Carácter dispositivo."
     ]
   ],
   "jurados": [
@@ -50063,6 +50393,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-7",
       "Artículo 7. Enumeración."
+    ],
+    [
+      "BOE-A-2014-10874",
+      "title3",
+      "art-15",
+      "Artículo 15. Funciones de la Presidencia del Consejo Ge"
     ]
   ],
   "juan": [
@@ -50579,6 +50915,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title3",
+      "art-48",
+      "Artículo 48. Denegación de la ejecución de una orden eu"
     ]
   ],
   "juzgador": [
@@ -51329,6 +51671,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-10",
       "Artículo 10. Actuaciones en relación con el coste del a"
+    ],
+    [
+      "BOE-A-2014-9336",
+      "title1",
+      "art-3",
+      "Artículo 3. Valores mensuales de los consumos de refere"
     ]
   ],
   "judicatura": [
@@ -52453,6 +52801,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title15",
       "art-13-10",
       "Artículo 13. Asignación de recursos para usos y demanda"
+    ],
+    [
+      "BOE-A-2014-9336",
+      "title1",
+      "art-1",
+      "Artículo 1. Reglas de explotación del trasvase Tajo-Seg"
+    ],
+    [
+      "BOE-A-2014-9336",
+      "title1",
+      "art-3",
+      "Artículo 3. Valores mensuales de los consumos de refere"
+    ],
+    [
+      "BOE-A-2014-9336",
+      "title1",
+      "art-4",
+      "Artículo 4. Desembalses de referencia."
     ]
   ],
   "jun": [
@@ -52461,6 +52827,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title15",
       "art-13-10",
       "Artículo 13. Asignación de recursos para usos y demanda"
+    ],
+    [
+      "BOE-A-2014-9336",
+      "title1",
+      "art-1",
+      "Artículo 1. Reglas de explotación del trasvase Tajo-Seg"
+    ],
+    [
+      "BOE-A-2014-9336",
+      "title1",
+      "art-3",
+      "Artículo 3. Valores mensuales de los consumos de refere"
+    ],
+    [
+      "BOE-A-2014-9336",
+      "title1",
+      "art-4",
+      "Artículo 4. Desembalses de referencia."
     ]
   ],
   "jumilla": [

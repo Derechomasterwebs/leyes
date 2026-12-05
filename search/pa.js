@@ -15117,6 +15117,96 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-79",
       "Artículo 79. Revisión de las tasas aplicables al sistem"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-68",
+      "Artículo 68. Bonificaciones aplicables en los puertos d"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-69",
+      "Artículo 69. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-70",
+      "Artículo 70. Revisión de las tasas aplicables al sistem"
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title1",
+      "art-14",
+      "Artículo 14. Obligaciones del pasaje."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-287",
+      "Artículo 287. Concepto."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-288",
+      "Artículo 288. Menciones del billete de pasaje."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-289",
+      "Artículo 289. Emisión del billete de pasaje."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-293",
+      "Artículo 293. Derechos y obligaciones del pasajero."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-295",
+      "Artículo 295. Equipaje."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-297",
+      "Artículo 297. Extinción del contrato."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-298",
+      "Artículo 298. Régimen de responsabilidad."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-345",
+      "Artículo 345. Aplicabilidad de las normas."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title11",
+      "art-512",
+      "Artículo 512. Ámbito de aplicación y legitimación."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title11",
+      "art-513",
+      "Artículo 513. Solicitud."
     ]
   ],
   "pabellon": [
@@ -15713,6 +15803,204 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-36",
       "Artículo 36. Ejercicio de la competencia sancionadora p"
+    ],
+    [
+      "BOE-A-2014-13248",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-19-1994-de-6-de-julio-",
+      "Artículo único. Modificación de la Ley 19/1994, de 6 de"
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title2",
+      "art-19",
+      "Artículo 19. Autorización, inspección y control de la c"
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title2",
+      "art-42",
+      "Artículo 42. Pérdida de validez de los certificados."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title2",
+      "art-12",
+      "Artículo 12. Jurisdicción sobre buques extranjeros."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title2",
+      "art-20",
+      "Artículo 20. Excepciones al régimen general de la naveg"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title2",
+      "art-22",
+      "Artículo 22. Exhibición del pabellón y submarinos."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title2",
+      "art-34",
+      "Artículo 34. Colaboración internacional."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title2",
+      "art-45",
+      "Artículo 45. Intervención a petición del capitán o cóns"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title2",
+      "art-46",
+      "Artículo 46. Notificación a un agente diplomático."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title2",
+      "art-50",
+      "Artículo 50. Inmunidad."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title2",
+      "art-54",
+      "Artículo 54. Medidas respecto a los buques de Estado ex"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-60",
+      "Artículo 60. Naturaleza e identificación del buque."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-71",
+      "Artículo 71. Inscripción y cierre."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-80",
+      "Artículo 80. Patente de Navegación."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-86",
+      "Artículo 86. Conservación de los libros."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-88",
+      "Artículo 88. Abanderamiento de buques."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-89",
+      "Artículo 89. Navegación con pabellón nacional."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-91",
+      "Artículo 91. Prohibición de doble nacionalidad y de dob"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-93",
+      "Artículo 93. Régimen de las garantías reales en caso de"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-94",
+      "Artículo 94. Cambio temporal de pabellón."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-95",
+      "Artículo 95. Comienzo y cese del abanderamiento tempora"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-96",
+      "Artículo 96. Régimen de las garantías reales en caso de"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-105",
+      "Artículo 105. Detención de buques extranjeros."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-122",
+      "Artículo 122. Régimen jurídico de los privilegios marít"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-124",
+      "Artículo 124. Otros privilegios."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title4",
+      "art-170",
+      "Artículo 170. Detención de buques extranjeros."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-363",
+      "Artículo 363. Reparto del premio entre armador y dotaci"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-366",
+      "Artículo 366. Buques y cargamentos extranjeros con inmu"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-368",
+      "Artículo 368. Bienes salvados de propiedad desconocida."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-382",
+      "Artículo 382. Buques y embarcaciones de Estado naufraga"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title8",
+      "art-394",
+      "Artículo 394. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title10",
+      "art-473",
+      "Artículo 473. Embargo por otros créditos."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title10",
+      "art-481",
+      "Artículo 481. Notificación de la venta forzosa."
     ]
   ],
   "parcialmente": [
@@ -19791,6 +20079,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-7",
       "Artículo 7. Órgano de control de la gestión de los dere"
+    ],
+    [
+      "BOE-A-2014-13359",
+      "title5",
+      "art-17",
+      "Artículo 17. El Centro Español de Metrología."
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title1",
+      "art-7",
+      "Artículo 7. Personal de gobierno y marinería del buque."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-310",
+      "Artículo 310. Instrucciones del arrendatario y criterio"
     ]
   ],
   "patrones": [
@@ -20111,6 +20417,36 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-21",
       "Artículo 21. Contenido del acuerdo de iniciación."
+    ],
+    [
+      "BOE-A-2014-13359",
+      "title2",
+      "art-4",
+      "Artículo 4. Patrones nacionales y diseminación de las u"
+    ],
+    [
+      "BOE-A-2014-13359",
+      "title5",
+      "art-16",
+      "Artículo 16. El Consejo Superior de Metrología."
+    ],
+    [
+      "BOE-A-2014-13359",
+      "title5",
+      "art-17",
+      "Artículo 17. El Centro Español de Metrología."
+    ],
+    [
+      "BOE-A-2014-13359",
+      "title6",
+      "art-22",
+      "Artículo 22. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2014-12561",
+      "title3",
+      "art-14",
+      "Artículo 14. Requisitos."
     ]
   ],
   "paisajisticos": [
@@ -21173,6 +21509,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-14",
       "Artículo 14. Cuantía de la tasa."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-89",
+      "Artículo 89. Navegación con pabellón nacional."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-92",
+      "Artículo 92. Pérdida de nacionalidad de procedencia."
     ]
   ],
   "participado": [
@@ -22131,6 +22479,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-30",
       "Artículo 30. Colectivos prioritarios."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title4",
+      "art-114",
+      "Artículo 114. Modificación de la Ley 56/2003, de 16 de "
     ]
   ],
   "participar": [
@@ -31017,6 +31371,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-4",
       "Artículo 4. Modificación de la Ley 35/2006, de 28 de no"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title9",
+      "art-437",
+      "Artículo 437. Liquidación del siniestro y pago de la in"
     ]
   ],
   "parcela": [
@@ -44307,6 +44667,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "articulo-segundo-modificacion-de-la-ley-38-2015-de-29-de-sep",
       "Artículo segundo. Modificación de la Ley 38/2015, de 29"
+    ],
+    [
+      "BOE-A-2014-13302",
+      "title4",
+      "art-17",
+      "Artículo 17. Cuantía de la indemnización."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-112",
+      "Artículo 112. Obligación de entrega y recepción."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-208",
+      "Artículo 208. Contratos de volumen."
     ]
   ],
   "parientes": [
@@ -45343,6 +45721,54 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2014-12101",
+      "title3",
+      "art-14",
+      "Artículo 14. Extensión de normas en circunscripciones e"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title3",
+      "art-52",
+      "Artículo 52. Decisión sobre el traslado temporal o toma"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-111",
+      "Artículo 111. Obligación de construir."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-112",
+      "Artículo 112. Obligación de entrega y recepción."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-140",
+      "Artículo 140. Ejercicio del derecho de hipoteca."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-235",
+      "Artículo 235. Persona obligada al pago del flete."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-248",
+      "Artículo 248. Menciones obligatorias del conocimiento d"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-277",
+      "Artículo 277. Régimen de responsabilidad."
     ]
   ],
   "pactada": [
@@ -45717,6 +46143,60 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-16",
       "Artículo 16. Documento informativo de comisiones."
+    ],
+    [
+      "BOE-A-2014-13302",
+      "title3",
+      "art-6",
+      "Artículo 6. Riesgos políticos."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-220",
+      "Artículo 220. Realización del viaje."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-222",
+      "Artículo 222. Desviación."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-233",
+      "Artículo 233. Cálculo y devengo del flete."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-291",
+      "Artículo 291. Obligación de realizar el viaje."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-297",
+      "Artículo 297. Extinción del contrato."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-309",
+      "Artículo 309. Retraso en la entrega del buque o embarca"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title9",
+      "art-437",
+      "Artículo 437. Liquidación del siniestro y pago de la in"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title4",
+      "art-108",
+      "Artículo 108. Modificación de la Ley 11/2013, de 26 de "
     ]
   ],
   "padres": [
@@ -47425,6 +47905,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-35",
       "Artículo 35. Reuniones."
+    ],
+    [
+      "BOE-A-2014-8061",
+      "title1",
+      "art-7",
+      "Artículo 7. Diseño y personalización gráfica."
     ]
   ],
   "pactado": [
@@ -51923,6 +52409,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de la Ley 1/2013, de 14 de may"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title4",
+      "art-46",
+      "Artículo 46. Determinación inicial y revalorización de "
     ]
   ],
   "paralizacion": [
@@ -53001,6 +53493,30 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-36",
       "Artículo 36. Colaboración profesional."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-132",
+      "Artículo 132. Contenido del documento de constitución."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-134",
+      "Artículo 134. Extensión de la hipoteca."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-235",
+      "Artículo 235. Persona obligada al pago del flete."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title9",
+      "art-436",
+      "Artículo 436. Efectos del abandono."
     ]
   ],
   "pactaran": [
@@ -54715,6 +55231,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-4",
       "Artículo 4. Concesión de un suplemento de crédito en el"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title3",
+      "art-24",
+      "Artículo 24. Retribuciones de los funcionarios del Esta"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title3",
+      "art-29",
+      "Artículo 29. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-386",
+      "Artículo 386. Fundamento de la responsabilidad."
     ]
   ],
   "pagar": [
@@ -55901,6 +56435,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2014-8132",
+      "title3",
+      "art-11",
+      "Artículo 11. Procedimiento para el pago de facturas."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-241",
+      "Artículo 241. Entrada en demoras y su importe."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-283",
+      "Artículo 283. Limitación de la responsabilidad por retr"
     ]
   ],
   "pagandose": [
@@ -56091,6 +56643,30 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-20",
       "Artículo 20. Honorarios profesionales."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title6",
+      "art-320",
+      "Artículo 320. Régimen."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-356",
+      "Artículo 356. Libertad de pactos."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title9",
+      "art-407",
+      "Artículo 407. Carácter dispositivo."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title9",
+      "art-437",
+      "Artículo 437. Liquidación del siniestro y pago de la in"
     ]
   ],
   "paliativos": [
@@ -57007,6 +57583,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Real Decreto-ley 6/2012, d"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title5",
+      "art-123",
+      "Artículo 123. Modificación del texto refundido de la Le"
     ]
   ],
   "parto": [
@@ -59415,6 +59997,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-8",
       "Artículo 8. Régimen excepcional de formalización de las"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-204",
+      "Artículo 204. Fletamento por tiempo y por viaje."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-218",
+      "Artículo 218. Operaciones de carga y estiba."
     ]
   ],
   "papeletas": [
@@ -59759,6 +60353,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-29",
       "Artículo 29. Clases de votaciones."
+    ],
+    [
+      "BOE-A-2014-10874",
+      "title3",
+      "art-20",
+      "Artículo 20. Votación y escrutinio."
     ]
   ],
   "paralizada": [
@@ -60701,6 +61301,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-38",
       "Artículo 38. Prescripción de las infracciones."
+    ],
+    [
+      "BOE-A-2014-13359",
+      "title6",
+      "art-24",
+      "Artículo 24. Prescripción de infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2014-10874",
+      "title4",
+      "art-28",
+      "Artículo 28. Prescripción."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title7",
+      "art-194",
+      "Artículo 194. Plazo de prescripción de las infracciones"
     ]
   ],
   "padrones": [
@@ -61003,6 +61621,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title7",
       "art-109",
       "Artículo 109. Información a suministrar por las Corpora"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title7",
+      "art-95",
+      "Artículo 95. Anticipos a favor de los Ayuntamientos por"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title7",
+      "art-97",
+      "Artículo 97. Información a suministrar por las Corporac"
     ]
   ],
   "participando": [
@@ -61407,6 +62037,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-4",
       "Artículo 4. Consentimiento informado."
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title11",
+      "art-210",
+      "Artículo 210. Participación de las autoridades del Esta"
     ]
   ],
   "patrocinios": [
@@ -67605,6 +68241,36 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-3",
       "Artículo 3. Organización."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-67",
+      "Artículo 67. Tasa de aproximación."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title3",
+      "art-3",
+      "Artículo 3. Bienes de dominio público marítimo-terrestr"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title3",
+      "art-9",
+      "Artículo 9. Obras de defensa."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title6",
+      "art-190",
+      "Artículo 190. Valoración de los rescates de las concesi"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title4",
+      "art-99",
+      "Artículo 99. Lista única de demanda."
     ]
   ],
   "paris": [
@@ -67913,6 +68579,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-8",
       "Artículo 8. Procedimientos de tramitación de quejas y m"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title3",
+      "art-66",
+      "Artículo 66. Costes del sistema gasista reconocidos par"
     ]
   ],
   "pasajero": [
@@ -68209,6 +68881,114 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-9",
       "Artículo 9. Bonificación del transporte aéreo y marítim"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-293",
+      "Artículo 293. Derechos y obligaciones del pasajero."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-294",
+      "Artículo 294. Deberes del porteador con respecto al equ"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-295",
+      "Artículo 295. Equipaje."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-297",
+      "Artículo 297. Extinción del contrato."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-300",
+      "Artículo 300. Seguro obligatorio."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title8",
+      "art-399",
+      "Artículo 399. Límites especiales."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-16",
+      "Artículo 16. Finalidad y objeto."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-19",
+      "Artículo 19. Definiciones en el ámbito aeroportuario."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-29",
+      "Artículo 29. Contenido del Documento de Regulación Aero"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-31",
+      "Artículo 31. Supervisión y seguimiento del Documento de"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-32",
+      "Artículo 32. Régimen de las tarifas aeroportuarias."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-33",
+      "Artículo 33. Determinación del ingreso máximo anual por"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-34",
+      "Artículo 34. Establecimiento de las tarifas aeroportuar"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-35",
+      "Artículo 35. Información suministrada."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-37",
+      "Artículo 37. Supervisión del procedimiento de transpare"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-38",
+      "Artículo 38. Supervisión de las tarifas aeroportuarias "
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-48",
+      "Artículo 48. Modificación de los anexos."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-55",
+      "Artículo 55. Modificación de la Ley 3/2013, de 4 de jun"
     ]
   ],
   "paredes": [
@@ -68667,6 +69447,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-47",
       "Artículo 47. Seguridad de las instalaciones."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title4",
+      "art-47",
+      "Artículo 47. Actuaciones sujetas a autorización."
     ]
   ],
   "parques": [
@@ -71775,6 +72561,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "articulo-quinto-modificacion-del-real-decreto-ley-9-2014-de-",
       "Artículo quinto. Modificación del Real Decreto-ley 9/20"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title3",
+      "art-68",
+      "Artículo 68. Modificación de la Ley 22/1973, de 21 de j"
     ]
   ],
   "participa": [
@@ -72485,6 +73277,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-8",
       "Artículo 8. Registro Integrado Industrial."
+    ],
+    [
+      "BOE-A-2014-13302",
+      "title6",
+      "art-28",
+      "Artículo 28. Objeto, naturaleza y composición de la Com"
     ]
   ],
   "parlamentaria": [
@@ -73055,6 +73853,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-5",
       "Artículo 5. Amortización de Notarías."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-67",
+      "Artículo 67. Tasa de aproximación."
     ]
   ],
   "parlamentarios": [
@@ -75433,6 +76237,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2014-8061",
+      "title1",
+      "art-4",
+      "Artículo 4. Uso de la tarjeta de movimiento equina."
     ]
   ],
   "parlamentarias": [
@@ -76017,6 +76827,48 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title7",
       "art-59",
       "Artículo 59. Deber de secreto."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title1",
+      "art-11",
+      "Artículo 11. De las limitaciones presupuestarias."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title1",
+      "art-14",
+      "Artículo 14. Información a las Cortes Generales en mate"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title5",
+      "art-50",
+      "Artículo 50. Información de la evolución de la Deuda de"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title5",
+      "art-55",
+      "Artículo 55. Información sobre avales públicos otorgado"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title5",
+      "art-57",
+      "Artículo 57. Fondo de Cooperación para Agua y Saneamien"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title5",
+      "art-58",
+      "Artículo 58. Fondo para la Internacionalización de la e"
     ]
   ],
   "paliativo": [
@@ -76507,6 +77359,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title4",
+      "art-47",
+      "Artículo 47. Actuaciones sujetas a autorización."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-81",
+      "Artículo 81. Publicidad."
     ]
   ],
   "paridad": [
@@ -76701,6 +77565,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-12",
       "Artículo 12. Funciones de las Cámaras."
+    ],
+    [
+      "BOE-A-2014-13302",
+      "title3",
+      "art-6",
+      "Artículo 6. Riesgos políticos."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-113",
+      "Artículo 113. Autorizaciones de explotación de servicio"
     ]
   ],
   "paisajistico": [
@@ -78359,6 +79235,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title1",
+      "art-5",
+      "Artículo 5. Régimen aplicable a los buques."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title2",
+      "art-43",
+      "Artículo 43. Ejercicio de la jurisdicción civil."
     ]
   ],
   "participativas": [
@@ -78397,6 +79291,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-270",
       "Artículo 270. Contenido de la hoja."
+    ],
+    [
+      "BOE-A-2014-8138",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
     ]
   ],
   "pasan": [
@@ -78771,6 +79671,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-53",
+      "Artículo 53. Modificación de la Ley 21/2003, de 7 de ju"
     ]
   ],
   "paradores": [
@@ -81839,6 +82745,42 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-66",
+      "Artículo 66. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-29",
+      "Artículo 29. Contenido del Documento de Regulación Aero"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-31",
+      "Artículo 31. Supervisión y seguimiento del Documento de"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-32",
+      "Artículo 32. Régimen de las tarifas aeroportuarias."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-33",
+      "Artículo 33. Determinación del ingreso máximo anual por"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title3",
+      "art-60",
+      "Artículo 60. Retribución de las actividades reguladas."
     ]
   ],
   "paralice": [
@@ -83275,6 +84217,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-14",
       "Artículo 14. Programación y gestión de las ofertas form"
+    ],
+    [
+      "BOE-A-2015-1158",
+      "title1",
+      "art-5",
+      "Artículo 5. Soporte documental y personalización."
+    ],
+    [
+      "BOE-A-2014-8494",
+      "title1",
+      "art-13-ter",
+      "Artículo 13 ter. Obligaciones vinculadas al Plan de Rec"
     ]
   ],
   "participo": [
@@ -83513,6 +84467,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
       "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title9",
+      "art-450",
+      "Artículo 450. Plazo de abandono."
     ]
   ],
   "participada": [
@@ -84133,6 +85093,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2014-13302",
+      "title5",
+      "art-20",
+      "Artículo 20. Conflicto de interés."
+    ],
+    [
+      "BOE-A-2014-13248",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-19-1994-de-6-de-julio-",
+      "Artículo único. Modificación de la Ley 19/1994, de 6 de"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 66/1997, de 30 de di"
     ]
   ],
   "pagaderas": [
@@ -84209,6 +85187,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-4",
       "Artículo 4. Métodos para calcular el valor estimado de "
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title8",
+      "art-398",
+      "Artículo 398. Límites generales."
     ]
   ],
   "pagadero": [
@@ -84319,6 +85303,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-24",
       "Artículo 24. Características del aval."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-235",
+      "Artículo 235. Persona obligada al pago del flete."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-237",
+      "Artículo 237. Retención y depósito."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-283",
+      "Artículo 283. Limitación de la responsabilidad por retr"
     ]
   ],
   "particularizarse": [
@@ -85453,6 +86455,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-72",
       "Artículo 72. Canon por utilización de las instalaciones"
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title1",
+      "art-11",
+      "Artículo 11. Navegación limitada."
     ]
   ],
   "padecidos": [
@@ -85937,6 +86945,30 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-9",
+      "Artículo 9. Base imponible."
+    ],
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-10",
+      "Artículo 10. Tipos de gravamen y cuotas."
+    ],
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-15",
+      "Artículo 15. Cuotas."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 66/1997, de 30 de di"
     ]
   ],
   "paladio": [
@@ -86239,6 +87271,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title2",
+      "art-15",
+      "Artículo 15. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title9",
+      "art-418",
+      "Artículo 418. Exclusión de algunos riesgos."
     ]
   ],
   "paralimpico": [
@@ -86839,6 +87883,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-22",
       "Artículo 22. Estructura de los establecimientos peniten"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title2",
+      "art-42",
+      "Artículo 42. Suspensión del paso inocente."
     ]
   ],
   "papeles": [
@@ -87177,6 +88227,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
       "Artículo único. Modificación de la Ley de Enjuiciamient"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title4",
+      "art-179",
+      "Artículo 179. Testamentos y fallecimiento durante la na"
     ]
   ],
   "patatas": [
@@ -87721,6 +88777,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
       "Artículo único. Modificación de la Ley 58/2003, de 17 d"
+    ],
+    [
+      "BOE-A-2014-8132",
+      "title2",
+      "art-3",
+      "Artículo 3. Operaciones seleccionadas para el cálculo d"
+    ],
+    [
+      "BOE-A-2014-8132",
+      "title2",
+      "art-5",
+      "Artículo 5. Cálculo del periodo medio de pago de cada e"
+    ],
+    [
+      "BOE-A-2014-8132",
+      "title2",
+      "art-6",
+      "Artículo 6. Publicidad del periodo medio de pago a prov"
     ]
   ],
   "participaba": [
@@ -88467,6 +89541,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
       "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title4",
+      "art-164",
+      "Artículo 164. Contratación de dotaciones."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-255",
+      "Artículo 255. Obligación de pago del flete."
     ]
   ],
   "particiones": [
@@ -90509,6 +91595,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-74",
       "Artículo 74. Tasas."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title1",
+      "art-9",
+      "Artículo 9. Créditos vinculantes."
     ]
   ],
   "padecen": [
@@ -92547,6 +93639,36 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-1",
       "Artículo 1. Recuperación de la paga extraordinaria y ad"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title3",
+      "art-20",
+      "Artículo 20. Bases y coordinación de la planificación g"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title3",
+      "art-21",
+      "Artículo 21. Oferta de Empleo Público u otro instrument"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title3",
+      "art-22",
+      "Artículo 22. Retribuciones de los Altos Cargos del Gobi"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title3",
+      "art-25",
+      "Artículo 25. Personal laboral del sector público estata"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title3",
+      "art-36",
+      "Artículo 36. Competencia del Ministerio de Hacienda y A"
     ]
   ],
   "paternofiliales": [
@@ -93095,6 +94217,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title3",
+      "art-57",
+      "Artículo 57. Decisión en caso de concurrencia de solici"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title7",
+      "art-218",
+      "Artículo 218. Desahucio administrativo."
     ]
   ],
   "paternidad": [
@@ -93601,6 +94735,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-9",
       "Artículo 9. Modificación de la Ley 20/2007, de 11 de ju"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title8",
+      "art-103",
+      "Artículo 103. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "participase": [
@@ -95179,6 +96319,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-20-2011-de-21-de-jul",
       "Artículo segundo. Modificación de la Ley 20/2011, de 21"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title9",
+      "art-437",
+      "Artículo 437. Liquidación del siniestro y pago de la in"
     ]
   ],
   "paralizados": [
@@ -96455,6 +97601,30 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "articulo-segundo-modificacion-de-la-ley-38-2015-de-29-de-sep",
       "Artículo segundo. Modificación de la Ley 38/2015, de 29"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title4",
+      "art-52",
+      "Artículo 52. Extensión y régimen de la servidumbre de t"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-69",
+      "Artículo 69. Ocupaciones en los tramos urbanos de las p"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-95",
+      "Artículo 95. Localización de los paseos marítimos."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-96",
+      "Artículo 96. Instalaciones de tratamiento de aguas resi"
     ]
   ],
   "padron": [
@@ -101497,6 +102667,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-11",
       "Artículo 11. Modificación de La Ley 10/2012, de 20 de n"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-143",
+      "Artículo 143. Procedimiento para la transmisión mortis "
     ]
   ],
   "paneuropeas": [
@@ -101749,6 +102925,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-7-bis",
       "Artículo 7 bis. Vehículos autodesinfectantes."
+    ],
+    [
+      "BOE-A-2014-13058",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "patologias": [
@@ -102771,6 +103953,30 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
       "Artículo único. Modificación de la Ley 58/2003, de 17 d"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title9",
+      "art-163",
+      "Artículo 163. Consecuencias de la transmisión de una re"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title10",
+      "art-179",
+      "Artículo 179. Consecuencias de la transmisión de una re"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title9",
+      "art-437",
+      "Artículo 437. Liquidación del siniestro y pago de la in"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title1",
+      "art-10",
+      "Artículo 10. Definiciones."
     ]
   ],
   "pagan": [
@@ -103037,6 +104243,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-11",
       "Artículo 11. Responsabilidades específicas en las unida"
+    ],
+    [
+      "BOE-A-2014-7684",
+      "title1",
+      "art-2",
+      "Artículo 2. Declaraciones médicas de baja y de confirma"
+    ],
+    [
+      "BOE-A-2014-7684",
+      "title1",
+      "art-8",
+      "Artículo 8. Seguimiento y control de la prestación econ"
     ]
   ],
   "paralisis": [
@@ -103257,6 +104475,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2014-7684",
+      "title1",
+      "art-4",
+      "Artículo 4. Informes complementarios y de control."
     ]
   ],
   "pagados": [
@@ -103739,6 +104963,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-368",
+      "Artículo 368. Bienes salvados de propiedad desconocida."
     ]
   ],
   "pagando": [
@@ -103849,6 +105079,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-1-2000-de-7-de-enero",
       "Artículo primero. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-275",
+      "Artículo 275. Modificación del destino por el fletador."
     ]
   ],
   "patronal": [
@@ -104243,6 +105479,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-10",
       "Artículo 10. Régimen de responsabilidad."
+    ],
+    [
+      "BOE-A-2014-7684",
+      "title1",
+      "art-2",
+      "Artículo 2. Declaraciones médicas de baja y de confirma"
+    ],
+    [
+      "BOE-A-2014-7684",
+      "title1",
+      "art-3",
+      "Artículo 3. Normas relativas a la determinación de la c"
+    ],
+    [
+      "BOE-A-2014-7684",
+      "title1",
+      "art-7",
+      "Artículo 7. Tramitación de los partes médicos y expedic"
     ]
   ],
   "pagara": [
@@ -104605,6 +105859,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-39",
       "Artículo 39. Reglas sobre la amortización o conversión "
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title11",
+      "art-514",
+      "Artículo 514. Procedimiento."
+    ],
+    [
+      "BOE-A-2014-7684",
+      "title1",
+      "art-9",
+      "Artículo 9. Requerimientos a los trabajadores para reco"
     ]
   ],
   "padecida": [
@@ -105009,6 +106275,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-6",
       "Artículo 6. Requisitos de los concesionarios e instalac"
+    ],
+    [
+      "BOE-A-2014-8132",
+      "title2",
+      "art-5",
+      "Artículo 5. Cálculo del periodo medio de pago de cada e"
     ]
   ],
   "patroneados": [
@@ -105283,6 +106555,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title2",
+      "art-31",
+      "Artículo 31. Reconocimiento del sistema propulsivo."
     ]
   ],
   "pala": [
@@ -106091,6 +107369,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 35/2006, de 28 de no"
+    ],
+    [
+      "BOE-A-2014-13261",
+      "title1",
+      "art-6",
+      "Artículo 6. Mecanismo de transferencia de fondos entre "
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title5",
+      "art-122",
+      "Artículo 122. Modificación de la Ley 35/2006, de 28 de "
     ]
   ],
   "pagaran": [
@@ -106273,6 +107563,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-20",
       "Artículo 20. Descuentos y pagos en formalización."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title10",
+      "art-486",
+      "Artículo 486. Destino de la suma obtenida en la subasta"
     ]
   ],
   "pagare": [
@@ -106711,6 +108007,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "articulo-segundo-modificacion-del-codigo-civil",
       "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title3",
+      "art-40",
+      "Artículo 40. Transmisión de una orden europea de detenc"
     ]
   ],
   "participaron": [
@@ -106979,6 +108281,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-46",
       "Artículo 46. Pensiones del extinguido Seguro Obligatori"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title4",
+      "art-47",
+      "Artículo 47. Pensiones del extinguido Seguro Obligatori"
     ]
   ],
   "partirse": [
@@ -107121,6 +108429,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
       "Artículo único. Modificación de la Ley de Enjuiciamient"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-69",
+      "Artículo 69. Coeficientes correctores de aplicación a l"
     ]
   ],
   "parezca": [
@@ -108381,6 +109695,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title7",
       "art-104",
       "Artículo 104. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title7",
+      "art-92",
+      "Artículo 92. Subvenciones a las Entidades locales por s"
     ]
   ],
   "paliativas": [
@@ -109175,6 +110495,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title7",
       "art-58",
       "Artículo 58. Infracciones del personal que desempeñe fu"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-96",
+      "Artículo 96. Instalaciones de tratamiento de aguas resi"
     ]
   ],
   "paralelepipedo": [
@@ -109243,6 +110569,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-64",
       "Artículo 64. Infracciones leves de sujetos no autorizad"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-87",
+      "Artículo 87. Publicidad de los libros."
     ]
   ],
   "parcelacion": [
@@ -109837,6 +111169,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title9",
       "art-51",
       "Artículo 51. Información de las administraciones públic"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-110",
+      "Artículo 110. Actividades y ocupaciones sujetas a autor"
     ]
   ],
   "patines": [
@@ -111939,6 +113277,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-87",
       "Artículo 87. Acciones distinguidas."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title2",
+      "art-25",
+      "Artículo 25. Navegación de buques de investigación."
     ]
   ],
   "parapsicologicos": [
@@ -112125,6 +113469,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title10",
       "art-47",
       "Artículo 47. Almacenamiento de líquidos de la subclase "
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de la Ley 55/2007, de 28 de di"
     ]
   ],
   "pauta": [
@@ -113439,6 +114789,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-15",
       "Artículo 15. Rechazo de costes no subvencionables y rec"
+    ],
+    [
+      "BOE-A-2014-13261",
+      "title1",
+      "art-9",
+      "Artículo 9. Funciones del Organismo de coordinación de "
     ]
   ],
   "pasto": [
@@ -113775,6 +115131,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-18",
       "Artículo 18. Puesta a disposición del vehículo."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-114",
+      "Artículo 114. Pago del precio."
     ]
   ],
   "paca": [
@@ -114171,6 +115533,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-50",
       "Artículo 50. Caducidad del procedimiento."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title9",
+      "art-432",
+      "Artículo 432. Daños y perjuicios excluidos."
     ]
   ],
   "palangreros": [
@@ -114633,6 +116001,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-7",
       "Artículo 7. Bienes inmuebles urbanos y rústicos."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title8",
+      "art-220",
+      "Artículo 220. Competencias de la Administración General"
     ]
   ],
   "paros": [
@@ -115089,6 +116463,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-5",
       "Artículo 5. Amortización de Notarías."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-69",
+      "Artículo 69. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-2014-7685",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza y adscripción del Museo Naval y "
     ]
   ],
   "palinurus": [
@@ -115939,6 +117325,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-7",
       "Artículo 7. Normas particulares sobre inversiones en in"
+    ],
+    [
+      "BOE-A-2014-13248",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-19-1994-de-6-de-julio-",
+      "Artículo único. Modificación de la Ley 19/1994, de 6 de"
     ]
   ],
   "pasve": [
@@ -116325,6 +117717,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-hipotecaria-en-su-re",
       "Artículo primero. Modificación de la Ley Hipotecaria en"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-99",
+      "Artículo 99. Necesidad de ocupación de bienes y derecho"
     ]
   ],
   "participare": [
@@ -117453,6 +118851,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-75",
       "Artículo 75. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-66",
+      "Artículo 66. Tasa por reserva del dominio público radio"
     ]
   ],
   "pasillo": [
@@ -118061,6 +119465,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-77",
       "Artículo 77. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-298",
+      "Artículo 298. Régimen de responsabilidad."
     ]
   ],
   "pacificacion": [
@@ -118449,6 +119859,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
       "Artículo único. Modificación de la Ley de Enjuiciamient"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title4",
+      "art-185",
+      "Artículo 185. Poder de representación del armador."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title9",
+      "art-416",
+      "Artículo 416. Coaseguro."
     ]
   ],
   "partio": [
@@ -118797,6 +120219,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-55",
       "Artículo 55. Panteón de España."
+    ],
+    [
+      "BOE-A-2014-7685",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza y adscripción del Museo Naval y "
     ]
   ],
   "paseo": [
@@ -118829,6 +120257,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title16",
       "art-334",
       "Art. 334."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-65",
+      "Artículo 65. Utilización y ocupación de playas."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-69",
+      "Artículo 69. Ocupaciones en los tramos urbanos de las p"
     ]
   ],
   "padecerla": [
@@ -119237,6 +120677,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-36",
       "Artículo 36. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title3",
+      "art-5",
+      "Artículo 5. Bienes de dominio público marítimo-terrestr"
     ]
   ],
   "parentesis": [
@@ -119781,6 +121227,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title8",
       "art-84",
       "Artículo 84. Arista exterior de la explanación."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-96",
+      "Artículo 96. Instalaciones de tratamiento de aguas resi"
     ]
   ],
   "patrimonializados": [
@@ -121551,6 +123003,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title10",
       "art-88",
       "Artículo 88. Modalidades y reglas de concesión."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-81",
+      "Artículo 81. Publicidad."
     ]
   ],
   "pasarlos": [
@@ -122735,6 +124193,22 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-5",
       "Artículo 5. Amortización de Notarías."
+    ]
+  ],
+  "pasear": [
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-60",
+      "Artículo 60. Utilización del dominio público marítimo-t"
+    ]
+  ],
+  "pagarsele": [
+    [
+      "BOE-A-2014-7877",
+      "title6",
+      "art-334",
+      "Artículo 334. Limitación de la responsabilidad."
     ]
   ]
 };

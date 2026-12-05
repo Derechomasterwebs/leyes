@@ -8881,6 +8881,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-5",
       "Artículo 5. Criterios de reparto de los ingresos entre "
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title2",
+      "art-31",
+      "Artículo 31. Normas especiales para artefactos navales "
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title8",
+      "art-399",
+      "Artículo 399. Límites especiales."
     ]
   ],
   "quorum": [
@@ -9483,6 +9495,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2014-13302",
+      "title6",
+      "art-30",
+      "Artículo 30. Funcionamiento de la Comisión de Riesgos."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title1",
+      "art-3",
+      "Artículo 3. Cancelación de las operaciones de préstamo "
     ]
   ],
   "quejas": [
@@ -13013,6 +13037,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-4",
       "Artículo 4. Evaluación de peligros de accidente grave p"
+    ],
+    [
+      "BOE-A-2014-13302",
+      "title3",
+      "art-7",
+      "Artículo 7. Riesgos extraordinarios."
+    ],
+    [
+      "BOE-A-2014-13058",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-123",
+      "Artículo 123. Medios para prevenir y combatir la contam"
     ]
   ],
   "quioscos": [
@@ -13233,6 +13275,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-147",
+      "Artículo 147. Mantenimiento o retirada de las obras e i"
     ]
   ],
   "queja": [
@@ -15185,6 +15233,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-21",
       "Artículo 21. Solicitud de cambios significativos."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-24",
+      "Artículo 24. Propuesta de Aena, S.A., de Documento de R"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-32",
+      "Artículo 32. Régimen de las tarifas aeroportuarias."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-48",
+      "Artículo 48. Modificación de los anexos."
     ]
   ],
   "quintos": [
@@ -15999,6 +16065,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2014-12101",
+      "title2",
+      "art-7",
+      "Artículo 7. Normas básicas de adhesión."
     ]
   ],
   "quebrantos": [
@@ -16091,6 +16163,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-12",
       "Artículo 12. Reparos."
+    ],
+    [
+      "BOE-A-2014-13302",
+      "title4",
+      "art-14",
+      "Artículo 14. Ejecución de la cobertura."
     ]
   ],
   "quebrados": [
@@ -16317,6 +16395,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-224",
+      "Artículo 224. Arribada por inhabilitación del buque."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-272",
+      "Artículo 272. Supuestos generales de extinción."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title5",
+      "art-122",
+      "Artículo 122. Modificación de la Ley 35/2006, de 28 de "
     ]
   ],
   "quedado": [
@@ -17449,6 +17545,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "articulo-unico-aprobacion-del-acuerdo-adoptado-por-la-mesa-g",
       "Artículo único. Aprobación del acuerdo adoptado por la "
+    ],
+    [
+      "BOE-A-2014-7684",
+      "title1",
+      "art-9",
+      "Artículo 9. Requerimientos a los trabajadores para reco"
     ]
   ],
   "quedo": [
@@ -17535,6 +17637,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-54",
       "Artículo 54. Liquidación a los concesionarios de servic"
+    ],
+    [
+      "BOE-A-2014-7684",
+      "title1",
+      "art-9",
+      "Artículo 9. Requerimientos a los trabajadores para reco"
     ]
   ],
   "quirofano": [
@@ -19409,6 +19517,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-47",
       "Artículo 47. Adopción de acuerdos."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title7",
+      "art-98",
+      "Artículo 98. Retenciones a practicar a las Entidades Lo"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title4",
+      "art-185",
+      "Artículo 185. Poder de representación del armador."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title8",
+      "art-404",
+      "Artículo 404. Destino del fondo y paralización de otras"
     ]
   ],
   "quaterdecies": [
@@ -21051,6 +21177,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title5",
+      "art-106",
+      "Artículo 106. Adopción por el Juez Central de lo Penal "
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title3",
+      "art-48",
+      "Artículo 48. Indemnizaciones por daños y perjuicios."
     ]
   ],
   "quebrantado": [
@@ -21423,6 +21561,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-4",
       "Artículo 4. Modificación de la Ley 35/2006, de 28 de no"
+    ],
+    [
+      "BOE-A-2014-13302",
+      "title5",
+      "art-26",
+      "Artículo 26. Convenios y moratorias."
     ]
   ],
   "quimica": [
@@ -22097,6 +22241,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2014-13248",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-19-1994-de-6-de-julio-",
+      "Artículo único. Modificación de la Ley 19/1994, de 6 de"
     ]
   ],
   "quimico": [
@@ -23355,6 +23505,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title7",
       "art-91",
       "Artículo 91. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title7",
+      "art-79",
+      "Artículo 79. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title7",
+      "art-205",
+      "Artículo 205. Multa a empresas suministradoras de servi"
     ]
   ],
   "quincena": [
@@ -24375,6 +24537,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2014-13302",
+      "title3",
+      "art-5",
+      "Artículo 5. Riesgos comerciales."
     ]
   ],
   "quebrantare": [
@@ -24997,6 +25165,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title10",
       "art-145",
       "Artículo 145. Celebración del acto de conciliación."
+    ],
+    [
+      "BOE-A-2014-10874",
+      "title3",
+      "art-18",
+      "Artículo 18. Presentación de candidaturas para la elecc"
     ]
   ],
   "querellante": [
@@ -25196,6 +25370,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
     ],
     [
       "BOE-A-2014-10517",
+      "title2",
+      "art-26",
+      "Artículo 26. Aprobación del Documento de Regulación Aer"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-23",
+      "Artículo 23. Documento de Regulación Aeroportuaria."
+    ],
+    [
+      "BOE-A-2014-7064",
       "title2",
       "art-26",
       "Artículo 26. Aprobación del Documento de Regulación Aer"
@@ -25561,6 +25747,48 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-general-de-la-ley",
       "Artículo único. Modificación del Reglamento general de "
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-24",
+      "Artículo 24. Propuesta de Aena, S.A., de Documento de R"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-25",
+      "Artículo 25. Elaboración y propuesta de aprobación del "
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-26",
+      "Artículo 26. Aprobación del Documento de Regulación Aer"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-29",
+      "Artículo 29. Contenido del Documento de Regulación Aero"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-31",
+      "Artículo 31. Supervisión y seguimiento del Documento de"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-35",
+      "Artículo 35. Información suministrada."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-49",
+      "Artículo 49. Incentivos comerciales."
     ]
   ],
   "quedasen": [
@@ -26705,6 +26933,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-5",
       "Artículo 5. Actuaciones susceptibles de ayuda y caracte"
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-69",
+      "Artículo 69. Bienes inscribibles."
     ]
   ],
   "queridos": [

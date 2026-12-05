@@ -685,6 +685,24 @@ window.BOE_SEARCH_SHARDS["ww"] = {
       "title1",
       "art-16",
       "Artículo 16. Solicitudes de pago y documentación a pres"
+    ],
+    [
+      "BOE-A-2014-13621",
+      "title2",
+      "art-7",
+      "Artículo 7. Solicitud de emisión del certificado veteri"
+    ],
+    [
+      "BOE-A-2014-13621",
+      "title3",
+      "art-11",
+      "Artículo 11. Listas de establecimientos."
+    ],
+    [
+      "BOE-A-2014-13621",
+      "title3",
+      "art-14",
+      "Artículo 14. Organismos independientes de control."
     ]
   ],
   "wwwx": [

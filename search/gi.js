@@ -405,6 +405,24 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title5",
       "art-23",
       "Artículo 23. Límites exteriores de las instalaciones: v"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title6",
+      "art-334",
+      "Artículo 334. Limitación de la responsabilidad."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title8",
+      "art-399",
+      "Artículo 399. Límites especiales."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title10",
+      "art-490",
+      "Artículo 490. Contenido de la solicitud."
     ]
   ],
   "girar": [
@@ -1501,6 +1519,36 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title1",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-96",
+      "Artículo 96. Régimen de las garantías reales en caso de"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-122",
+      "Artículo 122. Régimen jurídico de los privilegios marít"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title10",
+      "art-470",
+      "Artículo 470. Naturaleza y regulación de la medida."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title10",
+      "art-473",
+      "Artículo 473. Embargo por otros créditos."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title10",
+      "art-480",
+      "Artículo 480. Regulación."
     ]
   ],
   "ginecologicas": [
@@ -1729,6 +1777,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title1",
       "art-5",
       "Artículo 5. Amortización de Notarías."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-67",
+      "Artículo 67. Tasa de aproximación."
     ]
   ],
   "giran": [
@@ -1933,6 +1987,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title1",
       "art-5",
       "Artículo 5. Amortización de Notarías."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-69",
+      "Artículo 69. Coeficientes correctores de aplicación a l"
     ]
   ],
   "gibraltar": [
@@ -2007,6 +2067,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title1",
       "art-12",
       "Artículo 12. Dirección General de Europa Occidental, Ce"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title2",
+      "art-37",
+      "Artículo 37. Derecho de paso inocente."
     ]
   ],
   "gitanas": [

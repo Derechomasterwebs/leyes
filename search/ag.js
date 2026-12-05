@@ -2965,6 +2965,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-13",
       "Artículo 13. Autorizaciones de liberación o puesta a di"
+    ],
+    [
+      "BOE-A-2014-13621",
+      "title3",
+      "art-14",
+      "Artículo 14. Organismos independientes de control."
     ]
   ],
   "agrupar": [
@@ -3249,6 +3255,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-13",
       "Artículo 13. Órgano de administración."
+    ],
+    [
+      "BOE-A-2014-12101",
+      "title2",
+      "art-3",
+      "Artículo 3. Finalidades y requisitos de las organizacio"
     ]
   ],
   "agente": [
@@ -10509,6 +10521,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-18",
       "Artículo 18. Seguimiento y control."
+    ],
+    [
+      "BOE-A-2014-13302",
+      "title8",
+      "art-39",
+      "Artículo 39. Contabilidad y control del Fondo de Reserv"
+    ],
+    [
+      "BOE-A-2014-7533",
+      "title2",
+      "art-10",
+      "Artículo 10. Registro contable especial."
     ]
   ],
   "agroalimentario": [
@@ -10919,6 +10943,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-4",
       "Artículo 4. Método de toma de muestras y compra de prod"
+    ],
+    [
+      "BOE-A-2015-1159",
+      "title3",
+      "art-11",
+      "Artículo 11. El Pleno del Observatorio de la Cadena Ali"
+    ],
+    [
+      "BOE-A-2014-7575",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2014-7575",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito del reconocimiento."
     ]
   ],
   "agrario": [
@@ -13355,6 +13397,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-3",
       "Artículo 3. Sistema unificado de información del sector"
+    ],
+    [
+      "BOE-A-2015-1159",
+      "title3",
+      "art-11",
+      "Artículo 11. El Pleno del Observatorio de la Cadena Ali"
+    ],
+    [
+      "BOE-A-2014-12101",
+      "title3",
+      "art-16",
+      "Artículo 16. Coordinación en la extensión de normas ent"
+    ],
+    [
+      "BOE-A-2014-7575",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito del reconocimiento."
     ]
   ],
   "agricola": [
@@ -15447,6 +15507,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-17",
       "Artículo 17. Condiciones de recogida y transporte de RA"
+    ],
+    [
+      "BOE-A-2014-13249",
+      "title1",
+      "art-2",
+      "Artículo 2. Beneficiarios."
     ]
   ],
   "agrupaciones": [
@@ -18065,6 +18131,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de la Ley 1/2013, de 14 de may"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title5",
+      "art-53",
+      "Artículo 53. Avales para garantizar valores de renta fi"
+    ],
+    [
+      "BOE-A-2014-7684",
+      "title1",
+      "art-5",
+      "Artículo 5. Declaraciones médicas de alta en los proces"
     ]
   ],
   "agota": [
@@ -20271,6 +20349,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title7",
       "art-53",
       "Artículo 53. Mecanismos de financiación y dotación pres"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title3",
+      "art-75",
+      "Artículo 75. Obligaciones de aportación al Fondo Nacion"
     ]
   ],
   "agravamiento": [
@@ -21019,6 +21103,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-16",
       "Artículo 16. Información para el público."
+    ],
+    [
+      "BOE-A-2014-12101",
+      "title3",
+      "art-14",
+      "Artículo 14. Extensión de normas en circunscripciones e"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title3",
+      "art-22",
+      "Artículo 22. Apeo del deslinde."
+    ],
+    [
+      "BOE-A-2014-9336",
+      "title1",
+      "art-3",
+      "Artículo 3. Valores mensuales de los consumos de refere"
     ]
   ],
   "agiles": [
@@ -24369,6 +24471,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title25",
       "art-7-5",
       "Artículo 7. Distancias."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title2",
+      "art-15",
+      "Artículo 15. Módulo económico de distribución de fondos"
     ]
   ],
   "agrupan": [
@@ -25497,6 +25605,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-7",
       "Artículo 7. Condiciones de bienestar de las aves de cor"
+    ],
+    [
+      "BOE-A-2014-13302",
+      "title4",
+      "art-16",
+      "Artículo 16. Pago de la indemnización."
     ]
   ],
   "agraviado": [
@@ -26229,6 +26343,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-18",
       "Artículo 18. Comprobaciones y registros en lugares públ"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title2",
+      "art-20",
+      "Artículo 20. Ausencia de control de la doble tipificaci"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-91",
+      "Artículo 91. Contenido del proyecto."
     ]
   ],
   "agrupado": [
@@ -26303,6 +26429,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-37",
       "Artículo 37. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title4",
+      "art-38",
+      "Artículo 38. Determinación inicial de las pensiones del"
     ]
   ],
   "agotados": [
@@ -26371,6 +26503,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title9",
       "art-48",
       "Artículo 48. Régimen jurídico de los actos colegiales."
+    ],
+    [
+      "BOE-A-2014-10874",
+      "title6",
+      "art-33",
+      "Artículo 33. Recursos administrativos y jurisdiccionale"
     ]
   ],
   "agregarla": [
@@ -26605,6 +26743,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-50",
+      "Artículo 50. Operación de aeronaves civiles pilotadas p"
     ]
   ],
   "agregar": [
@@ -26807,6 +26951,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-13",
       "Artículo 13. Graduación de las sanciones pecuniarias."
+    ],
+    [
+      "BOE-A-2014-13517",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title4",
+      "art-83",
+      "Artículo 83. Adaptación de condena."
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title5",
+      "art-104",
+      "Artículo 104. Adaptación de la resolución de libertad v"
     ]
   ],
   "agilizar": [
@@ -27079,6 +27241,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-3",
       "Artículo 3. Autoridades responsables del control de la "
+    ],
+    [
+      "BOE-A-2015-850",
+      "title1",
+      "art-5",
+      "Artículo 5. Informes."
+    ],
+    [
+      "BOE-A-2014-13621",
+      "title1",
+      "art-4",
+      "Artículo 4. Coordinación."
     ]
   ],
   "agregaciones": [
@@ -27407,6 +27581,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-10",
       "Artículo 10. Formación programada por las empresas."
+    ],
+    [
+      "BOE-A-2014-13621",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "agotamiento": [
@@ -28051,6 +28231,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-5",
       "Artículo 5. Conceptos susceptibles de subvención."
+    ],
+    [
+      "BOE-A-2014-13249",
+      "title1",
+      "art-2",
+      "Artículo 2. Beneficiarios."
+    ],
+    [
+      "BOE-A-2014-7684",
+      "title1",
+      "art-5",
+      "Artículo 5. Declaraciones médicas de alta en los proces"
     ]
   ],
   "agrarios": [
@@ -29411,6 +29603,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title9",
+      "art-423",
+      "Artículo 423. Declaración del riesgo."
     ]
   ],
   "agravado": [
@@ -29601,6 +29799,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2014-13302",
+      "title4",
+      "art-11",
+      "Artículo 11. Cobertura mediante garantías."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title9",
+      "art-437",
+      "Artículo 437. Liquidación del siniestro y pago de la in"
     ]
   ],
   "agotar": [
@@ -29885,6 +30095,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-2",
       "Artículo 2. Naturaleza y composición."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title7",
+      "art-92",
+      "Artículo 92. Subvenciones a las Entidades locales por s"
     ]
   ],
   "agricultora": [
@@ -31437,6 +31653,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-32",
       "Artículo 32. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2015-1159",
+      "title3",
+      "art-11",
+      "Artículo 11. El Pleno del Observatorio de la Cadena Ali"
     ]
   ],
   "agronomico": [
@@ -31583,6 +31805,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-7",
       "Artículo 7. Acciones del Programa Nacional."
+    ],
+    [
+      "BOE-A-2014-12561",
+      "title1",
+      "art-3",
+      "Artículo 3. Autoridades competentes."
     ]
   ],
   "agronomicas": [
@@ -32059,6 +32287,42 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-9",
       "Artículo 9. Beneficios derivados del reconocimiento."
+    ],
+    [
+      "BOE-A-2015-1159",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2015-1159",
+      "title4",
+      "art-14",
+      "Artículo 14. Fines."
+    ],
+    [
+      "BOE-A-2015-1159",
+      "title4",
+      "art-15",
+      "Artículo 15. Naturaleza."
+    ],
+    [
+      "BOE-A-2015-1159",
+      "title4",
+      "art-16",
+      "Artículo 16. Funcionamiento de la Red de Laboratorios A"
+    ],
+    [
+      "BOE-A-2015-1159",
+      "title4",
+      "art-18",
+      "Artículo 18. Designación y comunicación de los laborato"
+    ],
+    [
+      "BOE-A-2015-1159",
+      "title4",
+      "art-19",
+      "Artículo 19. Mesa de coordinación de laboratorios agroa"
     ]
   ],
   "agrifish": [
@@ -32267,6 +32531,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-8",
       "Artículo 8. Certificaciones."
+    ],
+    [
+      "BOE-A-2014-13621",
+      "title3",
+      "art-11",
+      "Artículo 11. Listas de establecimientos."
+    ],
+    [
+      "BOE-A-2014-12561",
+      "title2",
+      "art-7",
+      "Artículo 7. Procedimientos de autorización o de modific"
+    ],
+    [
+      "BOE-A-2014-12561",
+      "title3",
+      "art-19",
+      "Artículo 19. Suspensión y revocación de la autorización"
     ]
   ],
   "agotasen": [
@@ -33509,6 +33791,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-8",
       "Artículo 8. Resultado de los reconocimientos médicos de"
+    ],
+    [
+      "BOE-A-2014-10874",
+      "title4",
+      "art-27",
+      "Artículo 27. Sanciones."
     ]
   ],
   "aglomerado": [
@@ -33633,6 +33921,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title8",
       "art-115",
       "Artículo 115. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title8",
+      "art-103",
+      "Artículo 103. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "aglutina": [
@@ -34269,6 +34563,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-6",
       "Artículo 6. Símbolos."
+    ],
+    [
+      "BOE-A-2014-9336",
+      "title1",
+      "art-1",
+      "Artículo 1. Reglas de explotación del trasvase Tajo-Seg"
+    ],
+    [
+      "BOE-A-2014-9336",
+      "title1",
+      "art-3",
+      "Artículo 3. Valores mensuales de los consumos de refere"
+    ],
+    [
+      "BOE-A-2014-9336",
+      "title1",
+      "art-4",
+      "Artículo 4. Desembalses de referencia."
     ]
   ],
   "agullent": [
@@ -35131,6 +35443,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title8",
       "art-116",
       "Artículo 116. Cotización a derechos pasivos y a las Mut"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title8",
+      "art-104",
+      "Artículo 104. Cotización a derechos pasivos y a las Mut"
     ]
   ],
   "agravaran": [

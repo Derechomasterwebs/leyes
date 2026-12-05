@@ -7171,6 +7171,24 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-9",
       "Artículo 9. Arbitraje del Consejo Superior de Deportes."
+    ],
+    [
+      "BOE-A-2014-8275",
+      "title1",
+      "art-5",
+      "Artículo 5. Sujetos obligados al pago de la remuneració"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title10",
+      "art-470",
+      "Artículo 470. Naturaleza y regulación de la medida."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title3",
+      "art-66",
+      "Artículo 66. Costes del sistema gasista reconocidos par"
     ]
   ],
   "laudos": [
@@ -7479,6 +7497,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-11",
       "Artículo 11. Modificación de La Ley 10/2012, de 20 de n"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title4",
+      "art-160",
+      "Artículo 160. Clasificación del personal de a bordo."
     ]
   ],
   "lactancia": [
@@ -8751,6 +8775,24 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-6",
       "Artículo 6. Requisitos del personal que realiza las int"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-242",
+      "Artículo 242. Duración y cómputo del plazo de demoras."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-285",
+      "Artículo 285. Protestas."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title6",
+      "art-333",
+      "Artículo 333. Fundamento de la responsabilidad del mani"
     ]
   ],
   "laborable": [
@@ -8849,6 +8891,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-28",
       "Artículo 28."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-285",
+      "Artículo 285. Protestas."
     ]
   ],
   "labores": [
@@ -10239,6 +10287,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-11",
       "Artículo 11. Elementos de calidad para la clasificación"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "lagunas": [
@@ -11785,6 +11839,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title4",
       "art-14",
       "Artículo 14. Servidumbre de limitación de actividades."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-53",
+      "Artículo 53. Modificación de la Ley 21/2003, de 7 de ju"
     ]
   ],
   "lana": [
@@ -12201,6 +12261,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-67",
+      "Artículo 67. Tasa de aproximación."
+    ],
+    [
+      "BOE-A-2014-13248",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-19-1994-de-6-de-julio-",
+      "Artículo único. Modificación de la Ley 19/1994, de 6 de"
     ]
   ],
   "lanzamientos": [
@@ -12569,6 +12641,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación del Real Decreto-ley 20/2020, "
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title4",
+      "art-67",
+      "Artículo 67. Consentimiento del condenado."
     ]
   ],
   "lamina": [
@@ -12667,6 +12745,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-105",
+      "Artículo 105. Usos permitidos en la zona de servicio po"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title6",
+      "art-184",
+      "Artículo 184. Criterios para la fijación del canon."
     ]
   ],
   "lateral": [
@@ -12975,6 +13065,24 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title6",
       "art-75",
       "Artículo 75. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-66",
+      "Artículo 66. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title2",
+      "art-19",
+      "Artículo 19. Régimen general de la navegación en los es"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title2",
+      "art-43",
+      "Artículo 43. Ejercicio de la jurisdicción civil."
     ]
   ],
   "laminados": [
@@ -13489,6 +13597,48 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de la Ley 1/2013, de 14 de may"
+    ],
+    [
+      "BOE-A-2014-13248",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-19-1994-de-6-de-julio-",
+      "Artículo único. Modificación de la Ley 19/1994, de 6 de"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-70",
+      "Artículo 70. Instalaciones destinadas a actividades dep"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-73",
+      "Artículo 73. Usos prohibidos en zonas de baño."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-74",
+      "Artículo 74. Normas generales para la ocupación de las "
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-113",
+      "Artículo 113. Autorizaciones de explotación de servicio"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title2",
+      "art-52",
+      "Artículo 52. Actividades prohibidas en el mar territori"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title4",
+      "art-180",
+      "Artículo 180. Destino de los cadáveres."
     ]
   ],
   "largas": [
@@ -15145,6 +15295,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-7",
       "Artículo 7. Lanzamiento de objetos o rociado, remolque,"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title9",
+      "art-440",
+      "Artículo 440. Comienzo y fin de la cobertura en el segu"
     ]
   ],
   "largar": [
@@ -15196,6 +15352,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
   "lambert": [
     [
       "BOE-A-2014-10517",
+      "title3",
+      "art-68",
+      "Artículo 68. Modificación de la Ley 22/1973, de 21 de j"
+    ],
+    [
+      "BOE-A-2014-7064",
       "title3",
       "art-68",
       "Artículo 68. Modificación de la Ley 22/1973, de 21 de j"
@@ -15383,6 +15545,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title4",
       "art-33",
       "Artículo 33. La Comisión de ayudas a la producción de l"
+    ],
+    [
+      "BOE-A-2014-13248",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-19-1994-de-6-de-julio-",
+      "Artículo único. Modificación de la Ley 19/1994, de 6 de"
     ]
   ],
   "lacustres": [
@@ -15551,6 +15719,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title5",
       "art-33",
       "Artículo 33. Artes menores de anzuelo."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title4",
+      "art-180",
+      "Artículo 180. Destino de los cadáveres."
     ]
   ],
   "largados": [
@@ -16043,6 +16217,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-31",
       "Artículo 31. Recompensas, cruces, medallas y pensiones "
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title3",
+      "art-32",
+      "Artículo 32. Recompensas, cruces, medallas y pensiones "
     ]
   ],
   "lactacion": [
@@ -16687,6 +16867,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-2014-9336",
+      "title1",
+      "art-4",
+      "Artículo 4. Desembalses de referencia."
     ]
   ],
   "lancara": [
@@ -17175,6 +17361,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-25-bis",
       "Artículo 25 bis. Tipos de visado."
+    ],
+    [
+      "BOE-A-2014-13621",
+      "title4",
+      "art-18",
+      "Artículo 18. Medidas cautelares."
     ]
   ],
   "lavadero": [
@@ -17377,6 +17569,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-4",
       "Artículo 4. Operación de ultraligeros."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-50",
+      "Artículo 50. Operación de aeronaves civiles pilotadas p"
     ]
   ],
   "lativo": [
@@ -17831,6 +18029,38 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-5",
       "Artículo 5. Amortización de Notarías."
+    ]
+  ],
+  "lagrored": [
+    [
+      "BOE-A-2015-1159",
+      "title4",
+      "art-14",
+      "Artículo 14. Fines."
+    ],
+    [
+      "BOE-A-2015-1159",
+      "title4",
+      "art-15",
+      "Artículo 15. Naturaleza."
+    ],
+    [
+      "BOE-A-2015-1159",
+      "title4",
+      "art-16",
+      "Artículo 16. Funcionamiento de la Red de Laboratorios A"
+    ],
+    [
+      "BOE-A-2015-1159",
+      "title4",
+      "art-17",
+      "Artículo 17. Medios y gastos de mantenimiento."
+    ],
+    [
+      "BOE-A-2015-1159",
+      "title4",
+      "art-18",
+      "Artículo 18. Designación y comunicación de los laborato"
     ]
   ]
 };

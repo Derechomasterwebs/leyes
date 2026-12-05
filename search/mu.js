@@ -10011,6 +10011,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-6",
       "Artículo 6. Requisitos de los concesionarios e instalac"
+    ],
+    [
+      "BOE-A-2014-13621",
+      "title3",
+      "art-12",
+      "Artículo 12. Sistema auditado de autocontroles."
+    ],
+    [
+      "BOE-A-2014-13621",
+      "title4",
+      "art-15",
+      "Artículo 15. Programa de control de partidas."
     ]
   ],
   "muestre": [
@@ -12497,6 +12509,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-21",
       "Artículo 21. Otras excepciones para fabricantes, import"
+    ],
+    [
+      "BOE-A-2014-13248",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-19-1994-de-6-de-julio-",
+      "Artículo único. Modificación de la Ley 19/1994, de 6 de"
     ]
   ],
   "mutuo": [
@@ -15841,6 +15859,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-hipotecaria-en-su-re",
       "Artículo primero. Modificación de la Ley Hipotecaria en"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title9",
+      "art-415",
+      "Artículo 415. Seguro múltiple."
     ]
   ],
   "muerte": [
@@ -20449,6 +20473,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-10",
       "Artículo 10. Obligaciones de remisión de información."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-209",
+      "Artículo 209. Transporte multimodal."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-248",
+      "Artículo 248. Menciones obligatorias del conocimiento d"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-267",
+      "Artículo 267. Del documento del transporte multimodal."
     ]
   ],
   "museos": [
@@ -23963,6 +24005,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-24",
       "Artículo 24. Colaboración entre las Fuerzas y Cuerpos d"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-204",
+      "Artículo 204. Fletamento por tiempo y por viaje."
     ]
   ],
   "mutua": [
@@ -26401,6 +26449,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-6",
       "Artículo 6. Gestión del depósito legal de las publicaci"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title4",
+      "art-89",
+      "Artículo 89. Principios generales."
     ]
   ],
   "multiplex": [
@@ -26771,6 +26825,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-37",
       "Artículo 37. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title4",
+      "art-38",
+      "Artículo 38. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-66",
+      "Artículo 66. Bases imponibles, tipos de gravamen y cuot"
     ]
   ],
   "mutual": [
@@ -28369,6 +28435,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Real Decreto-ley 6/2012, d"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title7",
+      "art-77",
+      "Artículo 77. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title7",
+      "art-79",
+      "Artículo 79. Participación de los municipios en los tri"
     ]
   ],
   "multiplo": [
@@ -28473,6 +28551,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-65",
+      "Artículo 65. Tasas."
     ]
   ],
   "multimedia": [
@@ -29175,6 +29259,30 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title7",
       "art-104",
       "Artículo 104. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title7",
+      "art-79",
+      "Artículo 79. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title7",
+      "art-92",
+      "Artículo 92. Subvenciones a las Entidades locales por s"
+    ],
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-25",
+      "Artículo 25. Base imponible."
+    ],
+    [
+      "BOE-A-2014-8275",
+      "title1",
+      "art-7",
+      "Artículo 7. Cálculo de la cuantía de la remuneración."
     ]
   ],
   "mutilacion": [
@@ -29573,6 +29681,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
       "Artículo primero. Modificación de la Ley Orgánica 1/199"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title3",
+      "art-32",
+      "Artículo 32. Recompensas, cruces, medallas y pensiones "
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title4",
+      "art-39",
+      "Artículo 39. Determinación inicial de las pensiones esp"
     ]
   ],
   "mutualismo": [
@@ -30923,6 +31043,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-5",
       "Artículo 5. Amortización de Notarías."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-67",
+      "Artículo 67. Tasa de aproximación."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title7",
+      "art-102",
+      "Artículo 102. Fondos de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-2014-7685",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza y adscripción del Museo Naval y "
     ]
   ],
   "musical": [
@@ -31141,6 +31279,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-2",
       "Artículo 2. Asignaturas que constituyen el currículo."
+    ],
+    [
+      "BOE-A-2014-13248",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-19-1994-de-6-de-julio-",
+      "Artículo único. Modificación de la Ley 19/1994, de 6 de"
     ]
   ],
   "municipalizacion": [
@@ -32553,6 +32697,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-g",
       "Artículo cuarto. Modificación del texto refundido de la"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title8",
+      "art-143",
+      "Artículo 143. Resolución de embargo preventivo de biene"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-60",
+      "Artículo 60. Naturaleza e identificación del buque."
     ]
   ],
   "mutualista": [
@@ -33361,6 +33517,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title8",
       "art-116",
       "Artículo 116. Cotización a derechos pasivos y a las Mut"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title8",
+      "art-104",
+      "Artículo 104. Cotización a derechos pasivos y a las Mut"
     ]
   ],
   "mutilaciones": [
@@ -33893,6 +34055,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title8",
       "art-116",
       "Artículo 116. Cotización a derechos pasivos y a las Mut"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title8",
+      "art-104",
+      "Artículo 104. Cotización a derechos pasivos y a las Mut"
     ]
   ],
   "multiplicara": [
@@ -34225,6 +34393,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-11",
       "Artículo 11. Umbrales indicativos de patrimonio familia"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-66",
+      "Artículo 66. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title7",
+      "art-79",
+      "Artículo 79. Participación de los municipios en los tri"
     ]
   ],
   "mueran": [
@@ -34367,6 +34547,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-5",
       "Artículo 5. Cuantía de las subvenciones."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title8",
+      "art-399",
+      "Artículo 399. Límites especiales."
     ]
   ],
   "multiplicadores": [
@@ -34693,6 +34879,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-37",
       "Artículo 37. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title4",
+      "art-38",
+      "Artículo 38. Determinación inicial de las pensiones del"
     ]
   ],
   "multigrupo": [
@@ -35015,6 +35207,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-5",
       "Artículo 5. Precintado de la patata de siembra."
+    ],
+    [
+      "BOE-A-2014-13359",
+      "title2",
+      "art-2",
+      "Artículo 2. Sistema y unidades legales de medida."
+    ],
+    [
+      "BOE-A-2014-13359",
+      "title2",
+      "art-3",
+      "Artículo 3. Nombres, símbolos y otras reglas relativas "
     ]
   ],
   "mutagenicas": [
@@ -35585,6 +35789,36 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title10",
       "art-187",
       "Artículo 187. Carga y descarga."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-217",
+      "Artículo 217. Muelle o lugar de carga."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-226",
+      "Artículo 226. Determinación del muelle."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-240",
+      "Artículo 240. Inicio del cómputo de plancha."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title6",
+      "art-330",
+      "Artículo 330. Obligaciones."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title9",
+      "art-460",
+      "Artículo 460. Extensión de la cobertura durante el viaj"
     ]
   ],
   "multiplicacion": [
@@ -36763,6 +36997,60 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-2014-7685",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2014-7685",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza y adscripción del Museo Naval y "
+    ],
+    [
+      "BOE-A-2014-7685",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2014-7685",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2014-7685",
+      "title1",
+      "art-5",
+      "Artículo 5. Las colecciones."
+    ],
+    [
+      "BOE-A-2014-7685",
+      "title1",
+      "art-6",
+      "Artículo 6. Órganos rectores y de asesoramiento."
+    ],
+    [
+      "BOE-A-2014-7685",
+      "title1",
+      "art-7",
+      "Artículo 7. Del Real Patronato."
+    ],
+    [
+      "BOE-A-2014-7685",
+      "title1",
+      "art-8",
+      "Artículo 8. Funciones del Presidente y del Pleno del Re"
+    ],
+    [
+      "BOE-A-2014-7685",
+      "title1",
+      "art-10",
+      "Artículo 10. Dirección del Museo."
     ]
   ],
   "museografia": [
@@ -36851,6 +37139,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-11",
       "Artículo 11. Funciones y composición del Comité Científ"
+    ],
+    [
+      "BOE-A-2014-7685",
+      "title1",
+      "art-10",
+      "Artículo 10. Dirección del Museo."
     ]
   ],
   "museologicos": [
@@ -37061,6 +37355,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-12",
       "Artículo 12. La Dirección del Museo y sus funciones."
+    ],
+    [
+      "BOE-A-2014-7685",
+      "title1",
+      "art-10",
+      "Artículo 10. Dirección del Museo."
     ]
   ],
   "museistico": [
@@ -37111,6 +37411,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-9-bis",
       "Artículo 9 bis. Limitaciones a los usos en la zona de f"
+    ],
+    [
+      "BOE-A-2014-7685",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza y adscripción del Museo Naval y "
     ]
   ],
   "museograficos": [
@@ -37655,6 +37961,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-46",
       "Artículo 46. Pensiones del extinguido Seguro Obligatori"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title4",
+      "art-39",
+      "Artículo 39. Determinación inicial de las pensiones esp"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title4",
+      "art-47",
+      "Artículo 47. Pensiones del extinguido Seguro Obligatori"
     ]
   ],
   "mutatis": [
@@ -38059,6 +38377,36 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-20",
       "Artículo 20. Aplicación de las normas de calidad ambien"
+    ],
+    [
+      "BOE-A-2014-13621",
+      "title2",
+      "art-8",
+      "Artículo 8. Acreditación de los requisitos exigidos en "
+    ],
+    [
+      "BOE-A-2014-13621",
+      "title3",
+      "art-11",
+      "Artículo 11. Listas de establecimientos."
+    ],
+    [
+      "BOE-A-2014-12561",
+      "title2",
+      "art-7",
+      "Artículo 7. Procedimientos de autorización o de modific"
+    ],
+    [
+      "BOE-A-2014-12101",
+      "title2",
+      "art-8",
+      "Artículo 8. Asociaciones de organizaciones de productor"
+    ],
+    [
+      "BOE-A-2014-12101",
+      "title5",
+      "art-21",
+      "Artículo 21. Deber de información."
     ]
   ],
   "mutandis": [
@@ -38439,6 +38787,36 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-20",
       "Artículo 20. Aplicación de las normas de calidad ambien"
+    ],
+    [
+      "BOE-A-2014-13621",
+      "title2",
+      "art-8",
+      "Artículo 8. Acreditación de los requisitos exigidos en "
+    ],
+    [
+      "BOE-A-2014-13621",
+      "title3",
+      "art-11",
+      "Artículo 11. Listas de establecimientos."
+    ],
+    [
+      "BOE-A-2014-12561",
+      "title2",
+      "art-7",
+      "Artículo 7. Procedimientos de autorización o de modific"
+    ],
+    [
+      "BOE-A-2014-12101",
+      "title2",
+      "art-8",
+      "Artículo 8. Asociaciones de organizaciones de productor"
+    ],
+    [
+      "BOE-A-2014-12101",
+      "title5",
+      "art-21",
+      "Artículo 21. Deber de información."
     ]
   ],
   "muestrear": [
@@ -39713,6 +40091,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-10",
       "Artículo 10. Condiciones y requisitos de organización y"
+    ],
+    [
+      "BOE-A-2014-7290",
+      "title1",
+      "art-6",
+      "Artículo 6. Funcionamiento."
     ]
   ],
   "musculatura": [
@@ -40155,6 +40539,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-13248",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-19-1994-de-6-de-julio-",
+      "Artículo único. Modificación de la Ley 19/1994, de 6 de"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title2",
+      "art-20",
+      "Artículo 20. Ausencia de control de la doble tipificaci"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-381",
+      "Artículo 381. Extracción de bienes de comercio prohibid"
     ]
   ],
   "mutacion": [
@@ -40279,6 +40681,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-38",
       "Artículo 38. Determinación inicial de las pensiones esp"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title4",
+      "art-39",
+      "Artículo 39. Determinación inicial de las pensiones esp"
     ]
   ],
   "municion": [
@@ -40421,6 +40829,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-75",
       "Artículo 75. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-66",
+      "Artículo 66. Tasa por reserva del dominio público radio"
     ]
   ],
   "multiprovincial": [
@@ -40483,6 +40897,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-75",
       "Artículo 75. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-66",
+      "Artículo 66. Tasa por reserva del dominio público radio"
     ]
   ],
   "multiprofesionales": [
@@ -41093,6 +41513,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-3",
       "Artículo 3. Delimitación cartográfica."
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title2",
+      "art-21",
+      "Artículo 21. Marcas en la obra muerta del buque."
     ]
   ],
   "muda": [
@@ -41377,6 +41803,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-5",
       "Artículo 5. Amortización de Notarías."
+    ],
+    [
+      "BOE-A-2014-9336",
+      "title1",
+      "art-3",
+      "Artículo 3. Valores mensuales de los consumos de refere"
     ]
   ],
   "mutxamel": [
@@ -42715,6 +43147,14 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-37-2007-de-16-de-novie",
       "Artículo único. Modificación de la Ley 37/2007, de 16 d"
+    ]
+  ],
+  "multicasco": [
+    [
+      "BOE-A-2014-10572",
+      "title2",
+      "art-45",
+      "Artículo 45. Otros documentos a bordo."
     ]
   ]
 };

@@ -265,6 +265,18 @@ window.BOE_SEARCH_SHARDS["ie"] = {
       "title2",
       "art-3",
       "Artículo 3. Trazabilidad, exactitud e incertidumbre de "
+    ],
+    [
+      "BOE-A-2014-8061",
+      "title1",
+      "art-5",
+      "Artículo 5. Características físicas."
+    ],
+    [
+      "BOE-A-2014-8061",
+      "title1",
+      "art-6",
+      "Artículo 6. Normas y estándares internacionales."
     ]
   ],
   "iet": [
@@ -399,6 +411,12 @@ window.BOE_SEARCH_SHARDS["ie"] = {
       "title2",
       "art-10",
       "Artículo 10. Comercialización de motores."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title3",
+      "art-62",
+      "Artículo 62. Retribución de las actividades reguladas d"
     ]
   ],
   "ie2004": [

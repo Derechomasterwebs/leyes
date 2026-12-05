@@ -44,5 +44,13 @@ window.BOE_SEARCH_SHARDS["tc"] = {
       "art-20",
       "Artículo 20. Tasa por prestación de servicios y realiza"
     ]
+  ],
+  "tc224": [
+    [
+      "BOE-A-2014-8061",
+      "title1",
+      "art-6",
+      "Artículo 6. Normas y estándares internacionales."
+    ]
   ]
 };

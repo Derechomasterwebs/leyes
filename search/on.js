@@ -2369,6 +2369,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title1",
       "articulo-primero-modificacion-del-real-decreto-1514-2007-de-",
       "Artículo primero. Modificación del Real Decreto 1514/20"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title4",
+      "art-58",
+      "Artículo 58. Limitaciones sobre los yacimientos de árid"
     ]
   ],
   "onomastica": [
@@ -2567,6 +2573,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title6",
       "art-75",
       "Artículo 75. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-66",
+      "Artículo 66. Tasa por reserva del dominio público radio"
     ]
   ],
   "onr": [

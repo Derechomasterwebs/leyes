@@ -109,6 +109,12 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-50",
+      "Artículo 50. Operación de aeronaves civiles pilotadas p"
     ]
   ],
   "kilogramos": [
@@ -915,6 +921,24 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title10",
       "art-54",
       "Artículo 54. Funciones de coordinación de RAEE."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-50",
+      "Artículo 50. Operación de aeronaves civiles pilotadas p"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title3",
+      "art-57",
+      "Artículo 57. Modificación de la Ley 34/1998, de 7 de oc"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title3",
+      "art-58",
+      "Artículo 58. Listado de operadores al por mayor de GLP "
     ]
   ],
   "kilovatio": [
@@ -1585,6 +1609,18 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title1",
       "art-2",
       "Artículo 2. Especialidades."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-66",
+      "Artículo 66. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title7",
+      "art-92",
+      "Artículo 92. Subvenciones a las Entidades locales por s"
     ]
   ],
   "kilogramo": [
@@ -1809,6 +1845,18 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title1",
       "art-12",
       "Artículo 12. Transmisión de la información."
+    ],
+    [
+      "BOE-A-2014-13359",
+      "title2",
+      "art-2",
+      "Artículo 2. Sistema y unidades legales de medida."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title6",
+      "art-334",
+      "Artículo 334. Limitación de la responsabilidad."
     ]
   ],
   "kioto": [
@@ -2181,6 +2229,12 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title6",
       "art-75",
       "Artículo 75. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-66",
+      "Artículo 66. Tasa por reserva del dominio público radio"
     ]
   ],
   "kilotoneladas": [

@@ -1511,6 +1511,48 @@ window.BOE_SEARCH_SHARDS["ii"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-35-2003-de-4-de-novi",
       "Artículo primero. Modificación de la Ley 35/2003, de 4 "
+    ],
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-44",
+      "Artículo 44. Hecho imponible."
+    ],
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-46",
+      "Artículo 46. Cuotas."
+    ],
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-49",
+      "Artículo 49. Hecho imponible."
+    ],
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-50",
+      "Artículo 50. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-51",
+      "Artículo 51. Cuota."
+    ],
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-55",
+      "Artículo 55. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-56",
+      "Artículo 56. Bases imponibles, tipos de gravamen y cuot"
     ]
   ],
   "iiciicil": [

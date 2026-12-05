@@ -21573,6 +21573,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-12",
       "Artículo 12. Oferta formativa para trabajadores desempl"
+    ],
+    [
+      "BOE-A-2014-13249",
+      "title1",
+      "art-3",
+      "Artículo 3. Obligaciones de activación."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title4",
+      "art-106",
+      "Artículo 106. Medidas y acciones."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title4",
+      "art-121",
+      "Artículo 121. Ordenación de los incentivos al autoemple"
     ]
   ],
   "autonomicos": [
@@ -22795,6 +22813,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-15",
       "Artículo 15. Protección de los datos de carácter person"
+    ],
+    [
+      "BOE-A-2014-13621",
+      "title2",
+      "art-7",
+      "Artículo 7. Solicitud de emisión del certificado veteri"
+    ],
+    [
+      "BOE-A-2014-13621",
+      "title2",
+      "art-8",
+      "Artículo 8. Acreditación de los requisitos exigidos en "
     ]
   ],
   "automatico": [
@@ -23679,6 +23709,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-13",
       "Artículo 13. Informes sobre las candidaturas."
+    ],
+    [
+      "BOE-A-2014-13621",
+      "title3",
+      "art-13",
+      "Artículo 13. Obligaciones de los establecimientos."
+    ],
+    [
+      "BOE-A-2014-13261",
+      "title1",
+      "art-6",
+      "Artículo 6. Mecanismo de transferencia de fondos entre "
     ]
   ],
   "auditoria": [
@@ -26753,6 +26795,30 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-4",
       "Artículo 4. Registro de primeros compradores."
+    ],
+    [
+      "BOE-A-2014-13621",
+      "title2",
+      "art-7",
+      "Artículo 7. Solicitud de emisión del certificado veteri"
+    ],
+    [
+      "BOE-A-2014-13621",
+      "title3",
+      "art-11",
+      "Artículo 11. Listas de establecimientos."
+    ],
+    [
+      "BOE-A-2014-13621",
+      "title3",
+      "art-14",
+      "Artículo 14. Organismos independientes de control."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title10",
+      "art-490",
+      "Artículo 490. Contenido de la solicitud."
     ]
   ],
   "autos": [
@@ -31723,6 +31789,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title11",
       "art-2-7",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title1",
+      "art-9",
+      "Artículo 9. Objeto y ámbito de aplicación."
     ]
   ],
   "audiovisual": [
@@ -33089,6 +33161,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-16",
       "Artículo 16. Sistemas de acceso electrónico admitidos p"
+    ],
+    [
+      "BOE-A-2014-8712",
+      "title3",
+      "art-13",
+      "Artículo 13. Medidas de seguridad."
     ]
   ],
   "aulas": [
@@ -34597,6 +34675,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title21",
       "art-22-3",
       "Artículo 22. Recipientes semi-móviles."
+    ],
+    [
+      "BOE-A-2014-8132",
+      "title3",
+      "art-9",
+      "Artículo 9. Incumplimiento de la obligación de remisión"
     ]
   ],
   "auxiliar": [
@@ -36483,6 +36567,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
       "Artículo único. Modificación de la Ley de Enjuiciamient"
+    ],
+    [
+      "BOE-A-2014-8276",
+      "title4",
+      "art-20",
+      "Artículo 20. Finalidad de los Registros de Conductores."
     ]
   ],
   "automaticamente": [
@@ -38953,6 +39043,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2014-8276",
+      "title4",
+      "art-20",
+      "Artículo 20. Finalidad de los Registros de Conductores."
     ]
   ],
   "auditadas": [
@@ -39693,6 +39789,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-general-de-la-ley",
       "Artículo único. Modificación del Reglamento general de "
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title7",
+      "art-92",
+      "Artículo 92. Subvenciones a las Entidades locales por s"
+    ],
+    [
+      "BOE-A-2014-7575",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligación de comunicación anual de las EAP"
     ]
   ],
   "autoricen": [
@@ -41891,6 +41999,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title7",
       "art-104",
       "Artículo 104. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title7",
+      "art-92",
+      "Artículo 92. Subvenciones a las Entidades locales por s"
     ]
   ],
   "autentico": [
@@ -44121,6 +44235,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title8",
       "art-45",
       "Artículo 45. Tramitación de expedientes."
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title2",
+      "art-22",
+      "Artículo 22. Notificación del reconocimiento y la ejecu"
     ]
   ],
   "autorizante": [
@@ -44585,6 +44705,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-5",
       "Artículo 5. Tramitación del Documento Único Electrónico"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title2",
+      "art-26",
+      "Artículo 26. Cese de las actividades de investigación."
     ]
   ],
   "auditados": [
@@ -44839,6 +44965,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-25",
       "Artículo 25. Obligaciones generales de los beneficiario"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-25",
+      "Artículo 25. Elaboración y propuesta de aprobación del "
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-31",
+      "Artículo 31. Supervisión y seguimiento del Documento de"
     ]
   ],
   "aumentar": [
@@ -47637,6 +47775,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-10",
       "Artículo 10. Comercialización de motores."
+    ],
+    [
+      "BOE-A-2014-8276",
+      "title2",
+      "art-15",
+      "Artículo 15. Peculiaridades en la conducción de vehícul"
     ]
   ],
   "aumentos": [
@@ -51671,6 +51815,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-9",
       "Artículo 9. Obligaciones en el ámbito de la responsabil"
+    ],
+    [
+      "BOE-A-2014-8276",
+      "title1",
+      "art-9",
+      "Artículo 9. Formación a impartir, pruebas a realizar y "
     ]
   ],
   "audio": [
@@ -53137,6 +53287,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-3",
       "Artículo 3. Anotación."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title4",
+      "art-181",
+      "Artículo 181. Entrega de bienes y de documentación."
     ]
   ],
   "autorizase": [
@@ -53199,6 +53355,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title10",
       "art-153",
       "Artículo 153. Guía de circulación."
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title3",
+      "art-60",
+      "Artículo 60. Aplicación del principio de especialidad a"
     ]
   ],
   "autorizaran": [
@@ -53831,6 +53993,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title8",
       "art-40",
       "Artículo 40. Constitución, autorización y funcionamient"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title3",
+      "art-21",
+      "Artículo 21. Oferta de Empleo Público u otro instrument"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title4",
+      "art-47",
+      "Artículo 47. Actuaciones sujetas a autorización."
     ]
   ],
   "autorizo": [
@@ -54445,6 +54619,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title7",
       "art-104",
       "Artículo 104. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title7",
+      "art-92",
+      "Artículo 92. Subvenciones a las Entidades locales por s"
     ]
   ],
   "autotutela": [
@@ -56683,6 +56863,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-20",
       "Artículo 20. Oferta de Empleo Público u otro instrument"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title2",
+      "art-16",
+      "Artículo 16. Autorización de los costes de personal de "
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title3",
+      "art-21",
+      "Artículo 21. Oferta de Empleo Público u otro instrument"
     ]
   ],
   "auditada": [
@@ -57689,6 +57881,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-11",
       "Artículo 11. Proyecto de gestión del CESED."
+    ],
+    [
+      "BOE-A-2014-8494",
+      "title1",
+      "art-13-ter",
+      "Artículo 13 ter. Obligaciones vinculadas al Plan de Rec"
     ]
   ],
   "autosuficiencia": [
@@ -57873,6 +58071,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title1",
+      "art-9",
+      "Artículo 9. Tripulaciones mínimas."
     ]
   ],
   "autofinanciacion": [
@@ -58637,6 +58841,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title7",
+      "art-95",
+      "Artículo 95. Anticipos a favor de los Ayuntamientos por"
     ]
   ],
   "autocartera": [
@@ -59025,6 +59235,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title8",
       "art-115",
       "Artículo 115. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title8",
+      "art-103",
+      "Artículo 103. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "auna": [
@@ -59707,6 +59923,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-75",
       "Artículo 75. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-66",
+      "Artículo 66. Tasa por reserva del dominio público radio"
     ]
   ],
   "autorizarlas": [
@@ -60065,6 +60287,42 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title8",
       "art-42",
       "Artículo 42. Obligaciones adicionales de los sistemas c"
+    ],
+    [
+      "BOE-A-2014-13621",
+      "title2",
+      "art-7",
+      "Artículo 7. Solicitud de emisión del certificado veteri"
+    ],
+    [
+      "BOE-A-2014-13621",
+      "title2",
+      "art-8",
+      "Artículo 8. Acreditación de los requisitos exigidos en "
+    ],
+    [
+      "BOE-A-2014-13621",
+      "title3",
+      "art-11",
+      "Artículo 11. Listas de establecimientos."
+    ],
+    [
+      "BOE-A-2014-13621",
+      "title3",
+      "art-12",
+      "Artículo 12. Sistema auditado de autocontroles."
+    ],
+    [
+      "BOE-A-2014-13621",
+      "title4",
+      "art-16",
+      "Artículo 16. Programas específicos de verificación o co"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title7",
+      "art-92",
+      "Artículo 92. Subvenciones a las Entidades locales por s"
     ]
   ],
   "autoconsumidos": [
@@ -60895,6 +61153,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-20",
       "Artículo 20. Oferta de Empleo Público u otro instrument"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title3",
+      "art-21",
+      "Artículo 21. Oferta de Empleo Público u otro instrument"
     ]
   ],
   "auditable": [
@@ -61615,6 +61879,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title4",
+      "art-47",
+      "Artículo 47. Actuaciones sujetas a autorización."
     ]
   ],
   "aularios": [
@@ -62519,6 +62789,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-6",
       "Artículo 6. Comunicación de modificaciones por las Admi"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title4",
+      "art-111",
+      "Artículo 111. Creación de un fichero de datos de caráct"
     ]
   ],
   "autocontratacion": [
@@ -63535,6 +63811,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-10",
       "Artículo 10. Formalización de determinados actos y cont"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-80",
+      "Artículo 80. Registro de usos del dominio público marít"
     ]
   ],
   "autoliquidado": [
@@ -63803,6 +64085,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-85",
       "Artículo 85. Ámbito."
+    ],
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-55",
+      "Artículo 55. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-56",
+      "Artículo 56. Bases imponibles, tipos de gravamen y cuot"
     ]
   ],
   "autogestionada": [
@@ -64267,6 +64561,30 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-19",
       "Artículo 19. Suministro directo de pequeñas cantidades "
+    ],
+    [
+      "BOE-A-2014-13621",
+      "title2",
+      "art-8",
+      "Artículo 8. Acreditación de los requisitos exigidos en "
+    ],
+    [
+      "BOE-A-2014-13621",
+      "title3",
+      "art-11",
+      "Artículo 11. Listas de establecimientos."
+    ],
+    [
+      "BOE-A-2014-13621",
+      "title3",
+      "art-12",
+      "Artículo 12. Sistema auditado de autocontroles."
+    ],
+    [
+      "BOE-A-2014-13621",
+      "title4",
+      "art-16",
+      "Artículo 16. Programas específicos de verificación o co"
     ]
   ],
   "autenticado": [
@@ -65505,6 +65823,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title10",
       "art-54",
       "Artículo 54. Infracciones administrativas graves y sanc"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title2",
+      "art-18",
+      "Artículo 18. Despacho de buques."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title4",
+      "art-159",
+      "Artículo 159. Embarque y desembarque."
     ]
   ],
   "autoclaves": [
@@ -67469,6 +67799,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title20",
       "art-444",
       "Artículo 444."
+    ],
+    [
+      "BOE-A-2014-10874",
+      "title3",
+      "art-14",
+      "Artículo 14. Funciones de los miembros de la Junta de G"
     ]
   ],
   "audios": [
@@ -67575,6 +67911,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title16",
       "art-2-12",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-2293",
+      "title3",
+      "art-6",
+      "Artículo 6. Disponibilidad y colocación."
     ]
   ],
   "autodesplegables": [
@@ -68237,6 +68579,38 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-9",
       "Artículo 9. Requisitos de los proyectos."
+    ]
+  ],
+  "autorizaria": [
+    [
+      "BOE-A-2014-12029",
+      "title11",
+      "art-217",
+      "Artículo 217. Ejecución de una orden europea de investi"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title11",
+      "art-218",
+      "Artículo 218. Ejecución de una orden europea de investi"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title11",
+      "art-219",
+      "Artículo 219. Ejecución de una orden europea de investi"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title11",
+      "art-220",
+      "Artículo 220. Ejecución de una orden europea de investi"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title11",
+      "art-221",
+      "Artículo 221. Ejecución de una orden europea de investi"
     ]
   ]
 };

@@ -367,6 +367,30 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "art-7",
       "Artículo 7. Productores de patata de siembra."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title3",
+      "art-5",
+      "Artículo 5. Bienes de dominio público marítimo-terrestr"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title8",
+      "art-220",
+      "Artículo 220. Competencias de la Administración General"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title8",
+      "art-221",
+      "Artículo 221. Calificación de obras de interés general."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title8",
+      "art-223",
+      "Artículo 223. Ejercicio de las competencias por la Admi"
     ]
   ],
   "ilicitas": [
@@ -585,6 +609,24 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title2",
+      "art-5",
+      "Artículo 5. Aplicación a buques nacionales."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title2",
+      "art-20",
+      "Artículo 20. Excepciones al régimen general de la naveg"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title4",
+      "art-157",
+      "Artículo 157. Ámbito de aplicación."
     ]
   ],
   "ilegal": [
@@ -2043,6 +2085,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title5",
       "art-38",
       "Artículo 38. Prescripción de las infracciones."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title7",
+      "art-197",
+      "Artículo 197. Obligación de restitución de las cosas y "
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-50",
+      "Artículo 50. Operación de aeronaves civiles pilotadas p"
     ]
   ],
   "ilicito": [
@@ -2711,6 +2765,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title5",
       "art-45",
       "Artículo 45. Carácter subsidiario del procedimiento adm"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title2",
+      "art-20",
+      "Artículo 20. Ausencia de control de la doble tipificaci"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title9",
+      "art-172",
+      "Artículo 172. Disposición de los bienes decomisados."
     ]
   ],
   "ilegalidad": [
@@ -2899,6 +2965,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title4",
       "art-19",
       "Artículo 19. La Secretaría del Patronato, de la Comisió"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title7",
+      "art-195",
+      "Artículo 195. Responsables de la infracción."
     ]
   ],
   "ilimitada": [
@@ -2991,6 +3063,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-8",
       "Artículo 8. Servicios asociados a las cuentas de pago b"
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title2",
+      "art-45",
+      "Artículo 45. Otros documentos a bordo."
     ]
   ],
   "ilegalidades": [
@@ -4947,6 +5025,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title3",
       "art-17",
       "Artículo 17. Restricción del tránsito y controles en la"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-137",
+      "Artículo 137. Tramitación de la solicitud de la concesi"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title7",
+      "art-211",
+      "Artículo 211. Tramitación del procedimiento sancionador"
     ]
   ],
   "ilegitimamente": [
@@ -5009,6 +5099,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
       "Artículo único. Modificación de la Ley Orgánica 3/2013,"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-251",
+      "Artículo 251. Eficacia traslativa."
     ]
   ],
   "ilicitud": [
@@ -5271,6 +5367,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title6",
       "art-197",
       "Artículo 197."
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title2",
+      "art-20",
+      "Artículo 20. Matrícula."
     ]
   ],
   "ilicitamente": [
@@ -5707,6 +5809,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
       "Artículo único. Modificación de la Ley Orgánica 3/2013,"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-254",
+      "Artículo 254. Protección del adquirente de buena fe."
     ]
   ],
   "ilmo": [
@@ -5903,6 +6011,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title3",
       "art-55",
       "Artículo 55. Panteón de España."
+    ],
+    [
+      "BOE-A-2014-7685",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza y adscripción del Museo Naval y "
     ]
   ],
   "ilesas": [
@@ -6191,6 +6305,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title3",
       "art-84",
       "Artículo 84."
+    ],
+    [
+      "BOE-A-2014-7685",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
     ]
   ],
   "ilimitados": [

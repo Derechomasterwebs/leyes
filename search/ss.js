@@ -240,5 +240,13 @@ window.BOE_SEARCH_SHARDS["ss"] = {
       "art-35",
       "Artículo 35. Baja o suspensión de exportadores, parcela"
     ]
+  ],
+  "ssci": [
+    [
+      "BOE-A-2014-10572",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ]
   ]
 };

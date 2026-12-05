@@ -175,6 +175,30 @@ window.BOE_SEARCH_SHARDS["hm"] = {
       "title2",
       "art-41",
       "Artículo 41."
+    ],
+    [
+      "BOE-A-2014-9336",
+      "title1",
+      "art-1",
+      "Artículo 1. Reglas de explotación del trasvase Tajo-Seg"
+    ],
+    [
+      "BOE-A-2014-9336",
+      "title1",
+      "art-2",
+      "Artículo 2. Predicción de aportaciones mensuales."
+    ],
+    [
+      "BOE-A-2014-9336",
+      "title1",
+      "art-3",
+      "Artículo 3. Valores mensuales de los consumos de refere"
+    ],
+    [
+      "BOE-A-2014-9336",
+      "title1",
+      "art-4",
+      "Artículo 4. Desembalses de referencia."
     ]
   ]
 };

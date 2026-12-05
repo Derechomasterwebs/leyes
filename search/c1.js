@@ -319,6 +319,12 @@ window.BOE_SEARCH_SHARDS["c1"] = {
       "title1",
       "art-3",
       "Artículo 3. Beneficiarios."
+    ],
+    [
+      "BOE-A-2014-8494",
+      "title1",
+      "art-10",
+      "Artículo 10. Convenios marco de colaboración."
     ]
   ],
   "c11": [

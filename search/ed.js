@@ -2219,6 +2219,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-1-2000-de-7-de-enero",
       "Artículo primero. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title3",
+      "art-31",
+      "Artículo 31. Rectificación de las situaciones jurídicas"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title10",
+      "art-482",
+      "Artículo 482. Plazo y contenido de la notificación."
     ]
   ],
   "edicto": [
@@ -8335,6 +8347,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-11",
       "Artículo 11. Elementos de calidad para la clasificación"
+    ],
+    [
+      "BOE-A-2014-8276",
+      "title2",
+      "art-13",
+      "Artículo 13. Requisitos para la obtención de los permis"
     ]
   ],
   "edificio": [
@@ -12087,6 +12105,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title5",
       "art-31",
       "Artículo 31. Gastos de la Academia."
+    ],
+    [
+      "BOE-A-2014-13248",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-19-1994-de-6-de-julio-",
+      "Artículo único. Modificación de la Ley 19/1994, de 6 de"
     ]
   ],
   "ediciones": [
@@ -13151,6 +13175,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
       "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2014-13248",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-19-1994-de-6-de-julio-",
+      "Artículo único. Modificación de la Ley 19/1994, de 6 de"
     ]
   ],
   "edificatorio": [

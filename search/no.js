@@ -13281,6 +13281,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2014-13302",
+      "title3",
+      "art-6",
+      "Artículo 6. Riesgos políticos."
     ]
   ],
   "normalidad": [
@@ -24103,6 +24109,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "articulo-segundo-modificacion-del-codigo-civil",
       "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title9",
+      "art-164",
+      "Artículo 164. Transformación del decomiso."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title9",
+      "art-422",
+      "Artículo 422. Existencia de riesgo."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title9",
+      "art-459",
+      "Artículo 459. Deber de aviso en la póliza flotante."
     ]
   ],
   "notaria": [
@@ -26259,6 +26283,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación del Real Decreto 676/2014, de "
+    ],
+    [
+      "BOE-A-2014-8495",
+      "title2",
+      "art-9",
+      "Artículo 9. Cuantificación de las ayudas."
     ]
   ],
   "noventa": [
@@ -27675,6 +27705,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title10",
       "art-167",
       "Artículo 167. Normas generales."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title2",
+      "art-27",
+      "Artículo 27. Reglas de rumbo y gobierno y navegación en"
     ]
   ],
   "normalmente": [
@@ -29371,6 +29407,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-13",
       "Artículo 13. Participación de la víctima en la ejecució"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title4",
+      "art-155",
+      "Artículo 155. Derecho de adquisición preferente."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title9",
+      "art-459",
+      "Artículo 459. Deber de aviso en la póliza flotante."
     ]
   ],
   "normalizada": [
@@ -29973,6 +30021,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
       "Artículo primero. Modificación de la Ley Orgánica 1/199"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title8",
+      "art-103",
+      "Artículo 103. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2014-8495",
+      "title2",
+      "art-9",
+      "Artículo 9. Cuantificación de las ayudas."
     ]
   ],
   "notifique": [
@@ -34173,6 +34233,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-19-bis",
       "Artículo 19 bis. Garantías financieras."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title3",
+      "art-31",
+      "Artículo 31. Prohibición de ingresos atípicos."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title4",
+      "art-98",
+      "Artículo 98. Procedimiento para la inscripción."
     ]
   ],
   "nombraran": [
@@ -34951,6 +35023,30 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-5",
       "Artículo 5. Capital social. Clases de acciones y partic"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title1",
+      "art-9",
+      "Artículo 9. Créditos vinculantes."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title7",
+      "art-94",
+      "Artículo 94. Otras compensaciones y subvenciones a las "
+    ],
+    [
+      "BOE-A-2014-7575",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito del reconocimiento."
+    ],
+    [
+      "BOE-A-2014-7533",
+      "title2",
+      "art-3",
+      "Artículo 3. Información que deben contener las cédulas "
     ]
   ],
   "nomenclatura": [
@@ -35301,6 +35397,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-13621",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-12101",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "normativos": [
@@ -37191,6 +37299,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-7",
       "Artículo 7. Instalación de despachos."
+    ],
+    [
+      "BOE-A-2014-10874",
+      "title3",
+      "art-15",
+      "Artículo 15. Funciones de la Presidencia del Consejo Ge"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title5",
+      "art-122",
+      "Artículo 122. Modificación de la Ley 35/2006, de 28 de "
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title5",
+      "art-123",
+      "Artículo 123. Modificación del texto refundido de la Le"
     ]
   ],
   "nombrarle": [
@@ -40403,6 +40529,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-10",
       "Artículo 10. La Junta de Gobierno del Colegio."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-250",
+      "Artículo 250. Ley de circulación del conocimiento de em"
+    ],
+    [
+      "BOE-A-2014-7533",
+      "title3",
+      "art-15",
+      "Artículo 15. Modos de transmisión."
     ]
   ],
   "notablemente": [
@@ -40525,6 +40663,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title9",
       "art-52",
       "Artículo 52. Distinciones."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title4",
+      "art-182",
+      "Artículo 182. Obligaciones técnicas del capitán."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title9",
+      "art-414",
+      "Artículo 414. Póliza estimada."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title9",
+      "art-415",
+      "Artículo 415. Seguro múltiple."
     ]
   ],
   "notificarlo": [
@@ -40917,6 +41073,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-9",
       "Artículo 9. Citación y realización de la pericia."
+    ],
+    [
+      "BOE-A-2014-13621",
+      "title2",
+      "art-7",
+      "Artículo 7. Solicitud de emisión del certificado veteri"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-231",
+      "Artículo 231. Embarque clandestino."
     ]
   ],
   "normalizados": [
@@ -41717,6 +41885,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
       "Artículo único. Modificación de la Ley 58/2003, de 17 d"
+    ],
+    [
+      "BOE-A-2014-12561",
+      "title3",
+      "art-16",
+      "Artículo 16. Obligaciones de los organismos independien"
+    ],
+    [
+      "BOE-A-2014-8494",
+      "title1",
+      "art-13-ter",
+      "Artículo 13 ter. Obligaciones vinculadas al Plan de Rec"
+    ],
+    [
+      "BOE-A-2014-8133",
+      "title1",
+      "art-6",
+      "Artículo 6. Periodicidad y medios de suministro de la i"
     ]
   ],
   "normalizadas": [
@@ -41959,6 +42145,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title8",
       "art-115",
       "Artículo 115. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title8",
+      "art-103",
+      "Artículo 103. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2014-8495",
+      "title2",
+      "art-9",
+      "Artículo 9. Cuantificación de las ayudas."
     ]
   ],
   "nominados": [
@@ -42705,6 +42903,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-5",
       "Artículo 5. Formalización de las operaciones de novació"
+    ],
+    [
+      "BOE-A-2014-7533",
+      "title2",
+      "art-8",
+      "Artículo 8. Sindicato de tenedores de bonos."
     ]
   ],
   "nominales": [
@@ -43007,6 +43211,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-29",
       "Artículo 29. Clases de votaciones."
+    ],
+    [
+      "BOE-A-2014-13359",
+      "title6",
+      "art-22",
+      "Artículo 22. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2014-7533",
+      "title2",
+      "art-10",
+      "Artículo 10. Registro contable especial."
     ]
   ],
   "notificados": [
@@ -44109,6 +44325,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo segundo. Modificación del texto refundido de l"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title8",
+      "art-221",
+      "Artículo 221. Calificación de obras de interés general."
     ]
   ],
   "norte": [
@@ -44483,6 +44705,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-33",
       "Artículo 33. Estatuto de las Fuerzas Armadas visitantes"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-67",
+      "Artículo 67. Tasa de aproximación."
     ]
   ],
   "noches": [
@@ -45557,6 +45785,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-19",
       "Artículo 19. Materialización del pago."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-248",
+      "Artículo 248. Menciones obligatorias del conocimiento d"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title11",
+      "art-514",
+      "Artículo 514. Procedimiento."
     ]
   ],
   "noniesdecies": [
@@ -46549,6 +46789,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-40",
       "Artículo 40. Presidente."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-129",
+      "Artículo 129. Modo de constitución."
     ]
   ],
   "notoria": [
@@ -46971,6 +47217,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-75",
+      "Artículo 75. Denegación de las solicitudes de utilizaci"
     ]
   ],
   "nombrarse": [
@@ -48087,6 +48339,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title6",
       "art-42",
       "Artículo 42. Colecciones, publicaciones periódicas y ot"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title9",
+      "art-422",
+      "Artículo 422. Existencia de riesgo."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title9",
+      "art-449",
+      "Artículo 449. Casos de abandono."
     ]
   ],
   "nombro": [
@@ -49503,6 +49767,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-19",
       "Artículo 19. Bases y coordinación de la planificación g"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title3",
+      "art-20",
+      "Artículo 20. Bases y coordinación de la planificación g"
     ]
   ],
   "notificandolo": [
@@ -50169,6 +50439,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-8",
       "Artículo 8. Pérdida de la condición de colegiado."
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title2",
+      "art-16",
+      "Artículo 16. Reconocimiento y ejecución inmediata."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title3",
+      "art-36",
+      "Artículo 36. Normas aplicables a las segundas y posteri"
     ]
   ],
   "notificarla": [
@@ -50743,6 +51025,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "articulo-segundo-modificacion-del-codigo-civil",
       "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2014-12561",
+      "title2",
+      "art-11",
+      "Artículo 11. Gestión de la información posterior sobre "
     ]
   ],
   "notifica": [
@@ -51827,6 +52115,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-2",
       "Artículo 2. Procedimiento."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title11",
+      "art-521",
+      "Artículo 521. Amortización del conocimiento."
     ]
   ],
   "nobiliarios": [
@@ -51931,6 +52225,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title6",
       "art-71",
       "Artículo 71. Escala por transmisiones y rehabilitacione"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-63",
+      "Artículo 63. Escala por transmisiones y rehabilitacione"
     ]
   ],
   "novaciones": [
@@ -52313,6 +52613,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title2",
+      "art-15",
+      "Artículo 15. Módulo económico de distribución de fondos"
     ]
   ],
   "notifico": [
@@ -52375,6 +52681,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-10",
       "Artículo 10. Subsanación y mejora de la solicitud."
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title3",
+      "art-49",
+      "Artículo 49. Denegación de la ejecución de una orden eu"
     ]
   ],
   "notarialmente": [
@@ -53319,6 +53631,30 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-8",
       "Artículo 8. Comercialización."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title2",
+      "art-32",
+      "Artículo 32. Planes de preparación y lucha contra la co"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title2",
+      "art-33",
+      "Artículo 33. Obligación de notificar actos de contamina"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title2",
+      "art-40",
+      "Artículo 40. Buques que comporten riesgos especiales."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-391",
+      "Artículo 391. Aplicación preferente de los convenios in"
     ]
   ],
   "novedad": [
@@ -53489,6 +53825,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "articulo-segundo-modificacion-del-codigo-civil",
       "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title4",
+      "art-186",
+      "Artículo 186. Obligación de comunicar accidentes."
     ]
   ],
   "novedosas": [
@@ -54521,6 +54863,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title8",
       "art-115",
       "Artículo 115. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title8",
+      "art-103",
+      "Artículo 103. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "noia": [
@@ -54871,6 +55219,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title15",
       "art-13-10",
       "Artículo 13. Asignación de recursos para usos y demanda"
+    ],
+    [
+      "BOE-A-2014-9336",
+      "title1",
+      "art-1",
+      "Artículo 1. Reglas de explotación del trasvase Tajo-Seg"
+    ],
+    [
+      "BOE-A-2014-9336",
+      "title1",
+      "art-3",
+      "Artículo 3. Valores mensuales de los consumos de refere"
+    ],
+    [
+      "BOE-A-2014-9336",
+      "title1",
+      "art-4",
+      "Artículo 4. Desembalses de referencia."
     ]
   ],
   "nord": [
@@ -55199,6 +55565,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-157",
       "Artículo 157. Obligaciones derivadas de la gestión sepa"
+    ],
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-66",
+      "Artículo 66. Bases imponibles, tipos de gravamen y cuot"
     ]
   ],
   "nocionales": [
@@ -55537,6 +55909,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-13",
       "Artículo 13. Pruebas de innovación de espacio aéreo."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-50",
+      "Artículo 50. Operación de aeronaves civiles pilotadas p"
     ]
   ],
   "noble": [
@@ -55713,6 +56091,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-24",
       "Artículo 24. Condiciones que permiten proponer el cese."
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title2",
+      "art-32",
+      "Artículo 32. Motivos generales para la denegación del r"
     ]
   ],
   "notificandolas": [
@@ -56141,6 +56525,14 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-5",
       "Artículo 5. Funciones de los órganos competentes."
+    ]
+  ],
+  "novada": [
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-142",
+      "Artículo 142. Prescripción."
     ]
   ]
 };

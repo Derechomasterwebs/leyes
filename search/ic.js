@@ -599,6 +599,30 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title5",
       "art-58",
       "Artículo 58. Reembolsos del Estado al Instituto de Créd"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title5",
+      "art-56",
+      "Artículo 56. Fondo de Cooperación para la Promoción del"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title5",
+      "art-58",
+      "Artículo 58. Fondo para la Internacionalización de la e"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title5",
+      "art-59",
+      "Artículo 59. Reembolsos del Estado al Instituto de Créd"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title1",
+      "art-2",
+      "Artículo 2. Programa de garantías del Instituto de Créd"
     ]
   ],
   "icom": [
@@ -1105,6 +1129,30 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title7",
       "art-95",
       "Artículo 95. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title7",
+      "art-74",
+      "Artículo 74. Cesión de la recaudación líquida del Impue"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title7",
+      "art-75",
+      "Artículo 75. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title7",
+      "art-82",
+      "Artículo 82. Cesión de la recaudación líquida del Impue"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title7",
+      "art-83",
+      "Artículo 83. Cesión de la recaudación líquida por Impue"
     ]
   ],
   "icei": [

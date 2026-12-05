@@ -385,6 +385,36 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title6",
+      "art-184",
+      "Artículo 184. Criterios para la fijación del canon."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title2",
+      "art-16",
+      "Artículo 16. Atraque, amarre y fondeo de buques inactiv"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title2",
+      "art-21",
+      "Artículo 21. Detención y fondeo."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title2",
+      "art-37",
+      "Artículo 37. Derecho de paso inocente."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title2",
+      "art-51",
+      "Artículo 51. Navegación por aguas interiores marítimas "
     ]
   ],
   "fondeados": [
@@ -13431,6 +13461,42 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-3",
       "Artículo 3. Naturaleza y contenido del DUE."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title3",
+      "art-21",
+      "Artículo 21. Procedimiento."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title3",
+      "art-23",
+      "Artículo 23. Nuevas fincas registrales afectadas por el"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title3",
+      "art-34",
+      "Artículo 34. Comprobaciones registrales previas a la in"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title3",
+      "art-36",
+      "Artículo 36. Normas aplicables a las segundas y posteri"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-70",
+      "Artículo 70. Objeto."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-71",
+      "Artículo 71. Inscripción y cierre."
     ]
   ],
   "formulados": [
@@ -25755,6 +25821,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-28",
+      "Artículo 28. Tratamiento de la información confidencial"
     ]
   ],
   "folletos": [
@@ -25979,6 +26051,24 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-7",
       "Artículo 7. Obligaciones de marcado de los AEE y de inf"
+    ],
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-13",
+      "Artículo 13. Hecho imponible."
+    ],
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-15",
+      "Artículo 15. Cuotas."
+    ],
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-46",
+      "Artículo 46. Cuotas."
     ]
   ],
   "formados": [
@@ -33143,6 +33233,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-13",
       "Artículo 13. Promoción de la eficiencia energética en l"
+    ],
+    [
+      "BOE-A-2014-8138",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición, naturaleza y caracteres de las "
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 66/1997, de 30 de di"
     ]
   ],
   "for": [
@@ -38425,6 +38527,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-8",
       "Artículo 8. Mínimo exento de cotización a la Seguridad "
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title3",
+      "art-56",
+      "Artículo 56. Decisión de entrega suspendida."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title4",
+      "art-108",
+      "Artículo 108. Modificación de la Ley 11/2013, de 26 de "
     ]
   ],
   "formalizarse": [
@@ -39315,6 +39429,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-8",
       "Artículo 8. Mínimo exento de cotización a la Seguridad "
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title3",
+      "art-21",
+      "Artículo 21. Oferta de Empleo Público u otro instrument"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-78",
+      "Artículo 78. Exigencia de garantías."
     ]
   ],
   "formalizacion": [
@@ -42875,6 +43001,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-7",
       "Artículo 7. Derecho a recibir información sobre la caus"
+    ],
+    [
+      "BOE-A-2015-850",
+      "title1",
+      "art-7",
+      "Artículo 7. Resolución."
+    ],
+    [
+      "BOE-A-2014-13302",
+      "title4",
+      "art-16",
+      "Artículo 16. Pago de la indemnización."
     ]
   ],
   "formulando": [
@@ -43569,6 +43707,30 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-6",
       "Artículo 6. Inscripción de Iglesias, Confesiones y Comu"
+    ],
+    [
+      "BOE-A-2015-850",
+      "title1",
+      "art-3",
+      "Artículo 3. Sujetos."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title7",
+      "art-92",
+      "Artículo 92. Subvenciones a las Entidades locales por s"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title3",
+      "art-7",
+      "Artículo 7. Islas."
+    ],
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-66",
+      "Artículo 66. Bases imponibles, tipos de gravamen y cuot"
     ]
   ],
   "formal": [
@@ -45621,6 +45783,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-4",
       "Artículo 4. Iniciación del procedimiento."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-91",
+      "Artículo 91. Contenido del proyecto."
     ]
   ],
   "formulan": [
@@ -46383,6 +46551,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-9",
       "Artículo 9. Distribución territorial de las ayudas."
+    ],
+    [
+      "BOE-A-2014-8494",
+      "title1",
+      "art-13-bis",
+      "Artículo 13 bis. Modificaciones."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title1",
+      "art-3",
+      "Artículo 3. Cancelación de las operaciones de préstamo "
     ]
   ],
   "foral": [
@@ -48091,6 +48271,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-11",
       "Artículo 11. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title7",
+      "art-89",
+      "Artículo 89. Participación de los Territorios Histórico"
     ]
   ],
   "forestales": [
@@ -53249,6 +53435,48 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-11-2015-de-18-de-jun",
       "Artículo tercero. Modificación de la Ley 11/2015, de 18"
+    ],
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-10",
+      "Artículo 10. Tipos de gravamen y cuotas."
+    ],
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-13",
+      "Artículo 13. Hecho imponible."
+    ],
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-15",
+      "Artículo 15. Cuotas."
+    ],
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-16",
+      "Artículo 16. Devengo."
+    ],
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-17",
+      "Artículo 17. Liquidación."
+    ],
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-18",
+      "Artículo 18. Hecho imponible."
+    ],
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-25",
+      "Artículo 25. Base imponible."
     ]
   ],
   "formalicen": [
@@ -53797,6 +54025,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-24",
       "Artículo 24. Prueba."
+    ],
+    [
+      "BOE-A-2014-13359",
+      "title3",
+      "art-10",
+      "Artículo 10. Vigilancia e inspección."
     ]
   ],
   "formalizaran": [
@@ -54225,6 +54459,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-54-2007-de-28-de-dic",
       "Artículo tercero. Modificación de la Ley 54/2007, de 28"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-53",
+      "Artículo 53. Modificación de la Ley 21/2003, de 7 de ju"
     ]
   ],
   "formulasen": [
@@ -54703,6 +54943,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-13",
       "Artículo 13. Facultades de los inspectores de Trabajo y"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title3",
+      "art-19",
+      "Artículo 19. Incoación."
     ]
   ],
   "formularse": [
@@ -55687,6 +55933,30 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-4",
       "Artículo 4. Asignación de cuotas."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-239",
+      "Artículo 239. Cómputo del plazo de plancha."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-274",
+      "Artículo 274. Impedimentos sobrevenidos durante el viaj"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-297",
+      "Artículo 297. Extinción del contrato."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title6",
+      "art-333",
+      "Artículo 333. Fundamento de la responsabilidad del mani"
     ]
   ],
   "forjados": [
@@ -57361,6 +57631,24 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title5",
       "art-56",
       "Artículo 56. Fondo de Cooperación para Agua y Saneamien"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title5",
+      "art-56",
+      "Artículo 56. Fondo de Cooperación para la Promoción del"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title5",
+      "art-57",
+      "Artículo 57. Fondo de Cooperación para Agua y Saneamien"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title1",
+      "art-3",
+      "Artículo 3. Cancelación de las operaciones de préstamo "
     ]
   ],
   "forzoso": [
@@ -58047,6 +58335,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title2",
+      "art-27",
+      "Artículo 27. Tránsito de personas por territorio españo"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title1",
+      "art-3",
+      "Artículo 3. Cancelación de las operaciones de préstamo "
     ]
   ],
   "fotocopias": [
@@ -59273,6 +59573,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-8",
       "Artículo 8. Acreditación de la identidad de los ciudada"
+    ],
+    [
+      "BOE-A-2014-8061",
+      "title1",
+      "art-7",
+      "Artículo 7. Diseño y personalización gráfica."
     ]
   ],
   "formulase": [
@@ -60385,6 +60691,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-11",
       "Artículo 11. Modificación de La Ley 10/2012, de 20 de n"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title3",
+      "art-29",
+      "Artículo 29. Retribuciones de los miembros de las Carre"
     ]
   ],
   "formasen": [
@@ -60697,6 +61009,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-6",
       "Artículo 6. Concesión y efectos de la moratoria."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-143",
+      "Artículo 143. Procedimiento para la transmisión mortis "
     ]
   ],
   "formentera": [
@@ -61511,6 +61829,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-19",
       "Artículo 19. Concepto de Sociedad Participada por los T"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title4",
+      "art-106",
+      "Artículo 106. Medidas y acciones."
     ]
   ],
   "formulo": [
@@ -63287,6 +63611,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-9",
       "Artículo 9. Tramitación preferente."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title11",
+      "art-512",
+      "Artículo 512. Ámbito de aplicación y legitimación."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title11",
+      "art-513",
+      "Artículo 513. Solicitud."
     ]
   ],
   "formaliza": [
@@ -63659,6 +63995,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title7",
       "art-34",
       "Artículo 34. Edificios."
+    ],
+    [
+      "BOE-A-2014-10059",
+      "title2",
+      "art-3",
+      "Artículo 3. Asignación de la administración de las inst"
     ]
   ],
   "forjado": [
@@ -63771,6 +64113,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title8",
       "art-115",
       "Artículo 115. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title8",
+      "art-103",
+      "Artículo 103. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "formulare": [
@@ -64039,6 +64387,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title52",
       "art-901",
       "Artículo 901."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-305",
+      "Artículo 305. Remolque de fortuna."
     ]
   ],
   "foso": [
@@ -64953,6 +65307,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos de los programas y actividades f"
+    ],
+    [
+      "BOE-A-2014-8276",
+      "title4",
+      "art-21",
+      "Artículo 21. Datos que han de figurar en los Registros."
     ]
   ],
   "formadoras": [
@@ -65725,6 +66085,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-8",
       "Artículo 8. Ejercicio profesional en las organizaciones"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-279",
+      "Artículo 279. Periodo temporal de responsabilidad."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title10",
+      "art-492",
+      "Artículo 492. Auto de admisión y de denegación."
     ]
   ],
   "foliado": [
@@ -65909,6 +66281,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
       "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-85",
+      "Artículo 85. Forma de llevar los libros."
     ]
   ],
   "fortaleceran": [
@@ -66159,6 +66537,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-18",
       "Artículo 18. Fundamento y principios."
+    ],
+    [
+      "BOE-A-2014-13359",
+      "title5",
+      "art-17",
+      "Artículo 17. El Centro Español de Metrología."
     ]
   ],
   "forestadas": [
@@ -66419,6 +66803,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title5",
       "art-55",
       "Artículo 55. Fondo de Cooperación para la Promoción del"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title5",
+      "art-56",
+      "Artículo 56. Fondo de Cooperación para la Promoción del"
     ]
   ],
   "fonpyme": [
@@ -66445,6 +66835,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title6",
       "art-55",
       "Artículo 55. Sistema español de apoyo financiero oficia"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 66/1997, de 30 de di"
     ]
   ],
   "formase": [
@@ -66627,6 +67023,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-7",
       "Artículo 7. Empresas de alquiler de motos náuticas por "
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-59",
+      "Artículo 59. Plataforma fija."
     ]
   ],
   "forum": [
@@ -67007,6 +67409,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-38",
       "Artículo 38. Determinación inicial de las pensiones esp"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title4",
+      "art-39",
+      "Artículo 39. Determinación inicial de las pensiones esp"
     ]
   ],
   "focit": [
@@ -67085,6 +67493,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-7",
       "Artículo 7. Empresas de alquiler de motos náuticas por "
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title2",
+      "art-21",
+      "Artículo 21. Detención y fondeo."
     ]
   ],
   "foliaran": [
@@ -67475,6 +67889,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title6",
       "art-75",
       "Artículo 75. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-66",
+      "Artículo 66. Tasa por reserva del dominio público radio"
     ]
   ],
   "formalizarlos": [
@@ -67631,6 +68051,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-11",
       "Artículo 11. Proyecto de extracción."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-88",
+      "Artículo 88. Documentos a aportar con el proyecto básic"
     ]
   ],
   "fonas": [
@@ -67671,6 +68097,24 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-17",
       "Artículo 17. Entrega de los desechos de buques."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title2",
+      "art-43",
+      "Artículo 43. Ejercicio de la jurisdicción civil."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-58",
+      "Artículo 58. Artefacto naval."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-217",
+      "Artículo 217. Muelle o lugar de carga."
     ]
   ],
   "fosos": [
@@ -68021,6 +68465,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-390",
+      "Artículo 390. Prohibición de navegación."
     ]
   ],
   "fosfuro": [
@@ -68227,6 +68677,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-41",
       "Artículo 41. Elecciones."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-167",
+      "Artículo 167. Procedimiento para la declaración de la c"
     ]
   ],
   "foliacion": [
@@ -68385,6 +68841,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title5",
       "art-41",
       "Artículo 41. La inscripción como demandantes de empleo "
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-118",
+      "Artículo 118. Forma, adquisición de la propiedad y efic"
     ]
   ],
   "fonacion": [
@@ -68643,6 +69105,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-8275",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "fonograma": [
@@ -69349,6 +69817,14 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-7",
       "Artículo 7. Instalación de despachos."
+    ]
+  ],
+  "fondea": [
+    [
+      "BOE-A-2014-7877",
+      "title9",
+      "art-440",
+      "Artículo 440. Comienzo y fin de la cobertura en el segu"
     ]
   ]
 };

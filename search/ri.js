@@ -235,6 +235,120 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-14",
       "Artículo 14. Protección y mejora del dominio público hi"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title2",
+      "art-2",
+      "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title3",
+      "art-3",
+      "Artículo 3. Bienes de dominio público marítimo-terrestr"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title3",
+      "art-5",
+      "Artículo 5. Bienes de dominio público marítimo-terrestr"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title3",
+      "art-9",
+      "Artículo 9. Obras de defensa."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title3",
+      "art-12",
+      "Artículo 12. Continuidad del dominio público marítimo-t"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title3",
+      "art-18",
+      "Artículo 18. Determinación del límite del dominio públi"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title3",
+      "art-26",
+      "Artículo 26. Aprobación del deslinde."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title3",
+      "art-35",
+      "Artículo 35. Descripción registral de las fincas que in"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title4",
+      "art-44",
+      "Artículo 44. Extensión de la zona de servidumbre de pro"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title4",
+      "art-50",
+      "Artículo 50. Informe previo de Ministerio de Agricultur"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title4",
+      "art-52",
+      "Artículo 52. Extensión y régimen de la servidumbre de t"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title4",
+      "art-59",
+      "Artículo 59. Extensión y régimen de la zona de influenc"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-60",
+      "Artículo 60. Utilización del dominio público marítimo-t"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-69",
+      "Artículo 69. Ocupaciones en los tramos urbanos de las p"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-95",
+      "Artículo 95. Localización de los paseos marítimos."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-96",
+      "Artículo 96. Instalaciones de tratamiento de aguas resi"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-115",
+      "Artículo 115. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title8",
+      "art-227",
+      "Artículo 227. Tramitación del planeamiento territorial "
     ]
   ],
   "rias": [
@@ -303,6 +417,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
       "Artículo único. Modificación de la Ley 21/2013, de 9 de"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title3",
+      "art-3",
+      "Artículo 3. Bienes de dominio público marítimo-terrestr"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title3",
+      "art-6",
+      "Artículo 6. Disposiciones adicionales sobre los bienes "
     ]
   ],
   "ria": [
@@ -455,6 +581,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title6",
       "art-78",
       "Artículo 78. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-69",
+      "Artículo 69. Coeficientes correctores de aplicación a l"
     ]
   ],
   "rios": [
@@ -1165,6 +1297,36 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-10",
       "Artículo 10. Elementos de calidad para la clasificación"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title3",
+      "art-3",
+      "Artículo 3. Bienes de dominio público marítimo-terrestr"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title3",
+      "art-6",
+      "Artículo 6. Disposiciones adicionales sobre los bienes "
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title3",
+      "art-7",
+      "Artículo 7. Islas."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title4",
+      "art-44",
+      "Artículo 44. Extensión de la zona de servidumbre de pro"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "riesgo": [
@@ -3939,6 +4101,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-8",
       "Artículo 8. Convocatoria, instrucción, resolución y pag"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title1",
+      "art-13",
+      "Artículo 13. De la Seguridad Social."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-127",
+      "Artículo 127. Condiciones de la autorización de extracc"
     ]
   ],
   "rigen": [
@@ -8071,6 +8245,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-5",
       "Artículo 5. Obligación de registrar las operaciones de "
+    ],
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-66",
+      "Artículo 66. Bases imponibles, tipos de gravamen y cuot"
+    ],
+    [
+      "BOE-A-2014-9336",
+      "title1",
+      "art-3",
+      "Artículo 3. Valores mensuales de los consumos de refere"
     ]
   ],
   "rigiendo": [
@@ -9661,6 +9847,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title2",
+      "art-5",
+      "Artículo 5. Aplicación a buques nacionales."
     ]
   ],
   "rigurosos": [
@@ -11667,6 +11859,24 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-5",
       "Artículo 5. Amortización de Notarías."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-66",
+      "Artículo 66. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title7",
+      "art-72",
+      "Artículo 72. Régimen jurídico y saldos deudores."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title7",
+      "art-86",
+      "Artículo 86. Liquidación definitiva."
     ]
   ],
   "rico": [
@@ -12737,6 +12947,30 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-11",
       "Artículo 11. Aplicación de medidas restrictivas de la n"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title2",
+      "art-33",
+      "Artículo 33. Obligación de notificar actos de contamina"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title2",
+      "art-34",
+      "Artículo 34. Colaboración internacional."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-79",
+      "Artículo 79. Certificado de Matrícula."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title4",
+      "art-174",
+      "Artículo 174. Deber de obediencia a los buques de Estad"
     ]
   ],
   "risk": [

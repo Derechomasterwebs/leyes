@@ -205,6 +205,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-6",
       "Artículo 6. Requisitos de los concesionarios e instalac"
+    ],
+    [
+      "BOE-A-2014-9337",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "frecuencias": [
@@ -1023,6 +1029,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-4",
       "Artículo 4. Definición de los programas de seguimiento."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-66",
+      "Artículo 66. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title1",
+      "art-8",
+      "Artículo 8. Personal de radiocomunicaciones y servicios"
     ]
   ],
   "frente": [
@@ -2299,6 +2317,42 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación del título VI de la Ley 34/199"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title4",
+      "art-52",
+      "Artículo 52. Extensión y régimen de la servidumbre de t"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-70",
+      "Artículo 70. Instalaciones destinadas a actividades dep"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-73",
+      "Artículo 73. Usos prohibidos en zonas de baño."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-74",
+      "Artículo 74. Normas generales para la ocupación de las "
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-88",
+      "Artículo 88. Documentos a aportar con el proyecto básic"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-53",
+      "Artículo 53. Modificación de la Ley 21/2003, de 7 de ju"
     ]
   ],
   "fresco": [
@@ -5871,6 +5925,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title10",
       "art-56",
       "Artículo 56. La oficina de asignación de recogidas de R"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title9",
+      "art-425",
+      "Artículo 425. Pago de la prima."
     ]
   ],
   "fraccionada": [
@@ -6005,6 +6065,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "articulo-unico-concesion-por-las-delegaciones-de-economia-y-",
       "Artículo único. Concesión por las Delegaciones de Econo"
+    ],
+    [
+      "BOE-A-2015-2293",
+      "title7",
+      "art-12",
+      "Artículo 12. Conservación de la información alimentaria"
     ]
   ],
   "fraccionaria": [
@@ -6811,6 +6877,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-31",
       "Artículo 31. Acceso a instalaciones y locales."
+    ],
+    [
+      "BOE-A-2014-13248",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-19-1994-de-6-de-julio-",
+      "Artículo único. Modificación de la Ley 19/1994, de 6 de"
     ]
   ],
   "fronterizos": [
@@ -7181,6 +7253,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-19",
       "Artículo 19. Refuerzo del control y la capacidad sancio"
+    ],
+    [
+      "BOE-A-2014-13517",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del texto refundido de la Ley "
     ]
   ],
   "fraudes": [
@@ -8453,6 +8531,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-34",
       "Artículo 34. Comisión Operativa Autonómica de la Inspec"
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title2",
+      "art-21",
+      "Artículo 21. Marcas en la obra muerta del buque."
     ]
   ],
   "fraccionadas": [
@@ -9903,6 +9987,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-13",
       "Artículo 13. Promoción de la eficiencia energética en l"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title3",
+      "art-80",
+      "Artículo 80. Infracciones en materia de auditorías ener"
     ]
   ],
   "fronteriza": [
@@ -12229,6 +12319,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-7",
       "Artículo 7. Incompatibilidad con otras ayudas."
+    ],
+    [
+      "BOE-A-2015-2293",
+      "title3",
+      "art-5",
+      "Artículo 5. Requisitos de la información alimentaria ob"
     ]
   ],
   "franqueados": [
@@ -13407,6 +13503,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title3",
+      "art-40",
+      "Artículo 40. Transmisión de una orden europea de detenc"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-17",
+      "Artículo 17. Gestión directa de los aeropuertos de inte"
     ]
   ],
   "fronterizo": [
@@ -13861,6 +13969,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "articulo-cuarto-modificacion-del-reglamento-de-la-ley-organi",
       "Artículo cuarto. Modificación del Reglamento de la Ley "
+    ],
+    [
+      "BOE-A-2014-13517",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2014-13359",
+      "title6",
+      "art-22",
+      "Artículo 22. Clasificación de las infracciones."
     ]
   ],
   "fronterizas": [
@@ -14429,6 +14549,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-15",
       "Artículo 15. Obligaciones de los beneficiarios."
+    ],
+    [
+      "BOE-A-2014-8061",
+      "title1",
+      "art-3",
+      "Artículo 3. Emisión de la tarjeta de movimiento equina."
     ]
   ],
   "fraccionados": [
@@ -14989,6 +15115,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-8",
       "Artículo 8. Convocatoria, instrucción, resolución y pag"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title7",
+      "art-73",
+      "Artículo 73. Cesión de rendimientos recaudatorios del I"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title7",
+      "art-81",
+      "Artículo 81. Cesión de rendimientos recaudatorios del I"
     ]
   ],
   "frustrado": [
@@ -15467,6 +15605,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-19",
       "Artículo 19. Liquidación y pago."
+    ],
+    [
+      "BOE-A-2014-8494",
+      "title1",
+      "art-15",
+      "Artículo 15. Pago de las ayudas."
     ]
   ],
   "franjas": [
@@ -15703,6 +15847,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-14",
       "Artículo 14. Calles de rodaje."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-53",
+      "Artículo 53. Modificación de la Ley 21/2003, de 7 de ju"
     ]
   ],
   "frustrar": [
@@ -18123,6 +18273,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-21",
       "Artículo 21. Funciones del Operador del Mercado."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-33",
+      "Artículo 33. Determinación del ingreso máximo anual por"
     ]
   ],
   "fracturacion": [
@@ -21171,6 +21327,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title2",
+      "art-21",
+      "Artículo 21. Marcas en la obra muerta del buque."
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title2",
+      "art-45",
+      "Artículo 45. Otros documentos a bordo."
     ]
   ],
   "fraccione": [
@@ -21413,6 +21581,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
       "Artículo único. Modificación de la Ley de Enjuiciamient"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title2",
+      "art-22",
+      "Artículo 22. Notificación del reconocimiento y la ejecu"
     ]
   ],
   "frecuenciales": [
@@ -21663,6 +21837,22 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-31",
       "Artículo 31. Tratamiento especifico de RAEE."
+    ]
+  ],
+  "frecuenta": [
+    [
+      "BOE-A-2014-12029",
+      "title7",
+      "art-130",
+      "Artículo 130. Orden europea de protección."
+    ]
+  ],
+  "frustre": [
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-213",
+      "Artículo 213. Características del buque."
     ]
   ]
 };

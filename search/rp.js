@@ -127,6 +127,18 @@ window.BOE_SEARCH_SHARDS["rp"] = {
       "title7",
       "art-94",
       "Artículo 94. Cesión de la recaudación líquida del Impue"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title7",
+      "art-74",
+      "Artículo 74. Cesión de la recaudación líquida del Impue"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title7",
+      "art-82",
+      "Artículo 82. Cesión de la recaudación líquida del Impue"
     ]
   ],
   "rpiiee": [
@@ -369,6 +381,30 @@ window.BOE_SEARCH_SHARDS["rp"] = {
       "title7",
       "art-96",
       "Artículo 96. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title7",
+      "art-75",
+      "Artículo 75. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title7",
+      "art-76",
+      "Artículo 76. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title7",
+      "art-83",
+      "Artículo 83. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title7",
+      "art-84",
+      "Artículo 84. Cesión de la recaudación líquida por Impue"
     ]
   ],
   "rpm": [
@@ -461,6 +497,12 @@ window.BOE_SEARCH_SHARDS["rp"] = {
       "title7",
       "art-91",
       "Artículo 91. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title7",
+      "art-79",
+      "Artículo 79. Participación de los municipios en los tri"
     ]
   ],
   "rpcpge": [

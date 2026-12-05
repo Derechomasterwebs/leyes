@@ -2153,6 +2153,60 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title5",
       "art-28",
       "Artículo 28. Modificación de las condiciones de segurid"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-19",
+      "Artículo 19. Definiciones en el ámbito aeroportuario."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-22",
+      "Artículo 22. Garantías para el mantenimiento de la red "
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-29",
+      "Artículo 29. Contenido del Documento de Regulación Aero"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-35",
+      "Artículo 35. Información suministrada."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-42",
+      "Artículo 42. Procedimiento sancionador y responsabilida"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-43",
+      "Artículo 43. Infracciones."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-48",
+      "Artículo 48. Modificación de los anexos."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-52",
+      "Artículo 52. Modificación de la ley 13/1996, de 30 de d"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-53",
+      "Artículo 53. Modificación de la Ley 21/2003, de 7 de ju"
     ]
   ],
   "aereas": [
@@ -2911,6 +2965,84 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-2014-9484",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2014-9484",
+      "title1",
+      "art-3",
+      "Artículo 3. Aprobación de las normas en materia de luch"
+    ],
+    [
+      "BOE-A-2014-9484",
+      "title1",
+      "art-4",
+      "Artículo 4. Normas aplicables a las actividades de adua"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-19",
+      "Artículo 19. Definiciones en el ámbito aeroportuario."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-20",
+      "Artículo 20. Competencias, deber de colaboración y fina"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-24",
+      "Artículo 24. Propuesta de Aena, S.A., de Documento de R"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-35",
+      "Artículo 35. Información suministrada."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-39",
+      "Artículo 39. Recursos de las compañías aéreas frente a "
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-43",
+      "Artículo 43. Infracciones."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-46",
+      "Artículo 46. Información a las autoridades administrati"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-50",
+      "Artículo 50. Operación de aeronaves civiles pilotadas p"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-51",
+      "Artículo 51. Modificación de la Ley 48/1960, de 21 de j"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-53",
+      "Artículo 53. Modificación de la Ley 21/2003, de 7 de ju"
     ]
   ],
   "aeronaves": [
@@ -4631,6 +4763,90 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title6",
       "art-80",
       "Artículo 80. Prestaciones patrimoniales de carácter púb"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-67",
+      "Artículo 67. Tasa de aproximación."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-17",
+      "Artículo 17. Gestión directa de los aeropuertos de inte"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-19",
+      "Artículo 19. Definiciones en el ámbito aeroportuario."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-22",
+      "Artículo 22. Garantías para el mantenimiento de la red "
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-25",
+      "Artículo 25. Elaboración y propuesta de aprobación del "
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-29",
+      "Artículo 29. Contenido del Documento de Regulación Aero"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-32",
+      "Artículo 32. Régimen de las tarifas aeroportuarias."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-35",
+      "Artículo 35. Información suministrada."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-36",
+      "Artículo 36. Acuerdos sobre el nivel de servicio y serv"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-41",
+      "Artículo 41. Acceso a la información."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-50",
+      "Artículo 50. Operación de aeronaves civiles pilotadas p"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-52",
+      "Artículo 52. Modificación de la ley 13/1996, de 30 de d"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-53",
+      "Artículo 53. Modificación de la Ley 21/2003, de 7 de ju"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-54",
+      "Artículo 54. Modificación del Real Decreto-ley 13/2010,"
     ]
   ],
   "aeroportuarios": [
@@ -4975,6 +5191,78 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-16",
+      "Artículo 16. Finalidad y objeto."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-17",
+      "Artículo 17. Gestión directa de los aeropuertos de inte"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-19",
+      "Artículo 19. Definiciones en el ámbito aeroportuario."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-21",
+      "Artículo 21. Servicio de interés económico general."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-23",
+      "Artículo 23. Documento de Regulación Aeroportuaria."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-29",
+      "Artículo 29. Contenido del Documento de Regulación Aero"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-30",
+      "Artículo 30. Servicios aeroportuarios básicos."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-32",
+      "Artículo 32. Régimen de las tarifas aeroportuarias."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-35",
+      "Artículo 35. Información suministrada."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-47",
+      "Artículo 47. Medidas compensatorias en materia de calid"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-49",
+      "Artículo 49. Incentivos comerciales."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-53",
+      "Artículo 53. Modificación de la Ley 21/2003, de 7 de ju"
     ]
   ],
   "aeroportuarias": [
@@ -5373,6 +5661,150 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title3",
       "art-20",
       "Artículo 20. Oferta de Empleo Público u otro instrument"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-16",
+      "Artículo 16. Finalidad y objeto."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-17",
+      "Artículo 17. Gestión directa de los aeropuertos de inte"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-19",
+      "Artículo 19. Definiciones en el ámbito aeroportuario."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-20",
+      "Artículo 20. Competencias, deber de colaboración y fina"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-21",
+      "Artículo 21. Servicio de interés económico general."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-22",
+      "Artículo 22. Garantías para el mantenimiento de la red "
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-23",
+      "Artículo 23. Documento de Regulación Aeroportuaria."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-29",
+      "Artículo 29. Contenido del Documento de Regulación Aero"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-31",
+      "Artículo 31. Supervisión y seguimiento del Documento de"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-32",
+      "Artículo 32. Régimen de las tarifas aeroportuarias."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-34",
+      "Artículo 34. Establecimiento de las tarifas aeroportuar"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-35",
+      "Artículo 35. Información suministrada."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-36",
+      "Artículo 36. Acuerdos sobre el nivel de servicio y serv"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-37",
+      "Artículo 37. Supervisión del procedimiento de transpare"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-38",
+      "Artículo 38. Supervisión de las tarifas aeroportuarias "
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-39",
+      "Artículo 39. Recursos de las compañías aéreas frente a "
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-40",
+      "Artículo 40. Plazo para resolver y decisión provisional"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-41",
+      "Artículo 41. Acceso a la información."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-43",
+      "Artículo 43. Infracciones."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-45",
+      "Artículo 45. Transparencia, consulta y supervisión en r"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-51",
+      "Artículo 51. Modificación de la Ley 48/1960, de 21 de j"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-52",
+      "Artículo 52. Modificación de la ley 13/1996, de 30 de d"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-53",
+      "Artículo 53. Modificación de la Ley 21/2003, de 7 de ju"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-55",
+      "Artículo 55. Modificación de la Ley 3/2013, de 4 de jun"
     ]
   ],
   "aespj": [
@@ -6699,6 +7131,150 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title6",
       "art-68",
       "Artículo 68. Exenciones de las prestaciones de servicio"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-16",
+      "Artículo 16. Finalidad y objeto."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-17",
+      "Artículo 17. Gestión directa de los aeropuertos de inte"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-19",
+      "Artículo 19. Definiciones en el ámbito aeroportuario."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-20",
+      "Artículo 20. Competencias, deber de colaboración y fina"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-23",
+      "Artículo 23. Documento de Regulación Aeroportuaria."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-24",
+      "Artículo 24. Propuesta de Aena, S.A., de Documento de R"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-25",
+      "Artículo 25. Elaboración y propuesta de aprobación del "
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-26",
+      "Artículo 26. Aprobación del Documento de Regulación Aer"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-27",
+      "Artículo 27. Modificación del Documento de Regulación A"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-29",
+      "Artículo 29. Contenido del Documento de Regulación Aero"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-31",
+      "Artículo 31. Supervisión y seguimiento del Documento de"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-32",
+      "Artículo 32. Régimen de las tarifas aeroportuarias."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-33",
+      "Artículo 33. Determinación del ingreso máximo anual por"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-34",
+      "Artículo 34. Establecimiento de las tarifas aeroportuar"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-35",
+      "Artículo 35. Información suministrada."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-36",
+      "Artículo 36. Acuerdos sobre el nivel de servicio y serv"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-42",
+      "Artículo 42. Procedimiento sancionador y responsabilida"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-43",
+      "Artículo 43. Infracciones."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-48",
+      "Artículo 48. Modificación de los anexos."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-49",
+      "Artículo 49. Incentivos comerciales."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-52",
+      "Artículo 52. Modificación de la ley 13/1996, de 30 de d"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-53",
+      "Artículo 53. Modificación de la Ley 21/2003, de 7 de ju"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-54",
+      "Artículo 54. Modificación del Real Decreto-ley 13/2010,"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-55",
+      "Artículo 55. Modificación de la Ley 3/2013, de 4 de jun"
     ]
   ],
   "aeronave": [
@@ -8269,6 +8845,36 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-general-de-la-ley",
       "Artículo único. Modificación del Reglamento general de "
+    ],
+    [
+      "BOE-A-2014-13248",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-19-1994-de-6-de-julio-",
+      "Artículo único. Modificación de la Ley 19/1994, de 6 de"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-71",
+      "Artículo 71. Tendidos aéreos en las playas."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-19",
+      "Artículo 19. Definiciones en el ámbito aeroportuario."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-50",
+      "Artículo 50. Operación de aeronaves civiles pilotadas p"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-53",
+      "Artículo 53. Modificación de la Ley 21/2003, de 7 de ju"
     ]
   ],
   "aeronautica": [
@@ -8859,6 +9465,18 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title6",
       "art-24",
       "Artículo 24. Aprobación de las modificaciones menores d"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-50",
+      "Artículo 50. Operación de aeronaves civiles pilotadas p"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-53",
+      "Artículo 53. Modificación de la Ley 21/2003, de 7 de ju"
     ]
   ],
   "aerodromo": [
@@ -9287,6 +9905,24 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title6",
       "art-31",
       "Artículo 31. Publicación de Información Aeronáutica."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-29",
+      "Artículo 29. Contenido del Documento de Regulación Aero"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-50",
+      "Artículo 50. Operación de aeronaves civiles pilotadas p"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-53",
+      "Artículo 53. Modificación de la Ley 21/2003, de 7 de ju"
     ]
   ],
   "aerodromos": [
@@ -9865,6 +10501,30 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-17",
+      "Artículo 17. Gestión directa de los aeropuertos de inte"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-50",
+      "Artículo 50. Operación de aeronaves civiles pilotadas p"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-51",
+      "Artículo 51. Modificación de la Ley 48/1960, de 21 de j"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-53",
+      "Artículo 53. Modificación de la Ley 21/2003, de 7 de ju"
     ]
   ],
   "aesa": [
@@ -10481,6 +11141,18 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-51",
+      "Artículo 51. Modificación de la Ley 48/1960, de 21 de j"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-53",
+      "Artículo 53. Modificación de la Ley 21/2003, de 7 de ju"
     ]
   ],
   "aeroespaciales": [
@@ -11041,6 +11713,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title2",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title5",
+      "art-49",
+      "Artículo 49. Operaciones de crédito autorizadas a organ"
     ]
   ],
   "aerotermica": [
@@ -11935,6 +12613,192 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title6",
       "art-80",
       "Artículo 80. Prestaciones patrimoniales de carácter púb"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-67",
+      "Artículo 67. Tasa de aproximación."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-71",
+      "Artículo 71. Prestaciones patrimoniales de carácter púb"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-16",
+      "Artículo 16. Finalidad y objeto."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-17",
+      "Artículo 17. Gestión directa de los aeropuertos de inte"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-18",
+      "Artículo 18. Cambio de denominación."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-19",
+      "Artículo 19. Definiciones en el ámbito aeroportuario."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-20",
+      "Artículo 20. Competencias, deber de colaboración y fina"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-21",
+      "Artículo 21. Servicio de interés económico general."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-22",
+      "Artículo 22. Garantías para el mantenimiento de la red "
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-23",
+      "Artículo 23. Documento de Regulación Aeroportuaria."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-24",
+      "Artículo 24. Propuesta de Aena, S.A., de Documento de R"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-25",
+      "Artículo 25. Elaboración y propuesta de aprobación del "
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-26",
+      "Artículo 26. Aprobación del Documento de Regulación Aer"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-27",
+      "Artículo 27. Modificación del Documento de Regulación A"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-29",
+      "Artículo 29. Contenido del Documento de Regulación Aero"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-31",
+      "Artículo 31. Supervisión y seguimiento del Documento de"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-32",
+      "Artículo 32. Régimen de las tarifas aeroportuarias."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-33",
+      "Artículo 33. Determinación del ingreso máximo anual por"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-34",
+      "Artículo 34. Establecimiento de las tarifas aeroportuar"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-35",
+      "Artículo 35. Información suministrada."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-36",
+      "Artículo 36. Acuerdos sobre el nivel de servicio y serv"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-37",
+      "Artículo 37. Supervisión del procedimiento de transpare"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-39",
+      "Artículo 39. Recursos de las compañías aéreas frente a "
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-40",
+      "Artículo 40. Plazo para resolver y decisión provisional"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-42",
+      "Artículo 42. Procedimiento sancionador y responsabilida"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-43",
+      "Artículo 43. Infracciones."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-46",
+      "Artículo 46. Información a las autoridades administrati"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-48",
+      "Artículo 48. Modificación de los anexos."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-49",
+      "Artículo 49. Incentivos comerciales."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-54",
+      "Artículo 54. Modificación del Real Decreto-ley 13/2010,"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-55",
+      "Artículo 55. Modificación de la Ley 3/2013, de 4 de jun"
     ]
   ],
   "aede": [
@@ -12735,6 +13599,42 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title8",
       "art-34",
       "Artículo 34. Requisitos para la expedición de un certif"
+    ],
+    [
+      "BOE-A-2014-9484",
+      "title1",
+      "art-3",
+      "Artículo 3. Aprobación de las normas en materia de luch"
+    ],
+    [
+      "BOE-A-2014-9484",
+      "title1",
+      "art-4",
+      "Artículo 4. Normas aplicables a las actividades de adua"
+    ],
+    [
+      "BOE-A-2014-9484",
+      "title1",
+      "art-5",
+      "Artículo 5. Competencias de la Agencia Estatal de Segur"
+    ],
+    [
+      "BOE-A-2014-9484",
+      "title1",
+      "art-8",
+      "Artículo 8. Vinculación al Programa Estatal de Segurida"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-17",
+      "Artículo 17. Gestión directa de los aeropuertos de inte"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-53",
+      "Artículo 53. Modificación de la Ley 21/2003, de 7 de ju"
     ]
   ],
   "aeronautico": [
@@ -13235,6 +14135,24 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title11",
       "art-50",
       "Artículo 50. Aprobación de reparaciones."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-66",
+      "Artículo 66. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-50",
+      "Artículo 50. Operación de aeronaves civiles pilotadas p"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-53",
+      "Artículo 53. Modificación de la Ley 21/2003, de 7 de ju"
     ]
   ],
   "aeronavegabilidad": [
@@ -13789,6 +14707,42 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title11",
       "art-50",
       "Artículo 50. Aprobación de reparaciones."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-67",
+      "Artículo 67. Tasa de aproximación."
+    ],
+    [
+      "BOE-A-2014-9484",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2014-9484",
+      "title1",
+      "art-3",
+      "Artículo 3. Aprobación de las normas en materia de luch"
+    ],
+    [
+      "BOE-A-2014-9484",
+      "title1",
+      "art-4",
+      "Artículo 4. Normas aplicables a las actividades de adua"
+    ],
+    [
+      "BOE-A-2014-9484",
+      "title1",
+      "art-5",
+      "Artículo 5. Competencias de la Agencia Estatal de Segur"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-50",
+      "Artículo 50. Operación de aeronaves civiles pilotadas p"
     ]
   ],
   "aeroclubes": [
@@ -13800,6 +14754,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
     ],
     [
       "BOE-A-2014-10517",
+      "title2",
+      "art-53",
+      "Artículo 53. Modificación de la Ley 21/2003, de 7 de ju"
+    ],
+    [
+      "BOE-A-2014-7064",
       "title2",
       "art-53",
       "Artículo 53. Modificación de la Ley 21/2003, de 7 de ju"
@@ -13995,6 +14955,78 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-20",
       "Artículo 20. Secretaría General Técnica."
+    ],
+    [
+      "BOE-A-2015-850",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2015-850",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza."
+    ],
+    [
+      "BOE-A-2015-850",
+      "title1",
+      "art-3",
+      "Artículo 3. Sujetos."
+    ],
+    [
+      "BOE-A-2015-850",
+      "title1",
+      "art-4",
+      "Artículo 4. Presentación de la solicitud."
+    ],
+    [
+      "BOE-A-2015-850",
+      "title1",
+      "art-5",
+      "Artículo 5. Informes."
+    ],
+    [
+      "BOE-A-2015-850",
+      "title1",
+      "art-7",
+      "Artículo 7. Resolución."
+    ],
+    [
+      "BOE-A-2015-850",
+      "title1",
+      "art-8",
+      "Artículo 8. Registro de AECT."
+    ],
+    [
+      "BOE-A-2015-850",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación del convenio y de los estatuto"
+    ],
+    [
+      "BOE-A-2015-850",
+      "title1",
+      "art-10",
+      "Artículo 10. Publicación."
+    ],
+    [
+      "BOE-A-2015-850",
+      "title1",
+      "art-11",
+      "Artículo 11. Control de la gestión de fondos públicos."
+    ],
+    [
+      "BOE-A-2015-850",
+      "title1",
+      "art-12",
+      "Artículo 12. Supervisión de la actividad de la AECT."
+    ],
+    [
+      "BOE-A-2015-850",
+      "title1",
+      "art-13",
+      "Artículo 13. Disolución."
     ]
   ],
   "aee": [
@@ -15403,6 +16435,30 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title2",
       "art-4",
       "Artículo 4. Método de toma de muestras y compra de prod"
+    ],
+    [
+      "BOE-A-2014-12561",
+      "title1",
+      "art-3",
+      "Artículo 3. Autoridades competentes."
+    ],
+    [
+      "BOE-A-2014-12561",
+      "title2",
+      "art-5",
+      "Artículo 5. Tramitación de los procedimientos comunitar"
+    ],
+    [
+      "BOE-A-2014-12561",
+      "title2",
+      "art-10",
+      "Artículo 10. Determinación del límite máximo de residuo"
+    ],
+    [
+      "BOE-A-2014-12561",
+      "title3",
+      "art-13",
+      "Artículo 13. Autorización de organismos y financiación "
     ]
   ],
   "aem": [
@@ -15697,6 +16753,14 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title4",
       "art-10",
       "Artículo 10. Certificado técnico."
+    ]
+  ],
+  "aefn": [
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-46",
+      "Artículo 46. Cuotas."
     ]
   ]
 };

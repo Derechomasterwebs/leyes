@@ -7591,6 +7591,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title5",
       "art-39",
       "Artículo 39. Sanciones."
+    ],
+    [
+      "BOE-A-2014-13621",
+      "title4",
+      "art-18",
+      "Artículo 18. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title4",
+      "art-43",
+      "Artículo 43. Limitación del importe de la revalorizació"
     ]
   ],
   "guie": [
@@ -10395,6 +10407,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-9",
       "Artículo 9. Utilización del título de Académico y encar"
+    ],
+    [
+      "BOE-A-2014-10874",
+      "title3",
+      "art-15",
+      "Artículo 15. Funciones de la Presidencia del Consejo Ge"
     ]
   ],
   "guardias": [
@@ -12659,6 +12677,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title5",
       "art-23",
       "Artículo 23. Relaciones con las Delegaciones del Gobier"
+    ],
+    [
+      "BOE-A-2014-9336",
+      "title1",
+      "art-1",
+      "Artículo 1. Reglas de explotación del trasvase Tajo-Seg"
+    ],
+    [
+      "BOE-A-2014-9336",
+      "title1",
+      "art-3",
+      "Artículo 3. Valores mensuales de los consumos de refere"
     ]
   ],
   "guadalquivir": [
@@ -13265,6 +13295,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title4",
       "art-82",
       "Artículo 82 (1) ."
+    ],
+    [
+      "BOE-A-2014-9484",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2014-9484",
+      "title1",
+      "art-4",
+      "Artículo 4. Normas aplicables a las actividades de adua"
     ]
   ],
   "guinea": [
@@ -13327,6 +13369,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-6",
       "Artículo 6. Pruebas relativas al grado de integración e"
+    ],
+    [
+      "BOE-A-2014-13248",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-19-1994-de-6-de-julio-",
+      "Artículo único. Modificación de la Ley 19/1994, de 6 de"
     ]
   ],
   "gula": [
@@ -13717,6 +13765,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title4",
       "art-37",
       "Artículo 37. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title4",
+      "art-38",
+      "Artículo 38. Determinación inicial de las pensiones del"
     ]
   ],
   "guardase": [
@@ -14075,6 +14129,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-65",
       "Artículo 65. Beneficiarios y requisitos."
+    ],
+    [
+      "BOE-A-2014-9336",
+      "title1",
+      "art-3",
+      "Artículo 3. Valores mensuales de los consumos de refere"
     ]
   ],
   "guiraos": [
@@ -14707,6 +14767,22 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-5",
       "Artículo 5. Amortización de Notarías."
+    ]
+  ],
+  "guijarros": [
+    [
+      "BOE-A-2014-10345",
+      "title3",
+      "art-3",
+      "Artículo 3. Bienes de dominio público marítimo-terrestr"
+    ]
+  ],
+  "guilloche": [
+    [
+      "BOE-A-2014-8061",
+      "title1",
+      "art-7",
+      "Artículo 7. Diseño y personalización gráfica."
     ]
   ]
 };

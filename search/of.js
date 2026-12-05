@@ -10035,6 +10035,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-9",
       "Artículo 9. Garantía de actividad."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title4",
+      "art-117",
+      "Artículo 117. Modificación de la Ley 56/2003, de 16 de "
     ]
   ],
   "oficina": [
@@ -11719,6 +11725,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-2293",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "ofertan": [
@@ -12457,6 +12469,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title7",
       "art-104",
       "Artículo 104. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title7",
+      "art-92",
+      "Artículo 92. Subvenciones a las Entidades locales por s"
+    ],
+    [
+      "BOE-A-2014-13249",
+      "title1",
+      "art-3",
+      "Artículo 3. Obligaciones de activación."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-152",
+      "Artículo 152. Tramitación de las solicitudes de autoriz"
     ]
   ],
   "ofertada": [
@@ -12633,6 +12663,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-55",
       "Artículo 55. Retribución anual."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title4",
+      "art-105",
+      "Artículo 105. Requisitos y proceso de atención."
     ]
   ],
   "ofertar": [
@@ -13585,6 +13621,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2014-13621",
+      "title1",
+      "art-4",
+      "Artículo 4. Coordinación."
     ]
   ],
   "ofensas": [
@@ -15031,6 +15073,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "articulo-septimo-modificacion-de-la-ley-15-2015-de-2-de-juli",
       "Artículo séptimo. Modificación de la Ley 15/2015, de 2 "
+    ],
+    [
+      "BOE-A-2014-13249",
+      "title1",
+      "art-3",
+      "Artículo 3. Obligaciones de activación."
+    ],
+    [
+      "BOE-A-2014-13249",
+      "title1",
+      "art-5",
+      "Artículo 5. Baja y reincorporación al programa y a la a"
+    ],
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-25",
+      "Artículo 25. Base imponible."
     ]
   ],
   "ofrecen": [
@@ -15657,6 +15717,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-54-2007-de-28-de-dic",
       "Artículo tercero. Modificación de la Ley 54/2007, de 28"
+    ],
+    [
+      "BOE-A-2015-2293",
+      "title3",
+      "art-6",
+      "Artículo 6. Disponibilidad y colocación."
     ]
   ],
   "oferentes": [
@@ -16279,6 +16345,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones de comercialización conjunta de"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title11",
+      "art-223",
+      "Artículo 223. Ejecución de una orden europea de investi"
     ]
   ],
   "ofertado": [
@@ -17525,6 +17597,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-16",
       "Artículo 16. Separación y exclusión de socios."
+    ],
+    [
+      "BOE-A-2014-13621",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2014-9336",
+      "title1",
+      "art-3",
+      "Artículo 3. Valores mensuales de los consumos de refere"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title4",
+      "art-95",
+      "Artículo 95. Conjunto de datos."
     ]
   ],
   "oficinales": [
@@ -17769,6 +17859,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-20",
       "Artículo 20. Oferta de Empleo Público u otro instrument"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title3",
+      "art-21",
+      "Artículo 21. Oferta de Empleo Público u otro instrument"
     ]
   ],
   "ofendida": [
@@ -18729,6 +18825,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-36",
       "Artículo 36. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title4",
+      "art-106",
+      "Artículo 106. Medidas y acciones."
     ]
   ],
   "ofimaticos": [
@@ -19585,6 +19687,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title10",
       "art-62",
       "Artículo 62. Plan de ejecución de los trabajos en benef"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-156",
+      "Artículo 156. Procedimiento de otorgamiento de autoriza"
     ]
   ],
   "ofrecerles": [

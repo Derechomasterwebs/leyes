@@ -787,6 +787,18 @@ window.BOE_SEARCH_SHARDS["iv"] = {
       "title1",
       "art-4",
       "Artículo 4. Actuaciones objeto de subvención."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title7",
+      "art-74",
+      "Artículo 74. Cesión de la recaudación líquida del Impue"
+    ],
+    [
+      "BOE-A-2014-8494",
+      "title1",
+      "art-10",
+      "Artículo 10. Convenios marco de colaboración."
     ]
   ],
   "ive": [

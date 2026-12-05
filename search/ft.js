@@ -24,5 +24,13 @@ window.BOE_SEARCH_SHARDS["ft"] = {
       "art-23",
       "Artículo 23. Dirección General de Fondos Europeos."
     ]
+  ],
+  "ftp": [
+    [
+      "BOE-A-2014-10572",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ]
   ]
 };

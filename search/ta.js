@@ -3705,6 +3705,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-29",
       "Artículo 29. Aspectos generales."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-48",
+      "Artículo 48. Modificación de los anexos."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-55",
+      "Artículo 55. Modificación de la Ley 3/2013, de 4 de jun"
     ]
   ],
   "tarifario": [
@@ -8251,6 +8263,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-46",
       "Artículo 46. Convocatoria y reuniones."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-25",
+      "Artículo 25. Elaboración y propuesta de aprobación del "
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title3",
+      "art-71",
+      "Artículo 71. Cumplimiento de las obligaciones y Certifi"
     ]
   ],
   "tacita": [
@@ -9383,6 +9407,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-19",
       "Artículo 19. Desarrollo de la subasta pública de los bi"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title3",
+      "art-21",
+      "Artículo 21. Procedimiento."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title3",
+      "art-31",
+      "Artículo 31. Rectificación de las situaciones jurídicas"
     ]
   ],
   "tablones": [
@@ -12399,6 +12435,24 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-29",
       "Artículo 29. Aspectos generales."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-43",
+      "Artículo 43. Infracciones."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-55",
+      "Artículo 55. Modificación de la Ley 3/2013, de 4 de jun"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-56",
+      "Artículo 56. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "tardar": [
@@ -14005,6 +14059,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-6",
       "Artículo 6. Comunicación de modificaciones por las Admi"
+    ],
+    [
+      "BOE-A-2014-7684",
+      "title1",
+      "art-2",
+      "Artículo 2. Declaraciones médicas de baja y de confirma"
+    ],
+    [
+      "BOE-A-2014-7684",
+      "title1",
+      "art-8",
+      "Artículo 8. Seguimiento y control de la prestación econ"
     ]
   ],
   "taxonomia": [
@@ -14117,6 +14183,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-22",
       "Artículo 22. Participaciones significativas en el capit"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title2",
+      "art-29",
+      "Artículo 29. Denegación del reconocimiento o ejecución "
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-158",
+      "Artículo 158. Concurso para el otorgamiento de concesio"
     ]
   ],
   "tasadora": [
@@ -15427,6 +15505,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-38",
       "Artículo 38."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title6",
+      "art-327",
+      "Artículo 327. Preeminencia del capitán."
     ]
   ],
   "tasador": [
@@ -15731,6 +15815,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title7",
       "art-154",
       "Artículo 154."
+    ],
+    [
+      "BOE-A-2014-7533",
+      "title2",
+      "art-6",
+      "Artículo 6. Emisión de cédulas de internacionalización."
     ]
   ],
   "tanques": [
@@ -16207,6 +16297,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-14",
       "Artículo 14. Productos negociados en el Mercado Organiz"
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title2",
+      "art-45",
+      "Artículo 45. Otros documentos a bordo."
     ]
   ],
   "tarjetas": [
@@ -16905,6 +17001,36 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-16",
       "Artículo 16. Suspensión temporal y revocación de la aut"
+    ],
+    [
+      "BOE-A-2014-8061",
+      "title1",
+      "art-3",
+      "Artículo 3. Emisión de la tarjeta de movimiento equina."
+    ],
+    [
+      "BOE-A-2014-8061",
+      "title1",
+      "art-5",
+      "Artículo 5. Características físicas."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title1",
+      "art-9",
+      "Artículo 9. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title1",
+      "art-10",
+      "Artículo 10. Definiciones."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title1",
+      "art-11",
+      "Artículo 11. Límites máximos a las tasas de intercambio"
     ]
   ],
   "talones": [
@@ -18007,6 +18133,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title8",
       "art-26",
       "Artículo 26. Tipos de instalaciones."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title4",
+      "art-47",
+      "Artículo 47. Actuaciones sujetas a autorización."
     ]
   ],
   "tampones": [
@@ -18521,6 +18653,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title8",
       "art-115",
       "Artículo 115. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title8",
+      "art-103",
+      "Artículo 103. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "tarjeta": [
@@ -20105,6 +20243,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title8",
       "art-142",
       "Artículo 142. Artículos pirotécnicos de las categorías "
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title4",
+      "art-106",
+      "Artículo 106. Medidas y acciones."
     ]
   ],
   "tableros": [
@@ -20193,6 +20337,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title12",
       "art-157",
       "Artículo 157."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title3",
+      "art-57",
+      "Artículo 57. Modificación de la Ley 34/1998, de 7 de oc"
     ]
   ],
   "taric": [
@@ -21513,6 +21663,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title8",
       "art-3-4",
       "Artículo 3. Vida útil."
+    ],
+    [
+      "BOE-A-2015-1158",
+      "title1",
+      "art-5",
+      "Artículo 5. Soporte documental y personalización."
     ]
   ],
   "tacticos": [
@@ -21859,6 +22015,30 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-7",
       "Artículo 7. Tanteo y retracto."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title4",
+      "art-58",
+      "Artículo 58. Limitaciones sobre los yacimientos de árid"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-142",
+      "Artículo 142. Formalización de la transmisión ínter viv"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title8",
+      "art-220",
+      "Artículo 220. Competencias de la Administración General"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title4",
+      "art-155",
+      "Artículo 155. Derecho de adquisición preferente."
     ]
   ],
   "tangible": [
@@ -22297,6 +22477,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-5",
       "Artículo 5. Amortización de Notarías."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-69",
+      "Artículo 69. Coeficientes correctores de aplicación a l"
     ]
   ],
   "taximetro": [
@@ -22555,6 +22741,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-12",
       "Artículo 12. Plazo de justificación."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title9",
+      "art-426",
+      "Artículo 426. Comunicación del siniestro."
     ]
   ],
   "tacha": [
@@ -23003,6 +23195,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-69",
       "Artículo 69. Obligación de declarar."
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title1",
+      "art-1",
+      "Artículo 1. Reconocimiento mutuo de resoluciones penale"
     ]
   ],
   "tasan": [
@@ -23465,6 +23663,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-4",
       "Artículo 4. Neutralidad frente a la potestad tarifaria "
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-67",
+      "Artículo 67. Tasa de aproximación."
     ]
   ],
   "tarifarios": [
@@ -23605,6 +23809,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "articulo-unico-modificacion-del-real-decreto-216-2014-de-28-",
       "Artículo único. Modificación del Real Decreto 216/2014,"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-25",
+      "Artículo 25. Elaboración y propuesta de aprobación del "
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-27",
+      "Artículo 27. Modificación del Documento de Regulación A"
     ]
   ],
   "taurina": [
@@ -24019,6 +24235,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-86",
       "Artículo 86. Comunicación de accidentes."
+    ],
+    [
+      "BOE-A-2014-8495",
+      "title2",
+      "art-9",
+      "Artículo 9. Cuantificación de las ayudas."
     ]
   ],
   "tallo": [
@@ -24293,6 +24515,24 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-2",
       "Artículo 2. Exención de las exacciones relativas a la d"
+    ],
+    [
+      "BOE-A-2014-9336",
+      "title1",
+      "art-1",
+      "Artículo 1. Reglas de explotación del trasvase Tajo-Seg"
+    ],
+    [
+      "BOE-A-2014-9336",
+      "title1",
+      "art-3",
+      "Artículo 3. Valores mensuales de los consumos de refere"
+    ],
+    [
+      "BOE-A-2014-9336",
+      "title1",
+      "art-4",
+      "Artículo 4. Desembalses de referencia."
     ]
   ],
   "taibilla": [
@@ -24987,6 +25227,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-14",
       "Artículo 14. Productos negociados en el Mercado Organiz"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-295",
+      "Artículo 295. Equipaje."
     ]
   ],
   "tarifacion": [
@@ -25343,6 +25589,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "articulo-primero-modificacion-del-plan-general-de-contabilid",
       "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-2014-13302",
+      "title3",
+      "art-6",
+      "Artículo 6. Riesgos políticos."
     ]
   ],
   "tangones": [
@@ -26311,6 +26563,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title4",
+      "art-165",
+      "Artículo 165. Titulación y certificación obligatoria."
     ]
   ],
   "tachadura": [
@@ -26429,6 +26687,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-37",
       "Artículo 37. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title4",
+      "art-38",
+      "Artículo 38. Determinación inicial de las pensiones del"
     ]
   ],
   "tabulado": [
@@ -26497,6 +26761,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-75",
       "Artículo 75. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-66",
+      "Artículo 66. Tasa por reserva del dominio público radio"
     ]
   ],
   "tabulados": [
@@ -26571,6 +26841,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-75",
       "Artículo 75. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-66",
+      "Artículo 66. Tasa por reserva del dominio público radio"
     ]
   ],
   "tabulacion": [
@@ -26639,6 +26915,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-75",
       "Artículo 75. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-66",
+      "Artículo 66. Tasa por reserva del dominio público radio"
     ]
   ],
   "talavera": [
@@ -27093,6 +27375,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "articulo-segundo-modificacion-de-la-ley-38-2015-de-29-de-sep",
       "Artículo segundo. Modificación de la Ley 38/2015, de 29"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title4",
+      "art-47",
+      "Artículo 47. Actuaciones sujetas a autorización."
     ]
   ],
   "tangil": [
@@ -27693,6 +27981,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title7",
+      "art-192",
+      "Artículo 192. Infracciones leves."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title7",
+      "art-202",
+      "Artículo 202. Multa para las infracciones leves."
     ]
   ],
   "tablero": [
@@ -28917,6 +29217,22 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-5",
       "Artículo 5. Amortización de Notarías."
+    ]
+  ],
+  "tapada": [
+    [
+      "BOE-A-2015-2293",
+      "title3",
+      "art-7",
+      "Artículo 7. Presentación."
+    ]
+  ],
+  "tarjetamovimientoequina": [
+    [
+      "BOE-A-2014-8061",
+      "title1",
+      "art-7",
+      "Artículo 7. Diseño y personalización gráfica."
     ]
   ]
 };

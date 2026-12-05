@@ -2603,6 +2603,12 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title3",
+      "art-21",
+      "Artículo 21. Procedimiento."
     ]
   ],
   "oidas": [
@@ -3433,6 +3439,18 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title7",
       "art-55",
       "Artículo 55. Presidente."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title8",
+      "art-103",
+      "Artículo 103. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title8",
+      "art-149",
+      "Artículo 149. Competencias de la autoridad de emisión e"
     ]
   ],
   "oicvm": [
@@ -4093,6 +4111,72 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title3",
+      "art-44",
+      "Artículo 44. Respuesta en los casos de entrega condicio"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title3",
+      "art-51",
+      "Artículo 51. Audiencia del detenido y decisión sobre la"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title3",
+      "art-60",
+      "Artículo 60. Aplicación del principio de especialidad a"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title4",
+      "art-78",
+      "Artículo 78. Consultas sobre la transmisión de una reso"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title5",
+      "art-100",
+      "Artículo 100. Devolución de la resolución de libertad v"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title5",
+      "art-103",
+      "Artículo 103. Procedimiento para el reconocimiento de l"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title6",
+      "art-116",
+      "Artículo 116. Plazo de supervisión de las medidas alter"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title6",
+      "art-117",
+      "Artículo 117. Retirada de la resolución sobre medidas a"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title8",
+      "art-149",
+      "Artículo 149. Competencias de la autoridad de emisión e"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title9",
+      "art-168",
+      "Artículo 168. Ejecución de una resolución de decomiso."
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title10",
+      "art-178",
+      "Artículo 178. Procedimiento para la transmisión de la r"
     ]
   ],
   "oiran": [

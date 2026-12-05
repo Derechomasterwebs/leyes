@@ -2751,6 +2751,72 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-11",
       "Artículo 11. Criterios de valoración de los proyectos."
+    ],
+    [
+      "BOE-A-2014-8712",
+      "title2",
+      "art-5",
+      "Artículo 5. Contenido del registro."
+    ],
+    [
+      "BOE-A-2014-8712",
+      "title2",
+      "art-6",
+      "Artículo 6. Organismos, entidades y corporaciones oblig"
+    ],
+    [
+      "BOE-A-2014-8712",
+      "title3",
+      "art-14",
+      "Artículo 14. Datos de carácter público."
+    ],
+    [
+      "BOE-A-2014-8495",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito."
+    ],
+    [
+      "BOE-A-2014-8495",
+      "title1",
+      "art-5",
+      "Artículo 5. Financiación."
+    ],
+    [
+      "BOE-A-2014-8495",
+      "title2",
+      "art-8",
+      "Artículo 8. Exclusión, suspensión, minoración y pérdida"
+    ],
+    [
+      "BOE-A-2014-8495",
+      "title2",
+      "art-10",
+      "Artículo 10. Solicitud."
+    ],
+    [
+      "BOE-A-2014-8495",
+      "title3",
+      "art-15",
+      "Artículo 15. Exclusión de las ayudas sociales por coste"
+    ],
+    [
+      "BOE-A-2014-8495",
+      "title3",
+      "art-21",
+      "Artículo 21. Recolocaciones de trabajadores excedentes."
+    ],
+    [
+      "BOE-A-2014-8133",
+      "title1",
+      "art-6",
+      "Artículo 6. Periodicidad y medios de suministro de la i"
+    ],
+    [
+      "BOE-A-2014-8133",
+      "title2",
+      "art-11",
+      "Artículo 11. Periodicidad y medios de remisión de la in"
     ]
   ],
   "aviso": [
@@ -4375,6 +4441,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-5",
       "Artículo 5. Principio de eficiencia energética primero."
+    ],
+    [
+      "BOE-A-2014-9336",
+      "title1",
+      "art-2",
+      "Artículo 2. Predicción de aportaciones mensuales."
     ]
   ],
   "avaladas": [
@@ -4715,6 +4787,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title5",
       "art-52",
       "Artículo 52. Avales para garantizar valores de renta fi"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title5",
+      "art-53",
+      "Artículo 53. Avales para garantizar valores de renta fi"
     ]
   ],
   "avanzadas": [
@@ -4981,6 +5059,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-50",
+      "Artículo 50. Operación de aeronaves civiles pilotadas p"
     ]
   ],
   "avalista": [
@@ -5945,6 +6029,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-7",
       "Artículo 7. Miembros de la Academia."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title7",
+      "art-92",
+      "Artículo 92. Subvenciones a las Entidades locales por s"
     ]
   ],
   "averias": [
@@ -6487,6 +6577,78 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title10",
       "art-43",
       "Artículo 43. Documentación necesaria para la renovación"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-84",
+      "Artículo 84. Cuaderno de Máquinas."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-134",
+      "Artículo 134. Extensión de la hipoteca."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-135",
+      "Artículo 135. Notificación de la hipoteca."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-207",
+      "Artículo 207. Contratación del transporte por el fletad"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-216",
+      "Artículo 216. Derecho de designación del puerto."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-217",
+      "Artículo 217. Muelle o lugar de carga."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-286",
+      "Artículo 286. Prescripción de acciones."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-292",
+      "Artículo 292. Interrupción del viaje."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-353",
+      "Artículo 353. Liquidación privada."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title9",
+      "art-426",
+      "Artículo 426. Comunicación del siniestro."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title9",
+      "art-437",
+      "Artículo 437. Liquidación del siniestro y pago de la in"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title9",
+      "art-461",
+      "Artículo 461. Casos de abandono."
     ]
   ],
   "aviones": [
@@ -8139,6 +8301,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
       "Artículo único. Modificación de la Ley de Enjuiciamient"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-50",
+      "Artículo 50. Operación de aeronaves civiles pilotadas p"
     ]
   ],
   "avanzar": [
@@ -8857,6 +9025,48 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title5",
       "art-36",
       "Artículo 36. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title8",
+      "art-151",
+      "Artículo 151. Procedimiento para el reconocimiento de l"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title9",
+      "art-167",
+      "Artículo 167. Procedimiento sobre el reconocimiento de "
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title10",
+      "art-181",
+      "Artículo 181. Procedimiento para el reconocimiento y ej"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title2",
+      "art-34",
+      "Artículo 34. Colaboración internacional."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title2",
+      "art-49",
+      "Artículo 49. Conducción a puerto nacional."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-368",
+      "Artículo 368. Bienes salvados de propiedad desconocida."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title9",
+      "art-437",
+      "Artículo 437. Liquidación del siniestro y pago de la in"
     ]
   ],
   "avenidas": [
@@ -9833,6 +10043,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-29",
       "Artículo 29. Fines."
+    ],
+    [
+      "BOE-A-2014-13058",
+      "title1",
+      "art-5",
+      "Artículo 5. Comercialización y registro."
     ]
   ],
   "avanzados": [
@@ -10615,6 +10831,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-1-2000-de-7-de-enero",
       "Artículo primero. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title11",
+      "art-520",
+      "Artículo 520. Publicación del requerimiento y sobreseim"
     ]
   ],
   "averiguar": [
@@ -11127,6 +11349,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-1-2000-de-7-de-enero",
       "Artículo primero. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title10",
+      "art-484",
+      "Artículo 484. Efectos de la venta forzosa."
     ]
   ],
   "avaluos": [
@@ -11563,6 +11791,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-16",
       "Artículo 16. Consulta pública y participación en la tom"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title2",
+      "art-28",
+      "Artículo 28. Publicidad de los peligros y ayudas a la n"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title2",
+      "art-29",
+      "Artículo 29. Avisos de los capitanes."
     ]
   ],
   "avisado": [
@@ -11607,6 +11847,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title8",
       "art-75",
       "Artículo 75. Presunciones de exoneración."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-229",
+      "Artículo 229. Presentación de las mercancías para su em"
     ]
   ],
   "averia": [
@@ -12185,6 +12431,198 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title10",
       "art-42",
       "Artículo 42. Vigencia del certificado de aeronavegabili"
+    ],
+    [
+      "BOE-A-2014-13302",
+      "title3",
+      "art-6",
+      "Artículo 6. Riesgos políticos."
+    ],
+    [
+      "BOE-A-2014-13359",
+      "title3",
+      "art-12",
+      "Artículo 12. Reparación o modificación de instrumentos "
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title2",
+      "art-22",
+      "Artículo 22. Exhibición del pabellón y submarinos."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title2",
+      "art-39",
+      "Artículo 39. Prohibiciones."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title2",
+      "art-51",
+      "Artículo 51. Navegación por aguas interiores marítimas "
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-125",
+      "Artículo 125. Exclusión de los créditos de sustitución."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-134",
+      "Artículo 134. Extensión de la hipoteca."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-224",
+      "Artículo 224. Arribada por inhabilitación del buque."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-232",
+      "Artículo 232. Embarque de mercancías peligrosas."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-283",
+      "Artículo 283. Limitación de la responsabilidad por retr"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-347",
+      "Artículo 347. Concepto y requisitos del acto."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-348",
+      "Artículo 348. Sacrificios admisibles en avería gruesa."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-349",
+      "Artículo 349. Contribución a la avería gruesa."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-350",
+      "Artículo 350. Ausencia de formalidades."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-351",
+      "Artículo 351. Causación culposa de la situación de peli"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-352",
+      "Artículo 352. Derecho de retención."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-354",
+      "Artículo 354. Liquidación mediante expediente de certif"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-355",
+      "Artículo 355. Prescripción."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-356",
+      "Artículo 356. Libertad de pactos."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-362",
+      "Artículo 362. Derecho a premio."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title9",
+      "art-430",
+      "Artículo 430. Cuantía de la indemnización."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title9",
+      "art-433",
+      "Artículo 433. Acciones de avería y de abandono."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title9",
+      "art-437",
+      "Artículo 437. Liquidación del siniestro y pago de la in"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title9",
+      "art-449",
+      "Artículo 449. Casos de abandono."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title9",
+      "art-450",
+      "Artículo 450. Plazo de abandono."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title9",
+      "art-461",
+      "Artículo 461. Casos de abandono."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title9",
+      "art-462",
+      "Artículo 462. Plazo de abandono."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title10",
+      "art-469",
+      "Artículo 469. Criterios de atribución de competencia."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title11",
+      "art-506",
+      "Artículo 506. Objeto del expediente y legitimación."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title11",
+      "art-507",
+      "Artículo 507. Solicitud y emplazamiento a los interesad"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title11",
+      "art-508",
+      "Artículo 508. Nombramiento e intervención del liquidado"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title11",
+      "art-523",
+      "Artículo 523. Ámbito de aplicación."
     ]
   ],
   "avanzaran": [
@@ -13211,6 +13649,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title5",
       "art-51",
       "Artículo 51. Importe de los Avales del Estado."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title5",
+      "art-52",
+      "Artículo 52. Importe de los Avales del Estado."
     ]
   ],
   "avise": [
@@ -13715,6 +14159,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-12-2",
       "Artículo 12. Obligaciones de las usuarias y usuarios."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title11",
+      "art-523",
+      "Artículo 523. Ámbito de aplicación."
     ]
   ],
   "avisara": [
@@ -13871,6 +14321,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-314",
       "Artículo 314."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-234",
+      "Artículo 234. Flete de las mercancías perdidas o averia"
     ]
   ],
   "avituallar": [
@@ -14069,6 +14525,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-5",
       "Artículo 5. Amortización de Notarías."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-69",
+      "Artículo 69. Coeficientes correctores de aplicación a l"
     ]
   ],
   "avod": [
@@ -14175,6 +14637,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title8",
       "art-41",
       "Artículo 41. Obligaciones comunes a los sistemas indivi"
+    ],
+    [
+      "BOE-A-2014-13248",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-19-1994-de-6-de-julio-",
+      "Artículo único. Modificación de la Ley 19/1994, de 6 de"
     ]
   ],
   "avd": [
@@ -14645,6 +15113,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-22",
       "Artículo 22. Programas de cualificación y reconocimient"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-114",
+      "Artículo 114. Pago del precio."
     ]
   ],
   "avisador": [
@@ -14999,6 +15473,22 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-12",
       "Artículo 12. Disponibilidad de los sistemas electrónico"
+    ]
+  ],
+  "avisten": [
+    [
+      "BOE-A-2014-7877",
+      "title2",
+      "art-29",
+      "Artículo 29. Avisos de los capitanes."
+    ]
+  ],
+  "averiar": [
+    [
+      "BOE-A-2014-7877",
+      "title2",
+      "art-39",
+      "Artículo 39. Prohibiciones."
     ]
   ]
 };

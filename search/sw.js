@@ -13,6 +13,12 @@ window.BOE_SEARCH_SHARDS["sw"] = {
       "title4",
       "art-13",
       "Artículo 13. Desajustes temporales negativos generados "
+    ],
+    [
+      "BOE-A-2014-7533",
+      "title2",
+      "art-12",
+      "Artículo 12. Límites de emisión de los bonos de interna"
     ]
   ],
   "swaps": [

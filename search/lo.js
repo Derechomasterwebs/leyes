@@ -4623,6 +4623,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-2-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-357",
+      "Artículo 357. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title8",
+      "art-392",
+      "Artículo 392. Derecho a limitar la responsabilidad."
     ]
   ],
   "lomo": [
@@ -5827,6 +5839,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-37-2007-de-16-de-novie",
       "Artículo único. Modificación de la Ley 37/2007, de 16 d"
+    ],
+    [
+      "BOE-A-2014-13058",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "lotes": [
@@ -6949,6 +6967,24 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title8",
       "art-1-4",
       "Artículo 1. Marcados de conformidad."
+    ],
+    [
+      "BOE-A-2015-1158",
+      "title1",
+      "art-5",
+      "Artículo 5. Soporte documental y personalización."
+    ],
+    [
+      "BOE-A-2015-1159",
+      "title2",
+      "art-7",
+      "Artículo 7. Consecuencias de la inscripción."
+    ],
+    [
+      "BOE-A-2014-8494",
+      "title1",
+      "art-13-ter",
+      "Artículo 13 ter. Obligaciones vinculadas al Plan de Rec"
     ]
   ],
   "localizara": [
@@ -8435,6 +8471,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-13",
       "Artículo 13. Incumplimientos y reintegros."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-52",
+      "Artículo 52. Modificación de la ley 13/1996, de 30 de d"
     ]
   ],
   "lograrlos": [
@@ -9683,6 +9725,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-5",
       "Artículo 5. Los establecimientos penitenciarios militar"
+    ],
+    [
+      "BOE-A-2014-7685",
+      "title1",
+      "art-7",
+      "Artículo 7. Del Real Patronato."
     ]
   ],
   "localizarse": [
@@ -11989,6 +12037,30 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-3",
       "Artículo 3. Criterios específicos."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-66",
+      "Artículo 66. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title5",
+      "art-94",
+      "Artículo 94. Ámbito de aplicación de la resolución de l"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title6",
+      "art-110",
+      "Artículo 110. Ámbito de aplicación de la resolución sob"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title7",
+      "art-130",
+      "Artículo 130. Orden europea de protección."
     ]
   ],
   "localicen": [
@@ -12105,6 +12177,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title7",
       "art-32",
       "Artículo 32. Protección."
+    ],
+    [
+      "BOE-A-2014-13261",
+      "title1",
+      "art-5",
+      "Artículo 5. Operaciones que afecten a dos o más comunid"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title4",
+      "art-48",
+      "Artículo 48. Autorización excepcional del Consejo de Mi"
     ]
   ],
   "lograre": [
@@ -12507,6 +12591,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-4",
       "Artículo 4. Conceptos subvencionables."
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title2",
+      "art-33",
+      "Artículo 33. Reconocimiento del peso en rosca."
     ]
   ],
   "logros": [
@@ -12903,6 +12993,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-3",
       "Artículo 3. Suministro de alimentos de producción propi"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title9",
+      "art-162",
+      "Artículo 162. Transmisión de una resolución de decomiso"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-368",
+      "Artículo 368. Bienes salvados de propiedad desconocida."
     ]
   ],
   "longitud": [
@@ -13769,6 +13871,42 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-4",
       "Artículo 4. Medidas y accesorios de la bandera de Españ"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-66",
+      "Artículo 66. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title7",
+      "art-92",
+      "Artículo 92. Subvenciones a las Entidades locales por s"
+    ],
+    [
+      "BOE-A-2014-13359",
+      "title2",
+      "art-2",
+      "Artículo 2. Sistema y unidades legales de medida."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title4",
+      "art-42",
+      "Artículo 42. Disposiciones especiales para la protecció"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title4",
+      "art-53",
+      "Artículo 53. Extensión de la servidumbre de acceso al m"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title7",
+      "art-201",
+      "Artículo 201. Multas por infracciones graves."
     ]
   ],
   "logrados": [
@@ -13961,6 +14099,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title7",
       "art-34",
       "Artículo 34. Exploración, rastreo y localización."
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title11",
+      "art-198",
+      "Artículo 198. Emisión de una orden europea de investiga"
+    ],
+    [
+      "BOE-A-2014-7575",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito del reconocimiento."
     ]
   ],
   "losas": [
@@ -14703,6 +14853,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-9",
       "Artículo 9. Requisitos de los proyectos."
+    ],
+    [
+      "BOE-A-2014-9484",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "logo": [
@@ -14977,6 +15133,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-6",
       "Artículo 6. Derechos de las Cámaras."
+    ],
+    [
+      "BOE-A-2014-8494",
+      "title1",
+      "art-13-ter",
+      "Artículo 13 ter. Obligaciones vinculadas al Plan de Rec"
     ]
   ],
   "lobo": [
@@ -15409,6 +15571,24 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title6",
       "art-75",
       "Artículo 75. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-66",
+      "Artículo 66. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-74",
+      "Artículo 74. Normas generales para la ocupación de las "
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title3",
+      "art-68",
+      "Artículo 68. Modificación de la Ley 22/1973, de 21 de j"
     ]
   ],
   "localmente": [
@@ -15713,6 +15893,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-5",
       "Artículo 5. Amortización de Notarías."
+    ],
+    [
+      "BOE-A-2014-9336",
+      "title1",
+      "art-3",
+      "Artículo 3. Valores mensuales de los consumos de refere"
     ]
   ],
   "loteria": [
@@ -16027,6 +16213,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-10",
       "Artículo 10. De las medidas preventivas."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-95",
+      "Artículo 95. Localización de los paseos marítimos."
     ]
   ],
   "logias": [
@@ -17083,6 +17275,14 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-47",
       "Artículo 47. Procedimiento para continuar en servicio a"
+    ]
+  ],
+  "losdocumentos": [
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-69",
+      "Artículo 69. Bienes inscribibles."
     ]
   ]
 };

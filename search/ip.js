@@ -751,6 +751,12 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title7",
       "art-88",
       "Artículo 88. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title7",
+      "art-76",
+      "Artículo 76. Cesión de la recaudación líquida por Impue"
     ]
   ],
   "ipp": [
@@ -813,6 +819,12 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title7",
       "art-96",
       "Artículo 96. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title7",
+      "art-84",
+      "Artículo 84. Cesión de la recaudación líquida por Impue"
     ]
   ],
   "ipsi": [
@@ -857,6 +869,12 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title7",
       "art-106",
       "Artículo 106. Otras compensaciones y subvenciones a las"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title7",
+      "art-94",
+      "Artículo 94. Otras compensaciones y subvenciones a las "
     ]
   ],
   "ipcmedio": [

@@ -191,6 +191,36 @@ window.BOE_SEARCH_SHARDS["cd"] = {
       "title1",
       "art-8",
       "Artículo 8. Informe."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-22",
+      "Artículo 22. Garantías para el mantenimiento de la red "
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-25",
+      "Artículo 25. Elaboración y propuesta de aprobación del "
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-26",
+      "Artículo 26. Aprobación del Documento de Regulación Aer"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-27",
+      "Artículo 27. Modificación del Documento de Regulación A"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-31",
+      "Artículo 31. Supervisión y seguimiento del Documento de"
     ]
   ],
   "cds": [

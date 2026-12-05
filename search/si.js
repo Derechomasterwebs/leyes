@@ -16215,6 +16215,30 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-23",
       "Artículo 23. De la intervención material del pago, obje"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-65",
+      "Artículo 65. Utilización y ocupación de playas."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-91",
+      "Artículo 91. Contenido del proyecto."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-95",
+      "Artículo 95. Localización de los paseos marítimos."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-106",
+      "Artículo 106. Proyectos de las comunidades autónomas."
     ]
   ],
   "significar": [
@@ -18507,6 +18531,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-6",
       "Artículo 6. Símbolos."
+    ],
+    [
+      "BOE-A-2014-13359",
+      "title2",
+      "art-2",
+      "Artículo 2. Sistema y unidades legales de medida."
+    ],
+    [
+      "BOE-A-2014-13359",
+      "title2",
+      "art-3",
+      "Artículo 3. Nombres, símbolos y otras reglas relativas "
     ]
   ],
   "situarse": [
@@ -18953,6 +18989,30 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title7",
       "art-51",
       "Artículo 51."
+    ],
+    [
+      "BOE-A-2015-850",
+      "title1",
+      "art-7",
+      "Artículo 7. Resolución."
+    ],
+    [
+      "BOE-A-2014-13248",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-19-1994-de-6-de-julio-",
+      "Artículo único. Modificación de la Ley 19/1994, de 6 de"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-64",
+      "Artículo 64. Usos e instalaciones de embarque."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-69",
+      "Artículo 69. Ocupaciones en los tramos urbanos de las p"
     ]
   ],
   "sitio": [
@@ -26721,6 +26781,24 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title3",
+      "art-61",
+      "Artículo 61. Entrega ulterior a una extradición."
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title6",
+      "art-116",
+      "Artículo 116. Plazo de supervisión de las medidas alter"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-122",
+      "Artículo 122. Régimen jurídico de los privilegios marít"
     ]
   ],
   "sincronicas": [
@@ -31561,6 +31639,30 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-8",
       "Artículo 8. Procedimientos de tramitación de quejas y m"
+    ],
+    [
+      "BOE-A-2014-7533",
+      "title2",
+      "art-4",
+      "Artículo 4. Información que deben contener los bonos de"
+    ],
+    [
+      "BOE-A-2014-7533",
+      "title2",
+      "art-7",
+      "Artículo 7. Emisión de bonos de internacionalización."
+    ],
+    [
+      "BOE-A-2014-7533",
+      "title2",
+      "art-8",
+      "Artículo 8. Sindicato de tenedores de bonos."
+    ],
+    [
+      "BOE-A-2014-7533",
+      "title2",
+      "art-11",
+      "Artículo 11. Extinción y prescripción."
     ]
   ],
   "sindicacion": [
@@ -32643,6 +32745,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios rectores de la acción de los pod"
+    ],
+    [
+      "BOE-A-2014-7533",
+      "title1",
+      "art-2",
+      "Artículo 2. Emisores de cédulas y bonos de internaciona"
     ]
   ],
   "siniestros": [
@@ -34297,6 +34405,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title6",
       "art-47",
       "Artículo 47. Tratamiento de los accionistas."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title7",
+      "art-96",
+      "Artículo 96. Normas de gestión presupuestaria de determ"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title3",
+      "art-21",
+      "Artículo 21. Procedimiento."
     ]
   ],
   "siniestralidad": [
@@ -36897,6 +37017,30 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación del título VI de la Ley 34/199"
+    ],
+    [
+      "BOE-A-2014-13621",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-117",
+      "Artículo 117. Condiciones de las autorizaciones de vert"
+    ],
+    [
+      "BOE-A-2014-7533",
+      "title2",
+      "art-10",
+      "Artículo 10. Registro contable especial."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-35",
+      "Artículo 35. Información suministrada."
     ]
   ],
   "simplicidad": [
@@ -37261,6 +37405,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title7",
       "art-52",
       "Artículo 52. FROB."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title8",
+      "art-103",
+      "Artículo 103. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title4",
+      "art-182",
+      "Artículo 182. Obligaciones técnicas del capitán."
     ]
   ],
   "similares": [
@@ -38801,6 +38957,48 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-7",
       "Artículo 7. Subsecretaría de Sanidad, Servicios Sociale"
+    ],
+    [
+      "BOE-A-2015-850",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2015-850",
+      "title1",
+      "art-3",
+      "Artículo 3. Sujetos."
+    ],
+    [
+      "BOE-A-2015-850",
+      "title1",
+      "art-4",
+      "Artículo 4. Presentación de la solicitud."
+    ],
+    [
+      "BOE-A-2015-850",
+      "title1",
+      "art-5",
+      "Artículo 5. Informes."
+    ],
+    [
+      "BOE-A-2015-850",
+      "title1",
+      "art-7",
+      "Artículo 7. Resolución."
+    ],
+    [
+      "BOE-A-2015-850",
+      "title1",
+      "art-13",
+      "Artículo 13. Disolución."
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title2",
+      "art-17",
+      "Artículo 17. Solicitud de abanderamiento de buques proc"
     ]
   ],
   "singularidades": [
@@ -40465,6 +40663,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-8",
       "Artículo 8. Comunicaciones."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title8",
+      "art-220",
+      "Artículo 220. Competencias de la Administración General"
+    ],
+    [
+      "BOE-A-2014-8132",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "simplificado": [
@@ -42753,6 +42963,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
       "Artículo único. Modificación de la Ley Orgánica 3/2013,"
+    ],
+    [
+      "BOE-A-2014-9484",
+      "title1",
+      "art-5",
+      "Artículo 5. Competencias de la Agencia Estatal de Segur"
     ]
   ],
   "simbolo": [
@@ -43121,6 +43337,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-7",
       "Artículo 7. Obligaciones de marcado de los AEE y de inf"
+    ],
+    [
+      "BOE-A-2014-13359",
+      "title2",
+      "art-2",
+      "Artículo 2. Sistema y unidades legales de medida."
     ]
   ],
   "simple": [
@@ -44487,6 +44709,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-1-2000-de-7-de-enero",
       "Artículo primero. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2014-13621",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2014-13058",
+      "title1",
+      "art-2",
+      "Artículo 2. Requisitos."
     ]
   ],
   "simbolico": [
@@ -44537,6 +44771,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-18",
       "Artículo 18. Exhibiciones cinematográficas efectuadas p"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de la Ley 55/2007, de 28 de di"
     ]
   ],
   "siglos": [
@@ -44595,6 +44835,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2014-8494",
+      "title1",
+      "art-5",
+      "Artículo 5. Actuaciones financiables."
     ]
   ],
   "sindic": [
@@ -49739,6 +49985,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-7",
       "Artículo 7. Sectores económicos promocionables."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title4",
+      "art-47",
+      "Artículo 47. Actuaciones sujetas a autorización."
     ]
   ],
   "sistematica": [
@@ -50551,6 +50803,30 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-4",
       "Artículo 4. Transparencia del procedimiento."
+    ],
+    [
+      "BOE-A-2014-13621",
+      "title2",
+      "art-9",
+      "Artículo 9. Actuaciones de los Servicios de Inspección "
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title1",
+      "art-3",
+      "Artículo 3. De los beneficios fiscales."
+    ],
+    [
+      "BOE-A-2014-13302",
+      "title5",
+      "art-22",
+      "Artículo 22. Convenio de Gestión."
+    ],
+    [
+      "BOE-A-2014-8494",
+      "title1",
+      "art-13-ter",
+      "Artículo 13 ter. Obligaciones vinculadas al Plan de Rec"
     ]
   ],
   "significado": [
@@ -51141,6 +51417,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-16",
       "Artículo 16. Efectos de la autorización."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-66",
+      "Artículo 66. Tasa por reserva del dominio público radio"
     ]
   ],
   "simples": [
@@ -51719,6 +52001,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2014-13058",
+      "title1",
+      "art-5",
+      "Artículo 5. Comercialización y registro."
+    ],
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-66",
+      "Artículo 66. Bases imponibles, tipos de gravamen y cuot"
     ]
   ],
   "sirvieron": [
@@ -52141,6 +52435,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title8",
       "art-45",
       "Artículo 45. Tramitación de expedientes."
+    ],
+    [
+      "BOE-A-2014-13621",
+      "title1",
+      "art-5",
+      "Artículo 5. Obligaciones generales y responsabilidad."
     ]
   ],
   "siga": [
@@ -53591,6 +53891,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-10",
       "Artículo 10. Modificación de las Leyes 20/1991, de 7 de"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-82",
+      "Artículo 82. Diario de Navegación."
     ]
   ],
   "siniestradas": [
@@ -54511,6 +54817,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-3",
       "Artículo 3. Misión y fines."
+    ],
+    [
+      "BOE-A-2015-1159",
+      "title2",
+      "art-7",
+      "Artículo 7. Consecuencias de la inscripción."
     ]
   ],
   "simbologia": [
@@ -55091,6 +55403,24 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title7",
       "art-112",
       "Artículo 112. Liquidación definitiva de los recursos de"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title7",
+      "art-100",
+      "Artículo 100. Liquidación definitiva de los recursos de"
+    ],
+    [
+      "BOE-A-2014-13248",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-19-1994-de-6-de-julio-",
+      "Artículo único. Modificación de la Ley 19/1994, de 6 de"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title1",
+      "art-3",
+      "Artículo 3. Cancelación de las operaciones de préstamo "
     ]
   ],
   "signifique": [
@@ -55141,6 +55471,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-110",
+      "Artículo 110. Actividades y ocupaciones sujetas a autor"
     ]
   ],
   "sitos": [
@@ -56621,6 +56957,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "articulo-cuarto-modificacion-del-real-decreto-1491-2011-de-2",
       "Artículo cuarto. Modificación del Real Decreto 1491/201"
+    ],
+    [
+      "BOE-A-2014-13517",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación del texto refundido de la Ley "
     ]
   ],
   "sindrome": [
@@ -56771,6 +57113,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-21",
       "Artículo 21. Canon de superficie."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-162",
+      "Artículo 162. Supuestos de modificación de las autoriza"
     ]
   ],
   "sismicidad": [
@@ -57211,6 +57559,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-11",
       "Artículo 11. Revisión."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title8",
+      "art-103",
+      "Artículo 103. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "significa": [
@@ -57587,6 +57941,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-28",
       "Artículo 28. Fase de intervención."
+    ],
+    [
+      "BOE-A-2014-8061",
+      "title1",
+      "art-4",
+      "Artículo 4. Uso de la tarjeta de movimiento equina."
     ]
   ],
   "sistemica": [
@@ -58209,6 +58569,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-23",
       "Artículo 23. Evaluación de la formación: Impacto y efic"
+    ],
+    [
+      "BOE-A-2014-8494",
+      "title1",
+      "art-13-bis",
+      "Artículo 13 bis. Modificaciones."
+    ],
+    [
+      "BOE-A-2014-8494",
+      "title1",
+      "art-13-ter",
+      "Artículo 13 ter. Obligaciones vinculadas al Plan de Rec"
     ]
   ],
   "simplificara": [
@@ -59463,6 +59835,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-64",
       "Artículo 64. Modificaciones en la designación."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-169",
+      "Artículo 169. Efectos de la declaración de caducidad y "
     ]
   ],
   "simultaneas": [
@@ -59573,6 +59951,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-30",
       "Artículo 30. Vacantes en la Junta de Gobierno del Coleg"
+    ],
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-66",
+      "Artículo 66. Bases imponibles, tipos de gravamen y cuot"
     ]
   ],
   "sintesis": [
@@ -59809,6 +60193,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-7",
       "Artículo 7. Publicación de los estudios, informes y aná"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-29",
+      "Artículo 29. Contenido del Documento de Regulación Aero"
     ]
   ],
   "sips": [
@@ -60255,6 +60645,24 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-39",
       "Artículo 39. Limitación del señalamiento inicial de las"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title4",
+      "art-40",
+      "Artículo 40. Limitación del señalamiento inicial de las"
+    ],
+    [
+      "BOE-A-2014-11713",
+      "title2",
+      "art-5",
+      "Artículo 5. Notas de condena relativas a españoles deri"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-79",
+      "Artículo 79. Facultades de la Administración General de"
     ]
   ],
   "sinteticos": [
@@ -62521,6 +62929,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-26",
       "Artículo 26. Sistemas de peritación."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-371",
+      "Artículo 371. Comunicación a los propietarios de los bi"
     ]
   ],
   "simientes": [
@@ -62735,6 +63149,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-102",
       "Artículo 102. Medidas de intervención y sustitución."
+    ],
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-55",
+      "Artículo 55. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-56",
+      "Artículo 56. Bases imponibles, tipos de gravamen y cuot"
     ]
   ],
   "sia": [
@@ -63101,6 +63527,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
       "Artículo único. Modificación de la Ley 21/2013, de 9 de"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title6",
+      "art-114",
+      "Artículo 114. Procedimiento para la transmisión de la r"
     ]
   ],
   "situarlas": [
@@ -63587,6 +64019,24 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-47",
       "Artículo 47. Seguridad de las instalaciones."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-69",
+      "Artículo 69. Ocupaciones en los tramos urbanos de las p"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-70",
+      "Artículo 70. Instalaciones destinadas a actividades dep"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-74",
+      "Artículo 74. Normas generales para la ocupación de las "
     ]
   ],
   "sistematizar": [
@@ -64513,6 +64963,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-8",
       "Artículo 8. Del requerimiento de inhibición al Fiscal d"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-231",
+      "Artículo 231. Embarque clandestino."
     ]
   ],
   "sir": [
@@ -64753,6 +65209,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-15",
       "Artículo 15. Instrucción y resolución."
+    ],
+    [
+      "BOE-A-2014-7575",
+      "title2",
+      "art-3",
+      "Artículo 3. Solicitud de reconocimiento como EAP."
+    ],
+    [
+      "BOE-A-2014-7575",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación de las condiciones y cancelaci"
     ]
   ],
   "simbolica": [
@@ -65751,6 +66219,36 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-16",
       "Artículo 16. Programa plurianual de controles oficiales"
+    ],
+    [
+      "BOE-A-2014-12561",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2014-12561",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-12561",
+      "title2",
+      "art-5",
+      "Artículo 5. Tramitación de los procedimientos comunitar"
+    ],
+    [
+      "BOE-A-2014-12561",
+      "title3",
+      "art-13",
+      "Artículo 13. Autorización de organismos y financiación "
+    ],
+    [
+      "BOE-A-2014-12561",
+      "title3",
+      "art-14",
+      "Artículo 14. Requisitos."
     ]
   ],
   "silicato": [
@@ -66593,6 +67091,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-7",
       "Artículo 7. Cumplimiento de hitos y objetivos y otras o"
+    ],
+    [
+      "BOE-A-2014-8494",
+      "title1",
+      "art-13-bis",
+      "Artículo 13 bis. Modificaciones."
+    ],
+    [
+      "BOE-A-2014-8494",
+      "title1",
+      "art-13-ter",
+      "Artículo 13 ter. Obligaciones vinculadas al Plan de Rec"
     ]
   ],
   "simultaneables": [
@@ -66841,6 +67351,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-7",
       "Artículo 7. Elaboración de listas públicas."
+    ],
+    [
+      "BOE-A-2014-13621",
+      "title2",
+      "art-8",
+      "Artículo 8. Acreditación de los requisitos exigidos en "
+    ],
+    [
+      "BOE-A-2014-13621",
+      "title4",
+      "art-17",
+      "Artículo 17. Registros."
     ]
   ],
   "siguiendosele": [
@@ -67667,6 +68189,42 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ]
+  ],
+  "sinergista": [
+    [
+      "BOE-A-2014-12561",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2014-12561",
+      "title2",
+      "art-5",
+      "Artículo 5. Tramitación de los procedimientos comunitar"
+    ],
+    [
+      "BOE-A-2014-12561",
+      "title2",
+      "art-7",
+      "Artículo 7. Procedimientos de autorización o de modific"
+    ]
+  ],
+  "sintonizados": [
+    [
+      "BOE-A-2014-10572",
+      "title1",
+      "art-8",
+      "Artículo 8. Personal de radiocomunicaciones y servicios"
+    ]
+  ],
+  "silicoticos": [
+    [
+      "BOE-A-2014-8495",
+      "title3",
+      "art-16",
+      "Artículo 16. Cuantificación de las ayudas."
     ]
   ]
 };

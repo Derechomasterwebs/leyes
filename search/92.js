@@ -115,6 +115,18 @@ window.BOE_SEARCH_SHARDS["92"] = {
       "title1",
       "art-11",
       "Artículo 11. De las limitaciones presupuestarias."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title1",
+      "art-11",
+      "Artículo 11. De las limitaciones presupuestarias."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title5",
+      "art-60",
+      "Artículo 60. Adquisición de acciones y participaciones "
     ]
   ],
   "923m": [
@@ -239,6 +251,12 @@ window.BOE_SEARCH_SHARDS["92"] = {
       "title5",
       "art-59",
       "Artículo 59. Adquisición de acciones y participaciones "
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title5",
+      "art-60",
+      "Artículo 60. Adquisición de acciones y participaciones "
     ]
   ],
   "921p": [

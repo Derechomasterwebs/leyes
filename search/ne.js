@@ -11277,6 +11277,42 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title9",
       "art-80",
       "Artículo 80. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-13359",
+      "title6",
+      "art-22",
+      "Artículo 22. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title6",
+      "art-124",
+      "Artículo 124. Denegación del reconocimiento y la ejecuc"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title6",
+      "art-125",
+      "Artículo 125. Competencias para la adopción de decision"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title2",
+      "art-18",
+      "Artículo 18. Despacho de buques."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-112",
+      "Artículo 112. Obligación de entrega y recepción."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title4",
+      "art-177",
+      "Artículo 177. Obligación de consignar los hechos produc"
     ]
   ],
   "negra": [
@@ -11557,6 +11593,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title2",
+      "art-20",
+      "Artículo 20. Matrícula."
     ]
   ],
   "negociaciones": [
@@ -12285,6 +12327,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title3",
+      "art-25",
+      "Artículo 25. Personal laboral del sector público estata"
+    ],
+    [
+      "BOE-A-2014-7290",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones."
     ]
   ],
   "necrofaga": [
@@ -12777,6 +12831,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-19",
       "Artículo 19. Duración del mandato y reelección."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title4",
+      "art-57",
+      "Artículo 57. Limitaciones sobre los áridos."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-131",
+      "Artículo 131. Ocupación de bienes de dominio público ma"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-63",
+      "Artículo 63. Adquisición del buque."
     ]
   ],
   "negociados": [
@@ -13571,6 +13643,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2014-12101",
+      "title5",
+      "art-19",
+      "Artículo 19. Requisitos mínimos del contrato."
+    ],
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-66",
+      "Artículo 66. Bases imponibles, tipos de gravamen y cuot"
+    ],
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-71",
+      "Artículo 71. Bases imponibles, tipos de gravamen y cuot"
     ]
   ],
   "negociadora": [
@@ -14139,6 +14229,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-14",
       "Artículo 14. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title2",
+      "art-15",
+      "Artículo 15. Módulo económico de distribución de fondos"
     ]
   ],
   "negociacion": [
@@ -16449,6 +16545,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title6",
       "art-38",
       "Artículo 38. Amortización y conversión de instrumentos "
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title11",
+      "art-186",
+      "Artículo 186. Orden europea de investigación."
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title11",
+      "art-198",
+      "Artículo 198. Emisión de una orden europea de investiga"
+    ],
+    [
+      "BOE-A-2014-11713",
+      "title2",
+      "art-12",
+      "Artículo 12. Plazos de respuesta."
     ]
   ],
   "negociar": [
@@ -17243,6 +17357,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2014-10874",
+      "title3",
+      "art-15",
+      "Artículo 15. Funciones de la Presidencia del Consejo Ge"
+    ],
+    [
+      "BOE-A-2014-7533",
+      "title3",
+      "art-17",
+      "Artículo 17. Operaciones sobre cédulas y bonos de inter"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-36",
+      "Artículo 36. Acuerdos sobre el nivel de servicio y serv"
     ]
   ],
   "neonato": [
@@ -20591,6 +20723,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley Orgánica 3/2007, de "
+    ],
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-71",
+      "Artículo 71. Bases imponibles, tipos de gravamen y cuot"
     ]
   ],
   "negociaran": [
@@ -22217,6 +22355,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-34",
       "Artículo 34. Características de las garantías mediante "
+    ],
+    [
+      "BOE-A-2014-7533",
+      "title4",
+      "art-18",
+      "Artículo 18. Competencias de supervisión."
     ]
   ],
   "neta": [
@@ -23041,6 +23185,48 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-12",
       "Artículo 12. Ingreso del canon recaudado."
+    ],
+    [
+      "BOE-A-2015-2293",
+      "title3",
+      "art-5",
+      "Artículo 5. Requisitos de la información alimentaria ob"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title5",
+      "art-48",
+      "Artículo 48. Deuda Pública."
+    ],
+    [
+      "BOE-A-2014-13302",
+      "title5",
+      "art-25",
+      "Artículo 25. Retribución del Agente Gestor."
+    ],
+    [
+      "BOE-A-2014-13248",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-19-1994-de-6-de-julio-",
+      "Artículo único. Modificación de la Ley 19/1994, de 6 de"
+    ],
+    [
+      "BOE-A-2014-12101",
+      "title6",
+      "art-23",
+      "Artículo 23. Declaración de las empresas de primera tra"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-89",
+      "Artículo 89. Contenido del estudio económico-financiero"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title1",
+      "art-11",
+      "Artículo 11. Límites máximos a las tasas de intercambio"
     ]
   ],
   "necesiten": [
@@ -23691,6 +23877,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-5",
       "Artículo 5. Inspecciones a buques que no precisan el ce"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de la Ley 55/2007, de 28 de di"
     ]
   ],
   "netos": [
@@ -26789,6 +26981,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-31",
       "Artículo 31. Certificaciones."
+    ],
+    [
+      "BOE-A-2014-10874",
+      "title4",
+      "art-27",
+      "Artículo 27. Sanciones."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-31",
+      "Artículo 31. Supervisión y seguimiento del Documento de"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title5",
+      "art-122",
+      "Artículo 122. Modificación de la Ley 35/2006, de 28 de "
     ]
   ],
   "negare": [
@@ -27537,6 +27747,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title6",
       "art-66",
       "Artículo 66. Pagos a subcontratistas y suministradores."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-269",
+      "Artículo 269. Menciones de la carta de porte marítimo."
     ]
   ],
   "negociadas": [
@@ -27671,6 +27887,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "articulo-sexto-modificacion-del-texto-refundido-de-la-ley-de",
       "Artículo sexto. Modificación del Texto Refundido de la "
+    ],
+    [
+      "BOE-A-2014-12561",
+      "title3",
+      "art-15",
+      "Artículo 15. Procedimiento de autorización."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title10",
+      "art-468",
+      "Artículo 468. Cláusulas de jurisdicción y arbitraje."
     ]
   ],
   "neutralizacion": [
@@ -28051,6 +28279,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-20",
       "Artículo 20. Concepto de entidad inviable."
+    ],
+    [
+      "BOE-A-2014-13302",
+      "title8",
+      "art-37",
+      "Artículo 37. Provisión de fondos para pagos."
     ]
   ],
   "negros": [
@@ -28283,6 +28517,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title6",
+      "art-119",
+      "Artículo 119. Recuperación de la competencia para la su"
     ]
   ],
   "negrita": [
@@ -29363,6 +29603,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-24",
       "Artículo 24. Fondo de políticas de empleo."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title5",
+      "art-48",
+      "Artículo 48. Deuda Pública."
+    ],
+    [
+      "BOE-A-2014-13302",
+      "title5",
+      "art-25",
+      "Artículo 25. Retribución del Agente Gestor."
     ]
   ],
   "necesitase": [
@@ -30315,6 +30567,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-8",
       "Artículo 8. Otras obligaciones de las comunidades autón"
+    ],
+    [
+      "BOE-A-2014-8494",
+      "title1",
+      "art-13-ter",
+      "Artículo 13 ter. Obligaciones vinculadas al Plan de Rec"
     ]
   ],
   "nep": [
@@ -31789,6 +32047,14 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ]
+  ],
+  "necesitarlas": [
+    [
+      "BOE-A-2014-12029",
+      "title11",
+      "art-211",
+      "Artículo 211. Traslado de las pruebas obtenidas."
     ]
   ]
 };

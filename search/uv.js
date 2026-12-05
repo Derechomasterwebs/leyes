@@ -85,6 +85,12 @@ window.BOE_SEARCH_SHARDS["uv"] = {
       "title4",
       "art-28",
       "Artículo 28. Parámetros para el cálculo de la ayuda."
+    ],
+    [
+      "BOE-A-2014-9337",
+      "title1",
+      "art-3",
+      "Artículo 3. Establecimiento y requisitos de la norma de"
     ]
   ],
   "uva": [
@@ -405,6 +411,12 @@ window.BOE_SEARCH_SHARDS["uv"] = {
       "title1",
       "art-3",
       "Artículo 3. Declaración de cosecha."
+    ],
+    [
+      "BOE-A-2014-9337",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

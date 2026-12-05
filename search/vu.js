@@ -271,6 +271,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-54-2007-de-28-de-dic",
       "Artículo tercero. Modificación de la Ley 54/2007, de 28"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-72",
+      "Artículo 72. Usos prohibidos de estacionamiento, circul"
     ]
   ],
   "vulnerar": [
@@ -1799,6 +1805,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title11",
       "art-57",
       "Artículo 57. Inspección y control."
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title10",
+      "art-182",
+      "Artículo 182. Denegación del reconocimiento y ejecución"
     ]
   ],
   "vulneraciones": [
@@ -3359,6 +3371,24 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title10",
       "art-48",
       "Artículo 48. Certificado de aeronavegabilidad para expo"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-29",
+      "Artículo 29. Contenido del Documento de Regulación Aero"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-50",
+      "Artículo 50. Operación de aeronaves civiles pilotadas p"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-53",
+      "Artículo 53. Modificación de la Ley 21/2003, de 7 de ju"
     ]
   ],
   "vuelo": [
@@ -4763,6 +4793,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title7",
+      "art-92",
+      "Artículo 92. Subvenciones a las Entidades locales por s"
     ]
   ],
   "vulnerabilidad": [
@@ -5939,6 +5975,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-54-2007-de-28-de-dic",
       "Artículo tercero. Modificación de la Ley 54/2007, de 28"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title3",
+      "art-35",
+      "Artículo 35. Descripción registral de las fincas que in"
     ]
   ],
   "vuelvan": [
@@ -7103,6 +7145,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
       "Artículo único. Modificación de la Ley Orgánica 3/2013,"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title3",
+      "art-60",
+      "Artículo 60. Aplicación del principio de especialidad a"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title4",
+      "art-92",
+      "Artículo 92. Aplicación del principio de especialidad a"
     ]
   ],
   "vuelquen": [
@@ -7395,6 +7449,14 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title3",
       "art-5",
       "Artículo 5. Integración de ventanillas únicas presencia"
+    ]
+  ],
+  "vulnerase": [
+    [
+      "BOE-A-2014-12029",
+      "title2",
+      "art-32",
+      "Artículo 32. Motivos generales para la denegación del r"
     ]
   ]
 };

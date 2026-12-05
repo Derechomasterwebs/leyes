@@ -457,6 +457,30 @@ window.BOE_SEARCH_SHARDS["dn"] = {
       "title2",
       "art-14",
       "Artículo 14. Inscripción de la identidad de los titular"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title1",
+      "art-9",
+      "Artículo 9. Créditos vinculantes."
+    ],
+    [
+      "BOE-A-2014-8712",
+      "title2",
+      "art-5",
+      "Artículo 5. Contenido del registro."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title4",
+      "art-98",
+      "Artículo 98. Procedimiento para la inscripción."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title4",
+      "art-111",
+      "Artículo 111. Creación de un fichero de datos de caráct"
     ]
   ],
   "dnsh": [
@@ -633,6 +657,18 @@ window.BOE_SEARCH_SHARDS["dn"] = {
       "title1",
       "art-8",
       "Artículo 8. Instrucción y trámites para la concesión de"
+    ],
+    [
+      "BOE-A-2014-8494",
+      "title1",
+      "art-13-bis",
+      "Artículo 13 bis. Modificaciones."
+    ],
+    [
+      "BOE-A-2014-8494",
+      "title1",
+      "art-13-ter",
+      "Artículo 13 ter. Obligaciones vinculadas al Plan de Rec"
     ]
   ],
   "dns": [

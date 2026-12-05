@@ -1073,6 +1073,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title6",
       "art-24",
       "Artículo 24. Infracciones."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-105",
+      "Artículo 105. Usos permitidos en la zona de servicio po"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title2",
+      "art-16",
+      "Artículo 16. Atraque, amarre y fondeo de buques inactiv"
     ]
   ],
   "ambiente": [
@@ -7491,6 +7503,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-18",
       "Artículo 18. De la colaboración con los funcionarios de"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-60",
+      "Artículo 60. Utilización del dominio público marítimo-t"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title7",
+      "art-198",
+      "Artículo 198. Caducidad del título administrativo."
     ]
   ],
   "ampliara": [
@@ -8045,6 +8069,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-18",
       "Artículo 18. Seguimiento y control."
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title6",
+      "art-122",
+      "Artículo 122. Procedimiento para la toma de decisión so"
     ]
   ],
   "ambientales": [
@@ -10571,6 +10601,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title1",
+      "art-4",
+      "Artículo 4. Exclusiones."
+    ],
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-10",
+      "Artículo 10. Tipos de gravamen y cuotas."
     ]
   ],
   "ampliar": [
@@ -12459,6 +12501,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-12",
       "Artículo 12. De las ampliaciones e incorporaciones de c"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title1",
+      "art-12",
+      "Artículo 12. De las ampliaciones e incorporaciones de c"
     ]
   ],
   "ampare": [
@@ -12677,6 +12725,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title9",
       "art-152",
       "Artículo 152. Solicitud de autorización de tránsito de "
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title4",
+      "art-48",
+      "Artículo 48. Autorización excepcional del Consejo de Mi"
     ]
   ],
   "ampliaciones": [
@@ -15099,6 +15153,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-21",
       "Artículo 21. Modalidades y documentación de la actuació"
+    ],
+    [
+      "BOE-A-2014-13621",
+      "title2",
+      "art-7",
+      "Artículo 7. Solicitud de emisión del certificado veteri"
+    ],
+    [
+      "BOE-A-2014-13359",
+      "title3",
+      "art-8",
+      "Artículo 8. Elementos sometidos al control metrológico "
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title4",
+      "art-52",
+      "Artículo 52. Extensión y régimen de la servidumbre de t"
     ]
   ],
   "amortizacion": [
@@ -16611,6 +16683,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-37-2007-de-16-de-novie",
       "Artículo único. Modificación de la Ley 37/2007, de 16 d"
+    ],
+    [
+      "BOE-A-2014-10874",
+      "title3",
+      "art-10",
+      "Artículo 10. Composición."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-40",
+      "Artículo 40. Plazo para resolver y decisión provisional"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-56",
+      "Artículo 56. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "amortizar": [
@@ -16817,6 +16907,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title7",
       "art-68",
       "Artículo 68. Medidas de urgencia."
+    ],
+    [
+      "BOE-A-2014-7533",
+      "title3",
+      "art-17",
+      "Artículo 17. Operaciones sobre cédulas y bonos de inter"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title3",
+      "art-61",
+      "Artículo 61. Desajustes temporales entre ingresos y cos"
     ]
   ],
   "ambulancia": [
@@ -17507,6 +17609,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-8",
       "Artículo 8. Tipos y dimensiones mínimas de los proyecto"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title5",
+      "art-50",
+      "Artículo 50. Información de la evolución de la Deuda de"
+    ],
+    [
+      "BOE-A-2014-10874",
+      "title3",
+      "art-15",
+      "Artículo 15. Funciones de la Presidencia del Consejo Ge"
+    ],
+    [
+      "BOE-A-2014-7533",
+      "title2",
+      "art-14",
+      "Artículo 14. Restablecimiento de la proporción."
     ]
   ],
   "ampliada": [
@@ -18783,6 +18903,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-31",
       "Artículo 31. Normas concursales."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title9",
+      "art-437",
+      "Artículo 437. Liquidación del siniestro y pago de la in"
     ]
   ],
   "amparandose": [
@@ -19537,6 +19663,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-14",
       "Artículo 14. Programación y gestión de las ofertas form"
+    ],
+    [
+      "BOE-A-2014-7290",
+      "title1",
+      "art-3",
+      "Artículo 3. Composición."
     ]
   ],
   "amplie": [
@@ -19689,6 +19821,30 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-31",
       "Artículo 31. Certificaciones."
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title6",
+      "art-116",
+      "Artículo 116. Plazo de supervisión de las medidas alter"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title8",
+      "art-151",
+      "Artículo 151. Procedimiento para el reconocimiento de l"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title9",
+      "art-167",
+      "Artículo 167. Procedimiento sobre el reconocimiento de "
+    ],
+    [
+      "BOE-A-2014-8494",
+      "title1",
+      "art-10",
+      "Artículo 10. Convenios marco de colaboración."
     ]
   ],
   "amortizada": [
@@ -19915,6 +20071,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title6",
       "art-47",
       "Artículo 47. Tratamiento de los accionistas."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title6",
+      "art-190",
+      "Artículo 190. Valoración de los rescates de las concesi"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-252",
+      "Artículo 252. Derecho a la entrega de las mercancías."
+    ],
+    [
+      "BOE-A-2014-7533",
+      "title2",
+      "art-14",
+      "Artículo 14. Restablecimiento de la proporción."
     ]
   ],
   "amueblados": [
@@ -20557,6 +20731,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-30",
       "Artículo 30. Régimen de supervisión de las sociedades d"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-173",
+      "Artículo 173. Plazo para la petición de la prórroga de "
     ]
   ],
   "amparara": [
@@ -20843,6 +21023,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title7",
       "art-53",
       "Artículo 53. Mecanismos de financiación y dotación pres"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-266",
+      "Artículo 266. Efectos de la sustitución."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title11",
+      "art-517",
+      "Artículo 517. Requerimiento del tenedor desposeído."
     ]
   ],
   "ampliatorio": [
@@ -21567,6 +21759,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-20",
       "Artículo 20. Financiación."
+    ],
+    [
+      "BOE-A-2014-13621",
+      "title2",
+      "art-7",
+      "Artículo 7. Solicitud de emisión del certificado veteri"
+    ],
+    [
+      "BOE-A-2014-13621",
+      "title2",
+      "art-10",
+      "Artículo 10. Emisión de certificados veterinarios de ex"
     ]
   ],
   "amenazados": [
@@ -21731,6 +21935,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title3",
+      "art-9",
+      "Artículo 9. Obras de defensa."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-347",
+      "Artículo 347. Concepto y requisitos del acto."
     ]
   ],
   "amojonamiento": [
@@ -21823,6 +22039,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title3",
+      "art-18",
+      "Artículo 18. Determinación del límite del dominio públi"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title3",
+      "art-24",
+      "Artículo 24. Proyecto de deslinde."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title3",
+      "art-30",
+      "Artículo 30. Efectos del deslinde."
     ]
   ],
   "amarres": [
@@ -22079,6 +22313,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-49",
       "Artículo 49. Medidas de carácter provisional."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title8",
+      "art-103",
+      "Artículo 103. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "amenazada": [
@@ -22153,6 +22393,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2014-9484",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "amplian": [
@@ -22367,6 +22613,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-5",
       "Artículo 5. Métodos de marcado."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title7",
+      "art-195",
+      "Artículo 195. Responsables de la infracción."
     ]
   ],
   "amateur": [
@@ -22911,6 +23163,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title9",
       "art-88",
       "Artículo 88. Sanciones a los que ejerzan cargos de admi"
+    ],
+    [
+      "BOE-A-2014-10874",
+      "title4",
+      "art-27",
+      "Artículo 27. Sanciones."
     ]
   ],
   "amparada": [
@@ -23339,6 +23597,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-136",
+      "Artículo 136. Actividades amparadas por otra concesión "
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title9",
+      "art-437",
+      "Artículo 437. Liquidación del siniestro y pago de la in"
     ]
   ],
   "amortizadas": [
@@ -23467,6 +23737,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-8",
       "Artículo 8. Fecha de efecto de la amortización de Notar"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title6",
+      "art-190",
+      "Artículo 190. Valoración de los rescates de las concesi"
     ]
   ],
   "amparadas": [
@@ -23931,6 +24207,30 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title10",
       "art-45",
       "Artículo 45. Certificado de aeronavegabilidad provision"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title3",
+      "art-3",
+      "Artículo 3. Bienes de dominio público marítimo-terrestr"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title3",
+      "art-11",
+      "Artículo 11. Derechos sobre los bienes de dominio públi"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title3",
+      "art-29",
+      "Artículo 29. Terrenos en situación de regresión grave."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-136",
+      "Artículo 136. Actividades amparadas por otra concesión "
     ]
   ],
   "amplios": [
@@ -24281,6 +24581,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
       "Artículo único. Modificación de la Ley 58/2003, de 17 d"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-287",
+      "Artículo 287. Concepto."
     ]
   ],
   "ambulantes": [
@@ -24645,6 +24951,36 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title8",
       "art-33",
       "Artículo 33. Determinación de las bases de certificació"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title3",
+      "art-24",
+      "Artículo 24. Retribuciones de los funcionarios del Esta"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title4",
+      "art-66",
+      "Artículo 66. Requisitos para transmitir una resolución "
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title5",
+      "art-96",
+      "Artículo 96. Requisitos para emitir una resolución de l"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-103",
+      "Artículo 103. Utilización o explotación de las zonas de"
+    ],
+    [
+      "BOE-A-2014-8061",
+      "title1",
+      "art-4",
+      "Artículo 4. Uso de la tarjeta de movimiento equina."
     ]
   ],
   "amenace": [
@@ -24983,6 +25319,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-47",
       "Artículo 47. Seguridad de las instalaciones."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title8",
+      "art-396",
+      "Artículo 396. Reclamaciones sujetas a limitación."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title9",
+      "art-427",
+      "Artículo 427. Deber de evitar o aminorar el daño."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title9",
+      "art-430",
+      "Artículo 430. Cuantía de la indemnización."
     ]
   ],
   "amoniaco": [
@@ -26159,6 +26513,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-12",
       "Artículo 12. De la Seguridad Social."
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title10",
+      "art-185",
+      "Artículo 185. Suspensión de la ejecución de una resoluc"
     ]
   ],
   "amplias": [
@@ -26389,6 +26749,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-32",
       "Artículo 32. Obligación de suministro a los consumidore"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-309",
+      "Artículo 309. Retraso en la entrega del buque o embarca"
     ]
   ],
   "amenazas": [
@@ -27539,6 +27905,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-36",
       "Artículo 36. Condiciones sanitarias básicas."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-37",
+      "Artículo 37. Supervisión del procedimiento de transpare"
     ]
   ],
   "ambulatorios": [
@@ -27647,6 +28019,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-11",
       "Artículo 11. Medidas respecto de la tasa del buque."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-58",
+      "Artículo 58. Artefacto naval."
     ]
   ],
   "amarra": [
@@ -27661,6 +28039,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-67",
       "Art. 67. Manipulación."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title9",
+      "art-440",
+      "Artículo 440. Comienzo y fin de la cobertura en el segu"
     ]
   ],
   "amenidad": [
@@ -28071,6 +28455,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-33",
       "Artículo 33. Beneficios fiscales reconocidos a las coop"
+    ],
+    [
+      "BOE-A-2014-13248",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-19-1994-de-6-de-julio-",
+      "Artículo único. Modificación de la Ley 19/1994, de 6 de"
     ]
   ],
   "amiga": [
@@ -28395,6 +28785,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-13-5",
       "Artículo 13. Cimentaciones."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title4",
+      "art-44",
+      "Artículo 44. Extensión de la zona de servidumbre de pro"
     ]
   ],
   "ambientacion": [
@@ -29911,6 +30307,30 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-5",
       "Artículo 5. Amortización de Notarías."
+    ]
+  ],
+  "amperio": [
+    [
+      "BOE-A-2014-13359",
+      "title2",
+      "art-2",
+      "Artículo 2. Sistema y unidades legales de medida."
+    ]
+  ],
+  "amortajado": [
+    [
+      "BOE-A-2014-7877",
+      "title4",
+      "art-180",
+      "Artículo 180. Destino de los cadáveres."
+    ]
+  ],
+  "amberes": [
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-356",
+      "Artículo 356. Libertad de pactos."
     ]
   ]
 };

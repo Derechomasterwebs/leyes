@@ -417,6 +417,18 @@ window.BOE_SEARCH_SHARDS["iz"] = {
       "title2",
       "art-2",
       "Artículo 2. Naturaleza, régimen jurídico y competencia."
+    ],
+    [
+      "BOE-A-2014-9336",
+      "title1",
+      "art-3",
+      "Artículo 3. Valores mensuales de los consumos de refere"
+    ],
+    [
+      "BOE-A-2014-8061",
+      "title1",
+      "art-7",
+      "Artículo 7. Diseño y personalización gráfica."
     ]
   ],
   "izado": [
@@ -449,6 +461,12 @@ window.BOE_SEARCH_SHARDS["iz"] = {
       "title16",
       "art-5-6",
       "Artículo 5. Características generales de los almacenes."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title2",
+      "art-22",
+      "Artículo 22. Exhibición del pabellón y submarinos."
     ]
   ],
   "izada": [

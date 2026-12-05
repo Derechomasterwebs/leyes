@@ -12087,6 +12087,18 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title6",
       "art-48",
       "Artículo 48. Secuencia y reglas especiales de la recapi"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title1",
+      "art-10",
+      "Artículo 10. Definiciones."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title4",
+      "art-115",
+      "Artículo 115. Referencias a los programas públicos de e"
     ]
   ],
   "efectuara": [
@@ -22501,6 +22513,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title5",
       "art-19",
       "Artículo 19. Materialización del pago."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title4",
+      "art-159",
+      "Artículo 159. Embarque y desembarque."
     ]
   ],
   "efectuarla": [
@@ -22887,6 +22905,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title4",
       "art-41",
       "Artículo 41. Elecciones."
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title3",
+      "art-59",
+      "Artículo 59. Entrega de objetos."
     ]
   ],
   "eficazmente": [
@@ -23869,6 +23893,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title4",
       "art-13",
       "Artículo 13. Promoción de la eficiencia energética en l"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-16",
+      "Artículo 16. Finalidad y objeto."
     ]
   ],
   "efectuando": [
@@ -24159,6 +24189,30 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title3",
       "art-21",
       "Artículo 21. Funciones del Operador del Mercado."
+    ],
+    [
+      "BOE-A-2014-10874",
+      "title3",
+      "art-14",
+      "Artículo 14. Funciones de los miembros de la Junta de G"
+    ],
+    [
+      "BOE-A-2014-10874",
+      "title4",
+      "art-29",
+      "Artículo 29. Actuaciones previas y expediente sancionad"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title4",
+      "art-183",
+      "Artículo 183. Peligro, abandono del buque y salvamento."
+    ],
+    [
+      "BOE-A-2014-7684",
+      "title1",
+      "art-6",
+      "Artículo 6. Propuestas de alta médica formuladas por la"
     ]
   ],
   "efectuarlas": [
@@ -24319,6 +24373,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title6",
       "art-75",
       "Artículo 75. Impuesto sobre el Valor Añadido."
+    ],
+    [
+      "BOE-A-2014-13248",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-19-1994-de-6-de-julio-",
+      "Artículo único. Modificación de la Ley 19/1994, de 6 de"
     ]
   ],
   "efectuo": [
@@ -24621,6 +24681,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-1-2000-de-7-de-enero",
       "Artículo primero. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title7",
+      "art-98",
+      "Artículo 98. Retenciones a practicar a las Entidades Lo"
     ]
   ],
   "efluente": [
@@ -24713,6 +24779,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-117",
+      "Artículo 117. Condiciones de las autorizaciones de vert"
     ]
   ],
   "efluentes": [
@@ -24973,6 +25045,18 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title37",
       "art-14-7",
       "Artículo 14. Depuración de efluentes líquidos."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-121",
+      "Artículo 121. Constitución de Juntas de Usuarios."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-125",
+      "Artículo 125. Prohibición de procesos industriales con "
     ]
   ],
   "efectuarle": [
@@ -25247,6 +25331,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title3",
       "art-14",
       "Artículo 14."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-32",
+      "Artículo 32. Régimen de las tarifas aeroportuarias."
     ]
   ],
   "efm": [
@@ -25309,6 +25399,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title7",
       "art-91",
       "Artículo 91. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title7",
+      "art-79",
+      "Artículo 79. Participación de los municipios en los tri"
     ]
   ],
   "efp": [
@@ -25349,6 +25445,36 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title1",
       "art-6",
       "Artículo 6. Punto de coordinación con los centros de re"
+    ],
+    [
+      "BOE-A-2014-12561",
+      "title1",
+      "art-3",
+      "Artículo 3. Autoridades competentes."
+    ],
+    [
+      "BOE-A-2014-12561",
+      "title2",
+      "art-5",
+      "Artículo 5. Tramitación de los procedimientos comunitar"
+    ],
+    [
+      "BOE-A-2014-12561",
+      "title2",
+      "art-7",
+      "Artículo 7. Procedimientos de autorización o de modific"
+    ],
+    [
+      "BOE-A-2014-12561",
+      "title2",
+      "art-10",
+      "Artículo 10. Determinación del límite máximo de residuo"
+    ],
+    [
+      "BOE-A-2014-12561",
+      "title3",
+      "art-16",
+      "Artículo 16. Obligaciones de los organismos independien"
     ]
   ],
   "eficiencias": [

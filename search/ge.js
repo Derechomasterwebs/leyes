@@ -5995,6 +5995,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-27",
       "Artículo 27. Comisiones de carácter técnico."
+    ],
+    [
+      "BOE-A-2014-13621",
+      "title2",
+      "art-7",
+      "Artículo 7. Solicitud de emisión del certificado veteri"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title4",
+      "art-44",
+      "Artículo 44. Extensión de la zona de servidumbre de pro"
+    ],
+    [
+      "BOE-A-2014-8132",
+      "title3",
+      "art-11",
+      "Artículo 11. Procedimiento para el pago de facturas."
     ]
   ],
   "gestores": [
@@ -10983,6 +11001,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación del título VI de la Ley 34/199"
+    ],
+    [
+      "BOE-A-2014-13302",
+      "title5",
+      "art-22",
+      "Artículo 22. Convenio de Gestión."
+    ],
+    [
+      "BOE-A-2014-12101",
+      "title3",
+      "art-16",
+      "Artículo 16. Coordinación en la extensión de normas ent"
     ]
   ],
   "generar": [
@@ -16095,6 +16125,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-30",
       "Artículo 30. Vacantes en la Junta de Gobierno del Coleg"
+    ],
+    [
+      "BOE-A-2014-7575",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito del reconocimiento."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-22",
+      "Artículo 22. Garantías para el mantenimiento de la red "
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title5",
+      "art-122",
+      "Artículo 122. Modificación de la Ley 35/2006, de 28 de "
     ]
   ],
   "geografico": [
@@ -17649,6 +17697,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-35",
       "Artículo 35. Juntas de Gobierno Territoriales."
+    ],
+    [
+      "BOE-A-2014-7685",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza y adscripción del Museo Naval y "
     ]
   ],
   "genitales": [
@@ -20127,6 +20181,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-23",
       "Artículo 23. Comunicación y notificación mediante corre"
+    ],
+    [
+      "BOE-A-2014-8275",
+      "title1",
+      "art-3",
+      "Artículo 3. Hecho generador."
     ]
   ],
   "generador": [
@@ -20453,6 +20513,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-6",
       "Artículo 6. Desagregación de la base imponible en las i"
+    ],
+    [
+      "BOE-A-2014-8275",
+      "title1",
+      "art-3",
+      "Artículo 3. Hecho generador."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-62",
+      "Artículo 62. Negocios jurídicos y derechos sobre el buq"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-385",
+      "Artículo 385. Sujetos responsables."
     ]
   ],
   "generalista": [
@@ -20793,6 +20871,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación y competencial."
+    ],
+    [
+      "BOE-A-2014-8138",
+      "title1",
+      "art-6",
+      "Artículo 6. El proyecto formativo."
+    ],
+    [
+      "BOE-A-2014-8138",
+      "title1",
+      "art-8",
+      "Artículo 8. Destinatarios de las prácticas y requisitos"
+    ],
+    [
+      "BOE-A-2014-8138",
+      "title1",
+      "art-13",
+      "Artículo 13. Informe de seguimiento intermedio e inform"
     ]
   ],
   "gestionado": [
@@ -21665,6 +21761,36 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-3",
       "Artículo 3. Sistema unificado de información del sector"
+    ],
+    [
+      "BOE-A-2015-1159",
+      "title2",
+      "art-3",
+      "Artículo 3. Principios generales del Registro Estatal d"
+    ],
+    [
+      "BOE-A-2015-850",
+      "title1",
+      "art-8",
+      "Artículo 8. Registro de AECT."
+    ],
+    [
+      "BOE-A-2014-13621",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title8",
+      "art-104",
+      "Artículo 104. Cotización a derechos pasivos y a las Mut"
+    ],
+    [
+      "BOE-A-2014-13302",
+      "title8",
+      "art-35",
+      "Artículo 35. Gestión del Fondo de Reserva de los Riesgo"
     ]
   ],
   "generan": [
@@ -22021,6 +22147,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
       "Artículo único. Modificación de la Ley de Enjuiciamient"
+    ],
+    [
+      "BOE-A-2014-8275",
+      "title1",
+      "art-3",
+      "Artículo 3. Hecho generador."
     ]
   ],
   "geolocalizacion": [
@@ -22107,6 +22239,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-7",
       "Artículo 7. Lugar de realización de las prestaciones de"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title3",
+      "art-26",
+      "Artículo 26. Aprobación del deslinde."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title3",
+      "art-34",
+      "Artículo 34. Comprobaciones registrales previas a la in"
     ]
   ],
   "generasen": [
@@ -24199,6 +24343,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-3",
       "Artículo 3. Justificación de las exposiciones médicas."
+    ],
+    [
+      "BOE-A-2014-13302",
+      "title3",
+      "art-6",
+      "Artículo 6. Riesgos políticos."
     ]
   ],
   "generalizado": [
@@ -25831,6 +25981,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title11",
+      "art-524",
+      "Artículo 524. Valoración pericial. Venta de los efectos"
     ]
   ],
   "geotermicos": [
@@ -27189,6 +27345,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title1",
+      "art-11",
+      "Artículo 11. De las limitaciones presupuestarias."
     ]
   ],
   "generaus": [
@@ -27469,6 +27637,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-25",
       "Artículo 25. Resolución de autorización."
+    ],
+    [
+      "BOE-A-2014-13058",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "gestoras": [
@@ -28553,6 +28727,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-9",
       "Artículo 9. Registros informáticos."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title4",
+      "art-164",
+      "Artículo 164. Contratación de dotaciones."
     ]
   ],
   "generado": [
@@ -30289,6 +30469,48 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-12",
       "Artículo 12. Comunicación y revisión del sobreseimiento"
+    ],
+    [
+      "BOE-A-2014-13302",
+      "title4",
+      "art-16",
+      "Artículo 16. Pago de la indemnización."
+    ],
+    [
+      "BOE-A-2014-13302",
+      "title4",
+      "art-17",
+      "Artículo 17. Cuantía de la indemnización."
+    ],
+    [
+      "BOE-A-2014-13302",
+      "title5",
+      "art-22",
+      "Artículo 22. Convenio de Gestión."
+    ],
+    [
+      "BOE-A-2014-12561",
+      "title2",
+      "art-5",
+      "Artículo 5. Tramitación de los procedimientos comunitar"
+    ],
+    [
+      "BOE-A-2014-12561",
+      "title2",
+      "art-10",
+      "Artículo 10. Determinación del límite máximo de residuo"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title6",
+      "art-319",
+      "Artículo 319. Concepto."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-378",
+      "Artículo 378. Titulares del derecho a la extracción."
     ]
   ],
   "generica": [
@@ -31715,6 +31937,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-66",
+      "Artículo 66. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title7",
+      "art-92",
+      "Artículo 92. Subvenciones a las Entidades locales por s"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-366",
+      "Artículo 366. Buques y cargamentos extranjeros con inmu"
     ]
   ],
   "gestione": [
@@ -32413,6 +32653,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-15",
       "Artículo 15. Impartición de la formación."
+    ],
+    [
+      "BOE-A-2014-13302",
+      "title5",
+      "art-20",
+      "Artículo 20. Conflicto de interés."
     ]
   ],
   "generico": [
@@ -32919,6 +33165,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2014-13621",
+      "title2",
+      "art-6",
+      "Artículo 6. Tipos de certificados y requisitos de expor"
+    ],
+    [
+      "BOE-A-2014-7575",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito del reconocimiento."
+    ],
+    [
+      "BOE-A-2014-7575",
+      "title2",
+      "art-3",
+      "Artículo 3. Solicitud de reconocimiento como EAP."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-50",
+      "Artículo 50. Operación de aeronaves civiles pilotadas p"
     ]
   ],
   "geotecnico": [
@@ -35305,6 +35575,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-17",
       "Artículo 17. Régimen de personal."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title4",
+      "art-38",
+      "Artículo 38. Determinación inicial de las pensiones del"
     ]
   ],
   "genericos": [
@@ -35667,6 +35943,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-5",
       "Artículo 5. Obligaciones de los agentes económicos."
+    ],
+    [
+      "BOE-A-2014-13621",
+      "title1",
+      "art-4",
+      "Artículo 4. Coordinación."
+    ],
+    [
+      "BOE-A-2014-13621",
+      "title2",
+      "art-6",
+      "Artículo 6. Tipos de certificados y requisitos de expor"
     ]
   ],
   "gestacion": [
@@ -36319,6 +36607,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-9",
       "Artículo 9. Organización del Establecimiento Penitencia"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-46",
+      "Artículo 46. Información a las autoridades administrati"
     ]
   ],
   "geograficamente": [
@@ -37369,6 +37663,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2014-8276",
+      "title4",
+      "art-20",
+      "Artículo 20. Finalidad de los Registros de Conductores."
     ]
   ],
   "gestoria": [
@@ -38413,6 +38713,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-5",
       "Artículo 5. Tramitación de los expedientes de demasías."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title3",
+      "art-67",
+      "Artículo 67. Modificación de la Ley 34/1998, de 7 de oc"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title3",
+      "art-68",
+      "Artículo 68. Modificación de la Ley 22/1973, de 21 de j"
     ]
   ],
   "geoespacial": [
@@ -38751,6 +39063,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2014-10059",
+      "title1",
+      "art-1",
+      "Artículo 1. Hibernación de la instalación."
     ]
   ],
   "geologicos": [
@@ -38987,6 +39305,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2014-10059",
+      "title2",
+      "art-3",
+      "Artículo 3. Asignación de la administración de las inst"
     ]
   ],
   "geologico": [
@@ -39307,6 +39631,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title5",
+      "art-49",
+      "Artículo 49. Operaciones de crédito autorizadas a organ"
     ]
   ],
   "generaran": [
@@ -39555,6 +39885,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-33",
       "Artículo 33. Obligaciones de información de los gestore"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title3",
+      "art-21",
+      "Artículo 21. Oferta de Empleo Público u otro instrument"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title7",
+      "art-208",
+      "Artículo 208. Abono de las cantidades procedentes de mu"
     ]
   ],
   "generarse": [
@@ -40419,6 +40761,42 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-23",
       "Artículo 23. Evaluación de la formación: Impacto y efic"
+    ],
+    [
+      "BOE-A-2015-1159",
+      "title4",
+      "art-15",
+      "Artículo 15. Naturaleza."
+    ],
+    [
+      "BOE-A-2014-13249",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2014-13249",
+      "title1",
+      "art-3",
+      "Artículo 3. Obligaciones de activación."
+    ],
+    [
+      "BOE-A-2014-8887",
+      "title1",
+      "art-2",
+      "Artículo 2. Aspectos básicos del modelo."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-21",
+      "Artículo 21. Servicio de interés económico general."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title3",
+      "art-60",
+      "Artículo 60. Retribución de las actividades reguladas."
     ]
   ],
   "germenes": [
@@ -42641,6 +43019,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-hipotecaria-en-su-re",
       "Artículo primero. Modificación de la Ley Hipotecaria en"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title3",
+      "art-33",
+      "Artículo 33. Inmatriculación e inscripción de los exces"
     ]
   ],
   "gespro": [
@@ -42929,6 +43313,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-14-2",
       "Artículo 14. Calderas de recuperación de lejías negras."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title3",
+      "art-68",
+      "Artículo 68. Modificación de la Ley 22/1973, de 21 de j"
     ]
   ],
   "georreferenciado": [
@@ -42991,6 +43381,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title3",
+      "art-21",
+      "Artículo 21. Procedimiento."
     ]
   ],
   "geologica": [
@@ -43071,6 +43467,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-93",
+      "Artículo 93. Contenido del estudio básico de dinámica l"
     ]
   ],
   "gestcuotas": [
@@ -43871,6 +44273,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-240-ter",
       "Artículo 240 ter. Delimitación cartográfica del dominio"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title4",
+      "art-44",
+      "Artículo 44. Extensión de la zona de servidumbre de pro"
     ]
   ],
   "gerencial": [
@@ -44105,6 +44513,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-14",
       "Artículo 14. Calles de rodaje."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-88",
+      "Artículo 88. Documentos a aportar con el proyecto básic"
     ]
   ],
   "germinales": [
@@ -44199,6 +44613,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-8",
       "Artículo 8. Otras obligaciones de las comunidades autón"
+    ],
+    [
+      "BOE-A-2014-8494",
+      "title1",
+      "art-13-ter",
+      "Artículo 13 ter. Obligaciones vinculadas al Plan de Rec"
     ]
   ],
   "gestalgar": [
@@ -45503,6 +45923,14 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title11",
       "art-59",
       "Artículo 59. Régimen sancionador."
+    ]
+  ],
+  "georreferenciar": [
+    [
+      "BOE-A-2014-10345",
+      "title3",
+      "art-26",
+      "Artículo 26. Aprobación del deslinde."
     ]
   ]
 };

@@ -4095,6 +4095,18 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2014-13359",
+      "title3",
+      "art-13",
+      "Artículo 13. Productos preenvasados."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title4",
+      "art-153",
+      "Artículo 153. Del administrador del condominio naval."
     ]
   ],
   "ostentada": [
@@ -5721,6 +5733,18 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación y competencial."
+    ],
+    [
+      "BOE-A-2014-8494",
+      "title1",
+      "art-6",
+      "Artículo 6. Beneficiarios."
+    ],
+    [
+      "BOE-A-2014-8494",
+      "title1",
+      "art-13",
+      "Artículo 13. Convenios específicos de colaboración."
     ]
   ],
   "ostentando": [
@@ -6119,6 +6143,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title2",
       "art-22",
       "Artículo 22. Pagos a los propietarios de los terrenos s"
+    ],
+    [
+      "BOE-A-2014-10059",
+      "title2",
+      "art-2",
+      "Artículo 2. Extinción de la concesión «Castor»."
     ]
   ],
   "ostentadas": [
@@ -6479,6 +6509,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title4",
       "art-32",
       "Artículo 32. Aclaración de resoluciones."
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title2",
+      "art-20",
+      "Artículo 20. Matrícula."
     ]
   ],
   "ostentarse": [
@@ -7039,6 +7075,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title11",
       "art-156",
       "Artículo 156. Extinción de la responsabilidad disciplin"
+    ],
+    [
+      "BOE-A-2014-12101",
+      "title2",
+      "art-5",
+      "Artículo 5. Retirada del reconocimiento."
     ]
   ],
   "oscilaran": [

@@ -447,6 +447,30 @@ window.BOE_SEARCH_SHARDS["ei"] = {
       "title1",
       "articulo-cuarto",
       "Artículo cuarto."
+    ],
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-44",
+      "Artículo 44. Hecho imponible."
+    ],
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-46",
+      "Artículo 46. Cuotas."
+    ],
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-55",
+      "Artículo 55. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-56",
+      "Artículo 56. Bases imponibles, tipos de gravamen y cuot"
     ]
   ],
   "eiccp": [

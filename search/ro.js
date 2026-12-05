@@ -537,6 +537,24 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-5",
       "Artículo 5. Condiciones de complementariedad y compatib"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-78",
+      "Artículo 78. Documentación de los buques nacionales."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-81",
+      "Artículo 81. Rol de Despacho y Dotación."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title4",
+      "art-159",
+      "Artículo 159. Embarque y desembarque."
     ]
   ],
   "rojo": [
@@ -1195,6 +1213,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-13",
       "Artículo 13. Informes sobre las candidaturas."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title2",
+      "art-18",
+      "Artículo 18. Despacho de buques."
     ]
   ],
   "roles": [
@@ -1559,6 +1583,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-21",
       "Artículo 21. Correcciones de los ingresos anuales proce"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title2",
+      "art-20",
+      "Artículo 20. Ausencia de control de la doble tipificaci"
     ]
   ],
   "rotulaciones": [
@@ -1937,6 +1967,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-13",
       "Artículo 13. Participación de la víctima en la ejecució"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title2",
+      "art-20",
+      "Artículo 20. Ausencia de control de la doble tipificaci"
     ]
   ],
   "rodio": [
@@ -3065,6 +3101,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-14",
       "Artículo 14. Calles de rodaje."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-29",
+      "Artículo 29. Contenido del Documento de Regulación Aero"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-53",
+      "Artículo 53. Modificación de la Ley 21/2003, de 7 de ju"
     ]
   ],
   "rogado": [
@@ -3451,6 +3499,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title36",
       "art-9-9",
       "Artículo 9. Instalaciones de seguridad."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-81",
+      "Artículo 81. Publicidad."
     ]
   ],
   "rodadura": [
@@ -4015,6 +4069,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-8",
       "Artículo 8. Derecho a recurrir."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title4",
+      "art-53",
+      "Artículo 53. Extensión de la servidumbre de acceso al m"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title4",
+      "art-59",
+      "Artículo 59. Extensión y régimen de la zona de influenc"
     ]
   ],
   "rotulo": [
@@ -4303,6 +4369,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-15-2007-de-3-de-juli",
       "Artículo primero. Modificación de la Ley 15/2007, de 3 "
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-81",
+      "Artículo 81. Publicidad."
     ]
   ],
   "rodea": [
@@ -4541,6 +4613,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-11",
       "Artículo 11. Contenido de la sentencia."
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title2",
+      "art-20",
+      "Artículo 20. Ausencia de control de la doble tipificaci"
     ]
   ],
   "roma": [
@@ -4891,6 +4969,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-21",
       "Artículo 21. Intensidad de las ayudas a la producción."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-95",
+      "Artículo 95. Localización de los paseos marítimos."
     ]
   ],
   "rodean": [
@@ -6359,6 +6443,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title5",
       "art-15",
       "Artículo 15. La responsabilidad progresiva del resident"
+    ],
+    [
+      "BOE-A-2015-1159",
+      "title3",
+      "art-11",
+      "Artículo 11. El Pleno del Observatorio de la Cadena Ali"
     ]
   ],
   "roten": [
@@ -6409,6 +6499,24 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title6",
       "art-10-5",
       "Artículo 10. Comprobaciones previas a la recarga de bot"
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title2",
+      "art-25",
+      "Artículo 25. Reconocimientos e inspecciones."
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title2",
+      "art-33",
+      "Artículo 33. Reconocimiento del peso en rosca."
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title2",
+      "art-36",
+      "Artículo 36. Certificado de conformidad y certificado d"
     ]
   ],
   "rociado": [
@@ -6615,6 +6723,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title5",
       "art-40",
       "Artículo 40. Zonas geográficas de UAS generales por raz"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-74",
+      "Artículo 74. Normas generales para la ocupación de las "
     ]
   ],
   "rosas": [
@@ -6993,6 +7107,22 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-7",
       "Artículo 7. Instalación de despachos."
+    ]
+  ],
+  "rotuladas": [
+    [
+      "BOE-A-2015-2293",
+      "title3",
+      "art-6",
+      "Artículo 6. Disponibilidad y colocación."
+    ]
+  ],
+  "rotulada": [
+    [
+      "BOE-A-2015-2293",
+      "title3",
+      "art-6",
+      "Artículo 6. Disponibilidad y colocación."
     ]
   ]
 };

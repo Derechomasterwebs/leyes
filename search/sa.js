@@ -13333,6 +13333,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-1-2000-de-7-de-enero",
       "Artículo primero. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title3",
+      "art-60",
+      "Artículo 60. Aplicación del principio de especialidad a"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title4",
+      "art-92",
+      "Artículo 92. Aplicación del principio de especialidad a"
     ]
   ],
   "salvaguardar": [
@@ -19557,6 +19569,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-43",
       "Artículo 43. Registro Central de Infracciones contra la"
+    ],
+    [
+      "BOE-A-2014-13359",
+      "title6",
+      "art-23",
+      "Artículo 23. Sanciones."
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title3",
+      "art-47",
+      "Artículo 47. Medidas no sancionadoras."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-53",
+      "Artículo 53. Modificación de la Ley 21/2003, de 7 de ju"
     ]
   ],
   "salazones": [
@@ -26705,6 +26735,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-10",
       "Artículo 10. Formación programada por las empresas."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title3",
+      "art-20",
+      "Artículo 20. Bases y coordinación de la planificación g"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title3",
+      "art-34",
+      "Artículo 34. Requisitos para la determinación o modific"
     ]
   ],
   "salarial": [
@@ -28991,6 +29033,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title9",
       "art-35",
       "Artículo 35. Emisión del certificado de conformidad."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title4",
+      "art-47",
+      "Artículo 47. Actuaciones sujetas a autorización."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title10",
+      "art-473",
+      "Artículo 473. Embargo por otros créditos."
     ]
   ],
   "salario": [
@@ -30153,6 +30207,42 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-5",
       "Artículo 5. Régimen, aplicación y eficacia de las sanci"
+    ],
+    [
+      "BOE-A-2014-13359",
+      "title6",
+      "art-23",
+      "Artículo 23. Sanciones."
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title3",
+      "art-60",
+      "Artículo 60. Aplicación del principio de especialidad a"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title4",
+      "art-92",
+      "Artículo 92. Aplicación del principio de especialidad a"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-383",
+      "Artículo 383. Objetos pertenecientes al patrimonio cult"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-35",
+      "Artículo 35. Información suministrada."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title3",
+      "art-82",
+      "Artículo 82. Sanciones por las infracciones tipificadas"
     ]
   ],
   "satisfaga": [
@@ -30815,6 +30905,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-25",
       "Artículo 25. Pagos y recaudación de cuotas."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title3",
+      "art-30",
+      "Artículo 30. Retribuciones del personal estatutario y d"
     ]
   ],
   "satisfechas": [
@@ -33359,6 +33455,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-158",
+      "Artículo 158. Concurso para el otorgamiento de concesio"
     ]
   ],
   "sabado": [
@@ -34775,6 +34877,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-11",
       "Artículo 11. Modificación de La Ley 10/2012, de 20 de n"
+    ],
+    [
+      "BOE-A-2014-8132",
+      "title3",
+      "art-11",
+      "Artículo 11. Procedimiento para el pago de facturas."
     ]
   ],
   "sancionarse": [
@@ -34927,6 +35035,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-45",
       "Artículo 45. Carácter subsidiario del procedimiento adm"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title3",
+      "art-85",
+      "Artículo 85. Naturaleza de las sanciones y responsabili"
     ]
   ],
   "satisfactoria": [
@@ -35223,6 +35337,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title2",
+      "art-26",
+      "Artículo 26. Reconocimiento inicial."
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title2",
+      "art-38",
+      "Artículo 38. Prórroga de la validez del certificado de "
     ]
   ],
   "sancionaran": [
@@ -35975,6 +36101,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-39",
       "Artículo 39. Sanciones."
+    ],
+    [
+      "BOE-A-2014-13359",
+      "title6",
+      "art-23",
+      "Artículo 23. Sanciones."
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title3",
+      "art-46",
+      "Artículo 46. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title3",
+      "art-82",
+      "Artículo 82. Sanciones por las infracciones tipificadas"
     ]
   ],
   "sancionada": [
@@ -36727,6 +36871,30 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-31",
       "Artículo 31. Normas concursales."
+    ],
+    [
+      "BOE-A-2014-13248",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-19-1994-de-6-de-julio-",
+      "Artículo único. Modificación de la Ley 19/1994, de 6 de"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title10",
+      "art-183",
+      "Artículo 183. Revisión de la cuantía de la sanción."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-165",
+      "Artículo 165. Supuestos de caducidad de las autorizacio"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title7",
+      "art-196",
+      "Artículo 196. Sanción de las infracciones."
     ]
   ],
   "sanguesa": [
@@ -38151,6 +38319,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto, ámbito de aplicación y creación de "
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title1",
+      "art-5",
+      "Artículo 5. Régimen aplicable a los buques."
     ]
   ],
   "satisfactorio": [
@@ -38537,6 +38711,66 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-13",
       "Artículo 13. Organización de la formación programada po"
+    ],
+    [
+      "BOE-A-2014-13621",
+      "title1",
+      "art-5",
+      "Artículo 5. Obligaciones generales y responsabilidad."
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title2",
+      "art-26",
+      "Artículo 26. Reconocimiento inicial."
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title2",
+      "art-27",
+      "Artículo 27. Reconocimiento de renovación."
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title2",
+      "art-28",
+      "Artículo 28. Reconocimiento intermedio."
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title2",
+      "art-29",
+      "Artículo 29. Reconocimiento anual."
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title2",
+      "art-30",
+      "Artículo 30. Inspecciones del exterior de la obra viva."
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title2",
+      "art-31",
+      "Artículo 31. Reconocimiento del sistema propulsivo."
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title2",
+      "art-32",
+      "Artículo 32. Reconocimiento de las instalaciones radioe"
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title2",
+      "art-33",
+      "Artículo 33. Reconocimiento del peso en rosca."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-50",
+      "Artículo 50. Operación de aeronaves civiles pilotadas p"
     ]
   ],
   "salvaguardando": [
@@ -38677,6 +38911,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
       "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2014-8138",
+      "title1",
+      "art-9",
+      "Artículo 9. Derechos y deberes de los estudiantes en pr"
     ]
   ],
   "satisfacerla": [
@@ -40623,6 +40863,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios de resolución."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title2",
+      "art-5",
+      "Artículo 5. Aplicación a buques nacionales."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-78",
+      "Artículo 78. Documentación de los buques nacionales."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title4",
+      "art-157",
+      "Artículo 157. Ámbito de aplicación."
     ]
   ],
   "satisfacerlas": [
@@ -40697,6 +40955,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title7",
       "art-110",
       "Artículo 110."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title8",
+      "art-400",
+      "Artículo 400. Concurrencia de acreedores."
     ]
   ],
   "satisfactoriamente": [
@@ -42475,6 +42739,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-4",
       "Artículo 4. Obligaciones de los titulares de permisos d"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title4",
+      "art-183",
+      "Artículo 183. Peligro, abandono del buque y salvamento."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-222",
+      "Artículo 222. Desviación."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title9",
+      "art-427",
+      "Artículo 427. Deber de evitar o aminorar el daño."
     ]
   ],
   "salgan": [
@@ -44183,6 +44465,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-5",
       "Artículo 5. Amortización de Notarías."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-69",
+      "Artículo 69. Coeficientes correctores de aplicación a l"
     ]
   ],
   "salvoconductos": [
@@ -44931,6 +45219,42 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-7",
       "Artículo 7. Instalación de despachos."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title3",
+      "art-32",
+      "Artículo 32. Recompensas, cruces, medallas y pensiones "
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-67",
+      "Artículo 67. Tasa de aproximación."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-69",
+      "Artículo 69. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-2014-13359",
+      "title2",
+      "art-4",
+      "Artículo 4. Patrones nacionales y diseminación de las u"
+    ],
+    [
+      "BOE-A-2014-7685",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza y adscripción del Museo Naval y "
+    ],
+    [
+      "BOE-A-2014-7685",
+      "title1",
+      "art-7",
+      "Artículo 7. Del Real Patronato."
     ]
   ],
   "sancionar": [
@@ -45557,6 +45881,36 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-19",
       "Artículo 19. Refuerzo del control y la capacidad sancio"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title7",
+      "art-205",
+      "Artículo 205. Multa a empresas suministradoras de servi"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title7",
+      "art-209",
+      "Artículo 209. Procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title7",
+      "art-218",
+      "Artículo 218. Desahucio administrativo."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title2",
+      "art-23",
+      "Artículo 23. Régimen especial de navegación por la zona"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title2",
+      "art-35",
+      "Artículo 35. Medidas especiales a adoptar en la zona co"
     ]
   ],
   "sabados": [
@@ -46121,6 +46475,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-9",
       "Artículo 9. Contratación de capacidad de salida desde e"
+    ],
+    [
+      "BOE-A-2014-10874",
+      "title3",
+      "art-17",
+      "Artículo 17. Electores."
     ]
   ],
   "salientes": [
@@ -46863,6 +47223,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-14",
       "Artículo 14. Personal funcionario."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-75",
+      "Artículo 75. Principio de legitimación."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title4",
+      "art-184",
+      "Artículo 184. Primacía del criterio profesional."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-372",
+      "Artículo 372. Deber de balizamiento y de prevención de "
     ]
   ],
   "salubridad": [
@@ -47081,6 +47459,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-13-4",
       "Artículo 13. Instalaciones para mezclas respirable de g"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title8",
+      "art-225",
+      "Artículo 225. Competencias municipales."
     ]
   ],
   "salvaguardarse": [
@@ -47125,6 +47509,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-6",
       "Artículo 6. Apertura, traslado o ampliación de establec"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 7/1996, de 15 de ene"
     ]
   ],
   "sancionables": [
@@ -47271,6 +47661,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-22",
       "Artículo 22. Medidas derivadas de la actividad inspecto"
+    ],
+    [
+      "BOE-A-2014-10874",
+      "title4",
+      "art-26",
+      "Artículo 26. Infracciones."
     ]
   ],
   "salvado": [
@@ -47447,6 +47843,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title9",
       "art-90",
       "Artículo 90. Responsabilidad de los cargos de administr"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-349",
+      "Artículo 349. Contribución a la avería gruesa."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-362",
+      "Artículo 362. Derecho a premio."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-365",
+      "Artículo 365. Derecho de retención."
     ]
   ],
   "saneen": [
@@ -48313,6 +48727,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-75",
       "Artículo 75. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-66",
+      "Artículo 66. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title1",
+      "art-8",
+      "Artículo 8. Personal de radiocomunicaciones y servicios"
     ]
   ],
   "saludables": [
@@ -49057,6 +49483,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title4",
+      "art-47",
+      "Artículo 47. Actuaciones sujetas a autorización."
     ]
   ],
   "saturacion": [
@@ -49495,6 +49927,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-5",
       "Artículo 5. Amortización de Notarías."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-67",
+      "Artículo 67. Tasa de aproximación."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-69",
+      "Artículo 69. Coeficientes correctores de aplicación a l"
     ]
   ],
   "santidad": [
@@ -49537,6 +49981,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-48",
       "Artículo 48. Solicitudes que reivindiquen la prioridad "
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-126",
+      "Artículo 126. Autorizaciones de extracciones de áridos "
     ]
   ],
   "satisfaciendo": [
@@ -49599,6 +50049,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title11",
       "art-45",
       "Artículo 45. Procedimiento de notificación."
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title1",
+      "art-5",
+      "Artículo 5. Régimen aplicable a los buques."
     ]
   ],
   "salvamentos": [
@@ -49625,6 +50081,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "articulo-treinta-y-cinco",
       "Artículo treinta y cinco."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-359",
+      "Artículo 359. Aplicación a buques de Estado."
     ]
   ],
   "sacas": [
@@ -52123,6 +52585,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-37",
       "Artículo 37. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title4",
+      "art-38",
+      "Artículo 38. Determinación inicial de las pensiones del"
     ]
   ],
   "sat": [
@@ -52959,6 +53427,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-80",
       "Artículo 80. Prestaciones patrimoniales de carácter púb"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-67",
+      "Artículo 67. Tasa de aproximación."
     ]
   ],
   "santiago": [
@@ -53111,6 +53585,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-5",
       "Artículo 5. Amortización de Notarías."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-67",
+      "Artículo 67. Tasa de aproximación."
     ]
   ],
   "salamanca": [
@@ -53311,6 +53791,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-5",
       "Artículo 5. Amortización de Notarías."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-67",
+      "Artículo 67. Tasa de aproximación."
     ]
   ],
   "satisfaciendose": [
@@ -53959,6 +54445,30 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "articulo-cuarenta",
       "Artículo cuarenta."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-359",
+      "Artículo 359. Aplicación a buques de Estado."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-362",
+      "Artículo 362. Derecho a premio."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-365",
+      "Artículo 365. Derecho de retención."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-368",
+      "Artículo 368. Bienes salvados de propiedad desconocida."
     ]
   ],
   "saldaran": [
@@ -54221,6 +54731,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-19",
       "Artículo 19. Controles."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-348",
+      "Artículo 348. Sacrificios admisibles en avería gruesa."
     ]
   ],
   "salieran": [
@@ -54799,6 +55315,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-6",
       "Artículo 6. Condiciones de seguridad y habitabilidad pa"
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title1",
+      "art-5",
+      "Artículo 5. Régimen aplicable a los buques."
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title2",
+      "art-26",
+      "Artículo 26. Reconocimiento inicial."
     ]
   ],
   "salio": [
@@ -56403,6 +56931,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "articulo-segundo-modificacion-del-codigo-civil",
       "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title4",
+      "art-183",
+      "Artículo 183. Peligro, abandono del buque y salvamento."
     ]
   ],
   "sacada": [
@@ -57611,6 +58145,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-4",
       "Artículo 4. Requisitos generales."
+    ],
+    [
+      "BOE-A-2014-9336",
+      "title1",
+      "art-3",
+      "Artículo 3. Valores mensuales de los consumos de refere"
     ]
   ],
   "salvoconducto": [
@@ -57769,6 +58309,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-24",
       "Artículo 24."
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title2",
+      "art-20",
+      "Artículo 20. Ausencia de control de la doble tipificaci"
     ]
   ],
   "sarc": [
@@ -57861,6 +58407,42 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-6",
       "Artículo 6. Pruebas relativas al grado de integración e"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-362",
+      "Artículo 362. Derecho a premio."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-363",
+      "Artículo 363. Reparto del premio entre armador y dotaci"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-365",
+      "Artículo 365. Derecho de retención."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-367",
+      "Artículo 367. Intervención de la Administración Marítim"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-368",
+      "Artículo 368. Bienes salvados de propiedad desconocida."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-369",
+      "Artículo 369. Supuestos de aplicación y relación con el"
     ]
   ],
   "saldados": [
@@ -57885,6 +58467,42 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-7",
       "Artículo 7. Instalación de despachos."
+    ]
+  ],
+  "salvacion": [
+    [
+      "BOE-A-2014-7877",
+      "title4",
+      "art-183",
+      "Artículo 183. Peligro, abandono del buque y salvamento."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-347",
+      "Artículo 347. Concepto y requisitos del acto."
+    ]
+  ],
+  "salvadores": [
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-360",
+      "Artículo 360. Salvamento ordenado o supervisado por la "
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-362",
+      "Artículo 362. Derecho a premio."
+    ]
+  ],
+  "salvaren": [
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-368",
+      "Artículo 368. Bienes salvados de propiedad desconocida."
     ]
   ]
 };

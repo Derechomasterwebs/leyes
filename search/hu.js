@@ -4041,6 +4041,24 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "art-13",
       "Artículo 13. Graduación de las sanciones pecuniarias."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title8",
+      "art-225",
+      "Artículo 225. Competencias municipales."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title4",
+      "art-183",
+      "Artículo 183. Peligro, abandono del buque y salvamento."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-222",
+      "Artículo 222. Desviación."
     ]
   ],
   "hundimiento": [
@@ -4127,6 +4145,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-6",
       "Artículo 6. Concesión de créditos extraordinarios y de "
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-373",
+      "Artículo 373. Conservación de la propiedad."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-374",
+      "Artículo 374. Prescripción a favor del Estado."
     ]
   ],
   "hundido": [
@@ -4141,6 +4171,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title16",
       "art-304",
       "Artículo 304. Hundimiento de buques."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-374",
+      "Artículo 374. Prescripción a favor del Estado."
     ]
   ],
   "hundidos": [
@@ -4251,6 +4287,72 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title7",
       "art-36",
       "Artículo 36. Buques y embarcaciones de Estado que forme"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-128",
+      "Artículo 128. Competencia para el otorgamiento de las a"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-152",
+      "Artículo 152. Tramitación de las solicitudes de autoriz"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title2",
+      "art-16",
+      "Artículo 16. Atraque, amarre y fondeo de buques inactiv"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-122",
+      "Artículo 122. Régimen jurídico de los privilegios marít"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-369",
+      "Artículo 369. Supuestos de aplicación y relación con el"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-372",
+      "Artículo 372. Deber de balizamiento y de prevención de "
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-373",
+      "Artículo 373. Conservación de la propiedad."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-376",
+      "Artículo 376. Operaciones de exploración."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-377",
+      "Artículo 377. Operaciones de extracción."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-378",
+      "Artículo 378. Titulares del derecho a la extracción."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-382",
+      "Artículo 382. Buques y embarcaciones de Estado naufraga"
     ]
   ],
   "hubiere": [
@@ -9681,6 +9783,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios rectores de la acción de los pod"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-17",
+      "Artículo 17. Gestión directa de los aeropuertos de inte"
     ]
   ],
   "huespedes": [
@@ -10499,6 +10607,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-6",
       "Artículo 6. Organización y funcionamiento."
+    ],
+    [
+      "BOE-A-2014-13621",
+      "title2",
+      "art-7",
+      "Artículo 7. Solicitud de emisión del certificado veteri"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title2",
+      "art-11",
+      "Artículo 11. Polizones."
     ]
   ],
   "huelgas": [
@@ -10621,6 +10741,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-12",
       "Artículo 12. De la función inspectora."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title9",
+      "art-418",
+      "Artículo 418. Exclusión de algunos riesgos."
     ]
   ],
   "humanitarias": [
@@ -11469,6 +11595,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-54-2007-de-28-de-dic",
       "Artículo tercero. Modificación de la Ley 54/2007, de 28"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title3",
+      "art-58",
+      "Artículo 58. Entrega de la persona reclamada."
     ]
   ],
   "humanitario": [
@@ -12633,6 +12765,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-43",
       "Artículo 43. Reconocimiento de complementos por mínimos"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title4",
+      "art-39",
+      "Artículo 39. Determinación inicial de las pensiones esp"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title4",
+      "art-44",
+      "Artículo 44. Reconocimiento de complementos para mínimo"
     ]
   ],
   "humanizacion": [
@@ -13037,6 +13181,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title4",
+      "art-48",
+      "Artículo 48. Autorización excepcional del Consejo de Mi"
     ]
   ],
   "huerfano": [
@@ -13291,6 +13441,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-4",
       "Artículo 4. Modificación de la Ley 35/2006, de 28 de no"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title4",
+      "art-45",
+      "Artículo 45. Reconocimiento de los complementos para mí"
     ]
   ],
   "huerfanas": [
@@ -14081,6 +14237,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-5",
       "Artículo 5. Amortización de Notarías."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-69",
+      "Artículo 69. Coeficientes correctores de aplicación a l"
     ]
   ],
   "huella": [
@@ -15617,6 +15779,22 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ]
+  ],
+  "humedades": [
+    [
+      "BOE-A-2014-12101",
+      "title6",
+      "art-23",
+      "Artículo 23. Declaración de las empresas de primera tra"
+    ]
+  ],
+  "hundan": [
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-370",
+      "Artículo 370. Obligación de notificación."
     ]
   ]
 };

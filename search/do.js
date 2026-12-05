@@ -5969,6 +5969,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-6",
       "Artículo 6. Otras modificaciones en la Ley 34/1998, de "
+    ],
+    [
+      "BOE-A-2014-10059",
+      "title2",
+      "art-2",
+      "Artículo 2. Extinción de la concesión «Castor»."
+    ],
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-46",
+      "Artículo 46. Cuotas."
     ]
   ],
   "documentos": [
@@ -9681,6 +9693,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-12",
       "Artículo 12. Procesos relativos a la determinación de d"
+    ],
+    [
+      "BOE-A-2014-13302",
+      "title5",
+      "art-23",
+      "Artículo 23. Habilitación del Agente Gestor."
     ]
   ],
   "dolo": [
@@ -10523,6 +10541,60 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title7",
+      "art-195",
+      "Artículo 195. Responsables de la infracción."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-113",
+      "Artículo 113. Responsabilidad del constructor."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-277",
+      "Artículo 277. Régimen de responsabilidad."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title9",
+      "art-414",
+      "Artículo 414. Póliza estimada."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title9",
+      "art-415",
+      "Artículo 415. Seguro múltiple."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title9",
+      "art-419",
+      "Artículo 419. Dolo y culpa del asegurado y sus dependie"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title9",
+      "art-424",
+      "Artículo 424. Efectos de la inexactitud o reticencia."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title9",
+      "art-426",
+      "Artículo 426. Comunicación del siniestro."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title9",
+      "art-437",
+      "Artículo 437. Liquidación del siniestro y pago de la in"
     ]
   ],
   "documento": [
@@ -13651,6 +13723,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title2",
+      "art-15",
+      "Artículo 15. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title4",
+      "art-114",
+      "Artículo 114. Modificación de la Ley 56/2003, de 16 de "
     ]
   ],
   "dotaran": [
@@ -13989,6 +14073,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title6",
       "art-28",
       "Artículo 28. Estructuras paritarias sectoriales."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title7",
+      "art-101",
+      "Artículo 101. Transferencias a Comunidades Autónomas co"
     ]
   ],
   "doctorado": [
@@ -15513,6 +15603,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-8",
       "Artículo 8. Miembros de Número."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title3",
+      "art-21",
+      "Artículo 21. Oferta de Empleo Público u otro instrument"
     ]
   ],
   "doctora": [
@@ -20991,6 +21087,48 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
       "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title2",
+      "art-7",
+      "Artículo 7. Emisión y documentación de órdenes y resolu"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title3",
+      "art-36",
+      "Artículo 36. Contenido de la orden europea de detención"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title7",
+      "art-135",
+      "Artículo 135. Documentación de la orden europea de prot"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title8",
+      "art-147",
+      "Artículo 147. Documentación de la resolución de embargo"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title9",
+      "art-160",
+      "Artículo 160. Documentación de la resolución de decomis"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title10",
+      "art-177",
+      "Artículo 177. Documentación de la resolución por la que"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title11",
+      "art-188",
+      "Artículo 188. Contenido de la orden europea de investig"
     ]
   ],
   "domingos": [
@@ -21531,6 +21669,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación del título VI de la Ley 34/199"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title3",
+      "art-57",
+      "Artículo 57. Modificación de la Ley 34/1998, de 7 de oc"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title3",
+      "art-58",
+      "Artículo 58. Listado de operadores al por mayor de GLP "
     ]
   ],
   "dotados": [
@@ -22903,6 +23053,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-14",
       "Artículo 14. Procesos relativos a la participación en p"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title3",
+      "art-21",
+      "Artículo 21. Oferta de Empleo Público u otro instrument"
     ]
   ],
   "dota": [
@@ -23121,6 +23277,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-114",
       "Artículo 114. Fondos de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title7",
+      "art-93",
+      "Artículo 93. Compensación a los Ayuntamientos de los be"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title7",
+      "art-102",
+      "Artículo 102. Fondos de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-2014-13248",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-19-1994-de-6-de-julio-",
+      "Artículo único. Modificación de la Ley 19/1994, de 6 de"
     ]
   ],
   "dotada": [
@@ -23645,6 +23819,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-9",
       "Artículo 9. Bolsa de denominaciones sociales con reserv"
+    ],
+    [
+      "BOE-A-2014-13248",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-19-1994-de-6-de-julio-",
+      "Artículo único. Modificación de la Ley 19/1994, de 6 de"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title4",
+      "art-46",
+      "Artículo 46. Prohibiciones en la zona de servidumbre de"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-72",
+      "Artículo 72. Usos prohibidos de estacionamiento, circul"
     ]
   ],
   "dolor": [
@@ -27075,6 +27267,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-46",
+      "Artículo 46. Cuotas."
     ]
   ],
   "domiciliados": [
@@ -27563,6 +27761,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-46",
+      "Artículo 46. Cuotas."
+    ],
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-60",
+      "Artículo 60. Sujeto pasivo."
     ]
   ],
   "dolencia": [
@@ -28259,6 +28469,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-1",
       "Artículo 1. Naturaleza de la Real Academia de Ciencias "
+    ],
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-39",
+      "Artículo 39. Hecho imponible."
     ]
   ],
   "documentaran": [
@@ -28681,6 +28897,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-33",
       "Artículo 33. Obligaciones de información de los gestore"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title2",
+      "art-7",
+      "Artículo 7. Emisión y documentación de órdenes y resolu"
     ]
   ],
   "doloso": [
@@ -30525,6 +30747,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-10",
       "Artículo 10. Procedimiento para el pago."
+    ],
+    [
+      "BOE-A-2014-9337",
+      "title1",
+      "art-3",
+      "Artículo 3. Establecimiento y requisitos de la norma de"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-50",
+      "Artículo 50. Operación de aeronaves civiles pilotadas p"
     ]
   ],
   "dotar": [
@@ -31361,6 +31595,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title2",
+      "art-15",
+      "Artículo 15. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-56",
+      "Artículo 56. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "documentado": [
@@ -32483,6 +32729,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title9",
       "art-90",
       "Artículo 90. Responsabilidad de los cargos de administr"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-387",
+      "Artículo 387. Culpa del perjudicado."
     ]
   ],
   "dotandola": [
@@ -33019,6 +33271,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-57",
       "Artículo 57. Otros recursos."
+    ],
+    [
+      "BOE-A-2014-10874",
+      "title5",
+      "art-31",
+      "Artículo 31. Recursos económicos del Consejo General."
     ]
   ],
   "documenten": [
@@ -35225,6 +35483,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-hipotecaria-en-su-re",
       "Artículo primero. Modificación de la Ley Hipotecaria en"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title9",
+      "art-158",
+      "Artículo 158. Autoridades judiciales competentes en Esp"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-132",
+      "Artículo 132. Contenido del documento de constitución."
     ]
   ],
   "doctrinal": [
@@ -36035,6 +36305,30 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-27",
       "Artículo 27. Creación del Organismo Estatal Inspección "
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title7",
+      "art-102",
+      "Artículo 102. Fondos de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-2014-13248",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-19-1994-de-6-de-julio-",
+      "Artículo único. Modificación de la Ley 19/1994, de 6 de"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title3",
+      "art-73",
+      "Artículo 73. Organización, gestión y control del Fondo."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title3",
+      "art-74",
+      "Artículo 74. Dotación económica del Fondo Nacional de E"
     ]
   ],
   "dora": [
@@ -36181,6 +36475,120 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-16",
       "Artículo 16. Compensación de costes al gestor de los ae"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-16",
+      "Artículo 16. Finalidad y objeto."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-19",
+      "Artículo 19. Definiciones en el ámbito aeroportuario."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-20",
+      "Artículo 20. Competencias, deber de colaboración y fina"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-23",
+      "Artículo 23. Documento de Regulación Aeroportuaria."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-24",
+      "Artículo 24. Propuesta de Aena, S.A., de Documento de R"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-25",
+      "Artículo 25. Elaboración y propuesta de aprobación del "
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-26",
+      "Artículo 26. Aprobación del Documento de Regulación Aer"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-27",
+      "Artículo 27. Modificación del Documento de Regulación A"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-29",
+      "Artículo 29. Contenido del Documento de Regulación Aero"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-31",
+      "Artículo 31. Supervisión y seguimiento del Documento de"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-32",
+      "Artículo 32. Régimen de las tarifas aeroportuarias."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-33",
+      "Artículo 33. Determinación del ingreso máximo anual por"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-34",
+      "Artículo 34. Establecimiento de las tarifas aeroportuar"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-35",
+      "Artículo 35. Información suministrada."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-36",
+      "Artículo 36. Acuerdos sobre el nivel de servicio y serv"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-43",
+      "Artículo 43. Infracciones."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-48",
+      "Artículo 48. Modificación de los anexos."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-49",
+      "Artículo 49. Incentivos comerciales."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-55",
+      "Artículo 55. Modificación de la Ley 3/2013, de 4 de jun"
     ]
   ],
   "dopaje": [
@@ -36959,6 +37367,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-hipotecaria-en-su-re",
       "Artículo primero. Modificación de la Ley Hipotecaria en"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title3",
+      "art-30",
+      "Artículo 30. Efectos del deslinde."
     ]
   ],
   "dominada": [
@@ -37395,6 +37809,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
       "Artículo único. Modificación de la Ley de Enjuiciamient"
+    ],
+    [
+      "BOE-A-2014-10874",
+      "title4",
+      "art-26",
+      "Artículo 26. Infracciones."
     ]
   ],
   "domesticos": [
@@ -38747,6 +39167,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-hipotecaria-en-su-re",
       "Artículo primero. Modificación de la Ley Hipotecaria en"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title8",
+      "art-104",
+      "Artículo 104. Cotización a derechos pasivos y a las Mut"
     ]
   ],
   "domiciliacion": [
@@ -38991,6 +39417,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-7684",
+      "title1",
+      "art-4",
+      "Artículo 4. Informes complementarios y de control."
     ]
   ],
   "dominicales": [
@@ -39233,6 +39665,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-5",
       "Artículo 5. Obligaciones de información."
+    ],
+    [
+      "BOE-A-2014-8887",
+      "title2",
+      "art-3",
+      "Artículo 3. Procedimiento para la determinación de la c"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-246",
+      "Artículo 246. Obligación de entrega del conocimiento de"
     ]
   ],
   "dolosas": [
@@ -39377,6 +39821,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
       "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-384",
+      "Artículo 384. Ámbito de aplicación."
     ]
   ],
   "documentan": [
@@ -41235,6 +41685,36 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-100",
       "Artículo 100. Liquidación definitiva."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title7",
+      "art-78",
+      "Artículo 78. Liquidación definitiva."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title7",
+      "art-79",
+      "Artículo 79. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title7",
+      "art-86",
+      "Artículo 86. Liquidación definitiva."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title7",
+      "art-88",
+      "Artículo 88. Liquidación definitiva."
+    ],
+    [
+      "BOE-A-2014-13248",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-19-1994-de-6-de-julio-",
+      "Artículo único. Modificación de la Ley 19/1994, de 6 de"
     ]
   ],
   "dor": [
@@ -41793,6 +42273,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-93",
       "Artículo 93. Cesión de rendimientos recaudatorios del I"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title7",
+      "art-81",
+      "Artículo 81. Cesión de rendimientos recaudatorios del I"
     ]
   ],
   "dotandolas": [
@@ -42189,6 +42675,48 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-108",
       "Artículo 108. Normas de gestión presupuestaria de deter"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title3",
+      "art-30",
+      "Artículo 30. Retribuciones del personal estatutario y d"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title7",
+      "art-77",
+      "Artículo 77. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title7",
+      "art-80",
+      "Artículo 80. Entregas a cuenta."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title7",
+      "art-85",
+      "Artículo 85. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title7",
+      "art-87",
+      "Artículo 87. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title7",
+      "art-94",
+      "Artículo 94. Otras compensaciones y subvenciones a las "
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title7",
+      "art-96",
+      "Artículo 96. Normas de gestión presupuestaria de determ"
     ]
   ],
   "donadas": [
@@ -42315,6 +42843,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-3",
       "Artículo 3. Requisitos generales."
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title2",
+      "art-7",
+      "Artículo 7. Emisión y documentación de órdenes y resolu"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title2",
+      "art-10",
+      "Artículo 10. Descripción del delito y de la pena."
     ]
   ],
   "domos": [
@@ -42432,6 +42972,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
   "doras": [
     [
       "BOE-A-2014-10517",
+      "title2",
+      "art-26",
+      "Artículo 26. Aprobación del Documento de Regulación Aer"
+    ],
+    [
+      "BOE-A-2014-7064",
       "title2",
       "art-26",
       "Artículo 26. Aprobación del Documento de Regulación Aer"
@@ -43317,6 +43863,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-1",
       "Artículo 1. De la responsabilidad civil."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-300",
+      "Artículo 300. Seguro obligatorio."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title9",
+      "art-446",
+      "Artículo 446. Subrogación contra los miembros de la dot"
     ]
   ],
   "dominacion": [
@@ -43521,6 +44079,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-114",
       "Artículo 114. Fondos de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title7",
+      "art-102",
+      "Artículo 102. Fondos de Compensación Interterritorial."
     ]
   ],
   "donasen": [
@@ -43585,6 +44149,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-5",
       "Artículo 5. Amortización de Notarías."
+    ],
+    [
+      "BOE-A-2014-7685",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza y adscripción del Museo Naval y "
     ]
   ],
   "domiciliaciones": [
@@ -44777,6 +45347,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-15",
       "Artículo 15. Procedimientos."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title2",
+      "art-14",
+      "Artículo 14. Buques que transporten sustancias radioact"
     ]
   ],
   "dosimetrica": [

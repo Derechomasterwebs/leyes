@@ -147,6 +147,12 @@ window.BOE_SEARCH_SHARDS["pv"] = {
       "title2",
       "art-21",
       "Art. 21. Instalaciones que deben contener."
+    ],
+    [
+      "BOE-A-2014-8061",
+      "title1",
+      "art-5",
+      "Artículo 5. Características físicas."
     ]
   ],
   "pvlref": [

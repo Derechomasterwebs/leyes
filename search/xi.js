@@ -553,6 +553,24 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title10",
       "art-55",
       "Artículo 55. La plataforma electrónica de gestión de RA"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-68",
+      "Artículo 68. Bonificaciones aplicables en los puertos d"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title10",
+      "art-177",
+      "Artículo 177. Documentación de la resolución por la que"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title3",
+      "art-75",
+      "Artículo 75. Obligaciones de aportación al Fondo Nacion"
     ]
   ],
   "xiv": [
@@ -891,6 +909,12 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title8",
       "art-38",
       "Artículo 38. La responsabilidad ampliada del productor "
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title11",
+      "art-212",
+      "Artículo 212. Información específica sobre el curso de "
     ]
   ],
   "xiii": [
@@ -1283,6 +1307,18 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title11",
       "art-57",
       "Artículo 57. Inspección y control."
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title11",
+      "art-188",
+      "Artículo 188. Contenido de la orden europea de investig"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title11",
+      "art-212",
+      "Artículo 212. Información específica sobre el curso de "
     ]
   ],
   "xiphias": [

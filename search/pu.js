@@ -20999,6 +20999,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-4",
       "Artículo 4. Criterios de identidad y pureza."
+    ],
+    [
+      "BOE-A-2014-13058",
+      "title1",
+      "art-2",
+      "Artículo 2. Requisitos."
     ]
   ],
   "puro": [
@@ -24945,6 +24951,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-17",
       "Artículo 17. Colaboración de la Inspección de Trabajo y"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title3",
+      "art-60",
+      "Artículo 60. Aplicación del principio de especialidad a"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title2",
+      "art-16",
+      "Artículo 16. Atraque, amarre y fondeo de buques inactiv"
     ]
   ],
   "publicado": [
@@ -27471,6 +27489,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-8",
       "Artículo 8. Registro Integrado Industrial."
+    ],
+    [
+      "BOE-A-2014-8133",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones."
     ]
   ],
   "publicitaria": [
@@ -28141,6 +28165,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-8",
       "Artículo 8. Información a suministrar."
+    ],
+    [
+      "BOE-A-2014-10874",
+      "title3",
+      "art-15",
+      "Artículo 15. Funciones de la Presidencia del Consejo Ge"
     ]
   ],
   "puntual": [
@@ -28707,6 +28737,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-6",
       "Artículo 6. Plan de recuperación."
+    ],
+    [
+      "BOE-A-2015-1159",
+      "title4",
+      "art-19",
+      "Artículo 19. Mesa de coordinación de laboratorios agroa"
+    ],
+    [
+      "BOE-A-2014-13302",
+      "title5",
+      "art-22",
+      "Artículo 22. Convenio de Gestión."
     ]
   ],
   "puestas": [
@@ -29713,6 +29755,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-14",
       "Artículo 14. Derechos y obligaciones de los alumnos."
+    ],
+    [
+      "BOE-A-2014-8138",
+      "title1",
+      "art-13",
+      "Artículo 13. Informe de seguimiento intermedio e inform"
     ]
   ],
   "publicandose": [
@@ -29937,6 +29985,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-51",
       "Artículo 51. Situaciones administrativas en la condició"
+    ],
+    [
+      "BOE-A-2014-9336",
+      "title1",
+      "art-5",
+      "Artículo 5. Informes de seguimiento."
     ]
   ],
   "publicaciones": [
@@ -32829,6 +32883,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
       "Artículo único. Modificación de la Ley de Enjuiciamient"
+    ],
+    [
+      "BOE-A-2014-11713",
+      "title2",
+      "art-5",
+      "Artículo 5. Notas de condena relativas a españoles deri"
     ]
   ],
   "pueblos": [
@@ -33131,6 +33191,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-8",
       "Artículo 8. Las vocalías."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-50",
+      "Artículo 50. Operación de aeronaves civiles pilotadas p"
     ]
   ],
   "pueblo": [
@@ -36347,6 +36413,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-17",
       "Artículo 17. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title4",
+      "art-39",
+      "Artículo 39. Determinación inicial de las pensiones esp"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title9",
+      "art-438",
+      "Artículo 438. Prescripción."
     ]
   ],
   "publicandolos": [
@@ -37219,6 +37297,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-6",
       "Artículo 6. Calificación por edades."
+    ],
+    [
+      "BOE-A-2014-13359",
+      "title6",
+      "art-22",
+      "Artículo 22. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-81",
+      "Artículo 81. Publicidad."
     ]
   ],
   "publicitario": [
@@ -38573,6 +38663,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-12",
       "Artículo 12. Transmisión de la información."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-66",
+      "Artículo 66. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-110",
+      "Artículo 110. Actividades y ocupaciones sujetas a autor"
     ]
   ],
   "punible": [
@@ -39303,6 +39405,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-21",
       "Artículo 21. Contenido del acuerdo de iniciación."
+    ],
+    [
+      "BOE-A-2014-8495",
+      "title1",
+      "art-3",
+      "Artículo 3. Carácter singular de las ayudas."
     ]
   ],
   "pudiere": [
@@ -39935,6 +40043,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
       "Artículo primero. Modificación de la Ley Orgánica 1/199"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title3",
+      "art-55",
+      "Artículo 55. Decisión de entrega condicionada."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title1",
+      "art-2",
+      "Artículo 2. Fuentes e interpretación."
     ]
   ],
   "publiquen": [
@@ -40557,6 +40677,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-192",
+      "Artículo 192. Estado de navegabilidad a la entrega."
     ]
   ],
   "puso": [
@@ -40637,6 +40763,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title8",
       "art-43",
       "Artículo 43. Financiación en materia de RAEE domésticos"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title6",
+      "art-333",
+      "Artículo 333. Fundamento de la responsabilidad del mani"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title11",
+      "art-510",
+      "Artículo 510. Aprobación de la liquidación y recurso."
     ]
   ],
   "publicitados": [
@@ -41807,6 +41945,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-6",
       "Artículo 6. Solicitudes."
+    ],
+    [
+      "BOE-A-2014-10874",
+      "title2",
+      "art-2",
+      "Artículo 2. Funciones."
     ]
   ],
   "publicandolas": [
@@ -43077,6 +43221,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-5",
       "Artículo 5. Amortización de Notarías."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-83",
+      "Artículo 83. Cuaderno de Bitácora."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title4",
+      "art-182",
+      "Artículo 182. Obligaciones técnicas del capitán."
     ]
   ],
   "pusieren": [
@@ -43169,6 +43325,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "articulo-cincuenta-y-ocho",
       "Artículo cincuenta y ocho."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title7",
+      "art-192",
+      "Artículo 192. Infracciones leves."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title7",
+      "art-202",
+      "Artículo 202. Multa para las infracciones leves."
     ]
   ],
   "publicaren": [
@@ -45295,6 +45463,14 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-7",
       "Artículo 7. Instalación de despachos."
+    ]
+  ],
+  "purse": [
+    [
+      "BOE-A-2014-8061",
+      "title1",
+      "art-6",
+      "Artículo 6. Normas y estándares internacionales."
     ]
   ]
 };

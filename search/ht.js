@@ -619,6 +619,24 @@ window.BOE_SEARCH_SHARDS["ht"] = {
       "title1",
       "art-2",
       "Artículo 2. Puntos de Atención al Emprendedor."
+    ],
+    [
+      "BOE-A-2014-7575",
+      "title2",
+      "art-3",
+      "Artículo 3. Solicitud de reconocimiento como EAP."
+    ],
+    [
+      "BOE-A-2014-7575",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligación de comunicación anual de las EAP"
+    ],
+    [
+      "BOE-A-2014-7575",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación de las condiciones y cancelaci"
     ]
   ],
   "http": [

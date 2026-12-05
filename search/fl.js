@@ -805,6 +805,36 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title7",
       "art-104",
       "Artículo 104. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title5",
+      "art-52",
+      "Artículo 52. Importe de los Avales del Estado."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title7",
+      "art-92",
+      "Artículo 92. Subvenciones a las Entidades locales por s"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-123",
+      "Artículo 123. Privilegios sobre la flota."
+    ],
+    [
+      "BOE-A-2014-7685",
+      "title1",
+      "art-7",
+      "Artículo 7. Del Real Patronato."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-35",
+      "Artículo 35. Información suministrada."
     ]
   ],
   "flotante": [
@@ -993,6 +1023,30 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-7",
       "Artículo 7. Tramitación del DUE para el cese de activid"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-73",
+      "Artículo 73. Usos prohibidos en zonas de baño."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-58",
+      "Artículo 58. Artefacto naval."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title9",
+      "art-458",
+      "Artículo 458. Póliza flotante."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title9",
+      "art-459",
+      "Artículo 459. Deber de aviso en la póliza flotante."
     ]
   ],
   "fletes": [
@@ -1049,6 +1103,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title3",
       "art-6",
       "Artículo 6. Supuestos en los que puede aprobarse un rég"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-238",
+      "Artículo 238. Retención o depósito en el fletamento por"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-286",
+      "Artículo 286. Prescripción de acciones."
     ]
   ],
   "flotantes": [
@@ -1399,6 +1465,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-4",
       "Artículo 4. Contenido del proyecto de la instalación."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-113",
+      "Artículo 113. Autorizaciones de explotación de servicio"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title6",
+      "art-184",
+      "Artículo 184. Criterios para la fijación del canon."
     ]
   ],
   "flote": [
@@ -1503,6 +1581,24 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title2",
+      "art-18",
+      "Artículo 18. Abanderamiento y matriculación de buques d"
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title2",
+      "art-21",
+      "Artículo 21. Marcas en la obra muerta del buque."
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title2",
+      "art-26",
+      "Artículo 26. Reconocimiento inicial."
     ]
   ],
   "flujos": [
@@ -2381,6 +2477,30 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2014-7533",
+      "title2",
+      "art-4",
+      "Artículo 4. Información que deben contener los bonos de"
+    ],
+    [
+      "BOE-A-2014-7533",
+      "title2",
+      "art-6",
+      "Artículo 6. Emisión de cédulas de internacionalización."
+    ],
+    [
+      "BOE-A-2014-7533",
+      "title2",
+      "art-7",
+      "Artículo 7. Emisión de bonos de internacionalización."
+    ],
+    [
+      "BOE-A-2014-7533",
+      "title2",
+      "art-12",
+      "Artículo 12. Límites de emisión de los bonos de interna"
     ]
   ],
   "flexibilizar": [
@@ -3743,6 +3863,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title3",
       "art-14",
       "Artículo 14. Programación y gestión de las ofertas form"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-53",
+      "Artículo 53. Modificación de la Ley 21/2003, de 7 de ju"
     ]
   ],
   "flora": [
@@ -5875,6 +6001,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title9",
       "art-52",
       "Artículo 52. Cooperación administrativa e intercambio d"
+    ],
+    [
+      "BOE-A-2014-13621",
+      "title1",
+      "art-4",
+      "Artículo 4. Coordinación."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title3",
+      "art-3",
+      "Artículo 3. Bienes de dominio público marítimo-terrestr"
     ]
   ],
   "fluviales": [
@@ -6269,6 +6407,138 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-15",
       "Artículo 15. Procesos relativos a la explotación o carg"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-203",
+      "Artículo 203. Concepto."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-204",
+      "Artículo 204. Fletamento por tiempo y por viaje."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-205",
+      "Artículo 205. Fletamento para el transporte de mercancí"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-207",
+      "Artículo 207. Contratación del transporte por el fletad"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-208",
+      "Artículo 208. Contratos de volumen."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-210",
+      "Artículo 210. Contratos de utilización del buque para f"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-216",
+      "Artículo 216. Derecho de designación del puerto."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-217",
+      "Artículo 217. Muelle o lugar de carga."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-218",
+      "Artículo 218. Operaciones de carga y estiba."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-224",
+      "Artículo 224. Arribada por inhabilitación del buque."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-227",
+      "Artículo 227. Operaciones de desestiba y descarga."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-229",
+      "Artículo 229. Presentación de las mercancías para su em"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-233",
+      "Artículo 233. Cálculo y devengo del flete."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-238",
+      "Artículo 238. Retención o depósito en el fletamento por"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-272",
+      "Artículo 272. Supuestos generales de extinción."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-276",
+      "Artículo 276. Venta del buque."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-277",
+      "Artículo 277. Régimen de responsabilidad."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-283",
+      "Artículo 283. Limitación de la responsabilidad por retr"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-286",
+      "Artículo 286. Prescripción de acciones."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-302",
+      "Artículo 302. Remolque transporte."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-345",
+      "Artículo 345. Aplicabilidad de las normas."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title11",
+      "art-512",
+      "Artículo 512. Ámbito de aplicación y legitimación."
     ]
   ],
   "fluidos": [
@@ -6655,6 +6925,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title9",
       "art-43",
       "Artículo 43. Fondeo e interrupción de la navegación de "
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-278",
+      "Artículo 278. Porteador contractual y porteador efectiv"
     ]
   ],
   "flete": [
@@ -6723,6 +6999,150 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title3",
       "art-6",
       "Artículo 6. Supuestos en los que puede aprobarse un rég"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-203",
+      "Artículo 203. Concepto."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-210",
+      "Artículo 210. Contratos de utilización del buque para f"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-224",
+      "Artículo 224. Arribada por inhabilitación del buque."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-230",
+      "Artículo 230. Flete sobre vacío."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-231",
+      "Artículo 231. Embarque clandestino."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-233",
+      "Artículo 233. Cálculo y devengo del flete."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-234",
+      "Artículo 234. Flete de las mercancías perdidas o averia"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-235",
+      "Artículo 235. Persona obligada al pago del flete."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-236",
+      "Artículo 236. Privilegio del crédito por el flete."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-237",
+      "Artículo 237. Retención y depósito."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-243",
+      "Artículo 243. Detención ulterior del buque."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-245",
+      "Artículo 245. Pago, privilegio y prescripción."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-255",
+      "Artículo 255. Obligación de pago del flete."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-274",
+      "Artículo 274. Impedimentos sobrevenidos durante el viaj"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-275",
+      "Artículo 275. Modificación del destino por el fletador."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-283",
+      "Artículo 283. Limitación de la responsabilidad por retr"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-284",
+      "Artículo 284. Porteadores sucesivos."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-286",
+      "Artículo 286. Prescripción de acciones."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title9",
+      "art-409",
+      "Artículo 409. Enumeración de los intereses."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title9",
+      "art-411",
+      "Artículo 411. Interés en el flete."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title9",
+      "art-452",
+      "Artículo 452. Subsidiariedad."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title11",
+      "art-512",
+      "Artículo 512. Ámbito de aplicación y legitimación."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title11",
+      "art-513",
+      "Artículo 513. Solicitud."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title11",
+      "art-514",
+      "Artículo 514. Procedimiento."
     ]
   ],
   "flexibilidades": [
@@ -7603,6 +8023,24 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title26",
       "art-15-6",
       "Artículo 15. Cimentaciones."
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title2",
+      "art-20",
+      "Artículo 20. Matrícula."
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title2",
+      "art-21",
+      "Artículo 21. Marcas en la obra muerta del buque."
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title2",
+      "art-33",
+      "Artículo 33. Reconocimiento del peso en rosca."
     ]
   ],
   "fluido": [
@@ -9083,6 +9521,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title7",
       "art-104",
       "Artículo 104. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title7",
+      "art-92",
+      "Artículo 92. Subvenciones a las Entidades locales por s"
     ]
   ],
   "flojamente": [
@@ -9291,6 +9735,198 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title4",
+      "art-184",
+      "Artículo 184. Primacía del criterio profesional."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-204",
+      "Artículo 204. Fletamento por tiempo y por viaje."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-206",
+      "Artículo 206. Subfletamento."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-207",
+      "Artículo 207. Contratación del transporte por el fletad"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-211",
+      "Artículo 211. Puesta a disposición del buque."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-213",
+      "Artículo 213. Características del buque."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-214",
+      "Artículo 214. Falta de puesta a disposición."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-215",
+      "Artículo 215. Puerto pactado."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-216",
+      "Artículo 216. Derecho de designación del puerto."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-217",
+      "Artículo 217. Muelle o lugar de carga."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-218",
+      "Artículo 218. Operaciones de carga y estiba."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-219",
+      "Artículo 219. Carga sobre cubierta."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-225",
+      "Artículo 225. Seguridad del puerto."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-227",
+      "Artículo 227. Operaciones de desestiba y descarga."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-229",
+      "Artículo 229. Presentación de las mercancías para su em"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-230",
+      "Artículo 230. Flete sobre vacío."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-231",
+      "Artículo 231. Embarque clandestino."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-232",
+      "Artículo 232. Embarque de mercancías peligrosas."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-233",
+      "Artículo 233. Cálculo y devengo del flete."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-235",
+      "Artículo 235. Persona obligada al pago del flete."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-237",
+      "Artículo 237. Retención y depósito."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-238",
+      "Artículo 238. Retención o depósito en el fletamento por"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-240",
+      "Artículo 240. Inicio del cómputo de plancha."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-241",
+      "Artículo 241. Entrada en demoras y su importe."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-255",
+      "Artículo 255. Obligación de pago del flete."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-272",
+      "Artículo 272. Supuestos generales de extinción."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-274",
+      "Artículo 274. Impedimentos sobrevenidos durante el viaj"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-275",
+      "Artículo 275. Modificación del destino por el fletador."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-276",
+      "Artículo 276. Venta del buque."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-277",
+      "Artículo 277. Régimen de responsabilidad."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title6",
+      "art-321",
+      "Artículo 321. Firma de conocimientos de embarque."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title8",
+      "art-395",
+      "Artículo 395. Regímenes especiales de limitación."
     ]
   ],
   "fluidificantes": [
@@ -10073,6 +10709,26 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title9",
       "art-51",
       "Artículo 51. Información de las administraciones públic"
+    ]
+  ],
+  "fletamentos": [
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-272",
+      "Artículo 272. Supuestos generales de extinción."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-275",
+      "Artículo 275. Modificación del destino por el fletador."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-276",
+      "Artículo 276. Venta del buque."
     ]
   ]
 };

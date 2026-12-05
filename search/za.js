@@ -249,6 +249,12 @@ window.BOE_SEARCH_SHARDS["za"] = {
       "title1",
       "art-7",
       "Artículo 7. Instalación de despachos."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-67",
+      "Artículo 67. Tasa de aproximación."
     ]
   ],
   "zanjas": [
@@ -601,6 +607,14 @@ window.BOE_SEARCH_SHARDS["za"] = {
       "title2",
       "art-2",
       "Artículo 2. Naturaleza, régimen jurídico y competencia."
+    ]
+  ],
+  "zafa": [
+    [
+      "BOE-A-2014-10572",
+      "title2",
+      "art-26",
+      "Artículo 26. Reconocimiento inicial."
     ]
   ]
 };

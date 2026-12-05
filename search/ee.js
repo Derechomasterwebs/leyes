@@ -422,5 +422,13 @@ window.BOE_SEARCH_SHARDS["ee"] = {
       "art-10",
       "Artículo 10. Prestación de garantías."
     ]
+  ],
+  "eeprom": [
+    [
+      "BOE-A-2014-8061",
+      "title1",
+      "art-10",
+      "Artículo 10. Chip y personalización de las estructuras "
+    ]
   ]
 };

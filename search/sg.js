@@ -47,6 +47,42 @@ window.BOE_SEARCH_SHARDS["sg"] = {
       "title3",
       "art-29",
       "Artículo 29. Requisitos para ejercer la actividad."
+    ],
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-39",
+      "Artículo 39. Hecho imponible."
+    ],
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-41",
+      "Artículo 41. Cuotas."
+    ],
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-44",
+      "Artículo 44. Hecho imponible."
+    ],
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-46",
+      "Artículo 46. Cuotas."
+    ],
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-55",
+      "Artículo 55. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-56",
+      "Artículo 56. Bases imponibles, tipos de gravamen y cuot"
     ]
   ],
   "sgiic": [
@@ -283,6 +319,48 @@ window.BOE_SEARCH_SHARDS["sg"] = {
       "title5",
       "art-85",
       "Artículo 85. Ámbito."
+    ],
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-39",
+      "Artículo 39. Hecho imponible."
+    ],
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-41",
+      "Artículo 41. Cuotas."
+    ],
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-44",
+      "Artículo 44. Hecho imponible."
+    ],
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-46",
+      "Artículo 46. Cuotas."
+    ],
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-55",
+      "Artículo 55. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-56",
+      "Artículo 56. Bases imponibles, tipos de gravamen y cuot"
+    ],
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-60",
+      "Artículo 60. Sujeto pasivo."
     ]
   ],
   "sgeic": [
@@ -615,6 +693,48 @@ window.BOE_SEARCH_SHARDS["sg"] = {
       "title1",
       "articulo-cuarto",
       "Artículo cuarto."
+    ],
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-39",
+      "Artículo 39. Hecho imponible."
+    ],
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-41",
+      "Artículo 41. Cuotas."
+    ],
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-44",
+      "Artículo 44. Hecho imponible."
+    ],
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-46",
+      "Artículo 46. Cuotas."
+    ],
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-55",
+      "Artículo 55. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-56",
+      "Artículo 56. Bases imponibles, tipos de gravamen y cuot"
+    ],
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-60",
+      "Artículo 60. Sujeto pasivo."
     ]
   ],
   "sgico": [
@@ -665,6 +785,14 @@ window.BOE_SEARCH_SHARDS["sg"] = {
       "title2",
       "art-39",
       "Artículo 39. Refinanciación de los préstamos concedidos"
+    ]
+  ],
+  "sgc": [
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-41",
+      "Artículo 41. Cuotas."
     ]
   ]
 };

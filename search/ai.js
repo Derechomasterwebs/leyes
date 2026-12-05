@@ -2519,6 +2519,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title9",
       "art-80",
       "Artículo 80. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title1",
+      "art-15",
+      "Artículo 15. Régimen sancionador."
     ]
   ],
   "aisladamente": [
@@ -3639,6 +3645,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2014-12101",
+      "title2",
+      "art-3",
+      "Artículo 3. Finalidades y requisitos de las organizacio"
     ]
   ],
   "aisladas": [
@@ -4745,6 +4757,24 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title6",
       "art-128",
       "Artículo 128. Establecimientos permanentes."
+    ],
+    [
+      "BOE-A-2014-8887",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2014-8887",
+      "title1",
+      "art-2",
+      "Artículo 2. Aspectos básicos del modelo."
+    ],
+    [
+      "BOE-A-2014-8887",
+      "title2",
+      "art-3",
+      "Artículo 3. Procedimiento para la determinación de la c"
     ]
   ],
   "aires": [
@@ -4987,6 +5017,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title1",
       "art-4",
       "Artículo 4. Producción de patata de siembra."
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title1",
+      "art-5",
+      "Artículo 5. Régimen aplicable a los buques."
     ]
   ],
   "aireacion": [
@@ -5581,6 +5617,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-9484",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "aicv": [

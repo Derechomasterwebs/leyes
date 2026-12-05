@@ -2901,6 +2901,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-34",
       "Artículo 34. Contenido de la cartografía catastral."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-87",
+      "Artículo 87. Estudio económico-financiero."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-106",
+      "Artículo 106. Proyectos de las comunidades autónomas."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title8",
+      "art-221",
+      "Artículo 221. Calificación de obras de interés general."
     ]
   ],
   "empresario": [
@@ -8103,6 +8121,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-23",
       "Artículo 23. Información sobre la recogida y transporte"
+    ],
+    [
+      "BOE-A-2014-13517",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2014-13621",
+      "title3",
+      "art-14",
+      "Artículo 14. Organismos independientes de control."
+    ],
+    [
+      "BOE-A-2014-7684",
+      "title1",
+      "art-5",
+      "Artículo 5. Declaraciones médicas de alta en los proces"
     ]
   ],
   "emitir": [
@@ -10515,6 +10551,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-7",
       "Artículo 7. Órgano de control de la gestión de los dere"
+    ],
+    [
+      "BOE-A-2014-10874",
+      "title3",
+      "art-15",
+      "Artículo 15. Funciones de la Presidencia del Consejo Ge"
     ]
   ],
   "emergencias": [
@@ -16965,6 +17007,42 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-2",
       "Artículo 2. Clases de certificados."
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title11",
+      "art-189",
+      "Artículo 189. Requisitos para la emisión de una orden e"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title11",
+      "art-207",
+      "Artículo 207. Denegación del reconocimiento y ejecución"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title11",
+      "art-208",
+      "Artículo 208. Procedimiento para el reconocimiento y la"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-70",
+      "Artículo 70. Instalaciones destinadas a actividades dep"
+    ],
+    [
+      "BOE-A-2014-7684",
+      "title1",
+      "art-2",
+      "Artículo 2. Declaraciones médicas de baja y de confirma"
+    ],
+    [
+      "BOE-A-2014-7684",
+      "title1",
+      "art-3",
+      "Artículo 3. Normas relativas a la determinación de la c"
     ]
   ],
   "empleados": [
@@ -18025,6 +18103,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title10",
       "art-193",
       "Artículo 193. Vehículos."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title4",
+      "art-176",
+      "Artículo 176. Condición de autoridad pública."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title4",
+      "art-178",
+      "Artículo 178. Actas de registro civil."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-246",
+      "Artículo 246. Obligación de entrega del conocimiento de"
     ]
   ],
   "embarque": [
@@ -18771,6 +18867,162 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title10",
       "art-191",
       "Artículo 191. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-64",
+      "Artículo 64. Usos e instalaciones de embarque."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title2",
+      "art-10",
+      "Artículo 10. Régimen general de visita y de estadía."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title2",
+      "art-11",
+      "Artículo 11. Polizones."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title2",
+      "art-52",
+      "Artículo 52. Actividades prohibidas en el mar territori"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-123",
+      "Artículo 123. Privilegios sobre la flota."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title4",
+      "art-158",
+      "Artículo 158. Inscripción y documentación."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title4",
+      "art-159",
+      "Artículo 159. Embarque y desembarque."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-205",
+      "Artículo 205. Fletamento para el transporte de mercancí"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-207",
+      "Artículo 207. Contratación del transporte por el fletad"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-217",
+      "Artículo 217. Muelle o lugar de carga."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-218",
+      "Artículo 218. Operaciones de carga y estiba."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-227",
+      "Artículo 227. Operaciones de desestiba y descarga."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-229",
+      "Artículo 229. Presentación de las mercancías para su em"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-231",
+      "Artículo 231. Embarque clandestino."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-232",
+      "Artículo 232. Embarque de mercancías peligrosas."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-233",
+      "Artículo 233. Cálculo y devengo del flete."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-235",
+      "Artículo 235. Persona obligada al pago del flete."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-246",
+      "Artículo 246. Obligación de entrega del conocimiento de"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-247",
+      "Artículo 247. Pluralidad de conocimientos."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-248",
+      "Artículo 248. Menciones obligatorias del conocimiento d"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-249",
+      "Artículo 249. Firma del conocimiento de embarque."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-250",
+      "Artículo 250. Ley de circulación del conocimiento de em"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-251",
+      "Artículo 251. Eficacia traslativa."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-253",
+      "Artículo 253. Carácter de título ejecutivo."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-254",
+      "Artículo 254. Protección del adquirente de buena fe."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-255",
+      "Artículo 255. Obligación de pago del flete."
     ]
   ],
   "empleo": [
@@ -20089,6 +20341,42 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-6",
       "Artículo 6. Plan de recuperación."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title2",
+      "art-18",
+      "Artículo 18. Despacho de buques."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-212",
+      "Artículo 212. Navegabilidad del buque."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-220",
+      "Artículo 220. Realización del viaje."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-221",
+      "Artículo 221. Retraso en el inicio del viaje."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-243",
+      "Artículo 243. Detención ulterior del buque."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-291",
+      "Artículo 291. Obligación de realizar el viaje."
     ]
   ],
   "empleabilidad": [
@@ -21257,6 +21545,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-37",
       "Artículo 37. Principios generales de las políticas acti"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title4",
+      "art-106",
+      "Artículo 106. Medidas y acciones."
     ]
   ],
   "emprendedoras": [
@@ -22215,6 +22509,48 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-10",
       "Artículo 10. Estrategia Española de Activación para el "
+    ],
+    [
+      "BOE-A-2014-13249",
+      "title1",
+      "art-3",
+      "Artículo 3. Obligaciones de activación."
+    ],
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-44",
+      "Artículo 44. Hecho imponible."
+    ],
+    [
+      "BOE-A-2014-8138",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición, naturaleza y caracteres de las "
+    ],
+    [
+      "BOE-A-2014-8138",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2014-8138",
+      "title1",
+      "art-11",
+      "Artículo 11. Derechos y deberes del tutor de la entidad"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title4",
+      "art-90",
+      "Artículo 90. Objetivos."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title4",
+      "art-106",
+      "Artículo 106. Medidas y acciones."
     ]
   ],
   "empleadores": [
@@ -23907,6 +24243,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-6",
       "Artículo 6. Carga de trabajo."
+    ],
+    [
+      "BOE-A-2014-13621",
+      "title2",
+      "art-6",
+      "Artículo 6. Tipos de certificados y requisitos de expor"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title3",
+      "art-27",
+      "Artículo 27. Revisión del deslinde."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title4",
+      "art-99",
+      "Artículo 99. Lista única de demanda."
     ]
   ],
   "embutida": [
@@ -24181,6 +24535,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-11",
       "Artículo 11. Funciones de los Colegios."
+    ],
+    [
+      "BOE-A-2014-10874",
+      "title3",
+      "art-14",
+      "Artículo 14. Funciones de los miembros de la Junta de G"
     ]
   ],
   "empleen": [
@@ -25739,6 +26099,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-21",
       "Artículo 21. Medidas de seguridad extraordinarias."
+    ],
+    [
+      "BOE-A-2014-13248",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-19-1994-de-6-de-julio-",
+      "Artículo único. Modificación de la Ley 19/1994, de 6 de"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title4",
+      "art-156",
+      "Artículo 156. Concepto de dotación."
     ]
   ],
   "emas": [
@@ -25867,6 +26239,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-31",
       "Artículo 31. Tratamiento especifico de RAEE."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title6",
+      "art-182",
+      "Artículo 182. Supuestos de reducción del canon."
     ]
   ],
   "emitidas": [
@@ -27341,6 +27719,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-8",
       "Artículo 8. Condiciones para la actuación temprana."
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title11",
+      "art-203",
+      "Artículo 203. Emisión de una orden europea de investiga"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-69",
+      "Artículo 69. Bienes inscribibles."
     ]
   ],
   "emplean": [
@@ -27547,6 +27937,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title6",
       "art-75",
       "Artículo 75. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-66",
+      "Artículo 66. Tasa por reserva del dominio público radio"
     ]
   ],
   "empleado": [
@@ -28901,6 +29297,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-30",
       "Artículo 30. Funciones."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-282",
+      "Artículo 282. Limitación de la responsabilidad por pérd"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-283",
+      "Artículo 283. Limitación de la responsabilidad por retr"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title6",
+      "art-335",
+      "Artículo 335. Aplicación del régimen de responsabilidad"
     ]
   ],
   "empleara": [
@@ -29605,6 +30019,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-8",
       "Artículo 8. Convocatoria, instrucción, resolución y pag"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title7",
+      "art-80",
+      "Artículo 80. Entregas a cuenta."
     ]
   ],
   "emitidos": [
@@ -31091,6 +31511,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title14",
       "art-1-10",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-35",
+      "Artículo 35. Información suministrada."
     ]
   ],
   "empleando": [
@@ -31627,6 +32053,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-22",
       "Artículo 22. Sistema integrado de información."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title9",
+      "art-445",
+      "Artículo 445. Vicios ocultos."
     ]
   ],
   "emitio": [
@@ -31761,6 +32193,30 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title8",
       "art-119",
       "Artículo 119. Autorización para la utilización de explo"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title3",
+      "art-45",
+      "Artículo 45. Procedimiento cuando el reclamado es puest"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title11",
+      "art-187",
+      "Artículo 187. Autoridades competentes en España para em"
+    ],
+    [
+      "BOE-A-2014-8276",
+      "title4",
+      "art-21",
+      "Artículo 21. Datos que han de figurar en los Registros."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title6",
+      "art-333",
+      "Artículo 333. Fundamento de la responsabilidad del mani"
     ]
   ],
   "emitirse": [
@@ -32573,6 +33029,96 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-33",
       "Artículo 33. Procedimiento de suspensión condicional."
+    ],
+    [
+      "BOE-A-2014-13621",
+      "title2",
+      "art-10",
+      "Artículo 10. Emisión de certificados veterinarios de ex"
+    ],
+    [
+      "BOE-A-2014-13621",
+      "title3",
+      "art-14",
+      "Artículo 14. Organismos independientes de control."
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title7",
+      "art-130",
+      "Artículo 130. Orden europea de protección."
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title9",
+      "art-161",
+      "Artículo 161. Procedimiento para la transmisión de la r"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title11",
+      "art-186",
+      "Artículo 186. Orden europea de investigación."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title3",
+      "art-27",
+      "Artículo 27. Revisión del deslinde."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title4",
+      "art-51",
+      "Artículo 51. Procedimiento de autorización excepcional "
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title4",
+      "art-52",
+      "Artículo 52. Extensión y régimen de la servidumbre de t"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title4",
+      "art-57",
+      "Artículo 57. Limitaciones sobre los áridos."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-98",
+      "Artículo 98. Tramitación de los proyectos."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-102",
+      "Artículo 102. Reserva de utilización de determinadas pe"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-147",
+      "Artículo 147. Mantenimiento o retirada de las obras e i"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-152",
+      "Artículo 152. Tramitación de las solicitudes de autoriz"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title8",
+      "art-221",
+      "Artículo 221. Calificación de obras de interés general."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-262",
+      "Artículo 262. Emisión."
     ]
   ],
   "empleador": [
@@ -37873,6 +38419,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title2",
+      "art-23",
+      "Artículo 23. Equipos de ayuda a la navegación."
     ]
   ],
   "emita": [
@@ -41511,6 +42063,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-4",
       "Artículo 4. Servicios."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title4",
+      "art-106",
+      "Artículo 106. Medidas y acciones."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title4",
+      "art-108",
+      "Artículo 108. Modificación de la Ley 11/2013, de 26 de "
     ]
   ],
   "emprendedores": [
@@ -41891,6 +42455,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-4",
       "Artículo 4. Servicios."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title5",
+      "art-59",
+      "Artículo 59. Reembolsos del Estado al Instituto de Créd"
+    ],
+    [
+      "BOE-A-2014-7533",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "embalaje": [
@@ -44083,6 +44659,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-27",
       "Artículo 27. Emplazamientos y comunicaciones judiciales"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title3",
+      "art-17",
+      "Artículo 17. Determinación del dominio público marítimo"
     ]
   ],
   "empieza": [
@@ -44455,6 +45037,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title6",
       "art-105",
       "Artículo 105. Recaudación en vía de apremio de las deud"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title10",
+      "art-475",
+      "Artículo 475. Buques embargables."
     ]
   ],
   "emergentes": [
@@ -45779,6 +46367,48 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title7",
       "art-52",
       "Artículo 52. FROB."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-66",
+      "Artículo 66. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-74",
+      "Artículo 74. Hecho imponible."
+    ],
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-75",
+      "Artículo 75. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-76",
+      "Artículo 76. Cuotas."
+    ],
+    [
+      "BOE-A-2014-7533",
+      "title2",
+      "art-5",
+      "Artículo 5. Normas generales de emisión."
+    ],
+    [
+      "BOE-A-2014-7533",
+      "title2",
+      "art-10",
+      "Artículo 10. Registro contable especial."
+    ],
+    [
+      "BOE-A-2014-7533",
+      "title3",
+      "art-17",
+      "Artículo 17. Operaciones sobre cédulas y bonos de inter"
     ]
   ],
   "emisor": [
@@ -49757,6 +50387,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-1-2000-de-7-de-enero",
       "Artículo primero. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title8",
+      "art-404",
+      "Artículo 404. Destino del fondo y paralización de otras"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title10",
+      "art-473",
+      "Artículo 473. Embargo por otros créditos."
     ]
   ],
   "emitirlo": [
@@ -50183,6 +50825,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-58",
       "Artículo 58. Requisitos relativos a los organismos noti"
+    ],
+    [
+      "BOE-A-2014-12561",
+      "title3",
+      "art-16",
+      "Artículo 16. Obligaciones de los organismos independien"
     ]
   ],
   "eminentemente": [
@@ -50263,6 +50911,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-22",
       "Artículo 22. Curso para la obtención del diploma de est"
+    ],
+    [
+      "BOE-A-2014-8494",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidad y carácter singular de las ayudas"
+    ],
+    [
+      "BOE-A-2014-8495",
+      "title1",
+      "art-3",
+      "Artículo 3. Carácter singular de las ayudas."
     ]
   ],
   "emprestitos": [
@@ -50477,6 +51137,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-5",
       "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-60",
+      "Artículo 60. Utilización del dominio público marítimo-t"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-219",
+      "Artículo 219. Carga sobre cubierta."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-230",
+      "Artículo 230. Flete sobre vacío."
     ]
   ],
   "embarquen": [
@@ -50933,6 +51611,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-35",
       "Artículo 35. Procedimiento."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-123",
+      "Artículo 123. Privilegios sobre la flota."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-202",
+      "Artículo 202. Prescripción de acciones."
     ]
   ],
   "emitiendose": [
@@ -51927,6 +52617,36 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-13",
       "Artículo 13. Autorizaciones de liberación o puesta a di"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-141",
+      "Artículo 141. Transmisión de las concesiones."
+    ],
+    [
+      "BOE-A-2014-8132",
+      "title2",
+      "art-3",
+      "Artículo 3. Operaciones seleccionadas para el cálculo d"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-70",
+      "Artículo 70. Objeto."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title10",
+      "art-473",
+      "Artículo 473. Embargo por otros créditos."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title10",
+      "art-492",
+      "Artículo 492. Auto de admisión y de denegación."
     ]
   ],
   "empezando": [
@@ -52605,6 +53325,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-5",
       "Artículo 5. Requisitos y documentación."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title4",
+      "art-111",
+      "Artículo 111. Creación de un fichero de datos de caráct"
     ]
   ],
   "empadronada": [
@@ -52801,6 +53527,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-7",
       "Artículo 7. Exclusión de instalaciones que emiten menos"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title3",
+      "art-27",
+      "Artículo 27. Revisión del deslinde."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-246",
+      "Artículo 246. Obligación de entrega del conocimiento de"
     ]
   ],
   "emergente": [
@@ -53447,6 +54185,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-4",
       "Artículo 4. Medidas y accesorios de la bandera de Españ"
+    ],
+    [
+      "BOE-A-2014-8494",
+      "title1",
+      "art-13-ter",
+      "Artículo 13 ter. Obligaciones vinculadas al Plan de Rec"
     ]
   ],
   "emprestito": [
@@ -54293,6 +55037,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-6",
       "Artículo 6. Desagregación de la base imponible en las i"
+    ],
+    [
+      "BOE-A-2014-9336",
+      "title1",
+      "art-1",
+      "Artículo 1. Reglas de explotación del trasvase Tajo-Seg"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "embalse": [
@@ -54849,6 +55605,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-64",
+      "Artículo 64. Usos e instalaciones de embarque."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title8",
+      "art-220",
+      "Artículo 220. Competencias de la Administración General"
     ]
   ],
   "embalsadas": [
@@ -55373,6 +56141,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-9",
       "Artículo 9. Criterios de distribución de la ayuda del B"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title4",
+      "art-97",
+      "Artículo 97. Requisitos para la inscripción."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title5",
+      "art-123",
+      "Artículo 123. Modificación del texto refundido de la Le"
     ]
   ],
   "embotellado": [
@@ -55717,6 +56497,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-1-2000-de-7-de-enero",
       "Artículo primero. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-123",
+      "Artículo 123. Privilegios sobre la flota."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title10",
+      "art-475",
+      "Artículo 475. Buques embargables."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title10",
+      "art-479",
+      "Artículo 479. Jurisdicción sobre el fondo del litigio."
     ]
   ],
   "embarguen": [
@@ -56053,6 +56851,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-47",
       "Artículo 47. Seguridad de las instalaciones."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-96",
+      "Artículo 96. Instalaciones de tratamiento de aguas resi"
     ]
   ],
   "emplazada": [
@@ -56139,6 +56943,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-59",
+      "Artículo 59. Plataforma fija."
     ]
   ],
   "emplazados": [
@@ -56219,6 +57029,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-18",
       "Artículo 18. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title3",
+      "art-37",
+      "Artículo 37. Afectación de terrenos."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title4",
+      "art-58",
+      "Artículo 58. Limitaciones sobre los yacimientos de árid"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title2",
+      "art-30",
+      "Artículo 30. Sistemas de organización y sistemas de trá"
     ]
   ],
   "emplazara": [
@@ -56491,6 +57319,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title19",
       "art-605",
       "Artículo 605. Bienes absolutamente inembargables."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title10",
+      "art-472",
+      "Artículo 472. Embargo por créditos marítimos."
     ]
   ],
   "embargadas": [
@@ -56559,6 +57393,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-99",
       "Artículo 99. Embargo de acciones y participaciones soci"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-69",
+      "Artículo 69. Bienes inscribibles."
     ]
   ],
   "embargada": [
@@ -57007,6 +57847,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title7",
       "art-131",
       "Artículo 131. Condicionados y aprobación de proyecto."
+    ],
+    [
+      "BOE-A-2014-13621",
+      "title2",
+      "art-10",
+      "Artículo 10. Emisión de certificados veterinarios de ex"
     ]
   ],
   "emplea": [
@@ -57467,6 +58313,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-62",
       "Artículo 62. Procedimiento de designación."
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title3",
+      "art-61",
+      "Artículo 61. Entrega ulterior a una extradición."
     ]
   ],
   "embarazos": [
@@ -57825,6 +58677,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-19",
       "Artículo 19. Ámbito de actuación de la Inspección de Tr"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title4",
+      "art-164",
+      "Artículo 164. Contratación de dotaciones."
     ]
   ],
   "ema": [
@@ -58225,6 +59083,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-9",
       "Artículo 9. Requisitos de los proyectos."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-81",
+      "Artículo 81. Rol de Despacho y Dotación."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-358",
+      "Artículo 358. Concepto."
     ]
   ],
   "empresariado": [
@@ -58521,6 +59391,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-12",
       "Artículo 12. Examen de la solicitud y petición de infor"
+    ],
+    [
+      "BOE-A-2014-7575",
+      "title2",
+      "art-5",
+      "Artículo 5. Procedimiento de reconocimiento."
     ]
   ],
   "embarcado": [
@@ -58631,6 +59507,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-9",
       "Artículo 9. Seguimiento y control de la actividad de pe"
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-246",
+      "Artículo 246. Obligación de entrega del conocimiento de"
     ]
   ],
   "embarcada": [
@@ -58639,6 +59527,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title9",
       "art-214",
       "Artículo 214. Cuota íntegra en instalaciones o en termi"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-231",
+      "Artículo 231. Embarque clandestino."
     ]
   ],
   "emplazarse": [
@@ -58677,6 +59571,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-5",
       "Artículo 5. Condiciones sobre infraestructuras, equipam"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title3",
+      "art-9",
+      "Artículo 9. Obras de defensa."
     ]
   ],
   "emolumentos": [
@@ -58993,6 +59893,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-3",
       "Artículo 3. Tipos de botiquines y su contenido."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title9",
+      "art-458",
+      "Artículo 458. Póliza flotante."
     ]
   ],
   "embarcarse": [
@@ -59013,6 +59919,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-15",
       "Artículo 15. Reglas generales sobre la realización de l"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-231",
+      "Artículo 231. Embarque clandestino."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-232",
+      "Artículo 232. Embarque de mercancías peligrosas."
     ]
   ],
   "embarco": [
@@ -59237,6 +60155,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title7",
       "art-95",
       "Artículo 95. Patrón de Embarcaciones de Socorrismo en P"
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title2",
+      "art-26",
+      "Artículo 26. Reconocimiento inicial."
     ]
   ],
   "embutidos": [
@@ -59651,6 +60575,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title6",
       "art-80",
       "Artículo 80."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-98",
+      "Artículo 98. Tramitación de los proyectos."
     ]
   ],
   "embalados": [
@@ -61733,6 +62663,44 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title7",
       "art-75",
       "Artículo 75."
+    ]
+  ],
+  "emerger": [
+    [
+      "BOE-A-2014-7877",
+      "title2",
+      "art-22",
+      "Artículo 22. Exhibición del pabellón y submarinos."
+    ]
+  ],
+  "embarcaran": [
+    [
+      "BOE-A-2014-7877",
+      "title4",
+      "art-158",
+      "Artículo 158. Inscripción y documentación."
+    ]
+  ],
+  "embarcasen": [
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-231",
+      "Artículo 231. Embarque clandestino."
+    ]
+  ],
+  "embarcase": [
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-232",
+      "Artículo 232. Embarque de mercancías peligrosas."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-297",
+      "Artículo 297. Extinción del contrato."
     ]
   ]
 };

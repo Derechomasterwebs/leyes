@@ -9539,6 +9539,42 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-36",
       "Artículo 36. Procedimiento en el caso de instrumentos d"
+    ],
+    [
+      "BOE-A-2014-13261",
+      "title1",
+      "art-6",
+      "Artículo 6. Mecanismo de transferencia de fondos entre "
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title7",
+      "art-141",
+      "Artículo 141. Modificación de la orden europea de prote"
+    ],
+    [
+      "BOE-A-2014-11713",
+      "title2",
+      "art-5",
+      "Artículo 5. Notas de condena relativas a españoles deri"
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title2",
+      "art-41",
+      "Artículo 41. Reconocimientos realizados antes del venci"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title8",
+      "art-227",
+      "Artículo 227. Tramitación del planeamiento territorial "
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title4",
+      "art-109",
+      "Artículo 109. Contrato para la formación y el aprendiza"
     ]
   ],
   "motor": [
@@ -10815,6 +10851,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-36",
       "Artículo 36. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title3",
+      "art-56",
+      "Artículo 56. Decisión de entrega suspendida."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title10",
+      "art-472",
+      "Artículo 472. Embargo por créditos marítimos."
     ]
   ],
   "motivo": [
@@ -24071,6 +24119,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-10",
       "Artículo 10. Bloqueo de saldos, cuentas y posiciones."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-65",
+      "Artículo 65. Tasas."
     ]
   ],
   "modificar": [
@@ -30899,6 +30953,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title7",
       "art-38",
       "Artículo 38. Recursos económicos del Colegio."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title10",
+      "art-476",
+      "Artículo 476. Tramitación procesal de la medida de emba"
+    ],
+    [
+      "BOE-A-2014-7533",
+      "title2",
+      "art-12",
+      "Artículo 12. Límites de emisión de los bonos de interna"
+    ],
+    [
+      "BOE-A-2014-7533",
+      "title2",
+      "art-13",
+      "Artículo 13. Límites de emisión de las cédulas de inter"
     ]
   ],
   "motivaran": [
@@ -33053,6 +33125,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-35",
       "Artículo 35. Reuniones."
+    ],
+    [
+      "BOE-A-2014-7685",
+      "title1",
+      "art-8",
+      "Artículo 8. Funciones del Presidente y del Pleno del Re"
     ]
   ],
   "motivar": [
@@ -33559,6 +33637,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-48",
       "Artículo 48. Actuaciones previas."
+    ],
+    [
+      "BOE-A-2014-10874",
+      "title4",
+      "art-29",
+      "Artículo 29. Actuaciones previas y expediente sancionad"
+    ],
+    [
+      "BOE-A-2014-7575",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación de las condiciones y cancelaci"
     ]
   ],
   "modifican": [
@@ -34769,6 +34859,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
       "Artículo único. Modificación de la Ley 58/2003, de 17 d"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-56",
+      "Artículo 56. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "montante": [
@@ -35239,6 +35335,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2014-7575",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "modificarse": [
@@ -36491,6 +36593,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-5",
       "Artículo 5. Situaciones especiales."
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title6",
+      "art-116",
+      "Artículo 116. Plazo de supervisión de las medidas alter"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title6",
+      "art-186",
+      "Artículo 186. Constitución de fianza definitiva."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title7",
+      "art-205",
+      "Artículo 205. Multa a empresas suministradoras de servi"
     ]
   ],
   "motivarlo": [
@@ -36543,6 +36663,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-5",
       "Artículo 5. Normativa de aplicación."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title2",
+      "art-19",
+      "Artículo 19. Régimen general de la navegación en los es"
     ]
   ],
   "modernizado": [
@@ -38183,6 +38309,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-17",
       "Artículo 17. Asamblea General."
+    ],
+    [
+      "BOE-A-2014-10874",
+      "title3",
+      "art-9",
+      "Artículo 9. Funciones de la Asamblea General."
+    ],
+    [
+      "BOE-A-2014-10874",
+      "title3",
+      "art-23",
+      "Artículo 23. Cese."
+    ],
+    [
+      "BOE-A-2014-10874",
+      "title3",
+      "art-24",
+      "Artículo 24. Moción de censura."
     ]
   ],
   "mociones": [
@@ -40737,6 +40881,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-20",
       "Artículo 20. Bienes del Estado dedicados a fines públic"
+    ],
+    [
+      "BOE-A-2014-13302",
+      "title3",
+      "art-6",
+      "Artículo 6. Riesgos políticos."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title10",
+      "art-490",
+      "Artículo 490. Contenido de la solicitud."
     ]
   ],
   "moral": [
@@ -42827,6 +42983,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-16",
       "Artículo 16. Finalidad, elaboración y contenido."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title3",
+      "art-71",
+      "Artículo 71. Cumplimiento de las obligaciones y Certifi"
     ]
   ],
   "modifiquen": [
@@ -43989,6 +44151,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-59",
       "Artículo 59. Exención en operaciones interiores."
+    ],
+    [
+      "BOE-A-2014-7533",
+      "title2",
+      "art-12",
+      "Artículo 12. Límites de emisión de los bonos de interna"
+    ],
+    [
+      "BOE-A-2014-7533",
+      "title2",
+      "art-13",
+      "Artículo 13. Límites de emisión de las cédulas de inter"
     ]
   ],
   "mobiliarios": [
@@ -44405,6 +44579,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-39",
+      "Artículo 39. Hecho imponible."
+    ],
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-66",
+      "Artículo 66. Bases imponibles, tipos de gravamen y cuot"
     ]
   ],
   "motivados": [
@@ -46625,6 +46811,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title6",
+      "art-334",
+      "Artículo 334. Limitación de la responsabilidad."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title8",
+      "art-402",
+      "Artículo 402. Conversión a la moneda nacional."
     ]
   ],
   "mostrando": [
@@ -47321,6 +47519,42 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-5",
       "Artículo 5. Presentación de solicitudes."
+    ],
+    [
+      "BOE-A-2014-8132",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2014-8132",
+      "title2",
+      "art-7",
+      "Artículo 7. Seguimiento del periodo medio de pago a pro"
+    ],
+    [
+      "BOE-A-2014-8132",
+      "title3",
+      "art-8",
+      "Artículo 8. Inicio del procedimiento."
+    ],
+    [
+      "BOE-A-2014-8132",
+      "title3",
+      "art-10",
+      "Artículo 10. Procedimiento de cuantificación de importe"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-114",
+      "Artículo 114. Pago del precio."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title1",
+      "art-3",
+      "Artículo 3. Cancelación de las operaciones de préstamo "
     ]
   ],
   "motiven": [
@@ -47805,6 +48039,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-hipotecaria-en-su-re",
       "Artículo primero. Modificación de la Ley Hipotecaria en"
+    ],
+    [
+      "BOE-A-2014-13621",
+      "title2",
+      "art-10",
+      "Artículo 10. Emisión de certificados veterinarios de ex"
     ]
   ],
   "monte": [
@@ -48921,6 +49161,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-12",
       "Artículo 12. Demostración de cumplimiento de las bases "
+    ],
+    [
+      "BOE-A-2014-13248",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-19-1994-de-6-de-julio-",
+      "Artículo único. Modificación de la Ley 19/1994, de 6 de"
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title2",
+      "art-32",
+      "Artículo 32. Reconocimiento de las instalaciones radioe"
     ]
   ],
   "montada": [
@@ -50573,6 +50825,30 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-10",
       "Artículo 10. Transmisión «mortis causa» de acciones o p"
+    ],
+    [
+      "BOE-A-2014-13517",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-141",
+      "Artículo 141. Transmisión de las concesiones."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-143",
+      "Artículo 143. Procedimiento para la transmisión mortis "
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-163",
+      "Artículo 163. Extinción del derecho a la ocupación del "
     ]
   ],
   "motorizados": [
@@ -51141,6 +51417,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-10",
       "Artículo 10. Comercialización de motores."
+    ],
+    [
+      "BOE-A-2014-13248",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-19-1994-de-6-de-julio-",
+      "Artículo único. Modificación de la Ley 19/1994, de 6 de"
     ]
   ],
   "modificase": [
@@ -51227,6 +51509,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-39",
       "Artículo 39. Limitación del señalamiento inicial de las"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title4",
+      "art-40",
+      "Artículo 40. Limitación del señalamiento inicial de las"
     ]
   ],
   "monopolisticas": [
@@ -52793,6 +53081,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-11",
       "Artículo 11. Anticipos de financiación a favor de deter"
+    ],
+    [
+      "BOE-A-2015-1159",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title11",
+      "art-510",
+      "Artículo 510. Aprobación de la liquidación y recurso."
     ]
   ],
   "motivaciones": [
@@ -53233,6 +53533,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-75",
       "Artículo 75. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-66",
+      "Artículo 66. Tasa por reserva del dominio público radio"
     ]
   ],
   "motivaba": [
@@ -53657,6 +53963,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-3",
       "Artículo 3. Medidas laborales y de Seguridad Social."
+    ],
+    [
+      "BOE-A-2014-13302",
+      "title3",
+      "art-6",
+      "Artículo 6. Riesgos políticos."
     ]
   ],
   "modulo": [
@@ -55139,6 +55451,30 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-12",
       "Artículo 12. Administración y gestión de los incentivos"
+    ],
+    [
+      "BOE-A-2014-13359",
+      "title6",
+      "art-22",
+      "Artículo 22. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title2",
+      "art-32",
+      "Artículo 32. Motivos generales para la denegación del r"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title3",
+      "art-48",
+      "Artículo 48. Denegación de la ejecución de una orden eu"
+    ],
+    [
+      "BOE-A-2014-8494",
+      "title1",
+      "art-13-ter",
+      "Artículo 13 ter. Obligaciones vinculadas al Plan de Rec"
     ]
   ],
   "modernizar": [
@@ -55413,6 +55749,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-9",
       "Artículo 9. Régimen de supervisión y sanción."
+    ],
+    [
+      "BOE-A-2014-13302",
+      "title5",
+      "art-22",
+      "Artículo 22. Convenio de Gestión."
+    ],
+    [
+      "BOE-A-2014-13302",
+      "title5",
+      "art-23",
+      "Artículo 23. Habilitación del Agente Gestor."
+    ],
+    [
+      "BOE-A-2014-13302",
+      "title5",
+      "art-26",
+      "Artículo 26. Convenios y moratorias."
     ]
   ],
   "mobiliarias": [
@@ -55683,6 +56037,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-41",
       "Artículo 41. Pensiones no revalorizables."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title4",
+      "art-42",
+      "Artículo 42. Pensiones no revalorizables."
     ]
   ],
   "modificandola": [
@@ -56521,6 +56881,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-5",
       "Artículo 5. Declaraciones obligatorias en el INFOVI."
+    ],
+    [
+      "BOE-A-2014-9337",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "molturados": [
@@ -58553,6 +58919,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title9",
       "art-3-5",
       "Artículo 3. Generalidades."
+    ],
+    [
+      "BOE-A-2014-8138",
+      "title1",
+      "art-9",
+      "Artículo 9. Derechos y deberes de los estudiantes en pr"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title11",
+      "art-508",
+      "Artículo 508. Nombramiento e intervención del liquidado"
+    ],
+    [
+      "BOE-A-2014-7685",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
     ]
   ],
   "monodosis": [
@@ -59277,6 +59661,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-26",
       "Artículo 26. Comisiones permanentes."
+    ],
+    [
+      "BOE-A-2014-7685",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "modulares": [
@@ -59965,6 +60355,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-79",
       "Art. 79."
+    ],
+    [
+      "BOE-A-2015-850",
+      "title1",
+      "art-12",
+      "Artículo 12. Supervisión de la actividad de la AECT."
     ]
   ],
   "modularan": [
@@ -60657,6 +61053,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-15",
       "Artículo 15. Servicios de justicia restaurativa."
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title10",
+      "art-173",
+      "Artículo 173. Sanción pecuniaria."
     ]
   ],
   "modifico": [
@@ -61173,6 +61575,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "articulo-segundo-modificacion-del-codigo-civil",
       "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title3",
+      "art-43",
+      "Artículo 43. Solicitud de entregas temporales y de toma"
     ]
   ],
   "moradores": [
@@ -61233,6 +61641,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title38",
       "art-786",
       "Artículo 786."
+    ],
+    [
+      "BOE-A-2014-12561",
+      "title3",
+      "art-19",
+      "Artículo 19. Suspensión y revocación de la autorización"
     ]
   ],
   "motw": [
@@ -61255,6 +61669,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "articulo-once",
       "Artículo once."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-51",
+      "Artículo 51. Modificación de la Ley 48/1960, de 21 de j"
     ]
   ],
   "moverse": [
@@ -61305,6 +61725,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-7",
       "Artículo 7. Requisitos de bienestar animal de las explo"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-51",
+      "Artículo 51. Modificación de la Ley 48/1960, de 21 de j"
     ]
   ],
   "morro": [
@@ -61559,6 +61985,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-9",
       "Artículo 9. Dirección General de Pesca Sostenible."
+    ],
+    [
+      "BOE-A-2014-13058",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-13058",
+      "title1",
+      "art-2",
+      "Artículo 2. Requisitos."
+    ],
+    [
+      "BOE-A-2014-13058",
+      "title1",
+      "art-5",
+      "Artículo 5. Comercialización y registro."
     ]
   ],
   "modems": [
@@ -62383,6 +62827,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-40",
       "Artículo 40. Revalorización y modificación de los valor"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title4",
+      "art-41",
+      "Artículo 41. Revalorización y modificación de los valor"
     ]
   ],
   "monofonicos": [
@@ -62451,6 +62901,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-75",
       "Artículo 75. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-66",
+      "Artículo 66. Tasa por reserva del dominio público radio"
     ]
   ],
   "monocanales": [
@@ -62519,6 +62975,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-75",
       "Artículo 75. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-66",
+      "Artículo 66. Tasa por reserva del dominio público radio"
     ]
   ],
   "motril": [
@@ -62641,6 +63103,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-5",
       "Artículo 5. Amortización de Notarías."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-69",
+      "Artículo 69. Coeficientes correctores de aplicación a l"
     ]
   ],
   "mortales": [
@@ -63473,6 +63941,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-4",
       "Artículo 4. Obligación de solicitar la clasificación de"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title2",
+      "art-27",
+      "Artículo 27. Reglas de rumbo y gobierno y navegación en"
     ]
   ],
   "monitorizada": [
@@ -63655,6 +64129,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-68",
       "Artículo 68."
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title4",
+      "art-85",
+      "Artículo 85. Denegación del reconocimiento y la ejecuci"
     ]
   ],
   "movilizables": [
@@ -64797,6 +65277,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-26",
       "Artículo 26. Requisitos para reconocimiento y obligacio"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title4",
+      "art-42",
+      "Artículo 42. Disposiciones especiales para la protecció"
     ]
   ],
   "moratalla": [
@@ -64881,6 +65367,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2014-8061",
+      "title1",
+      "art-4",
+      "Artículo 4. Uso de la tarjeta de movimiento equina."
     ]
   ],
   "molienda": [
@@ -65137,6 +65629,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-7",
       "Artículo 7. Requisitos zootécnicos, sanitarios y de tra"
+    ],
+    [
+      "BOE-A-2014-8061",
+      "title1",
+      "art-4",
+      "Artículo 4. Uso de la tarjeta de movimiento equina."
     ]
   ],
   "molibdeno": [
@@ -65705,6 +66203,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2014-9337",
+      "title1",
+      "art-3",
+      "Artículo 3. Establecimiento y requisitos de la norma de"
     ]
   ],
   "monetizarse": [
@@ -65987,6 +66491,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-2",
       "Artículo 2. Actuaciones a desarrollar por las mutuas en"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title3",
+      "art-22",
+      "Artículo 22. Apeo del deslinde."
     ]
   ],
   "moench": [
@@ -66437,6 +66947,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-110",
+      "Artículo 110. Actividades y ocupaciones sujetas a autor"
     ]
   ],
   "mortero": [
@@ -66571,6 +67087,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-25",
       "Artículo 25. Traslado de personal interno por razones e"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title9",
+      "art-418",
+      "Artículo 418. Exclusión de algunos riesgos."
     ]
   ],
   "motivaren": [
@@ -67093,6 +67615,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-73",
+      "Artículo 73. Usos prohibidos en zonas de baño."
     ]
   ],
   "monturas": [
@@ -67293,6 +67821,22 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-7",
       "Artículo 7. Instalación de despachos."
+    ]
+  ],
+  "mol": [
+    [
+      "BOE-A-2014-13359",
+      "title2",
+      "art-2",
+      "Artículo 2. Sistema y unidades legales de medida."
+    ]
+  ],
+  "mostrados": [
+    [
+      "BOE-A-2014-9336",
+      "title1",
+      "art-1",
+      "Artículo 1. Reglas de explotación del trasvase Tajo-Seg"
     ]
   ]
 };

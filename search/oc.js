@@ -1455,6 +1455,30 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo segundo. Modificación del texto refundido de l"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-66",
+      "Artículo 66. Eventos de interés general con repercusión"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-72",
+      "Artículo 72. Usos prohibidos de estacionamiento, circul"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-84",
+      "Artículo 84. Disposición por la Administración del domi"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title7",
+      "art-201",
+      "Artículo 201. Multas por infracciones graves."
     ]
   ],
   "oceanografia": [
@@ -1619,6 +1643,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-48",
       "Artículo 48. Operaciones de crédito autorizadas a organ"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title5",
+      "art-49",
+      "Artículo 49. Operaciones de crédito autorizadas a organ"
     ]
   ],
   "ocasionados": [
@@ -3159,6 +3189,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-42",
       "Artículo 42. Reparación del daño e indemnización."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-309",
+      "Artículo 309. Retraso en la entrega del buque o embarca"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title3",
+      "art-59",
+      "Artículo 59. Sostenibilidad económica y financiera."
     ]
   ],
   "octubre": [
@@ -4537,6 +4579,36 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-37",
       "Artículo 37. Infracciones leves."
+    ],
+    [
+      "BOE-A-2014-13517",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title4",
+      "art-45",
+      "Artículo 45. Actuaciones no sujetas a autorización."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-221",
+      "Artículo 221. Retraso en el inicio del viaje."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-222",
+      "Artículo 222. Desviación."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-346",
+      "Artículo 346. Daños por contaminación derivados de un a"
     ]
   ],
   "ocasion": [
@@ -5993,6 +6065,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-62",
       "Artículo 62. Faltas graves."
+    ],
+    [
+      "BOE-A-2014-13517",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title3",
+      "art-79",
+      "Artículo 79. Infracciones en el ámbito del sistema naci"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title4",
+      "art-119",
+      "Artículo 119. Modificación del texto refundido de la Le"
     ]
   ],
   "ocupada": [
@@ -6433,6 +6523,30 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo segundo. Modificación del texto refundido de l"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title4",
+      "art-52",
+      "Artículo 52. Extensión y régimen de la servidumbre de t"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-70",
+      "Artículo 70. Instalaciones destinadas a actividades dep"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-104",
+      "Artículo 104. Adscripción de bienes de dominio público "
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title6",
+      "art-184",
+      "Artículo 184. Criterios para la fijación del canon."
     ]
   ],
   "ocasione": [
@@ -7131,6 +7245,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-36",
       "Artículo 36. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title7",
+      "art-195",
+      "Artículo 195. Responsables de la infracción."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-225",
+      "Artículo 225. Seguridad del puerto."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title3",
+      "art-72",
+      "Artículo 72. Fondo Nacional de Eficiencia Energética."
     ]
   ],
   "ocupabilidad": [
@@ -8343,6 +8475,54 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-22",
       "Artículo 22. Sistema integrado de información."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title3",
+      "art-29",
+      "Artículo 29. Terrenos en situación de regresión grave."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title4",
+      "art-45",
+      "Artículo 45. Actuaciones no sujetas a autorización."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-68",
+      "Artículo 68. Ocupaciones en los tramos naturales de las"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-69",
+      "Artículo 69. Ocupaciones en los tramos urbanos de las p"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-110",
+      "Artículo 110. Actividades y ocupaciones sujetas a autor"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title6",
+      "art-182",
+      "Artículo 182. Supuestos de reducción del canon."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title6",
+      "art-184",
+      "Artículo 184. Criterios para la fijación del canon."
+    ],
+    [
+      "BOE-A-2014-7684",
+      "title1",
+      "art-8",
+      "Artículo 8. Seguimiento y control de la prestación econ"
     ]
   ],
   "ocupadas": [
@@ -8915,6 +9095,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-37",
       "Artículo 37. Principios generales de las políticas acti"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title3",
+      "art-21",
+      "Artículo 21. Oferta de Empleo Público u otro instrument"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title4",
+      "art-114",
+      "Artículo 114. Modificación de la Ley 56/2003, de 16 de "
     ]
   ],
   "octies": [
@@ -9175,6 +9367,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title4",
+      "art-114",
+      "Artículo 114. Modificación de la Ley 56/2003, de 16 de "
     ]
   ],
   "ocupados": [
@@ -9975,6 +10173,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-24",
       "Artículo 24. Calidad de la formación."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-112",
+      "Artículo 112. Revocación de autorizaciones y retirada d"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title4",
+      "art-87",
+      "Artículo 87. Objeto."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title4",
+      "art-90",
+      "Artículo 90. Objetivos."
     ]
   ],
   "ocasional": [
@@ -13761,6 +13977,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-23",
       "Artículo 23. Retribuciones de los funcionarios del Esta"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title3",
+      "art-24",
+      "Artículo 24. Retribuciones de los funcionarios del Esta"
     ]
   ],
   "ocurra": [
@@ -17325,6 +17547,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title9",
       "art-51",
       "Artículo 51. Información de las administraciones públic"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-79",
+      "Artículo 79. Facultades de la Administración General de"
     ]
   ],
   "ocurridas": [
@@ -17855,6 +18083,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "articulo-sexto-modificacion-de-la-ley-45-1999-de-29-de-novie",
       "Artículo sexto. Modificación de la Ley 45/1999, de 29 d"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-73",
+      "Artículo 73. Usos prohibidos en zonas de baño."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title6",
+      "art-319",
+      "Artículo 319. Concepto."
     ]
   ],
   "ocupando": [
@@ -20439,6 +20679,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-50",
       "Artículo 50. Aprobación de recompensas de carácter peni"
+    ],
+    [
+      "BOE-A-2014-12030",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación."
+    ],
+    [
+      "BOE-A-2014-12030",
+      "title1",
+      "art-2",
+      "Artículo 2. Relaciones con la Administración General de"
     ]
   ],
   "occitano": [
@@ -20629,6 +20881,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-1-2000-de-7-de-enero",
       "Artículo primero. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title3",
+      "art-16",
+      "Artículo 16. Procedimiento de recuperación posesoria de"
     ]
   ],
   "ocde": [
@@ -21333,6 +21591,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-11-2",
       "Artículo 11. Sistemas de tuberías."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-119",
+      "Artículo 119. Riesgos y saneamiento."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-120",
+      "Artículo 120. Caducidad."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title9",
+      "art-445",
+      "Artículo 445. Vicios ocultos."
     ]
   ],
   "ocasionalmente": [
@@ -22955,6 +23231,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-1-2000-de-7-de-enero",
       "Artículo primero. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-66",
+      "Artículo 66. Eventos de interés general con repercusión"
+    ],
+    [
+      "BOE-A-2014-8276",
+      "title2",
+      "art-15",
+      "Artículo 15. Peculiaridades en la conducción de vehícul"
     ]
   ],
   "ocasionadas": [
@@ -23089,6 +23377,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-5",
       "Artículo 5. Actuaciones en relación con la Política Agr"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-27",
+      "Artículo 27. Modificación del Documento de Regulación A"
     ]
   ],
   "ocasionada": [
@@ -24173,6 +24467,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-6",
       "Artículo 6. Autoridades competentes."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-82",
+      "Artículo 82. Diario de Navegación."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title4",
+      "art-187",
+      "Artículo 187. Protesta de mar."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title9",
+      "art-466",
+      "Artículo 466. Límite de la cobertura."
     ]
   ],
   "ocean": [
@@ -24297,6 +24609,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-8",
       "Artículo 8. Obligaciones de seguro mínimo."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title2",
+      "art-16",
+      "Artículo 16. Atraque, amarre y fondeo de buques inactiv"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title10",
+      "art-472",
+      "Artículo 472. Embargo por créditos marítimos."
     ]
   ],
   "ocupaba": [
@@ -24383,6 +24707,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "articulo-sexto",
       "Artículo sexto."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-201",
+      "Artículo 201. Efectos del contrato de cesión de arriend"
     ]
   ],
   "ocurrido": [
@@ -24793,6 +25123,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title9",
       "art-80",
       "Artículo 80. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title4",
+      "art-186",
+      "Artículo 186. Obligación de comunicar accidentes."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title4",
+      "art-187",
+      "Artículo 187. Protesta de mar."
     ]
   ],
   "octanaje": [
@@ -25331,6 +25673,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-140",
+      "Artículo 140. Ejercicio del derecho de hipoteca."
     ]
   ],
   "ocas": [
@@ -26161,6 +26509,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-19",
       "Artículo 19. Información que el órgano competente de la"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title4",
+      "art-178",
+      "Artículo 178. Actas de registro civil."
     ]
   ],
   "ocupandose": [
@@ -26445,6 +26799,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-1",
       "Artículo 1. Aprobación de la revisión y actualización d"
+    ],
+    [
+      "BOE-A-2014-13248",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-19-1994-de-6-de-julio-",
+      "Artículo único. Modificación de la Ley 19/1994, de 6 de"
     ]
   ],
   "ocupo": [
@@ -26573,6 +26933,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-9",
       "Artículo 9. Dirección General de Pesca Sostenible."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title8",
+      "art-220",
+      "Artículo 220. Competencias de la Administración General"
     ]
   ],
   "ocultaciones": [
@@ -26607,6 +26973,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-27",
       "Artículo 27. Reserva para inversiones en Canarias."
+    ],
+    [
+      "BOE-A-2014-13248",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-19-1994-de-6-de-julio-",
+      "Artículo único. Modificación de la Ley 19/1994, de 6 de"
     ]
   ],
   "ocma": [
@@ -26801,6 +27173,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title15",
       "art-13-10",
       "Artículo 13. Asignación de recursos para usos y demanda"
+    ],
+    [
+      "BOE-A-2014-9336",
+      "title1",
+      "art-1",
+      "Artículo 1. Reglas de explotación del trasvase Tajo-Seg"
+    ],
+    [
+      "BOE-A-2014-9336",
+      "title1",
+      "art-3",
+      "Artículo 3. Valores mensuales de los consumos de refere"
+    ],
+    [
+      "BOE-A-2014-9336",
+      "title1",
+      "art-4",
+      "Artículo 4. Desembalses de referencia."
     ]
   ],
   "ocuparlo": [
@@ -27151,6 +27541,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title29",
       "art-1495",
       "Artículo 1495."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title9",
+      "art-445",
+      "Artículo 445. Vicios ocultos."
     ]
   ],
   "ocultare": [
@@ -27487,6 +27883,14 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-8",
       "Artículo 8. Especialidades en la comercialización y rep"
+    ]
+  ],
+  "ocultarse": [
+    [
+      "BOE-A-2014-10572",
+      "title2",
+      "art-20",
+      "Artículo 20. Matrícula."
     ]
   ]
 };

@@ -8859,6 +8859,30 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-8",
       "Artículo 8. Tipos y dimensiones mínimas de los proyecto"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title3",
+      "art-3",
+      "Artículo 3. Bienes de dominio público marítimo-terrestr"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title3",
+      "art-6",
+      "Artículo 6. Disposiciones adicionales sobre los bienes "
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title4",
+      "art-44",
+      "Artículo 44. Extensión de la zona de servidumbre de pro"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "seran": [
@@ -32403,6 +32427,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title4",
+      "art-114",
+      "Artículo 114. Modificación de la Ley 56/2003, de 16 de "
     ]
   ],
   "sexies": [
@@ -33263,6 +33293,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title4",
+      "art-114",
+      "Artículo 114. Modificación de la Ley 56/2003, de 16 de "
     ]
   ],
   "septies": [
@@ -37293,6 +37329,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-34",
       "Artículo 34. La Asamblea General Territorial."
+    ],
+    [
+      "BOE-A-2014-12561",
+      "title2",
+      "art-5",
+      "Artículo 5. Tramitación de los procedimientos comunitar"
+    ],
+    [
+      "BOE-A-2014-12561",
+      "title2",
+      "art-7",
+      "Artículo 7. Procedimientos de autorización o de modific"
     ]
   ],
   "semana": [
@@ -45023,6 +45071,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-23",
       "Artículo 23. Evaluación individual de las víctimas a fi"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title2",
+      "art-20",
+      "Artículo 20. Ausencia de control de la doble tipificaci"
+    ],
+    [
+      "BOE-A-2014-11713",
+      "title2",
+      "art-5",
+      "Artículo 5. Notas de condena relativas a españoles deri"
     ]
   ],
   "sesgo": [
@@ -45591,6 +45651,36 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-22",
       "Artículo 22. Excepción cultural."
+    ],
+    [
+      "BOE-A-2014-13248",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-19-1994-de-6-de-julio-",
+      "Artículo único. Modificación de la Ley 19/1994, de 6 de"
+    ],
+    [
+      "BOE-A-2014-9336",
+      "title1",
+      "art-4",
+      "Artículo 4. Desembalses de referencia."
+    ],
+    [
+      "BOE-A-2014-9336",
+      "title1",
+      "art-5",
+      "Artículo 5. Informes de seguimiento."
+    ],
+    [
+      "BOE-A-2014-7533",
+      "title2",
+      "art-6",
+      "Artículo 6. Emisión de cédulas de internacionalización."
+    ],
+    [
+      "BOE-A-2014-7533",
+      "title2",
+      "art-7",
+      "Artículo 7. Emisión de bonos de internacionalización."
     ]
   ],
   "seguras": [
@@ -45935,6 +46025,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-8",
       "Artículo 8. Información y formación de los trabajadores"
+    ],
+    [
+      "BOE-A-2014-10059",
+      "title2",
+      "art-3",
+      "Artículo 3. Asignación de la administración de las inst"
     ]
   ],
   "secundarias": [
@@ -49015,6 +49111,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-6",
       "Artículo 6. Código de identificación."
+    ],
+    [
+      "BOE-A-2015-1158",
+      "title1",
+      "art-5",
+      "Artículo 5. Soporte documental y personalización."
     ]
   ],
   "semipresencial": [
@@ -50695,6 +50797,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-17",
       "Artículo 17. Seminarios, jornadas y ciclos de conferenc"
+    ],
+    [
+      "BOE-A-2014-10874",
+      "title3",
+      "art-13",
+      "Artículo 13. Funciones."
     ]
   ],
   "serie": [
@@ -54695,6 +54803,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-2",
       "Artículo 2. Especialidades."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title2",
+      "art-15",
+      "Artículo 15. Módulo económico de distribución de fondos"
     ]
   ],
   "semestral": [
@@ -55339,6 +55453,30 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title7",
       "art-56",
       "Artículo 56. Control parlamentario."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title1",
+      "art-14",
+      "Artículo 14. Información a las Cortes Generales en mate"
+    ],
+    [
+      "BOE-A-2014-12561",
+      "title3",
+      "art-16",
+      "Artículo 16. Obligaciones de los organismos independien"
+    ],
+    [
+      "BOE-A-2014-8133",
+      "title1",
+      "art-6",
+      "Artículo 6. Periodicidad y medios de suministro de la i"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title1",
+      "art-2",
+      "Artículo 2. Programa de garantías del Instituto de Créd"
     ]
   ],
   "seria": [
@@ -55737,6 +55875,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title2",
+      "art-39",
+      "Artículo 39. Prohibiciones."
     ]
   ],
   "sesgos": [
@@ -58437,6 +58581,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-5",
       "Artículo 5. Mecanismos de flexibilidad."
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title1",
+      "art-6",
+      "Artículo 6. Equivalencias y exenciones."
     ]
   ],
   "senalen": [
@@ -60079,6 +60229,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
       "Artículo único. Modificación de la Ley de Enjuiciamient"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title6",
+      "art-114",
+      "Artículo 114. Procedimiento para la transmisión de la r"
     ]
   ],
   "secreto": [
@@ -62011,6 +62167,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-37-2007-de-16-de-novie",
       "Artículo único. Modificación de la Ley 37/2007, de 16 d"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-28",
+      "Artículo 28. Tratamiento de la información confidencial"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-35",
+      "Artículo 35. Información suministrada."
     ]
   ],
   "setecientos": [
@@ -62969,6 +63137,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title7",
       "art-70-ter",
       "Artículo 70 ter. Facultades de suspensión con carácter "
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title8",
+      "art-144",
+      "Artículo 144. Autoridades judiciales competentes en Esp"
     ]
   ],
   "secreta": [
@@ -63547,6 +63721,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-29",
       "Artículo 29. Clases de votaciones."
+    ],
+    [
+      "BOE-A-2014-10874",
+      "title3",
+      "art-21",
+      "Artículo 21. Elección de la Presidencia: votación, escr"
     ]
   ],
   "senale": [
@@ -65057,6 +65237,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-30",
       "Artículo 30. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-60",
+      "Artículo 60. Utilización del dominio público marítimo-t"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-241",
+      "Artículo 241. Entrada en demoras y su importe."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-248",
+      "Artículo 248. Menciones obligatorias del conocimiento d"
     ]
   ],
   "seguros": [
@@ -66813,6 +67011,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-36",
       "Artículo 36. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-13248",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-19-1994-de-6-de-julio-",
+      "Artículo único. Modificación de la Ley 19/1994, de 6 de"
     ]
   ],
   "sellos": [
@@ -71541,6 +71745,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-46",
       "Artículo 46. Convocatoria y reuniones."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title3",
+      "art-21",
+      "Artículo 21. Oferta de Empleo Público u otro instrument"
     ]
   ],
   "selectivas": [
@@ -75577,6 +75787,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title9",
       "art-80",
       "Artículo 80. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-13621",
+      "title1",
+      "art-5",
+      "Artículo 5. Obligaciones generales y responsabilidad."
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title2",
+      "art-33",
+      "Artículo 33. Resoluciones dictadas en ausencia del impu"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-152",
+      "Artículo 152. Tramitación de las solicitudes de autoriz"
     ]
   ],
   "seleccionan": [
@@ -76813,6 +77041,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-17",
       "Artículo 17. Obstáculos a la resolubilidad de entidades"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-60",
+      "Artículo 60. Naturaleza e identificación del buque."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title4",
+      "art-152",
+      "Artículo 152. Derechos de la minoría."
     ]
   ],
   "separase": [
@@ -77689,6 +77929,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-27",
       "Artículo 27. Fichas registrales."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title3",
+      "art-24",
+      "Artículo 24. Retribuciones de los funcionarios del Esta"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-62",
+      "Artículo 62. Coeficientes de actualización de valores c"
     ]
   ],
   "sextuplo": [
@@ -77885,6 +78137,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-4",
       "Artículo 4. Productos."
+    ],
+    [
+      "BOE-A-2015-2293",
+      "title3",
+      "art-5",
+      "Artículo 5. Requisitos de la información alimentaria ob"
     ]
   ],
   "senalizadas": [
@@ -78947,6 +79205,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-56",
       "Artículo 56. Cantidades máximas permitidas."
+    ],
+    [
+      "BOE-A-2014-13248",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-19-1994-de-6-de-julio-",
+      "Artículo único. Modificación de la Ley 19/1994, de 6 de"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title10",
+      "art-494",
+      "Artículo 494. Formación de piezas y reparto provisional"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title3",
+      "art-86",
+      "Artículo 86. Procedimiento sancionador."
     ]
   ],
   "senadores": [
@@ -80727,6 +81003,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones de comercialización conjunta de"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title10",
+      "art-491",
+      "Artículo 491. Admisión y subsanación."
     ]
   ],
   "servidumbres": [
@@ -84737,6 +85019,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
       "Artículo único. Modificación de la Ley Orgánica 3/2013,"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title6",
+      "art-123",
+      "Artículo 123. Adaptación de la resolución sobre medidas"
     ]
   ],
   "senalarse": [
@@ -86331,6 +86619,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-6",
       "Artículo 6. Programa de control operativo."
+    ],
+    [
+      "BOE-A-2014-7684",
+      "title1",
+      "art-6",
+      "Artículo 6. Propuestas de alta médica formuladas por la"
     ]
   ],
   "serian": [
@@ -86507,6 +86801,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title7",
       "art-70-quinquies",
       "Artículo 70 quinquies. Reconocimiento contractual de la"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title2",
+      "art-25",
+      "Artículo 25. Gastos."
     ]
   ],
   "segregacion": [
@@ -88403,6 +88703,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-4-5",
       "Artículo 4. Tipos de almacenamiento."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title3",
+      "art-5",
+      "Artículo 5. Bienes de dominio público marítimo-terrestr"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-145",
+      "Artículo 145. Juntas de Titulares."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title9",
+      "art-423",
+      "Artículo 423. Declaración del riesgo."
     ]
   ],
   "segregada": [
@@ -88501,6 +88819,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title10",
       "art-46",
       "Artículo 46. Almacenamiento de líquidos de la subclase "
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-50",
+      "Artículo 50. Operación de aeronaves civiles pilotadas p"
     ]
   ],
   "semestralmente": [
@@ -89001,6 +89325,30 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "articulo-segundo-modificacion-del-codigo-civil",
       "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title1",
+      "art-6",
+      "Artículo 6. Deber de información al Ministerio de Justi"
+    ],
+    [
+      "BOE-A-2014-10874",
+      "title3",
+      "art-14",
+      "Artículo 14. Funciones de los miembros de la Junta de G"
+    ],
+    [
+      "BOE-A-2014-10874",
+      "title5",
+      "art-31",
+      "Artículo 31. Recursos económicos del Consejo General."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title3",
+      "art-73",
+      "Artículo 73. Organización, gestión y control del Fondo."
     ]
   ],
   "sensibles": [
@@ -89549,6 +89897,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-7",
       "Artículo 7. Sectores económicos promocionables."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title3",
+      "art-7",
+      "Artículo 7. Islas."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title4",
+      "art-44",
+      "Artículo 44. Extensión de la zona de servidumbre de pro"
     ]
   ],
   "separables": [
@@ -89617,6 +89977,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-144",
+      "Artículo 144. Divisibilidad de las concesiones otorgada"
     ]
   ],
   "seleccionados": [
@@ -95369,6 +95735,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-7",
       "Artículo 7. Financiación."
+    ],
+    [
+      "BOE-A-2014-8132",
+      "title2",
+      "art-3",
+      "Artículo 3. Operaciones seleccionadas para el cálculo d"
     ]
   ],
   "segundas": [
@@ -95551,6 +95923,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-4",
       "Artículo 4. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title3",
+      "art-36",
+      "Artículo 36. Normas aplicables a las segundas y posteri"
     ]
   ],
   "secuestro": [
@@ -95835,6 +96213,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-4",
       "Artículo 4. Delitos de terrorismo y delitos graves."
+    ],
+    [
+      "BOE-A-2014-13359",
+      "title6",
+      "art-26",
+      "Artículo 26. Procedimiento."
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title2",
+      "art-20",
+      "Artículo 20. Ausencia de control de la doble tipificaci"
     ]
   ],
   "servirles": [
@@ -97605,6 +97995,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-13",
       "Artículo 13. Informes sobre las candidaturas."
+    ],
+    [
+      "BOE-A-2014-13249",
+      "title1",
+      "art-3",
+      "Artículo 3. Obligaciones de activación."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title7",
+      "art-210",
+      "Artículo 210. Incoación del expediente sancionador."
     ]
   ],
   "secundaria": [
@@ -99869,6 +100271,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-4",
       "Artículo 4. Derecho a entender y ser entendida."
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title3",
+      "art-50",
+      "Artículo 50. Detención y puesta a disposición de la aut"
     ]
   ],
   "separador": [
@@ -102147,6 +102555,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title4",
+      "art-40",
+      "Artículo 40. Limitación del señalamiento inicial de las"
     ]
   ],
   "servidos": [
@@ -102883,6 +103297,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title16",
       "art-6-6",
       "Artículo 6. Exigencias para cada categoría."
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title1",
+      "art-8",
+      "Artículo 8. Personal de radiocomunicaciones y servicios"
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title2",
+      "art-32",
+      "Artículo 32. Reconocimiento de las instalaciones radioe"
     ]
   ],
   "senalandose": [
@@ -103371,6 +103797,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title44",
       "art-20-8",
       "Artículo 20. Generalidades."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title4",
+      "art-53",
+      "Artículo 53. Extensión de la servidumbre de acceso al m"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-70",
+      "Artículo 70. Instalaciones destinadas a actividades dep"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-73",
+      "Artículo 73. Usos prohibidos en zonas de baño."
     ]
   ],
   "sendos": [
@@ -108835,6 +109279,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-5",
       "Artículo 5. Amortización de Notarías."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-67",
+      "Artículo 67. Tasa de aproximación."
     ]
   ],
   "semestres": [
@@ -109669,6 +110119,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-9",
       "Artículo 9. Métodos analíticos."
+    ],
+    [
+      "BOE-A-2015-1158",
+      "title1",
+      "art-5",
+      "Artículo 5. Soporte documental y personalización."
     ]
   ],
   "secundariamente": [
@@ -110329,6 +110785,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-66",
+      "Artículo 66. Tasa por reserva del dominio público radio"
     ]
   ],
   "serias": [
@@ -110627,6 +111089,30 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
       "Artículo único. Modificación de la Ley 58/2003, de 17 d"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title4",
+      "art-65",
+      "Artículo 65. Solicitudes de transmisión de la resolució"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title4",
+      "art-66",
+      "Artículo 66. Requisitos para transmitir una resolución "
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title5",
+      "art-96",
+      "Artículo 96. Requisitos para emitir una resolución de l"
+    ],
+    [
+      "BOE-A-2014-11713",
+      "title2",
+      "art-7",
+      "Artículo 7. Contenido de la información."
     ]
   ],
   "senalare": [
@@ -111465,6 +111951,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-2",
       "Artículo 2. La titularidad de los derechos audiovisuale"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-66",
+      "Artículo 66. Tasa por reserva del dominio público radio"
     ]
   ],
   "semiurbanas": [
@@ -112311,6 +112803,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-56",
       "Artículo 56. Fondo de Cooperación para Agua y Saneamien"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title5",
+      "art-57",
+      "Artículo 57. Fondo de Cooperación para Agua y Saneamien"
     ]
   ],
   "sellarse": [
@@ -112477,6 +112975,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-5",
       "Artículo 5. Pesaje, clasificación y marcado."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-85",
+      "Artículo 85. Forma de llevar los libros."
     ]
   ],
   "sectorizado": [
@@ -113429,6 +113933,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title6",
       "art-42",
       "Artículo 42. Pasivos obligatoriamente excluidos de la r"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title3",
+      "art-65",
+      "Artículo 65. Primer periodo regulatorio."
     ]
   ],
   "segregando": [
@@ -113471,6 +113981,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-4",
       "Artículo 4. Número de operador registrado."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-110",
+      "Artículo 110. Actividades y ocupaciones sujetas a autor"
     ]
   ],
   "secuencias": [
@@ -114499,6 +115015,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-7",
       "Artículo 7. Instalación de despachos."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-67",
+      "Artículo 67. Tasa de aproximación."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-69",
+      "Artículo 69. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-2014-7685",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza y adscripción del Museo Naval y "
     ]
   ],
   "senas": [
@@ -116825,6 +117359,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title7",
       "art-97",
       "Artículo 97. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title7",
+      "art-77",
+      "Artículo 77. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title7",
+      "art-79",
+      "Artículo 79. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title7",
+      "art-85",
+      "Artículo 85. Determinación de las entregas a cuenta."
     ]
   ],
   "selectividad": [
@@ -118559,6 +119111,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title31",
       "art-435",
       "Artículo 435."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title8",
+      "art-404",
+      "Artículo 404. Destino del fondo y paralización de otras"
     ]
   ],
   "sentenciados": [
@@ -118587,6 +119145,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title6",
       "articulo-setenta-y-seis",
       "Artículo setenta y seis"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title4",
+      "art-75",
+      "Artículo 75. Consecuencias en el proceso español de la "
     ]
   ],
   "sentirse": [
@@ -119001,6 +119565,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-15",
       "Artículo 15. Instrucción y resolución."
+    ],
+    [
+      "BOE-A-2014-7575",
+      "title2",
+      "art-3",
+      "Artículo 3. Solicitud de reconocimiento como EAP."
+    ],
+    [
+      "BOE-A-2014-7575",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación de las condiciones y cancelaci"
     ]
   ],
   "secuenciar": [
@@ -119903,6 +120479,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title15",
       "art-13-10",
       "Artículo 13. Asignación de recursos para usos y demanda"
+    ],
+    [
+      "BOE-A-2014-9336",
+      "title1",
+      "art-1",
+      "Artículo 1. Reglas de explotación del trasvase Tajo-Seg"
+    ],
+    [
+      "BOE-A-2014-9336",
+      "title1",
+      "art-3",
+      "Artículo 3. Valores mensuales de los consumos de refere"
+    ],
+    [
+      "BOE-A-2014-9336",
+      "title1",
+      "art-4",
+      "Artículo 4. Desembalses de referencia."
     ]
   ],
   "senora": [
@@ -120117,6 +120711,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title31",
       "art-36-7",
       "Artículo 36. Caudal sólido."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-93",
+      "Artículo 93. Contenido del estudio básico de dinámica l"
     ]
   ],
   "sedimento": [
@@ -121653,6 +122253,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title29",
       "art-1447",
       "Artículo 1447."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title2",
+      "art-22",
+      "Artículo 22. Exhibición del pabellón y submarinos."
     ]
   ],
   "senalandolo": [
@@ -122109,6 +122715,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-15",
       "Artículo 15. Servicios periféricos del Instituto Social"
+    ],
+    [
+      "BOE-A-2014-13248",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-19-1994-de-6-de-julio-",
+      "Artículo único. Modificación de la Ley 19/1994, de 6 de"
     ]
   ],
   "senaldas": [
@@ -122215,6 +122827,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title6",
       "art-240",
       "Artículo 240."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-69",
+      "Artículo 69. Bienes inscribibles."
     ]
   ],
   "serologicamente": [
@@ -122449,6 +123067,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title3",
+      "art-5",
+      "Artículo 5. Bienes de dominio público marítimo-terrestr"
     ]
   ],
   "secundarla": [
@@ -123377,6 +124001,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-36",
       "Artículo 36. Supervisión del proceso de transición."
+    ],
+    [
+      "BOE-A-2015-1158",
+      "title1",
+      "art-3",
+      "Artículo 3. Expedición."
     ]
   ],
   "semicirculo": [
@@ -124019,6 +124649,14 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ]
+  ],
+  "semioquimicas": [
+    [
+      "BOE-A-2014-13058",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ]
 };

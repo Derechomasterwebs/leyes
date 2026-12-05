@@ -40,5 +40,13 @@ window.BOE_SEARCH_SHARDS["ke"] = {
       "art-1",
       "Artículo 1. Concesión de la nacionalidad española por c"
     ]
+  ],
+  "kelvin": [
+    [
+      "BOE-A-2014-13359",
+      "title2",
+      "art-2",
+      "Artículo 2. Sistema y unidades legales de medida."
+    ]
   ]
 };

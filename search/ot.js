@@ -2719,6 +2719,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title5",
       "art-59",
       "Artículo 59. Obras en el dominio público portuario."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-156",
+      "Artículo 156. Procedimiento de otorgamiento de autoriza"
     ]
   ],
   "otorgamiento": [
@@ -9773,6 +9779,18 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title5",
       "art-54",
       "Artículo 54. Designación, suspensión, retirada y modifi"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-162",
+      "Artículo 162. Supuestos de modificación de las autoriza"
+    ],
+    [
+      "BOE-A-2014-7684",
+      "title1",
+      "art-3",
+      "Artículo 3. Normas relativas a la determinación de la c"
     ]
   ],
   "otorgaron": [
@@ -10107,6 +10125,54 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "articulo-segundo-modificacion-del-real-decreto-1515-2007-de-",
       "Artículo segundo. Modificación del Real Decreto 1515/20"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-117",
+      "Artículo 117. Condiciones de las autorizaciones de vert"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-121",
+      "Artículo 121. Constitución de Juntas de Usuarios."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-129",
+      "Artículo 129. Modificación y revocación de la autorizac"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-151",
+      "Artículo 151. Aprobación de los pliegos de condiciones "
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-162",
+      "Artículo 162. Supuestos de modificación de las autoriza"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-163",
+      "Artículo 163. Extinción del derecho a la ocupación del "
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title8",
+      "art-226",
+      "Artículo 226. Deberes de información mutua, coordinació"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 7/1996, de 15 de ene"
     ]
   ],
   "otorgandole": [
@@ -11439,6 +11505,48 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-37-2007-de-16-de-novie",
       "Artículo único. Modificación de la Ley 37/2007, de 16 d"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-66",
+      "Artículo 66. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2014-13359",
+      "title5",
+      "art-19",
+      "Artículo 19. Organismos designados."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-111",
+      "Artículo 111. Solicitudes de autorización."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-124",
+      "Artículo 124. Otorgamiento condicionado de determinadas"
+    ],
+    [
+      "BOE-A-2014-8494",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidad y carácter singular de las ayudas"
+    ],
+    [
+      "BOE-A-2014-8495",
+      "title1",
+      "art-3",
+      "Artículo 3. Carácter singular de las ayudas."
+    ],
+    [
+      "BOE-A-2014-8138",
+      "title1",
+      "art-17",
+      "Artículo 17. Oferta, difusión y adjudicación de las prá"
     ]
   ],
   "otorgarlos": [
@@ -12533,6 +12641,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title5",
       "art-33",
       "Artículo 33. Estatuto de las Fuerzas Armadas visitantes"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencias específicas en materia de mod"
     ]
   ],
   "otpce": [
@@ -12585,6 +12699,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title4",
       "articulo-veintisiete",
       "Artículo veintisiete."
+    ],
+    [
+      "BOE-A-2014-8275",
+      "title1",
+      "art-5",
+      "Artículo 5. Sujetos obligados al pago de la remuneració"
     ]
   ],
   "otorgasen": [
@@ -12889,6 +13009,18 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title4",
+      "art-48",
+      "Artículo 48. Autorización excepcional del Consejo de Mi"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title10",
+      "art-491",
+      "Artículo 491. Admisión y subsanación."
     ]
   ],
   "otorgaren": [
@@ -13289,6 +13421,18 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "articulo-segundo-modificacion-del-codigo-civil",
       "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title5",
+      "art-102",
+      "Artículo 102. Solicitud para que España preste su conse"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-118",
+      "Artículo 118. Forma, adquisición de la propiedad y efic"
     ]
   ],
   "otorgarsele": [

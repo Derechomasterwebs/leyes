@@ -653,6 +653,12 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title6",
       "art-74",
       "Artículo 74. Tasas."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-65",
+      "Artículo 65. Tasas."
     ]
   ],
   "azucares": [
@@ -1185,6 +1191,12 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-8061",
+      "title1",
+      "art-7",
+      "Artículo 7. Diseño y personalización gráfica."
     ]
   ],
   "azudes": [

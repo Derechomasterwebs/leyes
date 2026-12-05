@@ -3785,6 +3785,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-2",
       "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2014-13621",
+      "title4",
+      "art-18",
+      "Artículo 18. Medidas cautelares."
     ]
   ],
   "fermentacion": [
@@ -4042,6 +4048,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
     ],
     [
       "BOE-A-2015-8647",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-9337",
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
@@ -6199,6 +6211,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-3",
       "Artículo 3. Cómputo de plazos."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-239",
+      "Artículo 239. Cómputo del plazo de plancha."
     ]
   ],
   "fenomenos": [
@@ -11749,6 +11767,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-general-de-la-ley",
       "Artículo único. Modificación del Reglamento general de "
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-66",
+      "Artículo 66. Tasa por reserva del dominio público radio"
     ]
   ],
   "fedatarios": [
@@ -13969,6 +13993,30 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title5",
       "art-85",
       "Artículo 85. Ámbito."
+    ],
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-44",
+      "Artículo 44. Hecho imponible."
+    ],
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-46",
+      "Artículo 46. Cuotas."
+    ],
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-55",
+      "Artículo 55. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-56",
+      "Artículo 56. Bases imponibles, tipos de gravamen y cuot"
     ]
   ],
   "femenina": [
@@ -14393,6 +14441,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-3",
       "Artículo 3. Función pública de secretaría."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title4",
+      "art-175",
+      "Artículo 175. Ausencia de autoridades competentes en el"
+    ],
+    [
+      "BOE-A-2014-7533",
+      "title3",
+      "art-15",
+      "Artículo 15. Modos de transmisión."
     ]
   ],
   "federal": [
@@ -14989,6 +15049,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title36",
       "art-8-9",
       "Artículo 8. Condiciones de almacenamiento."
+    ],
+    [
+      "BOE-A-2014-13058",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "fermentada": [
@@ -15337,6 +15403,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-17",
       "Artículo 17. Publicidad."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title3",
+      "art-74",
+      "Artículo 74. Dotación económica del Fondo Nacional de E"
     ]
   ],
   "fermentadas": [
@@ -15693,6 +15765,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title7",
       "art-95",
       "Artículo 95. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title7",
+      "art-75",
+      "Artículo 75. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title7",
+      "art-83",
+      "Artículo 83. Cesión de la recaudación líquida por Impue"
     ]
   ],
   "feto": [
@@ -16643,6 +16727,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-6",
       "Artículo 6. Obligaciones de las entidades participantes"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-70",
+      "Artículo 70. Instalaciones destinadas a actividades dep"
     ]
   ],
   "federados": [
@@ -17143,6 +17233,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-1-2000-de-7-de-enero",
       "Artículo primero. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title2",
+      "art-18",
+      "Artículo 18. Práctica de las comunicaciones."
     ]
   ],
   "festivo": [
@@ -18065,6 +18161,30 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-5",
       "Artículo 5. Amortización de Notarías."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title3",
+      "art-32",
+      "Artículo 32. Recompensas, cruces, medallas y pensiones "
+    ],
+    [
+      "BOE-A-2014-13359",
+      "title2",
+      "art-4",
+      "Artículo 4. Patrones nacionales y diseminación de las u"
+    ],
+    [
+      "BOE-A-2014-7685",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza y adscripción del Museo Naval y "
+    ],
+    [
+      "BOE-A-2014-7685",
+      "title1",
+      "art-7",
+      "Artículo 7. Del Real Patronato."
     ]
   ],
   "feminista": [
@@ -19703,6 +19823,42 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-23",
       "Artículo 23. Publicidad."
+    ],
+    [
+      "BOE-A-2014-13261",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2014-13261",
+      "title1",
+      "art-3",
+      "Artículo 3. Contenido del marco nacional de desarrollo "
+    ],
+    [
+      "BOE-A-2014-13261",
+      "title1",
+      "art-4",
+      "Artículo 4. Aprobación del marco nacional de desarrollo"
+    ],
+    [
+      "BOE-A-2014-13261",
+      "title1",
+      "art-6",
+      "Artículo 6. Mecanismo de transferencia de fondos entre "
+    ],
+    [
+      "BOE-A-2014-13261",
+      "title1",
+      "art-9",
+      "Artículo 9. Funciones del Organismo de coordinación de "
+    ],
+    [
+      "BOE-A-2014-13261",
+      "title1",
+      "art-11",
+      "Artículo 11. Comité de coordinación de las autoridades "
     ]
   ],
   "feaga": [
@@ -20011,6 +20167,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-13261",
+      "title1",
+      "art-11",
+      "Artículo 11. Comité de coordinación de las autoridades "
     ]
   ],
   "fep": [
@@ -20293,6 +20455,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-2",
       "Artículo 2. Publicaciones asimiladas a libro."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-85",
+      "Artículo 85. Forma de llevar los libros."
     ]
   ],
   "fechar": [
@@ -20609,6 +20777,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-9337",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "feromona": [
@@ -20777,6 +20951,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-5",
       "Artículo 5. Amortización de Notarías."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-69",
+      "Artículo 69. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-2014-7685",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza y adscripción del Museo Naval y "
     ]
   ],
   "fecharla": [
@@ -21381,6 +21567,24 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title15",
       "art-13-10",
       "Artículo 13. Asignación de recursos para usos y demanda"
+    ],
+    [
+      "BOE-A-2014-9336",
+      "title1",
+      "art-1",
+      "Artículo 1. Reglas de explotación del trasvase Tajo-Seg"
+    ],
+    [
+      "BOE-A-2014-9336",
+      "title1",
+      "art-3",
+      "Artículo 3. Valores mensuales de los consumos de refere"
+    ],
+    [
+      "BOE-A-2014-9336",
+      "title1",
+      "art-4",
+      "Artículo 4. Desembalses de referencia."
     ]
   ],
   "fenollar": [
@@ -22259,6 +22463,14 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "feromonas": [
+    [
+      "BOE-A-2014-13058",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ]
 };

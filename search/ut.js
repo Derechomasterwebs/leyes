@@ -9287,6 +9287,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title2",
+      "art-41",
+      "Artículo 41. Gravámenes a los buques extranjeros."
     ]
   ],
   "utilicen": [
@@ -15155,6 +15161,18 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title10",
       "art-157",
       "Artículo 157. Protocolo de emergencia."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-62",
+      "Artículo 62. Exclusión de usos en el dominio público ma"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-115",
+      "Artículo 115. Disposiciones generales."
     ]
   ],
   "utensilios": [
@@ -16375,6 +16393,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-66",
+      "Artículo 66. Tasa por reserva del dominio público radio"
     ]
   ],
   "utilizandolas": [
@@ -16991,6 +17015,24 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title6",
       "art-75",
       "Artículo 75. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-66",
+      "Artículo 66. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-62",
+      "Artículo 62. Exclusión de usos en el dominio público ma"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-83",
+      "Artículo 83. Sanción de utilizaciones no autorizadas pr"
     ]
   ],
   "uti": [
@@ -17443,6 +17485,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title22",
       "art-248",
       "Artículo 248."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-282",
+      "Artículo 282. Limitación de la responsabilidad por pérd"
     ]
   ],
   "utilizare": [

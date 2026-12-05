@@ -7073,6 +7073,18 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title3",
       "art-5",
       "Artículo 5. Tramitación del Documento Único Electrónico"
+    ],
+    [
+      "BOE-A-2014-10522",
+      "title1",
+      "art-5",
+      "Artículo 5. Incorporación de datos en el REGOE."
+    ],
+    [
+      "BOE-A-2014-8494",
+      "title1",
+      "art-13-ter",
+      "Artículo 13 ter. Obligaciones vinculadas al Plan de Rec"
     ]
   ],
   "nie": [
@@ -10091,6 +10103,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "art-2-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title2",
+      "art-28",
+      "Artículo 28. Publicidad de los peligros y ayudas a la n"
     ]
   ],
   "nieblas": [
@@ -10523,6 +10541,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos para la instalación y funcionami"
+    ],
+    [
+      "BOE-A-2014-13302",
+      "title5",
+      "art-24",
+      "Artículo 24. Separación de actividades por cuenta propi"
     ]
   ],
   "nitrificantes": [

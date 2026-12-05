@@ -8265,6 +8265,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2014-10522",
+      "title1",
+      "art-4",
+      "Artículo 4. Estructura básica."
     ]
   ],
   "ecologicos": [
@@ -10107,6 +10113,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title2",
       "art-6",
       "Artículo 6. Diseño y reutilización del producto."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title4",
+      "art-47",
+      "Artículo 47. Actuaciones sujetas a autorización."
     ]
   ],
   "economizando": [
@@ -10289,6 +10301,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación, finalidad y sede."
+    ],
+    [
+      "BOE-A-2014-7290",
+      "title1",
+      "art-3",
+      "Artículo 3. Composición."
     ]
   ],
   "ecodiseno": [
@@ -11805,6 +11823,30 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "articulo-cuarto",
       "Artículo cuarto."
+    ],
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-44",
+      "Artículo 44. Hecho imponible."
+    ],
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-46",
+      "Artículo 46. Cuotas."
+    ],
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-55",
+      "Artículo 55. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-56",
+      "Artículo 56. Bases imponibles, tipos de gravamen y cuot"
     ]
   ],
   "ecp": [
@@ -12101,6 +12143,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title7",
       "art-85",
       "Artículo 85. Cesión de rendimientos recaudatorios del I"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title7",
+      "art-73",
+      "Artículo 73. Cesión de rendimientos recaudatorios del I"
     ]
   ],
   "ecivam": [
@@ -12163,6 +12211,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title7",
       "art-86",
       "Artículo 86. Cesión de la recaudación líquida del Impue"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title7",
+      "art-74",
+      "Artículo 74. Cesión de la recaudación líquida del Impue"
     ]
   ],
   "eciiee": [
@@ -12411,6 +12465,30 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title7",
       "art-96",
       "Artículo 96. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title7",
+      "art-75",
+      "Artículo 75. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title7",
+      "art-76",
+      "Artículo 76. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title7",
+      "art-83",
+      "Artículo 83. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title7",
+      "art-84",
+      "Artículo 84. Cesión de la recaudación líquida por Impue"
     ]
   ],
   "ecirpfp": [
@@ -12473,6 +12551,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title7",
       "art-93",
       "Artículo 93. Cesión de rendimientos recaudatorios del I"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title7",
+      "art-81",
+      "Artículo 81. Cesión de rendimientos recaudatorios del I"
     ]
   ],
   "ecivap": [
@@ -12535,6 +12619,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title7",
       "art-94",
       "Artículo 94. Cesión de la recaudación líquida del Impue"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title7",
+      "art-82",
+      "Artículo 82. Cesión de la recaudación líquida del Impue"
     ]
   ],
   "ecd": [
@@ -12627,6 +12717,24 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-7",
       "Artículo 7. Dirección General de Consumo."
+    ],
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-64",
+      "Artículo 64. Hecho imponible."
+    ],
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-65",
+      "Artículo 65. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-66",
+      "Artículo 66. Bases imponibles, tipos de gravamen y cuot"
     ]
   ],
   "ecoturisticas": [
@@ -13373,6 +13481,20 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-6",
       "Artículo 6. Garantía de acceso a bordo a la copia del A"
+    ]
+  ],
+  "ecris": [
+    [
+      "BOE-A-2014-11713",
+      "title2",
+      "art-4",
+      "Artículo 4. Procedimiento de intercambio de información"
+    ],
+    [
+      "BOE-A-2014-11713",
+      "title2",
+      "art-10",
+      "Artículo 10. Consultas sobre antecedentes penales."
     ]
   ]
 };

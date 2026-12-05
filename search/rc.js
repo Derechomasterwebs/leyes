@@ -155,6 +155,12 @@ window.BOE_SEARCH_SHARDS["rc"] = {
       "title7",
       "art-91",
       "Artículo 91. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title7",
+      "art-79",
+      "Artículo 79. Participación de los municipios en los tri"
     ]
   ],
   "rcer": [

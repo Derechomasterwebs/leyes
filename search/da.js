@@ -4463,6 +4463,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title9",
       "art-80",
       "Artículo 80. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-66",
+      "Artículo 66. Tasa por reserva del dominio público radio"
     ]
   ],
   "datos": [
@@ -6541,6 +6547,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title5",
       "art-28",
       "Artículo 28. Sociedad de gestión de activos."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title7",
+      "art-207",
+      "Artículo 207. Indemnización por daños y perjuicios al d"
     ]
   ],
   "dato": [
@@ -10619,6 +10631,30 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-1-2000-de-7-de-enero",
       "Artículo primero. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title3",
+      "art-61",
+      "Artículo 61. Entrega ulterior a una extradición."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title3",
+      "art-29",
+      "Artículo 29. Terrenos en situación de regresión grave."
+    ],
+    [
+      "BOE-A-2014-8276",
+      "title2",
+      "art-17",
+      "Artículo 17. Pérdida de vigencia del permiso de conducc"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title4",
+      "art-180",
+      "Artículo 180. Destino de los cadáveres."
     ]
   ],
   "dada": [
@@ -13267,6 +13303,30 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-4",
       "Artículo 4. Modificación de la Ley 35/2006, de 28 de no"
+    ],
+    [
+      "BOE-A-2014-13517",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2014-13621",
+      "title4",
+      "art-17",
+      "Artículo 17. Registros."
+    ],
+    [
+      "BOE-A-2014-10874",
+      "title5",
+      "art-31",
+      "Artículo 31. Recursos económicos del Consejo General."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title4",
+      "art-101",
+      "Artículo 101. Modificación de los datos y baja en el si"
     ]
   ],
   "darles": [
@@ -13523,6 +13583,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title5",
+      "art-122",
+      "Artículo 122. Modificación de la Ley 35/2006, de 28 de "
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title5",
+      "art-123",
+      "Artículo 123. Modificación del texto refundido de la Le"
     ]
   ],
   "danosa": [
@@ -14967,6 +15039,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title5",
       "art-13",
       "Artículo 13. Asientos registrales."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-152",
+      "Artículo 152. Tramitación de las solicitudes de autoriz"
     ]
   ],
   "danen": [
@@ -15005,6 +15083,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-14",
       "Artículo 14. Modificación de la resolución de concesión"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title4",
+      "art-47",
+      "Artículo 47. Actuaciones sujetas a autorización."
     ]
   ],
   "danada": [
@@ -15329,6 +15413,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
       "Artículo único. Modificación de la Ley 21/2013, de 9 de"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title6",
+      "art-334",
+      "Artículo 334. Limitación de la responsabilidad."
     ]
   ],
   "data": [
@@ -16035,6 +16125,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-10",
       "Artículo 10. Emplazamiento y acondicionamiento de las p"
+    ],
+    [
+      "BOE-A-2014-8276",
+      "title2",
+      "art-15",
+      "Artículo 15. Peculiaridades en la conducción de vehícul"
     ]
   ],
   "danan": [
@@ -16261,6 +16357,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-27",
       "Artículo 27. Mecanismos para reducir el riesgo de fraud"
+    ],
+    [
+      "BOE-A-2014-8494",
+      "title1",
+      "art-13-ter",
+      "Artículo 13 ter. Obligaciones vinculadas al Plan de Rec"
     ]
   ],
   "danubio": [
@@ -16385,6 +16487,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-20-2011-de-21-de-jul",
       "Artículo segundo. Modificación de la Ley 20/2011, de 21"
+    ],
+    [
+      "BOE-A-2014-11713",
+      "title2",
+      "art-7",
+      "Artículo 7. Contenido de la información."
     ]
   ],
   "dancistico": [
@@ -16627,6 +16735,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2014-11713",
+      "title2",
+      "art-7-bis",
+      "Artículo 7 bis. Contenido de la información a remitir a"
     ]
   ],
   "damas": [

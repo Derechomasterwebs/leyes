@@ -103,6 +103,18 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-126",
+      "Artículo 126. Autorizaciones de extracciones de áridos "
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title8",
+      "art-221",
+      "Artículo 221. Calificación de obras de interés general."
     ]
   ],
   "drogas": [
@@ -867,6 +879,30 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title5",
       "art-49",
       "Artículo 49. Medidas de carácter provisional."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title1",
+      "art-9",
+      "Artículo 9. Créditos vinculantes."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title2",
+      "art-20",
+      "Artículo 20. Ausencia de control de la doble tipificaci"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title9",
+      "art-172",
+      "Artículo 172. Disposición de los bienes decomisados."
     ]
   ],
   "dramaticos": [
@@ -1363,6 +1399,24 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title3",
       "art-14",
       "Artículo 14. Calles de rodaje."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-68",
+      "Artículo 68. Ocupaciones en los tramos naturales de las"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-69",
+      "Artículo 69. Ocupaciones en los tramos urbanos de las p"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-70",
+      "Artículo 70. Instalaciones destinadas a actividades dep"
     ]
   ],
   "dragados": [
@@ -1449,6 +1503,54 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-general-de-la-ley",
       "Artículo único. Modificación del Reglamento general de "
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-93",
+      "Artículo 93. Contenido del estudio básico de dinámica l"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-126",
+      "Artículo 126. Autorizaciones de extracciones de áridos "
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-127",
+      "Artículo 127. Condiciones de la autorización de extracc"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-128",
+      "Artículo 128. Competencia para el otorgamiento de las a"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-129",
+      "Artículo 129. Modificación y revocación de la autorizac"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-130",
+      "Artículo 130. Declaración de zonas de prohibición de ex"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-152",
+      "Artículo 152. Tramitación de las solicitudes de autoriz"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-165",
+      "Artículo 165. Supuestos de caducidad de las autorizacio"
     ]
   ],
   "dramaticas": [
@@ -2199,6 +2301,14 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title14",
       "art-24-2",
       "Artículo 24. Reparaciones."
+    ]
+  ],
+  "dragar": [
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-127",
+      "Artículo 127. Condiciones de la autorización de extracc"
     ]
   ]
 };

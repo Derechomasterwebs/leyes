@@ -4163,6 +4163,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title6",
       "art-44-quater",
       "Artículo 44 quater. Exención del requerimiento mínimo d"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title5",
+      "art-53",
+      "Artículo 53. Avales para garantizar valores de renta fi"
+    ],
+    [
+      "BOE-A-2014-7533",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "boletines": [
@@ -4663,6 +4675,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title6",
       "art-37",
       "Artículo 37. Publicaciones."
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title1",
+      "art-6",
+      "Artículo 6. Deber de información al Ministerio de Justi"
     ]
   ],
   "bolsa": [
@@ -5073,6 +5091,30 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title4",
       "art-9",
       "Artículo 9. Bolsa de denominaciones sociales con reserv"
+    ],
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-9",
+      "Artículo 9. Base imponible."
+    ],
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-10",
+      "Artículo 10. Tipos de gravamen y cuotas."
+    ],
+    [
+      "BOE-A-2014-8138",
+      "title1",
+      "art-7",
+      "Artículo 7. Convenios de Cooperación Educativa."
+    ],
+    [
+      "BOE-A-2014-8138",
+      "title1",
+      "art-9",
+      "Artículo 9. Derechos y deberes de los estudiantes en pr"
     ]
   ],
   "bolsas": [
@@ -5771,6 +5813,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-9",
       "Artículo 9. Obligaciones de información en materia de b"
+    ],
+    [
+      "BOE-A-2015-2293",
+      "title3",
+      "art-5",
+      "Artículo 5. Requisitos de la información alimentaria ob"
     ]
   ],
   "bonificacion": [
@@ -7449,6 +7497,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title6",
       "art-42",
       "Artículo 42. Pasivos obligatoriamente excluidos de la r"
+    ],
+    [
+      "BOE-A-2014-12099",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2014-7533",
+      "title2",
+      "art-11",
+      "Artículo 11. Extinción y prescripción."
     ]
   ],
   "botanicos": [
@@ -8909,6 +8969,24 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title4",
       "art-22",
       "Artículo 22. Procedimiento."
+    ],
+    [
+      "BOE-A-2014-12561",
+      "title2",
+      "art-5",
+      "Artículo 5. Tramitación de los procedimientos comunitar"
+    ],
+    [
+      "BOE-A-2014-12561",
+      "title2",
+      "art-7",
+      "Artículo 7. Procedimientos de autorización o de modific"
+    ],
+    [
+      "BOE-A-2014-12561",
+      "title2",
+      "art-10",
+      "Artículo 10. Determinación del límite máximo de residuo"
     ]
   ],
   "bonificara": [
@@ -10147,6 +10225,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title8",
       "art-115",
       "Artículo 115. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title8",
+      "art-103",
+      "Artículo 103. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "borde": [
@@ -10479,6 +10563,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title26",
       "art-16-6",
       "Artículo 16. Cubetos de retención."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title2",
+      "art-31",
+      "Artículo 31. Normas especiales para artefactos navales "
     ]
   ],
   "bombas": [
@@ -11019,6 +11109,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title4",
       "art-21",
       "Artículo 21. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-32",
+      "Artículo 32. Régimen de las tarifas aeroportuarias."
     ]
   ],
   "boca": [
@@ -12111,6 +12207,24 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-5",
       "Artículo 5. Declaraciones obligatorias en el INFOVI."
+    ],
+    [
+      "BOE-A-2014-9337",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-295",
+      "Artículo 295. Equipaje."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-296",
+      "Artículo 296. Privilegio y derecho de retención."
     ]
   ],
   "boyas": [
@@ -12567,6 +12681,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-107",
       "Artículo 107. Medios de pago específicos."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title4",
+      "art-107",
+      "Artículo 107. Bonificación por la contratación de perso"
     ]
   ],
   "bolonia": [
@@ -13675,6 +13795,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
       "Artículo único. Modificación de la Ley Orgánica 3/2013,"
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title1",
+      "art-5",
+      "Artículo 5. Régimen aplicable a los buques."
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title2",
+      "art-26",
+      "Artículo 26. Reconocimiento inicial."
     ]
   ],
   "boro": [
@@ -13803,6 +13935,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2014-9336",
+      "title1",
+      "art-4",
+      "Artículo 4. Desembalses de referencia."
     ]
   ],
   "bos": [
@@ -15017,6 +15155,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-10",
       "Artículo 10. Luces, marcas y señales acústicas."
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title2",
+      "art-31",
+      "Artículo 31. Reconocimiento del sistema propulsivo."
     ]
   ],
   "bordura": [
@@ -15111,6 +15255,22 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-6",
       "Artículo 6. Desagregación de la base imponible en las i"
+    ]
+  ],
+  "borrarse": [
+    [
+      "BOE-A-2014-10572",
+      "title2",
+      "art-20",
+      "Artículo 20. Matrícula."
+    ]
+  ],
+  "bocinas": [
+    [
+      "BOE-A-2014-10572",
+      "title2",
+      "art-31",
+      "Artículo 31. Reconocimiento del sistema propulsivo."
     ]
   ]
 };

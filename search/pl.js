@@ -9843,6 +9843,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title7",
       "art-59",
       "Artículo 59. Deber de secreto."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title6",
+      "art-326",
+      "Artículo 326. Deberes recíprocos."
     ]
   ],
   "planeamiento": [
@@ -11925,6 +11931,162 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title3",
+      "art-3",
+      "Artículo 3. Bienes de dominio público marítimo-terrestr"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title3",
+      "art-7",
+      "Artículo 7. Islas."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title3",
+      "art-9",
+      "Artículo 9. Obras de defensa."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title4",
+      "art-44",
+      "Artículo 44. Extensión de la zona de servidumbre de pro"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title4",
+      "art-46",
+      "Artículo 46. Prohibiciones en la zona de servidumbre de"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title4",
+      "art-57",
+      "Artículo 57. Limitaciones sobre los áridos."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title4",
+      "art-58",
+      "Artículo 58. Limitaciones sobre los yacimientos de árid"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-64",
+      "Artículo 64. Usos e instalaciones de embarque."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-65",
+      "Artículo 65. Utilización y ocupación de playas."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-66",
+      "Artículo 66. Eventos de interés general con repercusión"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-67",
+      "Artículo 67. Catalogación de los tramos naturales y urb"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-68",
+      "Artículo 68. Ocupaciones en los tramos naturales de las"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-69",
+      "Artículo 69. Ocupaciones en los tramos urbanos de las p"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-70",
+      "Artículo 70. Instalaciones destinadas a actividades dep"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-71",
+      "Artículo 71. Tendidos aéreos en las playas."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-72",
+      "Artículo 72. Usos prohibidos de estacionamiento, circul"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-73",
+      "Artículo 73. Usos prohibidos en zonas de baño."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-74",
+      "Artículo 74. Normas generales para la ocupación de las "
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-82",
+      "Artículo 82. Exigencia de título para el suministro de "
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-91",
+      "Artículo 91. Contenido del proyecto."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-113",
+      "Artículo 113. Autorizaciones de explotación de servicio"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-114",
+      "Artículo 114. Otorgamiento de la explotación total o pa"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-126",
+      "Artículo 126. Autorizaciones de extracciones de áridos "
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-130",
+      "Artículo 130. Declaración de zonas de prohibición de ex"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title8",
+      "art-221",
+      "Artículo 221. Calificación de obras de interés general."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title8",
+      "art-225",
+      "Artículo 225. Competencias municipales."
     ]
   ],
   "pleno": [
@@ -14475,6 +14637,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-17",
       "Artículo 17. Colegiación, ingresos y traslados."
+    ],
+    [
+      "BOE-A-2014-7684",
+      "title1",
+      "art-3",
+      "Artículo 3. Normas relativas a la determinación de la c"
     ]
   ],
   "plenamente": [
@@ -17159,6 +17327,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-28",
       "Artículo 28. Resolución."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title7",
+      "art-211",
+      "Artículo 211. Tramitación del procedimiento sancionador"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-24",
+      "Artículo 24. Propuesta de Aena, S.A., de Documento de R"
     ]
   ],
   "plurianuales": [
@@ -19353,6 +19533,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
       "Artículo único. Modificación de la Ley 58/2003, de 17 d"
+    ],
+    [
+      "BOE-A-2014-8138",
+      "title1",
+      "art-14",
+      "Artículo 14. Informe de seguimiento intermedio y memori"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-40",
+      "Artículo 40. Plazo para resolver y decisión provisional"
     ]
   ],
   "plantearse": [
@@ -19733,6 +19925,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-10",
       "Artículo 10. Atribución de competencia por las comunida"
+    ],
+    [
+      "BOE-A-2014-7575",
+      "title2",
+      "art-5",
+      "Artículo 5. Procedimiento de reconocimiento."
     ]
   ],
   "planteamiento": [
@@ -21551,6 +21749,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-5",
       "Artículo 5. Régimen, aplicación y eficacia de las sanci"
+    ],
+    [
+      "BOE-A-2015-850",
+      "title1",
+      "art-11",
+      "Artículo 11. Control de la gestión de fondos públicos."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-144",
+      "Artículo 144. Divisibilidad de las concesiones otorgada"
     ]
   ],
   "plantear": [
@@ -22375,6 +22585,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-4",
       "Artículo 4. Actos y resoluciones corporativas."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-20",
+      "Artículo 20. Competencias, deber de colaboración y fina"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-55",
+      "Artículo 55. Modificación de la Ley 3/2013, de 4 de jun"
     ]
   ],
   "pluriprovinciales": [
@@ -23621,6 +23843,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
       "Artículo primero. Modificación de la Ley Orgánica 1/199"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-382",
+      "Artículo 382. Buques y embarcaciones de Estado naufraga"
     ]
   ],
   "pluralismo": [
@@ -26609,6 +26837,30 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación del título VI de la Ley 34/199"
+    ],
+    [
+      "BOE-A-2014-10874",
+      "title2",
+      "art-2",
+      "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2014-10874",
+      "title3",
+      "art-13",
+      "Artículo 13. Funciones."
+    ],
+    [
+      "BOE-A-2014-10522",
+      "title1",
+      "art-6",
+      "Artículo 6. Mesa de coordinación de la producción ecoló"
+    ],
+    [
+      "BOE-A-2014-8494",
+      "title1",
+      "art-9",
+      "Artículo 9. Cuantificación de las ayudas."
     ]
   ],
   "plurales": [
@@ -28591,6 +28843,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-9",
       "Artículo 9. Clasificación."
+    ],
+    [
+      "BOE-A-2014-13248",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-19-1994-de-6-de-julio-",
+      "Artículo único. Modificación de la Ley 19/1994, de 6 de"
     ]
   ],
   "plasma": [
@@ -29275,6 +29533,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title10",
       "art-168",
       "Artículo 168. Normas generales."
+    ],
+    [
+      "BOE-A-2014-8494",
+      "title1",
+      "art-13-ter",
+      "Artículo 13 ter. Obligaciones vinculadas al Plan de Rec"
     ]
   ],
   "plastico": [
@@ -30071,6 +30335,36 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-6",
       "Artículo 6. Programa de control operativo."
+    ],
+    [
+      "BOE-A-2014-12561",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2014-12561",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-12561",
+      "title3",
+      "art-13",
+      "Artículo 13. Autorización de organismos y financiación "
+    ],
+    [
+      "BOE-A-2014-12561",
+      "title3",
+      "art-14",
+      "Artículo 14. Requisitos."
+    ],
+    [
+      "BOE-A-2014-12561",
+      "title3",
+      "art-16",
+      "Artículo 16. Obligaciones de los organismos independien"
     ]
   ],
   "plantacion": [
@@ -31413,6 +31707,30 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-hipotecaria-en-su-re",
       "Artículo primero. Modificación de la Ley Hipotecaria en"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title4",
+      "art-45",
+      "Artículo 45. Actuaciones no sujetas a autorización."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title4",
+      "art-47",
+      "Artículo 47. Actuaciones sujetas a autorización."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title7",
+      "art-192",
+      "Artículo 192. Infracciones leves."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title7",
+      "art-202",
+      "Artículo 202. Multa para las infracciones leves."
     ]
   ],
   "plantas": [
@@ -32557,6 +32875,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-43",
       "Artículo 43. Reconocimiento de complementos por mínimos"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title4",
+      "art-44",
+      "Artículo 44. Reconocimiento de complementos para mínimo"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title6",
+      "art-190",
+      "Artículo 190. Valoración de los rescates de las concesi"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-22",
+      "Artículo 22. Garantías para el mantenimiento de la red "
     ]
   ],
   "planchas": [
@@ -33559,6 +33895,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-17",
       "Artículo 17. Funciones."
+    ],
+    [
+      "BOE-A-2014-10874",
+      "title3",
+      "art-15",
+      "Artículo 15. Funciones de la Presidencia del Consejo Ge"
     ]
   ],
   "placa": [
@@ -34221,6 +34563,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-4",
       "Artículo 4. Medidas y accesorios de la bandera de Españ"
+    ],
+    [
+      "BOE-A-2014-8494",
+      "title1",
+      "art-13-ter",
+      "Artículo 13 ter. Obligaciones vinculadas al Plan de Rec"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-50",
+      "Artículo 50. Operación de aeronaves civiles pilotadas p"
     ]
   ],
   "pleito": [
@@ -34763,6 +35117,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
       "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title10",
+      "art-488",
+      "Artículo 488. Invocación y plazo de constitución."
     ]
   ],
   "plano": [
@@ -36861,6 +37221,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2014-13058",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "plasmara": [
@@ -37189,6 +37555,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-13",
       "Artículo 13. Plan externo de emergencia."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-29",
+      "Artículo 29. Contenido del Documento de Regulación Aero"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-31",
+      "Artículo 31. Supervisión y seguimiento del Documento de"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-33",
+      "Artículo 33. Determinación del ingreso máximo anual por"
     ]
   ],
   "pluviales": [
@@ -37671,6 +38055,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title8",
       "art-115",
       "Artículo 115. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title8",
+      "art-103",
+      "Artículo 103. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "platano": [
@@ -37891,6 +38281,42 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-9",
       "Artículo 9. Requisitos sobre técnicas culinarias aplica"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-229",
+      "Artículo 229. Presentación de las mercancías para su em"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-239",
+      "Artículo 239. Cómputo del plazo de plancha."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-240",
+      "Artículo 240. Inicio del cómputo de plancha."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-241",
+      "Artículo 241. Entrada en demoras y su importe."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-242",
+      "Artículo 242. Duración y cómputo del plazo de demoras."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-244",
+      "Artículo 244. Cómputo independiente de los plazos."
     ]
   ],
   "pluspeticion": [
@@ -38173,6 +38599,108 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-72",
       "Artículo 72. Canon por utilización de las instalaciones"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title3",
+      "art-3",
+      "Artículo 3. Bienes de dominio público marítimo-terrestr"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title3",
+      "art-5",
+      "Artículo 5. Bienes de dominio público marítimo-terrestr"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title3",
+      "art-9",
+      "Artículo 9. Obras de defensa."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title4",
+      "art-48",
+      "Artículo 48. Autorización excepcional del Consejo de Mi"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title4",
+      "art-50",
+      "Artículo 50. Informe previo de Ministerio de Agricultur"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title4",
+      "art-59",
+      "Artículo 59. Extensión y régimen de la zona de influenc"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-65",
+      "Artículo 65. Utilización y ocupación de playas."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-66",
+      "Artículo 66. Eventos de interés general con repercusión"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-68",
+      "Artículo 68. Ocupaciones en los tramos naturales de las"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-69",
+      "Artículo 69. Ocupaciones en los tramos urbanos de las p"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-70",
+      "Artículo 70. Instalaciones destinadas a actividades dep"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-74",
+      "Artículo 74. Normas generales para la ocupación de las "
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-94",
+      "Artículo 94. Disminución de la superficie de playa exis"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-126",
+      "Artículo 126. Autorizaciones de extracciones de áridos "
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-128",
+      "Artículo 128. Competencia para el otorgamiento de las a"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-132",
+      "Artículo 132. Uso del objeto de la concesión."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title7",
+      "art-201",
+      "Artículo 201. Multas por infracciones graves."
     ]
   ],
   "plastica": [
@@ -39411,6 +39939,42 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-4",
       "Artículo 4. Protección general."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title3",
+      "art-3",
+      "Artículo 3. Bienes de dominio público marítimo-terrestr"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title3",
+      "art-29",
+      "Artículo 29. Terrenos en situación de regresión grave."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-68",
+      "Artículo 68. Ocupaciones en los tramos naturales de las"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-69",
+      "Artículo 69. Ocupaciones en los tramos urbanos de las p"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-70",
+      "Artículo 70. Instalaciones destinadas a actividades dep"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-74",
+      "Artículo 74. Normas generales para la ocupación de las "
     ]
   ],
   "planeado": [
@@ -40637,6 +41201,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-3",
       "Artículo 3. Finalidades y requisitos mínimos de las org"
+    ],
+    [
+      "BOE-A-2014-12101",
+      "title2",
+      "art-3",
+      "Artículo 3. Finalidades y requisitos de las organizacio"
     ]
   ],
   "plaguicida": [
@@ -41821,6 +42391,14 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-6",
       "Artículo 6. Símbolos."
+    ]
+  ],
+  "plurimensual": [
+    [
+      "BOE-A-2014-9336",
+      "title1",
+      "art-2",
+      "Artículo 2. Predicción de aportaciones mensuales."
     ]
   ]
 };

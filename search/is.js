@@ -1625,6 +1625,42 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title9",
       "art-3-5",
       "Artículo 3. Generalidades."
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title2",
+      "art-23",
+      "Artículo 23. Equipos de ayuda a la navegación."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title6",
+      "art-182",
+      "Artículo 182. Supuestos de reducción del canon."
+    ],
+    [
+      "BOE-A-2014-8061",
+      "title1",
+      "art-5",
+      "Artículo 5. Características físicas."
+    ],
+    [
+      "BOE-A-2014-8061",
+      "title1",
+      "art-6",
+      "Artículo 6. Normas y estándares internacionales."
+    ],
+    [
+      "BOE-A-2014-8061",
+      "title1",
+      "art-7",
+      "Artículo 7. Diseño y personalización gráfica."
     ]
   ],
   "isla": [
@@ -2497,6 +2533,12 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title1",
       "art-5",
       "Artículo 5. Amortización de Notarías."
+    ],
+    [
+      "BOE-A-2014-13248",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-19-1994-de-6-de-julio-",
+      "Artículo único. Modificación de la Ley 19/1994, de 6 de"
     ]
   ],
   "islenos": [
@@ -2693,6 +2735,12 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title5",
       "art-27-bis",
       "Artículo 27 bis. Deducción por inversiones en territori"
+    ],
+    [
+      "BOE-A-2014-13248",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-19-1994-de-6-de-julio-",
+      "Artículo único. Modificación de la Ley 19/1994, de 6 de"
     ]
   ],
   "isfas": [
@@ -3253,6 +3301,12 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title8",
       "art-116",
       "Artículo 116. Cotización a derechos pasivos y a las Mut"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title8",
+      "art-104",
+      "Artículo 104. Cotización a derechos pasivos y a las Mut"
     ]
   ],
   "isciii": [
@@ -3545,6 +3599,12 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title5",
       "art-121",
       "Artículo 121. Modificación de la Ley 15/2002, de 1 de j"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title3",
+      "art-5",
+      "Artículo 5. Bienes de dominio público marítimo-terrestr"
     ]
   ],
   "isletas": [
@@ -3837,6 +3897,12 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title1",
       "art-23",
       "Artículo 23. Dirección General de Protocolo, Cancillerí"
+    ],
+    [
+      "BOE-A-2014-9336",
+      "title1",
+      "art-4",
+      "Artículo 4. Desembalses de referencia."
     ]
   ],
   "isabelle": [

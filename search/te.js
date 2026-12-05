@@ -18767,6 +18767,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-14",
       "Artículo 14. Peticiones de supresión de un nombre de la"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title4",
+      "art-40",
+      "Artículo 40. Limitación del señalamiento inicial de las"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title4",
+      "art-42",
+      "Artículo 42. Pensiones no revalorizables."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-27",
+      "Artículo 27. Modificación del Documento de Regulación A"
     ]
   ],
   "termino": [
@@ -26725,6 +26743,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-1-2000-de-7-de-enero",
       "Artículo primero. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-113",
+      "Artículo 113. Autorizaciones de explotación de servicio"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title7",
+      "art-194",
+      "Artículo 194. Plazo de prescripción de las infracciones"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-69",
+      "Artículo 69. Bienes inscribibles."
     ]
   ],
   "terminacion": [
@@ -28355,6 +28391,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title4",
+      "art-43",
+      "Artículo 43. Limitación del importe de la revalorizació"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title7",
+      "art-207",
+      "Artículo 207. Indemnización por daños y perjuicios al d"
+    ],
+    [
+      "BOE-A-2014-8138",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
     ]
   ],
   "testigos": [
@@ -30805,6 +30859,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-6",
       "Artículo 6. Escenario plurianual."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-66",
+      "Artículo 66. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2014-13249",
+      "title1",
+      "art-6",
+      "Artículo 6. Desarrollo del programa en materia de activ"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title4",
+      "art-114",
+      "Artículo 114. Modificación de la Ley 56/2003, de 16 de "
     ]
   ],
   "ter": [
@@ -37873,6 +37945,36 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-9",
       "Artículo 9. Conservación y acceso de las publicaciones "
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-123",
+      "Artículo 123. Medios para prevenir y combatir la contam"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title2",
+      "art-8",
+      "Artículo 8. Cierre de puertos."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title2",
+      "art-10",
+      "Artículo 10. Régimen general de visita y de estadía."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title2",
+      "art-19",
+      "Artículo 19. Régimen general de la navegación en los es"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-390",
+      "Artículo 390. Prohibición de navegación."
     ]
   ],
   "telematicos": [
@@ -39077,6 +39179,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-25",
       "Artículo 25. Obligaciones de registro documental."
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title7",
+      "art-130",
+      "Artículo 130. Orden europea de protección."
     ]
   ],
   "telematico": [
@@ -45709,6 +45817,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-7",
       "Artículo 7. Órgano de control de la gestión de los dere"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-113",
+      "Artículo 113. Autorizaciones de explotación de servicio"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-114",
+      "Artículo 114. Otorgamiento de la explotación total o pa"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title8",
+      "art-225",
+      "Artículo 225. Competencias municipales."
     ]
   ],
   "tenidas": [
@@ -47099,6 +47225,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-20",
       "Artículo 20. Aspectos de un ensayo clínico que requiere"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title2",
+      "art-20",
+      "Artículo 20. Ausencia de control de la doble tipificaci"
     ]
   ],
   "terminado": [
@@ -52045,6 +52177,30 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-9",
       "Artículo 9. Derecho a la traducción e interpretación."
+    ],
+    [
+      "BOE-A-2014-13359",
+      "title3",
+      "art-8",
+      "Artículo 8. Elementos sometidos al control metrológico "
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title11",
+      "art-197",
+      "Artículo 197. Emisión de una orden europea de investiga"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title11",
+      "art-206",
+      "Artículo 206. Ejecución de las medidas de investigación"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title11",
+      "art-216",
+      "Artículo 216. Ejecución de una orden europea de investi"
     ]
   ],
   "tenerla": [
@@ -52161,6 +52317,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-3",
       "Artículo 3. Beneficiarios."
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title4",
+      "art-86",
+      "Artículo 86. Legislación aplicable en la ejecución de l"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-130",
+      "Artículo 130. Personas autorizadas para la constitución"
     ]
   ],
   "tecnologicos": [
@@ -56149,6 +56317,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2015-1159",
+      "title2",
+      "art-4",
+      "Artículo 4. Sujetos y actos sujetos a inscripción."
+    ],
+    [
+      "BOE-A-2015-850",
+      "title1",
+      "art-5",
+      "Artículo 5. Informes."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title4",
+      "art-167",
+      "Artículo 167. Obligaciones de los armadores."
     ]
   ],
   "termales": [
@@ -57637,6 +57823,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-10",
       "Artículo 10. Servicios."
+    ],
+    [
+      "BOE-A-2014-7575",
+      "title2",
+      "art-5",
+      "Artículo 5. Procedimiento de reconocimiento."
     ]
   ],
   "termina": [
@@ -57789,6 +57981,36 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-13-5",
       "Artículo 13. Cimentaciones."
+    ],
+    [
+      "BOE-A-2014-13248",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-19-1994-de-6-de-julio-",
+      "Artículo único. Modificación de la Ley 19/1994, de 6 de"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-355",
+      "Artículo 355. Prescripción."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-375",
+      "Artículo 375. Interrupción de la prescripción adquisiti"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title9",
+      "art-440",
+      "Artículo 440. Comienzo y fin de la cobertura en el segu"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title9",
+      "art-441",
+      "Artículo 441. Comienzo y fin de la cobertura en el segu"
     ]
   ],
   "tercios": [
@@ -60719,6 +60941,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-75",
       "Artículo 75. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-66",
+      "Artículo 66. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-82",
+      "Artículo 82. Exigencia de título para el suministro de "
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-171",
+      "Artículo 171. Toma de posesión de las instalaciones."
     ]
   ],
   "tenerse": [
@@ -62479,6 +62719,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title4",
+      "art-58",
+      "Artículo 58. Limitaciones sobre los yacimientos de árid"
     ]
   ],
   "tendencia": [
@@ -62637,6 +62883,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-24",
       "Artículo 24. Análisis de tendencias a largo plazo en se"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-66",
+      "Artículo 66. Tasa por reserva del dominio público radio"
     ]
   ],
   "tendranla": [
@@ -63127,6 +63379,72 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-3",
       "Artículo 3. Disposiciones generales sobre las empresas "
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-252",
+      "Artículo 252. Derecho a la entrega de las mercancías."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-254",
+      "Artículo 254. Protección del adquirente de buena fe."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-263",
+      "Artículo 263. Sustitución del conocimiento en soporte p"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-265",
+      "Artículo 265. Sustitución del conocimiento en soporte e"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-268",
+      "Artículo 268. De las cartas de porte marítimo."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title11",
+      "art-517",
+      "Artículo 517. Requerimiento del tenedor desposeído."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title11",
+      "art-518",
+      "Artículo 518. Contenido del requerimiento."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title11",
+      "art-519",
+      "Artículo 519. Traslado del requerimiento y alegaciones."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title11",
+      "art-520",
+      "Artículo 520. Publicación del requerimiento y sobreseim"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title11",
+      "art-521",
+      "Artículo 521. Amortización del conocimiento."
+    ],
+    [
+      "BOE-A-2014-7533",
+      "title2",
+      "art-11",
+      "Artículo 11. Extinción y prescripción."
     ]
   ],
   "terminados": [
@@ -67819,6 +68137,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
       "Artículo único. Modificación de la Ley 21/2013, de 9 de"
+    ],
+    [
+      "BOE-A-2014-13302",
+      "title3",
+      "art-7",
+      "Artículo 7. Riesgos extraordinarios."
     ]
   ],
   "terminadas": [
@@ -68363,6 +68687,36 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-50",
       "Artículo 50. Condiciones para la contribución del Fondo"
+    ],
+    [
+      "BOE-A-2014-7533",
+      "title2",
+      "art-4",
+      "Artículo 4. Información que deben contener los bonos de"
+    ],
+    [
+      "BOE-A-2014-7533",
+      "title2",
+      "art-7",
+      "Artículo 7. Emisión de bonos de internacionalización."
+    ],
+    [
+      "BOE-A-2014-7533",
+      "title2",
+      "art-8",
+      "Artículo 8. Sindicato de tenedores de bonos."
+    ],
+    [
+      "BOE-A-2014-7533",
+      "title2",
+      "art-11",
+      "Artículo 11. Extinción y prescripción."
+    ],
+    [
+      "BOE-A-2014-7533",
+      "title3",
+      "art-17",
+      "Artículo 17. Operaciones sobre cédulas y bonos de inter"
     ]
   ],
   "telecomunicacion": [
@@ -69211,6 +69565,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-9",
       "Artículo 9. Derecho a la traducción e interpretación."
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title11",
+      "art-202",
+      "Artículo 202. Emisión de una orden europea de investiga"
+    ],
+    [
+      "BOE-A-2014-8494",
+      "title1",
+      "art-5",
+      "Artículo 5. Actuaciones financiables."
     ]
   ],
   "ted": [
@@ -70295,6 +70661,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title8",
       "art-54",
       "Artículo 54. Solicitud de autorización."
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title5",
+      "art-105",
+      "Artículo 105. Denegación del reconocimiento y ejecución"
     ]
   ],
   "telex": [
@@ -70509,6 +70881,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title8",
       "art-115",
       "Artículo 115. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title8",
+      "art-103",
+      "Artículo 103. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "tema": [
@@ -74457,6 +74835,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación del título V de la Ley 34/1998"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title4",
+      "art-46",
+      "Artículo 46. Prohibiciones en la zona de servidumbre de"
     ]
   ],
   "terminal": [
@@ -74945,6 +75329,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
       "Artículo único. Modificación de la Ley de Enjuiciamient"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title2",
+      "art-22",
+      "Artículo 22. Exhibición del pabellón y submarinos."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title1",
+      "art-10",
+      "Artículo 10. Definiciones."
     ]
   ],
   "teu": [
@@ -75507,6 +75903,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
       "Artículo único. Modificación de la Ley Orgánica 3/2013,"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-96",
+      "Artículo 96. Régimen de las garantías reales en caso de"
     ]
   ],
   "templo": [
@@ -77959,6 +78361,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "articulo-segundo-modificacion-del-codigo-civil",
       "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title7",
+      "art-92",
+      "Artículo 92. Subvenciones a las Entidades locales por s"
     ]
   ],
   "ternas": [
@@ -78861,6 +79269,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-28",
       "Artículo 28. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title3",
+      "art-29",
+      "Artículo 29. Retribuciones de los miembros de las Carre"
     ]
   ],
   "telepresencia": [
@@ -79763,6 +80177,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-28",
       "Artículo 28. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title3",
+      "art-29",
+      "Artículo 29. Retribuciones de los miembros de las Carre"
     ]
   ],
   "teruel": [
@@ -80145,6 +80565,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-28",
       "Artículo 28. Reintegro de subvenciones."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-368",
+      "Artículo 368. Bienes salvados de propiedad desconocida."
     ]
   ],
   "terrenales": [
@@ -80201,6 +80627,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-75",
       "Artículo 75. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-66",
+      "Artículo 66. Tasa por reserva del dominio público radio"
     ]
   ],
   "tendencial": [
@@ -80869,6 +81301,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title9",
       "art-89",
       "Artículo 89. Criterios para la determinación de sancion"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title4",
+      "art-106",
+      "Artículo 106. Medidas y acciones."
     ]
   ],
   "teledeteccion": [
@@ -81205,6 +81643,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-14",
       "Artículo 14. Tipo de proyectos."
+    ],
+    [
+      "BOE-A-2014-13248",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-19-1994-de-6-de-julio-",
+      "Artículo único. Modificación de la Ley 19/1994, de 6 de"
     ]
   ],
   "tensiones": [
@@ -82483,6 +82927,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-18",
       "Artículo 18. Base de cálculo. Determinación de la cuant"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title10",
+      "art-483",
+      "Artículo 483. Tercerías de mejor derecho."
     ]
   ],
   "temporis": [
@@ -83543,6 +83993,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-51",
       "Artículo 51. Declaración de procedimiento desierto."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-282",
+      "Artículo 282. Limitación de la responsabilidad por pérd"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-283",
+      "Artículo 283. Limitación de la responsabilidad por retr"
     ]
   ],
   "terapeutica": [
@@ -84117,6 +84579,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-13",
       "Artículo 13. Actividades de hostelería y restauración."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-69",
+      "Artículo 69. Ocupaciones en los tramos urbanos de las p"
     ]
   ],
   "terraplenes": [
@@ -84173,6 +84641,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-47",
       "Artículo 47. Seguridad de las instalaciones."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title4",
+      "art-47",
+      "Artículo 47. Actuaciones sujetas a autorización."
     ]
   ],
   "tendidos": [
@@ -84271,6 +84745,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-71",
+      "Artículo 71. Tendidos aéreos en las playas."
     ]
   ],
   "tendria": [
@@ -84519,6 +84999,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-44-ter",
       "Artículo 44 ter. Criterios para la fijación del requeri"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title2",
+      "art-33",
+      "Artículo 33. Resoluciones dictadas en ausencia del impu"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title3",
+      "art-49",
+      "Artículo 49. Denegación de la ejecución de una orden eu"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title4",
+      "art-86",
+      "Artículo 86. Legislación aplicable en la ejecución de l"
     ]
   ],
   "tensionado": [
@@ -88601,6 +89099,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-8",
       "Artículo 8. Dispositivos de medición de la extracción d"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-66",
+      "Artículo 66. Tasa por reserva del dominio público radio"
     ]
   ],
   "testadas": [
@@ -89017,6 +89521,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-8",
       "Artículo 8. Requisitos para el ejercicio de la activida"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-50",
+      "Artículo 50. Operación de aeronaves civiles pilotadas p"
     ]
   ],
   "teleformacion": [
@@ -89179,6 +89689,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title43",
       "art-18-8",
       "Artículo 18. Generalidades."
+    ],
+    [
+      "BOE-A-2014-13248",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-19-1994-de-6-de-julio-",
+      "Artículo único. Modificación de la Ley 19/1994, de 6 de"
     ]
   ],
   "tejas": [
@@ -89649,6 +90165,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title5",
+      "art-94",
+      "Artículo 94. Ámbito de aplicación de la resolución de l"
     ]
   ],
   "teorias": [
@@ -90425,6 +90947,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-5",
       "Artículo 5. Amortización de Notarías."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-67",
+      "Artículo 67. Tasa de aproximación."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-69",
+      "Artículo 69. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-2014-13248",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-19-1994-de-6-de-julio-",
+      "Artículo único. Modificación de la Ley 19/1994, de 6 de"
     ]
   ],
   "termia": [
@@ -91341,6 +91881,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-75",
       "Artículo 75. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-66",
+      "Artículo 66. Tasa por reserva del dominio público radio"
     ]
   ],
   "teleproceso": [
@@ -92739,6 +93285,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-8",
       "Artículo 8. Especialidades en la comercialización y rep"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-113",
+      "Artículo 113. Autorizaciones de explotación de servicio"
     ]
   ],
   "telescopicas": [
@@ -92766,6 +93318,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
   "terrestrial": [
     [
       "BOE-A-2014-10517",
+      "title3",
+      "art-68",
+      "Artículo 68. Modificación de la Ley 22/1973, de 21 de j"
+    ],
+    [
+      "BOE-A-2014-7064",
       "title3",
       "art-68",
       "Artículo 68. Modificación de la Ley 22/1973, de 21 de j"
@@ -94013,6 +94571,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-75",
       "Artículo 75. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-66",
+      "Artículo 66. Tasa por reserva del dominio público radio"
     ]
   ],
   "telemandos": [
@@ -94081,6 +94645,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-75",
       "Artículo 75. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-66",
+      "Artículo 66. Tasa por reserva del dominio público radio"
     ]
   ],
   "temporanea": [
@@ -94785,6 +95355,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-12",
       "Artículo 12. Criterios aplicables a la territorializaci"
+    ],
+    [
+      "BOE-A-2014-13261",
+      "title1",
+      "art-12",
+      "Artículo 12. Comunicación de la información."
     ]
   ],
   "terraza": [
@@ -94927,6 +95503,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-23",
       "Artículo 23. Hecho imponible."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title4",
+      "art-179",
+      "Artículo 179. Testamentos y fallecimiento durante la na"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title4",
+      "art-181",
+      "Artículo 181. Entrega de bienes y de documentación."
     ]
   ],
   "testados": [
@@ -95355,6 +95943,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-105",
       "Artículo 105. Modificación de la Ley 38/1999, de 5 de n"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title3",
+      "art-34",
+      "Artículo 34. Comprobaciones registrales previas a la in"
     ]
   ],
   "techadas": [
@@ -95479,6 +96073,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title5",
+      "art-49",
+      "Artículo 49. Operaciones de crédito autorizadas a organ"
     ]
   ],
   "termobatido": [
@@ -95841,6 +96441,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-7",
       "Artículo 7. Diplomados sanitarios."
+    ],
+    [
+      "BOE-A-2014-12030",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación."
+    ],
+    [
+      "BOE-A-2014-12030",
+      "title1",
+      "art-2",
+      "Artículo 2. Relaciones con la Administración General de"
     ]
   ],
   "tensores": [
@@ -96435,6 +97047,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-12",
       "Artículo 12. Otros órganos."
+    ],
+    [
+      "BOE-A-2014-13359",
+      "title2",
+      "art-2",
+      "Artículo 2. Sistema y unidades legales de medida."
     ]
   ],
   "tepol": [
@@ -96763,6 +97381,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-19",
       "Artículo 19. Derecho de las víctimas a la protección."
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title11",
+      "art-216",
+      "Artículo 216. Ejecución de una orden europea de investi"
     ]
   ],
   "terminologicos": [
@@ -96907,6 +97531,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-6",
       "Artículo 6. En relación con los riesgos extraordinarios"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-84",
+      "Artículo 84. Disposición por la Administración del domi"
     ]
   ],
   "tetraplejias": [
@@ -97317,6 +97947,22 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-5",
       "Artículo 5. Amortización de Notarías."
+    ]
+  ],
+  "telegrafia": [
+    [
+      "BOE-A-2014-10572",
+      "title1",
+      "art-8",
+      "Artículo 8. Personal de radiocomunicaciones y servicios"
+    ]
+  ],
+  "tempestivamente": [
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-216",
+      "Artículo 216. Derecho de designación del puerto."
     ]
   ]
 };

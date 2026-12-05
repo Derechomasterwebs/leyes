@@ -133,6 +133,42 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-75",
+      "Artículo 75. Denegación de las solicitudes de utilizaci"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title7",
+      "art-191",
+      "Artículo 191. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title7",
+      "art-197",
+      "Artículo 197. Obligación de restitución de las cosas y "
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title7",
+      "art-201",
+      "Artículo 201. Multas por infracciones graves."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title7",
+      "art-207",
+      "Artículo 207. Indemnización por daños y perjuicios al d"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title7",
+      "art-211",
+      "Artículo 211. Tramitación del procedimiento sancionador"
     ]
   ],
   "iran": [
@@ -4993,6 +5029,42 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-10",
       "Artículo 10. Pago de las ayudas."
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title3",
+      "art-50",
+      "Artículo 50. Detención y puesta a disposición de la aut"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title3",
+      "art-51",
+      "Artículo 51. Audiencia del detenido y decisión sobre la"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-78",
+      "Artículo 78. Exigencia de garantías."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title6",
+      "art-185",
+      "Artículo 185. Prestación de fianza provisional por los "
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title6",
+      "art-188",
+      "Artículo 188. Fianza complementaria en los supuestos de"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title1",
+      "art-2",
+      "Artículo 2. Programa de garantías del Instituto de Créd"
     ]
   ],
   "irse": [
@@ -5235,6 +5307,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-11",
       "Artículo 11. Intercambio de información con Europol."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title8",
+      "art-394",
+      "Artículo 394. Ámbito de aplicación."
     ]
   ],
   "irroguen": [
@@ -5297,6 +5375,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title6",
       "art-347",
       "Artículo 347."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-213",
+      "Artículo 213. Características del buque."
     ]
   ],
   "irregularmente": [
@@ -5673,6 +5757,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-9",
       "Artículo 9. Requisitos de los proyectos."
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title11",
+      "art-211",
+      "Artículo 211. Traslado de las pruebas obtenidas."
     ]
   ],
   "irrogarian": [
@@ -6033,6 +6123,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title5",
       "art-59",
       "Artículo 59."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title8",
+      "art-396",
+      "Artículo 396. Reclamaciones sujetas a limitación."
     ]
   ],
   "irresponsables": [
@@ -6061,6 +6157,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-61",
       "Artículo 61. Efectos de la venta en subasta."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title11",
+      "art-522",
+      "Artículo 522. Irreivindicabilidad del conocimiento y ac"
     ]
   ],
   "irpf": [
@@ -6404,6 +6506,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
   "irr": [
     [
       "BOE-A-2014-10517",
+      "title2",
+      "art-20",
+      "Artículo 20. Competencias, deber de colaboración y fina"
+    ],
+    [
+      "BOE-A-2014-7064",
       "title2",
       "art-20",
       "Artículo 20. Competencias, deber de colaboración y fina"
@@ -7215,6 +7323,14 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title5",
       "art-45",
       "Artículo 45."
+    ]
+  ],
+  "irrazonable": [
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-112",
+      "Artículo 112. Obligación de entrega y recepción."
     ]
   ]
 };

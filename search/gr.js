@@ -9015,6 +9015,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-34",
       "Artículo 34. Principios básicos de la intermediación la"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title4",
+      "art-117",
+      "Artículo 117. Modificación de la Ley 56/2003, de 16 de "
     ]
   ],
   "gratuita": [
@@ -10677,6 +10683,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-14",
       "Artículo 14. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title2",
+      "art-15",
+      "Artículo 15. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title3",
+      "art-40",
+      "Artículo 40. Transmisión de una orden europea de detenc"
     ]
   ],
   "grafica": [
@@ -11459,6 +11477,60 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo segundo. Modificación del texto refundido de l"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title3",
+      "art-26",
+      "Artículo 26. Aprobación del deslinde."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title3",
+      "art-29",
+      "Artículo 29. Terrenos en situación de regresión grave."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title3",
+      "art-33",
+      "Artículo 33. Inmatriculación e inscripción de los exces"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title3",
+      "art-34",
+      "Artículo 34. Comprobaciones registrales previas a la in"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title3",
+      "art-35",
+      "Artículo 35. Descripción registral de las fincas que in"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title3",
+      "art-36",
+      "Artículo 36. Normas aplicables a las segundas y posteri"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-66",
+      "Artículo 66. Eventos de interés general con repercusión"
+    ],
+    [
+      "BOE-A-2014-9336",
+      "title1",
+      "art-5",
+      "Artículo 5. Informes de seguimiento."
+    ],
+    [
+      "BOE-A-2014-8061",
+      "title1",
+      "art-7",
+      "Artículo 7. Diseño y personalización gráfica."
     ]
   ],
   "grosor": [
@@ -12467,6 +12539,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-22",
       "Artículo 22. Uso de videocámaras."
+    ],
+    [
+      "BOE-A-2014-13248",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-19-1994-de-6-de-julio-",
+      "Artículo único. Modificación de la Ley 19/1994, de 6 de"
     ]
   ],
   "graduado": [
@@ -14587,6 +14665,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-25",
       "Artículo 25. Retribuciones del personal de las Fuerzas "
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title3",
+      "art-26",
+      "Artículo 26. Retribuciones del personal de las Fuerzas "
     ]
   ],
   "gratificaciones": [
@@ -15273,6 +15357,30 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-31",
       "Artículo 31. Gastos de la Academia."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title3",
+      "art-24",
+      "Artículo 24. Retribuciones de los funcionarios del Esta"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title3",
+      "art-26",
+      "Artículo 26. Retribuciones del personal de las Fuerzas "
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title3",
+      "art-27",
+      "Artículo 27. Retribuciones del personal del Cuerpo de l"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title3",
+      "art-28",
+      "Artículo 28. Retribuciones del personal del Cuerpo Naci"
     ]
   ],
   "gran": [
@@ -16471,6 +16579,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-124",
+      "Artículo 124. Otros privilegios."
     ]
   ],
   "grabarse": [
@@ -17771,6 +17885,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-19",
       "Artículo 19. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2014-13517",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del texto refundido de la Ley "
     ]
   ],
   "grandes": [
@@ -21431,6 +21551,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-21",
       "Artículo 21. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de la Ley 55/2007, de 28 de di"
     ]
   ],
   "graficos": [
@@ -22035,6 +22161,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-4",
       "Artículo 4. Servicios."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-287",
+      "Artículo 287. Concepto."
     ]
   ],
   "gramos": [
@@ -23343,6 +23475,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title7",
       "art-13-3",
       "Artículo 13. Indicación del resultado."
+    ],
+    [
+      "BOE-A-2014-13248",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-19-1994-de-6-de-julio-",
+      "Artículo único. Modificación de la Ley 19/1994, de 6 de"
     ]
   ],
   "gravados": [
@@ -23903,6 +24041,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-1",
       "Artículo 1. Canon por utilización de las aguas continen"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-66",
+      "Artículo 66. Tasa por reserva del dominio público radio"
     ]
   ],
   "grasas": [
@@ -25629,6 +25773,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-1-2000-de-7-de-enero",
       "Artículo primero. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-124",
+      "Artículo 124. Otros privilegios."
     ]
   ],
   "granalla": [
@@ -26163,6 +26313,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-71",
       "Artículo 71. Escala por transmisiones y rehabilitacione"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-63",
+      "Artículo 63. Escala por transmisiones y rehabilitacione"
     ]
   ],
   "gravoso": [
@@ -26645,6 +26801,30 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del título III de la Ley 34/19"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title7",
+      "art-201",
+      "Artículo 201. Multas por infracciones graves."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-341",
+      "Artículo 341. Abordaje por culpa compartida."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title3",
+      "art-81",
+      "Artículo 81. Sanciones por las infracciones tipificadas"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title3",
+      "art-82",
+      "Artículo 82. Sanciones por las infracciones tipificadas"
     ]
   ],
   "grabado": [
@@ -27143,6 +27323,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-hipotecaria-en-su-re",
       "Artículo primero. Modificación de la Ley Hipotecaria en"
+    ],
+    [
+      "BOE-A-2014-10874",
+      "title3",
+      "art-15",
+      "Artículo 15. Funciones de la Presidencia del Consejo Ge"
     ]
   ],
   "gravimetrica": [
@@ -27371,6 +27557,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-71",
       "Artículo 71. Escala por transmisiones y rehabilitacione"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-63",
+      "Artículo 63. Escala por transmisiones y rehabilitacione"
     ]
   ],
   "gravaran": [
@@ -27775,6 +27967,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-64",
       "Artículo 64. Rentas exentas."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-122",
+      "Artículo 122. Régimen jurídico de los privilegios marít"
     ]
   ],
   "grad": [
@@ -28089,6 +28287,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
       "Artículo único. Modificación de la Ley de Enjuiciamient"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title9",
+      "art-423",
+      "Artículo 423. Declaración del riesgo."
     ]
   ],
   "graficas": [
@@ -28409,6 +28613,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-8",
       "Artículo 8. Convocatoria, instrucción, resolución y pag"
+    ],
+    [
+      "BOE-A-2014-13248",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-19-1994-de-6-de-julio-",
+      "Artículo único. Modificación de la Ley 19/1994, de 6 de"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title3",
+      "art-21",
+      "Artículo 21. Procedimiento."
+    ],
+    [
+      "BOE-A-2014-8494",
+      "title1",
+      "art-13-ter",
+      "Artículo 13 ter. Obligaciones vinculadas al Plan de Rec"
     ]
   ],
   "grande": [
@@ -28507,6 +28729,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title40",
       "art-20-7",
       "Artículo 20. Recipientes de almacenamiento."
+    ],
+    [
+      "BOE-A-2014-8061",
+      "title1",
+      "art-7",
+      "Artículo 7. Diseño y personalización gráfica."
     ]
   ],
   "graneles": [
@@ -28969,6 +29197,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-5",
       "Artículo 5. Amortización de Notarías."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-67",
+      "Artículo 67. Tasa de aproximación."
     ]
   ],
   "graciable": [
@@ -29127,6 +29361,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-hipotecaria-en-su-re",
       "Artículo primero. Modificación de la Ley Hipotecaria en"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title3",
+      "art-34",
+      "Artículo 34. Comprobaciones registrales previas a la in"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title3",
+      "art-35",
+      "Artículo 35. Descripción registral de las fincas que in"
     ]
   ],
   "granallas": [
@@ -29333,6 +29579,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-33",
       "Artículo 33. Exacción del impuesto."
+    ],
+    [
+      "BOE-A-2014-9484",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "grada": [
@@ -29383,6 +29635,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-68",
       "Artículo 68. Modificación de la Ley 22/1973, de 21 de j"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title3",
+      "art-68",
+      "Artículo 68. Modificación de la Ley 22/1973, de 21 de j"
     ]
   ],
   "greenwich": [
@@ -29403,6 +29661,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title3",
+      "art-68",
+      "Artículo 68. Modificación de la Ley 22/1973, de 21 de j"
     ]
   ],
   "granja": [
@@ -30287,6 +30551,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-75",
       "Artículo 75. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-66",
+      "Artículo 66. Tasa por reserva del dominio público radio"
     ]
   ],
   "gradualidad": [
@@ -31737,6 +32007,120 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-15",
       "Artículo 15. Procesos relativos a la explotación o carg"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-125",
+      "Artículo 125. Exclusión de los créditos de sustitución."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-134",
+      "Artículo 134. Extensión de la hipoteca."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-224",
+      "Artículo 224. Arribada por inhabilitación del buque."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-232",
+      "Artículo 232. Embarque de mercancías peligrosas."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-347",
+      "Artículo 347. Concepto y requisitos del acto."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-348",
+      "Artículo 348. Sacrificios admisibles en avería gruesa."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-349",
+      "Artículo 349. Contribución a la avería gruesa."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-350",
+      "Artículo 350. Ausencia de formalidades."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-351",
+      "Artículo 351. Causación culposa de la situación de peli"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-355",
+      "Artículo 355. Prescripción."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-356",
+      "Artículo 356. Libertad de pactos."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-362",
+      "Artículo 362. Derecho a premio."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title9",
+      "art-430",
+      "Artículo 430. Cuantía de la indemnización."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title9",
+      "art-449",
+      "Artículo 449. Casos de abandono."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title9",
+      "art-461",
+      "Artículo 461. Casos de abandono."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title10",
+      "art-469",
+      "Artículo 469. Criterios de atribución de competencia."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title11",
+      "art-506",
+      "Artículo 506. Objeto del expediente y legitimación."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title11",
+      "art-507",
+      "Artículo 507. Solicitud y emplazamiento a los interesad"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title11",
+      "art-508",
+      "Artículo 508. Nombramiento e intervención del liquidado"
     ]
   ],
   "granulometria": [
@@ -31791,6 +32175,20 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-23",
       "Artículo 23. Reuniones y manifestaciones."
+    ]
+  ],
+  "gravas": [
+    [
+      "BOE-A-2014-10345",
+      "title3",
+      "art-3",
+      "Artículo 3. Bienes de dominio público marítimo-terrestr"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title4",
+      "art-46",
+      "Artículo 46. Prohibiciones en la zona de servidumbre de"
     ]
   ]
 };

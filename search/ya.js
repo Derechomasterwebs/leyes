@@ -409,6 +409,24 @@ window.BOE_SEARCH_SHARDS["ya"] = {
       "title2",
       "art-22",
       "Artículo 22. Pagos a los propietarios de los terrenos s"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title4",
+      "art-46",
+      "Artículo 46. Prohibiciones en la zona de servidumbre de"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title4",
+      "art-58",
+      "Artículo 58. Limitaciones sobre los yacimientos de árid"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title8",
+      "art-220",
+      "Artículo 220. Competencias de la Administración General"
     ]
   ],
   "yacentes": [
@@ -865,6 +883,12 @@ window.BOE_SEARCH_SHARDS["ya"] = {
       "title1",
       "art-5",
       "Artículo 5. Titulación exigida para el gobierno de las "
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title1",
+      "art-7",
+      "Artículo 7. Personal de gobierno y marinería del buque."
     ]
   ],
   "yan": [

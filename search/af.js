@@ -2357,6 +2357,24 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2014-13248",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-19-1994-de-6-de-julio-",
+      "Artículo único. Modificación de la Ley 19/1994, de 6 de"
+    ],
+    [
+      "BOE-A-2014-7533",
+      "title2",
+      "art-13",
+      "Artículo 13. Límites de emisión de las cédulas de inter"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title5",
+      "art-122",
+      "Artículo 122. Modificación de la Ley 35/2006, de 28 de "
     ]
   ],
   "afectos": [
@@ -15781,6 +15799,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-14",
       "Artículo 14. Peticiones de supresión de un nombre de la"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title11",
+      "art-198",
+      "Artículo 198. Emisión de una orden europea de investiga"
     ]
   ],
   "afectarse": [
@@ -15873,6 +15897,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-15",
       "Artículo 15. Condiciones para el arrendamiento de inmue"
+    ],
+    [
+      "BOE-A-2014-13248",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-19-1994-de-6-de-julio-",
+      "Artículo único. Modificación de la Ley 19/1994, de 6 de"
+    ],
+    [
+      "BOE-A-2014-7533",
+      "title2",
+      "art-7",
+      "Artículo 7. Emisión de bonos de internacionalización."
     ]
   ],
   "afiliados": [
@@ -16463,6 +16499,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-5",
       "Artículo 5. Constitución de sindicatos y asociaciones e"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title1",
+      "art-10",
+      "Artículo 10. Definiciones."
     ]
   ],
   "afectarles": [
@@ -17059,6 +17101,24 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title3",
+      "art-35",
+      "Artículo 35. Descripción registral de las fincas que in"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title2",
+      "art-5",
+      "Artículo 5. Aplicación a buques nacionales."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-236",
+      "Artículo 236. Privilegio del crédito por el flete."
     ]
   ],
   "afectaran": [
@@ -17589,6 +17649,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-20",
       "Artículo 20. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2014-13302",
+      "title2",
+      "art-3",
+      "Artículo 3. Asegurados y beneficiarios de las garantías"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-49",
+      "Artículo 49. Incentivos comerciales."
     ]
   ],
   "afectiva": [
@@ -18923,6 +18995,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-23",
       "Artículo 23. Evaluación individual de las víctimas a fi"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title4",
+      "art-46",
+      "Artículo 46. Determinación inicial y revalorización de "
     ]
   ],
   "afluencia": [
@@ -19099,6 +19177,30 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-15",
       "Artículo 15. Transporte público terrestre."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title1",
+      "art-4",
+      "Artículo 4. Declaración de zonas de gran afluencia turí"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title1",
+      "art-5",
+      "Artículo 5. Declaración de zonas de gran afluencia turí"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 1/2004, de 21 de dic"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-53",
+      "Artículo 53. Modificación de la Ley 21/2003, de 7 de ju"
     ]
   ],
   "afirmada": [
@@ -20737,6 +20839,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title8",
       "art-75",
       "Artículo 75. Excesos del aforo del recinto."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title8",
+      "art-220",
+      "Artículo 220. Competencias de la Administración General"
     ]
   ],
   "afecciones": [
@@ -21733,6 +21841,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-8",
       "Artículo 8. Características de las cualificaciones de n"
+    ],
+    [
+      "BOE-A-2014-13302",
+      "title2",
+      "art-2",
+      "Artículo 2. Delimitación de las operaciones de internac"
+    ],
+    [
+      "BOE-A-2014-13302",
+      "title2",
+      "art-3",
+      "Artículo 3. Asegurados y beneficiarios de las garantías"
     ]
   ],
   "afirma": [
@@ -21867,6 +21987,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-15",
       "Artículo 15."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title3",
+      "art-34",
+      "Artículo 34. Comprobaciones registrales previas a la in"
     ]
   ],
   "afectando": [
@@ -22115,6 +22241,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title6",
       "art-75",
       "Artículo 75. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-66",
+      "Artículo 66. Tasa por reserva del dominio público radio"
     ]
   ],
   "afianzar": [
@@ -22825,6 +22957,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación de la Escuela de Arte de Ceuta."
+    ],
+    [
+      "BOE-A-2014-13248",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-19-1994-de-6-de-julio-",
+      "Artículo único. Modificación de la Ley 19/1994, de 6 de"
     ]
   ],
   "aflore": [
@@ -23245,6 +23383,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-26",
       "Artículo 26. Comisiones permanentes."
+    ],
+    [
+      "BOE-A-2014-8138",
+      "title1",
+      "art-10",
+      "Artículo 10. Tutorías y requisitos para ejercerlas."
     ]
   ],
   "afianzamientos": [
@@ -24015,6 +24159,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-60",
       "Artículo 60. Efectos de las altas indebidas."
+    ],
+    [
+      "BOE-A-2014-8133",
+      "title1",
+      "art-3",
+      "Artículo 3. Información que se publicará a través de la"
     ]
   ],
   "afiliar": [
@@ -24301,6 +24451,14 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-8",
       "Artículo 8. Afiliación o desvinculación de organizacion"
+    ]
+  ],
+  "aftm": [
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-53",
+      "Artículo 53. Modificación de la Ley 21/2003, de 7 de ju"
     ]
   ]
 };

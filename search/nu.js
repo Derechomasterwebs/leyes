@@ -6901,6 +6901,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title4",
       "art-84",
       "Artículo 84. Señalización."
+    ],
+    [
+      "BOE-A-2014-10874",
+      "title5",
+      "art-31",
+      "Artículo 31. Recursos económicos del Consejo General."
+    ],
+    [
+      "BOE-A-2014-9336",
+      "title1",
+      "art-5",
+      "Artículo 5. Informes de seguimiento."
     ]
   ],
   "nulo": [
@@ -7539,6 +7551,24 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-17-2001-de-7-de-dici",
       "Artículo primero. Modificación de la Ley 17/2001, de 7 "
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-194",
+      "Artículo 194. Obligación de mantener el buque en estado"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title9",
+      "art-413",
+      "Artículo 413. Valor del interés y suma asegurada."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title9",
+      "art-422",
+      "Artículo 422. Existencia de riesgo."
     ]
   ],
   "nula": [
@@ -8093,6 +8123,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title6",
       "art-62",
       "Artículo 62. Reducción de las rentas procedentes de det"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-22",
+      "Artículo 22. Garantías para el mantenimiento de la red "
     ]
   ],
   "nulas": [
@@ -8509,6 +8545,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title10",
+      "art-468",
+      "Artículo 468. Cláusulas de jurisdicción y arbitraje."
     ]
   ],
   "nulos": [
@@ -9309,6 +9351,30 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title9",
       "art-48",
       "Artículo 48. Régimen jurídico de los actos colegiales."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title3",
+      "art-34",
+      "Artículo 34. Requisitos para la determinación o modific"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title3",
+      "art-36",
+      "Artículo 36. Competencia del Ministerio de Hacienda y A"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title3",
+      "art-12",
+      "Artículo 12. Continuidad del dominio público marítimo-t"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-76",
+      "Artículo 76. Principio de fe pública registral."
     ]
   ],
   "numerosa": [
@@ -12823,6 +12889,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-7",
       "Artículo 7. Instalación de despachos."
+    ],
+    [
+      "BOE-A-2014-8061",
+      "title1",
+      "art-5",
+      "Artículo 5. Características físicas."
     ]
   ],
   "numerados": [
@@ -13197,6 +13269,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación del título VI de la Ley 34/199"
+    ],
+    [
+      "BOE-A-2014-7533",
+      "title2",
+      "art-6",
+      "Artículo 6. Emisión de cédulas de internacionalización."
     ]
   ],
   "numismatico": [
@@ -14267,6 +14345,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title6",
       "art-62",
       "Artículo 62. Reducción de las rentas procedentes de det"
+    ],
+    [
+      "BOE-A-2014-13248",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-19-1994-de-6-de-julio-",
+      "Artículo único. Modificación de la Ley 19/1994, de 6 de"
     ]
   ],
   "numeradas": [
@@ -14527,6 +14611,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-9",
       "Artículo 9. Actas de las sesiones."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-80",
+      "Artículo 80. Registro de usos del dominio público marít"
     ]
   ],
   "numericas": [
@@ -15187,6 +15277,48 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title3",
+      "art-52",
+      "Artículo 52. Decisión sobre el traslado temporal o toma"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title4",
+      "art-77",
+      "Artículo 77. Requisitos para el reconocimiento y la eje"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title4",
+      "art-78",
+      "Artículo 78. Consultas sobre la transmisión de una reso"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title5",
+      "art-96",
+      "Artículo 96. Requisitos para emitir una resolución de l"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title5",
+      "art-101",
+      "Artículo 101. Requisitos para la transmisión a España d"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title5",
+      "art-106",
+      "Artículo 106. Adopción por el Juez Central de lo Penal "
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title8",
+      "art-152",
+      "Artículo 152. Medidas de cumplimiento de la resolución "
     ]
   ],
   "nucleares": [
@@ -16657,6 +16789,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-14",
       "Artículo 14. Información alimentaria voluntaria."
+    ],
+    [
+      "BOE-A-2015-2293",
+      "title4",
+      "art-8",
+      "Artículo 8. Requisitos aplicables."
     ]
   ],
   "number": [
@@ -16829,6 +16967,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title9",
       "art-34",
       "Artículo 34. Registros."
+    ],
+    [
+      "BOE-A-2014-13621",
+      "title4",
+      "art-17",
+      "Artículo 17. Registros."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-56",
+      "Artículo 56. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "nuda": [
@@ -17769,6 +17919,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title5",
       "art-23",
       "Artículo 23. Descarga de aguas sucias."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-73",
+      "Artículo 73. Usos prohibidos en zonas de baño."
     ]
   ],
   "numericamente": [
@@ -17929,6 +18085,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title6",
       "art-57",
       "Artículo 57. Adecuación de instituciones jurídicas extr"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title4",
+      "art-83",
+      "Artículo 83. Adaptación de condena."
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title5",
+      "art-104",
+      "Artículo 104. Adaptación de la resolución de libertad v"
     ]
   ],
   "nube": [
@@ -18569,6 +18737,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-7",
       "Artículo 7. Reintegro en la condición de Numerario."
+    ],
+    [
+      "BOE-A-2014-7685",
+      "title1",
+      "art-7",
+      "Artículo 7. Del Real Patronato."
     ]
   ],
   "numerarse": [
@@ -19661,6 +19835,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-2293",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "nutricionistas": [
@@ -19675,6 +19855,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title4",
       "art-21",
       "Artículo 21. El Consejo Consultivo. Composición."
+    ],
+    [
+      "BOE-A-2014-10518",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación."
+    ],
+    [
+      "BOE-A-2014-10518",
+      "title1",
+      "art-2",
+      "Artículo 2. Relaciones con la Administración General de"
     ]
   ],
   "nutrir": [
@@ -19725,6 +19917,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-3",
       "Artículo 3. Obligación de declarar."
+    ],
+    [
+      "BOE-A-2014-13248",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-19-1994-de-6-de-julio-",
+      "Artículo único. Modificación de la Ley 19/1994, de 6 de"
     ]
   ],
   "nules": [

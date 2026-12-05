@@ -8149,6 +8149,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-2",
       "Artículo 2. Navegación de cabotaje."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-58",
+      "Artículo 58. Artefacto naval."
     ]
   ],
   "vaya": [
@@ -14081,6 +14087,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo segundo. Modificación del texto refundido de l"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title11",
+      "art-186",
+      "Artículo 186. Orden europea de investigación."
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title11",
+      "art-205",
+      "Artículo 205. Requisitos para el reconocimiento y ejecu"
     ]
   ],
   "valorada": [
@@ -14693,6 +14711,30 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-37",
       "Artículo 37. Infracciones leves."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title4",
+      "art-46",
+      "Artículo 46. Prohibiciones en la zona de servidumbre de"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-81",
+      "Artículo 81. Publicidad."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title7",
+      "art-201",
+      "Artículo 201. Multas por infracciones graves."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title7",
+      "art-202",
+      "Artículo 202. Multa para las infracciones leves."
     ]
   ],
   "valores": [
@@ -21397,6 +21439,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2014-8495",
+      "title2",
+      "art-9",
+      "Artículo 9. Cuantificación de las ayudas."
     ]
   ],
   "vacantes": [
@@ -25121,6 +25169,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-26",
       "Artículo 26. Medidas de protección para menores, person"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-65",
+      "Artículo 65. Tasas."
+    ],
+    [
+      "BOE-A-2014-10874",
+      "title4",
+      "art-29",
+      "Artículo 29. Actuaciones previas y expediente sancionad"
     ]
   ],
   "valorando": [
@@ -28693,6 +28753,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-12",
       "Artículo 12. Cálculo de la subvención total aplicable."
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title10",
+      "art-175",
+      "Artículo 175. Destino de las cantidades cobradas."
     ]
   ],
   "valorativas": [
@@ -29641,6 +29707,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-hipotecaria-en-su-re",
       "Artículo primero. Modificación de la Ley Hipotecaria en"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-138",
+      "Artículo 138. Créditos refaccionarios."
     ]
   ],
   "varien": [
@@ -30497,6 +30569,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-hipotecaria-en-su-re",
       "Artículo primero. Modificación de la Ley Hipotecaria en"
+    ],
+    [
+      "BOE-A-2014-13621",
+      "title2",
+      "art-8",
+      "Artículo 8. Acreditación de los requisitos exigidos en "
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "variantes": [
@@ -31795,6 +31879,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title8",
       "art-40",
       "Artículo 40. Constitución, autorización y funcionamient"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-62",
+      "Artículo 62. Coeficientes de actualización de valores c"
     ]
   ],
   "valorizacion": [
@@ -32625,6 +32715,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title9",
       "art-51",
       "Artículo 51. Información de las administraciones públic"
+    ],
+    [
+      "BOE-A-2014-13248",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-19-1994-de-6-de-julio-",
+      "Artículo único. Modificación de la Ley 19/1994, de 6 de"
     ]
   ],
   "vaciados": [
@@ -32977,6 +33073,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-5",
       "Artículo 5. Presentación de solicitudes."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-230",
+      "Artículo 230. Flete sobre vacío."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-243",
+      "Artículo 243. Detención ulterior del buque."
     ]
   ],
   "valencia": [
@@ -33567,6 +33675,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-7",
       "Artículo 7. Instalación de despachos."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-67",
+      "Artículo 67. Tasa de aproximación."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-69",
+      "Artículo 69. Coeficientes correctores de aplicación a l"
     ]
   ],
   "valenciana": [
@@ -34133,6 +34253,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title7",
       "art-114",
       "Artículo 114. Fondos de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title7",
+      "art-102",
+      "Artículo 102. Fondos de Compensación Interterritorial."
     ]
   ],
   "valenciano": [
@@ -35889,6 +36015,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo segundo. Modificación del texto refundido de l"
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title2",
+      "art-45",
+      "Artículo 45. Otros documentos a bordo."
     ]
   ],
   "variara": [
@@ -38363,6 +38495,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-33",
       "Artículo 33. Ayudas a los servicios de transporte marít"
+    ],
+    [
+      "BOE-A-2014-9336",
+      "title1",
+      "art-3",
+      "Artículo 3. Valores mensuales de los consumos de refere"
     ]
   ],
   "vallado": [
@@ -38953,6 +39091,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-79",
       "Artículo 79. Revisión de las tasas aplicables al sistem"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-70",
+      "Artículo 70. Revisión de las tasas aplicables al sistem"
     ]
   ],
   "valvulas": [
@@ -40479,6 +40623,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2015-2293",
+      "title3",
+      "art-5",
+      "Artículo 5. Requisitos de la información alimentaria ob"
+    ],
+    [
+      "BOE-A-2014-12101",
+      "title5",
+      "art-19",
+      "Artículo 19. Requisitos mínimos del contrato."
     ]
   ],
   "varietales": [
@@ -41735,6 +41891,36 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-56",
       "Artículo 56."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title4",
+      "art-148",
+      "Artículo 148. Presunción de armador."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title9",
+      "art-406",
+      "Artículo 406. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title9",
+      "art-419",
+      "Artículo 419. Dolo y culpa del asegurado y sus dependie"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title9",
+      "art-425",
+      "Artículo 425. Pago de la prima."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title9",
+      "art-426",
+      "Artículo 426. Comunicación del siniestro."
     ]
   ],
   "vaca": [
@@ -42205,6 +42391,30 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title7",
       "art-73",
       "Artículo 73."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-70",
+      "Artículo 70. Instalaciones destinadas a actividades dep"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-73",
+      "Artículo 73. Usos prohibidos en zonas de baño."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-74",
+      "Artículo 74. Normas generales para la ocupación de las "
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-113",
+      "Artículo 113. Autorizaciones de explotación de servicio"
     ]
   ],
   "validen": [
@@ -42425,6 +42635,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-5",
       "Artículo 5. Amortización de Notarías."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-67",
+      "Artículo 67. Tasa de aproximación."
     ]
   ],
   "valoran": [
@@ -42517,6 +42733,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-75",
       "Artículo 75. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-66",
+      "Artículo 66. Tasa por reserva del dominio público radio"
     ]
   ],
   "varilla": [
@@ -42603,6 +42825,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title36",
       "art-613",
       "Artículo 613."
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title2",
+      "art-20",
+      "Artículo 20. Ausencia de control de la doble tipificaci"
     ]
   ],
   "vale": [
@@ -43275,6 +43503,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-49",
       "Artículo 49"
+    ],
+    [
+      "BOE-A-2014-9336",
+      "title1",
+      "art-3",
+      "Artículo 3. Valores mensuales de los consumos de refere"
     ]
   ],
   "varaderos": [
@@ -43295,6 +43529,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title8",
+      "art-220",
+      "Artículo 220. Competencias de la Administración General"
     ]
   ],
   "valverde": [
@@ -43729,6 +43969,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-75",
       "Artículo 75. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-66",
+      "Artículo 66. Tasa por reserva del dominio público radio"
     ]
   ],
   "vano": [
@@ -43809,6 +44055,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-75",
       "Artículo 75. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-66",
+      "Artículo 66. Tasa por reserva del dominio público radio"
     ]
   ],
   "varones": [
@@ -44567,6 +44819,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-4",
       "Artículo 4. Contenido del proyecto de la instalación."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title4",
+      "art-47",
+      "Artículo 47. Actuaciones sujetas a autorización."
     ]
   ],
   "valiosa": [
@@ -45053,6 +45311,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title7",
       "art-129",
       "Art. 129. Control del movimiento de buques."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-60",
+      "Artículo 60. Utilización del dominio público marítimo-t"
     ]
   ],
   "vaguada": [
@@ -46453,6 +46717,14 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-7",
       "Artículo 7. Instalación de despachos."
+    ]
+  ],
+  "valdajos": [
+    [
+      "BOE-A-2014-9336",
+      "title1",
+      "art-4",
+      "Artículo 4. Desembalses de referencia."
     ]
   ]
 };

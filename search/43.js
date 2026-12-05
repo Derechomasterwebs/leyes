@@ -133,6 +133,18 @@ window.BOE_SEARCH_SHARDS["43"] = {
       "title5",
       "art-58",
       "Artículo 58. Reembolsos del Estado al Instituto de Créd"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title5",
+      "art-58",
+      "Artículo 58. Fondo para la Internacionalización de la e"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title5",
+      "art-59",
+      "Artículo 59. Reembolsos del Estado al Instituto de Créd"
     ]
   ],
   "432a": [

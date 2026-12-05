@@ -12195,6 +12195,48 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-13",
       "Artículo 13. Graduación de las sanciones pecuniarias."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-66",
+      "Artículo 66. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title4",
+      "art-77",
+      "Artículo 77. Requisitos para el reconocimiento y la eje"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title5",
+      "art-101",
+      "Artículo 101. Requisitos para la transmisión a España d"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title6",
+      "art-121",
+      "Artículo 121. Ejecución en España de la resolución sobr"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title11",
+      "art-186",
+      "Artículo 186. Orden europea de investigación."
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title11",
+      "art-207",
+      "Artículo 207. Denegación del reconocimiento y ejecución"
+    ],
+    [
+      "BOE-A-2014-10874",
+      "title4",
+      "art-27",
+      "Artículo 27. Sanciones."
     ]
   ],
   "tiempos": [
@@ -13417,6 +13459,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación del título VI de la Ley 34/199"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title2",
+      "art-20",
+      "Artículo 20. Ausencia de control de la doble tipificaci"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-43",
+      "Artículo 43. Infracciones."
     ]
   ],
   "titulados": [
@@ -14169,6 +14223,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-4",
       "Artículo 4. Miembros del Colegio."
+    ],
+    [
+      "BOE-A-2015-1158",
+      "title1",
+      "art-5",
+      "Artículo 5. Soporte documental y personalización."
+    ],
+    [
+      "BOE-A-2014-8712",
+      "title2",
+      "art-6",
+      "Artículo 6. Organismos, entidades y corporaciones oblig"
     ]
   ],
   "tituladas": [
@@ -14761,6 +14827,78 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2014-13248",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-19-1994-de-6-de-julio-",
+      "Artículo único. Modificación de la Ley 19/1994, de 6 de"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title2",
+      "art-10",
+      "Artículo 10. Descripción del delito y de la pena."
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title2",
+      "art-20",
+      "Artículo 20. Ausencia de control de la doble tipificaci"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title3",
+      "art-36",
+      "Artículo 36. Contenido de la orden europea de detención"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title3",
+      "art-47",
+      "Artículo 47. Hechos que dan lugar a la entrega."
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title4",
+      "art-77",
+      "Artículo 77. Requisitos para el reconocimiento y la eje"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title5",
+      "art-101",
+      "Artículo 101. Requisitos para la transmisión a España d"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title6",
+      "art-121",
+      "Artículo 121. Ejecución en España de la resolución sobr"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title8",
+      "art-150",
+      "Artículo 150. Ausencia de control de doble tipificación"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title9",
+      "art-166",
+      "Artículo 166. Reconocimiento de una resolución de decom"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title10",
+      "art-180",
+      "Artículo 180. Reconocimiento y ejecución en España de u"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title7",
+      "art-200",
+      "Artículo 200. Publicación de las sanciones."
     ]
   ],
   "tipicidad": [
@@ -15357,6 +15495,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-9",
       "Artículo 9. Utilización del título de Académico y encar"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title1",
+      "art-9",
+      "Artículo 9. Créditos vinculantes."
     ]
   ],
   "tiendas": [
@@ -15569,6 +15713,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title6",
       "art-69",
       "Artículo 69. Exención en las importaciones de bienes qu"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title4",
+      "art-46",
+      "Artículo 46. Prohibiciones en la zona de servidumbre de"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-72",
+      "Artículo 72. Usos prohibidos de estacionamiento, circul"
     ]
   ],
   "tiendan": [
@@ -15811,6 +15967,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-3",
       "Artículo 3. Fines y funciones del Colegio."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-32",
+      "Artículo 32. Régimen de las tarifas aeroportuarias."
     ]
   ],
   "ticu": [
@@ -18407,6 +18569,84 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-52",
       "Artículo 52. Avales para garantizar valores de renta fi"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title5",
+      "art-52",
+      "Artículo 52. Importe de los Avales del Estado."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title5",
+      "art-53",
+      "Artículo 53. Avales para garantizar valores de renta fi"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-64",
+      "Artículo 64. Exención para los fondos de capital riesgo"
+    ],
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-18",
+      "Artículo 18. Hecho imponible."
+    ],
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-19",
+      "Artículo 19. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-20",
+      "Artículo 20. Cuota."
+    ],
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-39",
+      "Artículo 39. Hecho imponible."
+    ],
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-44",
+      "Artículo 44. Hecho imponible."
+    ],
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-54",
+      "Artículo 54. Hecho imponible."
+    ],
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-74",
+      "Artículo 74. Hecho imponible."
+    ],
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-75",
+      "Artículo 75. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-76",
+      "Artículo 76. Cuotas."
+    ],
+    [
+      "BOE-A-2014-7533",
+      "title4",
+      "art-18",
+      "Artículo 18. Competencias de supervisión."
     ]
   ],
   "timbrados": [
@@ -19675,6 +19915,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-7",
       "Artículo 7. Identificación y marcado de las canales."
+    ],
+    [
+      "BOE-A-2014-8061",
+      "title1",
+      "art-7",
+      "Artículo 7. Diseño y personalización gráfica."
     ]
   ],
   "tipificada": [
@@ -20295,6 +20541,36 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-21",
       "Artículo 21. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2014-13517",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title2",
+      "art-32",
+      "Artículo 32. Motivos generales para la denegación del r"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-43",
+      "Artículo 43. Infracciones."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title3",
+      "art-81",
+      "Artículo 81. Sanciones por las infracciones tipificadas"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title3",
+      "art-82",
+      "Artículo 82. Sanciones por las infracciones tipificadas"
     ]
   ],
   "tie": [
@@ -20321,6 +20597,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title6",
       "art-75",
       "Artículo 75. Tasas por la expedición del Documento Naci"
+    ],
+    [
+      "BOE-A-2014-8712",
+      "title2",
+      "art-5",
+      "Artículo 5. Contenido del registro."
     ]
   ],
   "tipificarse": [
@@ -20833,6 +21115,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-20",
       "Artículo 20. Medidas de apoyo a la industria gas intens"
+    ],
+    [
+      "BOE-A-2014-8061",
+      "title1",
+      "art-7",
+      "Artículo 7. Diseño y personalización gráfica."
     ]
   ],
   "tipografico": [
@@ -21277,6 +21565,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-11",
       "Artículo 11. Documentación que acompañe a la solicitud."
+    ],
+    [
+      "BOE-A-2015-1158",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición."
+    ],
+    [
+      "BOE-A-2015-1158",
+      "title1",
+      "art-4",
+      "Artículo 4. Contenido."
     ]
   ],
   "ticket": [
@@ -21611,6 +21911,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title6",
       "art-17",
       "Artículo 17. Infracciones."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title3",
+      "art-78",
+      "Artículo 78. Infracciones."
     ]
   ],
   "titularidades": [
@@ -22039,6 +22345,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-hipotecaria-en-su-re",
       "Artículo primero. Modificación de la Ley Hipotecaria en"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title11",
+      "art-217",
+      "Artículo 217. Ejecución de una orden europea de investi"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-65",
+      "Artículo 65. Registro y matrícula."
     ]
   ],
   "tireostatico": [
@@ -22075,6 +22393,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title8",
       "articulo-decimosexto-modificacion-del-texto-refundido-de-la-",
       "Artículo decimosexto. Modificación del texto refundido "
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-288",
+      "Artículo 288. Menciones del billete de pasaje."
     ]
   ],
   "tickets": [
@@ -22621,6 +22945,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title6",
       "art-75",
       "Artículo 75. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-66",
+      "Artículo 66. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2014-8276",
+      "title2",
+      "art-15",
+      "Artículo 15. Peculiaridades en la conducción de vehícul"
     ]
   ],
   "tirajana": [
@@ -22703,6 +23039,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-52",
       "Artículo 52. Avales para garantizar valores de renta fi"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title5",
+      "art-53",
+      "Artículo 53. Avales para garantizar valores de renta fi"
     ]
   ],
   "tintes": [

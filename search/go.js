@@ -4833,6 +4833,18 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title3",
       "art-19",
       "Artículo 19. Disposiciones comunes a las diligencias de"
+    ],
+    [
+      "BOE-A-2014-9484",
+      "title1",
+      "art-8",
+      "Artículo 8. Vinculación al Programa Estatal de Segurida"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-342",
+      "Artículo 342. Supuestos de solidaridad."
     ]
   ],
   "gozan": [
@@ -5357,6 +5369,18 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title8",
       "art-51",
       "Artículo 51. Proceso incoado contra Estados u organizac"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-122",
+      "Artículo 122. Régimen jurídico de los privilegios marít"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-382",
+      "Artículo 382. Buques y embarcaciones de Estado naufraga"
     ]
   ],
   "goza": [
@@ -5617,6 +5641,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title2",
       "art-4",
       "Artículo 4. Sede y tratamiento."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-137",
+      "Artículo 137. Derecho de preferencia."
     ]
   ],
   "gocen": [
@@ -6201,6 +6231,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title2",
       "art-8",
       "Artículo 8. Acreditación de la identidad de los ciudada"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-366",
+      "Artículo 366. Buques y cargamentos extranjeros con inmu"
     ]
   ],
   "gob": [
@@ -6929,6 +6965,42 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-2",
       "Artículo 2. Puntos de Atención al Emprendedor."
+    ],
+    [
+      "BOE-A-2014-13621",
+      "title2",
+      "art-7",
+      "Artículo 7. Solicitud de emisión del certificado veteri"
+    ],
+    [
+      "BOE-A-2014-13621",
+      "title3",
+      "art-11",
+      "Artículo 11. Listas de establecimientos."
+    ],
+    [
+      "BOE-A-2014-13621",
+      "title3",
+      "art-14",
+      "Artículo 14. Organismos independientes de control."
+    ],
+    [
+      "BOE-A-2014-7575",
+      "title2",
+      "art-3",
+      "Artículo 3. Solicitud de reconocimiento como EAP."
+    ],
+    [
+      "BOE-A-2014-7575",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligación de comunicación anual de las EAP"
+    ],
+    [
+      "BOE-A-2014-7575",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación de las condiciones y cancelaci"
     ]
   ],
   "goya": [
@@ -7855,6 +7927,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title2",
       "art-6",
       "Artículo 6. Cuantías adicionales."
+    ],
+    [
+      "BOE-A-2014-13248",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-19-1994-de-6-de-julio-",
+      "Artículo único. Modificación de la Ley 19/1994, de 6 de"
     ]
   ],
   "gondola": [
@@ -7877,6 +7955,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title18",
       "art-616",
       "Artículo 616. Créditos afectados."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title9",
+      "art-467",
+      "Artículo 467. Limitaciones de responsabilidad indemniza"
     ]
   ],
   "gozasen": [

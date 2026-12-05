@@ -40,5 +40,13 @@ window.BOE_SEARCH_SHARDS["ls"] = {
       "articulo-cuarenta-y-nueve",
       "Artículo cuarenta y nueve."
     ]
+  ],
+  "lsa": [
+    [
+      "BOE-A-2014-10572",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ]
   ]
 };

@@ -2481,6 +2481,18 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title3",
       "art-12",
       "Artículo 12. Los Consejeros de Empleo y Seguridad Socia"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-277",
+      "Artículo 277. Régimen de responsabilidad."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-339",
+      "Artículo 339. Régimen jurídico y concepto de abordaje."
     ]
   ],
   "brevedad": [
@@ -4319,6 +4331,24 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title9",
       "art-85",
       "Artículo 85. Sanciones por la comisión de infracciones "
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title7",
+      "art-98",
+      "Artículo 98. Retenciones a practicar a las Entidades Lo"
+    ],
+    [
+      "BOE-A-2014-13248",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-19-1994-de-6-de-julio-",
+      "Artículo único. Modificación de la Ley 19/1994, de 6 de"
+    ],
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-61",
+      "Artículo 61. Bases imponibles, tipos de gravamen y cuot"
     ]
   ],
   "bruta": [
@@ -4861,6 +4891,30 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title2",
       "art-7",
       "Artículo 7. Medidas excepcionales de carácter social y "
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title2",
+      "art-19",
+      "Artículo 19. Agencia Estatal de Administración Tributar"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title3",
+      "art-25",
+      "Artículo 25. Personal laboral del sector público estata"
+    ],
+    [
+      "BOE-A-2014-8495",
+      "title2",
+      "art-8",
+      "Artículo 8. Exclusión, suspensión, minoración y pérdida"
+    ],
+    [
+      "BOE-A-2014-8495",
+      "title2",
+      "art-9",
+      "Artículo 9. Cuantificación de las ayudas."
     ]
   ],
   "brinda": [
@@ -5163,6 +5217,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title6",
       "art-43",
       "Artículo 43. Actuación policial especializada."
+    ],
+    [
+      "BOE-A-2014-13261",
+      "title1",
+      "art-9",
+      "Artículo 9. Funciones del Organismo de coordinación de "
     ]
   ],
   "breistchwaz": [
@@ -5395,6 +5455,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title1",
       "art-12",
       "Artículo 12. Cálculo de la subvención total aplicable."
+    ],
+    [
+      "BOE-A-2014-8495",
+      "title2",
+      "art-9",
+      "Artículo 9. Cuantificación de las ayudas."
     ]
   ],
   "brazoladas": [

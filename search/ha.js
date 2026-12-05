@@ -12857,6 +12857,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title10",
       "art-45",
       "Artículo 45. Procedimiento de inspección."
+    ],
+    [
+      "BOE-A-2014-7685",
+      "title1",
+      "art-10",
+      "Artículo 10. Dirección del Museo."
     ]
   ],
   "halle": [
@@ -16677,6 +16683,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-6",
       "Artículo 6. Deber de confidencialidad."
+    ],
+    [
+      "BOE-A-2014-8133",
+      "title1",
+      "art-6",
+      "Artículo 6. Periodicidad y medios de suministro de la i"
+    ],
+    [
+      "BOE-A-2014-8133",
+      "title2",
+      "art-11",
+      "Artículo 11. Periodicidad y medios de remisión de la in"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title4",
+      "art-97",
+      "Artículo 97. Requisitos para la inscripción."
     ]
   ],
   "halla": [
@@ -17267,6 +17291,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-11",
       "Artículo 11. Liberación de la garantía."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-103",
+      "Artículo 103. Efecto de los certificados."
     ]
   ],
   "haciendo": [
@@ -18927,6 +18957,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-1-2000-de-7-de-enero",
       "Artículo primero. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2014-13517",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title7",
+      "art-191",
+      "Artículo 191. Infracciones graves."
     ]
   ],
   "habilitante": [
@@ -22675,6 +22717,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-33",
       "Artículo 33. Agencias de colocación."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title4",
+      "art-117",
+      "Artículo 117. Modificación de la Ley 56/2003, de 16 de "
     ]
   ],
   "haciendose": [
@@ -26521,6 +26569,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-17",
       "Artículo 17. Exenciones."
+    ],
+    [
+      "BOE-A-2014-10059",
+      "title2",
+      "art-3",
+      "Artículo 3. Asignación de la administración de las inst"
     ]
   ],
   "habilitar": [
@@ -27135,6 +27189,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-6",
       "Artículo 6. El Presidente."
+    ],
+    [
+      "BOE-A-2014-13302",
+      "title5",
+      "art-23",
+      "Artículo 23. Habilitación del Agente Gestor."
     ]
   ],
   "hardware": [
@@ -28611,6 +28671,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-139",
+      "Artículo 139. Derecho de retención."
     ]
   ],
   "habilidades": [
@@ -29737,6 +29803,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-17",
       "Artículo 17. Clases de colegiados."
+    ],
+    [
+      "BOE-A-2014-8276",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-8276",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligaciones de los titulares de las autori"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-53",
+      "Artículo 53. Modificación de la Ley 21/2003, de 7 de ju"
     ]
   ],
   "habilita": [
@@ -32417,6 +32501,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-2",
       "Artículo 2. Competencia administrativa."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title4",
+      "art-98",
+      "Artículo 98. Procedimiento para la inscripción."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title4",
+      "art-105",
+      "Artículo 105. Requisitos y proceso de atención."
     ]
   ],
   "hacersele": [
@@ -32733,6 +32829,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-1-2000-de-7-de-enero",
       "Artículo primero. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-276",
+      "Artículo 276. Venta del buque."
     ]
   ],
   "habituales": [
@@ -35723,6 +35825,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-20",
       "Artículo 20."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-235",
+      "Artículo 235. Persona obligada al pago del flete."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title11",
+      "art-515",
+      "Artículo 515. Oposición al pago."
     ]
   ],
   "habidas": [
@@ -36093,6 +36207,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-11",
       "Artículo 11. Pasaporte de ciudadanos españoles."
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title6",
+      "art-121",
+      "Artículo 121. Ejecución en España de la resolución sobr"
     ]
   ],
   "habitantes": [
@@ -39611,6 +39731,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
       "Artículo primero. Modificación de la Ley Orgánica 1/199"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title4",
+      "art-46",
+      "Artículo 46. Prohibiciones en la zona de servidumbre de"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-105",
+      "Artículo 105. Usos permitidos en la zona de servicio po"
     ]
   ],
   "habilitarse": [
@@ -41269,6 +41401,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-9",
       "Artículo 9. Utilización del título de Académico y encar"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title11",
+      "art-195",
+      "Artículo 195. Emisión de una orden europea de investiga"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-50",
+      "Artículo 50. Operación de aeronaves civiles pilotadas p"
     ]
   ],
   "hallarse": [
@@ -43989,6 +44133,42 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-136",
       "Artículo 136. Adquisición de cartuchería."
+    ],
+    [
+      "BOE-A-2014-13621",
+      "title3",
+      "art-12",
+      "Artículo 12. Sistema auditado de autocontroles."
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title4",
+      "art-74",
+      "Artículo 74. Retirada de la resolución por la que se im"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title4",
+      "art-78",
+      "Artículo 78. Consultas sobre la transmisión de una reso"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-142",
+      "Artículo 142. Formalización de la transmisión ínter viv"
+    ],
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-9",
+      "Artículo 9. Base imponible."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-32",
+      "Artículo 32. Régimen de las tarifas aeroportuarias."
     ]
   ],
   "hacerlas": [
@@ -44111,6 +44291,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-8",
       "Artículo 8. Publicidad de la calificación por edades."
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title6",
+      "art-125",
+      "Artículo 125. Competencias para la adopción de decision"
     ]
   ],
   "habersela": [
@@ -44859,6 +45045,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-33",
       "Artículo 33. Competencias."
+    ],
+    [
+      "BOE-A-2014-13517",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2014-13359",
+      "title6",
+      "art-22",
+      "Artículo 22. Clasificación de las infracciones."
     ]
   ],
   "haberlos": [
@@ -45337,6 +45535,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-g",
       "Artículo cuarto. Modificación del texto refundido de la"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-117",
+      "Artículo 117. Condiciones de las autorizaciones de vert"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title8",
+      "art-401",
+      "Artículo 401. Subrogación."
     ]
   ],
   "habida": [
@@ -45999,6 +46209,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-27",
       "Artículo 27. Entidad puente."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title8",
+      "art-103",
+      "Artículo 103. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "hallan": [
@@ -46241,6 +46457,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-16",
       "Artículo 16. Obligaciones de los beneficiarios."
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title2",
+      "art-30",
+      "Artículo 30. Inspecciones del exterior de la obra viva."
     ]
   ],
   "hayanse": [
@@ -46333,6 +46555,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-102-bis",
       "Artículo 102 bis."
+    ],
+    [
+      "BOE-A-2014-7533",
+      "title2",
+      "art-11",
+      "Artículo 11. Extinción y prescripción."
     ]
   ],
   "habitables": [
@@ -46401,6 +46629,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-29",
       "Artículo 29. Plan de choque de ahorro y gestión energét"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title4",
+      "art-46",
+      "Artículo 46. Prohibiciones en la zona de servidumbre de"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-72",
+      "Artículo 72. Usos prohibidos de estacionamiento, circul"
     ]
   ],
   "harinas": [
@@ -46729,6 +46969,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación del Real Decreto 676/2014, de "
+    ],
+    [
+      "BOE-A-2014-8495",
+      "title2",
+      "art-9",
+      "Artículo 9. Cuantificación de las ayudas."
     ]
   ],
   "habiendolos": [
@@ -47707,6 +47953,30 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-9",
       "Artículo 9. Requisitos de los proyectos."
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title4",
+      "art-85",
+      "Artículo 85. Denegación del reconocimiento y la ejecuci"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title5",
+      "art-105",
+      "Artículo 105. Denegación del reconocimiento y ejecución"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title10",
+      "art-182",
+      "Artículo 182. Denegación del reconocimiento y ejecución"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title9",
+      "art-423",
+      "Artículo 423. Declaración del riesgo."
     ]
   ],
   "habitante": [
@@ -47973,6 +48243,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title7",
       "art-91",
       "Artículo 91. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title7",
+      "art-79",
+      "Artículo 79. Participación de los municipios en los tri"
     ]
   ],
   "hallada": [
@@ -49181,6 +49457,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-8",
       "Artículo 8. Canales electrónicos."
+    ],
+    [
+      "BOE-A-2014-8276",
+      "title1",
+      "art-3",
+      "Artículo 3. Excepciones."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title4",
+      "art-98",
+      "Artículo 98. Procedimiento para la inscripción."
     ]
   ],
   "habilitaba": [
@@ -50819,6 +51107,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-7",
       "Artículo 7. Modificación del Real Decreto-ley 11/2020, "
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title3",
+      "art-48",
+      "Artículo 48. Denegación de la ejecución de una orden eu"
     ]
   ],
   "habiten": [
@@ -52335,6 +52629,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
       "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title11",
+      "art-514",
+      "Artículo 514. Procedimiento."
     ]
   ],
   "hallarsele": [
@@ -52429,6 +52729,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-30",
       "Artículo 30. Reconocimiento médico y entrevista con el "
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title6",
+      "art-114",
+      "Artículo 114. Procedimiento para la transmisión de la r"
     ]
   ],
   "habitando": [
@@ -52869,6 +53175,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-20",
       "Artículo 20. Registros corporales externos."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-358",
+      "Artículo 358. Concepto."
     ]
   ],
   "hablen": [
@@ -53025,6 +53337,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title10",
       "art-156",
       "Artículo 156. Paradas."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-50",
+      "Artículo 50. Operación de aeronaves civiles pilotadas p"
     ]
   ],
   "hallaba": [
@@ -53861,6 +54179,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-7",
       "Artículo 7. Coeficientes de actualización de valores ca"
+    ],
+    [
+      "BOE-A-2014-8132",
+      "title2",
+      "art-6",
+      "Artículo 6. Publicidad del periodo medio de pago a prov"
+    ],
+    [
+      "BOE-A-2014-8133",
+      "title1",
+      "art-3",
+      "Artículo 3. Información que se publicará a través de la"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title1",
+      "art-3",
+      "Artículo 3. Cancelación de las operaciones de préstamo "
     ]
   ],
   "haria": [
@@ -54181,6 +54517,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-75",
       "Artículo 75. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-66",
+      "Artículo 66. Tasa por reserva del dominio público radio"
     ]
   ],
   "hayase": [
@@ -54667,6 +55009,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title7",
       "art-104",
       "Artículo 104. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title7",
+      "art-92",
+      "Artículo 92. Subvenciones a las Entidades locales por s"
     ]
   ],
   "halladas": [
@@ -54897,6 +55245,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-8138",
+      "title1",
+      "art-13",
+      "Artículo 13. Informe de seguimiento intermedio e inform"
     ]
   ],
   "haciendolas": [
@@ -55153,6 +55507,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-7",
       "Artículo 7. Cumplimiento de hitos y objetivos y otras o"
+    ],
+    [
+      "BOE-A-2014-8494",
+      "title1",
+      "art-13-bis",
+      "Artículo 13 bis. Modificaciones."
+    ],
+    [
+      "BOE-A-2014-8494",
+      "title1",
+      "art-13-ter",
+      "Artículo 13 ter. Obligaciones vinculadas al Plan de Rec"
     ]
   ],
   "habituar": [
@@ -55181,6 +55547,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2014-12561",
+      "title3",
+      "art-14",
+      "Artículo 14. Requisitos."
     ]
   ],
   "haberseles": [
@@ -55383,6 +55755,14 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-5",
       "Artículo 5. Amortización de Notarías."
+    ]
+  ],
+  "halofila": [
+    [
+      "BOE-A-2014-10345",
+      "title4",
+      "art-44",
+      "Artículo 44. Extensión de la zona de servidumbre de pro"
     ]
   ]
 };

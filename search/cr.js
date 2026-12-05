@@ -7949,6 +7949,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-5",
       "Artículo 5. Amortización de Notarías."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title3",
+      "art-32",
+      "Artículo 32. Recompensas, cruces, medallas y pensiones "
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-69",
+      "Artículo 69. Coeficientes correctores de aplicación a l"
     ]
   ],
   "crean": [
@@ -8647,6 +8659,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-44",
       "Artículo 44. Reconocimiento de los complementos por mín"
+    ],
+    [
+      "BOE-A-2014-13621",
+      "title4",
+      "art-17",
+      "Artículo 17. Registros."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title4",
+      "art-45",
+      "Artículo 45. Reconocimiento de los complementos para mí"
     ]
   ],
   "crudo": [
@@ -8949,6 +8973,66 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2014-12101",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2014-12101",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-12101",
+      "title2",
+      "art-3",
+      "Artículo 3. Finalidades y requisitos de las organizacio"
+    ],
+    [
+      "BOE-A-2014-12101",
+      "title2",
+      "art-6",
+      "Artículo 6. Estatutos y control democrático."
+    ],
+    [
+      "BOE-A-2014-12101",
+      "title2",
+      "art-7",
+      "Artículo 7. Normas básicas de adhesión."
+    ],
+    [
+      "BOE-A-2014-12101",
+      "title2",
+      "art-8",
+      "Artículo 8. Asociaciones de organizaciones de productor"
+    ],
+    [
+      "BOE-A-2014-12101",
+      "title2",
+      "art-9",
+      "Artículo 9. Registro estatal de organizaciones y asocia"
+    ],
+    [
+      "BOE-A-2014-12101",
+      "title3",
+      "art-10",
+      "Artículo 10. Parámetros que definen las circunscripcion"
+    ],
+    [
+      "BOE-A-2014-12101",
+      "title5",
+      "art-18",
+      "Artículo 18. Contratación obligatoria."
+    ],
+    [
+      "BOE-A-2014-12101",
+      "title5",
+      "art-20",
+      "Artículo 20. Excepción para las cooperativas."
     ]
   ],
   "cruzados": [
@@ -9433,6 +9517,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-13",
       "Artículo 13. Consecuencias de la evaluación."
+    ],
+    [
+      "BOE-A-2014-8712",
+      "title2",
+      "art-9",
+      "Artículo 9. Comprobación de los datos."
     ]
   ],
   "cruces": [
@@ -9807,6 +9897,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-31",
       "Artículo 31. Recompensas, cruces, medallas y pensiones "
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title3",
+      "art-32",
+      "Artículo 32. Recompensas, cruces, medallas y pensiones "
     ]
   ],
   "cria": [
@@ -13201,6 +13297,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title5",
+      "art-53",
+      "Artículo 53. Avales para garantizar valores de renta fi"
+    ],
+    [
+      "BOE-A-2014-13302",
+      "title7",
+      "art-34",
+      "Artículo 34. Precio de la cobertura."
     ]
   ],
   "criterio": [
@@ -14483,6 +14591,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-20",
       "Artículo 20. Depósitos de estatutos de organizaciones s"
+    ],
+    [
+      "BOE-A-2014-8494",
+      "title1",
+      "art-11",
+      "Artículo 11. Comisiones de Cooperación."
     ]
   ],
   "crearse": [
@@ -15771,6 +15885,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-8",
       "Artículo 8. Tipos y dimensiones mínimas de los proyecto"
+    ],
+    [
+      "BOE-A-2015-1159",
+      "title3",
+      "art-10",
+      "Artículo 10. Funcionamiento."
     ]
   ],
   "cree": [
@@ -16169,6 +16289,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-8",
       "Artículo 8. Procedimiento de actualización del catálogo"
+    ],
+    [
+      "BOE-A-2015-1159",
+      "title2",
+      "art-7",
+      "Artículo 7. Consecuencias de la inscripción."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title5",
+      "art-53",
+      "Artículo 53. Avales para garantizar valores de renta fi"
     ]
   ],
   "creados": [
@@ -18999,6 +19131,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2014-8138",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2014-8138",
+      "title1",
+      "art-13",
+      "Artículo 13. Informe de seguimiento intermedio e inform"
     ]
   ],
   "crimen": [
@@ -20849,6 +20993,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-26",
       "Artículo 26. Establecimientos e instalaciones obligados"
+    ],
+    [
+      "BOE-A-2014-13302",
+      "title3",
+      "art-6",
+      "Artículo 6. Riesgos políticos."
+    ],
+    [
+      "BOE-A-2014-8138",
+      "title1",
+      "art-13",
+      "Artículo 13. Informe de seguimiento intermedio e inform"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-53",
+      "Artículo 53. Modificación de la Ley 21/2003, de 7 de ju"
     ]
   ],
   "criados": [
@@ -23129,6 +23291,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
       "Artículo único. Modificación de la Ley de Enjuiciamient"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title3",
+      "art-29",
+      "Artículo 29. Retribuciones de los miembros de las Carre"
     ]
   ],
   "credenciales": [
@@ -24533,6 +24701,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-33",
       "Artículo 33. De la prueba del Derecho extranjero."
+    ],
+    [
+      "BOE-A-2014-12561",
+      "title2",
+      "art-10",
+      "Artículo 10. Determinación del límite máximo de residuo"
     ]
   ],
   "crecidas": [
@@ -24661,6 +24835,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-26",
       "Artículo 26."
+    ],
+    [
+      "BOE-A-2014-9336",
+      "title1",
+      "art-4",
+      "Artículo 4. Desembalses de referencia."
     ]
   ],
   "croquis": [
@@ -24899,6 +25079,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-17",
       "Artículo 17. Estado de comisiones."
+    ],
+    [
+      "BOE-A-2014-7533",
+      "title2",
+      "art-9",
+      "Artículo 9. Instrumentos financieros derivados vinculad"
     ]
   ],
   "criptografica": [
@@ -25871,6 +26057,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-33",
       "Artículo 33. Requisitos para la determinación o modific"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title3",
+      "art-20",
+      "Artículo 20. Bases y coordinación de la planificación g"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title3",
+      "art-34",
+      "Artículo 34. Requisitos para la determinación o modific"
     ]
   ],
   "crecimientoyalamejora": [
@@ -26617,6 +26815,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2014-8061",
+      "title1",
+      "art-9",
+      "Artículo 9. Actualización de datos de la tarjeta de mov"
     ]
   ],
   "criminalizacion": [
@@ -28309,6 +28513,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 1/2004, de 21 de dic"
     ]
   ],
   "creativos": [
@@ -29077,6 +29287,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-25",
       "Artículo 25. Medidas de protección."
+    ],
+    [
+      "BOE-A-2014-13359",
+      "title2",
+      "art-4",
+      "Artículo 4. Patrones nacionales y diseminación de las u"
+    ],
+    [
+      "BOE-A-2014-13359",
+      "title2",
+      "art-5",
+      "Artículo 5. Materiales de referencia."
     ]
   ],
   "cromatografico": [

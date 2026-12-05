@@ -505,6 +505,60 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2015-850",
+      "title1",
+      "art-7",
+      "Artículo 7. Resolución."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title3",
+      "art-34",
+      "Artículo 34. Requisitos para la determinación o modific"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title4",
+      "art-50",
+      "Artículo 50. Informe previo de Ministerio de Agricultur"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title4",
+      "art-52",
+      "Artículo 52. Extensión y régimen de la servidumbre de t"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-98",
+      "Artículo 98. Tramitación de los proyectos."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-102",
+      "Artículo 102. Reserva de utilización de determinadas pe"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-147",
+      "Artículo 147. Mantenimiento o retirada de las obras e i"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-157",
+      "Artículo 157. Plazo de emisión de informe."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-52",
+      "Artículo 52. Modificación de la ley 13/1996, de 30 de d"
     ]
   ],
   "evaluacion": [
@@ -10605,6 +10659,30 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-21",
       "Artículo 21. Medidas de seguridad extraordinarias."
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title1",
+      "art-12",
+      "Artículo 12. Autorización para navegar con más de 12 pa"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-66",
+      "Artículo 66. Eventos de interés general con repercusión"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title2",
+      "art-33",
+      "Artículo 33. Obligación de notificar actos de contamina"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-50",
+      "Artículo 50. Operación de aeronaves civiles pilotadas p"
     ]
   ],
   "evaluado": [
@@ -13587,6 +13665,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-26",
       "Artículo 26. Modificación de las condiciones de autoriz"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title4",
+      "art-105",
+      "Artículo 105. Requisitos y proceso de atención."
     ]
   ],
   "evaluaciones": [
@@ -15043,6 +15127,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-6",
       "Artículo 6. Diseño y reutilización del producto."
+    ],
+    [
+      "BOE-A-2014-13261",
+      "title1",
+      "art-3",
+      "Artículo 3. Contenido del marco nacional de desarrollo "
     ]
   ],
   "evaluada": [
@@ -15693,6 +15783,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-5",
       "Artículo 5. Procedimiento para la evaluación de las apt"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 7/1996, de 15 de ene"
     ]
   ],
   "evaluarse": [
@@ -16195,6 +16291,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-2",
       "Artículo 2. Fines y funciones de la Academia."
+    ],
+    [
+      "BOE-A-2014-10874",
+      "title4",
+      "art-29",
+      "Artículo 29. Actuaciones previas y expediente sancionad"
     ]
   ],
   "evaluadas": [
@@ -16927,6 +17029,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-2-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-8133",
+      "title1",
+      "art-3",
+      "Artículo 3. Información que se publicará a través de la"
     ]
   ],
   "evacuara": [
@@ -17049,6 +17157,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-19-bis",
       "Artículo 19 bis."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title4",
+      "art-54",
+      "Artículo 54. Accesos públicos al mar y aparcamientos."
     ]
   ],
   "evidente": [
@@ -17411,6 +17525,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
       "Artículo primero. Modificación de la Ley Orgánica 1/199"
+    ],
+    [
+      "BOE-A-2014-8495",
+      "title1",
+      "art-3",
+      "Artículo 3. Carácter singular de las ayudas."
     ]
   ],
   "evaporada": [
@@ -18465,6 +18585,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title7",
       "art-78",
       "Artículo 78."
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title3",
+      "art-59",
+      "Artículo 59. Entrega de objetos."
     ]
   ],
   "eviten": [
@@ -19851,6 +19977,30 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title9",
       "art-4-5",
       "Artículo 4. Modificación del software."
+    ],
+    [
+      "BOE-A-2014-12561",
+      "title2",
+      "art-5",
+      "Artículo 5. Tramitación de los procedimientos comunitar"
+    ],
+    [
+      "BOE-A-2014-12561",
+      "title2",
+      "art-10",
+      "Artículo 10. Determinación del límite máximo de residuo"
+    ],
+    [
+      "BOE-A-2014-12561",
+      "title3",
+      "art-15",
+      "Artículo 15. Procedimiento de autorización."
+    ],
+    [
+      "BOE-A-2014-8138",
+      "title1",
+      "art-12",
+      "Artículo 12. Derechos y deberes del tutor académico de "
     ]
   ],
   "evitable": [
@@ -22287,6 +22437,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-8",
       "Artículo 8. Procedimiento de actualización de la carter"
+    ],
+    [
+      "BOE-A-2014-12561",
+      "title3",
+      "art-16",
+      "Artículo 16. Obligaciones de los organismos independien"
     ]
   ],
   "evocaciones": [
@@ -22435,6 +22591,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "articulo-unico-modificacion-del-real-decreto-1060-2015-de-20",
       "Artículo único. Modificación del Real Decreto 1060/2015"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title8",
+      "art-146",
+      "Artículo 146. Procedimiento para la emisión de la resol"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title9",
+      "art-161",
+      "Artículo 161. Procedimiento para la transmisión de la r"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title10",
+      "art-182",
+      "Artículo 182. Denegación del reconocimiento y ejecución"
     ]
   ],
   "evitaran": [
@@ -22837,6 +23011,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-21",
       "Artículo 21. Redes de drenaje."
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title3",
+      "art-39",
+      "Artículo 39. Requisitos para la emisión en España de un"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title5",
+      "art-103",
+      "Artículo 103. Procedimiento para el reconocimiento de l"
     ]
   ],
   "evaluativa": [
@@ -24135,6 +24321,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-17",
       "Artículo 17. Principios generales para la valoración de"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title10",
+      "art-468",
+      "Artículo 468. Cláusulas de jurisdicción y arbitraje."
     ]
   ],
   "evapotranspiracion": [
@@ -24435,6 +24627,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title8",
       "art-85",
       "Artículo 85. Responsabilidad del transmitente y del lic"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-119",
+      "Artículo 119. Riesgos y saneamiento."
     ]
   ],
   "evidenciando": [
@@ -24505,6 +24703,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-1",
       "Artículo 1. De la responsabilidad civil."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title11",
+      "art-515",
+      "Artículo 515. Oposición al pago."
     ]
   ],
   "eventulaes": [

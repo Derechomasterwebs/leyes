@@ -15,6 +15,12 @@ window.BOE_SEARCH_SHARDS["gt"] = {
       "title1",
       "art-2",
       "Artículo 2. Obligación extraordinaria de almacenamiento"
+    ],
+    [
+      "BOE-A-2014-10059",
+      "title1",
+      "art-1",
+      "Artículo 1. Hibernación de la instalación."
     ]
   ]
 };

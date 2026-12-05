@@ -1401,6 +1401,24 @@ window.BOE_SEARCH_SHARDS["ah"] = {
       "title4",
       "art-8",
       "Artículo 8. Garantía financiera."
+    ],
+    [
+      "BOE-A-2014-10874",
+      "title3",
+      "art-15",
+      "Artículo 15. Funciones de la Presidencia del Consejo Ge"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title3",
+      "art-69",
+      "Artículo 69. Creación de un sistema nacional de obligac"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title3",
+      "art-72",
+      "Artículo 72. Fondo Nacional de Eficiencia Energética."
     ]
   ],
   "ahorradores": [
@@ -1426,6 +1444,12 @@ window.BOE_SEARCH_SHARDS["ah"] = {
   "ahorrado": [
     [
       "BOE-A-2014-10517",
+      "title3",
+      "art-75",
+      "Artículo 75. Obligaciones de aportación al Fondo Nacion"
+    ],
+    [
+      "BOE-A-2014-7064",
       "title3",
       "art-75",
       "Artículo 75. Obligaciones de aportación al Fondo Nacion"

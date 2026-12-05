@@ -3289,6 +3289,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-4",
       "Artículo 4. Modificación de la Ley 35/2006, de 28 de no"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title4",
+      "art-114",
+      "Artículo 114. Modificación de la Ley 56/2003, de 16 de "
     ]
   ],
   "identificara": [
@@ -13423,6 +13429,30 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-6",
       "Artículo 6. Declaraciones obligatorias de entregas y ve"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-66",
+      "Artículo 66. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2014-8495",
+      "title4",
+      "art-22",
+      "Artículo 22. Inspección e información."
+    ],
+    [
+      "BOE-A-2014-7684",
+      "title1",
+      "art-2",
+      "Artículo 2. Declaraciones médicas de baja y de confirma"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title4",
+      "art-111",
+      "Artículo 111. Creación de un fichero de datos de caráct"
     ]
   ],
   "ideas": [
@@ -14393,6 +14423,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title5",
       "art-36",
       "Artículo 36. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title4",
+      "art-99",
+      "Artículo 99. Lista única de demanda."
     ]
   ],
   "idoneos": [
@@ -14947,6 +14983,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title2",
+      "art-30",
+      "Artículo 30. Inspecciones del exterior de la obra viva."
     ]
   ],
   "identica": [
@@ -16385,6 +16427,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-hipotecaria-en-su-re",
       "Artículo primero. Modificación de la Ley Hipotecaria en"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title3",
+      "art-35",
+      "Artículo 35. Descripción registral de las fincas que in"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title3",
+      "art-74",
+      "Artículo 74. Dotación económica del Fondo Nacional de E"
     ]
   ],
   "identificativa": [
@@ -16777,6 +16831,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
       "Artículo primero. Modificación de la Ley Orgánica 1/199"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title4",
+      "art-95",
+      "Artículo 95. Conjunto de datos."
     ]
   ],
   "idoneo": [
@@ -17223,6 +17283,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-24",
       "Artículo 24. Códigos de actividades."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title10",
+      "art-482",
+      "Artículo 482. Plazo y contenido de la notificación."
     ]
   ],
   "ideologicas": [
@@ -17839,6 +17905,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title7",
       "art-104",
       "Artículo 104. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title7",
+      "art-92",
+      "Artículo 92. Subvenciones a las Entidades locales por s"
     ]
   ],
   "idoneas": [
@@ -20193,6 +20265,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title4",
+      "art-95",
+      "Artículo 95. Conjunto de datos."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title4",
+      "art-106",
+      "Artículo 106. Medidas y acciones."
     ]
   ],
   "idea": [
@@ -20291,6 +20375,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
       "Artículo único. Modificación de la Ley de Enjuiciamient"
+    ],
+    [
+      "BOE-A-2014-7575",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligación de comunicación anual de las EAP"
     ]
   ],
   "identidades": [
@@ -21083,6 +21173,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-2",
       "Artículo 2. Procedimiento."
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title11",
+      "art-202",
+      "Artículo 202. Emisión de una orden europea de investiga"
+    ],
+    [
+      "BOE-A-2014-8061",
+      "title1",
+      "art-7",
+      "Artículo 7. Diseño y personalización gráfica."
     ]
   ],
   "identificables": [
@@ -21651,6 +21753,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title7",
+      "art-92",
+      "Artículo 92. Subvenciones a las Entidades locales por s"
     ]
   ],
   "idoneamente": [
@@ -22531,6 +22639,36 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-5",
       "Artículo 5. Tramitación del Documento Único Electrónico"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-2014-8887",
+      "title1",
+      "art-2",
+      "Artículo 2. Aspectos básicos del modelo."
+    ],
+    [
+      "BOE-A-2014-8133",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación de la Central de Información econó"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-29",
+      "Artículo 29. Contenido del Documento de Regulación Aero"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-31",
+      "Artículo 31. Supervisión y seguimiento del Documento de"
     ]
   ],
   "identifica": [
@@ -22893,6 +23031,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title8",
       "art-8-4",
       "Artículo 8. Identificación de precintos."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-60",
+      "Artículo 60. Naturaleza e identificación del buque."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-249",
+      "Artículo 249. Firma del conocimiento de embarque."
     ]
   ],
   "identificandose": [
@@ -23223,6 +23373,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title11",
+      "art-192",
+      "Artículo 192. Comunicación con la autoridad de ejecució"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title11",
+      "art-206",
+      "Artículo 206. Ejecución de las medidas de investigación"
     ]
   ],
   "ideales": [
@@ -23503,6 +23665,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-13359",
+      "title3",
+      "art-12",
+      "Artículo 12. Reparación o modificación de instrumentos "
     ]
   ],
   "identification": [
@@ -24169,6 +24337,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title8",
       "art-9-4",
       "Artículo 9. Modelos y tipologías de los precintos."
+    ],
+    [
+      "BOE-A-2014-13359",
+      "title6",
+      "art-22",
+      "Artículo 22. Clasificación de las infracciones."
     ]
   ],
   "idem": [
@@ -24183,6 +24357,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title6",
       "art-409",
       "Artículo 409."
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title2",
+      "art-32",
+      "Artículo 32. Motivos generales para la denegación del r"
     ]
   ],
   "ido": [
@@ -24519,6 +24699,14 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-7",
       "Artículo 7. Requisitos y obligaciones de sanidad animal"
+    ]
+  ],
+  "ids": [
+    [
+      "BOE-A-2014-10572",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ]
 };

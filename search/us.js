@@ -1997,6 +1997,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
       "Artículo único. Modificación de la Ley 58/2003, de 17 d"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-290",
+      "Artículo 290. Estado de navegabilidad."
     ]
   ],
   "uso": [
@@ -4951,6 +4957,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-66",
+      "Artículo 66. Tasa por reserva del dominio público radio"
     ]
   ],
   "usados": [
@@ -5835,6 +5847,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title4",
       "art-25",
       "Artículo 25. Obligaciones de registro documental."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title5",
+      "art-52",
+      "Artículo 52. Importe de los Avales del Estado."
+    ],
+    [
+      "BOE-A-2014-13248",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-19-1994-de-6-de-julio-",
+      "Artículo único. Modificación de la Ley 19/1994, de 6 de"
     ]
   ],
   "usuario": [
@@ -7957,6 +7981,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
       "Artículo único. Modificación de la Ley de Enjuiciamient"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-231",
+      "Artículo 231. Embarque clandestino."
     ]
   ],
   "usarlos": [
@@ -9589,6 +9619,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title9",
       "art-61",
       "Artículo 61. Recursos económicos del Colegio."
+    ],
+    [
+      "BOE-A-2014-10874",
+      "title3",
+      "art-15",
+      "Artículo 15. Funciones de la Presidencia del Consejo Ge"
     ]
   ],
   "usan": [
@@ -10087,6 +10123,30 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-17-2001-de-7-de-dici",
       "Artículo primero. Modificación de la Ley 17/2001, de 7 "
+    ],
+    [
+      "BOE-A-2014-8495",
+      "title2",
+      "art-9",
+      "Artículo 9. Cuantificación de las ayudas."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-217",
+      "Artículo 217. Muelle o lugar de carga."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-229",
+      "Artículo 229. Presentación de las mercancías para su em"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-239",
+      "Artículo 239. Cómputo del plazo de plancha."
     ]
   ],
   "usura": [
@@ -10279,6 +10339,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title5",
       "art-36",
       "Artículo 36. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-188",
+      "Artículo 188. Concepto."
     ]
   ],
   "usa": [
@@ -10377,6 +10443,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title4",
       "art-14",
       "Artículo 14. Clasificación de combustibles."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-35",
+      "Artículo 35. Información suministrada."
     ]
   ],
   "usara": [
@@ -10739,6 +10811,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title3",
       "art-56",
       "Artículo 56. Ejercicio de la potestad de recuperación."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title7",
+      "art-218",
+      "Artículo 218. Desahucio administrativo."
     ]
   ],
   "usarlas": [
@@ -11079,6 +11157,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title3",
       "art-47",
       "Artículo 47. Calificación de las infracciones."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title3",
+      "art-16",
+      "Artículo 16. Procedimiento de recuperación posesoria de"
     ]
   ],
   "usurpados": [
@@ -11101,6 +11185,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title3",
       "art-36",
       "Artículo 36."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-60",
+      "Artículo 60. Utilización del dominio público marítimo-t"
     ]
   ],
   "usuj": [

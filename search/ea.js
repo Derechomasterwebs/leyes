@@ -23,6 +23,36 @@ window.BOE_SEARCH_SHARDS["ea"] = {
       "title2",
       "art-2",
       "Artículo 2. Registros oficiales."
+    ],
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-39",
+      "Artículo 39. Hecho imponible."
+    ],
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-44",
+      "Artículo 44. Hecho imponible."
+    ],
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-55",
+      "Artículo 55. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-56",
+      "Artículo 56. Bases imponibles, tipos de gravamen y cuot"
+    ],
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-60",
+      "Artículo 60. Sujeto pasivo."
     ]
   ],
   "early": [
@@ -73,6 +103,42 @@ window.BOE_SEARCH_SHARDS["ea"] = {
       "title1",
       "art-8",
       "Artículo 8. Concesión, instrucción y pago."
+    ],
+    [
+      "BOE-A-2014-7575",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito del reconocimiento."
+    ],
+    [
+      "BOE-A-2014-7575",
+      "title2",
+      "art-3",
+      "Artículo 3. Solicitud de reconocimiento como EAP."
+    ],
+    [
+      "BOE-A-2014-7575",
+      "title2",
+      "art-5",
+      "Artículo 5. Procedimiento de reconocimiento."
+    ],
+    [
+      "BOE-A-2014-7575",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligación de comunicación anual de las EAP"
+    ],
+    [
+      "BOE-A-2014-7575",
+      "title3",
+      "art-7",
+      "Artículo 7. Funcionamiento del Registro Nacional de Ent"
+    ],
+    [
+      "BOE-A-2014-7575",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación de las condiciones y cancelaci"
     ]
   ],
   "easa": [
@@ -201,6 +267,14 @@ window.BOE_SEARCH_SHARDS["ea"] = {
       "title3",
       "art-15",
       "Artículo 15. Cambios en la prestación del servicio, el "
+    ]
+  ],
+  "eafi": [
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-41",
+      "Artículo 41. Cuotas."
     ]
   ]
 };

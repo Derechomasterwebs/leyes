@@ -5249,6 +5249,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación del título IV de la Ley 34/199"
+    ],
+    [
+      "BOE-A-2014-12561",
+      "title3",
+      "art-20",
+      "Artículo 20. Reclamaciones y responsabilidad patrimonia"
+    ],
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-66",
+      "Artículo 66. Bases imponibles, tipos de gravamen y cuot"
     ]
   ],
   "llevarse": [
@@ -8089,6 +8101,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-24",
       "Artículo 24. Competencias del Tesorero."
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title5",
+      "art-100",
+      "Artículo 100. Devolución de la resolución de libertad v"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title11",
+      "art-217",
+      "Artículo 217. Ejecución de una orden europea de investi"
     ]
   ],
   "llevan": [
@@ -8769,6 +8793,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title6",
       "art-28",
       "Artículo 28. Estructuras paritarias sectoriales."
+    ],
+    [
+      "BOE-A-2014-12561",
+      "title3",
+      "art-14",
+      "Artículo 14. Requisitos."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title4",
+      "art-167",
+      "Artículo 167. Obligaciones de los armadores."
     ]
   ],
   "llamamiento": [
@@ -9997,6 +10033,36 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
       "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title2",
+      "art-14",
+      "Artículo 14. Gastos."
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title2",
+      "art-25",
+      "Artículo 25. Gastos."
+    ],
+    [
+      "BOE-A-2014-9484",
+      "title1",
+      "art-5",
+      "Artículo 5. Competencias de la Agencia Estatal de Segur"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title9",
+      "art-424",
+      "Artículo 424. Efectos de la inexactitud o reticencia."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title9",
+      "art-442",
+      "Artículo 442. Prórroga de la cobertura en el seguro por"
     ]
   ],
   "llevadas": [
@@ -12115,6 +12181,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title9",
       "art-79",
       "Artículo 79. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-170",
+      "Artículo 170. Vencimiento del plazo del título de otorg"
     ]
   ],
   "llegasen": [
@@ -12171,6 +12243,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-50",
       "Artículo 50. Bienes y derechos aptos para la inversión "
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title11",
+      "art-506",
+      "Artículo 506. Objeto del expediente y legitimación."
     ]
   ],
   "llevanza": [
@@ -13833,6 +13911,48 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title8",
       "art-43",
       "Artículo 43. Financiación en materia de RAEE domésticos"
+    ],
+    [
+      "BOE-A-2014-12101",
+      "title3",
+      "art-15",
+      "Artículo 15. Obligaciones de la entidad promotora de la"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title11",
+      "art-220",
+      "Artículo 220. Ejecución de una orden europea de investi"
+    ],
+    [
+      "BOE-A-2014-8494",
+      "title1",
+      "art-13-ter",
+      "Artículo 13 ter. Obligaciones vinculadas al Plan de Rec"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title4",
+      "art-176",
+      "Artículo 176. Condición de autoridad pública."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title4",
+      "art-180",
+      "Artículo 180. Destino de los cadáveres."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-240",
+      "Artículo 240. Inicio del cómputo de plancha."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-34",
+      "Artículo 34. Establecimiento de las tarifas aeroportuar"
     ]
   ],
   "llevaron": [
@@ -14413,6 +14533,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title8",
       "art-43",
       "Artículo 43. Financiación en materia de RAEE domésticos"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-305",
+      "Artículo 305. Remolque de fortuna."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title10",
+      "art-482",
+      "Artículo 482. Plazo y contenido de la notificación."
     ]
   ],
   "llegaren": [
@@ -14651,6 +14783,24 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "articulo-sexto-modificacion-del-texto-refundido-de-la-ley-de",
       "Artículo sexto. Modificación del Texto Refundido de la "
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title2",
+      "art-14",
+      "Artículo 14. Gastos."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title2",
+      "art-16",
+      "Artículo 16. Atraque, amarre y fondeo de buques inactiv"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title10",
+      "art-471",
+      "Artículo 471. Competencia."
     ]
   ],
   "llengua": [
@@ -15311,6 +15461,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
       "Artículo único. Modificación de la Ley de Enjuiciamient"
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title1",
+      "art-8",
+      "Artículo 8. Personal de radiocomunicaciones y servicios"
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title2",
+      "art-32",
+      "Artículo 32. Reconocimiento de las instalaciones radioe"
     ]
   ],
   "llamamientos": [
@@ -15993,6 +16155,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-32",
       "Artículo 32. Acciones ordinarias o aportaciones al capi"
+    ],
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-66",
+      "Artículo 66. Bases imponibles, tipos de gravamen y cuot"
     ]
   ],
   "llamados": [
@@ -16925,6 +17093,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
       "Artículo único. Modificación de la Ley de Enjuiciamient"
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title2",
+      "art-36",
+      "Artículo 36. Certificado de conformidad y certificado d"
     ]
   ],
   "llamaran": [
@@ -17171,6 +17345,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title7",
       "art-64",
       "Artículo 64. Facultades administrativas generales."
+    ],
+    [
+      "BOE-A-2014-8276",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligaciones de los titulares de las autori"
     ]
   ],
   "llevare": [
@@ -18205,6 +18385,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-18",
       "Artículo 18. Protección de datos."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title3",
+      "art-63",
+      "Artículo 63. Determinación de la retribución de la acti"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title3",
+      "art-64",
+      "Artículo 64. Determinación de la retribución de las act"
     ]
   ],
   "llano": [
@@ -19015,6 +19207,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-18",
       "Artículo 18. Catalogación de otras materias reglamentad"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-232",
+      "Artículo 232. Embarque de mercancías peligrosas."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title9",
+      "art-456",
+      "Artículo 456. Cláusula de almacén a almacén."
     ]
   ],
   "llubi": [
@@ -19417,6 +19621,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-6-2",
       "Artículo 6. Prescripciones de seguridad de la instalaci"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title11",
+      "art-517",
+      "Artículo 517. Requerimiento del tenedor desposeído."
     ]
   ],
   "lleida": [
@@ -19795,6 +20005,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title38",
       "art-10-10",
       "Artículo 10. Construcción y soluciones constructivas."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title3",
+      "art-27",
+      "Artículo 27. Revisión del deslinde."
     ]
   ],
   "llevandolas": [

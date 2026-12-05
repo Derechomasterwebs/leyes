@@ -8311,6 +8311,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title7",
       "art-53",
       "Artículo 53. Mecanismos de financiación y dotación pres"
+    ],
+    [
+      "BOE-A-2014-8495",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title2",
+      "art-20",
+      "Artículo 20. Excepciones al régimen general de la naveg"
     ]
   ],
   "citados": [
@@ -10963,6 +10975,42 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-36",
       "Artículo 36. Representación."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title7",
+      "art-92",
+      "Artículo 92. Subvenciones a las Entidades locales por s"
+    ],
+    [
+      "BOE-A-2014-9336",
+      "title1",
+      "art-3",
+      "Artículo 3. Valores mensuales de los consumos de refere"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-282",
+      "Artículo 282. Limitación de la responsabilidad por pérd"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-283",
+      "Artículo 283. Limitación de la responsabilidad por retr"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title3",
+      "art-62",
+      "Artículo 62. Retribución de las actividades reguladas d"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title3",
+      "art-75",
+      "Artículo 75. Obligaciones de aportación al Fondo Nacion"
     ]
   ],
   "cincuenta": [
@@ -16491,6 +16539,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-39",
       "Artículo 39. Comunicación de una violación de la seguri"
+    ],
+    [
+      "BOE-A-2014-7684",
+      "title1",
+      "art-8",
+      "Artículo 8. Seguimiento y control de la prestación econ"
     ]
   ],
   "ciclos": [
@@ -22073,6 +22127,48 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-37",
       "Artículo 37. Infracciones leves."
+    ],
+    [
+      "BOE-A-2014-13261",
+      "title1",
+      "art-6",
+      "Artículo 6. Mecanismo de transferencia de fondos entre "
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title3",
+      "art-29",
+      "Artículo 29. Terrenos en situación de regresión grave."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-112",
+      "Artículo 112. Revocación de autorizaciones y retirada d"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-163",
+      "Artículo 163. Extinción del derecho a la ocupación del "
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-188",
+      "Artículo 188. Concepto."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-27",
+      "Artículo 27. Modificación del Documento de Regulación A"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title3",
+      "art-76",
+      "Artículo 76. Seguro de responsabilidad civil por parte "
     ]
   ],
   "citara": [
@@ -22723,6 +22819,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title3",
+      "art-22",
+      "Artículo 22. Apeo del deslinde."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-170",
+      "Artículo 170. Vencimiento del plazo del título de otorg"
     ]
   ],
   "ciertas": [
@@ -23241,6 +23349,36 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-17",
       "Artículo 17. Obstáculos a la resolubilidad de entidades"
+    ],
+    [
+      "BOE-A-2014-13359",
+      "title5",
+      "art-17",
+      "Artículo 17. El Centro Español de Metrología."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-277",
+      "Artículo 277. Régimen de responsabilidad."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-282",
+      "Artículo 282. Limitación de la responsabilidad por pérd"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title6",
+      "art-334",
+      "Artículo 334. Limitación de la responsabilidad."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-339",
+      "Artículo 339. Régimen jurídico y concepto de abordaje."
     ]
   ],
   "circunscrita": [
@@ -23395,6 +23533,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-25",
       "Artículo 25. Evaluación externa del centro docente mili"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title3",
+      "art-60",
+      "Artículo 60. Retribución de las actividades reguladas."
     ]
   ],
   "citaciones": [
@@ -23997,6 +24141,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
       "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title6",
+      "art-110",
+      "Artículo 110. Ámbito de aplicación de la resolución sob"
     ]
   ],
   "ciencia": [
@@ -27103,6 +27253,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-6",
       "Artículo 6. Concesión de créditos extraordinarios y de "
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de la Ley 55/2007, de 28 de di"
     ]
   ],
   "cigarritos": [
@@ -27781,6 +27937,42 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2014-12101",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2014-12101",
+      "title3",
+      "art-10",
+      "Artículo 10. Parámetros que definen las circunscripcion"
+    ],
+    [
+      "BOE-A-2014-12101",
+      "title3",
+      "art-11",
+      "Artículo 11. Establecimiento de circunscripciones econó"
+    ],
+    [
+      "BOE-A-2014-12101",
+      "title3",
+      "art-14",
+      "Artículo 14. Extensión de normas en circunscripciones e"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title8",
+      "art-144",
+      "Artículo 144. Autoridades judiciales competentes en Esp"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title9",
+      "art-158",
+      "Artículo 158. Autoridades judiciales competentes en Esp"
     ]
   ],
   "circunscripcion": [
@@ -29219,6 +29411,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-33",
       "Artículo 33. La Comisión de ayudas a la producción de l"
+    ],
+    [
+      "BOE-A-2014-13248",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-19-1994-de-6-de-julio-",
+      "Artículo único. Modificación de la Ley 19/1994, de 6 de"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de la Ley 55/2007, de 28 de di"
     ]
   ],
   "circo": [
@@ -29549,6 +29753,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title9",
       "art-6-5",
       "Artículo 6. Certificado de conformidad."
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title11",
+      "art-216",
+      "Artículo 216. Ejecución de una orden europea de investi"
     ]
   ],
   "circular": [
@@ -31627,6 +31837,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title26",
       "art-15-6",
       "Artículo 15. Cimentaciones."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-110",
+      "Artículo 110. Actividades y ocupaciones sujetas a autor"
     ]
   ],
   "citacion": [
@@ -33091,6 +33307,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-30",
       "Artículo 30. Funciones."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title7",
+      "art-97",
+      "Artículo 97. Información a suministrar por las Corporac"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-152",
+      "Artículo 152. Tramitación de las solicitudes de autoriz"
     ]
   ],
   "cinematograficas": [
@@ -33669,6 +33897,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-32",
       "Artículo 32. La Comisión de Calificación."
+    ],
+    [
+      "BOE-A-2014-13248",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-19-1994-de-6-de-julio-",
+      "Artículo único. Modificación de la Ley 19/1994, de 6 de"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de la Ley 55/2007, de 28 de di"
     ]
   ],
   "ciegos": [
@@ -36905,6 +37145,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2014-13621",
+      "title1",
+      "art-5",
+      "Artículo 5. Obligaciones generales y responsabilidad."
+    ],
+    [
+      "BOE-A-2014-11713",
+      "title2",
+      "art-5",
+      "Artículo 5. Notas de condena relativas a españoles deri"
     ]
   ],
   "circos": [
@@ -38601,6 +38853,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-10",
       "Artículo 10. Información para los centros de preparació"
+    ],
+    [
+      "BOE-A-2014-8276",
+      "title1",
+      "art-9",
+      "Artículo 9. Formación a impartir, pruebas a realizar y "
     ]
   ],
   "circunstanciada": [
@@ -38849,6 +39107,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-17",
       "Artículo 17. Colaboración de la Inspección de Trabajo y"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title11",
+      "art-507",
+      "Artículo 507. Solicitud y emplazamiento a los interesad"
     ]
   ],
   "cincos": [
@@ -39243,6 +39507,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
       "Artículo único. Modificación de la Ley 21/2013, de 9 de"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-53",
+      "Artículo 53. Modificación de la Ley 21/2003, de 7 de ju"
     ]
   ],
   "cifrada": [
@@ -39481,6 +39751,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-75",
       "Artículo 75. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-66",
+      "Artículo 66. Tasa por reserva del dominio público radio"
     ]
   ],
   "cinematografia": [
@@ -39939,6 +40215,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-36",
       "Artículo 36. Procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de la Ley 55/2007, de 28 de di"
     ]
   ],
   "circunscriban": [
@@ -40441,6 +40723,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 24/2013, de 26 de di"
+    ],
+    [
+      "BOE-A-2014-8494",
+      "title1",
+      "art-5",
+      "Artículo 5. Actuaciones financiables."
     ]
   ],
   "circulen": [
@@ -42693,6 +42981,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-8",
       "Artículo 8. Agenda Electrónica Notarial."
+    ],
+    [
+      "BOE-A-2014-7684",
+      "title1",
+      "art-9",
+      "Artículo 9. Requerimientos a los trabajadores para reco"
     ]
   ],
   "cite": [
@@ -44487,6 +44781,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-2",
       "Artículo 2. Finalidad."
+    ],
+    [
+      "BOE-A-2014-12561",
+      "title2",
+      "art-5",
+      "Artículo 5. Tramitación de los procedimientos comunitar"
     ]
   ],
   "cin": [
@@ -45183,6 +45483,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-14",
       "Artículo 14. Base de datos central."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title9",
+      "art-418",
+      "Artículo 418. Exclusión de algunos riesgos."
     ]
   ],
   "ciemat": [
@@ -45215,6 +45521,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-52",
       "Artículo 52. Convocatoria extraordinaria para la integr"
+    ],
+    [
+      "BOE-A-2014-7290",
+      "title1",
+      "art-3",
+      "Artículo 3. Composición."
     ]
   ],
   "cie": [
@@ -45673,6 +45985,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-4",
       "Artículo 4. Beneficio atribuible a los establecimientos"
+    ],
+    [
+      "BOE-A-2014-8495",
+      "title1",
+      "art-3",
+      "Artículo 3. Carácter singular de las ayudas."
     ]
   ],
   "ciem": [
@@ -46307,6 +46625,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-18",
       "Artículo 18. Exhibiciones cinematográficas efectuadas p"
+    ],
+    [
+      "BOE-A-2014-13248",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-19-1994-de-6-de-julio-",
+      "Artículo único. Modificación de la Ley 19/1994, de 6 de"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de la Ley 55/2007, de 28 de di"
     ]
   ],
   "circunscritos": [
@@ -47341,6 +47671,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-78",
       "Artículo 78. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-69",
+      "Artículo 69. Coeficientes correctores de aplicación a l"
     ]
   ],
   "ciclico": [
@@ -48433,6 +48769,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-20",
       "Artículo 20. Justificación de las subvenciones."
+    ],
+    [
+      "BOE-A-2014-8494",
+      "title1",
+      "art-10",
+      "Artículo 10. Convenios marco de colaboración."
     ]
   ],
   "cianobacterias": [
@@ -50281,6 +50623,22 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-5",
       "Artículo 5. Amortización de Notarías."
+    ]
+  ],
+  "ciclones": [
+    [
+      "BOE-A-2014-13302",
+      "title3",
+      "art-7",
+      "Artículo 7. Riesgos extraordinarios."
+    ]
+  ],
+  "cicloidales": [
+    [
+      "BOE-A-2014-10572",
+      "title2",
+      "art-31",
+      "Artículo 31. Reconocimiento del sistema propulsivo."
     ]
   ]
 };

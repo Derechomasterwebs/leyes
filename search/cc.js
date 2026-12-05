@@ -229,6 +229,12 @@ window.BOE_SEARCH_SHARDS["cc"] = {
       "title1",
       "art-3",
       "Artículo 3. Financiación."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title7",
+      "art-100",
+      "Artículo 100. Liquidación definitiva de los recursos de"
     ]
   ],
   "cceguci": [

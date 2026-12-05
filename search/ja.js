@@ -667,6 +667,12 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-general-de-la-ley",
       "Artículo único. Modificación del Reglamento general de "
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title3",
+      "art-27",
+      "Artículo 27. Revisión del deslinde."
     ]
   ],
   "jazz": [
@@ -1207,6 +1213,12 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title2",
       "art-8",
       "Artículo 8. Responsable de protección de datos."
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title9",
+      "art-157",
+      "Artículo 157. Resoluciones de decomiso."
     ]
   ],
   "javier": [
@@ -1281,6 +1293,12 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title1",
       "art-5",
       "Artículo 5. Amortización de Notarías."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-67",
+      "Artículo 67. Tasa de aproximación."
     ]
   ],
   "jable": [

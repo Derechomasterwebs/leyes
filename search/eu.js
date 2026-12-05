@@ -4771,6 +4771,12 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title3",
       "art-14",
       "Artículo 14. Acreditación institucional de centros de u"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title3",
+      "art-68",
+      "Artículo 68. Modificación de la Ley 22/1973, de 21 de j"
     ]
   ],
   "eutanasia": [
@@ -5519,6 +5525,42 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title1",
+      "art-11",
+      "Artículo 11. De las limitaciones presupuestarias."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title5",
+      "art-52",
+      "Artículo 52. Importe de los Avales del Estado."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-65",
+      "Artículo 65. Tasas."
+    ],
+    [
+      "BOE-A-2014-7533",
+      "title2",
+      "art-12",
+      "Artículo 12. Límites de emisión de los bonos de interna"
+    ],
+    [
+      "BOE-A-2014-7533",
+      "title2",
+      "art-13",
+      "Artículo 13. Límites de emisión de las cédulas de inter"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title1",
+      "art-11",
+      "Artículo 11. Límites máximos a las tasas de intercambio"
     ]
   ],
   "europa": [
@@ -6319,6 +6361,24 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title1",
       "art-1",
       "Artículo 1. Concesión de la nacionalidad española por c"
+    ],
+    [
+      "BOE-A-2014-12561",
+      "title3",
+      "art-14",
+      "Artículo 14. Requisitos."
+    ],
+    [
+      "BOE-A-2014-12561",
+      "title3",
+      "art-16",
+      "Artículo 16. Obligaciones de los organismos independien"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title1",
+      "art-3",
+      "Artículo 3. Respeto a los derechos y libertades fundame"
     ]
   ],
   "euromediterranea": [
@@ -6737,6 +6797,12 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title1",
       "art-15",
       "Artículo 15. Rechazo de costes no subvencionables y rec"
+    ],
+    [
+      "BOE-A-2014-8494",
+      "title1",
+      "art-13-ter",
+      "Artículo 13 ter. Obligaciones vinculadas al Plan de Rec"
     ]
   ],
   "eurogrupo": [
@@ -6789,6 +6855,12 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title2",
       "art-19",
       "Artículo 19. Capital y fondos propios."
+    ],
+    [
+      "BOE-A-2014-8494",
+      "title1",
+      "art-10",
+      "Artículo 10. Convenios marco de colaboración."
     ]
   ],
   "eurosistema": [
@@ -7525,6 +7597,24 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title6",
       "art-82",
       "Artículo 82. Servicios especiales."
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title2",
+      "art-8",
+      "Artículo 8. Transmisión de órdenes y resoluciones para "
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title2",
+      "art-9",
+      "Artículo 9. Información obligatoria a Eurojust en relac"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title3",
+      "art-46",
+      "Artículo 46. Comunicación de incidencias al Ministerio "
     ]
   ],
   "euforgen": [

@@ -1,7 +1,7 @@
 // Catálogo maestro de legislación consolidada BOE.
 window.BOE_CATALOGO = {
-  "actualizado": "2026-12-05T14:36:59.074331+00:00",
-  "totalNormas": 1880,
+  "actualizado": "2026-12-05T14:56:58.346056+00:00",
+  "totalNormas": 1930,
   "meta": {},
   "normas": {
     "BOE-A-2014-318": {
@@ -238348,6 +238348,5522 @@ window.BOE_CATALOGO = {
           "slug": "art-18",
           "titulo": "Artículo 18. Asistencia jurídica.",
           "nota": "Ref. BOE-A-2015-2115 (vigencia 2015-03-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2015-2293": {
+      "idBoe": "BOE-A-2015-2293",
+      "titulo": "Real Decreto 126/2015, de 27 de febrero, por el que se aprueba la norma general relativa a la información alimentaria de los alimentos que se presenten sin envasar para la venta al consumidor final y a las colectividades, de los envasados en los lugares de venta a petición del comprador, y de los envasados por los titulares del comercio al por menor.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20150227",
+      "fechaPublicacion": "20150304",
+      "fechaActualizacionBoe": "20251219T183723Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20150305",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2015/02/27/126",
+      "indiceScript": "leyes/BOE-A-2015-2293/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 13,
+      "totalBloques": 7,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 13,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-objeto",
+          "titulo": "Artículo único. Objeto.",
+          "nota": "Ref. BOE-A-2015-2293 (vigencia 2015-03-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2015-2293 (vigencia 2015-03-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2015-2293 (vigencia 2015-03-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Definiciones.",
+          "nota": "Ref. BOE-A-2015-2293 (vigencia 2015-03-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Requisitos de la información alimentaria obligatoria.",
+          "nota": "Ref. BOE-A-2015-2293 (vigencia 2015-03-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Requisitos de la información alimentaria obligatoria.",
+          "nota": "Ref. BOE-A-2015-2293 (vigencia 2015-03-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Disponibilidad y colocación.",
+          "nota": "Redactado el apartado 5 conforme a la corrección de errores publicada en BOE núm. 87, de 11 de abril de 2015. Ref. BOE-A-2015-3904.",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Presentación.",
+          "nota": "Ref. BOE-A-2015-2293 (vigencia 2015-03-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Requisitos aplicables.",
+          "nota": "Ref. BOE-A-2015-2293 (vigencia 2015-03-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Disponibilidad de la información alimentaria obligatoria.",
+          "nota": "Ref. BOE-A-2015-2293 (vigencia 2015-03-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Lengua en la información alimentaria obligatoria.",
+          "nota": "Ref. BOE-A-2015-2293 (vigencia 2015-03-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Comunicación al operador de la información alimentaria obligatoria.",
+          "nota": "Ref. BOE-A-2015-2293 (vigencia 2015-03-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Conservación de la información alimentaria obligatoria.",
+          "nota": "Ref. BOE-A-2015-2293 (vigencia 2015-03-05)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2015-1158": {
+      "idBoe": "BOE-A-2015-1158",
+      "titulo": "Real Decreto 22/2015, de 23 de enero, por el que se establecen los requisitos de expedición del Suplemento Europeo a los títulos regulados en el Real Decreto 1393/2007, de 29 de octubre, por el que se establece la ordenación de las enseñanzas universitarias oficiales y se modifica el Real Decreto 1027/2011, de 15 de julio, por el que se establece el Marco Español de Cualificaciones para la Educación Superior.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20150123",
+      "fechaPublicacion": "20150207",
+      "fechaActualizacionBoe": "20251219T183717Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20150208",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2015/01/23/22",
+      "indiceScript": "leyes/BOE-A-2015-1158/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 6,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 6,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2015-1158 (vigencia 2015-02-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definición.",
+          "nota": "Ref. BOE-A-2015-1158 (vigencia 2015-02-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Expedición.",
+          "nota": "Ref. BOE-A-2015-1158 (vigencia 2015-02-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Contenido.",
+          "nota": "Ref. BOE-A-2015-1158 (vigencia 2015-02-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Soporte documental y personalización.",
+          "nota": "Ref. BOE-A-2015-1158 (vigencia 2015-02-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Formato electrónico.",
+          "nota": "Ref. BOE-A-2015-1158 (vigencia 2015-02-08)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2015-1159": {
+      "idBoe": "BOE-A-2015-1159",
+      "titulo": "Real Decreto 64/2015, de 6 de febrero, por el que se desarrolla parcialmente la Ley 12/2013, de 2 de agosto, de medidas para mejorar el funcionamiento de la cadena alimentaria, y se modifica el Reglamento de la Ley 38/1994, de 30 de diciembre, reguladora de las organizaciones interprofesionales agroalimentarias, aprobado por Real Decreto 705/1997, de 16 de mayo.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20150206",
+      "fechaPublicacion": "20150207",
+      "fechaActualizacionBoe": "20251219T183717Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20150208",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2015/02/06/64",
+      "indiceScript": "leyes/BOE-A-2015-1159/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 19,
+      "totalBloques": 4,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 19,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2015-1159 (vigencia 2015-02-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Requisitos y procedimiento.",
+          "nota": "Ref. BOE-A-2015-1159 (vigencia 2015-02-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Principios generales del Registro Estatal de Buenas Prácticas Mercantiles de la Contratación Alimentaria.",
+          "nota": "Ref. BOE-A-2015-1159 (vigencia 2015-02-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Sujetos y actos sujetos a inscripción.",
+          "nota": "Ref. BOE-A-2015-1159 (vigencia 2015-02-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Procedimiento de inscripción.",
+          "nota": "Ref. BOE-A-2015-1159 (vigencia 2015-02-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Contenido de la inscripción.",
+          "nota": "Ref. BOE-A-2015-1159 (vigencia 2015-02-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Consecuencias de la inscripción.",
+          "nota": "Ref. BOE-A-2015-1159 (vigencia 2015-02-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Procedimiento de cancelación.",
+          "nota": "Ref. BOE-A-2015-1159 (vigencia 2015-02-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Publicidad del Registro.",
+          "nota": "Ref. BOE-A-2015-1159 (vigencia 2015-02-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Funcionamiento.",
+          "nota": "Ref. BOE-A-2015-1159 (vigencia 2015-02-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. El Pleno del Observatorio de la Cadena Alimentaria.",
+          "nota": "Se modifica el cuarto guión del apartado 1.c) por la disposición final 10 de la Ley 1/2025, de 1 de abril. Ref. BOE-A-2025-6597#df-10",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Comisión Ejecutiva del Observatorio de la Cadena Alimentaria.",
+          "nota": "Ref. BOE-A-2015-1159 (vigencia 2015-02-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Financiación.",
+          "nota": "Ref. BOE-A-2015-1159 (vigencia 2015-02-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Fines.",
+          "nota": "Ref. BOE-A-2015-1159 (vigencia 2015-02-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Naturaleza.",
+          "nota": "Ref. BOE-A-2015-1159 (vigencia 2015-02-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Funcionamiento de la Red de Laboratorios Agroalimentarios de control de la calidad comercial en origen.",
+          "nota": "Ref. BOE-A-2015-1159 (vigencia 2015-02-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Medios y gastos de mantenimiento.",
+          "nota": "Ref. BOE-A-2015-1159 (vigencia 2015-02-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Designación y comunicación de los laboratorios que realizan el control oficial de la calidad comercial en origen de los productos agroalimentarios y medios de producción agraria.",
+          "nota": "Ref. BOE-A-2015-1159 (vigencia 2015-02-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Mesa de coordinación de laboratorios agroalimentarios.",
+          "nota": "Ref. BOE-A-2015-1159 (vigencia 2015-02-08)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2015-850": {
+      "idBoe": "BOE-A-2015-850",
+      "titulo": "Real Decreto 23/2015, de 23 de enero, por el que se adoptan las medidas necesarias para la aplicación efectiva del Reglamento (CE) n.º 1082/2006 del Parlamento Europeo y del Consejo, de 5 de julio de 2006, sobre la Agrupación Europea de Cooperación Territorial (AECT), modificado por el Reglamento (UE) n.º 1302/2013 del Parlamento Europeo y del Consejo, de 17 de diciembre de 2013, en lo que se refiere a la clarificación, a la simplificación y a la mejora de la creación y el funcionamiento de tales agrupaciones.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20150123",
+      "fechaPublicacion": "20150131",
+      "fechaActualizacionBoe": "20251219T183714Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20150201",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2015/01/23/23",
+      "indiceScript": "leyes/BOE-A-2015-850/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 14,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 14,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2015-850 (vigencia 2015-02-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Naturaleza.",
+          "nota": "Ref. BOE-A-2015-850 (vigencia 2015-02-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Sujetos.",
+          "nota": "Ref. BOE-A-2015-850 (vigencia 2015-02-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Presentación de la solicitud.",
+          "nota": "Ref. BOE-A-2015-850 (vigencia 2015-02-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Informes.",
+          "nota": "Ref. BOE-A-2015-850 (vigencia 2015-02-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Intercambio de información.",
+          "nota": "Ref. BOE-A-2015-850 (vigencia 2015-02-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Resolución.",
+          "nota": "Ref. BOE-A-2015-850 (vigencia 2015-02-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Registro de AECT.",
+          "nota": "Ref. BOE-A-2015-850 (vigencia 2015-02-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Modificación del convenio y de los estatutos.",
+          "nota": "Ref. BOE-A-2015-850 (vigencia 2015-02-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Publicación.",
+          "nota": "Redactado conforme a la corrección de errores publicada en el BOE núm. 45, de 21 de febrero de 2015. Ref. BOE-A-2015-1763.",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Control de la gestión de fondos públicos.",
+          "nota": "Ref. BOE-A-2015-850 (vigencia 2015-02-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Supervisión de la actividad de la AECT.",
+          "nota": "Ref. BOE-A-2015-850 (vigencia 2015-02-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Disolución.",
+          "nota": "Ref. BOE-A-2015-850 (vigencia 2015-02-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Fin de la vía administrativa.",
+          "nota": "Ref. BOE-A-2015-850 (vigencia 2015-02-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2014-13517": {
+      "idBoe": "BOE-A-2014-13517",
+      "titulo": "Ley 34/2014, de 26 de diciembre, de medidas en materia de liquidación e ingreso de cuotas de la Seguridad Social.",
+      "rango": "Ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20141226",
+      "fechaPublicacion": "20141227",
+      "fechaActualizacionBoe": "20251219T181325Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20141228",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/l/2014/12/26/34",
+      "indiceScript": "leyes/BOE-A-2014-13517/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 3,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 3,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Modificación del texto refundido de la Ley General de la Seguridad Social, aprobado por el Real Decreto Legislativo 1/1994, de 20 de junio.",
+          "nota": "Ref. BOE-A-2014-13517 (vigencia 2014-12-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Modificación del texto refundido de la Ley sobre infracciones y sanciones en el orden social, aprobado por el Real Decreto Legislativo 5/2000, de 4 de agosto.",
+          "nota": "Ref. BOE-A-2014-13517 (vigencia 2014-12-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Modificación del texto refundido de las Leyes 116/1969, de 30 de diciembre, y 24/1972, de 21 de junio, por el que se regula el Régimen Especial de la Seguridad Social de los Trabajadores del Mar, aprobado por el Decreto 2864/1974, de 30 de agosto.",
+          "nota": "Ref. BOE-A-2014-13517 (vigencia 2014-12-28)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2014-13681": {
+      "idBoe": "BOE-A-2014-13681",
+      "titulo": "Real Decreto 1053/2014, de 12 de diciembre, por el que se aprueba una nueva Instrucción Técnica Complementaria (ITC) BT 52 \"Instalaciones con fines especiales. Infraestructura para la recarga de vehículos eléctricos\", del Reglamento electrotécnico para baja tensión, aprobado por Real Decreto 842/2002, de 2 de agosto, y se modifican otras instrucciones técnicas complementarias del mismo.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20141212",
+      "fechaPublicacion": "20141231",
+      "fechaActualizacionBoe": "20251219T181325Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20150630",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2014/12/12/1053",
+      "indiceScript": "leyes/BOE-A-2014-13681/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 1,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 1,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-aprobacion-de-la-instruccion-tecnica-compleme",
+          "titulo": "Artículo único. Aprobación de la Instrucción técnica complementaria (ITC) BT-52, «Instalaciones con fines especiales. Infraestructura para la recarga de vehículos eléctricos», del Reglamento electrotécnico para baja tensión.",
+          "nota": "Ref. BOE-A-2014-13681 (vigencia 2015-06-30)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2014-13620": {
+      "idBoe": "BOE-A-2014-13620",
+      "titulo": "Real Decreto 992/2014, de 28 de noviembre, por el que se califica como Centro de Referencia Nacional al Centro de Tecnología del Espectáculo, perteneciente al Instituto Nacional de las Artes Escénicas y de la Música, en el área profesional Espectáculos en vivo de la familia profesional Imagen y sonido, en el ámbito de la formación profesional.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20141128",
+      "fechaPublicacion": "20141230",
+      "fechaActualizacionBoe": "20251219T181323Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20141231",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2014/11/28/992",
+      "indiceScript": "leyes/BOE-A-2014-13620/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 2,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 2,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Calificación del Centro de Referencia Nacional.",
+          "nota": "Ref. BOE-A-2014-13620 (vigencia 2014-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Régimen jurídico de la calificación.",
+          "nota": "Ref. BOE-A-2014-13620 (vigencia 2014-12-31)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2014-13621": {
+      "idBoe": "BOE-A-2014-13621",
+      "titulo": "Real Decreto 993/2014, de 28 de noviembre, por el que se establece el procedimiento y los requisitos de la certificación veterinaria oficial para la exportación.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20141128",
+      "fechaPublicacion": "20141230",
+      "fechaActualizacionBoe": "20251219T181323Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20141231",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2014/11/28/993",
+      "indiceScript": "leyes/BOE-A-2014-13621/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 19,
+      "totalBloques": 4,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 19,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y finalidad.",
+          "nota": "Ref. BOE-A-2014-13621 (vigencia 2014-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2014-13621 (vigencia 2014-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Definiciones.",
+          "nota": "Ref. BOE-A-2014-13621 (vigencia 2014-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Coordinación.",
+          "nota": "Se modifica la letra a) del apartado 3 por la disposición final 1 del Real Decreto 697/2022, de 23 de agosto. Ref. BOE-A-2022-14059#df",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Obligaciones generales y responsabilidad.",
+          "nota": "Ref. BOE-A-2014-13621 (vigencia 2014-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Tipos de certificados y requisitos de exportación.",
+          "nota": "Ref. BOE-A-2014-13621 (vigencia 2014-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Solicitud de emisión del certificado veterinario de exportación.",
+          "nota": "Ref. BOE-A-2014-13621 (vigencia 2014-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Acreditación de los requisitos exigidos en el certificado veterinario de exportación.",
+          "nota": "Ref. BOE-A-2014-13621 (vigencia 2014-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Actuaciones de los Servicios de Inspección Veterinaria en Frontera.",
+          "nota": "Ref. BOE-A-2014-13621 (vigencia 2014-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Emisión de certificados veterinarios de exportación y de precertificados.",
+          "nota": "Ref. BOE-A-2014-13621 (vigencia 2014-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Listas de establecimientos.",
+          "nota": "Ref. BOE-A-2014-13621 (vigencia 2014-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Sistema auditado de autocontroles.",
+          "nota": "Ref. BOE-A-2014-13621 (vigencia 2014-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Obligaciones de los establecimientos.",
+          "nota": "Ref. BOE-A-2014-13621 (vigencia 2014-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Organismos independientes de control.",
+          "nota": "Ref. BOE-A-2014-13621 (vigencia 2014-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Programa de control de partidas.",
+          "nota": "Ref. BOE-A-2014-13621 (vigencia 2014-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Programas específicos de verificación o control.",
+          "nota": "Ref. BOE-A-2014-13621 (vigencia 2014-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Registros.",
+          "nota": "Ref. BOE-A-2014-13621 (vigencia 2014-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Medidas cautelares.",
+          "nota": "Ref. BOE-A-2014-13621 (vigencia 2014-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Régimen sancionador.",
+          "nota": "Ref. BOE-A-2014-13621 (vigencia 2014-12-31)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2014-13612": {
+      "idBoe": "BOE-A-2014-13612",
+      "titulo": "Ley 36/2014, de 26 de diciembre, de Presupuestos Generales del Estado para el año 2015.",
+      "rango": "Ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20141226",
+      "fechaPublicacion": "20141230",
+      "fechaActualizacionBoe": "20251219T181322Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20150101",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/l/2014/12/26/36",
+      "indiceScript": "leyes/BOE-A-2014-13612/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 104,
+      "totalBloques": 8,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 104,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Ámbito de los Presupuestos Generales del Estado.",
+          "nota": "Ref. BOE-A-2014-13612 (vigencia 2015-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. De la aprobación de los estados de gastos e ingresos de los Entes referidos en las letras a) a e) del artículo 1 de la presente Ley.",
+          "nota": "Ref. BOE-A-2014-13612 (vigencia 2015-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. De los beneficios fiscales.",
+          "nota": "Ref. BOE-A-2014-13612 (vigencia 2015-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. De la financiación de los créditos aprobados en el artículo 2 de la presente Ley.",
+          "nota": "Ref. BOE-A-2014-13612 (vigencia 2015-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. De los presupuestos de los Entes referidos en las letras f), g), h), i) y j) del artículo 1 de esta Ley.",
+          "nota": "Ref. BOE-A-2014-13612 (vigencia 2015-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Presupuesto del Banco de España.",
+          "nota": "Ref. BOE-A-2014-13612 (vigencia 2015-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Presupuesto de los Consorcios de la Disposición adicional novena de la Ley 47/2003, de 26 de noviembre, General Presupuestaria.",
+          "nota": "Ref. BOE-A-2014-13612 (vigencia 2015-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Principios generales.",
+          "nota": "Ref. BOE-A-2014-13612 (vigencia 2015-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Créditos vinculantes.",
+          "nota": "Ref. BOE-A-2014-13612 (vigencia 2015-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Competencias específicas en materia de modificaciones presupuestarias.",
+          "nota": "Ref. BOE-A-2014-13612 (vigencia 2015-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. De las limitaciones presupuestarias.",
+          "nota": "Ref. BOE-A-2014-13612 (vigencia 2015-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. De las ampliaciones e incorporaciones de crédito.",
+          "nota": "Ref. BOE-A-2014-13612 (vigencia 2015-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. De la Seguridad Social.",
+          "nota": "Ref. BOE-A-2014-13612 (vigencia 2015-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Información a las Cortes Generales en materia de inversión y gasto público.",
+          "nota": "Ref. BOE-A-2014-13612 (vigencia 2015-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Módulo económico de distribución de fondos públicos para sostenimiento de centros concertados.",
+          "nota": "Ref. BOE-A-2014-13612 (vigencia 2015-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Autorización de los costes de personal de la Universidad Nacional de Educación a Distancia (UNED).",
+          "nota": "Ref. BOE-A-2014-13612 (vigencia 2015-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Competencias específicas en materia de modificaciones presupuestarias del Instituto Nacional de Gestión Sanitaria y del Instituto de Mayores y Servicios Sociales.",
+          "nota": "Ref. BOE-A-2014-13612 (vigencia 2015-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Aplicación de remanentes de Tesorería en el Presupuesto del Instituto de Mayores y Servicios Sociales.",
+          "nota": "Ref. BOE-A-2014-13612 (vigencia 2015-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Agencia Estatal de Administración Tributaria.",
+          "nota": "Ref. BOE-A-2014-13612 (vigencia 2015-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Bases y coordinación de la planificación general de la actividad económica en materia de gastos de personal al servicio del sector público.",
+          "nota": "Ref. BOE-A-2014-13612 (vigencia 2015-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Oferta de Empleo Público u otro instrumento similar de gestión de la provisión de necesidades de personal.",
+          "nota": "Ref. BOE-A-2014-13612 (vigencia 2015-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Retribuciones de los Altos Cargos del Gobierno de la Nación, de sus Órganos consultivos, de la Administración General del Estado y otro personal directivo.",
+          "nota": "Ref. BOE-A-2014-13612 (vigencia 2015-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Retribuciones de los miembros del Consejo General del Poder Judicial, del Tribunal Constitucional y del Tribunal de Cuentas.",
+          "nota": "Ref. BOE-A-2014-13612 (vigencia 2015-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Retribuciones de los funcionarios del Estado incluidos en el ámbito de aplicación de la Ley 30/1984, de 2 de agosto, de Medidas para la Reforma de la Función Pública, en los términos de la Disposición final cuarta de la Ley 7/2007, de 12 de abril, del Estatuto Básico del Empleado Público.",
+          "nota": "Ref. BOE-A-2014-13612 (vigencia 2015-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Personal laboral del sector público estatal.",
+          "nota": "Ref. BOE-A-2014-13612 (vigencia 2015-01-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2014-13261": {
+      "idBoe": "BOE-A-2014-13261",
+      "titulo": "Real Decreto 1080/2014, de 19 de diciembre, por el que se establece el régimen de coordinación de las autoridades de gestión de los programas de desarrollo rural para el período 2014-2020.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20141219",
+      "fechaPublicacion": "20141220",
+      "fechaActualizacionBoe": "20251219T181318Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20141221",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2014/12/19/1080",
+      "indiceScript": "leyes/BOE-A-2014-13261/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 12,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 12,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2014-13261 (vigencia 2014-12-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2014-13261 (vigencia 2014-12-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Contenido del marco nacional de desarrollo rural y de los programas de desarrollo rural.",
+          "nota": "Ref. BOE-A-2014-13261 (vigencia 2014-12-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Aprobación del marco nacional de desarrollo rural.",
+          "nota": "Ref. BOE-A-2014-13261 (vigencia 2014-12-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Operaciones que afecten a dos o más comunidades autónomas.",
+          "nota": "Ref. BOE-A-2014-13261 (vigencia 2014-12-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Mecanismo de transferencia de fondos entre programas.",
+          "nota": "Ref. BOE-A-2014-13261 (vigencia 2014-12-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Autoridad de gestión del programa nacional.",
+          "nota": "Ref. BOE-A-2014-13261 (vigencia 2014-12-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Organismo de coordinación de autoridades de gestión.",
+          "nota": "Ref. BOE-A-2014-13261 (vigencia 2014-12-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Funciones del Organismo de coordinación de las autoridades de gestión.",
+          "nota": "Ref. BOE-A-2014-13261 (vigencia 2014-12-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Comité Nacional de Seguimiento.",
+          "nota": "Ref. BOE-A-2014-13261 (vigencia 2014-12-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Comité de coordinación de las autoridades de gestión.",
+          "nota": "Ref. BOE-A-2014-13261 (vigencia 2014-12-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Comunicación de la información.",
+          "nota": "Ref. BOE-A-2014-13261 (vigencia 2014-12-21)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2014-13302": {
+      "idBoe": "BOE-A-2014-13302",
+      "titulo": "Real Decreto 1006/2014, de 5 de diciembre, por el que se desarrolla la Ley 8/2014, de 22 de abril, sobre cobertura por cuenta del Estado de los riesgos de la internacionalización de la economía española.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20141205",
+      "fechaPublicacion": "20141222",
+      "fechaActualizacionBoe": "20251219T181318Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20141223",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2014/12/05/1006",
+      "indiceScript": "leyes/BOE-A-2014-13302/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 39,
+      "totalBloques": 8,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 39,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2014-13302 (vigencia 2014-12-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Delimitación de las operaciones de internacionalización de la empresa y de la economía española objeto de cobertura.",
+          "nota": "Ref. BOE-A-2014-13302 (vigencia 2014-12-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Asegurados y beneficiarios de las garantías.",
+          "nota": "Ref. BOE-A-2014-13302 (vigencia 2014-12-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Delimitación de los riesgos susceptibles de cobertura.",
+          "nota": "Ref. BOE-A-2014-13302 (vigencia 2014-12-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Riesgos comerciales.",
+          "nota": "Ref. BOE-A-2014-13302 (vigencia 2014-12-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Riesgos políticos.",
+          "nota": "Ref. BOE-A-2014-13302 (vigencia 2014-12-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Riesgos extraordinarios.",
+          "nota": "Ref. BOE-A-2014-13302 (vigencia 2014-12-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Modalidades de cobertura.",
+          "nota": "Ref. BOE-A-2014-13302 (vigencia 2014-12-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Cobertura mediante seguro.",
+          "nota": "Ref. BOE-A-2014-13302 (vigencia 2014-12-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Aseguramiento a favor de entidades financieras.",
+          "nota": "Ref. BOE-A-2014-13302 (vigencia 2014-12-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Cobertura mediante garantías.",
+          "nota": "Ref. BOE-A-2014-13302 (vigencia 2014-12-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Divisa.",
+          "nota": "Ref. BOE-A-2014-13302 (vigencia 2014-12-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Condiciones para la efectividad de la cobertura.",
+          "nota": "Ref. BOE-A-2014-13302 (vigencia 2014-12-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Ejecución de la cobertura.",
+          "nota": "Ref. BOE-A-2014-13302 (vigencia 2014-12-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Tramitación y verificación del siniestro.",
+          "nota": "Ref. BOE-A-2014-13302 (vigencia 2014-12-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Pago de la indemnización.",
+          "nota": "Ref. BOE-A-2014-13302 (vigencia 2014-12-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Cuantía de la indemnización.",
+          "nota": "Ref. BOE-A-2014-13302 (vigencia 2014-12-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Exclusión general de responsabilidad indemnizatoria.",
+          "nota": "Ref. BOE-A-2014-13302 (vigencia 2014-12-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Procedimiento de designación del Agente Gestor e idoneidad del mismo.",
+          "nota": "Ref. BOE-A-2014-13302 (vigencia 2014-12-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Conflicto de interés.",
+          "nota": "Ref. BOE-A-2014-13302 (vigencia 2014-12-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Procedimiento para la declaración del conflicto de interés.",
+          "nota": "Ref. BOE-A-2014-13302 (vigencia 2014-12-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Convenio de Gestión.",
+          "nota": "Ref. BOE-A-2014-13302 (vigencia 2014-12-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Habilitación del Agente Gestor.",
+          "nota": "Ref. BOE-A-2014-13302 (vigencia 2014-12-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Separación de actividades por cuenta propia y por cuenta del Estado.",
+          "nota": "Ref. BOE-A-2014-13302 (vigencia 2014-12-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Retribución del Agente Gestor.",
+          "nota": "Ref. BOE-A-2014-13302 (vigencia 2014-12-23)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2014-13359": {
+      "idBoe": "BOE-A-2014-13359",
+      "titulo": "Ley 32/2014, de 22 de diciembre, de Metrología.",
+      "rango": "Ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20141222",
+      "fechaPublicacion": "20141223",
+      "fechaActualizacionBoe": "20251219T181318Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20141224",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/l/2014/12/22/32",
+      "indiceScript": "leyes/BOE-A-2014-13359/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 26,
+      "totalBloques": 6,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 26,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2014-13359 (vigencia 2014-12-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Sistema y unidades legales de medida.",
+          "nota": "Ref. BOE-A-2014-13359 (vigencia 2014-12-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Nombres, símbolos y otras reglas relativas a la expresión de las unidades de medida.",
+          "nota": "Ref. BOE-A-2014-13359 (vigencia 2014-12-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Patrones nacionales y diseminación de las unidades de medida.",
+          "nota": "Ref. BOE-A-2014-13359 (vigencia 2014-12-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Materiales de referencia.",
+          "nota": "Ref. BOE-A-2014-13359 (vigencia 2014-12-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Utilización del Sistema Legal de Unidades de Medida.",
+          "nota": "Ref. BOE-A-2014-13359 (vigencia 2014-12-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Control metrológico del Estado.",
+          "nota": "Ref. BOE-A-2014-13359 (vigencia 2014-12-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Elementos sometidos al control metrológico del Estado.",
+          "nota": "Ref. BOE-A-2014-13359 (vigencia 2014-12-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Fases del control metrológico del Estado.",
+          "nota": "Ref. BOE-A-2014-13359 (vigencia 2014-12-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Vigilancia e inspección.",
+          "nota": "Ref. BOE-A-2014-13359 (vigencia 2014-12-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Declaración responsable de los reparadores de instrumentos sometidos al control metrológico.",
+          "nota": "Ref. BOE-A-2014-13359 (vigencia 2014-12-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Reparación o modificación de instrumentos sometidos al control metrológico del Estado.",
+          "nota": "Ref. BOE-A-2014-13359 (vigencia 2014-12-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Productos preenvasados.",
+          "nota": "Ref. BOE-A-2014-13359 (vigencia 2014-12-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Exportación de determinados objetos metrológicos.",
+          "nota": "Ref. BOE-A-2014-13359 (vigencia 2014-12-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Competencias.",
+          "nota": "Ref. BOE-A-2014-13359 (vigencia 2014-12-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. El Consejo Superior de Metrología.",
+          "nota": "Ref. BOE-A-2014-13359 (vigencia 2014-12-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. El Centro Español de Metrología.",
+          "nota": "Ref. BOE-A-2014-13359 (vigencia 2014-12-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Registro de Control Metrológico.",
+          "nota": "Ref. BOE-A-2014-13359 (vigencia 2014-12-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Organismos designados.",
+          "nota": "Ref. BOE-A-2014-13359 (vigencia 2014-12-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Responsables.",
+          "nota": "Ref. BOE-A-2014-13359 (vigencia 2014-12-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Infracciones.",
+          "nota": "Ref. BOE-A-2014-13359 (vigencia 2014-12-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Clasificación de las infracciones.",
+          "nota": "Ref. BOE-A-2014-13359 (vigencia 2014-12-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Sanciones.",
+          "nota": "Ref. BOE-A-2014-13359 (vigencia 2014-12-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Prescripción de infracciones y sanciones.",
+          "nota": "Ref. BOE-A-2014-13359 (vigencia 2014-12-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Competencia para resolver.",
+          "nota": "Ref. BOE-A-2014-13359 (vigencia 2014-12-24)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2014-13248": {
+      "idBoe": "BOE-A-2014-13248",
+      "titulo": "Real Decreto-ley 15/2014, de 19 de diciembre, de modificación del Régimen Económico y Fiscal de Canarias.",
+      "rango": "Real Decreto-ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20141219",
+      "fechaPublicacion": "20141220",
+      "fechaActualizacionBoe": "20251219T181312Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20150101",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rdl/2014/12/19/15",
+      "indiceScript": "leyes/BOE-A-2014-13248/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 1,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 1,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-modificacion-de-la-ley-19-1994-de-6-de-julio-",
+          "titulo": "Artículo único. Modificación de la Ley 19/1994, de 6 de julio, de modificación del Régimen Económico y Fiscal de Canarias.",
+          "nota": "Ref. BOE-A-2014-13248 (vigencia 2015-01-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2014-13249": {
+      "idBoe": "BOE-A-2014-13249",
+      "titulo": "Real Decreto-ley 16/2014, de 19 de diciembre, por el que se regula el Programa de Activación para el Empleo.",
+      "rango": "Real Decreto-ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20141219",
+      "fechaPublicacion": "20141220",
+      "fechaActualizacionBoe": "20251219T181312Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20141221",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rdl/2014/12/19/16",
+      "indiceScript": "leyes/BOE-A-2014-13249/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 9,
+      "totalBloques": 1,
+      "articulosConHistorial": 5,
+      "modificadosUltimaPasada": 9,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Téngase en cuenta que se declara inconstitucional y nula la referencia al \"Servicio Público de Empleo Estatal\" del apartado 2 por Sentencia del TC 153/2017, de 21 de diciembre. Ref. BOE-A-2018-615",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Beneficiarios.",
+          "nota": "Se modifica el apartado 1 por el art. único.1 del Real Decreto-ley 7/2017, de 28 de abril. Ref. BOE-A-2017-4678",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Obligaciones de activación.",
+          "nota": "Téngase en cuenta que se declara inconstitucional y nula la referencia al \"Servicio Público de Empleo Estatal\" del apartado a).2 y 7 por Sentencia del TC 153/2017, de 21 de diciembre. Ref. BOE-A-2018-615",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Solicitud e incorporación al programa.",
+          "nota": "Téngase en cuenta que se declaran inconstitucionales y nulas las referencias al \"Servicio Público de Empleo Estatal\" de este artículo y el párrafo segundo del apartado 2, por Sentencia del TC 153/2017, de 21 de diciembre. Ref. BOE-A-2018-615 y por Sentencia del TC 40/2019, de 27 de marzo, en los términos de su fundamento jurídico 4. Ref. BOE-A-2019-6196",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Baja y reincorporación al programa y a la ayuda económica.",
+          "nota": "Téngase en cuenta que se declara inconstitucional y nula la referencia al \"Servicio Público de Empleo Estatal\" de los apartados 4 y 5 por Sentencia del TC 153/2017, de 21 de diciembre. Ref. BOE-A-2018-615",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Desarrollo del programa en materia de activación para el empleo.",
+          "nota": "Se declara inconstitucional y nulo el apartado 6.a) por Sentencia del TC 40/2019, de 27 de marzo. Ref. BOE-A-2019-6196",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Ayuda económica de acompañamiento.",
+          "nota": "Téngase en cuenta que se declara inconstitucional y nula la referencia al \"Servicio Público de Empleo Estatal\" del párrafo primero y la letra d), por Sentencia del TC 153/2017, de 21 de diciembre. Ref. BOE-A-2018-615",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Compatibilidad e incompatibilidad de la ayuda económica de acompañamiento.",
+          "nota": "Téngase en cuenta que se declara inconstitucional y nula la referencia al \"Servicio Público de Empleo Estatal\" de los apartados 2 y 3 por Sentencia del TC 153/2017, de 21 de diciembre. Ref. BOE-A-2018-615",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Financiación.",
+          "nota": "Ref. BOE-A-2014-13249 (vigencia 2014-12-21)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2014-13058": {
+      "idBoe": "BOE-A-2014-13058",
+      "titulo": "Real Decreto 951/2014, de 14 de noviembre, por el que se regula la comercialización de determinados medios de defensa fitosanitaria.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20141114",
+      "fechaPublicacion": "20141216",
+      "fechaActualizacionBoe": "20251219T181311Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20141217",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2014/11/14/951",
+      "indiceScript": "leyes/BOE-A-2014-13058/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 6,
+      "totalBloques": 1,
+      "articulosConHistorial": 3,
+      "modificadosUltimaPasada": 6,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Se añade el apartado 5 por el art. único.1 del Real Decreto 534/2017, de 26 de mayo. Ref. BOE-A-2017-5863",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Requisitos.",
+          "nota": "Se modifica por el art. único.2 del Real Decreto 534/2017, de 26 de mayo. Ref. BOE-A-2017-5863",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Comunicación previa.",
+          "nota": "Ref. BOE-A-2014-13058 (vigencia 2014-12-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Organismos de control biológico exóticos.",
+          "nota": "Ref. BOE-A-2014-13058 (vigencia 2014-12-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Comercialización y registro.",
+          "nota": "Se añade un párrafo al apartado 5 por el art. único.3 del Real Decreto 534/2017, de 26 de mayo. Ref. BOE-A-2017-5863",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Infracciones y sanciones.",
+          "nota": "Ref. BOE-A-2014-13058 (vigencia 2014-12-17)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2014-12561": {
+      "idBoe": "BOE-A-2014-12561",
+      "titulo": "Real Decreto 971/2014, de 21 de noviembre, por el que se regula el procedimiento de evaluación de productos fitosanitarios.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20141121",
+      "fechaPublicacion": "20141203",
+      "fechaActualizacionBoe": "20251219T181310Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20141204",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2014/11/21/971",
+      "indiceScript": "leyes/BOE-A-2014-12561/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 23,
+      "totalBloques": 4,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 23,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2014-12561 (vigencia 2014-12-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2014-12561 (vigencia 2014-12-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Autoridades competentes.",
+          "nota": "Ref. BOE-A-2014-12561 (vigencia 2014-12-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Definiciones.",
+          "nota": "Ref. BOE-A-2014-12561 (vigencia 2014-12-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Tramitación de los procedimientos comunitarios de aprobación o modificación de sustancias activas, protectores y sinergistas.",
+          "nota": "Ref. BOE-A-2014-12561 (vigencia 2014-12-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Procedimientos de renovación y de revisión de una sustancia activa en España.",
+          "nota": "Ref. BOE-A-2014-12561 (vigencia 2014-12-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Procedimientos de autorización o de modificación de una autorización de comercialización en España de productos fitosanitarios.",
+          "nota": "Ref. BOE-A-2014-12561 (vigencia 2014-12-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Procedimientos de reconocimiento de autorizaciones o de modificaciones de autorizaciones de productos fitosanitarios, concedidas por otros Estados miembros.",
+          "nota": "Ref. BOE-A-2014-12561 (vigencia 2014-12-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Procedimientos de renovación y de retirada de la autorización de un producto fitosanitario en España.",
+          "nota": "Ref. BOE-A-2014-12561 (vigencia 2014-12-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Determinación del límite máximo de residuos.",
+          "nota": "Ref. BOE-A-2014-12561 (vigencia 2014-12-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Gestión de la información posterior sobre efectos adversos.",
+          "nota": "Ref. BOE-A-2014-12561 (vigencia 2014-12-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Medios electrónicos.",
+          "nota": "Ref. BOE-A-2014-12561 (vigencia 2014-12-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Autorización de organismos y financiación de los trabajos.",
+          "nota": "Ref. BOE-A-2014-12561 (vigencia 2014-12-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Requisitos.",
+          "nota": "Ref. BOE-A-2014-12561 (vigencia 2014-12-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Procedimiento de autorización.",
+          "nota": "Ref. BOE-A-2014-12561 (vigencia 2014-12-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Obligaciones de los organismos independientes de evaluación.",
+          "nota": "Ref. BOE-A-2014-12561 (vigencia 2014-12-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Otras obligaciones.",
+          "nota": "Ref. BOE-A-2014-12561 (vigencia 2014-12-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Controles e inspecciones.",
+          "nota": "Ref. BOE-A-2014-12561 (vigencia 2014-12-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Suspensión y revocación de la autorización.",
+          "nota": "Ref. BOE-A-2014-12561 (vigencia 2014-12-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Reclamaciones y responsabilidad patrimonial.",
+          "nota": "Ref. BOE-A-2014-12561 (vigencia 2014-12-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Controles oficiales.",
+          "nota": "Ref. BOE-A-2014-12561 (vigencia 2014-12-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Comisión de Evaluación de Productos Fitosanitarios.",
+          "nota": "Ref. BOE-A-2014-12561 (vigencia 2014-12-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Régimen sancionador.",
+          "nota": "Ref. BOE-A-2014-12561 (vigencia 2014-12-04)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2014-12099": {
+      "idBoe": "BOE-A-2014-12099",
+      "titulo": "Real Decreto 968/2014, de 21 de noviembre, por el que se desarrolla la metodología para la fijación de los porcentajes de reparto de las cantidades a financiar relativas al bono social.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20141121",
+      "fechaPublicacion": "20141122",
+      "fechaActualizacionBoe": "20251219T181308Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20141123",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2014/11/21/968",
+      "indiceScript": "leyes/BOE-A-2014-12099/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 3,
+      "totalBloques": 1,
+      "articulosConHistorial": 2,
+      "modificadosUltimaPasada": 3,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2014-12099 (vigencia 2014-11-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Método de cálculo de los porcentajes de reparto.",
+          "nota": "Téngase en cuenta que se anula la Sentencia del TS de 24 de octubre de 2016 Ref. BOE-A-2016-11283 por Sentencia del TC 37/2019, de 26 de marzo de 2019. Ref. BOE-A-2019-6193",
+          "derogado": true
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Condiciones para el cálculo de los porcentajes de reparto.",
+          "nota": "Téngase en cuenta que se anula la Sentencia del TS de 24 de octubre de 2016 Ref. BOE-A-2016-11283 por Sentencia del TC 37/2019, de 26 de marzo de 2019. Ref. BOE-A-2019-6193",
+          "derogado": true
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2014-12101": {
+      "idBoe": "BOE-A-2014-12101",
+      "titulo": "Real Decreto 969/2014, de 21 de noviembre, por el que se regula el reconocimiento de las organizaciones de productores, la extensión de las normas, las relaciones contractuales y la comunicación de información en el sector del tabaco crudo.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20141121",
+      "fechaPublicacion": "20141122",
+      "fechaActualizacionBoe": "20251219T181308Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20141123",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2014/11/21/969",
+      "indiceScript": "leyes/BOE-A-2014-12101/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 25,
+      "totalBloques": 7,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 25,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2014-12101 (vigencia 2014-11-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2014-12101 (vigencia 2014-11-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Finalidades y requisitos de las organizaciones de productores.",
+          "nota": "Ref. BOE-A-2014-12101 (vigencia 2014-11-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Reconocimiento de organizaciones de productores.",
+          "nota": "Ref. BOE-A-2014-12101 (vigencia 2014-11-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Retirada del reconocimiento.",
+          "nota": "Ref. BOE-A-2014-12101 (vigencia 2014-11-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Estatutos y control democrático.",
+          "nota": "Ref. BOE-A-2014-12101 (vigencia 2014-11-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Normas básicas de adhesión.",
+          "nota": "Ref. BOE-A-2014-12101 (vigencia 2014-11-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Asociaciones de organizaciones de productores.",
+          "nota": "Ref. BOE-A-2014-12101 (vigencia 2014-11-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Registro estatal de organizaciones y asociaciones de organizaciones de productores de tabaco crudo.",
+          "nota": "Ref. BOE-A-2014-12101 (vigencia 2014-11-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Parámetros que definen las circunscripciones económicas.",
+          "nota": "Ref. BOE-A-2014-12101 (vigencia 2014-11-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Establecimiento de circunscripciones económicas.",
+          "nota": "Ref. BOE-A-2014-12101 (vigencia 2014-11-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Censo de productores que operan en una circunscripción económica.",
+          "nota": "Ref. BOE-A-2014-12101 (vigencia 2014-11-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Modificación de una circunscripción económica establecida.",
+          "nota": "Ref. BOE-A-2014-12101 (vigencia 2014-11-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Extensión de normas en circunscripciones económicas.",
+          "nota": "Ref. BOE-A-2014-12101 (vigencia 2014-11-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Obligaciones de la entidad promotora de la extensión de normas.",
+          "nota": "Ref. BOE-A-2014-12101 (vigencia 2014-11-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Coordinación en la extensión de normas entre las organizaciones de productores y sus asociaciones y las organizaciones interprofesionales.",
+          "nota": "Ref. BOE-A-2014-12101 (vigencia 2014-11-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Acumulación de procedimientos administrativos.",
+          "nota": "Ref. BOE-A-2014-12101 (vigencia 2014-11-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Contratación obligatoria.",
+          "nota": "Ref. BOE-A-2014-12101 (vigencia 2014-11-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Requisitos mínimos del contrato.",
+          "nota": "Ref. BOE-A-2014-12101 (vigencia 2014-11-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Excepción para las cooperativas.",
+          "nota": "Ref. BOE-A-2014-12101 (vigencia 2014-11-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Deber de información.",
+          "nota": "Ref. BOE-A-2014-12101 (vigencia 2014-11-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Controles.",
+          "nota": "Ref. BOE-A-2014-12101 (vigencia 2014-11-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Declaración de las empresas de primera transformación.",
+          "nota": "Ref. BOE-A-2014-12101 (vigencia 2014-11-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Comunicaciones de las comunidades autónomas.",
+          "nota": "Ref. BOE-A-2014-12101 (vigencia 2014-11-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Infracciones y sanciones.",
+          "nota": "Ref. BOE-A-2014-12101 (vigencia 2014-11-23)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2014-12029": {
+      "idBoe": "BOE-A-2014-12029",
+      "titulo": "Ley 23/2014, de 20 de noviembre, de reconocimiento mutuo de resoluciones penales en la Unión Europea.",
+      "rango": "Ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20141120",
+      "fechaPublicacion": "20141121",
+      "fechaActualizacionBoe": "20251219T181307Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20141211",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/l/2014/11/20/23",
+      "indiceScript": "leyes/BOE-A-2014-12029/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 223,
+      "totalBloques": 11,
+      "articulosConHistorial": 38,
+      "modificadosUltimaPasada": 223,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Reconocimiento mutuo de resoluciones penales en la Unión Europea.",
+          "nota": "Ref. BOE-A-2014-12029 (vigencia 2014-12-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Instrumentos de reconocimiento mutuo.",
+          "nota": "Se modifica la letra i) por el art. único.1 de la Ley 3/2018, de 11 de junio. Ref. BOE-A-2018-7831",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Respeto a los derechos y libertades fundamentales.",
+          "nota": "Ref. BOE-A-2014-12029 (vigencia 2014-12-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Régimen jurídico.",
+          "nota": "Ref. BOE-A-2014-12029 (vigencia 2014-12-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Estado de emisión y Estado de ejecución.",
+          "nota": "Ref. BOE-A-2014-12029 (vigencia 2014-12-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Deber de información al Ministerio de Justicia. Autoridad Central.",
+          "nota": "Ref. BOE-A-2014-12029 (vigencia 2014-12-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Emisión y documentación de órdenes y resoluciones para su ejecución al amparo del principio de reconocimiento mutuo.",
+          "nota": "Se modifica por el art. único.2 de la Ley 3/2018, de 11 de junio. Ref. BOE-A-2018-7831",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Transmisión de órdenes y resoluciones para su ejecución al amparo del principio de reconocimiento mutuo.",
+          "nota": "Se modifica el apartado 1 por el art. único.3 de la Ley 3/2018, de 11 de junio. Ref. BOE-A-2018-7831",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Información obligatoria a Eurojust en relación con los instrumentos de reconocimiento mutuo.",
+          "nota": "Se modifica por el art. único.4 de la Ley 3/2018, de 11 de junio. Ref. BOE-A-2018-7831",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Descripción del delito y de la pena.",
+          "nota": "Ref. BOE-A-2014-12029 (vigencia 2014-12-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Pérdida sobrevenida del carácter ejecutorio de la resolución cuya ejecución ha sido transmitida.",
+          "nota": "Ref. BOE-A-2014-12029 (vigencia 2014-12-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Tránsito por otro Estado miembro del reclamado por la autoridad judicial española.",
+          "nota": "Se modifica por el art. único.5 de la Ley 3/2018, de 11 de junio. Ref. BOE-A-2018-7831",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Recursos contra las resoluciones de transmisión de instrumentos de reconocimiento mutuo.",
+          "nota": "Ref. BOE-A-2014-12029 (vigencia 2014-12-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Gastos.",
+          "nota": "Se modifica por el art. único.6 de la Ley 3/2018, de 11 de junio. Ref. BOE-A-2018-7831",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Indemnizaciones y reembolsos.",
+          "nota": "Ref. BOE-A-2014-12029 (vigencia 2014-12-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Reconocimiento y ejecución inmediata.",
+          "nota": "Ref. BOE-A-2014-12029 (vigencia 2014-12-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Traducción del certificado.",
+          "nota": "Ref. BOE-A-2014-12029 (vigencia 2014-12-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Práctica de las comunicaciones.",
+          "nota": "Ref. BOE-A-2014-12029 (vigencia 2014-12-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Subsanación del certificado.",
+          "nota": "Ref. BOE-A-2014-12029 (vigencia 2014-12-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Ausencia de control de la doble tipificación y sus excepciones.",
+          "nota": "Ref. BOE-A-2014-12029 (vigencia 2014-12-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Normas aplicables a la ejecución.",
+          "nota": "Se modifica el apartado 2 por el art. único.7 de la Ley 3/2018, de 11 de junio. Ref. BOE-A-2018-7831",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Notificación del reconocimiento y la ejecución. Audiencia.",
+          "nota": "Ref. BOE-A-2014-12029 (vigencia 2014-12-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Suspensión de la ejecución de la resolución.",
+          "nota": "Ref. BOE-A-2014-12029 (vigencia 2014-12-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Recursos.",
+          "nota": "Se modifica el apartado 1 por el art. único.8 de la Ley 3/2018, de 11 de junio. Ref. BOE-A-2018-7831",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Gastos.",
+          "nota": "Se añade el apartado 3 por el art. único.9 de la Ley 3/2018, de 11 de junio. Ref. BOE-A-2018-7831",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2014-12030": {
+      "idBoe": "BOE-A-2014-12030",
+      "titulo": "Ley 24/2014, de 20 de noviembre, por la que se crea el Consejo General de Colegios de Terapeutas Ocupacionales.",
+      "rango": "Ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20141120",
+      "fechaPublicacion": "20141121",
+      "fechaActualizacionBoe": "20251219T181307Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20141122",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/l/2014/11/20/24",
+      "indiceScript": "leyes/BOE-A-2014-12030/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 2,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 2,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Creación.",
+          "nota": "Ref. BOE-A-2014-12030 (vigencia 2014-11-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Relaciones con la Administración General del Estado.",
+          "nota": "Ref. BOE-A-2014-12030 (vigencia 2014-11-22)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2014-11713": {
+      "idBoe": "BOE-A-2014-11713",
+      "titulo": "Ley Orgánica 7/2014, de 12 de noviembre, sobre intercambio de información de antecedentes penales y consideración de resoluciones judiciales penales en la Unión Europea.",
+      "rango": "Ley Orgánica",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20141112",
+      "fechaPublicacion": "20141113",
+      "fechaActualizacionBoe": "20251219T181305Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20141203",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/lo/2014/11/12/7",
+      "indiceScript": "leyes/BOE-A-2014-11713/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 16,
+      "totalBloques": 3,
+      "articulosConHistorial": 12,
+      "modificadosUltimaPasada": 16,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto de la ley.",
+          "nota": "Se modifica por el art. único.1 de la Ley Orgánica 4/2024, de 18 de octubre. Ref. BOE-A-2024-21414",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Régimen jurídico aplicable.",
+          "nota": "Ref. BOE-A-2014-11713 (vigencia 2014-12-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Autoridad competente en España para remitir y recibir información sobre antecedentes penales.",
+          "nota": "Ref. BOE-A-2014-11713 (vigencia 2014-12-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Procedimiento de intercambio de información sobre antecedentes penales.",
+          "nota": "Se modifica por el art. único.2 de la Ley Orgánica 4/2024, de 18 de octubre. Ref. BOE-A-2024-21414",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Notas de condena relativas a españoles derivadas de sentencias firmes dictadas en otros Estados miembros.",
+          "nota": "Se modifica por el art. único.3 de la Ley Orgánica 4/2024, de 18 de octubre. Ref. BOE-A-2024-21414",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Obligación de información sobre las condenas pronunciadas en España.",
+          "nota": "Se modifica por el art. único.4 de la Ley Orgánica 4/2024, de 18 de octubre. Ref. BOE-A-2024-21414",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Contenido de la información.",
+          "nota": "Se modifica el apartado 2 por el art. único.5 de la Ley Orgánica 4/2024, de 18 de octubre. Ref. BOE-A-2024-21414",
+          "derogado": false
+        },
+        {
+          "slug": "art-7-bis",
+          "titulo": "Artículo 7 bis. Contenido de la información a remitir al sistema centralizado previsto en el Reglamento (UE) 2019/816.",
+          "nota": "Se añade por el art. único.6 de la Ley Orgánica 4/2024, de 18 de octubre. Ref. BOE-A-2024-21414",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Plazos para las notificaciones.",
+          "nota": "Se modifica por el art. único.7 de la Ley Orgánica 4/2024, de 18 de octubre. Ref. BOE-A-2024-21414",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Información sobre antecedentes penales.",
+          "nota": "Se suprimen los párrafos segundo y tercero por el art. único.8 de la Ley Orgánica 4/2024, de 18 de octubre. Ref. BOE-A-2024-21414",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Consultas sobre antecedentes penales.",
+          "nota": "Se modifican los apartados 1 y 3 por el art. único.9 de la Ley Orgánica 4/2024, de 18 de octubre. Ref. BOE-A-2024-21414",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Respuesta a consultas formuladas por la autoridad central de otros Estados miembros.",
+          "nota": "Se modifica por el art. único.10 de la Ley Orgánica 4/2024, de 18 de octubre. Ref. BOE-A-2024-21414",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Plazos de respuesta.",
+          "nota": "Ref. BOE-A-2014-11713 (vigencia 2014-12-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Condiciones de uso de los datos solicitados.",
+          "nota": "Se añade el apartado 4 por el art. único.11 de la Ley Orgánica 4/2024, de 18 de octubre. Ref. BOE-A-2024-21414",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Efectos jurídicos de las resoluciones condenatorias anteriores sobre el nuevo proceso penal.",
+          "nota": "Se modifica por el art. único.12 de la Ley Orgánica 4/2024, de 18 de octubre. Ref. BOE-A-2024-21414",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Solicitud de antecedentes penales de otros Estados para su consideración en un nuevo proceso penal.",
+          "nota": "Se modifica el segundo párrafo por el art. único.13 de la Ley Orgánica 4/2024, de 18 de octubre. Ref. BOE-A-2024-21414",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2014-10874": {
+      "idBoe": "BOE-A-2014-10874",
+      "titulo": "Real Decreto 877/2014, de 10 de octubre, por el que se aprueban los Estatutos del Consejo General de Colegios Oficiales de Diplomados en Trabajo Social y Asistentes Sociales.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20141010",
+      "fechaPublicacion": "20141025",
+      "fechaActualizacionBoe": "20251219T181302Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20141026",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2014/10/10/877",
+      "indiceScript": "leyes/BOE-A-2014-10874/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 34,
+      "totalBloques": 6,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 34,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-aprobacion-de-los-estatutos-del-consejo-gener",
+          "titulo": "Artículo único. Aprobación de los Estatutos del Consejo General de Colegios Oficiales de Diplomados en Trabajo Social y Asistentes Sociales.",
+          "nota": "Ref. BOE-A-2014-10874 (vigencia 2014-10-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Naturaleza y ámbito.",
+          "nota": "Ref. BOE-A-2014-10874 (vigencia 2014-10-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Funciones.",
+          "nota": "Ref. BOE-A-2014-10874 (vigencia 2014-10-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Órganos.",
+          "nota": "Ref. BOE-A-2014-10874 (vigencia 2014-10-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Composición.",
+          "nota": "Ref. BOE-A-2014-10874 (vigencia 2014-10-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Funcionamiento.",
+          "nota": "Ref. BOE-A-2014-10874 (vigencia 2014-10-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Reuniones.",
+          "nota": "Ref. BOE-A-2014-10874 (vigencia 2014-10-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Constitución de la Asamblea General y toma de acuerdos.",
+          "nota": "Ref. BOE-A-2014-10874 (vigencia 2014-10-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Representación delegada.",
+          "nota": "Ref. BOE-A-2014-10874 (vigencia 2014-10-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Funciones de la Asamblea General.",
+          "nota": "Ref. BOE-A-2014-10874 (vigencia 2014-10-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Composición.",
+          "nota": "Ref. BOE-A-2014-10874 (vigencia 2014-10-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Funcionamiento.",
+          "nota": "Ref. BOE-A-2014-10874 (vigencia 2014-10-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Reuniones.",
+          "nota": "Ref. BOE-A-2014-10874 (vigencia 2014-10-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Funciones.",
+          "nota": "Ref. BOE-A-2014-10874 (vigencia 2014-10-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Funciones de los miembros de la Junta de Gobierno.",
+          "nota": "Ref. BOE-A-2014-10874 (vigencia 2014-10-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Funciones de la Presidencia del Consejo General.",
+          "nota": "Ref. BOE-A-2014-10874 (vigencia 2014-10-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Condiciones de elegibilidad.",
+          "nota": "Ref. BOE-A-2014-10874 (vigencia 2014-10-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Electores.",
+          "nota": "Ref. BOE-A-2014-10874 (vigencia 2014-10-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Presentación de candidaturas para la elección de la Presidencia y de los restantes miembros de la Junta de Gobierno del Consejo General.",
+          "nota": "Ref. BOE-A-2014-10874 (vigencia 2014-10-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Elección de la Vicepresidencia, Secretaria General, Tesorería y Vocales.",
+          "nota": "Ref. BOE-A-2014-10874 (vigencia 2014-10-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Votación y escrutinio.",
+          "nota": "Ref. BOE-A-2014-10874 (vigencia 2014-10-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Elección de la Presidencia: votación, escrutinio y proclamación.",
+          "nota": "Ref. BOE-A-2014-10874 (vigencia 2014-10-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Duración del mandato.",
+          "nota": "Ref. BOE-A-2014-10874 (vigencia 2014-10-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Cese.",
+          "nota": "Ref. BOE-A-2014-10874 (vigencia 2014-10-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Moción de censura.",
+          "nota": "Ref. BOE-A-2014-10874 (vigencia 2014-10-26)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2014-9484": {
+      "idBoe": "BOE-A-2014-9484",
+      "titulo": "Real Decreto 750/2014, de 5 de septiembre, por el que se regulan las actividades aéreas de lucha contra incendios y búsqueda y salvamento y se establecen los requisitos en materia de aeronavegabilidad y licencias para otras actividades aeronáuticas.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20140905",
+      "fechaPublicacion": "20140918",
+      "fechaActualizacionBoe": "20251219T181256Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20150601",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2014/09/05/750",
+      "indiceScript": "leyes/BOE-A-2014-9484/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 8,
+      "totalBloques": 1,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 8,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Se añade la letra c) al apartado 2 por la disposición final 3 del Real Decreto 517/2024, de 4 de junio. Ref. BOE-A-2024-11377#df-3",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2014-9484 (vigencia 2015-06-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Aprobación de las normas en materia de lucha contra incendios y búsqueda y salvamento.",
+          "nota": "Ref. BOE-A-2014-9484 (vigencia 2015-06-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Normas aplicables a las actividades de aduanas, policía, guardacostas u otras similares.",
+          "nota": "Ref. BOE-A-2014-9484 (vigencia 2015-06-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Competencias de la Agencia Estatal de Seguridad Aérea y facultades de las organizaciones.",
+          "nota": "Ref. BOE-A-2014-9484 (vigencia 2015-06-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Entidades colaboradoras.",
+          "nota": "Ref. BOE-A-2014-9484 (vigencia 2015-06-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Normas de procedimiento.",
+          "nota": "Ref. BOE-A-2014-9484 (vigencia 2015-06-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Vinculación al Programa Estatal de Seguridad Operacional y obligaciones de suministro de información.",
+          "nota": "Ref. BOE-A-2014-9484 (vigencia 2015-06-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2014-9133": {
+      "idBoe": "BOE-A-2014-9133",
+      "titulo": "Real Decreto-ley 11/2014, de 5 de septiembre, de medidas urgentes en materia concursal.",
+      "rango": "Real Decreto-ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20140905",
+      "fechaPublicacion": "20140906",
+      "fechaActualizacionBoe": "20251219T181255Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20140907",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rdl/2014/09/05/11",
+      "indiceScript": "leyes/BOE-A-2014-9133/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 1,
+      "totalBloques": 1,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 1,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+          "titulo": "Artículo único. Modificación de la Ley 22/2003, de 9 de julio, Concursal.",
+          "nota": "Téngase en cuenta que este artículo se deroga, con efectos de 1 de septiembre de 2020, por la disposición derogatoria única.2.o) del Real Decreto Legislativo 1/2020, de 5 de mayo. Ref. BOE-A-2020-4859#dd",
+          "derogado": true
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2014-8712": {
+      "idBoe": "BOE-A-2014-8712",
+      "titulo": "Real Decreto 640/2014, de 25 de julio, por el que se regula el Registro Estatal de Profesionales Sanitarios.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20140725",
+      "fechaPublicacion": "20140814",
+      "fechaActualizacionBoe": "20251219T181254Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20140815",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2014/07/25/640",
+      "indiceScript": "leyes/BOE-A-2014-8712/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 17,
+      "totalBloques": 3,
+      "articulosConHistorial": 2,
+      "modificadosUltimaPasada": 17,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2014-8712 (vigencia 2014-08-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Naturaleza y finalidad del registro.",
+          "nota": "Ref. BOE-A-2014-8712 (vigencia 2014-08-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Órganos competentes.",
+          "nota": "Ref. BOE-A-2014-8712 (vigencia 2014-08-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Profesionales cuyos datos están sujetos a incorporación.",
+          "nota": "Ref. BOE-A-2014-8712 (vigencia 2014-08-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Contenido del registro.",
+          "nota": "Se suprime la letra u) por la disposición final 1.1 del Real Decreto 1302/2018, de 22 de octubre. Ref. BOE-A-2018-14474",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Organismos, entidades y corporaciones obligados a comunicar los datos.",
+          "nota": "Se modifica el apartado 1.c) por la disposición final 1.2 del Real Decreto 1302/2018, de 22 de octubre. Ref. BOE-A-2018-14474",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Incorporación al registro de los datos de los profesionales sanitarios.",
+          "nota": "Ref. BOE-A-2014-8712 (vigencia 2014-08-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Modificación de los datos de los profesionales sanitarios incorporados al registro.",
+          "nota": "Ref. BOE-A-2014-8712 (vigencia 2014-08-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Comprobación de los datos.",
+          "nota": "Ref. BOE-A-2014-8712 (vigencia 2014-08-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Certificación de la información del registro.",
+          "nota": "Ref. BOE-A-2014-8712 (vigencia 2014-08-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Comunicaciones al registro.",
+          "nota": "Ref. BOE-A-2014-8712 (vigencia 2014-08-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Características de la cesión de datos.",
+          "nota": "Ref. BOE-A-2014-8712 (vigencia 2014-08-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Medidas de seguridad.",
+          "nota": "Ref. BOE-A-2014-8712 (vigencia 2014-08-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Datos de carácter público.",
+          "nota": "Ref. BOE-A-2014-8712 (vigencia 2014-08-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Acceso al registro.",
+          "nota": "Ref. BOE-A-2014-8712 (vigencia 2014-08-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Intercambio de información en el ámbito de la Unión Europea.",
+          "nota": "Ref. BOE-A-2014-8712 (vigencia 2014-08-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Protección de datos.",
+          "nota": "Ref. BOE-A-2014-8712 (vigencia 2014-08-15)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2014-10522": {
+      "idBoe": "BOE-A-2014-10522",
+      "titulo": "Real Decreto 833/2014, de 3 de octubre, por el que se establece y regula el Registro General de Operadores Ecológicos y se crea la Mesa de coordinación de la producción ecológica.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20141003",
+      "fechaPublicacion": "20141017",
+      "fechaActualizacionBoe": "20251219T181251Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20141018",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2014/10/03/833",
+      "indiceScript": "leyes/BOE-A-2014-10522/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 6,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 6,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2014-10522 (vigencia 2014-10-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2014-10522 (vigencia 2014-10-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Registro General de Operadores Ecológicos (REGOE).",
+          "nota": "Ref. BOE-A-2014-10522 (vigencia 2014-10-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Estructura básica.",
+          "nota": "Ref. BOE-A-2014-10522 (vigencia 2014-10-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Incorporación de datos en el REGOE.",
+          "nota": "Ref. BOE-A-2014-10522 (vigencia 2014-10-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Mesa de coordinación de la producción ecológica.",
+          "nota": "Ref. BOE-A-2014-10522 (vigencia 2014-10-18)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2014-10572": {
+      "idBoe": "BOE-A-2014-10572",
+      "titulo": "Real Decreto 804/2014, de 19 de septiembre, por el que se establecen el régimen jurídico y las normas de seguridad y prevención de la contaminación de los buques de recreo que transporten hasta doce pasajeros.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20140919",
+      "fechaPublicacion": "20141018",
+      "fechaActualizacionBoe": "20251219T181251Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20150118",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2014/09/19/804",
+      "indiceScript": "leyes/BOE-A-2014-10572/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 48,
+      "totalBloques": 3,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 48,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2014-10572 (vigencia 2015-01-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2014-10572 (vigencia 2015-01-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Definiciones.",
+          "nota": "Ref. BOE-A-2014-10572 (vigencia 2015-01-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Exclusiones.",
+          "nota": "Ref. BOE-A-2014-10572 (vigencia 2015-01-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Régimen aplicable a los buques.",
+          "nota": "Ref. BOE-A-2014-10572 (vigencia 2015-01-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Equivalencias y exenciones.",
+          "nota": "Ref. BOE-A-2014-10572 (vigencia 2015-01-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Personal de gobierno y marinería del buque.",
+          "nota": "Ref. BOE-A-2014-10572 (vigencia 2015-01-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Personal de radiocomunicaciones y servicios de escucha.",
+          "nota": "Ref. BOE-A-2014-10572 (vigencia 2015-01-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Tripulaciones mínimas.",
+          "nota": "Ref. BOE-A-2014-10572 (vigencia 2015-01-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Régimen de navegación.",
+          "nota": "Ref. BOE-A-2014-10572 (vigencia 2015-01-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Navegación limitada.",
+          "nota": "Ref. BOE-A-2014-10572 (vigencia 2015-01-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Autorización para navegar con más de 12 pasajeros a bordo.",
+          "nota": "Ref. BOE-A-2014-10572 (vigencia 2015-01-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Obligaciones de los propietarios de los buques.",
+          "nota": "Ref. BOE-A-2014-10572 (vigencia 2015-01-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Obligaciones del pasaje.",
+          "nota": "Ref. BOE-A-2014-10572 (vigencia 2015-01-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Obligaciones de carácter general.",
+          "nota": "Ref. BOE-A-2014-10572 (vigencia 2015-01-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Registro.",
+          "nota": "Ref. BOE-A-2014-10572 (vigencia 2015-01-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Solicitud de abanderamiento de buques procedentes de otros registros.",
+          "nota": "Ref. BOE-A-2014-10572 (vigencia 2015-01-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Abanderamiento y matriculación de buques de recreo procedentes de otros registros.",
+          "nota": "Ref. BOE-A-2014-10572 (vigencia 2015-01-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Autorización, inspección y control de la construcción en el extranjero de buques de recreo destinados a enarbolar pabellón español.",
+          "nota": "Ref. BOE-A-2014-10572 (vigencia 2015-01-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Matrícula.",
+          "nota": "Ref. BOE-A-2014-10572 (vigencia 2015-01-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Marcas en la obra muerta del buque.",
+          "nota": "Ref. BOE-A-2014-10572 (vigencia 2015-01-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Mantenimiento de instalaciones radioeléctricas para navegar en determinadas zonas.",
+          "nota": "Ref. BOE-A-2014-10572 (vigencia 2015-01-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Equipos de ayuda a la navegación.",
+          "nota": "Ref. BOE-A-2014-10572 (vigencia 2015-01-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Régimen aplicable.",
+          "nota": "Ref. BOE-A-2014-10572 (vigencia 2015-01-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Reconocimientos e inspecciones.",
+          "nota": "Ref. BOE-A-2014-10572 (vigencia 2015-01-18)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2014-10345": {
+      "idBoe": "BOE-A-2014-10345",
+      "titulo": "Real Decreto 876/2014, de 10 de octubre, por el que se aprueba el Reglamento General de Costas.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20141010",
+      "fechaPublicacion": "20141011",
+      "fechaActualizacionBoe": "20251219T181250Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20141012",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2014/10/10/876",
+      "indiceScript": "leyes/BOE-A-2014-10345/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 225,
+      "totalBloques": 8,
+      "articulosConHistorial": 22,
+      "modificadosUltimaPasada": 225,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-aprobacion-del-reglamento-general-de-costas",
+          "titulo": "Artículo único. Aprobación del Reglamento General de Costas.",
+          "nota": "Ref. BOE-A-2014-10345 (vigencia 2014-10-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2014-10345 (vigencia 2014-10-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Fines.",
+          "nota": "Téngase en cuenta que se declara la nulidad del Real Decreto 668/2022, de 1 de agosto, que modificaba el apartado c) de este artículo, por Sentencia del TS de 31 de enero de 2024. Ref. BOE-A-2024-7908",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Bienes de dominio público marítimo-terrestre por determinación de la Constitución y la Ley de Costas.",
+          "nota": "Téngase en cuenta que se declara la nulidad del Real Decreto 668/2022, de 1 de agosto, que modificaba el apartado 4 de este artículo, por Sentencia del TS de 31 de enero de 2024. Ref. BOE-A-2024-7908",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Criterios técnicos para la determinación de la zona marítimo-terrestre y de la playa.",
+          "nota": "Téngase en cuenta que se declara la nulidad del Real Decreto 668/2022, de 1 de agosto, que modificaba este artículo, por Sentencia del TS de 31 de enero de 2024. Ref. BOE-A-2024-7908",
+          "derogado": true
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Bienes de dominio público marítimo-terrestre por determinación legal.",
+          "nota": "Ref. BOE-A-2014-10345 (vigencia 2014-10-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Disposiciones adicionales sobre los bienes de dominio público marítimo-terrestre por determinación legal.",
+          "nota": "Téngase en cuenta que se declara la nulidad del Real Decreto 668/2022, de 1 de agosto, que modificaba el apartado 2, por Sentencia del TS de 31 de enero de 2024. Ref. BOE-A-2024-7908",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Islas.",
+          "nota": "Ref. BOE-A-2014-10345 (vigencia 2014-10-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Otros bienes de dominio público marítimo-terrestre.",
+          "nota": "Ref. BOE-A-2014-10345 (vigencia 2014-10-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Obras de defensa.",
+          "nota": "Ref. BOE-A-2014-10345 (vigencia 2014-10-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Inalienabilidad, imprescriptibilidad e inembargabilidad de los bienes de dominio público marítimo-terrestre.",
+          "nota": "Ref. BOE-A-2014-10345 (vigencia 2014-10-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Derechos sobre los bienes de dominio público marítimo-terrestre.",
+          "nota": "Ref. BOE-A-2014-10345 (vigencia 2014-10-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Continuidad del dominio público marítimo-terrestre.",
+          "nota": "Ref. BOE-A-2014-10345 (vigencia 2014-10-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Acciones de protección del dominio público marítimo-terrestre.",
+          "nota": "Ref. BOE-A-2014-10345 (vigencia 2014-10-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Potestades de la Administración General del Estado sobre los bienes de dominio público marítimo-terrestre.",
+          "nota": "Se desestima el recurso contencioso-administrativo y se levanta la suspensión del apartado 3 por Sentencia del TS de 28 de junio de 2016. Ref. BOE-A-2016-7220.",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Procedimiento de investigación de los bienes de dominio público marítimo-terrestre.",
+          "nota": "Ref. BOE-A-2014-10345 (vigencia 2014-10-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Procedimiento de recuperación posesoria de los bienes de dominio público marítimo-terrestre.",
+          "nota": "Ref. BOE-A-2014-10345 (vigencia 2014-10-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Determinación del dominio público marítimo-terrestre.",
+          "nota": "Ref. BOE-A-2014-10345 (vigencia 2014-10-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Determinación del límite del dominio público marítimo-terrestre.",
+          "nota": "Ref. BOE-A-2014-10345 (vigencia 2014-10-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Incoación.",
+          "nota": "Ref. BOE-A-2014-10345 (vigencia 2014-10-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Efectos de la incoación.",
+          "nota": "Téngase en cuenta que se declara la nulidad del Real Decreto 668/2022, de 1 de agosto, que modificaba el apartado 2, por Sentencia del TS de 31 de enero de 2024. Ref. BOE-A-2024-7908",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Procedimiento.",
+          "nota": "Ref. BOE-A-2014-10345 (vigencia 2014-10-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Apeo del deslinde.",
+          "nota": "Ref. BOE-A-2014-10345 (vigencia 2014-10-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Nuevas fincas registrales afectadas por el deslinde.",
+          "nota": "Ref. BOE-A-2014-10345 (vigencia 2014-10-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Proyecto de deslinde.",
+          "nota": "Ref. BOE-A-2014-10345 (vigencia 2014-10-12)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2014-10518": {
+      "idBoe": "BOE-A-2014-10518",
+      "titulo": "Ley 19/2014, de 15 de octubre, por la que se crea el Consejo General de Colegios Oficiales de Dietistas-Nutricionistas.",
+      "rango": "Ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20141015",
+      "fechaPublicacion": "20141017",
+      "fechaActualizacionBoe": "20251219T181250Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20141018",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/l/2014/10/15/19",
+      "indiceScript": "leyes/BOE-A-2014-10518/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 2,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 2,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Creación.",
+          "nota": "Ref. BOE-A-2014-10518 (vigencia 2014-10-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Relaciones con la Administración General del Estado.",
+          "nota": "Ref. BOE-A-2014-10518 (vigencia 2014-10-18)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2014-10059": {
+      "idBoe": "BOE-A-2014-10059",
+      "titulo": "Real Decreto-ley 13/2014, de 3 de octubre, por el que se adoptan medidas urgentes en relación con el sistema gasista y la titularidad de centrales nucleares.",
+      "rango": "Real Decreto-ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20141003",
+      "fechaPublicacion": "20141004",
+      "fechaActualizacionBoe": "20251219T181248Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20141004",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rdl/2014/10/03/13",
+      "indiceScript": "leyes/BOE-A-2014-10059/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 6,
+      "totalBloques": 2,
+      "articulosConHistorial": 4,
+      "modificadosUltimaPasada": 6,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Hibernación de la instalación.",
+          "nota": "Ref. BOE-A-2014-10059 (vigencia 2014-10-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Extinción de la concesión «Castor».",
+          "nota": "Se declara inconstitucional y nulo el apartado 2 por Sentencia del TC 152/2017, de 21 de diciembre. Ref. BOE-A-2018-614",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Asignación de la administración de las instalaciones.",
+          "nota": "Ref. BOE-A-2014-10059 (vigencia 2014-10-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Reconocimiento de inversiones y costes a ESCAL UGS, S.L.",
+          "nota": "Se declara inconstitucional y nulo por Sentencia del TC 152/2017, de 21 de diciembre. Ref. BOE-A-2018-614",
+          "derogado": true
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Derechos de cobro con cargo al sistema gasista.",
+          "nota": "Se declara inconstitucional y nulo por Sentencia del TC 152/2017, de 21 de diciembre. Ref. BOE-A-2018-614",
+          "derogado": true
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Pago de los costes a ENAGÁS TRANSPORTE, S.A.U.",
+          "nota": "Se declara inconstitucional y nulo por Sentencia del TC 152/2017, de 21 de diciembre. Ref. BOE-A-2018-614",
+          "derogado": true
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2014-9895": {
+      "idBoe": "BOE-A-2014-9895",
+      "titulo": "Ley 16/2014, de 30 de septiembre, por la que se regulan las tasas de la Comisión Nacional del Mercado de Valores.",
+      "rango": "Ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20140930",
+      "fechaPublicacion": "20141001",
+      "fechaActualizacionBoe": "20251219T181246Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20150101",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/l/2014/09/30/16",
+      "indiceScript": "leyes/BOE-A-2014-9895/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 85,
+      "totalBloques": 3,
+      "articulosConHistorial": 12,
+      "modificadosUltimaPasada": 85,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2014-9895 (vigencia 2015-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Régimen presupuestario.",
+          "nota": "Ref. BOE-A-2014-9895 (vigencia 2015-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Fuentes normativas.",
+          "nota": "Ref. BOE-A-2014-9895 (vigencia 2015-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Base imponible.",
+          "nota": "Ref. BOE-A-2014-9895 (vigencia 2015-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Base liquidable.",
+          "nota": "Ref. BOE-A-2014-9895 (vigencia 2015-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Representación de sujetos pasivos no residentes.",
+          "nota": "Ref. BOE-A-2014-9895 (vigencia 2015-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Hecho imponible.",
+          "nota": "Se modifica por la disposición final 8.1 de la Ley 6/2023, de 17 de marzo. Ref. BOE-A-2023-7053#df-8",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Sujeto pasivo.",
+          "nota": "Se modifica por la disposición final 8.1 de la Ley 6/2023, de 17 de marzo. Ref. BOE-A-2023-7053#df-8",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Base imponible.",
+          "nota": "Se modifica por la disposición final 8.1 de la Ley 6/2023, de 17 de marzo. Ref. BOE-A-2023-7053#df-8",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Tipos de gravamen y cuotas.",
+          "nota": "Se modifica por la disposición final 8.1 de la Ley 6/2023, de 17 de marzo. Ref. BOE-A-2023-7053#df-8",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Devengo.",
+          "nota": "Se modifica por la disposición final 8.1 de la Ley 6/2023, de 17 de marzo. Ref. BOE-A-2023-7053#df-8",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Liquidación.",
+          "nota": "Se modifica por la disposición final 8.1 de la Ley 6/2023, de 17 de marzo. Ref. BOE-A-2023-7053#df-8",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Hecho imponible.",
+          "nota": "Ref. BOE-A-2014-9895 (vigencia 2015-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Sujeto pasivo.",
+          "nota": "Ref. BOE-A-2014-9895 (vigencia 2015-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Cuotas.",
+          "nota": "Ref. BOE-A-2014-9895 (vigencia 2015-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Devengo.",
+          "nota": "Ref. BOE-A-2014-9895 (vigencia 2015-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Liquidación.",
+          "nota": "Ref. BOE-A-2014-9895 (vigencia 2015-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Hecho imponible.",
+          "nota": "Ref. BOE-A-2014-9895 (vigencia 2015-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Sujeto pasivo.",
+          "nota": "Ref. BOE-A-2014-9895 (vigencia 2015-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Cuota.",
+          "nota": "Ref. BOE-A-2014-9895 (vigencia 2015-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Devengo.",
+          "nota": "Ref. BOE-A-2014-9895 (vigencia 2015-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Liquidación.",
+          "nota": "Ref. BOE-A-2014-9895 (vigencia 2015-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Hecho imponible.",
+          "nota": "Ref. BOE-A-2014-9895 (vigencia 2015-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Sujeto pasivo.",
+          "nota": "Ref. BOE-A-2014-9895 (vigencia 2015-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Base imponible.",
+          "nota": "Ref. BOE-A-2014-9895 (vigencia 2015-01-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2014-9896": {
+      "idBoe": "BOE-A-2014-9896",
+      "titulo": "Ley 17/2014, de 30 de septiembre, por la que se adoptan medidas urgentes en materia de refinanciación y reestructuración de deuda empresarial.",
+      "rango": "Ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20140930",
+      "fechaPublicacion": "20141001",
+      "fechaActualizacionBoe": "20251219T181246Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20141002",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/l/2014/09/30/17",
+      "indiceScript": "leyes/BOE-A-2014-9896/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 1,
+      "totalBloques": 1,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 1,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+          "titulo": "Artículo único. Modificación de la Ley 22/2003, de 9 de julio, Concursal.",
+          "nota": "Téngase en cuenta que esta disposición se deroga, con efectos de 1 de septiembre de 2020, por la disposición derogatoria única.2.o) del Real Decreto Legislativo 1/2020, de 5 de mayo. Ref. BOE-A-2020-4859#dd",
+          "derogado": true
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2014-9336": {
+      "idBoe": "BOE-A-2014-9336",
+      "titulo": "Real Decreto 773/2014, de 12 de septiembre, por el que se aprueban diversas normas reguladoras del trasvase por el acueducto Tajo-Segura.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20140912",
+      "fechaPublicacion": "20140913",
+      "fechaActualizacionBoe": "20251219T181244Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20141001",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2014/09/12/773",
+      "indiceScript": "leyes/BOE-A-2014-9336/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 5,
+      "totalBloques": 1,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 5,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Reglas de explotación del trasvase Tajo-Segura.",
+          "nota": "Se modifica por el art. único del Real Decreto 638/2021, de 27 de julio. Ref. BOE-A-2021-12610",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Predicción de aportaciones mensuales.",
+          "nota": "Ref. BOE-A-2014-9336 (vigencia 2014-10-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Valores mensuales de los consumos de referencia de las aguas trasvasadas.",
+          "nota": "Ref. BOE-A-2014-9336 (vigencia 2014-10-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Desembalses de referencia.",
+          "nota": "Ref. BOE-A-2014-9336 (vigencia 2014-10-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Informes de seguimiento.",
+          "nota": "Ref. BOE-A-2014-9336 (vigencia 2014-10-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2014-9337": {
+      "idBoe": "BOE-A-2014-9337",
+      "titulo": "Real Decreto 774/2014, de 12 de septiembre, por el que se desarrolla la aplicación del artículo 167 del Reglamento (UE) nº 1308/2013, del Parlamento Europeo y del Consejo, de 17 de diciembre de 2013 y se fijan los requisitos y el contenido de una norma de comercialización en el sector del vino, y se aprueban las medidas aplicables a la campaña 2013/2014 y se derogan determinadas normas en materia agraria y pesquera.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20140912",
+      "fechaPublicacion": "20140913",
+      "fechaActualizacionBoe": "20251219T181244Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20140914",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2014/09/12/774",
+      "indiceScript": "leyes/BOE-A-2014-9337/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 7,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 7,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2014-9337 (vigencia 2014-09-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2014-9337 (vigencia 2014-09-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Establecimiento y requisitos de la norma de comercialización.",
+          "nota": "Ref. BOE-A-2014-9337 (vigencia 2014-09-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Contenido de la norma de comercialización.",
+          "nota": "Ref. BOE-A-2014-9337 (vigencia 2014-09-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Controles.",
+          "nota": "Ref. BOE-A-2014-9337 (vigencia 2014-09-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Comunicaciones.",
+          "nota": "Ref. BOE-A-2014-9337 (vigencia 2014-09-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Infracciones y sanciones.",
+          "nota": "Ref. BOE-A-2014-9337 (vigencia 2014-09-14)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2014-8887": {
+      "idBoe": "BOE-A-2014-8887",
+      "titulo": "Real Decreto 680/2014, de 1 de agosto, por el que se regula el procedimiento de presupuestación, reconocimiento, liquidación y control de los extracostes de la producción de energía eléctrica en los sistemas eléctricos aislados de los territorios no peninsulares con cargo a los Presupuestos Generales del Estado.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20140801",
+      "fechaPublicacion": "20140823",
+      "fechaActualizacionBoe": "20251219T181243Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20140824",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2014/08/01/680",
+      "indiceScript": "leyes/BOE-A-2014-8887/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 5,
+      "totalBloques": 3,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 5,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2014-8887 (vigencia 2014-08-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Aspectos básicos del modelo.",
+          "nota": "Ref. BOE-A-2014-8887 (vigencia 2014-08-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Procedimiento para la determinación de la cuantía de las compensaciones presupuestarias de los sistemas aislados no peninsulares.",
+          "nota": "Ref. BOE-A-2014-8887 (vigencia 2014-08-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Mecanismo de reconocimiento y control de la cuantía de la compensación presupuestaria prevista para el ejercicio de acuerdo con lo establecido en el artículo 3 apartados 1.a) y 2.a).",
+          "nota": "Ref. BOE-A-2014-8887 (vigencia 2014-08-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Mecanismo de reconocimiento y control de la cuantía de la compensacion presupuestaria prevista para el ejercicio de acuerdo con lo establecido en el artículo 3 apartados 1.b) y 2.b).",
+          "nota": "Ref. BOE-A-2014-8887 (vigencia 2014-08-24)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2014-8494": {
+      "idBoe": "BOE-A-2014-8494",
+      "titulo": "Real Decreto 675/2014, de 1 de agosto, por el que se establecen las bases reguladoras de ayudas para el impulso económico de las comarcas mineras del carbón, mediante el desarrollo de proyectos de infraestructuras y proyectos de restauración de zonas degradadas a causa de la actividad minera.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20140801",
+      "fechaPublicacion": "20140806",
+      "fechaActualizacionBoe": "20251219T181237Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20140807",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2014/08/01/675",
+      "indiceScript": "leyes/BOE-A-2014-8494/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 19,
+      "totalBloques": 1,
+      "articulosConHistorial": 10,
+      "modificadosUltimaPasada": 19,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2014-8494 (vigencia 2014-08-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Finalidad y carácter singular de las ayudas.",
+          "nota": "Ref. BOE-A-2014-8494 (vigencia 2014-08-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Financiación y límites temporales.",
+          "nota": "Se modifica el apartado 2 por el art. único.1 del Real Decreto 685/2025, de 29 de julio. Ref. BOE-A-2025-15748",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Ámbito geográfico.",
+          "nota": "Se añade el apartado 3 por el art. único.2 del Real Decreto 334/2023, de 3 de mayo. Ref. BOE-A-2023-10706",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Actuaciones financiables.",
+          "nota": "Se añade un párrafo por el art. único.3 del Real Decreto 334/2023, de 3 de mayo. Ref. BOE-A-2023-10706",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Beneficiarios.",
+          "nota": "Ref. BOE-A-2014-8494 (vigencia 2014-08-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Régimen jurídico aplicable.",
+          "nota": "Se añade un párrafo por el art. único.4 del Real Decreto 334/2023, de 3 de mayo. Ref. BOE-A-2023-10706",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Instrucción.",
+          "nota": "Ref. BOE-A-2014-8494 (vigencia 2014-08-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Cuantificación de las ayudas.",
+          "nota": "Ref. BOE-A-2014-8494 (vigencia 2014-08-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Convenios marco de colaboración.",
+          "nota": "Se modifica la letra c) y se añade la e) en el apartado 2 por el art. único.5 y 6 del Real Decreto 334/2023, de 3 de mayo. Ref. BOE-A-2023-10706",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Comisiones de Cooperación.",
+          "nota": "Ref. BOE-A-2014-8494 (vigencia 2014-08-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Selección de actuaciones.",
+          "nota": "Ref. BOE-A-2014-8494 (vigencia 2014-08-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Convenios específicos de colaboración.",
+          "nota": "Se modifica el apartado 4 y se añade el 5 por el art. único.7 y 8 del Real Decreto 334/2023, de 3 de mayo. Ref. BOE-A-2023-10706",
+          "derogado": false
+        },
+        {
+          "slug": "art-13-bis",
+          "titulo": "Artículo 13 bis. Modificaciones.",
+          "nota": "Se modifica la letra a) del apartado 3 por el art. único.2 del Real Decreto 685/2025, de 29 de julio. Ref. BOE-A-2025-15748",
+          "derogado": false
+        },
+        {
+          "slug": "art-13-ter",
+          "titulo": "Artículo 13 ter. Obligaciones vinculadas al Plan de Recuperación, Transformación y Resiliencia.",
+          "nota": "Se modifica la letra a) por el art. único.2 del Real Decreto 685/2025, de 29 de julio. Ref. BOE-A-2025-15748",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Justificación.",
+          "nota": "Se añade el apartado 3 por el art. único.11 del Real Decreto 334/2023, de 3 de mayo. Ref. BOE-A-2023-10706",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Pago de las ayudas.",
+          "nota": "Ref. BOE-A-2014-8494 (vigencia 2014-08-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Inspección e información.",
+          "nota": "Ref. BOE-A-2014-8494 (vigencia 2014-08-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Incumplimiento y Reintegro.",
+          "nota": "Se añaden dos párrafos por el art. único.12 del Real Decreto 334/2023, de 3 de mayo. Ref. BOE-A-2023-10706",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2014-8495": {
+      "idBoe": "BOE-A-2014-8495",
+      "titulo": "Real Decreto 676/2014, de 1 de agosto, por el que se establece el régimen de ayudas por costes laborales destinadas a cubrir costes excepcionales vinculados a planes de cierre de unidades de producción de las empresas mineras del carbón.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20140801",
+      "fechaPublicacion": "20140806",
+      "fechaActualizacionBoe": "20251219T181237Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20140807",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2014/08/01/676",
+      "indiceScript": "leyes/BOE-A-2014-8495/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 24,
+      "totalBloques": 4,
+      "articulosConHistorial": 6,
+      "modificadosUltimaPasada": 24,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y finalidad.",
+          "nota": "Se modifica el primer párrafo por el art. 3.1 del Real Decreto-ley 25/2018, de 21 de diciembre. Ref. BOE-A-2018-17599#a3",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito.",
+          "nota": "Se modifican los apartados 2 y 3 por el art. 3.2 del Real Decreto-ley 25/2018, de 21 de diciembre. Ref. BOE-A-2018-17599#a3",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Carácter singular de las ayudas.",
+          "nota": "Ref. BOE-A-2014-8495 (vigencia 2014-08-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Beneficiarios.",
+          "nota": "Ref. BOE-A-2014-8495 (vigencia 2014-08-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Financiación.",
+          "nota": "Ref. BOE-A-2014-8495 (vigencia 2014-08-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Régimen jurídico aplicable.",
+          "nota": "Ref. BOE-A-2014-8495 (vigencia 2014-08-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Requisitos.",
+          "nota": "Se deroga por la disposición derogatoria única.a) del Real Decreto-ley 25/2018, de 21 de diciembre. Ref. BOE-A-2018-17599#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Exclusión, suspensión, minoración y pérdida de las ayudas sociales por costes laborales para trabajadores de edad avanzada.",
+          "nota": "Se deroga el apartado 1 por la disposición derogatoria única.a) del Real Decreto-ley 25/2018, de 21 de diciembre. Ref. BOE-A-2018-17599#dd",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Cuantificación de las ayudas.",
+          "nota": "Se modifica el apartado 4 por la disposición final 1 del Real Decreto 316/2019, de 26 de abril. Ref. BOE-A-2019-6350",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Solicitud.",
+          "nota": "Ref. BOE-A-2014-8495 (vigencia 2014-08-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Instrucción de las ayudas.",
+          "nota": "Ref. BOE-A-2014-8495 (vigencia 2014-08-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Resolución.",
+          "nota": "Ref. BOE-A-2014-8495 (vigencia 2014-08-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Justificación y pago de las ayudas.",
+          "nota": "Ref. BOE-A-2014-8495 (vigencia 2014-08-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Requisitos.",
+          "nota": "Se deroga por la disposición derogatoria única.a) del Real Decreto-ley 25/2018, de 21 de diciembre. Ref. BOE-A-2018-17599#a3",
+          "derogado": true
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Exclusión de las ayudas sociales por costes laborales mediante bajas indemnizadas.",
+          "nota": "Ref. BOE-A-2014-8495 (vigencia 2014-08-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Cuantificación de las ayudas.",
+          "nota": "Ref. BOE-A-2014-8495 (vigencia 2014-08-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Solicitud.",
+          "nota": "Ref. BOE-A-2014-8495 (vigencia 2014-08-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Instrucción de las ayudas.",
+          "nota": "Ref. BOE-A-2014-8495 (vigencia 2014-08-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Resolución.",
+          "nota": "Ref. BOE-A-2014-8495 (vigencia 2014-08-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Justificación y pago de las ayudas.",
+          "nota": "Ref. BOE-A-2014-8495 (vigencia 2014-08-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Recolocaciones de trabajadores excedentes.",
+          "nota": "Ref. BOE-A-2014-8495 (vigencia 2014-08-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Inspección e información.",
+          "nota": "Ref. BOE-A-2014-8495 (vigencia 2014-08-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Entidades colaboradoras.",
+          "nota": "Ref. BOE-A-2014-8495 (vigencia 2014-08-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Modificación y reintegro.",
+          "nota": "Ref. BOE-A-2014-8495 (vigencia 2014-08-07)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2014-8275": {
+      "idBoe": "BOE-A-2014-8275",
+      "titulo": "Real Decreto 624/2014, de 18 de julio, por el que se desarrolla el derecho de remuneración a los autores por los préstamos de sus obras realizados en determinados establecimientos accesibles al público.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20140718",
+      "fechaPublicacion": "20140801",
+      "fechaActualizacionBoe": "20251219T181236Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20140802",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2014/07/18/624",
+      "indiceScript": "leyes/BOE-A-2014-8275/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 8,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 8,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2014-8275 (vigencia 2014-08-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2014-8275 (vigencia 2014-08-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Hecho generador.",
+          "nota": "Ref. BOE-A-2014-8275 (vigencia 2014-08-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Sujetos beneficiarios.",
+          "nota": "Ref. BOE-A-2014-8275 (vigencia 2014-08-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Sujetos obligados al pago de la remuneración y procedimiento de pago.",
+          "nota": "Ref. BOE-A-2014-8275 (vigencia 2014-08-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Colaboración entre Administraciones Públicas.",
+          "nota": "Ref. BOE-A-2014-8275 (vigencia 2014-08-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Cálculo de la cuantía de la remuneración.",
+          "nota": "Ref. BOE-A-2014-8275 (vigencia 2014-08-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Distribución de la remuneración.",
+          "nota": "Ref. BOE-A-2014-8275 (vigencia 2014-08-02)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2014-8276": {
+      "idBoe": "BOE-A-2014-8276",
+      "titulo": "Real Decreto 628/2014, de 18 de julio, por el que se regulan las peculiaridades del régimen de autorizaciones para conducir vehículos pertenecientes a las Fuerzas Armadas y a la Guardia Civil.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20140718",
+      "fechaPublicacion": "20140801",
+      "fechaActualizacionBoe": "20251219T181236Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20150201",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2014/07/18/628",
+      "indiceScript": "leyes/BOE-A-2014-8276/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 22,
+      "totalBloques": 4,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 22,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2014-8276 (vigencia 2015-02-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Requisitos para su expedición.",
+          "nota": "Ref. BOE-A-2014-8276 (vigencia 2015-02-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Excepciones.",
+          "nota": "Ref. BOE-A-2014-8276 (vigencia 2015-02-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Obligaciones de los titulares de las autorizaciones para conducir.",
+          "nota": "Ref. BOE-A-2014-8276 (vigencia 2015-02-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Facultad para su expedición.",
+          "nota": "Ref. BOE-A-2014-8276 (vigencia 2015-02-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Prórroga de la vigencia.",
+          "nota": "Ref. BOE-A-2014-8276 (vigencia 2015-02-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Expedición de duplicados.",
+          "nota": "Ref. BOE-A-2014-8276 (vigencia 2015-02-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Informes de aptitud psicofísica.",
+          "nota": "Ref. BOE-A-2014-8276 (vigencia 2015-02-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Formación a impartir, pruebas a realizar y vehículos a utilizar en las mismas.",
+          "nota": "Ref. BOE-A-2014-8276 (vigencia 2015-02-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Canje de las autorizaciones para conducir por sus equivalentes militares.",
+          "nota": "Ref. BOE-A-2014-8276 (vigencia 2015-02-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Régimen sancionador.",
+          "nota": "Ref. BOE-A-2014-8276 (vigencia 2015-02-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Clases de permisos de conducción.",
+          "nota": "Ref. BOE-A-2014-8276 (vigencia 2015-02-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Requisitos para la obtención de los permisos de conducción canjeables.",
+          "nota": "Ref. BOE-A-2014-8276 (vigencia 2015-02-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Requisitos para la obtención del permiso de conducción de la clase F.",
+          "nota": "Ref. BOE-A-2014-8276 (vigencia 2015-02-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Peculiaridades en la conducción de vehículos.",
+          "nota": "Redacción anterior:",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Modelo del permiso de conducción.",
+          "nota": "Ref. BOE-A-2014-8276 (vigencia 2015-02-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Pérdida de vigencia del permiso de conducción.",
+          "nota": "Ref. BOE-A-2014-8276 (vigencia 2015-02-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Requisitos para su obtención y prórroga.",
+          "nota": "Ref. BOE-A-2014-8276 (vigencia 2015-02-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Modelo de la autorización especial.",
+          "nota": "Ref. BOE-A-2014-8276 (vigencia 2015-02-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Finalidad de los Registros de Conductores.",
+          "nota": "Ref. BOE-A-2014-8276 (vigencia 2015-02-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Datos que han de figurar en los Registros.",
+          "nota": "Ref. BOE-A-2014-8276 (vigencia 2015-02-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Tratamiento y cesión de datos.",
+          "nota": "Ref. BOE-A-2014-8276 (vigencia 2015-02-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2014-8061": {
+      "idBoe": "BOE-A-2014-8061",
+      "titulo": "Real Decreto 577/2014, de 4 de julio, por el que se regula la tarjeta de movimiento equina.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20140704",
+      "fechaPublicacion": "20140729",
+      "fechaActualizacionBoe": "20251219T181235Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20141001",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2014/07/04/577",
+      "indiceScript": "leyes/BOE-A-2014-8061/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 11,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 11,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2014-8061 (vigencia 2014-10-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2014-8061 (vigencia 2014-10-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Emisión de la tarjeta de movimiento equina.",
+          "nota": "Ref. BOE-A-2014-8061 (vigencia 2014-10-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Uso de la tarjeta de movimiento equina.",
+          "nota": "Ref. BOE-A-2014-8061 (vigencia 2014-10-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Características físicas.",
+          "nota": "Ref. BOE-A-2014-8061 (vigencia 2014-10-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Normas y estándares internacionales.",
+          "nota": "Ref. BOE-A-2014-8061 (vigencia 2014-10-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Diseño y personalización gráfica.",
+          "nota": "Ref. BOE-A-2014-8061 (vigencia 2014-10-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Información almacenada en la tarjeta de movimiento equina.",
+          "nota": "Ref. BOE-A-2014-8061 (vigencia 2014-10-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Actualización de datos de la tarjeta de movimiento equina.",
+          "nota": "Ref. BOE-A-2014-8061 (vigencia 2014-10-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Chip y personalización de las estructuras de datos.",
+          "nota": "Ref. BOE-A-2014-8061 (vigencia 2014-10-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Régimen sancionador.",
+          "nota": "Ref. BOE-A-2014-8061 (vigencia 2014-10-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2014-8132": {
+      "idBoe": "BOE-A-2014-8132",
+      "titulo": "Real Decreto 635/2014, de 25 de julio, por el que se desarrolla la metodología de cálculo del periodo medio de pago a proveedores de las Administraciones Públicas y las condiciones y el procedimiento de retención de recursos de los regímenes de financiación, previstos en la Ley Orgánica 2/2012, de 27 de abril, de Estabilidad Presupuestaria y Sostenibilidad Financiera.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20140725",
+      "fechaPublicacion": "20140730",
+      "fechaActualizacionBoe": "20251219T181235Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20140731",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2014/07/25/635",
+      "indiceScript": "leyes/BOE-A-2014-8132/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 11,
+      "totalBloques": 3,
+      "articulosConHistorial": 6,
+      "modificadosUltimaPasada": 11,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Se modifica por el art. único.1 del Real Decreto 1040/2017, de 22 de diciembre. Ref. BOE-A-2017-15364",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito subjetivo de aplicación.",
+          "nota": "Ref. BOE-A-2014-8132 (vigencia 2014-07-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Operaciones seleccionadas para el cálculo del período medio de pago a proveedores.",
+          "nota": "Ref. BOE-A-2014-8132 (vigencia 2014-07-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Cálculo del periodo medio de pago global a proveedores.",
+          "nota": "Ref. BOE-A-2014-8132 (vigencia 2014-07-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Cálculo del periodo medio de pago de cada entidad.",
+          "nota": "Se modifica, con efectos de 1 de abril de 2018, por el art. único.2 del Real Decreto 1040/2017, de 22 de diciembre. Ref. BOE-A-2017-15364",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Publicidad del periodo medio de pago a proveedores.",
+          "nota": "Ref. BOE-A-2014-8132 (vigencia 2014-07-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Seguimiento del periodo medio de pago a proveedores de las Comunidades Autónomas.",
+          "nota": "Se modifica por el art. único.3 del Real Decreto 1040/2017, de 22 de diciembre. Ref. BOE-A-2017-15364",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Inicio del procedimiento.",
+          "nota": "Se modifica por el art. único.4 del Real Decreto 1040/2017, de 22 de diciembre. Ref. BOE-A-2017-15364",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Incumplimiento de la obligación de remisión de información.",
+          "nota": "Ref. BOE-A-2014-8132 (vigencia 2014-07-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Procedimiento de cuantificación de importes y selección de facturas de las Comunidades Autónomas y Corporaciones Locales.",
+          "nota": "Se modifica por el art. único.5 del Real Decreto 1040/2017, de 22 de diciembre. Ref. BOE-A-2017-15364",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Procedimiento para el pago de facturas.",
+          "nota": "Se modifica por el art. único.6 del Real Decreto 1040/2017, de 22 de diciembre. Ref. BOE-A-2017-15364",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2014-8133": {
+      "idBoe": "BOE-A-2014-8133",
+      "titulo": "Real Decreto 636/2014, de 25 de julio, por el que se crea la Central de Información económico-financiera de las Administraciones Públicas y se regula la remisión de información por el Banco de España y las entidades financieras al Ministerio de Hacienda y Administraciones Públicas.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20140725",
+      "fechaPublicacion": "20140730",
+      "fechaActualizacionBoe": "20251219T181235Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20140731",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2014/07/25/636",
+      "indiceScript": "leyes/BOE-A-2014-8133/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 12,
+      "totalBloques": 2,
+      "articulosConHistorial": 6,
+      "modificadosUltimaPasada": 12,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Creación de la Central de Información económico-financiera de las Administraciones Públicas.",
+          "nota": "Se modifica por el art. único.1 del Real Decreto 748/2019, de 27 de diciembre. Ref. BOE-A-2019-18613",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Funciones.",
+          "nota": "Se modifica por el art. único.2 del Real Decreto 748/2019, de 27 de diciembre. Ref. BOE-A-2019-18613",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Información que se publicará a través de la Central de Información económico- financiera de las Administraciones Públicas.",
+          "nota": "Se modifica por el art. único.3 del Real Decreto 748/2019, de 27 de diciembre. Ref. BOE-A-2019-18613",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Publicidad.",
+          "nota": "Ref. BOE-A-2014-8133 (vigencia 2014-07-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Sujetos obligados al suministro de la información.",
+          "nota": "Se modifica por el art. único.4 del Real Decreto 748/2019, de 27 de diciembre. Ref. BOE-A-2019-18613",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Periodicidad y medios de suministro de la información.",
+          "nota": "Se modifica por el art. único.5 del Real Decreto 748/2019, de 27 de diciembre. Ref. BOE-A-2019-18613",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Incumplimiento de la obligación de suministro de información.",
+          "nota": "Ref. BOE-A-2014-8133 (vigencia 2014-07-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Acceso a la información ubicada en la Central de Información económico-financiera de las Administraciones Públicas.",
+          "nota": "Ref. BOE-A-2014-8133 (vigencia 2014-07-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Conservación de los datos.",
+          "nota": "Se modifica por el art. único.6 del Real Decreto 748/2019, de 27 de diciembre. Ref. BOE-A-2019-18613",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Remisión de información por el Banco de España y las entidades financieras.",
+          "nota": "Ref. BOE-A-2014-8133 (vigencia 2014-07-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Periodicidad y medios de remisión de la información.",
+          "nota": "Ref. BOE-A-2014-8133 (vigencia 2014-07-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Incumplimiento de la obligación de suministro de información.",
+          "nota": "Ref. BOE-A-2014-8133 (vigencia 2014-07-31)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2014-8138": {
+      "idBoe": "BOE-A-2014-8138",
+      "titulo": "Real Decreto 592/2014, de 11 de julio, por el que se regulan las prácticas académicas externas de los estudiantes universitarios.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20140711",
+      "fechaPublicacion": "20140730",
+      "fechaActualizacionBoe": "20251219T181235Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20140731",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2014/07/11/592",
+      "indiceScript": "leyes/BOE-A-2014-8138/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 18,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 18,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2014-8138 (vigencia 2014-07-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definición, naturaleza y caracteres de las prácticas externas.",
+          "nota": "Ref. BOE-A-2014-8138 (vigencia 2014-07-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Fines.",
+          "nota": "Ref. BOE-A-2014-8138 (vigencia 2014-07-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Modalidades de prácticas académicas externas.",
+          "nota": "Ref. BOE-A-2014-8138 (vigencia 2014-07-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Duración y horarios de realización de las prácticas.",
+          "nota": "Ref. BOE-A-2014-8138 (vigencia 2014-07-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. El proyecto formativo.",
+          "nota": "Ref. BOE-A-2014-8138 (vigencia 2014-07-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Convenios de Cooperación Educativa.",
+          "nota": "Ref. BOE-A-2014-8138 (vigencia 2014-07-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Destinatarios de las prácticas y requisitos para su realización.",
+          "nota": "Ref. BOE-A-2014-8138 (vigencia 2014-07-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Derechos y deberes de los estudiantes en prácticas.",
+          "nota": "Ref. BOE-A-2014-8138 (vigencia 2014-07-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Tutorías y requisitos para ejercerlas.",
+          "nota": "Ref. BOE-A-2014-8138 (vigencia 2014-07-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Derechos y deberes del tutor de la entidad colaboradora.",
+          "nota": "Ref. BOE-A-2014-8138 (vigencia 2014-07-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Derechos y deberes del tutor académico de la universidad.",
+          "nota": "Ref. BOE-A-2014-8138 (vigencia 2014-07-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Informe de seguimiento intermedio e informe final del tutor de la entidad colaboradora.",
+          "nota": "Ref. BOE-A-2014-8138 (vigencia 2014-07-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Informe de seguimiento intermedio y memoria final de las prácticas del estudiante.",
+          "nota": "Ref. BOE-A-2014-8138 (vigencia 2014-07-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Evaluación de las prácticas.",
+          "nota": "Ref. BOE-A-2014-8138 (vigencia 2014-07-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Reconocimiento académico y acreditación.",
+          "nota": "Ref. BOE-A-2014-8138 (vigencia 2014-07-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Oferta, difusión y adjudicación de las prácticas externas.",
+          "nota": "Ref. BOE-A-2014-8138 (vigencia 2014-07-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Garantía de calidad de las prácticas externas.",
+          "nota": "Ref. BOE-A-2014-8138 (vigencia 2014-07-31)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2014-7877": {
+      "idBoe": "BOE-A-2014-7877",
+      "titulo": "Ley 14/2014, de 24 de julio, de Navegación Marítima.",
+      "rango": "Ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20140724",
+      "fechaPublicacion": "20140725",
+      "fechaActualizacionBoe": "20251219T181234Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20140925",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/l/2014/07/24/14",
+      "indiceScript": "leyes/BOE-A-2014-7877/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 524,
+      "totalBloques": 11,
+      "articulosConHistorial": 5,
+      "modificadosUltimaPasada": 524,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2014-7877 (vigencia 2014-09-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Fuentes e interpretación.",
+          "nota": "Ref. BOE-A-2014-7877 (vigencia 2014-09-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Navegación de buques de Estado y de guerra.",
+          "nota": "Ref. BOE-A-2014-7877 (vigencia 2014-09-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Ámbito espacial de aplicación.",
+          "nota": "Ref. BOE-A-2014-7877 (vigencia 2014-09-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Aplicación a buques nacionales.",
+          "nota": "Ref. BOE-A-2014-7877 (vigencia 2014-09-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Aplicación a embarcaciones y artefactos navales.",
+          "nota": "Ref. BOE-A-2014-7877 (vigencia 2014-09-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Entrada en puerto.",
+          "nota": "Ref. BOE-A-2014-7877 (vigencia 2014-09-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Cierre de puertos.",
+          "nota": "Ref. BOE-A-2014-7877 (vigencia 2014-09-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Arribada forzosa.",
+          "nota": "Ref. BOE-A-2014-7877 (vigencia 2014-09-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Régimen general de visita y de estadía.",
+          "nota": "Ref. BOE-A-2014-7877 (vigencia 2014-09-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Polizones.",
+          "nota": "Ref. BOE-A-2014-7877 (vigencia 2014-09-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Jurisdicción sobre buques extranjeros.",
+          "nota": "Ref. BOE-A-2014-7877 (vigencia 2014-09-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Buques de propulsión nuclear.",
+          "nota": "Ref. BOE-A-2014-7877 (vigencia 2014-09-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Buques que transporten sustancias radioactivas.",
+          "nota": "Ref. BOE-A-2014-7877 (vigencia 2014-09-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Buques que transporten mercancías peligrosas.",
+          "nota": "Ref. BOE-A-2014-7877 (vigencia 2014-09-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Atraque, amarre y fondeo de buques inactivos.",
+          "nota": "Ref. BOE-A-2014-7877 (vigencia 2014-09-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Empleo de medios radioelectrónicos a bordo.",
+          "nota": "Ref. BOE-A-2014-7877 (vigencia 2014-09-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Despacho de buques.",
+          "nota": "Ref. BOE-A-2014-7877 (vigencia 2014-09-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Régimen general de la navegación en los espacios marítimos españoles.",
+          "nota": "Ref. BOE-A-2014-7877 (vigencia 2014-09-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Excepciones al régimen general de la navegación en los espacios marítimos españoles.",
+          "nota": "Ref. BOE-A-2014-7877 (vigencia 2014-09-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Detención y fondeo.",
+          "nota": "Ref. BOE-A-2014-7877 (vigencia 2014-09-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Exhibición del pabellón y submarinos.",
+          "nota": "Ref. BOE-A-2014-7877 (vigencia 2014-09-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Régimen especial de navegación por la zona contigua.",
+          "nota": "Ref. BOE-A-2014-7877 (vigencia 2014-09-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Navegación de buques pesqueros.",
+          "nota": "Ref. BOE-A-2014-7877 (vigencia 2014-09-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Navegación de buques de investigación.",
+          "nota": "Ref. BOE-A-2014-7877 (vigencia 2014-09-25)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2014-7684": {
+      "idBoe": "BOE-A-2014-7684",
+      "titulo": "Real Decreto 625/2014, de 18 de julio, por el que se regulan determinados aspectos de la gestión y control de los procesos por incapacidad temporal en los primeros trescientos sesenta y cinco días de su duración.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20140718",
+      "fechaPublicacion": "20140721",
+      "fechaActualizacionBoe": "20251219T181233Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20140901",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2014/07/18/625",
+      "indiceScript": "leyes/BOE-A-2014-7684/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 10,
+      "totalBloques": 1,
+      "articulosConHistorial": 5,
+      "modificadosUltimaPasada": 10,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2014-7684 (vigencia 2014-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Declaraciones médicas de baja y de confirmación de la baja en los procesos de incapacidad temporal.",
+          "nota": "Téngase en cuenta que esta última modificación del apartado 3, por el art. único.1 del Real Decreto 1060/2022, de 27 de diciembre. Ref. BOE-A-2023-160, entrará en vigor el 1 de abril de 2023 según establece su disposición final única",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Normas relativas a la determinación de la contingencia causante de la incapacidad temporal.",
+          "nota": "Se modifica por la disposición final 1.2 del Real Decreto 231/2017, de 10 de marzo. Ref. BOE-A-2017-3125#df",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Informes complementarios y de control.",
+          "nota": "Ref. BOE-A-2014-7684 (vigencia 2014-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Declaraciones médicas de alta en los procesos de incapacidad temporal.",
+          "nota": "Se modifica por la disposición final 1.3 del Real Decreto 231/2017, de 10 de marzo. Ref. BOE-A-2017-3125#df",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Propuestas de alta médica formuladas por las mutuas en los procesos derivados de contingencias comunes.",
+          "nota": "Téngase en cuenta que esta última modificación del apartado 3, por el art. único.2 del Real Decreto 1060/2022, de 27 de diciembre. Ref. BOE-A-2023-160, entrará en vigor el 1 de abril de 2023 según establece su disposición final única",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Tramitación de los partes médicos y expedición de altas médicas por el Instituto Nacional de la Seguridad Social o, en su caso, el Instituto Social de la Marina.",
+          "nota": "Téngase en cuenta que esta última modificación, por el art. único.3 del Real Decreto 1060/2022, de 27 de diciembre. Ref. BOE-A-2023-160, entrará en vigor el 1 de abril de 2023 según establece su disposición final única",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Seguimiento y control de la prestación económica y de las situaciones de incapacidad temporal.",
+          "nota": "Ref. BOE-A-2014-7684 (vigencia 2014-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Requerimientos a los trabajadores para reconocimiento médico.",
+          "nota": "Ref. BOE-A-2014-7684 (vigencia 2014-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Cooperación y coordinación.",
+          "nota": "Ref. BOE-A-2014-7684 (vigencia 2014-09-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2014-7685": {
+      "idBoe": "BOE-A-2014-7685",
+      "titulo": "Real Decreto 596/2014, de 11 de julio, por el que se regula el funcionamiento y se establece la estructura orgánica básica del Museo Naval, su Real Patronato y los museos filiales.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20140711",
+      "fechaPublicacion": "20140721",
+      "fechaActualizacionBoe": "20251219T181233Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20140722",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2014/07/11/596",
+      "indiceScript": "leyes/BOE-A-2014-7685/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 12,
+      "totalBloques": 1,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 12,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2014-7685 (vigencia 2014-07-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Naturaleza y adscripción del Museo Naval y sus museos filiales.",
+          "nota": "Se modifica el apartado 4 por la disposición final 3 del Real Decreto 998/2017, de 24 de noviembre. Ref. BOE-A-2017-13645#df-3",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Fines.",
+          "nota": "Ref. BOE-A-2014-7685 (vigencia 2014-07-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Funciones.",
+          "nota": "Ref. BOE-A-2014-7685 (vigencia 2014-07-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Las colecciones.",
+          "nota": "Ref. BOE-A-2014-7685 (vigencia 2014-07-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Órganos rectores y de asesoramiento.",
+          "nota": "Ref. BOE-A-2014-7685 (vigencia 2014-07-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Del Real Patronato.",
+          "nota": "Ref. BOE-A-2014-7685 (vigencia 2014-07-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Funciones del Presidente y del Pleno del Real Patronato.",
+          "nota": "Ref. BOE-A-2014-7685 (vigencia 2014-07-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Régimen jurídico del Real Patronato.",
+          "nota": "Ref. BOE-A-2014-7685 (vigencia 2014-07-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Dirección del Museo.",
+          "nota": "Ref. BOE-A-2014-7685 (vigencia 2014-07-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Dirección técnica.",
+          "nota": "Ref. BOE-A-2014-7685 (vigencia 2014-07-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. La Junta de Gobierno.",
+          "nota": "Ref. BOE-A-2014-7685 (vigencia 2014-07-22)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2014-7575": {
+      "idBoe": "BOE-A-2014-7575",
+      "titulo": "Real Decreto 550/2014, de 27 de junio, por el que se desarrollan los requisitos y el procedimiento para el reconocimiento de las Entidades Asociativas Prioritarias y para su inscripción y baja en el Registro Nacional de Entidades Asociativas Prioritarias, previsto en la Ley 13/2013, de 2 de agosto, de fomento de la integración de cooperativas y de otras entidades asociativas de carácter agroalimentario.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20140627",
+      "fechaPublicacion": "20140717",
+      "fechaActualizacionBoe": "20251219T181231Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20141017",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2014/06/27/550",
+      "indiceScript": "leyes/BOE-A-2014-7575/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 8,
+      "totalBloques": 3,
+      "articulosConHistorial": 7,
+      "modificadosUltimaPasada": 8,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2014-7575 (vigencia 2014-10-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito del reconocimiento.",
+          "nota": "Se modifica por el artículo único.1 del Real Decreto 526/2023, de 20 de junio. Ref. BOE-A-2023-14681",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Solicitud de reconocimiento como EAP.",
+          "nota": "Se modifica por el art. único.2 del Real Decreto 526/2023, de 20 de junio. Ref. BOE-A-2023-14681",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Subsanación.",
+          "nota": "Se modifica por el art. único.3 del Real Decreto 161/2019, de 22 de marzo. Ref. BOE-A-2019-5086",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Procedimiento de reconocimiento.",
+          "nota": "Se modifica por el art. único.3 del Real Decreto 526/2023, de 20 de junio. Ref. BOE-A-2023-14681",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Obligación de comunicación anual de las EAP.",
+          "nota": "Se modifica el apartado 1 por el art. único.4 del Real Decreto 526/2023, de 20 de junio. Ref. BOE-A-2023-14681",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Funcionamiento del Registro Nacional de Entidades Asociativas Prioritarias.",
+          "nota": "Se modifica por el art. 1.3 del Real Decreto 1151/2015, de 18 de diciembre. Ref. BOE-A-2015-13876.",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Modificación de las condiciones y cancelación del reconocimiento.",
+          "nota": "Se modifica el apartado 3 por el art. único.5 del Real Decreto 526/2023, de 20 de junio. Ref. BOE-A-2023-14681",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2014-7290": {
+      "idBoe": "BOE-A-2014-7290",
+      "titulo": "Real Decreto 415/2014, de 6 de junio, por el que se regula la composición y funciones del Consejo Nacional del Clima.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20140606",
+      "fechaPublicacion": "20140710",
+      "fechaActualizacionBoe": "20251219T181230Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20140711",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2014/06/06/415",
+      "indiceScript": "leyes/BOE-A-2014-7290/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 6,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 6,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto, naturaleza y adscripción.",
+          "nota": "Ref. BOE-A-2014-7290 (vigencia 2014-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Funciones.",
+          "nota": "Ref. BOE-A-2014-7290 (vigencia 2014-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Composición.",
+          "nota": "Ref. BOE-A-2014-7290 (vigencia 2014-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Nombramientos.",
+          "nota": "Ref. BOE-A-2014-7290 (vigencia 2014-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. La Secretaría del Consejo Nacional del Clima.",
+          "nota": "Ref. BOE-A-2014-7290 (vigencia 2014-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Funcionamiento.",
+          "nota": "Ref. BOE-A-2014-7290 (vigencia 2014-07-11)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2014-7533": {
+      "idBoe": "BOE-A-2014-7533",
+      "titulo": "Real Decreto 579/2014, de 4 de julio, por el que se desarrollan determinados aspectos de la Ley 14/2013, de 27 de septiembre, de apoyo a los emprendedores y su internacionalización, en materia de cédulas y bonos de internacionalización.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20140704",
+      "fechaPublicacion": "20140716",
+      "fechaActualizacionBoe": "20251219T181230Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20140717",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2014/07/04/579",
+      "indiceScript": "leyes/BOE-A-2014-7533/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 18,
+      "totalBloques": 4,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 18,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2014-7533 (vigencia 2014-07-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Emisores de cédulas y bonos de internacionalización.",
+          "nota": "Ref. BOE-A-2014-7533 (vigencia 2014-07-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Información que deben contener las cédulas de internacionalización.",
+          "nota": "Ref. BOE-A-2014-7533 (vigencia 2014-07-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Información que deben contener los bonos de internacionalización.",
+          "nota": "Ref. BOE-A-2014-7533 (vigencia 2014-07-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Normas generales de emisión.",
+          "nota": "Ref. BOE-A-2014-7533 (vigencia 2014-07-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Emisión de cédulas de internacionalización.",
+          "nota": "Ref. BOE-A-2014-7533 (vigencia 2014-07-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Emisión de bonos de internacionalización.",
+          "nota": "Ref. BOE-A-2014-7533 (vigencia 2014-07-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Sindicato de tenedores de bonos.",
+          "nota": "Ref. BOE-A-2014-7533 (vigencia 2014-07-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Instrumentos financieros derivados vinculados a la emisión de cédulas o bonos de internacionalización.",
+          "nota": "Ref. BOE-A-2014-7533 (vigencia 2014-07-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Registro contable especial.",
+          "nota": "Ref. BOE-A-2014-7533 (vigencia 2014-07-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Extinción y prescripción.",
+          "nota": "Ref. BOE-A-2014-7533 (vigencia 2014-07-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Límites de emisión de los bonos de internacionalización.",
+          "nota": "Ref. BOE-A-2014-7533 (vigencia 2014-07-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Límites de emisión de las cédulas de internacionalización.",
+          "nota": "Ref. BOE-A-2014-7533 (vigencia 2014-07-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Restablecimiento de la proporción.",
+          "nota": "Ref. BOE-A-2014-7533 (vigencia 2014-07-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Modos de transmisión.",
+          "nota": "Ref. BOE-A-2014-7533 (vigencia 2014-07-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Admisión en mercados regulados o en sistemas multilaterales de negociación.",
+          "nota": "Ref. BOE-A-2014-7533 (vigencia 2014-07-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Operaciones sobre cédulas y bonos de internacionalización propios.",
+          "nota": "Ref. BOE-A-2014-7533 (vigencia 2014-07-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Competencias de supervisión.",
+          "nota": "Ref. BOE-A-2014-7533 (vigencia 2014-07-17)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2014-7064": {
+      "idBoe": "BOE-A-2014-7064",
+      "titulo": "Real Decreto-ley 8/2014, de 4 de julio, de aprobación de medidas urgentes para el crecimiento, la competitividad y la eficiencia.",
+      "rango": "Real Decreto-ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20140704",
+      "fechaPublicacion": "20140705",
+      "fechaActualizacionBoe": "20251219T181229Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20140705",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rdl/2014/07/04/8",
+      "indiceScript": "leyes/BOE-A-2014-7064/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 124,
+      "totalBloques": 5,
+      "articulosConHistorial": 2,
+      "modificadosUltimaPasada": 124,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Modificación de la Ley 66/1997, de 30 de diciembre, de Medidas Fiscales, Administrativas y del Orden Social, para adaptar el Fondo para Operaciones de Inversión en el Exterior de la Pequeña y Mediana Empresa (FONPYME).",
+          "nota": "Ref. BOE-A-2014-7064 (vigencia 2014-07-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Programa de garantías del Instituto de Crédito Oficial para favorecer la financiación y la internacionalización de la empresa española.",
+          "nota": "Ref. BOE-A-2014-7064 (vigencia 2014-07-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Cancelación de las operaciones de préstamo formalizadas por las entidades locales con el Fondo para la Financiación de los Pagos a Proveedores.",
+          "nota": "Ref. BOE-A-2014-7064 (vigencia 2014-07-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Declaración de zonas de gran afluencia turística en los municipios que reuniesen en 2013 los requisitos del artículo 5.5 de la Ley 1/2004, de 21 de diciembre, de Horarios Comerciales, en la redacción dada por este real decreto-ley.",
+          "nota": "Ref. BOE-A-2014-7064 (vigencia 2014-07-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Declaración de zonas de gran afluencia turística de la disposición adicional undécima del Real Decreto-ley 20/2012, de 13 de julio, de medidas para garantizar la estabilidad presupuestaria y de fomento de la competitividad.",
+          "nota": "Ref. BOE-A-2014-7064 (vigencia 2014-07-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Modificación de la Ley 7/1996, de 15 de enero, de Ordenación del Comercio Minorista.",
+          "nota": "Ref. BOE-A-2014-7064 (vigencia 2014-07-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Modificación de la Ley 1/2004, de 21 de diciembre, de Horarios Comerciales.",
+          "nota": "Ref. BOE-A-2014-7064 (vigencia 2014-07-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Modificación de la Ley 55/2007, de 28 de diciembre, del Cine.",
+          "nota": "Ref. BOE-A-2014-7064 (vigencia 2014-07-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2014-7064 (vigencia 2014-07-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Definiciones.",
+          "nota": "Ref. BOE-A-2014-7064 (vigencia 2014-07-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Límites máximos a las tasas de intercambio.",
+          "nota": "Ref. BOE-A-2014-7064 (vigencia 2014-07-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Prohibición de la repercusión de gastos al ordenante.",
+          "nota": "Ref. BOE-A-2014-7064 (vigencia 2014-07-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Obligaciones de información al Banco de España.",
+          "nota": "Ref. BOE-A-2014-7064 (vigencia 2014-07-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Seguimiento.",
+          "nota": "Ref. BOE-A-2014-7064 (vigencia 2014-07-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Régimen sancionador.",
+          "nota": "Ref. BOE-A-2014-7064 (vigencia 2014-07-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Finalidad y objeto.",
+          "nota": "Ref. BOE-A-2014-7064 (vigencia 2014-07-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Gestión directa de los aeropuertos de interés general.",
+          "nota": "Ref. BOE-A-2014-7064 (vigencia 2014-07-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Cambio de denominación.",
+          "nota": "Ref. BOE-A-2014-7064 (vigencia 2014-07-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Definiciones en el ámbito aeroportuario.",
+          "nota": "Ref. BOE-A-2014-7064 (vigencia 2014-07-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Competencias, deber de colaboración y financiación.",
+          "nota": "Redactado el apartado 7 conforme a la corrección de errores publicada en el BOE núm. 167, de 10 de julio de 2014. Ref. BOE-A-2014-7287.",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Servicio de interés económico general.",
+          "nota": "Ref. BOE-A-2014-7064 (vigencia 2014-07-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Garantías para el mantenimiento de la red de aeropuertos de interés general.",
+          "nota": "Ref. BOE-A-2014-7064 (vigencia 2014-07-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Documento de Regulación Aeroportuaria.",
+          "nota": "Ref. BOE-A-2014-7064 (vigencia 2014-07-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Propuesta de Aena, S.A., de Documento de Regulación Aeroportuaria (DORA) y consultas.",
+          "nota": "Ref. BOE-A-2014-7064 (vigencia 2014-07-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Elaboración y propuesta de aprobación del Documento de Regulación Aeroportuaria (DORA).",
+          "nota": "Ref. BOE-A-2014-7064 (vigencia 2014-07-05)",
           "derogado": false
         }
       ],

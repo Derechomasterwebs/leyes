@@ -489,6 +489,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title1",
       "art-6",
       "Artículo 6. Ensayos de pre y postcontrol."
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title1",
+      "art-4",
+      "Artículo 4. Exclusiones."
     ]
   ],
   "epidemiologica": [
@@ -839,6 +845,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title1",
       "art-3",
       "Artículo 3. Naturaleza y finalidad del registro."
+    ],
+    [
+      "BOE-A-2014-13621",
+      "title4",
+      "art-18",
+      "Artículo 18. Medidas cautelares."
     ]
   ],
   "epigrafes": [
@@ -1537,6 +1549,18 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title1",
       "art-4",
       "Artículo 4. Registro de primeros compradores."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-66",
+      "Artículo 66. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2014-13261",
+      "title1",
+      "art-5",
+      "Artículo 5. Operaciones que afecten a dos o más comunid"
     ]
   ],
   "epigrafe": [
@@ -2665,6 +2689,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title5",
       "art-24",
       "Artículo 24. Detección y notificación."
+    ],
+    [
+      "BOE-A-2014-8061",
+      "title1",
+      "art-4",
+      "Artículo 4. Uso de la tarjeta de movimiento equina."
     ]
   ],
   "epidemiologicos": [
@@ -3071,6 +3101,18 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-8061",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2014-8061",
+      "title1",
+      "art-4",
+      "Artículo 4. Uso de la tarjeta de movimiento equina."
     ]
   ],
   "episiotomia": [
@@ -3179,6 +3221,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title7",
       "art-31",
       "Artículo 31. Procedimiento general de actuación en situ"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title4",
+      "art-186",
+      "Artículo 186. Obligación de comunicar accidentes."
     ]
   ],
   "epidemiologia": [
@@ -3303,6 +3351,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title1",
       "art-6",
       "Artículo 6. La Delegación del Gobierno para el Plan Nac"
+    ],
+    [
+      "BOE-A-2014-13621",
+      "title1",
+      "art-5",
+      "Artículo 5. Obligaciones generales y responsabilidad."
     ]
   ],
   "epresa": [

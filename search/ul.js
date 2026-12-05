@@ -5315,6 +5315,42 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title2",
       "art-11",
       "Artículo 11. Modificación de La Ley 10/2012, de 20 de n"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title3",
+      "art-44",
+      "Artículo 44. Respuesta en los casos de entrega condicio"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title5",
+      "art-99",
+      "Artículo 99. Consecuencias de la resolución de libertad"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title5",
+      "art-100",
+      "Artículo 100. Devolución de la resolución de libertad v"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title5",
+      "art-106",
+      "Artículo 106. Adopción por el Juez Central de lo Penal "
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title6",
+      "art-120",
+      "Artículo 120. Competencias de la autoridad judicial esp"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title6",
+      "art-125",
+      "Artículo 125. Competencias para la adopción de decision"
     ]
   ],
   "ultimaran": [
@@ -5541,6 +5577,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
       "Artículo único. Modificación de la Ley de Enjuiciamient"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title8",
+      "art-396",
+      "Artículo 396. Reclamaciones sujetas a limitación."
     ]
   ],
   "ultimacion": [
@@ -5893,6 +5935,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-850",
+      "title1",
+      "art-3",
+      "Artículo 3. Sujetos."
     ]
   ],
   "ultimados": [
@@ -6429,6 +6477,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title7",
       "art-114",
       "Artículo 114. Fondos de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title7",
+      "art-102",
+      "Artículo 102. Fondos de Compensación Interterritorial."
     ]
   ],
   "ultrarrapida": [
@@ -6621,6 +6675,18 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title5",
       "art-53",
       "Artículo 53. Importe de los Avales del Estado."
+    ],
+    [
+      "BOE-A-2015-850",
+      "title1",
+      "art-3",
+      "Artículo 3. Sujetos."
+    ],
+    [
+      "BOE-A-2015-850",
+      "title1",
+      "art-5",
+      "Artículo 5. Informes."
     ]
   ],
   "ultimara": [
@@ -6853,6 +6919,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title11",
       "art-113",
       "Artículo 113. Infracciones en materia de productos cosm"
+    ],
+    [
+      "BOE-A-2014-8061",
+      "title1",
+      "art-7",
+      "Artículo 7. Diseño y personalización gráfica."
     ]
   ],
   "ultrarrapidas": [
@@ -7383,6 +7455,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title3",
       "art-7",
       "Artículo 7. Funciones del jefe de instrucción."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-50",
+      "Artículo 50. Operación de aeronaves civiles pilotadas p"
     ]
   ],
   "ultraligera": [

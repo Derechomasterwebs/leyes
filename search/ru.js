@@ -313,6 +313,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title1",
+      "art-11",
+      "Artículo 11. Navegación limitada."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-53",
+      "Artículo 53. Modificación de la Ley 21/2003, de 7 de ju"
     ]
   ],
   "rural": [
@@ -1721,6 +1733,54 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title2",
       "articulo-segundo-modificacion-de-la-ley-38-2015-de-29-de-sep",
       "Artículo segundo. Modificación de la Ley 38/2015, de 29"
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title1",
+      "art-11",
+      "Artículo 11. Navegación limitada."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-220",
+      "Artículo 220. Realización del viaje."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-222",
+      "Artículo 222. Desviación."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-288",
+      "Artículo 288. Menciones del billete de pasaje."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-291",
+      "Artículo 291. Obligación de realizar el viaje."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-297",
+      "Artículo 297. Extinción del contrato."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title9",
+      "art-460",
+      "Artículo 460. Extensión de la cobertura durante el viaj"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-53",
+      "Artículo 53. Modificación de la Ley 21/2003, de 7 de ju"
     ]
   ],
   "ruct": [
@@ -2561,6 +2621,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title4",
       "art-21",
       "Artículo 21. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title4",
+      "art-114",
+      "Artículo 114. Modificación de la Ley 56/2003, de 16 de "
     ]
   ],
   "rurales": [
@@ -4651,6 +4717,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo segundo. Modificación del texto refundido de l"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title7",
+      "art-79",
+      "Artículo 79. Participación de los municipios en los tri"
     ]
   ],
   "ruedas": [
@@ -5145,6 +5217,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-8276",
+      "title2",
+      "art-14",
+      "Artículo 14. Requisitos para la obtención del permiso d"
     ]
   ],
   "rubi": [
@@ -5669,6 +5747,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-81",
+      "Artículo 81. Publicidad."
     ]
   ],
   "rumores": [
@@ -6569,6 +6653,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title2",
       "art-4",
       "Artículo 4. Requisitos mínimos de la oferta de contrato"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-85",
+      "Artículo 85. Forma de llevar los libros."
     ]
   ],
   "rubricaran": [
@@ -6705,6 +6795,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title5",
       "art-39",
       "Artículo 39. Condiciones de utilización de los artes me"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title2",
+      "art-27",
+      "Artículo 27. Reglas de rumbo y gobierno y navegación en"
     ]
   ],
   "rumana": [

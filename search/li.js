@@ -14771,6 +14771,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-10",
       "Artículo 10. Documentación que se acompaña a las solici"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title4",
+      "art-158",
+      "Artículo 158. Inscripción y documentación."
     ]
   ],
   "licencia": [
@@ -17075,6 +17081,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación del título IV de la Ley 34/199"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-116",
+      "Artículo 116. Autorización y limitación de vertidos."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title8",
+      "art-222",
+      "Artículo 222. Supuestos de informe preceptivo y vincula"
     ]
   ],
   "libertades": [
@@ -18225,6 +18243,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-13",
       "Artículo 13. De la Seguridad Social."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title1",
+      "art-13",
+      "Artículo 13. De la Seguridad Social."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-92",
+      "Artículo 92. Pérdida de nacionalidad de procedencia."
     ]
   ],
   "listado": [
@@ -19903,6 +19933,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-3",
       "Artículo 3. Informe preceptivo de la Secretaría de Esta"
+    ],
+    [
+      "BOE-A-2014-13621",
+      "title4",
+      "art-17",
+      "Artículo 17. Registros."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-79",
+      "Artículo 79. Certificado de Matrícula."
     ]
   ],
   "lineales": [
@@ -20809,6 +20851,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-10",
       "Artículo 10. Conceptos de inversión."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 7/1996, de 15 de ene"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-29",
+      "Artículo 29. Contenido del Documento de Regulación Aero"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-53",
+      "Artículo 53. Modificación de la Ley 21/2003, de 7 de ju"
     ]
   ],
   "licito": [
@@ -22063,6 +22123,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-32",
       "Artículo 32. Provisión de seguros de vida."
+    ],
+    [
+      "BOE-A-2014-13302",
+      "title3",
+      "art-6",
+      "Artículo 6. Riesgos políticos."
     ]
   ],
   "liquidacion": [
@@ -25549,6 +25615,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-24",
       "Artículo 24. Financiación de las medidas de apoyo al se"
+    ],
+    [
+      "BOE-A-2014-10874",
+      "title3",
+      "art-15",
+      "Artículo 15. Funciones de la Presidencia del Consejo Ge"
     ]
   ],
   "limitrofes": [
@@ -25899,6 +25971,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-69",
       "Artículo 69. Solicitudes."
+    ],
+    [
+      "BOE-A-2014-13261",
+      "title1",
+      "art-5",
+      "Artículo 5. Operaciones que afecten a dos o más comunid"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-53",
+      "Artículo 53. Modificación de la Ley 21/2003, de 7 de ju"
     ]
   ],
   "litigios": [
@@ -27941,6 +28025,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 7/1996, de 15 de ene"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-56",
+      "Artículo 56. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "liquidador": [
@@ -28165,6 +28261,72 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-6",
       "Artículo 6. Desagregación de la base imponible en las i"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-356",
+      "Artículo 356. Libertad de pactos."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title9",
+      "art-437",
+      "Artículo 437. Liquidación del siniestro y pago de la in"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title10",
+      "art-493",
+      "Artículo 493. Nombramiento de comisario-liquidador."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title10",
+      "art-494",
+      "Artículo 494. Formación de piezas y reparto provisional"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title10",
+      "art-495",
+      "Artículo 495. Publicidad de la formación de los estados"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title10",
+      "art-496",
+      "Artículo 496. Auto de formación del estado pasivo."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title10",
+      "art-497",
+      "Artículo 497. Auto de formación del estado activo."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title10",
+      "art-500",
+      "Artículo 500. Pieza y auto de reparto."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title11",
+      "art-508",
+      "Artículo 508. Nombramiento e intervención del liquidado"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title11",
+      "art-509",
+      "Artículo 509. Impugnaciones."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title11",
+      "art-510",
+      "Artículo 510. Aprobación de la liquidación y recurso."
     ]
   ],
   "liquidables": [
@@ -28335,6 +28497,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo segundo. Modificación del texto refundido de l"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title3",
+      "art-61",
+      "Artículo 61. Desajustes temporales entre ingresos y cos"
     ]
   ],
   "liquidado": [
@@ -28715,6 +28883,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-5",
       "Artículo 5. Tramitación del Documento Único Electrónico"
+    ],
+    [
+      "BOE-A-2014-13248",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-19-1994-de-6-de-julio-",
+      "Artículo único. Modificación de la Ley 19/1994, de 6 de"
     ]
   ],
   "limitativo": [
@@ -29383,6 +29557,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación del título VI de la Ley 34/199"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de los Presupuestos Generales del Es"
+    ],
+    [
+      "BOE-A-2014-13058",
+      "title1",
+      "art-2",
+      "Artículo 2. Requisitos."
+    ],
+    [
+      "BOE-A-2014-10059",
+      "title2",
+      "art-3",
+      "Artículo 3. Asignación de la administración de las inst"
     ]
   ],
   "limitara": [
@@ -34745,6 +34937,96 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title1",
+      "art-7",
+      "Artículo 7. Personal de gobierno y marinería del buque."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title4",
+      "art-42",
+      "Artículo 42. Disposiciones especiales para la protecció"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title4",
+      "art-48",
+      "Artículo 48. Autorización excepcional del Consejo de Mi"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title4",
+      "art-53",
+      "Artículo 53. Extensión de la servidumbre de acceso al m"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-69",
+      "Artículo 69. Ocupaciones en los tramos urbanos de las p"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-70",
+      "Artículo 70. Instalaciones destinadas a actividades dep"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-91",
+      "Artículo 91. Contenido del proyecto."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-92",
+      "Artículo 92. Contenido de la evaluación de los efectos "
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-93",
+      "Artículo 93. Contenido del estudio básico de dinámica l"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-128",
+      "Artículo 128. Competencia para el otorgamiento de las a"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title8",
+      "art-221",
+      "Artículo 221. Calificación de obras de interés general."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title8",
+      "art-224",
+      "Artículo 224. Competencias de las comunidades autónomas"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title8",
+      "art-227",
+      "Artículo 227. Tramitación del planeamiento territorial "
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title2",
+      "art-19",
+      "Artículo 19. Régimen general de la navegación en los es"
     ]
   ],
   "literarias": [
@@ -35529,6 +35811,30 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del título III de la Ley 34/19"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title3",
+      "art-57",
+      "Artículo 57. Modificación de la Ley 34/1998, de 7 de oc"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title3",
+      "art-58",
+      "Artículo 58. Listado de operadores al por mayor de GLP "
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title3",
+      "art-69",
+      "Artículo 69. Creación de un sistema nacional de obligac"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title3",
+      "art-70",
+      "Artículo 70. Reparto del objetivo ahorro anual."
     ]
   ],
   "liquidarlos": [
@@ -36157,6 +36463,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title7",
       "art-93",
       "Artículo 93. Cesión de rendimientos recaudatorios del I"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title7",
+      "art-73",
+      "Artículo 73. Cesión de rendimientos recaudatorios del I"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title7",
+      "art-81",
+      "Artículo 81. Cesión de rendimientos recaudatorios del I"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title1",
+      "art-3",
+      "Artículo 3. Cancelación de las operaciones de préstamo "
     ]
   ],
   "liquidadores": [
@@ -39491,6 +39815,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
       "Artículo único. Modificación de la Ley 58/2003, de 17 d"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title6",
+      "art-190",
+      "Artículo 190. Valoración de los rescates de las concesi"
+    ],
+    [
+      "BOE-A-2014-8495",
+      "title3",
+      "art-16",
+      "Artículo 16. Cuantificación de las ayudas."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-32",
+      "Artículo 32. Régimen de las tarifas aeroportuarias."
     ]
   ],
   "liquidativo": [
@@ -40539,6 +40881,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-46",
       "Artículo 46. Causas de denegación del reconocimiento."
+    ],
+    [
+      "BOE-A-2014-13302",
+      "title4",
+      "art-15",
+      "Artículo 15. Tramitación y verificación del siniestro."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title10",
+      "art-479",
+      "Artículo 479. Jurisdicción sobre el fondo del litigio."
     ]
   ],
   "ligada": [
@@ -41287,6 +41641,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "articulo-tercero-modificacion-de-la-ley-15-2007-de-3-de-juli",
       "Artículo tercero. Modificación de la Ley 15/2007, de 3 "
+    ],
+    [
+      "BOE-A-2014-8494",
+      "title1",
+      "art-13-bis",
+      "Artículo 13 bis. Modificaciones."
     ]
   ],
   "licitadores": [
@@ -42407,6 +42767,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-hipotecaria-en-su-re",
       "Artículo primero. Modificación de la Ley Hipotecaria en"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title3",
+      "art-35",
+      "Artículo 35. Descripción registral de las fincas que in"
     ]
   ],
   "litigiosas": [
@@ -43355,6 +43721,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-7",
       "Artículo 7. Órganos ejecutivos del FEGA."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-113",
+      "Artículo 113. Autorizaciones de explotación de servicio"
     ]
   ],
   "liberada": [
@@ -43515,6 +43887,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-13",
       "Artículo 13. Pago de las ayudas."
+    ],
+    [
+      "BOE-A-2014-7533",
+      "title2",
+      "art-3",
+      "Artículo 3. Información que deben contener las cédulas "
     ]
   ],
   "livigno": [
@@ -45589,6 +45967,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-5",
       "Artículo 5. Cuantía variable."
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title6",
+      "art-110",
+      "Artículo 110. Ámbito de aplicación de la resolución sob"
     ]
   ],
   "lingotes": [
@@ -47115,6 +47499,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación de la disposi"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title8",
+      "art-103",
+      "Artículo 103. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title1",
+      "art-11",
+      "Artículo 11. Navegación limitada."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title1",
+      "art-12",
+      "Artículo 12. Prohibición de la repercusión de gastos al"
     ]
   ],
   "lienzos": [
@@ -47581,6 +47983,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-12",
       "Artículo 12. Ingreso del canon recaudado."
+    ],
+    [
+      "BOE-A-2014-8887",
+      "title3",
+      "art-5",
+      "Artículo 5. Mecanismo de reconocimiento y control de la"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title3",
+      "art-66",
+      "Artículo 66. Costes del sistema gasista reconocidos par"
     ]
   ],
   "liquidadas": [
@@ -47829,6 +48243,78 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-del-impuesto-so",
       "Artículo primero. Modificación del Reglamento del Impue"
+    ],
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-17",
+      "Artículo 17. Liquidación."
+    ],
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-22",
+      "Artículo 22. Liquidación."
+    ],
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-38",
+      "Artículo 38. Liquidación."
+    ],
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-43",
+      "Artículo 43. Liquidación."
+    ],
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-48",
+      "Artículo 48. Liquidación."
+    ],
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-53",
+      "Artículo 53. Liquidación."
+    ],
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-58",
+      "Artículo 58. Liquidación."
+    ],
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-63",
+      "Artículo 63. Liquidación."
+    ],
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-68",
+      "Artículo 68. Liquidación."
+    ],
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-73",
+      "Artículo 73. Liquidación."
+    ],
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-78",
+      "Artículo 78. Liquidación."
+    ],
+    [
+      "BOE-A-2014-8887",
+      "title3",
+      "art-5",
+      "Artículo 5. Mecanismo de reconocimiento y control de la"
     ]
   ],
   "literatura": [
@@ -48371,6 +48857,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-32",
       "Artículo 32. Méritos generales."
+    ],
+    [
+      "BOE-A-2014-13261",
+      "title1",
+      "art-5",
+      "Artículo 5. Operaciones que afecten a dos o más comunid"
     ]
   ],
   "limitados": [
@@ -49215,6 +49707,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Real Decreto-ley 6/2012, d"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title4",
+      "art-40",
+      "Artículo 40. Limitación del señalamiento inicial de las"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title8",
+      "art-144",
+      "Artículo 144. Autoridades judiciales competentes en Esp"
     ]
   ],
   "liquidatorios": [
@@ -50821,6 +51325,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-13",
       "Artículo 13. Autorizaciones de liberación o puesta a di"
+    ],
+    [
+      "BOE-A-2014-13261",
+      "title1",
+      "art-6",
+      "Artículo 6. Mecanismo de transferencia de fondos entre "
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title10",
+      "art-479",
+      "Artículo 479. Jurisdicción sobre el fondo del litigio."
     ]
   ],
   "liberar": [
@@ -51329,6 +51845,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-1-2000-de-7-de-enero",
       "Artículo primero. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title7",
+      "art-87",
+      "Artículo 87. Determinación de las entregas a cuenta."
     ]
   ],
   "liquidas": [
@@ -51775,6 +52297,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-6",
       "Artículo 6. Obligaciones de las entidades participantes"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title7",
+      "art-73",
+      "Artículo 73. Cesión de rendimientos recaudatorios del I"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title7",
+      "art-81",
+      "Artículo 81. Cesión de rendimientos recaudatorios del I"
+    ],
+    [
+      "BOE-A-2014-8132",
+      "title3",
+      "art-10",
+      "Artículo 10. Procedimiento de cuantificación de importe"
     ]
   ],
   "liberado": [
@@ -52089,6 +52629,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-7",
       "Artículo 7. Procedimiento y criterios objetivos de conc"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-252",
+      "Artículo 252. Derecho a la entrega de las mercancías."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title9",
+      "art-424",
+      "Artículo 424. Efectos de la inexactitud o reticencia."
     ]
   ],
   "libramientos": [
@@ -52523,6 +53075,30 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-24",
       "Artículo 24. Competencias del Tesorero."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title1",
+      "art-8",
+      "Artículo 8. Principios generales."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title1",
+      "art-9",
+      "Artículo 9. Créditos vinculantes."
+    ],
+    [
+      "BOE-A-2014-10874",
+      "title3",
+      "art-14",
+      "Artículo 14. Funciones de los miembros de la Junta de G"
+    ],
+    [
+      "BOE-A-2014-10874",
+      "title3",
+      "art-15",
+      "Artículo 15. Funciones de la Presidencia del Consejo Ge"
     ]
   ],
   "librados": [
@@ -52693,6 +53269,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-24",
       "Artículo 24. De la Tesorería."
+    ],
+    [
+      "BOE-A-2014-8132",
+      "title3",
+      "art-10",
+      "Artículo 10. Procedimiento de cuantificación de importe"
     ]
   ],
   "limita": [
@@ -55315,6 +55897,30 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo segundo. Modificación del texto refundido de l"
+    ],
+    [
+      "BOE-A-2014-9895",
+      "title1",
+      "art-5",
+      "Artículo 5. Base liquidable."
+    ],
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-10",
+      "Artículo 10. Tipos de gravamen y cuotas."
+    ],
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-26",
+      "Artículo 26. Tipos de gravamen y cuotas."
+    ],
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-61",
+      "Artículo 61. Bases imponibles, tipos de gravamen y cuot"
     ]
   ],
   "liquidaran": [
@@ -55707,6 +56313,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
       "Artículo único. Modificación de la Ley 58/2003, de 17 d"
+    ],
+    [
+      "BOE-A-2014-13517",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2014-13248",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-19-1994-de-6-de-julio-",
+      "Artículo único. Modificación de la Ley 19/1994, de 6 de"
     ]
   ],
   "litigiosos": [
@@ -56391,6 +57009,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-hipotecaria-en-su-re",
       "Artículo primero. Modificación de la Ley Hipotecaria en"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title3",
+      "art-35",
+      "Artículo 35. Descripción registral de las fincas que in"
     ]
   ],
   "limitativos": [
@@ -56479,6 +57103,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-2",
       "Artículo 2. Mecanismos de cobertura del Régimen especia"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-18",
+      "Artículo 18. Cambio de denominación."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-54",
+      "Artículo 54. Modificación del Real Decreto-ley 13/2010,"
     ]
   ],
   "liquidatoria": [
@@ -56541,6 +57177,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-25",
       "Artículo 25. Contenido de la obligación de cotizar."
+    ],
+    [
+      "BOE-A-2014-13517",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación del texto refundido de la Ley "
     ]
   ],
   "liquidada": [
@@ -56885,6 +57527,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title7",
       "art-70-ter",
       "Artículo 70 ter. Facultades de suspensión con carácter "
+    ],
+    [
+      "BOE-A-2014-13248",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-19-1994-de-6-de-julio-",
+      "Artículo único. Modificación de la Ley 19/1994, de 6 de"
     ]
   ],
   "liquidatorias": [
@@ -56923,6 +57571,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-229",
       "Artículo 229."
+    ],
+    [
+      "BOE-A-2014-13517",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación del texto refundido de la Ley "
     ]
   ],
   "litigiosidad": [
@@ -57329,6 +57983,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-18",
       "Artículo 18. Del destino de los bienes y productos rete"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title4",
+      "art-44",
+      "Artículo 44. Extensión de la zona de servidumbre de pro"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title8",
+      "art-404",
+      "Artículo 404. Destino del fondo y paralización de otras"
     ]
   ],
   "limito": [
@@ -59199,6 +59865,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación del título IV de la Ley 34/199"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title3",
+      "art-59",
+      "Artículo 59. Sostenibilidad económica y financiera."
     ]
   ],
   "linealmente": [
@@ -59965,6 +60637,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
       "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title10",
+      "art-175",
+      "Artículo 175. Destino de las cantidades cobradas."
     ]
   ],
   "litigado": [
@@ -61151,6 +61829,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
       "Artículo único. Modificación de la Ley de Enjuiciamient"
+    ],
+    [
+      "BOE-A-2014-10874",
+      "title5",
+      "art-31",
+      "Artículo 31. Recursos económicos del Consejo General."
     ]
   ],
   "lituania": [
@@ -61921,6 +62605,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-10",
       "Artículo 10. Catálogo."
+    ],
+    [
+      "BOE-A-2014-13621",
+      "title2",
+      "art-8",
+      "Artículo 8. Acreditación de los requisitos exigidos en "
     ]
   ],
   "liberalista": [
@@ -62129,6 +62819,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title7",
       "art-104",
       "Artículo 104. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title7",
+      "art-92",
+      "Artículo 92. Subvenciones a las Entidades locales por s"
     ]
   ],
   "licitadas": [
@@ -62295,6 +62991,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title11",
       "art-156",
       "Artículo 156. Extinción de la responsabilidad disciplin"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title9",
+      "art-459",
+      "Artículo 459. Deber de aviso en la póliza flotante."
     ]
   ],
   "liberase": [
@@ -62457,6 +63159,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones y denominaciones."
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title8",
+      "art-144",
+      "Artículo 144. Autoridades judiciales competentes en Esp"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title8",
+      "art-145",
+      "Artículo 145. Transmisión de una resolución de embargo "
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title11",
+      "art-187",
+      "Artículo 187. Autoridades competentes en España para em"
     ]
   ],
   "li2i": [
@@ -62945,6 +63665,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title7",
       "art-107",
       "Artículo 107. Anticipos a favor de los Ayuntamientos po"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title7",
+      "art-95",
+      "Artículo 95. Anticipos a favor de los Ayuntamientos por"
     ]
   ],
   "libretas": [
@@ -63019,6 +63745,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "articulo-tercero-modificacion-de-la-ley-10-2010-de-28-de-abr",
       "Artículo tercero. Modificación de la Ley 10/2010, de 28"
+    ],
+    [
+      "BOE-A-2014-10874",
+      "title3",
+      "art-15",
+      "Artículo 15. Funciones de la Presidencia del Consejo Ge"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title4",
+      "art-159",
+      "Artículo 159. Embarque y desembarque."
     ]
   ],
   "listadas": [
@@ -63379,6 +64117,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "articulo-ochenta-y-cuatro-numero-de-identificacion-fiscal",
       "Artículo ochenta y cuatro. Número de Identificación Fis"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-92",
+      "Artículo 92. Pérdida de nacionalidad de procedencia."
     ]
   ],
   "liquidativa": [
@@ -63801,6 +64545,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title14",
       "art-1-10",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-50",
+      "Artículo 50. Operación de aeronaves civiles pilotadas p"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-51",
+      "Artículo 51. Modificación de la Ley 48/1960, de 21 de j"
     ]
   ],
   "liberalidad": [
@@ -65673,6 +66429,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-6-2",
       "Artículo 6. Prescripciones de seguridad de la instalaci"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title3",
+      "art-35",
+      "Artículo 35. Descripción registral de las fincas que in"
     ]
   ],
   "liberatorias": [
@@ -66935,6 +67697,60 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-2",
       "Artículo 2. Especialidades."
+    ]
+  ],
+  "lig": [
+    [
+      "BOE-A-2014-10572",
+      "title1",
+      "art-8",
+      "Artículo 8. Personal de radiocomunicaciones y servicios"
+    ]
+  ],
+  "limitables": [
+    [
+      "BOE-A-2014-7877",
+      "title8",
+      "art-394",
+      "Artículo 394. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title8",
+      "art-397",
+      "Artículo 397. Reclamaciones excluidas de limitación."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title8",
+      "art-398",
+      "Artículo 398. Límites generales."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title8",
+      "art-399",
+      "Artículo 399. Límites especiales."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title8",
+      "art-400",
+      "Artículo 400. Concurrencia de acreedores."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title8",
+      "art-404",
+      "Artículo 404. Destino del fondo y paralización de otras"
+    ]
+  ],
+  "limitable": [
+    [
+      "BOE-A-2014-7877",
+      "title10",
+      "art-487",
+      "Artículo 487. Competencia."
     ]
   ]
 };

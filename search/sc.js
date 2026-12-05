@@ -145,6 +145,18 @@ window.BOE_SEARCH_SHARDS["sc"] = {
       "title3",
       "articulo-tercero-modificacion-de-la-ley-14-2013-de-27-de-sep",
       "Artículo tercero. Modificación de la Ley 14/2013, de 27"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title3",
+      "art-40",
+      "Artículo 40. Transmisión de una orden europea de detenc"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title3",
+      "art-42",
+      "Artículo 42. Solicitud de entrega de objetos."
     ]
   ],
   "scheme": [

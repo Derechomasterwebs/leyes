@@ -981,6 +981,12 @@ window.BOE_SEARCH_SHARDS["py"] = {
       "title1",
       "art-5",
       "Artículo 5. Presentación de solicitudes."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title1",
+      "art-2",
+      "Artículo 2. De la aprobación de los estados de gastos e"
     ]
   ],
   "pygmaeus": [
@@ -1005,6 +1011,14 @@ window.BOE_SEARCH_SHARDS["py"] = {
       "title1",
       "art-5",
       "Artículo 5. Financiación."
+    ]
+  ],
+  "pye": [
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-298",
+      "Artículo 298. Régimen de responsabilidad."
     ]
   ]
 };

@@ -481,6 +481,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title5",
       "art-49",
       "Artículo 49. Medidas de carácter provisional."
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title2",
+      "art-20",
+      "Artículo 20. Ausencia de control de la doble tipificaci"
     ]
   ],
   "psicologicos": [
@@ -1079,6 +1085,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title5",
       "art-28",
       "Artículo 28. Funciones de las Oficinas de Asistencia a "
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title7",
+      "art-130",
+      "Artículo 130. Orden europea de protección."
     ]
   ],
   "psiquiatricos": [
@@ -2187,6 +2199,24 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-10",
       "Artículo 10. Documentación que se acompaña a las solici"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title4",
+      "art-67",
+      "Artículo 67. Consentimiento del condenado."
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title11",
+      "art-214",
+      "Artículo 214. Ejecución de una orden europea de investi"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title11",
+      "art-215",
+      "Artículo 215. Ejecución de una orden europea de investi"
     ]
   ],
   "psiquicamente": [
@@ -3253,6 +3283,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-47",
       "Artículo 47. Procedimiento para continuar en servicio a"
+    ],
+    [
+      "BOE-A-2014-8276",
+      "title1",
+      "art-8",
+      "Artículo 8. Informes de aptitud psicofísica."
+    ],
+    [
+      "BOE-A-2014-8276",
+      "title4",
+      "art-21",
+      "Artículo 21. Datos que han de figurar en los Registros."
     ]
   ],
   "psicofisicas": [
@@ -3981,6 +4023,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-7",
       "Artículo 7. Tramitación del procedimiento para el recon"
+    ],
+    [
+      "BOE-A-2014-8276",
+      "title1",
+      "art-8",
+      "Artículo 8. Informes de aptitud psicofísica."
     ]
   ],
   "psiquiatrico": [
@@ -4127,6 +4175,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title7",
       "art-99",
       "Artículo 99. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title7",
+      "art-87",
+      "Artículo 87. Determinación de las entregas a cuenta."
     ]
   ],
   "psicosocial": [
@@ -5503,6 +5557,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-13",
       "Artículo 13. Equipo de Observación y Tratamiento."
+    ],
+    [
+      "BOE-A-2014-8276",
+      "title4",
+      "art-21",
+      "Artículo 21. Datos que han de figurar en los Registros."
     ]
   ],
   "psicometricas": [

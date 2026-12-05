@@ -2045,6 +2045,42 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-16",
       "Artículo 16. Sector náutico."
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title1",
+      "art-12",
+      "Artículo 12. Autorización para navegar con más de 12 pa"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-70",
+      "Artículo 70. Instalaciones destinadas a actividades dep"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title6",
+      "art-182",
+      "Artículo 182. Supuestos de reducción del canon."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-307",
+      "Artículo 307. Concepto."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-308",
+      "Artículo 308. Modalidades y régimen aplicable."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-313",
+      "Artículo 313. Prescripción."
     ]
   ],
   "nacional": [
@@ -3063,6 +3099,48 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2014-13248",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-19-1994-de-6-de-julio-",
+      "Artículo único. Modificación de la Ley 19/1994, de 6 de"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title3",
+      "art-5",
+      "Artículo 5. Bienes de dominio público marítimo-terrestr"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-358",
+      "Artículo 358. Concepto."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-389",
+      "Artículo 389. Aseguramiento obligatorio."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title8",
+      "art-396",
+      "Artículo 396. Reclamaciones sujetas a limitación."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title8",
+      "art-400",
+      "Artículo 400. Concurrencia de acreedores."
     ]
   ],
   "nauticas": [
@@ -3551,6 +3629,42 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title10",
       "art-38",
       "Artículo 38. Emisiones sonoras."
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title1",
+      "art-11",
+      "Artículo 11. Navegación limitada."
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title1",
+      "art-12",
+      "Artículo 12. Autorización para navegar con más de 12 pa"
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title2",
+      "art-26",
+      "Artículo 26. Reconocimiento inicial."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-70",
+      "Artículo 70. Instalaciones destinadas a actividades dep"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title2",
+      "art-28",
+      "Artículo 28. Publicidad de los peligros y ayudas a la n"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-83",
+      "Artículo 83. Cuaderno de Bitácora."
     ]
   ],
   "navegaciones": [
@@ -3823,6 +3937,24 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-10",
       "Artículo 10. Luces, marcas y señales acústicas."
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title1",
+      "art-11",
+      "Artículo 11. Navegación limitada."
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title2",
+      "art-22",
+      "Artículo 22. Mantenimiento de instalaciones radioeléctr"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-100",
+      "Artículo 100. Paralización del buque."
     ]
   ],
   "nacionales": [
@@ -5345,6 +5477,78 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-51",
       "Artículo 51. Importe de los Avales del Estado."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title5",
+      "art-52",
+      "Artículo 52. Importe de los Avales del Estado."
+    ],
+    [
+      "BOE-A-2014-13248",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-19-1994-de-6-de-julio-",
+      "Artículo único. Modificación de la Ley 19/1994, de 6 de"
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title2",
+      "art-16",
+      "Artículo 16. Registro."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-65",
+      "Artículo 65. Registro y matrícula."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-66",
+      "Artículo 66. Coordinación entre Registros."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-71",
+      "Artículo 71. Inscripción y cierre."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-88",
+      "Artículo 88. Abanderamiento de buques."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-91",
+      "Artículo 91. Prohibición de doble nacionalidad y de dob"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-93",
+      "Artículo 93. Régimen de las garantías reales en caso de"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-95",
+      "Artículo 95. Comienzo y cese del abanderamiento tempora"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-96",
+      "Artículo 96. Régimen de las garantías reales en caso de"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title4",
+      "art-148",
+      "Artículo 148. Presunción de armador."
     ]
   ],
   "naviera": [
@@ -5569,6 +5773,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-17",
       "Artículo 17. Entrega de los desechos de buques."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title4",
+      "art-145",
+      "Artículo 145. Concepto de armador y de naviero."
     ]
   ],
   "navales": [
@@ -5811,6 +6021,132 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title2",
+      "art-6",
+      "Artículo 6. Aplicación a embarcaciones y artefactos nav"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title2",
+      "art-20",
+      "Artículo 20. Excepciones al régimen general de la naveg"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title2",
+      "art-31",
+      "Artículo 31. Normas especiales para artefactos navales "
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-65",
+      "Artículo 65. Registro y matrícula."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-69",
+      "Artículo 69. Bienes inscribibles."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-73",
+      "Artículo 73. Principio de titulación pública."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-107",
+      "Artículo 107. Inspección y certificación de artefactos "
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-116",
+      "Artículo 116. Embarcaciones y artefactos navales."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-121",
+      "Artículo 121. Aplicación a otros supuestos."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-122",
+      "Artículo 122. Régimen jurídico de los privilegios marít"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-126",
+      "Artículo 126. Objeto de hipoteca."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title4",
+      "art-157",
+      "Artículo 157. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-339",
+      "Artículo 339. Régimen jurídico y concepto de abordaje."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-384",
+      "Artículo 384. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-390",
+      "Artículo 390. Prohibición de navegación."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title8",
+      "art-394",
+      "Artículo 394. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title9",
+      "art-409",
+      "Artículo 409. Enumeración de los intereses."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title9",
+      "art-414",
+      "Artículo 414. Póliza estimada."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title9",
+      "art-428",
+      "Artículo 428. Transmisión del interés asegurado."
+    ],
+    [
+      "BOE-A-2014-7685",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2014-7685",
+      "title1",
+      "art-10",
+      "Artículo 10. Dirección del Museo."
     ]
   ],
   "naturaleza": [
@@ -7125,6 +7461,48 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-3",
       "Artículo 3. Obligación de consignación para los buques "
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title4",
+      "art-145",
+      "Artículo 145. Concepto de armador y de naviero."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title6",
+      "art-319",
+      "Artículo 319. Concepto."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title6",
+      "art-320",
+      "Artículo 320. Régimen."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title6",
+      "art-321",
+      "Artículo 321. Firma de conocimientos de embarque."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title6",
+      "art-322",
+      "Artículo 322. Responsabilidad por daños a las mercancía"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title9",
+      "art-428",
+      "Artículo 428. Transmisión del interés asegurado."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title9",
+      "art-452",
+      "Artículo 452. Subsidiariedad."
     ]
   ],
   "nacionalidad": [
@@ -8143,6 +8521,24 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-18",
       "Artículo 18. Transporte marítimo."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title2",
+      "art-22",
+      "Artículo 22. Exhibición del pabellón y submarinos."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title2",
+      "art-33",
+      "Artículo 33. Obligación de notificar actos de contamina"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title2",
+      "art-43",
+      "Artículo 43. Ejercicio de la jurisdicción civil."
     ]
   ],
   "nautica": [
@@ -8379,6 +8775,36 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-70",
+      "Artículo 70. Instalaciones destinadas a actividades dep"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-216",
+      "Artículo 216. Derecho de designación del puerto."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title6",
+      "art-314",
+      "Artículo 314. Concepto."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title6",
+      "art-327",
+      "Artículo 327. Preeminencia del capitán."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title9",
+      "art-428",
+      "Artículo 428. Transmisión del interés asegurado."
     ]
   ],
   "naval": [
@@ -8831,6 +9257,306 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación y competencial."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title5",
+      "art-52",
+      "Artículo 52. Importe de los Avales del Estado."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title8",
+      "art-104",
+      "Artículo 104. Cotización a derechos pasivos y a las Mut"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-58",
+      "Artículo 58. Artefacto naval."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-63",
+      "Artículo 63. Adquisición del buque."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-64",
+      "Artículo 64. Copropiedad de los vehículos de navegación"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-96",
+      "Artículo 96. Régimen de las garantías reales en caso de"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-108",
+      "Artículo 108. Concepto y régimen."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-109",
+      "Artículo 109. Forma del contrato."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-122",
+      "Artículo 122. Régimen jurídico de los privilegios marít"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-123",
+      "Artículo 123. Privilegios sobre la flota."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-124",
+      "Artículo 124. Otros privilegios."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-126",
+      "Artículo 126. Objeto de hipoteca."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-127",
+      "Artículo 127. Efectos de la hipoteca."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-128",
+      "Artículo 128. Constitución de la hipoteca."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-129",
+      "Artículo 129. Modo de constitución."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-132",
+      "Artículo 132. Contenido del documento de constitución."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-134",
+      "Artículo 134. Extensión de la hipoteca."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-137",
+      "Artículo 137. Derecho de preferencia."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-139",
+      "Artículo 139. Derecho de retención."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-140",
+      "Artículo 140. Ejercicio del derecho de hipoteca."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-141",
+      "Artículo 141. Ejecución de la hipoteca naval."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-142",
+      "Artículo 142. Prescripción."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title4",
+      "art-145",
+      "Artículo 145. Concepto de armador y de naviero."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title4",
+      "art-150",
+      "Artículo 150. Condominio naval."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title4",
+      "art-151",
+      "Artículo 151. Facultades de la mayoría."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title4",
+      "art-153",
+      "Artículo 153. Del administrador del condominio naval."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title4",
+      "art-154",
+      "Artículo 154. Derechos sobre la cuota indivisa."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-301",
+      "Artículo 301. Concepto."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title6",
+      "art-314",
+      "Artículo 314. Concepto."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-339",
+      "Artículo 339. Régimen jurídico y concepto de abordaje."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-340",
+      "Artículo 340. Fundamento de la responsabilidad."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-341",
+      "Artículo 341. Abordaje por culpa compartida."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-358",
+      "Artículo 358. Concepto."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-385",
+      "Artículo 385. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title9",
+      "art-443",
+      "Artículo 443. Responsabilidad por abordajes."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title9",
+      "art-444",
+      "Artículo 444. Navegabilidad del buque."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title10",
+      "art-480",
+      "Artículo 480. Regulación."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title10",
+      "art-481",
+      "Artículo 481. Notificación de la venta forzosa."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title10",
+      "art-483",
+      "Artículo 483. Tercerías de mejor derecho."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title10",
+      "art-486",
+      "Artículo 486. Destino de la suma obtenida en la subasta"
+    ],
+    [
+      "BOE-A-2014-7685",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2014-7685",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza y adscripción del Museo Naval y "
+    ],
+    [
+      "BOE-A-2014-7685",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2014-7685",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2014-7685",
+      "title1",
+      "art-5",
+      "Artículo 5. Las colecciones."
+    ],
+    [
+      "BOE-A-2014-7685",
+      "title1",
+      "art-6",
+      "Artículo 6. Órganos rectores y de asesoramiento."
+    ],
+    [
+      "BOE-A-2014-7685",
+      "title1",
+      "art-7",
+      "Artículo 7. Del Real Patronato."
+    ],
+    [
+      "BOE-A-2014-7685",
+      "title1",
+      "art-10",
+      "Artículo 10. Dirección del Museo."
+    ],
+    [
+      "BOE-A-2014-7685",
+      "title1",
+      "art-11",
+      "Artículo 11. Dirección técnica."
+    ],
+    [
+      "BOE-A-2014-7685",
+      "title1",
+      "art-12",
+      "Artículo 12. La Junta de Gobierno."
     ]
   ],
   "navieros": [
@@ -8947,6 +9673,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-5",
       "Artículo 5. Inspecciones a buques que no precisan el ce"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title2",
+      "art-7",
+      "Artículo 7. Entrada en puerto."
     ]
   ],
   "nacida": [
@@ -9027,6 +9759,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-74",
       "Artículo 74. Personas intersexuales."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title8",
+      "art-405",
+      "Artículo 405. Procedimiento y caducidad del derecho a l"
     ]
   ],
   "naufragados": [
@@ -9143,6 +9881,84 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title7",
       "art-36",
       "Artículo 36. Buques y embarcaciones de Estado que forme"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-128",
+      "Artículo 128. Competencia para el otorgamiento de las a"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-152",
+      "Artículo 152. Tramitación de las solicitudes de autoriz"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title8",
+      "art-221",
+      "Artículo 221. Calificación de obras de interés general."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title2",
+      "art-16",
+      "Artículo 16. Atraque, amarre y fondeo de buques inactiv"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-122",
+      "Artículo 122. Régimen jurídico de los privilegios marít"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-369",
+      "Artículo 369. Supuestos de aplicación y relación con el"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-370",
+      "Artículo 370. Obligación de notificación."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-372",
+      "Artículo 372. Deber de balizamiento y de prevención de "
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-373",
+      "Artículo 373. Conservación de la propiedad."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-376",
+      "Artículo 376. Operaciones de exploración."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-377",
+      "Artículo 377. Operaciones de extracción."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-378",
+      "Artículo 378. Titulares del derecho a la extracción."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-382",
+      "Artículo 382. Buques y embarcaciones de Estado naufraga"
     ]
   ],
   "naufragado": [
@@ -9175,6 +9991,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-51",
       "Artículo 51. Situaciones administrativas en la condició"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-374",
+      "Artículo 374. Prescripción a favor del Estado."
     ]
   ],
   "naufragio": [
@@ -9297,6 +10119,24 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title7",
       "art-73",
       "Artículo 73."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title4",
+      "art-183",
+      "Artículo 183. Peligro, abandono del buque y salvamento."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-373",
+      "Artículo 373. Conservación de la propiedad."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-374",
+      "Artículo 374. Prescripción a favor del Estado."
     ]
   ],
   "navegable": [
@@ -9475,6 +10315,90 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-3",
       "Artículo 3. Zonas de navegación y categorías de diseño."
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title1",
+      "art-12",
+      "Artículo 12. Autorización para navegar con más de 12 pa"
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title2",
+      "art-22",
+      "Artículo 22. Mantenimiento de instalaciones radioeléctr"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-60",
+      "Artículo 60. Utilización del dominio público marítimo-t"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-73",
+      "Artículo 73. Usos prohibidos en zonas de baño."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title2",
+      "art-21",
+      "Artículo 21. Detención y fondeo."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title2",
+      "art-22",
+      "Artículo 22. Exhibición del pabellón y submarinos."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title2",
+      "art-27",
+      "Artículo 27. Reglas de rumbo y gobierno y navegación en"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-56",
+      "Artículo 56. Buque."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-80",
+      "Artículo 80. Patente de Navegación."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-103",
+      "Artículo 103. Efecto de los certificados."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-140",
+      "Artículo 140. Ejercicio del derecho de hipoteca."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-224",
+      "Artículo 224. Arribada por inhabilitación del buque."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-272",
+      "Artículo 272. Supuestos generales de extinción."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title9",
+      "art-449",
+      "Artículo 449. Casos de abandono."
     ]
   ],
   "navegabilidad": [
@@ -9579,6 +10503,78 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-11",
       "Artículo 11. Comprobación de la actuación susceptible d"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title2",
+      "art-8",
+      "Artículo 8. Cierre de puertos."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title2",
+      "art-39",
+      "Artículo 39. Prohibiciones."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-100",
+      "Artículo 100. Paralización del buque."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-104",
+      "Artículo 104. Inspección de buques extranjeros."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-192",
+      "Artículo 192. Estado de navegabilidad a la entrega."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-194",
+      "Artículo 194. Obligación de mantener el buque en estado"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-212",
+      "Artículo 212. Navegabilidad del buque."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-213",
+      "Artículo 213. Características del buque."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-290",
+      "Artículo 290. Estado de navegabilidad."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-311",
+      "Artículo 311. Deber de informar de los daños sufridos."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title9",
+      "art-444",
+      "Artículo 444. Navegabilidad del buque."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title10",
+      "art-490",
+      "Artículo 490. Contenido de la solicitud."
     ]
   ],
   "nacimiento": [
@@ -11841,6 +12837,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-88",
+      "Artículo 88. Documentos a aportar con el proyecto básic"
     ]
   ],
   "nacera": [
@@ -12341,6 +13343,36 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-13",
       "Artículo 13. Régimen de fiscalización e intervención li"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-115",
+      "Artículo 115. Prescripción de acciones."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-286",
+      "Artículo 286. Prescripción de acciones."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-306",
+      "Artículo 306. Prescripción de acciones."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title8",
+      "art-392",
+      "Artículo 392. Derecho a limitar la responsabilidad."
     ]
   ],
   "nacido": [
@@ -12829,6 +13861,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 35/2006, de 28 de no"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-123",
+      "Artículo 123. Privilegios sobre la flota."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title8",
+      "art-398",
+      "Artículo 398. Límites generales."
     ]
   ],
   "nacion": [
@@ -14075,6 +15119,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-10",
       "Artículo 10. Vocales."
+    ],
+    [
+      "BOE-A-2014-7685",
+      "title1",
+      "art-7",
+      "Artículo 7. Del Real Patronato."
     ]
   ],
   "nauticos": [
@@ -14221,6 +15271,24 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title6",
       "art-127",
       "Artículo 127. Venta al público de artículos pirotécnico"
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title1",
+      "art-8",
+      "Artículo 8. Personal de radiocomunicaciones y servicios"
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title2",
+      "art-26",
+      "Artículo 26. Reconocimiento inicial."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title2",
+      "art-28",
+      "Artículo 28. Publicidad de los peligros y ayudas a la n"
     ]
   ],
   "naciones": [
@@ -16355,6 +17423,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
       "Artículo único. Modificación de la Ley de Enjuiciamient"
+    ],
+    [
+      "BOE-A-2014-11713",
+      "title2",
+      "art-10",
+      "Artículo 10. Consultas sobre antecedentes penales."
     ]
   ],
   "nacientes": [
@@ -16977,6 +18051,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "articulo-segundo-modificacion-del-codigo-civil",
       "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title11",
+      "art-521",
+      "Artículo 521. Amortización del conocimiento."
     ]
   ],
   "nace": [
@@ -17237,6 +18317,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-8",
       "Artículo 8. Cambios en la estructura de la CNAE-2025."
+    ],
+    [
+      "BOE-A-2014-13248",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-19-1994-de-6-de-julio-",
+      "Artículo único. Modificación de la Ley 19/1994, de 6 de"
     ]
   ],
   "navegado": [
@@ -17499,6 +18585,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title7",
       "art-110",
       "Artículo 110. Retenciones a practicar a las Entidades l"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title7",
+      "art-98",
+      "Artículo 98. Retenciones a practicar a las Entidades Lo"
     ]
   ],
   "nave": [
@@ -17783,6 +18875,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title38",
       "art-6-10",
       "Artículo 6. Medidas de prevención y control de daños."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-69",
+      "Artículo 69. Bienes inscribibles."
     ]
   ],
   "nacidos": [
@@ -18319,6 +19417,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-20-2011-de-21-de-jul",
       "Artículo segundo. Modificación de la Ley 20/2011, de 21"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title4",
+      "art-178",
+      "Artículo 178. Actas de registro civil."
     ]
   ],
   "naturalmente": [
@@ -18515,6 +19619,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "articulo-segundo-modificacion-del-codigo-civil",
       "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-197",
+      "Artículo 197. Obligación del arrendatario de mantener i"
     ]
   ],
   "nacionalizacion": [
@@ -18553,6 +19663,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-2",
       "Artículo 2. Procedimiento."
+    ],
+    [
+      "BOE-A-2014-13302",
+      "title3",
+      "art-6",
+      "Artículo 6. Riesgos políticos."
     ]
   ],
   "nada": [
@@ -18783,6 +19899,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-31",
       "Artículo 31. Certificaciones."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-255",
+      "Artículo 255. Obligación de pago del flete."
     ]
   ],
   "narraran": [
@@ -19503,6 +20625,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title8",
       "art-137",
       "Artículo 137. Concepto y regulación."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title2",
+      "art-28",
+      "Artículo 28. Publicidad de los peligros y ayudas a la n"
     ]
   ],
   "naufragar": [
@@ -19673,6 +20801,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-33",
       "Artículo 33. Artes menores de anzuelo."
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title1",
+      "art-8",
+      "Artículo 8. Personal de radiocomunicaciones y servicios"
     ]
   ],
   "nasa": [
@@ -20719,6 +21853,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-23",
       "Artículo 23. Descarga de aguas sucias."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title2",
+      "art-12",
+      "Artículo 12. Jurisdicción sobre buques extranjeros."
     ]
   ],
   "navio": [
@@ -20805,6 +21945,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-30",
       "Artículo 30. Enseñanza de formación."
+    ],
+    [
+      "BOE-A-2014-7685",
+      "title1",
+      "art-10",
+      "Artículo 10. Dirección del Museo."
     ]
   ],
   "navios": [
@@ -21203,6 +22349,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-3",
       "Artículo 3. Zonas de navegación y categorías de diseño."
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title2",
+      "art-21",
+      "Artículo 21. Marcas en la obra muerta del buque."
     ]
   ],
   "nascencia": [
@@ -21353,6 +22505,22 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-5",
       "Artículo 5. Amortización de Notarías."
+    ]
+  ],
+  "navtex": [
+    [
+      "BOE-A-2014-10572",
+      "title1",
+      "art-8",
+      "Artículo 8. Personal de radiocomunicaciones y servicios"
+    ]
+  ],
+  "naufraguen": [
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-370",
+      "Artículo 370. Obligación de notificación."
     ]
   ]
 };

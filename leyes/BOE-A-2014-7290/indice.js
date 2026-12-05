@@ -1,0 +1,101 @@
+// Índice de artículos de BOE-A-2014-7290 agrupados por Título.
+window.BOE_INDICES = window.BOE_INDICES || {};
+window.BOE_INDICES["BOE-A-2014-7290"] = {
+  "idBoe": "BOE-A-2014-7290",
+  "titulo": "Real Decreto 415/2014, de 6 de junio, por el que se regula la composición y funciones del Consejo Nacional del Clima.",
+  "rango": "Real Decreto",
+  "ambito": "Estatal",
+  "fechaDisposicion": "20140606",
+  "fechaPublicacion": "20140710",
+  "fechaVigencia": "20140711",
+  "fechaActualizacionBoe": "20251219T181230Z",
+  "estatusDerogacion": "",
+  "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
+  "vigenciaAgotada": "N",
+  "urlEli": "https://www.boe.es/eli/es/rd/2014/06/06/415",
+  "actualizadoLocal": "2026-12-05",
+  "proximaVigenciaBoe": "",
+  "totalBloques": 1,
+  "articulos": [
+    {
+      "id": "art-1",
+      "titulo": "Artículo 1. Objeto, naturaleza y adscripción.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2014-7290/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-2",
+      "titulo": "Artículo 2. Funciones.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2014-7290/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-3",
+      "titulo": "Artículo 3. Composición.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2014-7290/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-4",
+      "titulo": "Artículo 4. Nombramientos.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2014-7290/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-5",
+      "titulo": "Artículo 5. La Secretaría del Consejo Nacional del Clima.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2014-7290/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-6",
+      "titulo": "Artículo 6. Funcionamiento.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2014-7290/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    }
+  ]
+};

@@ -3349,6 +3349,12 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title1",
       "art-9",
       "Artículo 9. Criterios de otorgamiento y ponderación."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title4",
+      "art-93",
+      "Artículo 93. Funciones del fichero."
     ]
   ],
   "joyas": [

@@ -295,6 +295,12 @@ window.BOE_SEARCH_SHARDS["bd"] = {
       "title1",
       "art-5",
       "Artículo 5. Publicación de información e informes de se"
+    ],
+    [
+      "BOE-A-2014-8494",
+      "title1",
+      "art-13-ter",
+      "Artículo 13 ter. Obligaciones vinculadas al Plan de Rec"
     ]
   ],
   "bda": [

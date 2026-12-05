@@ -7,6 +7,12 @@ window.BOE_SEARCH_SHARDS["vh"] = {
       "title2",
       "art-11",
       "Art. 11. Comunicaciones."
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title1",
+      "art-8",
+      "Artículo 8. Personal de radiocomunicaciones y servicios"
     ]
   ]
 };

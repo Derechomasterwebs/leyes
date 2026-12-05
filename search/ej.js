@@ -9209,6 +9209,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-14",
       "Artículo 14. Requisitos específicos de la solicitud par"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title4",
+      "art-85",
+      "Artículo 85. Denegación del reconocimiento y la ejecuci"
     ]
   ],
   "ejercitar": [
@@ -11449,6 +11455,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
       "Artículo único. Modificación de la Ley 58/2003, de 17 d"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title7",
+      "art-195",
+      "Artículo 195. Responsables de la infracción."
     ]
   ],
   "ejecutar": [
@@ -12605,6 +12617,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title9",
       "art-93",
       "Artículo 93. Ejecutividad de las sanciones e impugnació"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title7",
+      "art-211",
+      "Artículo 211. Tramitación del procedimiento sancionador"
     ]
   ],
   "ejes": [
@@ -12841,6 +12859,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-38",
       "Artículo 38. Desarrollo de las políticas activas de emp"
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title2",
+      "art-31",
+      "Artículo 31. Reconocimiento del sistema propulsivo."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title4",
+      "art-114",
+      "Artículo 114. Modificación de la Ley 56/2003, de 16 de "
     ]
   ],
   "eje": [
@@ -13185,6 +13215,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación del título V de la Ley 34/1998"
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title2",
+      "art-31",
+      "Artículo 31. Reconocimiento del sistema propulsivo."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title4",
+      "art-114",
+      "Artículo 114. Modificación de la Ley 56/2003, de 16 de "
     ]
   ],
   "ejecutiva": [
@@ -16499,6 +16541,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title11",
       "art-59",
       "Artículo 59. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title3",
+      "art-46",
+      "Artículo 46. Comunicación de incidencias al Ministerio "
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title5",
+      "art-122",
+      "Artículo 122. Modificación de la Ley 35/2006, de 28 de "
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title5",
+      "art-123",
+      "Artículo 123. Modificación del texto refundido de la Le"
     ]
   ],
   "ejercido": [
@@ -20733,6 +20793,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-hipotecaria-en-su-re",
       "Artículo primero. Modificación de la Ley Hipotecaria en"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title8",
+      "art-103",
+      "Artículo 103. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2014-13248",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-19-1994-de-6-de-julio-",
+      "Artículo único. Modificación de la Ley 19/1994, de 6 de"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-235",
+      "Artículo 235. Persona obligada al pago del flete."
     ]
   ],
   "ejercitarse": [
@@ -22603,6 +22681,42 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title8",
       "art-74",
       "Artículo 74. Imposibilidad de ejecución de sentencia di"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title2",
+      "art-32",
+      "Artículo 32. Motivos generales para la denegación del r"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title3",
+      "art-48",
+      "Artículo 48. Denegación de la ejecución de una orden eu"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title3",
+      "art-59",
+      "Artículo 59. Entrega de objetos."
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title4",
+      "art-84",
+      "Artículo 84. Aplazamiento del reconocimiento de la reso"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title11",
+      "art-202",
+      "Artículo 202. Emisión de una orden europea de investiga"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title8",
+      "art-221",
+      "Artículo 221. Calificación de obras de interés general."
     ]
   ],
   "ejecutivos": [
@@ -25003,6 +25117,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-282",
+      "Artículo 282. Limitación de la responsabilidad por pérd"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-283",
+      "Artículo 283. Limitación de la responsabilidad por retr"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title6",
+      "art-335",
+      "Artículo 335. Aplicación del régimen de responsabilidad"
     ]
   ],
   "ejemplo": [
@@ -27419,6 +27551,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-6",
       "Artículo 6. Agencia Estatal Comisión Española para la L"
+    ],
+    [
+      "BOE-A-2014-8494",
+      "title1",
+      "art-13-bis",
+      "Artículo 13 bis. Modificaciones."
+    ],
+    [
+      "BOE-A-2014-8494",
+      "title1",
+      "art-13-ter",
+      "Artículo 13 ter. Obligaciones vinculadas al Plan de Rec"
     ]
   ],
   "ejercerse": [
@@ -28141,6 +28285,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title6",
       "art-45",
       "Artículo 45. Eliminación de los obstáculos que impidan "
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title3",
+      "art-16",
+      "Artículo 16. Procedimiento de recuperación posesoria de"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-142",
+      "Artículo 142. Formalización de la transmisión ínter viv"
+    ],
+    [
+      "BOE-A-2014-7533",
+      "title2",
+      "art-3",
+      "Artículo 3. Información que deben contener las cédulas "
     ]
   ],
   "ejecuten": [
@@ -29025,6 +29187,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-12",
       "Artículo 12. Solicitudes de verificación de identidad."
+    ],
+    [
+      "BOE-A-2014-13359",
+      "title5",
+      "art-16",
+      "Artículo 16. El Consejo Superior de Metrología."
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title1",
+      "art-6",
+      "Artículo 6. Deber de información al Ministerio de Justi"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title6",
+      "art-114",
+      "Artículo 114. Procedimiento para la transmisión de la r"
     ]
   ],
   "ejecutado": [
@@ -31377,6 +31557,48 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-11",
       "Artículo 11. Liberación de la garantía."
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title3",
+      "art-54",
+      "Artículo 54. Plazos para la ejecución de una orden euro"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title9",
+      "art-166",
+      "Artículo 166. Reconocimiento de una resolución de decom"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title9",
+      "art-168",
+      "Artículo 168. Ejecución de una resolución de decomiso."
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title10",
+      "art-180",
+      "Artículo 180. Reconocimiento y ejecución en España de u"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title11",
+      "art-220",
+      "Artículo 220. Ejecución de una orden europea de investi"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-149",
+      "Artículo 149. Ejecución subsidiaria."
+    ],
+    [
+      "BOE-A-2014-8887",
+      "title3",
+      "art-4",
+      "Artículo 4. Mecanismo de reconocimiento y control de la"
     ]
   ],
   "ejecutarla": [
@@ -31499,6 +31721,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-30",
       "Artículo 30. Control y pago de las ayudas."
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title2",
+      "art-16",
+      "Artículo 16. Reconocimiento y ejecución inmediata."
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title11",
+      "art-221",
+      "Artículo 221. Ejecución de una orden europea de investi"
     ]
   ],
   "ejecutando": [
@@ -31639,6 +31873,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación del título V de la Ley 34/1998"
+    ],
+    [
+      "BOE-A-2014-13359",
+      "title5",
+      "art-16",
+      "Artículo 16. El Consejo Superior de Metrología."
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title6",
+      "art-125",
+      "Artículo 125. Competencias para la adopción de decision"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title11",
+      "art-222",
+      "Artículo 222. Notificación a España de la intervención "
     ]
   ],
   "ejecutase": [
@@ -32165,6 +32417,42 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-24",
       "Artículo 24. Calidad de la formación."
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title1",
+      "art-1",
+      "Artículo 1. Reconocimiento mutuo de resoluciones penale"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title2",
+      "art-16",
+      "Artículo 16. Reconocimiento y ejecución inmediata."
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title2",
+      "art-32",
+      "Artículo 32. Motivos generales para la denegación del r"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title9",
+      "art-169",
+      "Artículo 169. Ejecución de resoluciones de decomiso múl"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-90",
+      "Artículo 90. Ejecución de las obras."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title6",
+      "art-330",
+      "Artículo 330. Obligaciones."
     ]
   ],
   "ejecutarlas": [
@@ -33021,6 +33309,42 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title6",
       "art-26",
       "Artículo 26. Administraciones públicas competentes y co"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title4",
+      "art-81",
+      "Artículo 81. Procedimiento para el reconocimiento de la"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title11",
+      "art-202",
+      "Artículo 202. Emisión de una orden europea de investiga"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title11",
+      "art-213",
+      "Artículo 213. Confidencialidad en la ejecución de una o"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-113",
+      "Artículo 113. Autorizaciones de explotación de servicio"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title4",
+      "art-184",
+      "Artículo 184. Primacía del criterio profesional."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-300",
+      "Artículo 300. Seguro obligatorio."
     ]
   ],
   "ejerciendolos": [
@@ -33703,6 +34027,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-1-2000-de-7-de-enero",
       "Artículo primero. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title3",
+      "art-35",
+      "Artículo 35. Contratación de personal laboral con cargo"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title1",
+      "art-6",
+      "Artículo 6. Deber de información al Ministerio de Justi"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title4",
+      "art-93",
+      "Artículo 93. Funciones del fichero."
     ]
   ],
   "ejercitadas": [
@@ -34351,6 +34693,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-11",
       "Artículo 11. Modificación de La Ley 10/2012, de 20 de n"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-142",
+      "Artículo 142. Prescripción."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title8",
+      "art-396",
+      "Artículo 396. Reclamaciones sujetas a limitación."
     ]
   ],
   "ejerciten": [
@@ -34839,6 +35193,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title8",
+      "art-103",
+      "Artículo 103. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "ejercerlo": [
@@ -34951,6 +35311,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title6",
       "art-56",
       "Artículo 56. Ejecución de documentos públicos extranjer"
+    ],
+    [
+      "BOE-A-2014-13302",
+      "title3",
+      "art-5",
+      "Artículo 5. Riesgos comerciales."
+    ],
+    [
+      "BOE-A-2014-13302",
+      "title4",
+      "art-13",
+      "Artículo 13. Condiciones para la efectividad de la cobe"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title10",
+      "art-489",
+      "Artículo 489. Invocación en otros procedimientos."
     ]
   ],
   "ejecutoria": [
@@ -35115,6 +35493,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-16",
       "Artículo 16. Legitimación para solicitar anotaciones pr"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-148",
+      "Artículo 148. Obligaciones del titular de la concesión."
     ]
   ],
   "ejecutorias": [
@@ -35337,6 +35721,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-19",
       "Artículo 19. Cargos directivos de la Academia."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-53",
+      "Artículo 53. Modificación de la Ley 21/2003, de 7 de ju"
     ]
   ],
   "ejemplaridad": [
@@ -36179,6 +36569,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-6",
       "Artículo 6. Funciones."
+    ],
+    [
+      "BOE-A-2014-10874",
+      "title3",
+      "art-15",
+      "Artículo 15. Funciones de la Presidencia del Consejo Ge"
     ]
   ],
   "ejercitasen": [
@@ -36623,6 +37019,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title6",
+      "art-186",
+      "Artículo 186. Constitución de fianza definitiva."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title7",
+      "art-207",
+      "Artículo 207. Indemnización por daños y perjuicios al d"
     ]
   ],
   "ejecutaba": [
@@ -37985,6 +38393,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-12",
       "Artículo 12. Aprobación de estudios y proyectos."
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title2",
+      "art-11",
+      "Artículo 11. Pérdida sobrevenida del carácter ejecutori"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title2",
+      "art-23",
+      "Artículo 23. Suspensión de la ejecución de la resolució"
     ]
   ],
   "ejemplos": [
@@ -38093,6 +38513,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-26",
       "Artículo 26. Juntas de Secretarios Judiciales."
+    ],
+    [
+      "BOE-A-2014-8138",
+      "title1",
+      "art-10",
+      "Artículo 10. Tutorías y requisitos para ejercerlas."
     ]
   ],
   "ejecutor": [
@@ -39217,6 +39643,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-9",
       "Artículo 9. Selección de los alumnos."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencias específicas en materia de mod"
     ]
   ],
   "ejercieren": [
@@ -39417,6 +39849,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title8",
       "art-60",
       "Artículo 60. Régimen disciplinario."
+    ],
+    [
+      "BOE-A-2014-8494",
+      "title1",
+      "art-13-ter",
+      "Artículo 13 ter. Obligaciones vinculadas al Plan de Rec"
     ]
   ],
   "ejercito": [

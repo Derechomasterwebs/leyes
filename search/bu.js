@@ -6395,6 +6395,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-7",
       "Artículo 7. Bultos y envíos."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-282",
+      "Artículo 282. Limitación de la responsabilidad por pérd"
     ]
   ],
   "buceo": [
@@ -7203,6 +7209,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-2",
       "Artículo 2. Hecho Imponible."
+    ],
+    [
+      "BOE-A-2014-9895",
+      "title2",
+      "art-76",
+      "Artículo 76. Cuotas."
     ]
   ],
   "busquen": [
@@ -7349,6 +7361,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title16",
       "art-5-6",
       "Artículo 5. Características generales de los almacenes."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title3",
+      "art-58",
+      "Artículo 58. Listado de operadores al por mayor de GLP "
     ]
   ],
   "bulbos": [
@@ -7381,6 +7399,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title6",
       "art-78",
       "Artículo 78. Tipos impositivos."
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title2",
+      "art-21",
+      "Artículo 21. Marcas en la obra muerta del buque."
     ]
   ],
   "bultos": [
@@ -8781,6 +8805,18 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
       "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title3",
+      "art-48",
+      "Artículo 48. Denegación de la ejecución de una orden eu"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title3",
+      "art-60",
+      "Artículo 60. Aplicación del principio de especialidad a"
     ]
   ],
   "buscarla": [
@@ -9053,6 +9089,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title17",
       "art-7-4",
       "Artículo 7. Diseño, construcción y número de recipiente"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title4",
+      "art-183",
+      "Artículo 183. Peligro, abandono del buque y salvamento."
     ]
   ],
   "buscaran": [
@@ -9353,6 +9395,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos de los proyectos subvencionables"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title6",
+      "art-114",
+      "Artículo 114. Procedimiento para la transmisión de la r"
     ]
   ],
   "burgos": [
@@ -10297,6 +10345,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title7",
       "art-104",
       "Artículo 104. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title7",
+      "art-92",
+      "Artículo 92. Subvenciones a las Entidades locales por s"
     ]
   ],
   "burla": [
@@ -10461,6 +10515,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title5",
       "art-119",
       "Artículo 119. Declaración de urgente ocupación de deter"
+    ],
+    [
+      "BOE-A-2014-9336",
+      "title1",
+      "art-1",
+      "Artículo 1. Reglas de explotación del trasvase Tajo-Seg"
     ]
   ],
   "bueu": [

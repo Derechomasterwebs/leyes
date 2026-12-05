@@ -625,6 +625,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title5",
       "art-29",
       "Artículo 29. Clases de votaciones."
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title2",
+      "art-20",
+      "Artículo 20. Matrícula."
     ]
   ],
   "blanqueo": [
@@ -2681,6 +2687,18 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title4",
       "art-13",
       "Artículo 13. Autorizaciones de liberación o puesta a di"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title8",
+      "art-152",
+      "Artículo 152. Medidas de cumplimiento de la resolución "
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title9",
+      "art-418",
+      "Artículo 418. Exclusión de algunos riesgos."
     ]
   ],
   "bloque": [
@@ -4425,6 +4443,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title4",
       "art-11",
       "Artículo 11. Ejecución de las medidas de bloqueo."
+    ],
+    [
+      "BOE-A-2014-10874",
+      "title3",
+      "art-18",
+      "Artículo 18. Presentación de candidaturas para la elecc"
     ]
   ],
   "bloqueables": [

@@ -4281,6 +4281,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios del sistema."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-359",
+      "Artículo 359. Aplicación a buques de Estado."
     ]
   ],
   "equivalencia": [
@@ -6413,6 +6419,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-69",
       "Artículo 69. Creación de un sistema nacional de obligac"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title3",
+      "art-69",
+      "Artículo 69. Creación de un sistema nacional de obligac"
     ]
   ],
   "equivalgan": [
@@ -7845,6 +7857,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-14",
       "Artículo 14. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title2",
+      "art-15",
+      "Artículo 15. Módulo económico de distribución de fondos"
     ]
   ],
   "equivalentes": [
@@ -8977,6 +8995,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-g",
       "Artículo cuarto. Modificación del texto refundido de la"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title3",
+      "art-40",
+      "Artículo 40. Transmisión de una orden europea de detenc"
     ]
   ],
   "equipajes": [
@@ -9381,6 +9405,72 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title2",
+      "art-10",
+      "Artículo 10. Régimen general de visita y de estadía."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-237",
+      "Artículo 237. Retención y depósito."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-295",
+      "Artículo 295. Equipaje."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-298",
+      "Artículo 298. Régimen de responsabilidad."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-299",
+      "Artículo 299. Limitación de responsabilidad."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-300",
+      "Artículo 300. Seguro obligatorio."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title8",
+      "art-396",
+      "Artículo 396. Reclamaciones sujetas a limitación."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title11",
+      "art-512",
+      "Artículo 512. Ámbito de aplicación y legitimación."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title11",
+      "art-514",
+      "Artículo 514. Procedimiento."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title11",
+      "art-515",
+      "Artículo 515. Oposición al pago."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-53",
+      "Artículo 53. Modificación de la Ley 21/2003, de 7 de ju"
     ]
   ],
   "equipamiento": [
@@ -11863,6 +11953,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-54-2007-de-28-de-dic",
       "Artículo tercero. Modificación de la Ley 54/2007, de 28"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title4",
+      "art-44",
+      "Artículo 44. Reconocimiento de complementos para mínimo"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title4",
+      "art-45",
+      "Artículo 45. Reconocimiento de los complementos para mí"
     ]
   ],
   "equitativo": [
@@ -12519,6 +12621,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title11",
       "art-2-7",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-290",
+      "Artículo 290. Estado de navegabilidad."
     ]
   ],
   "equivalent": [
@@ -13137,6 +13245,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-6",
       "Artículo 6. Declaraciones obligatorias de entregas y ve"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title3",
+      "art-20",
+      "Artículo 20. Bases y coordinación de la planificación g"
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title1",
+      "art-6",
+      "Artículo 6. Equivalencias y exenciones."
     ]
   ],
   "equiparable": [
@@ -14179,6 +14299,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-9",
       "Artículo 9. Procedimiento de reconocimiento de los cono"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title5",
+      "art-123",
+      "Artículo 123. Modificación del texto refundido de la Le"
     ]
   ],
   "equiparados": [
@@ -14927,6 +15053,42 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title7",
       "art-46",
       "Artículo 46. Otros invitados y funcionarios de la organ"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-287",
+      "Artículo 287. Concepto."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-294",
+      "Artículo 294. Deberes del porteador con respecto al equ"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-295",
+      "Artículo 295. Equipaje."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-296",
+      "Artículo 296. Privilegio y derecho de retención."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-299",
+      "Artículo 299. Limitación de responsabilidad."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-29",
+      "Artículo 29. Contenido del Documento de Regulación Aero"
     ]
   ],
   "equipan": [
@@ -15135,6 +15297,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title20",
       "art-1-16",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-363",
+      "Artículo 363. Reparto del premio entre armador y dotaci"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-368",
+      "Artículo 368. Bienes salvados de propiedad desconocida."
     ]
   ],
   "equipar": [
@@ -15821,6 +15995,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-10",
       "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2014-8061",
+      "title1",
+      "art-4",
+      "Artículo 4. Uso de la tarjeta de movimiento equina."
     ]
   ],
   "equilibrios": [
@@ -16029,6 +16209,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-7",
       "Artículo 7. Transferencia de buques extracomunitarios a"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title9",
+      "art-157",
+      "Artículo 157. Resoluciones de decomiso."
     ]
   ],
   "equinoccial": [
@@ -16049,6 +16235,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-4",
       "Artículo 4. Protección general."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title3",
+      "art-3",
+      "Artículo 3. Bienes de dominio público marítimo-terrestr"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title3",
+      "art-29",
+      "Artículo 29. Terrenos en situación de regresión grave."
     ]
   ],
   "equipada": [
@@ -16685,6 +16883,24 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-10",
       "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2014-8061",
+      "title1",
+      "art-3",
+      "Artículo 3. Emisión de la tarjeta de movimiento equina."
+    ],
+    [
+      "BOE-A-2014-8061",
+      "title1",
+      "art-4",
+      "Artículo 4. Uso de la tarjeta de movimiento equina."
+    ],
+    [
+      "BOE-A-2014-8061",
+      "title1",
+      "art-9",
+      "Artículo 9. Actualización de datos de la tarjeta de mov"
     ]
   ],
   "equidistribucion": [
@@ -17189,6 +17405,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2014-8061",
+      "title1",
+      "art-4",
+      "Artículo 4. Uso de la tarjeta de movimiento equina."
     ]
   ],
   "equina": [
@@ -17275,6 +17497,48 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-10",
       "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2014-8061",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2014-8061",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-8061",
+      "title1",
+      "art-3",
+      "Artículo 3. Emisión de la tarjeta de movimiento equina."
+    ],
+    [
+      "BOE-A-2014-8061",
+      "title1",
+      "art-4",
+      "Artículo 4. Uso de la tarjeta de movimiento equina."
+    ],
+    [
+      "BOE-A-2014-8061",
+      "title1",
+      "art-7",
+      "Artículo 7. Diseño y personalización gráfica."
+    ],
+    [
+      "BOE-A-2014-8061",
+      "title1",
+      "art-8",
+      "Artículo 8. Información almacenada en la tarjeta de mov"
+    ],
+    [
+      "BOE-A-2014-8061",
+      "title1",
+      "art-9",
+      "Artículo 9. Actualización de datos de la tarjeta de mov"
     ]
   ],
   "equidae": [
@@ -17297,6 +17561,36 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-9",
       "Artículo 9. Información sanitaria."
+    ],
+    [
+      "BOE-A-2014-8061",
+      "title1",
+      "art-3",
+      "Artículo 3. Emisión de la tarjeta de movimiento equina."
+    ],
+    [
+      "BOE-A-2014-8061",
+      "title1",
+      "art-4",
+      "Artículo 4. Uso de la tarjeta de movimiento equina."
+    ],
+    [
+      "BOE-A-2014-8061",
+      "title1",
+      "art-7",
+      "Artículo 7. Diseño y personalización gráfica."
+    ],
+    [
+      "BOE-A-2014-8061",
+      "title1",
+      "art-9",
+      "Artículo 9. Actualización de datos de la tarjeta de mov"
+    ],
+    [
+      "BOE-A-2014-8061",
+      "title1",
+      "art-10",
+      "Artículo 10. Chip y personalización de las estructuras "
     ]
   ],
   "equinet": [

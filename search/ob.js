@@ -16939,6 +16939,24 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-36",
       "Artículo 36. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-10874",
+      "title4",
+      "art-26",
+      "Artículo 26. Infracciones."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title7",
+      "art-192",
+      "Artículo 192. Infracciones leves."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title7",
+      "art-202",
+      "Artículo 202. Multa para las infracciones leves."
     ]
   ],
   "obstaculizacion": [
@@ -17103,6 +17121,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title11",
       "art-196",
       "Artículo 196. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-13621",
+      "title3",
+      "art-14",
+      "Artículo 14. Organismos independientes de control."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-165",
+      "Artículo 165. Supuestos de caducidad de las autorizacio"
     ]
   ],
   "obstaculizar": [
@@ -17489,6 +17519,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-36",
       "Artículo 36. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-53",
+      "Artículo 53. Modificación de la Ley 21/2003, de 7 de ju"
     ]
   ],
   "obligacion": [
@@ -27113,6 +27149,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo segundo. Modificación del texto refundido de l"
+    ],
+    [
+      "BOE-A-2014-11713",
+      "title3",
+      "art-15",
+      "Artículo 15. Solicitud de antecedentes penales de otros"
     ]
   ],
   "obran": [
@@ -27193,6 +27235,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-37-2007-de-16-de-novie",
       "Artículo único. Modificación de la Ley 37/2007, de 16 d"
+    ],
+    [
+      "BOE-A-2014-8712",
+      "title3",
+      "art-17",
+      "Artículo 17. Protección de datos."
     ]
   ],
   "obstaculos": [
@@ -28205,6 +28253,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2014-8132",
+      "title3",
+      "art-8",
+      "Artículo 8. Inicio del procedimiento."
     ]
   ],
   "obtenga": [
@@ -29775,6 +29829,42 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-188",
+      "Artículo 188. Concepto."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-203",
+      "Artículo 203. Concepto."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-287",
+      "Artículo 287. Concepto."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-301",
+      "Artículo 301. Concepto."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title6",
+      "art-325",
+      "Artículo 325. Contrato de practicaje."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-35",
+      "Artículo 35. Información suministrada."
     ]
   ],
   "observados": [
@@ -30125,6 +30215,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-64",
       "Artículo 64. Sanciones."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-152",
+      "Artículo 152. Tramitación de las solicitudes de autoriz"
     ]
   ],
   "obrantes": [
@@ -33349,6 +33445,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-19",
       "Artículo 19. Desarrollo de la subasta pública de los bi"
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title1",
+      "art-12",
+      "Artículo 12. Autorización para navegar con más de 12 pa"
     ]
   ],
   "obedezca": [
@@ -33579,6 +33681,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-5",
       "Artículo 5. Régimen, aplicación y eficacia de las sanci"
+    ],
+    [
+      "BOE-A-2014-13517",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2014-13248",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-19-1994-de-6-de-julio-",
+      "Artículo único. Modificación de la Ley 19/1994, de 6 de"
     ]
   ],
   "objetividad": [
@@ -39353,6 +39467,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-31",
       "Artículo 31. Normas concursales."
+    ],
+    [
+      "BOE-A-2014-13359",
+      "title3",
+      "art-10",
+      "Artículo 10. Vigilancia e inspección."
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title8",
+      "art-147",
+      "Artículo 147. Documentación de la resolución de embargo"
     ]
   ],
   "obsta": [
@@ -39475,6 +39601,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
       "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2014-9484",
+      "title1",
+      "art-5",
+      "Artículo 5. Competencias de la Agencia Estatal de Segur"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-49",
+      "Artículo 49. Incentivos comerciales."
     ]
   ],
   "objetiva": [
@@ -41557,6 +41695,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title6",
       "art-75",
       "Artículo 75. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-66",
+      "Artículo 66. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title9",
+      "art-436",
+      "Artículo 436. Efectos del abandono."
     ]
   ],
   "observado": [
@@ -41931,6 +42081,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-45",
       "Artículo 45. Responsabilidad del proveedor de servicios"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title4",
+      "art-186",
+      "Artículo 186. Obligación de comunicar accidentes."
     ]
   ],
   "obren": [
@@ -44069,6 +44225,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title7",
       "art-138",
       "Artículo 138. Seguridad del producto."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title4",
+      "art-43",
+      "Artículo 43. Consultas previas a las Comunidades autóno"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title8",
+      "art-222",
+      "Artículo 222. Supuestos de informe preceptivo y vincula"
     ]
   ],
   "observaciones": [
@@ -45195,6 +45363,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-7",
       "Artículo 7. Procedimiento y criterios objetivos de conc"
+    ],
+    [
+      "BOE-A-2014-8276",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligaciones de los titulares de las autori"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-200",
+      "Artículo 200. Obligaciones del arrendatario que subarri"
     ]
   ],
   "obtenerla": [
@@ -46203,6 +46383,24 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-13248",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-19-1994-de-6-de-julio-",
+      "Artículo único. Modificación de la Ley 19/1994, de 6 de"
+    ],
+    [
+      "BOE-A-2014-9337",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title4",
+      "art-111",
+      "Artículo 111. Creación de un fichero de datos de caráct"
     ]
   ],
   "observara": [
@@ -47051,6 +47249,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-33",
       "Artículo 33. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title2",
+      "art-21",
+      "Artículo 21. Normas aplicables a la ejecución."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title4",
+      "art-51",
+      "Artículo 51. Procedimiento de autorización excepcional "
     ]
   ],
   "observan": [
@@ -47567,6 +47777,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
       "Artículo único. Modificación de la Ley 58/2003, de 17 d"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-87",
+      "Artículo 87. Publicidad de los libros."
     ]
   ],
   "observen": [
@@ -47899,6 +48115,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-21",
       "Artículo 21. Obligaciones de los importadores en materi"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title4",
+      "art-43",
+      "Artículo 43. Consultas previas a las Comunidades autóno"
     ]
   ],
   "obre": [
@@ -48441,6 +48663,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-62",
       "Artículo 62. Faltas graves."
+    ],
+    [
+      "BOE-A-2014-7533",
+      "title2",
+      "art-4",
+      "Artículo 4. Información que deben contener los bonos de"
     ]
   ],
   "obstara": [
@@ -49099,6 +49327,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-5",
       "Artículo 5. Procedimiento para la extinción de la autor"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-76",
+      "Artículo 76. Subsanación de deficiencias."
     ]
   ],
   "objetivamente": [
@@ -50083,6 +50317,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title7",
       "art-63",
       "Artículo 63. Facultades mercantiles."
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title3",
+      "art-48",
+      "Artículo 48. Denegación de la ejecución de una orden eu"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title2",
+      "art-25",
+      "Artículo 25. Navegación de buques de investigación."
     ]
   ],
   "obrase": [
@@ -50571,6 +50817,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-19",
       "Artículo 19. Incumplimiento y reintegro."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title9",
+      "art-437",
+      "Artículo 437. Liquidación del siniestro y pago de la in"
     ]
   ],
   "obstaculizada": [
@@ -51793,6 +52045,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-6",
       "Artículo 6. Otras modificaciones en la Ley 34/1998, de "
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-353",
+      "Artículo 353. Liquidación privada."
     ]
   ],
   "obstaculicen": [
@@ -52613,6 +52871,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-2",
       "Artículo 2. Procedimiento."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title4",
+      "art-174",
+      "Artículo 174. Deber de obediencia a los buques de Estad"
     ]
   ],
   "obtuviere": [
@@ -54051,6 +54315,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-15-2007-de-3-de-juli",
       "Artículo primero. Modificación de la Ley 15/2007, de 3 "
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title4",
+      "art-65",
+      "Artículo 65. Solicitudes de transmisión de la resolució"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title2",
+      "art-36",
+      "Artículo 36. Detenciones injustificadas e indemnización"
     ]
   ],
   "obtienen": [
@@ -54473,6 +54749,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title6",
       "art-75",
       "Artículo 75. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-66",
+      "Artículo 66. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title4",
+      "art-111",
+      "Artículo 111. Creación de un fichero de datos de caráct"
     ]
   ],
   "obrante": [
@@ -54709,6 +54997,36 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-20-2011-de-21-de-jul",
       "Artículo segundo. Modificación de la Ley 20/2011, de 21"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title11",
+      "art-217",
+      "Artículo 217. Ejecución de una orden europea de investi"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title3",
+      "art-36",
+      "Artículo 36. Normas aplicables a las segundas y posteri"
+    ],
+    [
+      "BOE-A-2014-8133",
+      "title1",
+      "art-8",
+      "Artículo 8. Acceso a la información ubicada en la Centr"
+    ],
+    [
+      "BOE-A-2014-8133",
+      "title1",
+      "art-9",
+      "Artículo 9. Conservación de los datos."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-79",
+      "Artículo 79. Certificado de Matrícula."
     ]
   ],
   "objetivadas": [
@@ -55227,6 +55545,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "articulo-segundo-modificacion-del-codigo-civil",
       "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title6",
+      "art-190",
+      "Artículo 190. Valoración de los rescates de las concesi"
     ]
   ],
   "obtendria": [
@@ -55433,6 +55757,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title7",
       "art-91",
       "Artículo 91. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title7",
+      "art-79",
+      "Artículo 79. Participación de los municipios en los tri"
     ]
   ],
   "obedeciere": [
@@ -55821,6 +56151,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
       "Artículo único. Modificación de la Ley Orgánica 3/2013,"
+    ],
+    [
+      "BOE-A-2014-13359",
+      "title6",
+      "art-22",
+      "Artículo 22. Clasificación de las infracciones."
     ]
   ],
   "observadora": [
@@ -56345,6 +56681,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-36",
       "Artículo 36."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title3",
+      "art-11",
+      "Artículo 11. Derechos sobre los bienes de dominio públi"
     ]
   ],
   "objetoras": [
@@ -56861,6 +57203,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-hipotecaria-en-su-re",
       "Artículo primero. Modificación de la Ley Hipotecaria en"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title9",
+      "art-172",
+      "Artículo 172. Disposición de los bienes decomisados."
     ]
   ],
   "obtenerlo": [
@@ -57165,6 +57513,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-79",
       "Artículo 79. Alteraciones en el entorno."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-117",
+      "Artículo 117. Condiciones de las autorizaciones de vert"
     ]
   ],
   "observo": [
@@ -57917,6 +58271,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-44",
       "Artículo 44."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title4",
+      "art-174",
+      "Artículo 174. Deber de obediencia a los buques de Estad"
     ]
   ],
   "obstruyan": [
@@ -58177,6 +58537,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-69",
+      "Artículo 69. Ocupaciones en los tramos urbanos de las p"
     ]
   ],
   "obstaculizan": [
@@ -58655,6 +59021,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title33",
       "art-472",
       "Artículo 472."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title9",
+      "art-415",
+      "Artículo 415. Seguro múltiple."
     ]
   ],
   "obstaculizare": [

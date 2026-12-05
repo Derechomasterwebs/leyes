@@ -175,6 +175,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title7",
       "art-47",
       "Artículo 47. Aplicación de los recursos."
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title1",
+      "art-11",
+      "Artículo 11. Navegación limitada."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-56",
+      "Artículo 56. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "abanderamiento": [
@@ -399,6 +411,66 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-34",
       "Artículo 34. Objeto."
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title1",
+      "art-5",
+      "Artículo 5. Régimen aplicable a los buques."
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title2",
+      "art-15",
+      "Artículo 15. Obligaciones de carácter general."
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title2",
+      "art-17",
+      "Artículo 17. Solicitud de abanderamiento de buques proc"
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title2",
+      "art-18",
+      "Artículo 18. Abanderamiento y matriculación de buques d"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-88",
+      "Artículo 88. Abanderamiento de buques."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-90",
+      "Artículo 90. Efectos del abanderamiento."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-91",
+      "Artículo 91. Prohibición de doble nacionalidad y de dob"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-95",
+      "Artículo 95. Comienzo y cese del abanderamiento tempora"
     ]
   ],
   "abril": [
@@ -5031,6 +5103,48 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-7",
       "Artículo 7. Transferencia de buques extracomunitarios a"
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title1",
+      "art-5",
+      "Artículo 5. Régimen aplicable a los buques."
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title2",
+      "art-15",
+      "Artículo 15. Obligaciones de carácter general."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title2",
+      "art-22",
+      "Artículo 22. Exhibición del pabellón y submarinos."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-69",
+      "Artículo 69. Bienes inscribibles."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-88",
+      "Artículo 88. Abanderamiento de buques."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-90",
+      "Artículo 90. Efectos del abanderamiento."
     ]
   ],
   "abastecimiento": [
@@ -6207,6 +6321,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title8",
       "art-41",
       "Artículo 41. Obligaciones comunes a los sistemas indivi"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title2",
+      "art-14",
+      "Artículo 14. Buques que transporten sustancias radioact"
     ]
   ],
   "abandonado": [
@@ -6581,6 +6701,36 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación del Real Decreto-ley 20/2020, "
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title7",
+      "art-142",
+      "Artículo 142. Finalización de las medidas adoptadas en "
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title11",
+      "art-195",
+      "Artículo 195. Emisión de una orden europea de investiga"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title2",
+      "art-12",
+      "Artículo 12. Jurisdicción sobre buques extranjeros."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title2",
+      "art-43",
+      "Artículo 43. Ejercicio de la jurisdicción civil."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title9",
+      "art-451",
+      "Artículo 451. Primas y extornos."
     ]
   ],
   "abandono": [
@@ -7623,6 +7773,66 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title7",
       "art-73",
       "Artículo 73."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-125",
+      "Artículo 125. Exclusión de los créditos de sustitución."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-134",
+      "Artículo 134. Extensión de la hipoteca."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-339",
+      "Artículo 339. Régimen jurídico y concepto de abordaje."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-340",
+      "Artículo 340. Fundamento de la responsabilidad."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-341",
+      "Artículo 341. Abordaje por culpa compartida."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-342",
+      "Artículo 342. Supuestos de solidaridad."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-344",
+      "Artículo 344. Exigencia de requisitos formales."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-345",
+      "Artículo 345. Aplicabilidad de las normas."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-346",
+      "Artículo 346. Daños por contaminación derivados de un a"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title9",
+      "art-443",
+      "Artículo 443. Responsabilidad por abordajes."
     ]
   ],
   "abusiva": [
@@ -7877,6 +8087,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-8",
       "Artículo 8. Procedimientos de tramitación de quejas y m"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title7",
+      "art-191",
+      "Artículo 191. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title7",
+      "art-201",
+      "Artículo 201. Multas por infracciones graves."
     ]
   ],
   "abono": [
@@ -14409,6 +14631,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-1",
       "Artículo 1. Recuperación de la paga extraordinaria y ad"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title4",
+      "art-39",
+      "Artículo 39. Determinación inicial de las pensiones esp"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title8",
+      "art-104",
+      "Artículo 104. Cotización a derechos pasivos y a las Mut"
     ]
   ],
   "abonara": [
@@ -17501,6 +17735,30 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title8",
       "art-115",
       "Artículo 115. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title4",
+      "art-42",
+      "Artículo 42. Pensiones no revalorizables."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title8",
+      "art-103",
+      "Artículo 103. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2014-10874",
+      "title5",
+      "art-31",
+      "Artículo 31. Recursos económicos del Consejo General."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title9",
+      "art-442",
+      "Artículo 442. Prórroga de la cobertura en el seguro por"
     ]
   ],
   "abandonar": [
@@ -18199,6 +18457,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-37",
       "Artículo 37. Infracciones leves."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title9",
+      "art-461",
+      "Artículo 461. Casos de abandono."
     ]
   ],
   "abuso": [
@@ -19423,6 +19687,24 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-28",
       "Artículo 28. Obligación de sigilo."
+    ],
+    [
+      "BOE-A-2014-12101",
+      "title3",
+      "art-10",
+      "Artículo 10. Parámetros que definen las circunscripcion"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-279",
+      "Artículo 279. Periodo temporal de responsabilidad."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-32",
+      "Artículo 32. Régimen de las tarifas aeroportuarias."
     ]
   ],
   "abstenerse": [
@@ -20283,6 +20565,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title8",
       "art-45",
       "Artículo 45. Tramitación de expedientes."
+    ],
+    [
+      "BOE-A-2014-13621",
+      "title1",
+      "art-5",
+      "Artículo 5. Obligaciones generales y responsabilidad."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-53",
+      "Artículo 53. Modificación de la Ley 21/2003, de 7 de ju"
     ]
   ],
   "abstencion": [
@@ -22151,6 +22445,30 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-25",
       "Artículo 25. Definición de los instrumentos de resoluci"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title2",
+      "art-15",
+      "Artículo 15. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2014-13302",
+      "title5",
+      "art-25",
+      "Artículo 25. Retribución del Agente Gestor."
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title4",
+      "art-66",
+      "Artículo 66. Requisitos para transmitir una resolución "
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title5",
+      "art-96",
+      "Artículo 96. Requisitos para emitir una resolución de l"
     ]
   ],
   "abogacia": [
@@ -25687,6 +26005,24 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2014-12101",
+      "title3",
+      "art-11",
+      "Artículo 11. Establecimiento de circunscripciones econó"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title11",
+      "art-202",
+      "Artículo 202. Emisión de una orden europea de investiga"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title8",
+      "art-225",
+      "Artículo 225. Competencias municipales."
     ]
   ],
   "abonado": [
@@ -27179,6 +27515,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-25",
       "Artículo 25. Definición de los instrumentos de resoluci"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-122",
+      "Artículo 122. Régimen jurídico de los privilegios marít"
     ]
   ],
   "absoluto": [
@@ -29391,6 +29733,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-11",
       "Artículo 11. Órganos competentes para la resolución de "
+    ],
+    [
+      "BOE-A-2014-13517",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-53",
+      "Artículo 53. Modificación de la Ley 21/2003, de 7 de ju"
     ]
   ],
   "abran": [
@@ -29453,6 +29807,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-2",
       "Artículo 2. Funciones del Consejo General."
+    ],
+    [
+      "BOE-A-2014-10874",
+      "title3",
+      "art-15",
+      "Artículo 15. Funciones de la Presidencia del Consejo Ge"
     ]
   ],
   "abone": [
@@ -29857,6 +30217,24 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-3",
       "Artículo 3. Requisitos y obligaciones."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title6",
+      "art-338",
+      "Artículo 338. Derecho de retención."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title9",
+      "art-425",
+      "Artículo 425. Pago de la prima."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title11",
+      "art-512",
+      "Artículo 512. Ámbito de aplicación y legitimación."
     ]
   ],
   "abstractas": [
@@ -30615,6 +30993,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-4",
       "Artículo 4. Modificación de la Ley 35/2006, de 28 de no"
+    ],
+    [
+      "BOE-A-2014-13517",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title3",
+      "art-22",
+      "Artículo 22. Retribuciones de los Altos Cargos del Gobi"
     ]
   ],
   "abonables": [
@@ -31127,6 +31517,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-15",
       "Artículo 15. Recogida separada de RAEE."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-358",
+      "Artículo 358. Concepto."
     ]
   ],
   "abstractos": [
@@ -31257,6 +31653,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-3",
       "Artículo 3. Fondo de compensación."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title2",
+      "art-54",
+      "Artículo 54. Medidas respecto a los buques de Estado ex"
     ]
   ],
   "abancalamiento": [
@@ -33421,6 +33823,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
       "Artículo único. Modificación de la Ley de Enjuiciamient"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title2",
+      "art-32",
+      "Artículo 32. Motivos generales para la denegación del r"
     ]
   ],
   "abstenga": [
@@ -34481,6 +34889,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
       "Artículo único. Modificación de la Ley 58/2003, de 17 d"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title7",
+      "art-196",
+      "Artículo 196. Sanción de las infracciones."
     ]
   ],
   "abstracta": [
@@ -34867,6 +35281,30 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-8",
       "Artículo 8. Convocatoria, instrucción, resolución y pag"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title7",
+      "art-94",
+      "Artículo 94. Otras compensaciones y subvenciones a las "
+    ],
+    [
+      "BOE-A-2014-13261",
+      "title1",
+      "art-5",
+      "Artículo 5. Operaciones que afecten a dos o más comunid"
+    ],
+    [
+      "BOE-A-2014-8495",
+      "title2",
+      "art-13",
+      "Artículo 13. Justificación y pago de las ayudas."
+    ],
+    [
+      "BOE-A-2014-8495",
+      "title3",
+      "art-20",
+      "Artículo 20. Justificación y pago de las ayudas."
     ]
   ],
   "abarque": [
@@ -35199,6 +35637,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2014-13261",
+      "title1",
+      "art-5",
+      "Artículo 5. Operaciones que afecten a dos o más comunid"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-24",
+      "Artículo 24. Propuesta de Aena, S.A., de Documento de R"
     ]
   ],
   "abreviados": [
@@ -36399,6 +36849,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-1",
       "Artículo 1. Nuevo régimen de recargos por ingreso fuera"
+    ],
+    [
+      "BOE-A-2014-13517",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title11",
+      "art-511",
+      "Artículo 511. Ejecución."
     ]
   ],
   "abuelas": [
@@ -36825,6 +37287,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-general-de-la-ley",
       "Artículo único. Modificación del Reglamento general de "
+    ],
+    [
+      "BOE-A-2014-9336",
+      "title1",
+      "art-3",
+      "Artículo 3. Valores mensuales de los consumos de refere"
     ]
   ],
   "absolviendo": [
@@ -38641,6 +39109,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-12",
       "Artículo 12. Responsabilidad."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title9",
+      "art-456",
+      "Artículo 456. Cláusula de almacén a almacén."
     ]
   ],
   "abr": [
@@ -38655,6 +39129,24 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title15",
       "art-13-10",
       "Artículo 13. Asignación de recursos para usos y demanda"
+    ],
+    [
+      "BOE-A-2014-9336",
+      "title1",
+      "art-1",
+      "Artículo 1. Reglas de explotación del trasvase Tajo-Seg"
+    ],
+    [
+      "BOE-A-2014-9336",
+      "title1",
+      "art-3",
+      "Artículo 3. Valores mensuales de los consumos de refere"
+    ],
+    [
+      "BOE-A-2014-9336",
+      "title1",
+      "art-4",
+      "Artículo 4. Desembalses de referencia."
     ]
   ],
   "aberturas": [
@@ -38861,6 +39353,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-83",
       "Artículo 83. Almacenes de productos terminados."
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title2",
+      "art-45",
+      "Artículo 45. Otros documentos a bordo."
     ]
   ],
   "abordando": [
@@ -39303,6 +39801,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title7",
       "art-53",
       "Artículo 53. Mecanismos de financiación y dotación pres"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title4",
+      "art-40",
+      "Artículo 40. Limitación del señalamiento inicial de las"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title4",
+      "art-43",
+      "Artículo 43. Limitación del importe de la revalorizació"
     ]
   ],
   "abandonaron": [
@@ -39341,6 +39851,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title4",
+      "art-106",
+      "Artículo 106. Medidas y acciones."
     ]
   ],
   "abrigos": [
@@ -40485,6 +41001,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-50",
       "Artículo 50. Importe de los avales del Estado."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-94",
+      "Artículo 94. Cambio temporal de pabellón."
     ]
   ],
   "abastecido": [
@@ -41139,6 +41661,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-35",
       "Artículo 35."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-234",
+      "Artículo 234. Flete de las mercancías perdidas o averia"
     ]
   ],
   "abarloamiento": [
@@ -41447,6 +41975,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-46",
       "Artículo 46. Pensiones del extinguido Seguro Obligatori"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title4",
+      "art-47",
+      "Artículo 47. Pensiones del extinguido Seguro Obligatori"
     ]
   ],
   "abocadas": [
@@ -41497,6 +42031,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-14",
       "Artículo 14. Suspensión y extinción del contrato de tra"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title4",
+      "art-183",
+      "Artículo 183. Peligro, abandono del buque y salvamento."
     ]
   ],
   "abordarse": [
@@ -41741,6 +42281,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-4",
       "Artículo 4. Juramento o promesa ante la Bandera de Espa"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-373",
+      "Artículo 373. Conservación de la propiedad."
     ]
   ],
   "abstracto": [
@@ -41755,6 +42301,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title2",
+      "art-10",
+      "Artículo 10. Descripción del delito y de la pena."
     ]
   ],
   "absorbera": [
@@ -41887,6 +42439,42 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-15",
       "Artículo 15. Procesos relativos a la explotación o carg"
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title2",
+      "art-26",
+      "Artículo 26. Reconocimiento inicial."
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title2",
+      "art-28",
+      "Artículo 28. Reconocimiento intermedio."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title2",
+      "art-27",
+      "Artículo 27. Reglas de rumbo y gobierno y navegación en"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title2",
+      "art-39",
+      "Artículo 39. Prohibiciones."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-339",
+      "Artículo 339. Régimen jurídico y concepto de abordaje."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title9",
+      "art-443",
+      "Artículo 443. Responsabilidad por abordajes."
     ]
   ],
   "abordada": [
@@ -43235,6 +43823,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-15",
       "Artículo 15. Funciones de los miembros de la Junta de G"
+    ],
+    [
+      "BOE-A-2014-10874",
+      "title3",
+      "art-15",
+      "Artículo 15. Funciones de la Presidencia del Consejo Ge"
     ]
   ],
   "aboquen": [
@@ -43269,6 +43863,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-100",
       "Artículo 100."
+    ],
+    [
+      "BOE-A-2014-13621",
+      "title1",
+      "art-4",
+      "Artículo 4. Coordinación."
     ]
   ],
   "abstengo": [
@@ -43657,6 +44257,14 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title7",
       "art-62",
       "Artículo 62."
+    ]
+  ],
+  "abridor": [
+    [
+      "BOE-A-2014-7877",
+      "title9",
+      "art-416",
+      "Artículo 416. Coaseguro."
     ]
   ]
 };

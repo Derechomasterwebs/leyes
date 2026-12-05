@@ -283,6 +283,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-19",
       "Artículo 19. Concepto de Sociedad Participada por los T"
+    ],
+    [
+      "BOE-A-2014-13359",
+      "title2",
+      "art-6",
+      "Artículo 6. Utilización del Sistema Legal de Unidades d"
+    ],
+    [
+      "BOE-A-2014-13359",
+      "title3",
+      "art-8",
+      "Artículo 8. Elementos sometidos al control metrológico "
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title6",
+      "art-315",
+      "Artículo 315. El ejercicio de las obligaciones del gest"
     ]
   ],
   "lecho": [
@@ -531,6 +549,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-14",
       "Artículo 14. Protección y mejora del dominio público hi"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title3",
+      "art-3",
+      "Artículo 3. Bienes de dominio público marítimo-terrestr"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title2",
+      "art-23",
+      "Artículo 23. Régimen especial de navegación por la zona"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-59",
+      "Artículo 59. Plataforma fija."
     ]
   ],
   "les": [
@@ -2967,6 +3003,36 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-25",
       "Artículo 25. Atribuciones del Presidente de la Junta."
+    ],
+    [
+      "BOE-A-2014-13359",
+      "title6",
+      "art-22",
+      "Artículo 22. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title8",
+      "art-152",
+      "Artículo 152. Medidas de cumplimiento de la resolución "
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title3",
+      "art-22",
+      "Artículo 22. Apeo del deslinde."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title4",
+      "art-187",
+      "Artículo 187. Protesta de mar."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-56",
+      "Artículo 56. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "legales": [
@@ -11915,6 +11981,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-7",
       "Artículo 7. Obligaciones de marcado de los AEE y de inf"
+    ],
+    [
+      "BOE-A-2015-2293",
+      "title3",
+      "art-6",
+      "Artículo 6. Disponibilidad y colocación."
+    ],
+    [
+      "BOE-A-2015-2293",
+      "title3",
+      "art-7",
+      "Artículo 7. Presentación."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-50",
+      "Artículo 50. Operación de aeronaves civiles pilotadas p"
     ]
   ],
   "legitimo": [
@@ -13143,6 +13227,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2014-9336",
+      "title1",
+      "art-3",
+      "Artículo 3. Valores mensuales de los consumos de refere"
     ]
   ],
   "lenguaje": [
@@ -14021,6 +14111,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-4",
       "Artículo 4. Derecho a entender y ser entendida."
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title3",
+      "art-50",
+      "Artículo 50. Detención y puesta a disposición de la aut"
     ]
   ],
   "lectivos": [
@@ -15107,6 +15203,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-1-2000-de-7-de-enero",
       "Artículo primero. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-252",
+      "Artículo 252. Derecho a la entrega de las mercancías."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title6",
+      "art-333",
+      "Artículo 333. Fundamento de la responsabilidad del mani"
     ]
   ],
   "lesiona": [
@@ -18305,6 +18413,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
       "Artículo único. Modificación de la Ley de Enjuiciamient"
+    ],
+    [
+      "BOE-A-2014-13359",
+      "title6",
+      "art-22",
+      "Artículo 22. Clasificación de las infracciones."
     ]
   ],
   "legitimacion": [
@@ -19833,6 +19947,30 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificación de la Ley 7/2007, de 12 de abr"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title3",
+      "art-21",
+      "Artículo 21. Procedimiento."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title3",
+      "art-22",
+      "Artículo 22. Apeo del deslinde."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title3",
+      "art-25",
+      "Artículo 25. Modificación sustancial del proyecto de de"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title3",
+      "art-26",
+      "Artículo 26. Aprobación del deslinde."
     ]
   ],
   "legitima": [
@@ -23825,6 +23963,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-6",
       "Artículo 6. Definición y competencias de la Dirección G"
+    ],
+    [
+      "BOE-A-2014-8276",
+      "title4",
+      "art-21",
+      "Artículo 21. Datos que han de figurar en los Registros."
     ]
   ],
   "legados": [
@@ -24631,6 +24775,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-11",
       "Artículo 11. Recursos económicos."
+    ],
+    [
+      "BOE-A-2014-10874",
+      "title3",
+      "art-15",
+      "Artículo 15. Funciones de la Presidencia del Consejo Ge"
+    ],
+    [
+      "BOE-A-2014-10874",
+      "title5",
+      "art-31",
+      "Artículo 31. Recursos económicos del Consejo General."
+    ],
+    [
+      "BOE-A-2014-7685",
+      "title1",
+      "art-8",
+      "Artículo 8. Funciones del Presidente y del Pleno del Re"
     ]
   ],
   "lesivas": [
@@ -27697,6 +27859,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-60",
       "Artículo 60. Régimen de las reuniones y las sesiones."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-113",
+      "Artículo 113. Autorizaciones de explotación de servicio"
     ]
   ],
   "legislaciones": [
@@ -30145,6 +30313,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title11",
+      "art-515",
+      "Artículo 515. Oposición al pago."
     ]
   ],
   "levantarse": [
@@ -30303,6 +30477,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-7",
       "Artículo 7. Rectificación de deficiencias, prohibición "
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title11",
+      "art-203",
+      "Artículo 203. Emisión de una orden europea de investiga"
     ]
   ],
   "levantandose": [
@@ -30951,6 +31131,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title7",
       "art-64",
       "Artículo 64. Facultades administrativas generales."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title4",
+      "art-185",
+      "Artículo 185. Poder de representación del armador."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-228",
+      "Artículo 228. Obligación de entrega."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title9",
+      "art-416",
+      "Artículo 416. Coaseguro."
     ]
   ],
   "leyendas": [
@@ -32165,6 +32363,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-19",
       "Artículo 19. Marcado CE."
+    ],
+    [
+      "BOE-A-2015-2293",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "lectora": [
@@ -36051,6 +36255,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-44",
       "Artículo 44."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title4",
+      "art-185",
+      "Artículo 185. Poder de representación del armador."
     ]
   ],
   "lesionen": [
@@ -36741,6 +36951,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-12",
       "Artículo 12. Procesos relativos a la determinación de d"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-141",
+      "Artículo 141. Transmisión de las concesiones."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-143",
+      "Artículo 143. Procedimiento para la transmisión mortis "
     ]
   ],
   "lectivo": [
@@ -37071,6 +37293,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-49",
       "Artículo 49. Medidas de carácter provisional."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title11",
+      "art-505",
+      "Artículo 505. Tasación pericial."
     ]
   ],
   "legalizada": [
@@ -37277,6 +37505,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-9",
       "Artículo 9. Personas Académicas Supernumerarias."
+    ],
+    [
+      "BOE-A-2014-8061",
+      "title1",
+      "art-4",
+      "Artículo 4. Uso de la tarjeta de movimiento equina."
     ]
   ],
   "levantada": [
@@ -37489,6 +37723,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-20",
       "Artículo 20. Forma de iniciación."
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title2",
+      "art-31",
+      "Artículo 31. Petición de levantamiento de inmunidades."
     ]
   ],
   "legatarios": [
@@ -37949,6 +38189,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-52",
       "Artículo 52. Avales para garantizar valores de renta fi"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title5",
+      "art-53",
+      "Artículo 53. Avales para garantizar valores de renta fi"
     ]
   ],
   "lectivas": [
@@ -38323,6 +38569,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-3",
       "Artículo 3. Cuantías de las becas y ayudas al estudio d"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title2",
+      "art-15",
+      "Artículo 15. Módulo económico de distribución de fondos"
     ]
   ],
   "lechos": [
@@ -38833,6 +39085,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-1",
       "Artículo 1. Concesión de la nacionalidad española por c"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-83",
+      "Artículo 83. Sanción de utilizaciones no autorizadas pr"
     ]
   ],
   "leon": [
@@ -40649,6 +40907,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-10",
       "Artículo 10. Transmisión «mortis causa» de acciones o p"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-143",
+      "Artículo 143. Procedimiento para la transmisión mortis "
     ]
   ],
   "leidas": [
@@ -41033,6 +41297,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-4",
       "Artículo 4. Medidas y accesorios de la bandera de Españ"
+    ],
+    [
+      "BOE-A-2014-8061",
+      "title1",
+      "art-7",
+      "Artículo 7. Diseño y personalización gráfica."
     ]
   ],
   "ler": [
@@ -41487,6 +41757,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-12",
       "Artículo 12. Tramitación."
+    ],
+    [
+      "BOE-A-2014-13359",
+      "title3",
+      "art-13",
+      "Artículo 13. Productos preenvasados."
+    ],
+    [
+      "BOE-A-2014-13359",
+      "title6",
+      "art-22",
+      "Artículo 22. Clasificación de las infracciones."
     ]
   ],
   "lenguajes": [
@@ -42063,6 +42345,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación del Título II de la Ley 34/199"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-80",
+      "Artículo 80. Patente de Navegación."
     ]
   ],
   "lejano": [
@@ -42229,6 +42517,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-50",
       "Artículo 50. Secretaría y Vicesecretaría."
+    ],
+    [
+      "BOE-A-2014-10874",
+      "title3",
+      "art-14",
+      "Artículo 14. Funciones de los miembros de la Junta de G"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-132",
+      "Artículo 132. Uso del objeto de la concesión."
     ]
   ],
   "leader": [
@@ -42387,6 +42687,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title9",
       "art-200",
       "Artículo 200. Tiempo de estancia."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title9",
+      "art-440",
+      "Artículo 440. Comienzo y fin de la cobertura en el segu"
     ]
   ],
   "levanten": [
@@ -43313,6 +43619,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-24",
       "Artículo 24. Bienes y servicios deportivos, recreativos"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title11",
+      "art-207",
+      "Artículo 207. Denegación del reconocimiento y ejecución"
     ]
   ],
   "lema": [
@@ -44495,6 +44807,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-16",
       "Artículo 16. El Vicepresidente de la Comisión Nacional "
+    ],
+    [
+      "BOE-A-2014-13359",
+      "title6",
+      "art-22",
+      "Artículo 22. Clasificación de las infracciones."
     ]
   ],
   "ley3": [
@@ -45481,6 +45799,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "articulo-cuarto-tasa-por-los-servicios-de-expedicion-de-cert",
       "Artículo cuarto. Tasa por los servicios de expedición d"
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title2",
+      "art-45",
+      "Artículo 45. Otros documentos a bordo."
     ]
   ],
   "lemas": [
@@ -45981,6 +46305,14 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-19",
       "Artículo 19. Sustituciones y autorizaciones de los prof"
+    ]
+  ],
+  "levantaren": [
+    [
+      "BOE-A-2014-13621",
+      "title1",
+      "art-4",
+      "Artículo 4. Coordinación."
     ]
   ]
 };

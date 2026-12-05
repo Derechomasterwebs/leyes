@@ -1473,6 +1473,42 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-14",
       "Artículo 14. Protección y mejora del dominio público hi"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title10",
+      "art-488",
+      "Artículo 488. Invocación y plazo de constitución."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title10",
+      "art-494",
+      "Artículo 494. Formación de piezas y reparto provisional"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title10",
+      "art-495",
+      "Artículo 495. Publicidad de la formación de los estados"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title10",
+      "art-497",
+      "Artículo 497. Auto de formación del estado activo."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title10",
+      "art-500",
+      "Artículo 500. Pieza y auto de reparto."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-28",
+      "Artículo 28. Tratamiento de la información confidencial"
     ]
   ],
   "piensos": [
@@ -2357,6 +2393,24 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-7",
       "Artículo 7. Controles oficiales."
+    ],
+    [
+      "BOE-A-2014-13621",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2014-13621",
+      "title2",
+      "art-8",
+      "Artículo 8. Acreditación de los requisitos exigidos en "
+    ],
+    [
+      "BOE-A-2014-13621",
+      "title4",
+      "art-15",
+      "Artículo 15. Programa de control de partidas."
     ]
   ],
   "pienso": [
@@ -2871,6 +2925,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo segundo. Modificación del texto refundido de l"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-139",
+      "Artículo 139. Derecho de retención."
     ]
   ],
   "pierdan": [
@@ -3095,6 +3155,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-17",
       "Artículo 17. Condiciones de recogida y transporte de RA"
+    ],
+    [
+      "BOE-A-2014-8495",
+      "title1",
+      "art-3",
+      "Artículo 3. Carácter singular de las ayudas."
     ]
   ],
   "piden": [
@@ -3441,6 +3507,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title7",
       "art-41",
       "Artículo 41. Administrador especial: designación y sust"
+    ],
+    [
+      "BOE-A-2014-10874",
+      "title3",
+      "art-15",
+      "Artículo 15. Funciones de la Presidencia del Consejo Ge"
     ]
   ],
   "pidiese": [
@@ -3925,6 +3997,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "articulo-segundo-modificacion-de-la-ley-10-2010-de-28-de-abr",
       "Artículo segundo. Modificación de la Ley 10/2010, de 28"
+    ],
+    [
+      "BOE-A-2014-10874",
+      "title3",
+      "art-15",
+      "Artículo 15. Funciones de la Presidencia del Consejo Ge"
     ]
   ],
   "pignorase": [
@@ -3941,6 +4019,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title6",
       "art-39",
       "Artículo 39. Operaciones sobre valores hipotecarios pro"
+    ],
+    [
+      "BOE-A-2014-7533",
+      "title3",
+      "art-17",
+      "Artículo 17. Operaciones sobre cédulas y bonos de inter"
     ]
   ],
   "pilares": [
@@ -4523,6 +4607,36 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title5",
       "art-35",
       "Artículo 35. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2014-9484",
+      "title1",
+      "art-3",
+      "Artículo 3. Aprobación de las normas en materia de luch"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-83",
+      "Artículo 83. Cuaderno de Bitácora."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-85",
+      "Artículo 85. Forma de llevar los libros."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-50",
+      "Artículo 50. Operación de aeronaves civiles pilotadas p"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-53",
+      "Artículo 53. Modificación de la Ley 21/2003, de 7 de ju"
     ]
   ],
   "piedras": [
@@ -4715,6 +4829,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title36",
       "art-616-ter",
       "Artículo 616 ter"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title9",
+      "art-418",
+      "Artículo 418. Exclusión de algunos riesgos."
     ]
   ],
   "pida": [
@@ -5179,6 +5299,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-hipotecaria-en-su-re",
       "Artículo primero. Modificación de la Ley Hipotecaria en"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title11",
+      "art-195",
+      "Artículo 195. Emisión de una orden europea de investiga"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title11",
+      "art-514",
+      "Artículo 514. Procedimiento."
     ]
   ],
   "pidieren": [
@@ -7063,6 +7195,24 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-2-4",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title1",
+      "art-7",
+      "Artículo 7. Personal de gobierno y marinería del buque."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-50",
+      "Artículo 50. Operación de aeronaves civiles pilotadas p"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-53",
+      "Artículo 53. Modificación de la Ley 21/2003, de 7 de ju"
     ]
   ],
   "pie": [
@@ -8649,6 +8799,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "articulo-segundo-modificacion-del-codigo-civil",
       "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title3",
+      "art-66",
+      "Artículo 66. Coordinación entre Registros."
     ]
   ],
   "pidiendose": [
@@ -9597,6 +9753,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-29",
+      "Artículo 29. Contenido del Documento de Regulación Aero"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-53",
+      "Artículo 53. Modificación de la Ley 21/2003, de 7 de ju"
     ]
   ],
   "pignorado": [
@@ -10231,6 +10399,24 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-53",
       "Artículo 53. Modificación de la Ley 21/2003, de 7 de ju"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-50",
+      "Artículo 50. Operación de aeronaves civiles pilotadas p"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-51",
+      "Artículo 51. Modificación de la Ley 48/1960, de 21 de j"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-53",
+      "Artículo 53. Modificación de la Ley 21/2003, de 7 de ju"
     ]
   ],
   "pilotada": [
@@ -10251,6 +10437,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "articulo-once",
       "Artículo once."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-50",
+      "Artículo 50. Operación de aeronaves civiles pilotadas p"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-51",
+      "Artículo 51. Modificación de la Ley 48/1960, de 21 de j"
     ]
   ],
   "pignorarlas": [
@@ -12287,6 +12485,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-50",
+      "Artículo 50. Operación de aeronaves civiles pilotadas p"
     ]
   ],
   "piezometrica": [
@@ -12545,6 +12749,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title5",
       "art-49",
       "Artículo 49. Caracteres, dimensiones y otros requisitos"
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title2",
+      "art-20",
+      "Artículo 20. Matrícula."
     ]
   ],
   "pick": [
@@ -13959,6 +14169,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-4",
       "Artículo 4. Experiencia."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-50",
+      "Artículo 50. Operación de aeronaves civiles pilotadas p"
     ]
   ],
   "pizarras": [

@@ -11835,6 +11835,30 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2014-13302",
+      "title6",
+      "art-31",
+      "Artículo 31. Constitución y mayorías."
+    ],
+    [
+      "BOE-A-2014-10874",
+      "title3",
+      "art-12",
+      "Artículo 12. Reuniones."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title7",
+      "art-195",
+      "Artículo 195. Responsables de la infracción."
+    ],
+    [
+      "BOE-A-2014-7290",
+      "title1",
+      "art-6",
+      "Artículo 6. Funcionamiento."
     ]
   ],
   "volviendo": [
@@ -12065,6 +12089,30 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title5",
       "art-40",
       "Artículo 40. Prescripción de las sanciones."
+    ],
+    [
+      "BOE-A-2014-13359",
+      "title6",
+      "art-24",
+      "Artículo 24. Prescripción de infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2014-10874",
+      "title4",
+      "art-28",
+      "Artículo 28. Prescripción."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title7",
+      "art-194",
+      "Artículo 194. Plazo de prescripción de las infracciones"
+    ],
+    [
+      "BOE-A-2014-9336",
+      "title1",
+      "art-2",
+      "Artículo 2. Predicción de aportaciones mensuales."
     ]
   ],
   "votado": [
@@ -14985,6 +15033,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2014-13302",
+      "title3",
+      "art-7",
+      "Artículo 7. Riesgos extraordinarios."
     ]
   ],
   "voluntariedad": [
@@ -15575,6 +15629,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-8",
       "Artículo 8. Objeto de las inspecciones técnicas en carr"
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-375",
+      "Artículo 375. Interrupción de la prescripción adquisiti"
     ]
   ],
   "voluntarios": [
@@ -16871,6 +16931,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title5",
       "art-29",
       "Artículo 29. Clases de votaciones."
+    ],
+    [
+      "BOE-A-2014-10874",
+      "title3",
+      "art-20",
+      "Artículo 20. Votación y escrutinio."
     ]
   ],
   "votarse": [
@@ -17235,6 +17301,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-36",
       "Artículo 36. Renuncias a la evaluación para los cursos "
+    ],
+    [
+      "BOE-A-2014-13621",
+      "title2",
+      "art-10",
+      "Artículo 10. Emisión de certificados veterinarios de ex"
     ]
   ],
   "votantes": [
@@ -19463,6 +19535,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-40",
       "Artículo 40. Composición."
+    ],
+    [
+      "BOE-A-2014-10874",
+      "title3",
+      "art-14",
+      "Artículo 14. Funciones de los miembros de la Junta de G"
     ]
   ],
   "voluminosos": [
@@ -20165,6 +20243,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-19",
       "Artículo 19. Marcado CE."
+    ],
+    [
+      "BOE-A-2014-13058",
+      "title1",
+      "art-5",
+      "Artículo 5. Comercialización y registro."
     ]
   ],
   "volframio": [
@@ -20675,6 +20759,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-31",
       "Artículo 31. Autorizaciones de vuelo."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-50",
+      "Artículo 50. Operación de aeronaves civiles pilotadas p"
     ]
   ],
   "voladores": [

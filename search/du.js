@@ -1421,6 +1421,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title6",
       "art-28",
       "Artículo 28. Estructuras paritarias sectoriales."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title4",
+      "art-106",
+      "Artículo 106. Medidas y acciones."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title4",
+      "art-109",
+      "Artículo 109. Contrato para la formación y el aprendiza"
     ]
   ],
   "duelo": [
@@ -2319,6 +2331,24 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-5",
       "Artículo 5. Publicación de información e informes de se"
+    ],
+    [
+      "BOE-A-2014-13302",
+      "title5",
+      "art-19",
+      "Artículo 19. Procedimiento de designación del Agente Ge"
+    ],
+    [
+      "BOE-A-2014-12101",
+      "title3",
+      "art-16",
+      "Artículo 16. Coordinación en la extensión de normas ent"
+    ],
+    [
+      "BOE-A-2014-8495",
+      "title2",
+      "art-8",
+      "Artículo 8. Exclusión, suspensión, minoración y pérdida"
     ]
   ],
   "duplicacion": [
@@ -2435,6 +2465,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title5",
       "art-38",
       "Artículo 38. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title2",
+      "art-22",
+      "Artículo 22. Mantenimiento de instalaciones radioeléctr"
     ]
   ],
   "duplicidad": [
@@ -4239,6 +4275,24 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
       "Artículo único. Modificación de la Ley de Enjuiciamient"
+    ],
+    [
+      "BOE-A-2014-13621",
+      "title3",
+      "art-14",
+      "Artículo 14. Organismos independientes de control."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-239",
+      "Artículo 239. Cómputo del plazo de plancha."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title5",
+      "art-242",
+      "Artículo 242. Duración y cómputo del plazo de demoras."
     ]
   ],
   "duradero": [
@@ -5323,6 +5377,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-7",
       "Artículo 7. Acciones del Programa Nacional."
+    ],
+    [
+      "BOE-A-2014-8276",
+      "title1",
+      "art-7",
+      "Artículo 7. Expedición de duplicados."
+    ],
+    [
+      "BOE-A-2014-8132",
+      "title3",
+      "art-11",
+      "Artículo 11. Procedimiento para el pago de facturas."
     ]
   ],
   "duda": [
@@ -5871,6 +5937,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-12",
       "Artículo 12. Prueba de inspección."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title3",
+      "art-35",
+      "Artículo 35. Descripción registral de las fincas que in"
+    ],
+    [
+      "BOE-A-2014-7575",
+      "title2",
+      "art-5",
+      "Artículo 5. Procedimiento de reconocimiento."
     ]
   ],
   "duren": [
@@ -7805,6 +7883,24 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title7",
       "art-16",
       "Artículo 16. Contrato entre la empresa de trabajo tempo"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-80",
+      "Artículo 80. Registro de usos del dominio público marít"
+    ],
+    [
+      "BOE-A-2014-8276",
+      "title1",
+      "art-7",
+      "Artículo 7. Expedición de duplicados."
+    ],
+    [
+      "BOE-A-2014-8061",
+      "title1",
+      "art-3",
+      "Artículo 3. Emisión de la tarjeta de movimiento equina."
     ]
   ],
   "duodecimo": [
@@ -8459,6 +8555,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-7",
       "Artículo 7. Personal docente e investigador."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title4",
+      "art-53",
+      "Artículo 53. Extensión de la servidumbre de acceso al m"
     ]
   ],
   "duplicadas": [
@@ -8909,6 +9011,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title4",
       "art-63",
       "Artículo 63. Solicitud."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title6",
+      "art-317",
+      "Artículo 317. Régimen aplicable."
     ]
   ],
   "dudar": [
@@ -9147,6 +9255,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title2",
+      "art-21",
+      "Artículo 21. Marcas en la obra muerta del buque."
     ]
   ],
   "duchas": [
@@ -11011,6 +11125,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title5",
       "art-89",
       "Artículo 89. Duración de la variable de dependencia eco"
+    ],
+    [
+      "BOE-A-2014-8495",
+      "title2",
+      "art-8",
+      "Artículo 8. Exclusión, suspensión, minoración y pérdida"
     ]
   ],
   "dulces": [
@@ -11141,6 +11261,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-4",
       "Artículo 4. Objeto del contrato predoctoral."
+    ],
+    [
+      "BOE-A-2014-7684",
+      "title1",
+      "art-8",
+      "Artículo 8. Seguimiento y control de la prestación econ"
     ]
   ],
   "duplicar": [
@@ -11577,6 +11703,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-26",
       "Artículo 26. Extinción."
+    ],
+    [
+      "BOE-A-2014-13621",
+      "title3",
+      "art-14",
+      "Artículo 14. Organismos independientes de control."
     ]
   ],
   "duro": [
@@ -11859,6 +11991,14 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-5",
       "Artículo 5. Amortización de Notarías."
+    ]
+  ],
+  "dunas": [
+    [
+      "BOE-A-2014-10345",
+      "title3",
+      "art-3",
+      "Artículo 3. Bienes de dominio público marítimo-terrestr"
     ]
   ]
 };

@@ -35,6 +35,18 @@ window.BOE_SEARCH_SHARDS["pt"] = {
       "title5",
       "art-53",
       "Artículo 53. Importe de los Avales del Estado."
+    ],
+    [
+      "BOE-A-2015-850",
+      "title1",
+      "art-3",
+      "Artículo 3. Sujetos."
+    ],
+    [
+      "BOE-A-2015-850",
+      "title1",
+      "art-5",
+      "Artículo 5. Informes."
     ]
   ],
   "ptp": [

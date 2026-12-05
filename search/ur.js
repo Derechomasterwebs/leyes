@@ -10207,6 +10207,18 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title1",
       "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo segundo. Modificación del texto refundido de l"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-88",
+      "Artículo 88. Documentos a aportar con el proyecto básic"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-97",
+      "Artículo 97. Cumplimiento de las disposiciones de la Le"
     ]
   ],
   "urbana": [
@@ -11547,6 +11559,18 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title5",
       "art-41",
       "Artículo 41. Servicios de vigilancia y protección."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title4",
+      "art-44",
+      "Artículo 44. Extensión de la zona de servidumbre de pro"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title4",
+      "art-53",
+      "Artículo 53. Extensión de la servidumbre de acceso al m"
     ]
   ],
   "urbanas": [
@@ -12571,6 +12595,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title5",
       "art-29",
       "Artículo 29. Clases de votaciones."
+    ],
+    [
+      "BOE-A-2014-10874",
+      "title3",
+      "art-21",
+      "Artículo 21. Elección de la Presidencia: votación, escr"
     ]
   ],
   "urgencias": [
@@ -12959,6 +12989,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title1",
       "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo segundo. Modificación del texto refundido de l"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-67",
+      "Artículo 67. Catalogación de los tramos naturales y urb"
     ]
   ],
   "urbanizables": [
@@ -13009,6 +13045,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title1",
       "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo segundo. Modificación del texto refundido de l"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title4",
+      "art-53",
+      "Artículo 53. Extensión de la servidumbre de acceso al m"
     ]
   ],
   "urbanisticamente": [
@@ -13513,6 +13555,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title6",
       "art-75",
       "Artículo 75. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-66",
+      "Artículo 66. Tasa por reserva del dominio público radio"
     ]
   ],
   "urgell": [

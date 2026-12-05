@@ -3776,5 +3776,13 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "art-15",
       "Artículo 15. Procedimiento para la evaluación del estad"
     ]
+  ],
+  "iterada": [
+    [
+      "BOE-A-2014-8061",
+      "title1",
+      "art-7",
+      "Artículo 7. Diseño y personalización gráfica."
+    ]
   ]
 };

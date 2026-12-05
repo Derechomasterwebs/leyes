@@ -117,6 +117,18 @@ window.BOE_SEARCH_SHARDS["oa"] = {
       "title10",
       "art-189",
       "Artículo 189. Regulación."
+    ],
+    [
+      "BOE-A-2014-8061",
+      "title1",
+      "art-5",
+      "Artículo 5. Características físicas."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-53",
+      "Artículo 53. Modificación de la Ley 21/2003, de 7 de ju"
     ]
   ],
   "oamr": [

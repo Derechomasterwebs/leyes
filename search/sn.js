@@ -263,6 +263,12 @@ window.BOE_SEARCH_SHARDS["sn"] = {
       "title6",
       "art-75",
       "Artículo 75. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-66",
+      "Artículo 66. Tasa por reserva del dominio público radio"
     ]
   ],
   "snl": [
@@ -335,6 +341,12 @@ window.BOE_SEARCH_SHARDS["sn"] = {
       "title1",
       "art-21",
       "Artículo 21. Lucha contra el fraude."
+    ],
+    [
+      "BOE-A-2014-8494",
+      "title1",
+      "art-13-ter",
+      "Artículo 13 ter. Obligaciones vinculadas al Plan de Rec"
     ]
   ],
   "snp": [

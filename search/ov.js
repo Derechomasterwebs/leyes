@@ -1182,5 +1182,13 @@ window.BOE_SEARCH_SHARDS["ov"] = {
       "art-24",
       "Artículo 24. Generalidades."
     ]
+  ],
+  "ovi": [
+    [
+      "BOE-A-2014-8061",
+      "title1",
+      "art-7",
+      "Artículo 7. Diseño y personalización gráfica."
+    ]
   ]
 };

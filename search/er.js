@@ -3311,6 +3311,18 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title1",
       "art-9",
       "Artículo 9. Movilidad funcional."
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title1",
+      "art-5",
+      "Artículo 5. Régimen aplicable a los buques."
     ]
   ],
   "erupciones": [
@@ -3553,6 +3565,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title3",
       "art-28",
       "Artículo 28. Modificación del Real Decreto-ley 20/2021,"
+    ],
+    [
+      "BOE-A-2014-13302",
+      "title3",
+      "art-7",
+      "Artículo 7. Riesgos extraordinarios."
     ]
   ],
   "erario": [
@@ -3793,6 +3811,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title9",
       "art-5-5",
       "Artículo 5. Requisitos iniciales comunes."
+    ],
+    [
+      "BOE-A-2014-8061",
+      "title1",
+      "art-3",
+      "Artículo 3. Emisión de la tarjeta de movimiento equina."
     ]
   ],
   "eruptivos": [
@@ -4121,6 +4145,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Real Decreto-ley 6/2012, d"
+    ],
+    [
+      "BOE-A-2014-7684",
+      "title1",
+      "art-9",
+      "Artículo 9. Requerimientos a los trabajadores para reco"
     ]
   ],
   "erasmus": [
@@ -4463,6 +4493,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title3",
       "art-10",
       "Artículo 10. Plazos de validez, renovación, modificació"
+    ],
+    [
+      "BOE-A-2014-8712",
+      "title2",
+      "art-9",
+      "Artículo 9. Comprobación de los datos."
     ]
   ],
   "erupcion": [
@@ -4929,6 +4965,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title8",
       "art-115",
       "Artículo 115. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title8",
+      "art-103",
+      "Artículo 103. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "eresma": [
@@ -5331,6 +5373,14 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title1",
       "art-2",
       "Artículo 2. Entidades inscribibles."
+    ]
+  ],
+  "ertramo": [
+    [
+      "BOE-A-2014-13612",
+      "title7",
+      "art-92",
+      "Artículo 92. Subvenciones a las Entidades locales por s"
     ]
   ]
 };

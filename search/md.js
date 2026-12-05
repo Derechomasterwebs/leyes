@@ -104,5 +104,31 @@ window.BOE_SEARCH_SHARDS["md"] = {
       "art-3",
       "Artículo 3. Ámbito de aplicación."
     ]
+  ],
+  "mdf": [
+    [
+      "BOE-A-2014-13058",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-13058",
+      "title1",
+      "art-2",
+      "Artículo 2. Requisitos."
+    ],
+    [
+      "BOE-A-2014-13058",
+      "title1",
+      "art-3",
+      "Artículo 3. Comunicación previa."
+    ],
+    [
+      "BOE-A-2014-13058",
+      "title1",
+      "art-5",
+      "Artículo 5. Comercialización y registro."
+    ]
   ]
 };

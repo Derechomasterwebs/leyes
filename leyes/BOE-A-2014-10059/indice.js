@@ -1,0 +1,101 @@
+// Índice de artículos de BOE-A-2014-10059 agrupados por Título.
+window.BOE_INDICES = window.BOE_INDICES || {};
+window.BOE_INDICES["BOE-A-2014-10059"] = {
+  "idBoe": "BOE-A-2014-10059",
+  "titulo": "Real Decreto-ley 13/2014, de 3 de octubre, por el que se adoptan medidas urgentes en relación con el sistema gasista y la titularidad de centrales nucleares.",
+  "rango": "Real Decreto-ley",
+  "ambito": "Estatal",
+  "fechaDisposicion": "20141003",
+  "fechaPublicacion": "20141004",
+  "fechaVigencia": "20141004",
+  "fechaActualizacionBoe": "20251219T181248Z",
+  "estatusDerogacion": "",
+  "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
+  "vigenciaAgotada": "N",
+  "urlEli": "https://www.boe.es/eli/es/rdl/2014/10/03/13",
+  "actualizadoLocal": "2026-12-05",
+  "proximaVigenciaBoe": "",
+  "totalBloques": 2,
+  "articulos": [
+    {
+      "id": "art-1",
+      "titulo": "Artículo 1. Hibernación de la instalación.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2014-10059/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO I — Hibernación de las instalaciones",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-2",
+      "titulo": "Artículo 2. Extinción de la concesión «Castor».",
+      "bloque": "title2",
+      "archivo": "leyes/BOE-A-2014-10059/title2.md",
+      "historial": true,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO II — Extinción de la concesión y efectos",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-3",
+      "titulo": "Artículo 3. Asignación de la administración de las instalaciones.",
+      "bloque": "title2",
+      "archivo": "leyes/BOE-A-2014-10059/title2.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO II — Extinción de la concesión y efectos",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-4",
+      "titulo": "Artículo 4. Reconocimiento de inversiones y costes a ESCAL UGS, S.L.",
+      "bloque": "title2",
+      "archivo": "leyes/BOE-A-2014-10059/title2.md",
+      "historial": true,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO II — Extinción de la concesión y efectos",
+      "seccion": "",
+      "derogado": true,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-5",
+      "titulo": "Artículo 5. Derechos de cobro con cargo al sistema gasista.",
+      "bloque": "title2",
+      "archivo": "leyes/BOE-A-2014-10059/title2.md",
+      "historial": true,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO II — Extinción de la concesión y efectos",
+      "seccion": "",
+      "derogado": true,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-6",
+      "titulo": "Artículo 6. Pago de los costes a ENAGÁS TRANSPORTE, S.A.U.",
+      "bloque": "title2",
+      "archivo": "leyes/BOE-A-2014-10059/title2.md",
+      "historial": true,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO II — Extinción de la concesión y efectos",
+      "seccion": "",
+      "derogado": true,
+      "proximaVigencia": ""
+    }
+  ]
+};

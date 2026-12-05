@@ -553,6 +553,30 @@ window.BOE_SEARCH_SHARDS["cn"] = {
       "title2",
       "art-4",
       "Artículo 4. Determinación del objeto social."
+    ],
+    [
+      "BOE-A-2015-1159",
+      "title2",
+      "art-6",
+      "Artículo 6. Contenido de la inscripción."
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title8",
+      "art-103",
+      "Artículo 103. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2014-7575",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2014-7575",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito del reconocimiento."
     ]
   ],
   "cnig": [
@@ -1773,6 +1797,12 @@ window.BOE_SEARCH_SHARDS["cn"] = {
       "title6",
       "art-75",
       "Artículo 75. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title6",
+      "art-66",
+      "Artículo 66. Tasa por reserva del dominio público radio"
     ]
   ],
   "cni": [

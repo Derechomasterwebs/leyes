@@ -67,6 +67,12 @@ window.BOE_SEARCH_SHARDS["14"] = {
       "title5",
       "art-55",
       "Artículo 55. Fondo de Cooperación para la Promoción del"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title5",
+      "art-56",
+      "Artículo 56. Fondo de Cooperación para la Promoción del"
     ]
   ],
   "142a": [

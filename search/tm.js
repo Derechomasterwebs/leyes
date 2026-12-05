@@ -142,5 +142,25 @@ window.BOE_SEARCH_SHARDS["tm"] = {
       "art-2",
       "Artículo 2. Definiciones."
     ]
+  ],
+  "tme": [
+    [
+      "BOE-A-2014-8061",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2014-8061",
+      "title1",
+      "art-4",
+      "Artículo 4. Uso de la tarjeta de movimiento equina."
+    ],
+    [
+      "BOE-A-2014-8061",
+      "title1",
+      "art-7",
+      "Artículo 7. Diseño y personalización gráfica."
+    ]
   ]
 };

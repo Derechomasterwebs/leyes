@@ -290,5 +290,19 @@ window.BOE_SEARCH_SHARDS["ia"] = {
       "art-93",
       "Artículo 93. Cesión de rendimientos recaudatorios del I"
     ]
+  ],
+  "ia2015": [
+    [
+      "BOE-A-2014-13612",
+      "title7",
+      "art-73",
+      "Artículo 73. Cesión de rendimientos recaudatorios del I"
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title7",
+      "art-81",
+      "Artículo 81. Cesión de rendimientos recaudatorios del I"
+    ]
   ]
 };

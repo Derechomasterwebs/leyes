@@ -67,6 +67,12 @@ window.BOE_SEARCH_SHARDS["yo"] = {
       "title1",
       "art-2",
       "Artículo 2. El derecho de asilo."
+    ],
+    [
+      "BOE-A-2014-7877",
+      "title7",
+      "art-356",
+      "Artículo 356. Libertad de pactos."
     ]
   ],
   "yodada": [

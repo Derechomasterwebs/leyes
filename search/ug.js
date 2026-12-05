@@ -126,5 +126,19 @@ window.BOE_SEARCH_SHARDS["ug"] = {
       "art-12",
       "Artículo 12. Reducción de emisiones en la explotación."
     ]
+  ],
+  "ugs": [
+    [
+      "BOE-A-2014-10059",
+      "title2",
+      "art-2",
+      "Artículo 2. Extinción de la concesión «Castor»."
+    ],
+    [
+      "BOE-A-2014-10059",
+      "title2",
+      "art-3",
+      "Artículo 3. Asignación de la administración de las inst"
+    ]
   ]
 };

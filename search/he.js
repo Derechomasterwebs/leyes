@@ -571,6 +571,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-21",
       "Artículo 21. Canon de superficie."
+    ],
+    [
+      "BOE-A-2014-13058",
+      "title1",
+      "art-2",
+      "Artículo 2. Requisitos."
+    ],
+    [
+      "BOE-A-2014-13058",
+      "title1",
+      "art-5",
+      "Artículo 5. Comercialización y registro."
     ]
   ],
   "hecha": [
@@ -4891,6 +4903,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title3",
       "art-23",
       "Artículo 23. Recursos económicos."
+    ],
+    [
+      "BOE-A-2014-10874",
+      "title3",
+      "art-15",
+      "Artículo 15. Funciones de la Presidencia del Consejo Ge"
+    ],
+    [
+      "BOE-A-2014-7685",
+      "title1",
+      "art-8",
+      "Artículo 8. Funciones del Presidente y del Pleno del Re"
     ]
   ],
   "helipuertos": [
@@ -5205,6 +5229,24 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title4",
       "art-21",
       "Artículo 21. Medios aceptables de cumplimiento."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-17",
+      "Artículo 17. Gestión directa de los aeropuertos de inte"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-19",
+      "Artículo 19. Definiciones en el ámbito aeroportuario."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title2",
+      "art-53",
+      "Artículo 53. Modificación de la Ley 21/2003, de 7 de ju"
     ]
   ],
   "hemerotecas": [
@@ -5291,6 +5333,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-8275",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "herederos": [
@@ -7657,6 +7705,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-5",
       "Artículo 5. Prospección y detección de necesidades form"
+    ],
+    [
+      "BOE-A-2015-1159",
+      "title4",
+      "art-15",
+      "Artículo 15. Naturaleza."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title4",
+      "art-92",
+      "Artículo 92. Creación y naturaleza."
     ]
   ],
   "herencia": [
@@ -9489,6 +9549,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title4",
       "art-23",
       "Artículo 23. Evaluación individual de las víctimas a fi"
+    ],
+    [
+      "BOE-A-2014-12029",
+      "title5",
+      "art-101",
+      "Artículo 101. Requisitos para la transmisión a España d"
     ]
   ],
   "hepatitis": [
@@ -10933,6 +10999,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "articulo-segundo-modificacion-del-codigo-civil",
       "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-143",
+      "Artículo 143. Procedimiento para la transmisión mortis "
     ]
   ],
   "hereditarias": [
@@ -11147,6 +11219,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-10",
       "Artículo 10. Transmisión «mortis causa» de acciones o p"
+    ],
+    [
+      "BOE-A-2014-10345",
+      "title5",
+      "art-141",
+      "Artículo 141. Transmisión de las concesiones."
     ]
   ],
   "hereditario": [
@@ -12529,6 +12607,30 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-3",
       "Artículo 3. Declaración de cosecha."
+    ],
+    [
+      "BOE-A-2014-13261",
+      "title1",
+      "art-5",
+      "Artículo 5. Operaciones que afecten a dos o más comunid"
+    ],
+    [
+      "BOE-A-2014-12101",
+      "title2",
+      "art-3",
+      "Artículo 3. Finalidades y requisitos de las organizacio"
+    ],
+    [
+      "BOE-A-2014-12101",
+      "title6",
+      "art-23",
+      "Artículo 23. Declaración de las empresas de primera tra"
+    ],
+    [
+      "BOE-A-2014-12101",
+      "title6",
+      "art-24",
+      "Artículo 24. Comunicaciones de las comunidades autónoma"
     ]
   ],
   "hermosura": [
@@ -13175,6 +13277,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title3",
       "art-31",
       "Artículo 31. Recompensas, cruces, medallas y pensiones "
+    ],
+    [
+      "BOE-A-2014-13612",
+      "title3",
+      "art-32",
+      "Artículo 32. Recompensas, cruces, medallas y pensiones "
     ]
   ],
   "henares": [
@@ -14159,6 +14267,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title9",
       "art-37",
       "Artículo 37. Documentación exigida para el refrendo del"
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title2",
+      "art-21",
+      "Artículo 21. Marcas en la obra muerta del buque."
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title2",
+      "art-31",
+      "Artículo 31. Reconocimiento del sistema propulsivo."
     ]
   ],
   "hemoderivados": [
@@ -14963,6 +15083,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title5",
       "art-36",
       "Artículo 36. Programa de mantenimiento."
+    ],
+    [
+      "BOE-A-2014-10572",
+      "title2",
+      "art-31",
+      "Artículo 31. Reconocimiento del sistema propulsivo."
     ]
   ],
   "hermana": [
@@ -15262,6 +15388,14 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "BOE-A-2016-5530",
       "title20",
       "art-2-16",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "hems": [
+    [
+      "BOE-A-2014-9484",
+      "title1",
+      "art-2",
       "Artículo 2. Definiciones."
     ]
   ]

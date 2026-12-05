@@ -55,6 +55,24 @@ window.BOE_SEARCH_SHARDS["gw"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title3",
+      "art-70",
+      "Artículo 70. Reparto del objetivo ahorro anual."
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title3",
+      "art-75",
+      "Artículo 75. Obligaciones de aportación al Fondo Nacion"
+    ],
+    [
+      "BOE-A-2014-7064",
+      "title3",
+      "art-79",
+      "Artículo 79. Infracciones en el ámbito del sistema naci"
     ]
   ]
 };
