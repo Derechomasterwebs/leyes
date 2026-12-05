@@ -331,6 +331,24 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title5",
       "art-18",
       "Artículo 18. Competencias del Ministerio de Fomento."
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title6",
+      "art-33",
+      "Artículo 33. Modificación del Real Decreto-ley 13/2010,"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title6",
+      "art-34",
+      "Artículo 34. Modificación de la Ley 21/2003, de 7 de ju"
+    ],
+    [
+      "BOE-A-2011-19527",
+      "title3",
+      "art-12",
+      "Artículo 12. Criterios de valoración de los proyectos o"
     ]
   ],
   "rural": [
@@ -1793,6 +1811,30 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2012-7655",
+      "title1",
+      "art-2",
+      "Artículo 2. Clases de vehículos de transporte sanitario"
+    ],
+    [
+      "BOE-A-2011-19606",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2011-19527",
+      "title3",
+      "art-8",
+      "Artículo 8. Condiciones de la solicitud."
+    ],
+    [
+      "BOE-A-2011-19527",
+      "title3",
+      "art-12",
+      "Artículo 12. Criterios de valoración de los proyectos o"
     ]
   ],
   "ruct": [
@@ -2199,6 +2241,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title2",
       "art-6",
       "Artículo 6. Vocales de cada grupo de representación de "
+    ],
+    [
+      "BOE-A-2012-7755",
+      "title5",
+      "art-22",
+      "Artículo 22. Del orden del día."
+    ],
+    [
+      "BOE-A-2012-7755",
+      "title5",
+      "art-23",
+      "Artículo 23. Desarrollo de las sesiones del Consejo de "
     ]
   ],
   "rubrica": [
@@ -2669,6 +2723,24 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-33",
       "Artículo 33. Modificación de la Ley 3/2004, de 29 de di"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title3",
+      "art-22",
+      "Artículo 22. Modificación de la Ley 39/2006, de 14 de d"
+    ],
+    [
+      "BOE-A-2012-9110",
+      "title5",
+      "art-23",
+      "Artículo 23. De las modalidades procesales."
+    ],
+    [
+      "BOE-A-2012-2076",
+      "title5",
+      "art-23",
+      "Artículo 23. De las modalidades procesales"
     ]
   ],
   "rurales": [
@@ -4807,6 +4879,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title9",
       "art-16",
       "Artículo 16. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-92",
+      "Artículo 92. Participación de los municipios en los tri"
     ]
   ],
   "ruedas": [
@@ -5313,6 +5391,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title4",
+      "art-23",
+      "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
     ]
   ],
   "rubi": [
@@ -7683,6 +7767,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "articulo-unico-consideracion-como-genero-prohibido-de-determ",
       "Artículo único. Consideración como género prohibido de "
+    ],
+    [
+      "BOE-A-2011-19606",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "runaway": [
@@ -7702,6 +7792,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
     ],
     [
       "BOE-A-2012-10867",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2011-19606",
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."

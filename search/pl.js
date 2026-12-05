@@ -9873,6 +9873,54 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
+    ],
+    [
+      "BOE-A-2012-1034",
+      "title1",
+      "art-11",
+      "Artículo 11. Dirección General de Salud Pública, Calida"
+    ],
+    [
+      "BOE-A-2011-19606",
+      "title2",
+      "art-4",
+      "Artículo 4. Competencia general."
+    ],
+    [
+      "BOE-A-2011-19606",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2011-19606",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2011-19606",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2011-19534",
+      "title2",
+      "art-4",
+      "Artículo 4. Competencia general."
+    ],
+    [
+      "BOE-A-2011-19534",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
     ]
   ],
   "planeamiento": [
@@ -16689,6 +16737,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-5",
       "Artículo 5. Bases del Plan de Acción Nacional."
+    ],
+    [
+      "BOE-A-2011-18538",
+      "title3",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "planteadas": [
@@ -17459,6 +17513,36 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title7",
       "art-43",
       "Artículo 43. Tramitación de expedientes."
+    ],
+    [
+      "BOE-A-2012-7755",
+      "title2",
+      "art-2",
+      "Artículo 2. Funciones del Consejo de Personal."
+    ],
+    [
+      "BOE-A-2012-7755",
+      "title4",
+      "art-14",
+      "Artículo 14. De los representantes."
+    ],
+    [
+      "BOE-A-2012-7755",
+      "title5",
+      "art-22",
+      "Artículo 22. Del orden del día."
+    ],
+    [
+      "BOE-A-2012-7755",
+      "title5",
+      "art-27",
+      "Artículo 27. Actas de la sesiones."
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
     ]
   ],
   "plurianuales": [
@@ -18355,6 +18439,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-2-2012-de-2",
       "Artículo primero. Modificación de la Ley Orgánica 2/201"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
     ]
   ],
   "plantillas": [
@@ -18981,6 +19071,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-7",
       "Artículo 7. Docencia en el Bachillerato."
+    ],
+    [
+      "BOE-A-2011-18538",
+      "title4",
+      "art-9",
+      "Artículo 9. Funciones del Consejo Rector."
     ]
   ],
   "plantee": [
@@ -19725,6 +19821,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-10",
       "Artículo 10. Actuaciones de la autoridad laboral."
+    ],
+    [
+      "BOE-A-2012-9110",
+      "title4",
+      "art-18",
+      "Artículo 18. Extinción del contrato de trabajo."
+    ],
+    [
+      "BOE-A-2012-1034",
+      "title1",
+      "art-12",
+      "Artículo 12. Dirección General de Cartera Básica de Ser"
     ]
   ],
   "plantearse": [
@@ -20117,6 +20225,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-23",
       "Artículo 23. Folleto."
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title3",
+      "art-22",
+      "Artículo 22. Modificación de la Ley 39/2006, de 14 de d"
     ]
   ],
   "planteamiento": [
@@ -21111,6 +21225,36 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-23",
       "Artículo 23. Designación de árbitros."
+    ],
+    [
+      "BOE-A-2012-9110",
+      "title3",
+      "art-14",
+      "Artículo 14. Negociación colectiva."
+    ],
+    [
+      "BOE-A-2012-7755",
+      "title5",
+      "art-23",
+      "Artículo 23. Desarrollo de las sesiones del Consejo de "
+    ],
+    [
+      "BOE-A-2012-7755",
+      "title5",
+      "art-26",
+      "Artículo 26. Informes del Consejo de Personal."
+    ],
+    [
+      "BOE-A-2012-7755",
+      "title5",
+      "art-27",
+      "Artículo 27. Actas de la sesiones."
+    ],
+    [
+      "BOE-A-2012-2076",
+      "title3",
+      "art-14",
+      "Artículo 14. Negociación colectiva."
     ]
   ],
   "pluralidad": [
@@ -23147,6 +23291,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-15",
       "Artículo 15. Discrepancias."
+    ],
+    [
+      "BOE-A-2012-9110",
+      "title5",
+      "art-23",
+      "Artículo 23. De las modalidades procesales."
+    ],
+    [
+      "BOE-A-2012-2076",
+      "title5",
+      "art-23",
+      "Artículo 23. De las modalidades procesales"
     ]
   ],
   "plenitud": [
@@ -24281,6 +24437,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-2",
       "Artículo 2. Naturaleza."
+    ],
+    [
+      "BOE-A-2012-1679",
+      "title1",
+      "art-13",
+      "Artículo 13. Régimen de funcionamiento del Comité Consu"
     ]
   ],
   "pluralismo": [
@@ -24583,6 +24745,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-11",
       "Artículo 11. Competencias y contenidos de carácter tran"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
     ]
   ],
   "plen": [
@@ -27783,6 +27951,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley Hipotecaria, Texto R"
+    ],
+    [
+      "BOE-A-2012-9110",
+      "title5",
+      "art-23",
+      "Artículo 23. De las modalidades procesales."
+    ],
+    [
+      "BOE-A-2012-2076",
+      "title5",
+      "art-23",
+      "Artículo 23. De las modalidades procesales"
     ]
   ],
   "planos": [
@@ -29135,6 +29315,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title6",
+      "art-71",
+      "Artículo 71. Modificación de las definiciones de gasoli"
     ]
   ],
   "plasticos": [
@@ -29341,6 +29527,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title4",
+      "art-23",
+      "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
     ]
   ],
   "plasma": [
@@ -30923,6 +31115,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title11",
       "art-52",
       "Artículo 52. Controles oficiales en ámbitos no agrarios"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title4",
+      "art-23",
+      "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
     ]
   ],
   "plantacion": [
@@ -31483,6 +31681,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title4",
+      "art-23",
+      "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
     ]
   ],
   "plantaciones": [
@@ -32307,6 +32511,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title11",
       "art-46",
       "Artículo 46. Ámbitos distintos de la producción primari"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title4",
+      "art-23",
+      "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
     ]
   ],
   "plantas": [
@@ -33499,6 +33709,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-101",
       "Artículo 101. Contabilidad de los recursos propios."
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title2",
+      "art-17",
+      "Artículo 17. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title4",
+      "art-45",
+      "Artículo 45. Reconocimiento de complementos para mínimo"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title4",
+      "art-46",
+      "Artículo 46. Reconocimiento de los complementos para mí"
     ]
   ],
   "planchas": [
@@ -34175,6 +34403,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-7",
       "Artículo 7. Convalidaciones y exenciones."
+    ],
+    [
+      "BOE-A-2011-19597",
+      "title1",
+      "art-2",
+      "Artículo 2. Estudios susceptibles de reconocimiento."
+    ],
+    [
+      "BOE-A-2011-19597",
+      "title1",
+      "art-4",
+      "Artículo 4. Criterios de valoración."
+    ],
+    [
+      "BOE-A-2011-19597",
+      "title1",
+      "art-6",
+      "Artículo 6. Límites al reconocimiento o convalidación."
     ]
   ],
   "platicas": [
@@ -38705,6 +38951,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del texto refundido de l"
+    ],
+    [
+      "BOE-A-2012-5989",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del texto refundido de l"
     ]
   ],
   "planificador": [
@@ -38734,6 +38986,36 @@ window.BOE_SEARCH_SHARDS["pl"] = {
     ],
     [
       "BOE-A-2013-3901",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones del Consejo."
+    ],
+    [
+      "BOE-A-2011-19298",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones del Consejo."
+    ],
+    [
+      "BOE-A-2011-19299",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones del Consejo."
+    ],
+    [
+      "BOE-A-2011-19244",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones del Consejo."
+    ],
+    [
+      "BOE-A-2011-19245",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones del Consejo."
+    ],
+    [
+      "BOE-A-2011-19208",
       "title1",
       "art-2",
       "Artículo 2. Funciones del Consejo."
@@ -38943,6 +39225,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title8",
       "art-113",
       "Artículo 113. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title8",
+      "art-120",
+      "Artículo 120. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "platano": [
@@ -39081,6 +39369,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-20",
       "Artículo 20. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2012-7755",
+      "title5",
+      "art-26",
+      "Artículo 26. Informes del Consejo de Personal."
     ]
   ],
   "plato": [
@@ -40971,6 +41265,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-36",
       "Artículo 36. Ejecución de las resoluciones."
+    ],
+    [
+      "BOE-A-2011-19534",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "pliegue": [
@@ -41087,6 +41387,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-23",
       "Artículo 23. División judicial de patrimonios."
+    ],
+    [
+      "BOE-A-2012-9110",
+      "title5",
+      "art-23",
+      "Artículo 23. De las modalidades procesales."
+    ],
+    [
+      "BOE-A-2012-2076",
+      "title5",
+      "art-23",
+      "Artículo 23. De las modalidades procesales"
     ]
   ],
   "plantadas": [
@@ -42305,6 +42617,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-7",
       "Artículo 7. Solicitudes y documentación."
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title5",
+      "art-27",
+      "Artículo 27. Modificación de la Ley 1/2004, de 21 de di"
     ]
   ],
   "pluridisciplinares": [
@@ -42625,6 +42943,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-5",
       "Artículo 5. Procedimiento de negociación de los planes "
+    ],
+    [
+      "BOE-A-2012-5993",
+      "title3",
+      "art-15",
+      "Artículo 15. Externalización de funciones."
     ]
   ],
   "placebo": [
@@ -43127,6 +43451,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-63",
       "Artículo 63. Rendimientos del trabajo."
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title2",
+      "art-17",
+      "Artículo 17. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "platerias": [
@@ -43371,6 +43701,14 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-2",
       "Artículo 2. Predicción de aportaciones mensuales."
+    ]
+  ],
+  "plancton": [
+    [
+      "BOE-A-2011-19534",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
     ]
   ]
 };

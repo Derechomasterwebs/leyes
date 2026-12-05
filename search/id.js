@@ -2609,6 +2609,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title5",
       "art-65",
       "Artículo 65. Información obligatoria y comunicaciones p"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title1",
+      "art-3",
+      "Artículo 3. Paga extraordinaria y adicional o equivalen"
+    ],
+    [
+      "BOE-A-2012-4091",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-13-1985-de-25-de-may",
+      "Artículo primero. Modificación de la Ley 13/1985, de 25"
     ]
   ],
   "identicas": [
@@ -10355,6 +10367,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-6",
       "Artículo 6. Especificaciones de la receta oficial de es"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2011-19207",
+      "title3",
+      "art-5",
+      "Artículo 5. Autopromociones de productos."
     ]
   ],
   "idioma": [
@@ -14555,6 +14579,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 58/2003, de 17 de di"
+    ],
+    [
+      "BOE-A-2012-1674",
+      "title4",
+      "art-5",
+      "Artículo 5. Remuneraciones en las entidades que reciban"
     ]
   ],
   "idoneos": [
@@ -18199,6 +18229,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title7",
       "art-102",
       "Artículo 102. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-105",
+      "Artículo 105. Subvenciones a las Entidades locales por "
     ]
   ],
   "idoneas": [
@@ -20649,6 +20685,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-9",
       "Artículo 9. Incentivos a la contratación a tiempo parci"
+    ],
+    [
+      "BOE-A-2011-20370",
+      "title1",
+      "art-5",
+      "Artículo 5. Formadores."
+    ],
+    [
+      "BOE-A-2011-19239",
+      "title1",
+      "art-5",
+      "Artículo 5. Formadores."
     ]
   ],
   "idea": [
@@ -21117,6 +21165,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-23",
       "Artículo 23. Folleto."
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
     ]
   ],
   "identificador": [
@@ -21853,6 +21907,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-15",
       "Artículo 15. Justificación de la realización del proyec"
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title3",
+      "art-24",
+      "Artículo 24. Tratamiento excepcional de muestras biológ"
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title4",
+      "art-37",
+      "Artículo 37. Inscripción de datos en el Registro Nacion"
     ]
   ],
   "ida": [
@@ -22179,6 +22245,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title10",
       "art-17",
       "Artículo 17. Modificación de la Ley 20/1991, de 7 de ju"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title6",
+      "art-68",
+      "Artículo 68. Servicios de restauración y catering."
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-105",
+      "Artículo 105. Subvenciones a las Entidades locales por "
     ]
   ],
   "idoneamente": [
@@ -22199,6 +22277,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title6",
       "art-69",
       "Artículo 69. Tipos impositivos reducidos."
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title4",
+      "art-23",
+      "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
     ]
   ],
   "identificando": [
@@ -23499,6 +23583,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2012-5993",
+      "title1",
+      "art-9",
+      "Artículo 9. Uso de la denominación reservada, medidas o"
     ]
   ],
   "identificandose": [
@@ -24621,6 +24711,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-8",
       "Artículo 8. Acreditación de la identidad de los ciudada"
+    ],
+    [
+      "BOE-A-2012-1034",
+      "title1",
+      "art-2",
+      "Artículo 2. Secretaría de Estado de Servicios Sociales "
     ]
   ],
   "identificarlas": [

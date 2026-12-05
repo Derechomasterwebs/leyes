@@ -715,6 +715,18 @@ window.BOE_SEARCH_SHARDS["ww"] = {
       "title1",
       "art-4",
       "Artículo 4. Ampliación del plazo que permite efectuar c"
+    ],
+    [
+      "BOE-A-2011-19527",
+      "title2",
+      "art-3",
+      "Artículo 3. Obligaciones de información sobre los acuer"
+    ],
+    [
+      "BOE-A-2011-19527",
+      "title3",
+      "art-7",
+      "Artículo 7. Iniciación del procedimiento de asignación."
     ]
   ],
   "wwwx": [

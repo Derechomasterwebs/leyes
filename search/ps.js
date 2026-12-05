@@ -1127,6 +1127,24 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-15",
       "Artículo 15. Asistencia psicológica y financiera."
+    ],
+    [
+      "BOE-A-2012-9112",
+      "title2",
+      "art-9",
+      "Artículo 9. Confidencialidad."
+    ],
+    [
+      "BOE-A-2012-9110",
+      "title4",
+      "art-18",
+      "Artículo 18. Extinción del contrato de trabajo."
+    ],
+    [
+      "BOE-A-2012-2076",
+      "title4",
+      "art-18",
+      "Artículo 18. Extinción del contrato de trabajo."
     ]
   ],
   "psiquiatricos": [
@@ -1177,6 +1195,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-11",
       "Artículo 11. Requisitos del sistema de gestión de la in"
+    ],
+    [
+      "BOE-A-2012-5403",
+      "title4",
+      "art-6",
+      "Artículo 6. Medidas relativas a la atención farmacéutic"
     ]
   ],
   "psiquica": [
@@ -2089,6 +2113,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-8",
       "Artículo 8. Requisitos para la obtención de órganos de "
+    ],
+    [
+      "BOE-A-2012-9110",
+      "title3",
+      "art-11",
+      "Artículo 11. Movilidad geográfica."
     ]
   ],
   "psiquico": [
@@ -4361,6 +4391,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title7",
       "art-97",
       "Artículo 97. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-100",
+      "Artículo 100. Determinación de las entregas a cuenta."
     ]
   ],
   "psicosocial": [
@@ -4985,6 +5021,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-5",
       "Artículo 5. Formadores."
+    ],
+    [
+      "BOE-A-2011-20370",
+      "title1",
+      "art-5",
+      "Artículo 5. Formadores."
+    ],
+    [
+      "BOE-A-2011-19239",
+      "title1",
+      "art-5",
+      "Artículo 5. Formadores."
     ]
   ],
   "psicomotriz": [
@@ -5274,6 +5322,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
     ],
     [
       "BOE-A-2013-9576",
+      "title1",
+      "art-5",
+      "Artículo 5. Formadores."
+    ],
+    [
+      "BOE-A-2011-20370",
+      "title1",
+      "art-5",
+      "Artículo 5. Formadores."
+    ],
+    [
+      "BOE-A-2011-19239",
       "title1",
       "art-5",
       "Artículo 5. Formadores."

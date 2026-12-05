@@ -20047,6 +20047,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-99",
       "Artículo 99. Reserva de denominación y de actividad."
+    ],
+    [
+      "BOE-A-2012-5989",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-24-1988-de-28-de-juli",
+      "Artículo cuarto. Modificación de la Ley 24/1988, de 28 "
     ]
   ],
   "lineales": [
@@ -20283,6 +20289,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title11",
       "art-46",
       "Artículo 46. Ámbitos distintos de la producción primari"
+    ],
+    [
+      "BOE-A-2012-5403",
+      "title4",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 29/2006, de 26 de ju"
     ]
   ],
   "liderazgo": [
@@ -20534,6 +20546,30 @@ window.BOE_SEARCH_SHARDS["li"] = {
     ],
     [
       "BOE-A-2012-10867",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2011-19606",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2011-19606",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2011-19534",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2011-19534",
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
@@ -21031,6 +21067,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-73",
       "Artículo 73. Disposiciones especiales de las IIC de inv"
+    ],
+    [
+      "BOE-A-2012-1679",
+      "title1",
+      "art-2",
+      "Artículo 2. Vocales representantes de las infraestructu"
     ]
   ],
   "licito": [
@@ -21321,6 +21363,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-39",
       "Artículo 39. Sanciones."
+    ],
+    [
+      "BOE-A-2012-1034",
+      "title1",
+      "art-7",
+      "Artículo 7. La Delegación del Gobierno para el Plan Nac"
     ]
   ],
   "limitada": [
@@ -25697,6 +25745,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-17",
       "Artículo 17. Especialidades del Procedimiento aplicable"
+    ],
+    [
+      "BOE-A-2012-9110",
+      "title4",
+      "art-18",
+      "Artículo 18. Extinción del contrato de trabajo."
     ]
   ],
   "librar": [
@@ -27295,6 +27349,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
       "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2012-9110",
+      "title5",
+      "art-24",
+      "Artículo 24. De los medios de impugnación."
+    ],
+    [
+      "BOE-A-2012-2076",
+      "title5",
+      "art-24",
+      "Artículo 24. De los medios de impugnación."
     ]
   ],
   "licenciados": [
@@ -27513,6 +27579,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-2",
       "Artículo 2. Composición."
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title8",
+      "art-120",
+      "Artículo 120. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "limiten": [
@@ -28295,6 +28367,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-68",
       "Artículo 68. Exención de los servicios prestados por la"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title5",
+      "art-27",
+      "Artículo 27. Modificación de la Ley 1/2004, de 21 de di"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2011-19207",
+      "title3",
+      "art-4",
+      "Artículo 4. Autopromociones relativas a la programación"
     ]
   ],
   "liquidador": [
@@ -28785,6 +28875,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-17",
       "Artículo 17. Precio de la tarifa de último recurso para"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-115",
+      "Artículo 115. Liquidación definitiva de los recursos de"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title3",
+      "art-9",
+      "Artículo 9. Instituto para la Diversificación y Ahorro "
     ]
   ],
   "liquidado": [
@@ -29890,6 +29992,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
     ],
     [
       "BOE-A-2012-15651",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de los Presupuestos Generales del Es"
+    ],
+    [
+      "BOE-A-2012-8745",
       "title1",
       "art-1",
       "Artículo 1. Ámbito de los Presupuestos Generales del Es"
@@ -33585,6 +33693,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-9",
       "Artículo 9. Tipos de módulos profesionales."
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
     ]
   ],
   "linguisticos": [
@@ -35453,6 +35567,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-13",
       "Artículo 13. Acceso a otros estudios."
+    ],
+    [
+      "BOE-A-2011-19606",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "literarias": [
@@ -35653,6 +35773,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 35/2006, de 28 de no"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title4",
+      "art-25",
+      "Artículo 25. Modificación de la Ley 35/2006, de 28 de n"
     ]
   ],
   "licuados": [
@@ -36279,6 +36405,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
     ]
   ],
   "liquidarlos": [
@@ -36961,6 +37093,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-75",
       "Artículo 75. Fondos y compartimentos de propósito espec"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-86",
+      "Artículo 86. Cesión de rendimientos recaudatorios del I"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-94",
+      "Artículo 94. Cesión de rendimientos recaudatorios del I"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-115",
+      "Artículo 115. Liquidación definitiva de los recursos de"
     ]
   ],
   "liquidadores": [
@@ -38857,6 +39007,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title6",
+      "art-34",
+      "Artículo 34. Modificación de la Ley 21/2003, de 7 de ju"
     ]
   ],
   "licitacion": [
@@ -40343,6 +40499,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-7",
       "Artículo 7. Limitación a las amortizaciones fiscalmente"
+    ],
+    [
+      "BOE-A-2012-4441",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificaciones relativas al Impuesto sobre "
     ]
   ],
   "liquidativo": [
@@ -41607,6 +41769,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 58/2003, de 17 de di"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 54/1997, de 27 de no"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
     ]
   ],
   "ligada": [
@@ -42421,6 +42595,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-37",
       "Artículo 37. Modificación de la Ley 39/2003, de 17 de n"
+    ],
+    [
+      "BOE-A-2011-18538",
+      "title3",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "licitadores": [
@@ -46331,6 +46511,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title6",
+      "art-71",
+      "Artículo 71. Modificación de las definiciones de gasoli"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title6",
+      "art-72",
+      "Artículo 72. Adaptación a la normativa comunitaria."
     ]
   ],
   "ligadas": [
@@ -46861,6 +47053,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-115",
       "Artículo 115. Obligaciones."
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
     ]
   ],
   "lingotes": [
@@ -48429,6 +48627,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title8",
       "art-113",
       "Artículo 113. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title8",
+      "art-120",
+      "Artículo 120. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2012-5993",
+      "title6",
+      "art-23",
+      "Artículo 23. Excepciones relativas a redes limitadas y "
+    ],
+    [
+      "BOE-A-2012-3164",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "lienzos": [
@@ -48931,6 +49147,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-25",
       "Artículo 25. Instrumentos de resolución."
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title5",
+      "art-52-bis",
+      "Artículo 52 bis. Avales para garantizar emisiones de bo"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-115",
+      "Artículo 115. Liquidación definitiva de los recursos de"
     ]
   ],
   "liquidadas": [
@@ -50371,6 +50599,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-4",
       "Artículo 4. Participación."
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
     ]
   ],
   "limitativas": [
@@ -50715,6 +50949,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title4",
+      "art-23",
+      "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title4",
+      "art-41",
+      "Artículo 41. Limitación del señalamiento inicial de las"
     ]
   ],
   "liquidatorios": [
@@ -52871,6 +53117,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title7",
       "art-97",
       "Artículo 97. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-100",
+      "Artículo 100. Determinación de las entregas a cuenta."
     ]
   ],
   "liquidas": [
@@ -53389,6 +53641,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-86",
+      "Artículo 86. Cesión de rendimientos recaudatorios del I"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-94",
+      "Artículo 94. Cesión de rendimientos recaudatorios del I"
+    ],
+    [
+      "BOE-A-2012-2722",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "liberado": [
@@ -53733,6 +54003,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2012-9111",
+      "title2",
+      "art-25",
+      "Artículo 25. Constitución del régimen."
     ]
   ],
   "libramientos": [
@@ -56247,6 +56523,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-30",
       "Artículo 30. Concepto."
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-115",
+      "Artículo 115. Liquidación definitiva de los recursos de"
     ]
   ],
   "liquidarse": [
@@ -57103,6 +57385,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-7",
       "Artículo 7. Contenido de la resolución."
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title7",
+      "art-42",
+      "Artículo 42. Tipo de interés definitivo a aplicar a efe"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title6",
+      "art-61",
+      "Artículo 61. Gravamen complementario a la cuota íntegra"
+    ],
+    [
+      "BOE-A-2012-5403",
+      "title4",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 29/2006, de 26 de ju"
     ]
   ],
   "liquidaran": [
@@ -57513,6 +57813,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-75",
       "Artículo 75. Fondos y compartimentos de propósito espec"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-115",
+      "Artículo 115. Liquidación definitiva de los recursos de"
     ]
   ],
   "litigiosos": [
@@ -58327,6 +58633,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title6",
+      "art-33",
+      "Artículo 33. Modificación del Real Decreto-ley 13/2010,"
     ]
   ],
   "liquidatoria": [
@@ -59225,6 +59537,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-31",
       "Artículo 31. Condiciones de diseño, equipamiento, const"
+    ],
+    [
+      "BOE-A-2011-19527",
+      "title3",
+      "art-5",
+      "Artículo 5. Procedimiento de asignación de derechos de "
     ]
   ],
   "limito": [
@@ -60281,6 +60599,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-119",
       "Artículo 119. Operaciones societarias de las SGIIC."
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-115",
+      "Artículo 115. Liquidación definitiva de los recursos de"
     ]
   ],
   "liar": [
@@ -60427,6 +60751,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 38/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title4",
+      "art-24",
+      "Artículo 24. Modificación de la Ley 38/1992, de 28 de d"
+    ],
+    [
+      "BOE-A-2012-4441",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificaciones relativas al Impuesto sobre "
     ]
   ],
   "ligaduras": [
@@ -61143,6 +61479,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
     ]
   ],
   "linealmente": [
@@ -62295,6 +62637,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-14",
       "Artículo 14. Separación de actividades."
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
     ]
   ],
   "licitarse": [
@@ -62707,6 +63055,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-101",
       "Artículo 101. Contabilidad de los recursos propios."
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title6",
+      "art-60",
+      "Artículo 60. Coeficientes de actualización del valor de"
     ]
   ],
   "liberaliza": [
@@ -64175,6 +64529,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title7",
       "art-102",
       "Artículo 102. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-105",
+      "Artículo 105. Subvenciones a las Entidades locales por "
     ]
   ],
   "licitadas": [
@@ -64527,6 +64887,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title11",
       "art-187",
       "Artículo 187. Autoridades competentes en España para em"
+    ],
+    [
+      "BOE-A-2012-5403",
+      "title4",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 29/2006, de 26 de ju"
     ]
   ],
   "li2i": [
@@ -64609,6 +64975,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
     ]
   ],
   "liberalizado": [
@@ -65045,6 +65417,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title7",
       "art-105",
       "Artículo 105. Anticipos a favor de los Ayuntamientos po"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-108",
+      "Artículo 108. Anticipos a favor de los Ayuntamientos po"
     ]
   ],
   "libretas": [
@@ -66113,6 +66491,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-47",
       "Artículo 47. Seguridad de las instalaciones."
+    ],
+    [
+      "BOE-A-2012-7655",
+      "title1",
+      "art-3",
+      "Artículo 3. Características de los vehículos."
     ]
   ],
   "linternas": [
@@ -67257,6 +67641,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title1",
+      "art-13",
+      "Artículo 13. Creación del Registro de órganos de repres"
     ]
   ],
   "librilla": [
@@ -68015,6 +68405,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-79",
       "Artículo 79. Contenido de la solicitud de inscripción d"
+    ],
+    [
+      "BOE-A-2011-19207",
+      "title5",
+      "art-12",
+      "Artículo 12. Condiciones y requisitos del patrocinio pa"
     ]
   ],
   "litografia": [

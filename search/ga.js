@@ -2111,6 +2111,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-67",
       "Artículo 67. Modificación de la Ley 34/1998, de 7 de oc"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
     ]
   ],
   "ganancias": [
@@ -6207,6 +6213,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-6",
       "Artículo 6. Modificación de la Ley 38/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
+    ],
+    [
+      "BOE-A-2012-3165",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "garantizan": [
@@ -6791,6 +6809,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-6",
       "Artículo 6. Confidencialidad."
+    ],
+    [
+      "BOE-A-2012-5993",
+      "title1",
+      "art-2",
+      "Artículo 2. Solicitudes de autorización."
+    ],
+    [
+      "BOE-A-2011-19527",
+      "title3",
+      "art-13",
+      "Artículo 13. Terminación del procedimiento."
     ]
   ],
   "garantizara": [
@@ -11001,6 +11031,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-99",
       "Artículo 99. Lista única de demanda."
+    ],
+    [
+      "BOE-A-2012-5403",
+      "title2",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 16/2003, de 28 de ma"
     ]
   ],
   "garantizando": [
@@ -17261,6 +17297,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-10",
       "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title4",
+      "art-23",
+      "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
     ]
   ],
   "garantiza": [
@@ -20197,6 +20239,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-103",
       "Artículo 103. Almacenamiento en armerías, empresas de s"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title4",
+      "art-23",
+      "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
     ]
   ],
   "ganaderia": [
@@ -24661,6 +24709,42 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title5",
       "art-55",
       "Artículo 55. Avales para garantizar valores de renta fi"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title5",
+      "art-29",
+      "Artículo 29. Modificación de la Ley 10/1970, de 4 de ju"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title5",
+      "art-31",
+      "Artículo 31. Modificación de la Ley 44/2002, de 22 de n"
+    ],
+    [
+      "BOE-A-2012-9111",
+      "title1",
+      "art-13",
+      "Artículo 13. Prohibición del pago de anticipos."
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title5",
+      "art-52",
+      "Artículo 52. Importe de los Avales del Estado."
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title5",
+      "art-53",
+      "Artículo 53. Avales para garantizar valores de renta fi"
+    ],
+    [
+      "BOE-A-2012-3395",
+      "title3",
+      "art-8",
+      "Artículo 8. Retención de la participación de las Entida"
     ]
   ],
   "garante": [
@@ -25239,6 +25323,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-18",
       "Artículo 18. Modificación del Reglamento de planes y fo"
+    ],
+    [
+      "BOE-A-2012-5993",
+      "title4",
+      "art-16",
+      "Artículo 16. Requisitos de garantía."
     ]
   ],
   "garantes": [
@@ -25825,6 +25915,24 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title6",
+      "art-71",
+      "Artículo 71. Modificación de las definiciones de gasoli"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-89",
+      "Artículo 89. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-97",
+      "Artículo 97. Cesión de la recaudación líquida por Impue"
     ]
   ],
   "gasoleos": [
@@ -26187,6 +26295,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title7",
       "art-94",
       "Artículo 94. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-89",
+      "Artículo 89. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-97",
+      "Artículo 97. Cesión de la recaudación líquida por Impue"
     ]
   ],
   "garajes": [
@@ -26411,6 +26531,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "articulo-segundo-modificacion-de-la-ley-38-2015-de-29-de-sep",
       "Artículo segundo. Modificación de la Ley 38/2015, de 29"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title4",
+      "art-23",
+      "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
     ]
   ],
   "galvanicos": [
@@ -27463,6 +27589,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-17",
       "Artículo 17. Ayudas y procedimiento de concesión de la "
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title4",
+      "art-23",
+      "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
     ]
   ],
   "gaseosas": [
@@ -27491,6 +27623,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title6",
       "art-78",
       "Artículo 78. Tipos impositivos."
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title4",
+      "art-23",
+      "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
     ]
   ],
   "galicia": [
@@ -28159,6 +28297,24 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title7",
       "art-112",
       "Artículo 112. Fondos de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-119",
+      "Artículo 119. Fondos de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-2011-19244",
+      "title1",
+      "art-5",
+      "Artículo 5. Distribución de vocales."
+    ],
+    [
+      "BOE-A-2011-19244",
+      "title1",
+      "art-7",
+      "Artículo 7. Composición de la Comisión de Planificación"
     ]
   ],
   "gallego": [
@@ -28877,6 +29033,24 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title6",
       "art-63",
       "Artículo 63. Coeficientes de actualización del valor de"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title6",
+      "art-60",
+      "Artículo 60. Coeficientes de actualización del valor de"
+    ],
+    [
+      "BOE-A-2012-4441",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificaciones en el Impuesto sobre la Rent"
+    ],
+    [
+      "BOE-A-2012-3394",
+      "title3",
+      "art-10",
+      "Artículo 10. Modificación de la Ley 35/2006, de 28 de n"
     ]
   ],
   "gama": [
@@ -30179,6 +30353,42 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title6",
+      "art-71",
+      "Artículo 71. Modificación de las definiciones de gasoli"
+    ],
+    [
+      "BOE-A-2012-3165",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2012-3165",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2012-3165",
+      "title1",
+      "art-4",
+      "Artículo 4. Nivel mínimo de recuperación de vapores de "
+    ],
+    [
+      "BOE-A-2012-3165",
+      "title1",
+      "art-5",
+      "Artículo 5. Verificaciones periódicas."
+    ],
+    [
+      "BOE-A-2012-3165",
+      "title1",
+      "art-6",
+      "Artículo 6. Información al consumidor."
     ]
   ],
   "gasoleo": [
@@ -31175,6 +31385,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-62",
       "Artículo 62. Retribución de las actividades reguladas d"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
     ]
   ],
   "gasista": [
@@ -31975,6 +32191,24 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title7",
+      "art-37",
+      "Artículo 37. Establecimiento de medidas en los sistemas"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title3",
+      "art-9",
+      "Artículo 9. Instituto para la Diversificación y Ahorro "
     ]
   ],
   "galvanica": [
@@ -32303,6 +32537,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-66",
       "Artículo 66. Costes del sistema gasista reconocidos par"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
     ]
   ],
   "gane": [
@@ -34359,6 +34599,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title6",
       "art-61",
       "Artículo 61. Tipos impositivos. Equipos médicos, aparat"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title4",
+      "art-23",
+      "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
     ]
   ],
   "galisancho": [

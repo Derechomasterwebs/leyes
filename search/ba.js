@@ -7461,6 +7461,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-21",
       "Artículo 21. Detención y fondeo."
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title4",
+      "art-23",
+      "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
     ]
   ],
   "balizadas": [
@@ -20507,6 +20513,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-10",
       "Artículo 10. Requisitos de comercialización."
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
+    ],
+    [
+      "BOE-A-2011-18782",
+      "title1",
+      "articulo-unico-modificacion-del-real-decreto-1199-1999-de-9-",
+      "Artículo único. Modificación del Real Decreto 1199/1999"
     ]
   ],
   "bancaria": [
@@ -21813,6 +21831,24 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "articulo-segundo-modificacion-de-la-ley-10-2010-de-28-de-abr",
       "Artículo segundo. Modificación de la Ley 10/2010, de 28"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title6",
+      "art-34",
+      "Artículo 34. Modificación de la Ley 21/2003, de 7 de ju"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title6",
+      "art-81",
+      "Artículo 81. Tasa por la solicitud de inscripción de di"
+    ],
+    [
+      "BOE-A-2012-1674",
+      "title1",
+      "art-2",
+      "Artículo 2. Procesos de integración."
     ]
   ],
   "barras": [
@@ -22951,6 +22987,24 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title7",
       "art-102",
       "Artículo 102. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title6",
+      "art-78",
+      "Artículo 78. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-105",
+      "Artículo 105. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-112",
+      "Artículo 112. Financiación de instituciones del municip"
     ]
   ],
   "barcos": [
@@ -23909,6 +23963,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-6",
       "Artículo 6. Solicitud y emisión del certificado acredit"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
     ]
   ],
   "bastaran": [
@@ -25241,6 +25301,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title6",
       "art-119",
       "Artículo 119. Operaciones societarias de las SGIIC."
+    ],
+    [
+      "BOE-A-2012-1674",
+      "title1",
+      "art-1",
+      "Artículo 1. Medidas para el saneamiento de los balances"
     ]
   ],
   "bancarias": [
@@ -25969,6 +26035,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2012-3394",
+      "title2",
+      "art-6",
+      "Artículo 6. Seguimiento del cumplimiento del Código de "
     ]
   ],
   "bancario": [
@@ -26607,6 +26679,24 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-6",
       "Artículo 6. Procedimiento de liquidación."
+    ],
+    [
+      "BOE-A-2012-9111",
+      "title2",
+      "art-25",
+      "Artículo 25. Constitución del régimen."
+    ],
+    [
+      "BOE-A-2012-5993",
+      "title1",
+      "art-2",
+      "Artículo 2. Solicitudes de autorización."
+    ],
+    [
+      "BOE-A-2012-4091",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-13-1985-de-25-de-may",
+      "Artículo primero. Modificación de la Ley 13/1985, de 25"
     ]
   ],
   "basaran": [
@@ -27137,6 +27227,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-16",
       "Artículo 16. Modificación de la autorización por motivo"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
     ]
   ],
   "bastantes": [
@@ -29037,6 +29133,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title7",
       "art-31",
       "Artículo 31. Medidas para evitar la contaminación difus"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
     ]
   ],
   "banda": [
@@ -29801,6 +29903,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title7",
       "art-31",
       "Artículo 31. Medidas para evitar la contaminación difus"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
     ]
   ],
   "baremo": [
@@ -30631,6 +30739,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-9",
       "Artículo 9. Instrucción del procedimiento."
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title3",
+      "art-22",
+      "Artículo 22. Modificación de la Ley 39/2006, de 14 de d"
     ]
   ],
   "barnices": [
@@ -30707,6 +30821,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title6",
       "art-60",
       "Artículo 60. Tipos impositivos reducidos."
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title4",
+      "art-23",
+      "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
     ]
   ],
   "bachiller": [
@@ -33457,6 +33577,42 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-13",
       "Artículo 13. Tasas y tarifas portuarias y aeroportuaria"
+    ],
+    [
+      "BOE-A-2011-19206",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2011-19206",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-19206",
+      "title1",
+      "art-3",
+      "Artículo 3. Sujetos del sistema eléctrico balear autori"
+    ],
+    [
+      "BOE-A-2011-19206",
+      "title1",
+      "art-4",
+      "Artículo 4. Funcionamiento del intercambio de energía e"
+    ],
+    [
+      "BOE-A-2011-19206",
+      "title1",
+      "art-5",
+      "Artículo 5. Precio final horario del sistema eléctrico "
+    ],
+    [
+      "BOE-A-2011-19206",
+      "title1",
+      "art-6",
+      "Artículo 6. Particularidades del procedimiento de liqui"
     ]
   ],
   "bandos": [
@@ -34791,6 +34947,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
       "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2012-9111",
+      "title1",
+      "art-8",
+      "Artículo 8. Requisitos de la información."
     ]
   ],
   "baterias": [
@@ -37069,6 +37231,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title6",
       "art-77",
       "Artículo 77. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title6",
+      "art-78",
+      "Artículo 78. Coeficientes correctores de aplicación a l"
     ]
   ],
   "bajamar": [
@@ -37157,6 +37325,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-6",
       "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2011-19239",
+      "title1",
+      "art-2",
+      "Artículo 2. Certificados de profesionalidad que se esta"
     ]
   ],
   "basuras": [
@@ -38729,6 +38903,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-16",
       "Artículo 16. Separación funcional obligatoria."
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
     ]
   ],
   "bastanteo": [
@@ -39311,6 +39491,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-10",
       "Artículo 10. Dirección General de Salud Pública, Calida"
+    ],
+    [
+      "BOE-A-2012-1034",
+      "title1",
+      "art-11",
+      "Artículo 11. Dirección General de Salud Pública, Calida"
     ]
   ],
   "barandillas": [
@@ -41637,6 +41823,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title6",
       "art-75",
       "Artículo 75. Impuesto sobre el Valor Añadido."
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title4",
+      "art-23",
+      "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
     ]
   ],
   "balizada": [

@@ -2543,6 +2543,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title6",
       "art-37",
       "Artículo 37. Régimen sancionador de la sociedad de gest"
+    ],
+    [
+      "BOE-A-2012-5993",
+      "title7",
+      "art-27",
+      "Artículo 27. Régimen sancionador."
     ]
   ],
   "aisladamente": [
@@ -3699,6 +3705,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title6",
       "art-48",
       "Artículo 48. Pequeñas redes aisladas."
+    ],
+    [
+      "BOE-A-2012-9111",
+      "title1",
+      "art-3",
+      "Artículo 3. Contrato de producto vacacional de larga du"
     ]
   ],
   "aisladas": [
@@ -4847,6 +4859,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title1",
       "art-5",
       "Artículo 5. Impuesto sobre los Gases Fluorados de Efect"
+    ],
+    [
+      "BOE-A-2011-19207",
+      "title7",
+      "art-15",
+      "Artículo 15. Emisión de comunicación comercial que inte"
     ]
   ],
   "aires": [
@@ -5501,6 +5519,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title2",
       "art-11",
       "Artículo 11. Reducción de emisiones en la explotación."
+    ],
+    [
+      "BOE-A-2011-19527",
+      "title5",
+      "art-20",
+      "Artículo 20. Control y revocación."
     ]
   ],
   "aip": [

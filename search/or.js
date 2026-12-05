@@ -15087,6 +15087,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2011-19534",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
     ]
   ],
   "organizativos": [
@@ -15941,6 +15947,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title8",
       "art-129",
       "Artículo 129. Función de custodia de activos financiero"
+    ],
+    [
+      "BOE-A-2012-1674",
+      "title3",
+      "art-4",
+      "Artículo 4. Modificación del Real Decreto-ley 11/2010, "
     ]
   ],
   "ordinarios": [
@@ -21919,6 +21931,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title10",
       "art-43",
       "Artículo 43. Estructura y funcionamiento del Registro."
+    ],
+    [
+      "BOE-A-2012-9112",
+      "title2",
+      "art-10",
+      "Artículo 10. Las partes en la mediación."
     ]
   ],
   "orientara": [
@@ -22807,6 +22825,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title7",
       "art-13",
       "Artículo 13. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "orientada": [
@@ -23307,6 +23331,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title6",
       "art-68",
       "Artículo 68. Competencias de la Administración General "
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
     ]
   ],
   "organolepticas": [
@@ -34993,6 +35023,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-21",
       "Artículo 21. Conservación de los números telefónicos po"
+    ],
+    [
+      "BOE-A-2012-1034",
+      "title1",
+      "art-12",
+      "Artículo 12. Dirección General de Cartera Básica de Ser"
     ]
   ],
   "ordinariamente": [
@@ -36377,6 +36413,30 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title5",
       "art-25",
       "Artículo 25. Cargos directivos de la Academia."
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title7",
+      "art-42",
+      "Artículo 42. Tipo de interés definitivo a aplicar a efe"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title3",
+      "art-9",
+      "Artículo 9. Instituto para la Diversificación y Ahorro "
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title3",
+      "art-11",
+      "Artículo 11. Aplicación del mecanismo de restricciones "
+    ],
+    [
+      "BOE-A-2011-19206",
+      "title1",
+      "art-3",
+      "Artículo 3. Sujetos del sistema eléctrico balear autori"
     ]
   ],
   "organicas": [
@@ -37917,6 +37977,36 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2012-9327",
+      "title1",
+      "art-6",
+      "Artículo 6. Requisitos para la importación de piensos c"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title3",
+      "art-31",
+      "Artículo 31. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-2012-1034",
+      "title1",
+      "art-2",
+      "Artículo 2. Secretaría de Estado de Servicios Sociales "
+    ],
+    [
+      "BOE-A-2012-1034",
+      "title1",
+      "art-3",
+      "Artículo 3. La Delegación del Gobierno para la Violenci"
+    ],
+    [
+      "BOE-A-2012-1034",
+      "title1",
+      "art-10",
+      "Artículo 10. Secretaría General de Sanidad y Consumo."
     ]
   ],
   "ordenan": [
@@ -38722,6 +38812,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
     ],
     [
       "BOE-A-2012-10863",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2011-19606",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2011-19534",
       "title3",
       "art-10",
       "Artículo 10. Módulos profesionales."
@@ -40675,6 +40777,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-14",
       "Artículo 14. Acreditación institucional de centros de u"
+    ],
+    [
+      "BOE-A-2011-18538",
+      "title4",
+      "art-9",
+      "Artículo 9. Funciones del Consejo Rector."
+    ],
+    [
+      "BOE-A-2011-18538",
+      "title4",
+      "art-10",
+      "Artículo 10. Consejería delegada."
     ]
   ],
   "orientar": [
@@ -41433,6 +41547,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-22",
       "Artículo 22. Información y orientación."
+    ],
+    [
+      "BOE-A-2012-4441",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación la Ley 33/2003, de 3 de noviem"
     ]
   ],
   "originarios": [
@@ -44801,6 +44921,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title10",
       "art-144",
       "Artículo 144. Conflictos de interés."
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "organizativo": [
@@ -45457,6 +45583,72 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title8",
       "art-54",
       "Artículo 54. Gobierno del Fondo de Reestructuración Ord"
+    ],
+    [
+      "BOE-A-2012-5403",
+      "title2",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 16/2003, de 28 de ma"
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title2",
+      "art-6",
+      "Artículo 6. Solicitud de autorización para la constituc"
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title2",
+      "art-8",
+      "Artículo 8. Modificaciones de las condiciones y requisi"
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title3",
+      "art-22",
+      "Artículo 22. Almacenamiento y conservación de muestras "
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title3",
+      "art-23",
+      "Artículo 23. Consentimiento para la obtención, el almac"
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title3",
+      "art-27",
+      "Artículo 27. Destino de las muestras una vez finalizada"
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title3",
+      "art-28",
+      "Artículo 28. Comunicación de datos de colecciones y mue"
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title3",
+      "art-33",
+      "Artículo 33. Obtención de muestras biológicas de origen"
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title3",
+      "art-34",
+      "Artículo 34. Cesión de muestras biológicas de origen hu"
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title4",
+      "art-37",
+      "Artículo 37. Inscripción de datos en el Registro Nacion"
     ]
   ],
   "ordenadores": [
@@ -46055,6 +46247,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title6",
       "art-106",
       "Artículo 106. Mecanismos de organización y control inte"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title4",
+      "art-23",
+      "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title3",
+      "art-26",
+      "Artículo 26. Retribuciones de los funcionarios del Esta"
     ]
   ],
   "organizado": [
@@ -46909,6 +47113,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title5",
       "art-29",
       "Artículo 29. Instrumentos de recapitalización."
+    ],
+    [
+      "BOE-A-2012-9111",
+      "title2",
+      "art-30",
+      "Artículo 30. Forma y contenido mínimo del contrato."
+    ],
+    [
+      "BOE-A-2012-1674",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación del Real Decreto-ley 9/2009, d"
     ]
   ],
   "orfandad": [
@@ -47661,6 +47877,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-47",
       "Artículo 47. Reconocimiento de los complementos para mí"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title4",
+      "art-45",
+      "Artículo 45. Reconocimiento de complementos para mínimo"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title4",
+      "art-46",
+      "Artículo 46. Reconocimiento de los complementos para mí"
     ]
   ],
   "ordene": [
@@ -50613,6 +50841,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-6",
       "Artículo 6. Modificación de la Ley 20/1991, de 7 de jun"
+    ],
+    [
+      "BOE-A-2012-7755",
+      "title3",
+      "art-11",
+      "Artículo 11. Suplencias de los miembros del Consejo de "
     ]
   ],
   "originan": [
@@ -50885,6 +51119,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-5",
       "Artículo 5. Base imponible."
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title6",
+      "art-34",
+      "Artículo 34. Modificación de la Ley 21/2003, de 7 de ju"
     ]
   ],
   "ortopedias": [
@@ -51121,6 +51361,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title6",
       "art-78",
       "Artículo 78. Tipos impositivos."
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title4",
+      "art-23",
+      "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
     ]
   ],
   "organicos": [
@@ -51981,6 +52227,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-23",
       "Artículo 23. Alimentos para animales de compañía y otro"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title4",
+      "art-23",
+      "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title3",
+      "art-26",
+      "Artículo 26. Retribuciones de los funcionarios del Esta"
+    ],
+    [
+      "BOE-A-2012-3165",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "organizadores": [
@@ -53725,6 +53989,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-5",
       "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title4",
+      "art-41",
+      "Artículo 41. Limitación del señalamiento inicial de las"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title4",
+      "art-43",
+      "Artículo 43. Pensiones no revalorizables."
     ]
   ],
   "orfebreria": [
@@ -56331,6 +56607,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-31",
       "Artículo 31. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title3",
+      "art-31",
+      "Artículo 31. Retribuciones de los miembros de las Carre"
     ]
   ],
   "orense": [
@@ -57573,6 +57855,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-28",
       "Artículo 28. Retribuciones del personal de las Fuerzas "
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title3",
+      "art-26",
+      "Artículo 26. Retribuciones de los funcionarios del Esta"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title3",
+      "art-28",
+      "Artículo 28. Retribuciones del personal de las Fuerzas "
     ]
   ],
   "ordenen": [
@@ -58125,6 +58419,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title8",
       "art-14",
       "Artículo 14. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2012-4441",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificaciones relativas al Impuesto sobre "
     ]
   ],
   "orienten": [
@@ -59065,6 +59365,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-10",
       "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2012-9111",
+      "title2",
+      "art-30",
+      "Artículo 30. Forma y contenido mínimo del contrato."
+    ],
+    [
+      "BOE-A-2011-19606",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2011-19534",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
     ]
   ],
   "ornamentales": [
@@ -59925,6 +60243,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-5",
       "Artículo 5. Elaboración de pruebas de certificación."
+    ],
+    [
+      "BOE-A-2012-5403",
+      "title4",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 29/2006, de 26 de ju"
     ]
   ],
   "ortopedica": [
@@ -60305,6 +60629,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-7",
       "Artículo 7. Documentación que debe aportarse con la sol"
+    ],
+    [
+      "BOE-A-2011-18538",
+      "title5",
+      "art-17-bis",
+      "Artículo 17 bis. Régimen de los subdirectores y directo"
     ]
   ],
   "orquestas": [
@@ -61943,6 +62273,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title6",
       "art-68",
       "Artículo 68. Competencias de la Administración General "
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
     ]
   ],
   "orbita": [
@@ -62289,6 +62625,36 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "articulo-unico-aprobacion-de-la-revision-y-actualizacion-del",
       "Artículo único. Aprobación de la revisión y actualizaci"
+    ],
+    [
+      "BOE-A-2011-19245",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2011-19245",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones del Consejo."
+    ],
+    [
+      "BOE-A-2011-19245",
+      "title1",
+      "art-3",
+      "Artículo 3. Estructura."
+    ],
+    [
+      "BOE-A-2011-19245",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición del Pleno."
+    ],
+    [
+      "BOE-A-2011-19245",
+      "title1",
+      "art-9",
+      "Artículo 9. Órganos de apoyo."
     ]
   ],
   "organizativamente": [
@@ -63211,6 +63577,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-10",
       "Artículo 10. Información sobre prestación ortoprotésica"
+    ],
+    [
+      "BOE-A-2012-5403",
+      "title2",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 16/2003, de 28 de ma"
     ]
   ],
   "ortoprotesicas": [

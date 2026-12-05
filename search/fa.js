@@ -2821,6 +2821,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-3",
       "Artículo 3. Requisitos aplicables."
+    ],
+    [
+      "BOE-A-2012-7655",
+      "title1",
+      "art-3",
+      "Artículo 3. Características de los vehículos."
     ]
   ],
   "facilitando": [
@@ -8999,6 +9005,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-113",
       "Artículo 113. Participaciones significativas."
+    ],
+    [
+      "BOE-A-2012-3394",
+      "title2",
+      "art-6",
+      "Artículo 6. Seguimiento del cumplimiento del Código de "
     ]
   ],
   "facturar": [
@@ -13259,6 +13271,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-d",
       "Artículo cuarto. Modificación del texto refundido de la"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
     ]
   ],
   "facultado": [
@@ -28007,6 +28025,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title9",
       "art-138",
       "Artículo 138. Contenido del acuerdo escrito del deposit"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 54/1997, de 27 de no"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 34/2002, de 11 de ju"
+    ],
+    [
+      "BOE-A-2012-3394",
+      "title2",
+      "art-5",
+      "Artículo 5. Sujeción al Código de Buenas Prácticas."
     ]
   ],
   "facilitado": [
@@ -31515,6 +31551,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-3",
       "Artículo 3. Consideraciones generales."
+    ],
+    [
+      "BOE-A-2012-5403",
+      "title2",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 16/2003, de 28 de ma"
     ]
   ],
   "facultadas": [
@@ -31847,6 +31889,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-19",
       "Artículo 19. Modificación de la Ley 24/1988, de 28 de j"
+    ],
+    [
+      "BOE-A-2012-1679",
+      "title1",
+      "art-9",
+      "Artículo 9. Procedimiento para el nombramiento de los v"
     ]
   ],
   "fabricacion": [
@@ -33225,6 +33273,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-118",
       "Artículo 118. Sustitución."
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title5",
+      "art-52",
+      "Artículo 52. Importe de los Avales del Estado."
     ]
   ],
   "falsa": [
@@ -42411,6 +42465,30 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
       "Artículo único. Modificación del texto refundido de la "
+    ],
+    [
+      "BOE-A-2012-9111",
+      "title2",
+      "art-30",
+      "Artículo 30. Forma y contenido mínimo del contrato."
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 54/1997, de 27 de no"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
     ]
   ],
   "favoritismo": [
@@ -45683,6 +45761,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-43",
       "Artículo 43. Normas específicas relativas al contenido "
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2011-19209",
+      "title1",
+      "art-5",
+      "Artículo 5. Criterios de integración de los espacios pr"
     ]
   ],
   "facilitadas": [
@@ -46039,6 +46129,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-5",
       "Artículo 5. Baja y reincorporación al programa y a la a"
+    ],
+    [
+      "BOE-A-2012-5993",
+      "title1",
+      "art-3",
+      "Artículo 3. Mantenimiento de la autorización."
     ]
   ],
   "favorecera": [
@@ -49469,6 +49565,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-7-bis",
       "Artículo 7 bis. Contenido de la información a remitir a"
+    ],
+    [
+      "BOE-A-2011-18539",
+      "title2",
+      "art-18",
+      "Artículo 18. Diseño y fabricación de emisiones."
     ]
   ],
   "falte": [
@@ -52139,6 +52241,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-16",
       "Artículo 16. Reconocimiento académico y acreditación."
+    ],
+    [
+      "BOE-A-2012-1034",
+      "title1",
+      "art-2",
+      "Artículo 2. Secretaría de Estado de Servicios Sociales "
     ]
   ],
   "falsificacion": [
@@ -54005,6 +54113,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title8",
       "art-77",
       "Artículo 77. Infracciones graves."
+    ],
+    [
+      "BOE-A-2012-4091",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-24-1988-de-28-de-jul",
+      "Artículo tercero. Modificación de la Ley 24/1988, de 28"
     ]
   ],
   "farmaceuticas": [
@@ -55165,6 +55279,30 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2012-3165",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos mínimos para la concesión de la "
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title2",
+      "art-6",
+      "Artículo 6. Solicitud de autorización para la constituc"
     ]
   ],
   "facilitados": [
@@ -57595,6 +57733,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title8",
       "art-31",
       "Artículo 31. Sistemas de información."
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title4",
+      "art-40",
+      "Artículo 40. Determinación inicial de las pensiones esp"
     ]
   ],
   "falsedades": [
@@ -58019,6 +58163,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-20",
       "Artículo 20. Efectos de la incoación."
+    ],
+    [
+      "BOE-A-2012-9111",
+      "title1",
+      "art-8",
+      "Artículo 8. Requisitos de la información."
     ]
   ],
   "facilitan": [
@@ -58174,6 +58324,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
     ],
     [
       "BOE-A-2013-155",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2011-19606",
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
@@ -58879,6 +59035,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-3",
       "Artículo 3. Fuentes de información en farmacovigilancia"
+    ],
+    [
+      "BOE-A-2011-19534",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "falseen": [
@@ -59035,6 +59197,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-42-1997-de-14-de-nov",
       "Artículo tercero. Modificación de la Ley 42/1997, de 14"
+    ],
+    [
+      "BOE-A-2012-4091",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-24-1988-de-28-de-jul",
+      "Artículo tercero. Modificación de la Ley 24/1988, de 28"
     ]
   ],
   "facilitarlo": [
@@ -59237,6 +59405,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-39",
       "Artículo 39. Tasas académicas."
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title3",
+      "art-26",
+      "Artículo 26. Obtención y utilización de muestras biológ"
     ]
   ],
   "fair": [
@@ -59783,6 +59957,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-11",
       "Artículo 11. Centros de obtención de órganos de donante"
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title3",
+      "art-26",
+      "Artículo 26. Obtención y utilización de muestras biológ"
     ]
   ],
   "fallecido": [
@@ -62453,6 +62633,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-42",
       "Artículo 42. Informe anual."
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title5",
+      "art-53",
+      "Artículo 53. Avales para garantizar valores de renta fi"
     ]
   ],
   "falso": [
@@ -62653,6 +62839,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 58/2003, de 17 de di"
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title2",
+      "art-10",
+      "Artículo 10. Revocación de la autorización para la cons"
     ]
   ],
   "fallezca": [
@@ -63448,6 +63640,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
     ],
     [
       "BOE-A-2012-15651",
+      "title6",
+      "art-75",
+      "Artículo 75. Tasa del Instituto de Contabilidad y Audit"
+    ],
+    [
+      "BOE-A-2012-8745",
       "title6",
       "art-75",
       "Artículo 75. Tasa del Instituto de Contabilidad y Audit"
@@ -65417,6 +65615,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2012-5403",
+      "title4",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 29/2006, de 26 de ju"
+    ],
+    [
+      "BOE-A-2012-1034",
+      "title1",
+      "art-12",
+      "Artículo 12. Dirección General de Cartera Básica de Ser"
     ]
   ],
   "farmacologia": [
@@ -65467,6 +65677,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-15",
       "Artículo 15. Composición de los Comités de Ética de la "
+    ],
+    [
+      "BOE-A-2011-19534",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "fachhochschulen": [
@@ -65577,6 +65793,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-192",
       "Artículo 192."
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
     ]
   ],
   "facilitarian": [
@@ -66885,6 +67107,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-79",
       "Artículo 79. Infracciones."
+    ],
+    [
+      "BOE-A-2012-5403",
+      "title4",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 29/2006, de 26 de ju"
     ]
   ],
   "favorecedora": [
@@ -67081,6 +67309,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title10",
       "art-43",
       "Artículo 43. Estructura y funcionamiento del Registro."
+    ],
+    [
+      "BOE-A-2011-19534",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
     ]
   ],
   "falsamente": [
@@ -67405,6 +67639,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
       "Artículo único. Modificación del texto refundido de la "
+    ],
+    [
+      "BOE-A-2012-9111",
+      "title1",
+      "art-9",
+      "Artículo 9. Información precontractual."
     ]
   ],
   "facilitarlos": [
@@ -67553,6 +67793,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-9",
       "Artículo 9. Toma de posesión, duración de los cargos y "
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title2",
+      "art-10",
+      "Artículo 10. Revocación de la autorización para la cons"
     ]
   ],
   "factu": [
@@ -70041,6 +70287,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title10",
       "art-95",
       "Artículo 95. Del Comité Asesor para la Financiación de "
+    ],
+    [
+      "BOE-A-2012-5403",
+      "title4",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 29/2006, de 26 de ju"
     ]
   ],
   "falsificar": [

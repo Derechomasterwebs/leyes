@@ -16217,6 +16217,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-16",
       "Artículo 16. Registro de los tratamientos fitosanitario"
+    ],
+    [
+      "BOE-A-2012-9110",
+      "title5",
+      "art-23",
+      "Artículo 23. De las modalidades procesales."
+    ],
+    [
+      "BOE-A-2012-5993",
+      "title1",
+      "art-2",
+      "Artículo 2. Solicitudes de autorización."
+    ],
+    [
+      "BOE-A-2012-3394",
+      "title2",
+      "art-3",
+      "Artículo 3. Definición del umbral de exclusión."
     ]
   ],
   "jurisdiccional": [
@@ -23903,6 +23921,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-40",
       "Artículo 40. Exacción de los tributos y normativa aplic"
+    ],
+    [
+      "BOE-A-2011-19207",
+      "title7",
+      "art-17",
+      "Artículo 17. Disposiciones comunes."
     ]
   ],
   "justo": [
@@ -24547,6 +24571,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2011-19207",
+      "title4",
+      "art-9",
+      "Artículo 9. Condiciones y requisitos de las telepromoci"
     ]
   ],
   "justifican": [
@@ -26671,6 +26707,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-40",
       "Artículo 40. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title4",
+      "art-39",
+      "Artículo 39. Determinación inicial de las pensiones del"
     ]
   ],
   "justifique": [
@@ -28451,6 +28493,30 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-6",
       "Artículo 6. Modificación de la Ley 20/1991, de 7 de jun"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title5",
+      "art-50",
+      "Artículo 50. Operaciones de crédito autorizadas a Organ"
+    ],
+    [
+      "BOE-A-2012-5993",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de los Estatutos sociales."
+    ],
+    [
+      "BOE-A-2012-2722",
+      "title1",
+      "art-9",
+      "Artículo 9. Efectos del abono de las obligaciones pendi"
+    ],
+    [
+      "BOE-A-2012-1679",
+      "title1",
+      "art-9",
+      "Artículo 9. Procedimiento para el nombramiento de los v"
     ]
   ],
   "justificaron": [
@@ -30155,6 +30221,42 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-9",
       "Artículo 9. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2012-9110",
+      "title3",
+      "art-12",
+      "Artículo 12. Modificación sustancial de condiciones de "
+    ],
+    [
+      "BOE-A-2012-9110",
+      "title3",
+      "art-13",
+      "Artículo 13. Suspensión del contrato o reducción de la "
+    ],
+    [
+      "BOE-A-2012-9110",
+      "title3",
+      "art-14",
+      "Artículo 14. Negociación colectiva."
+    ],
+    [
+      "BOE-A-2012-2076",
+      "title3",
+      "art-12",
+      "Artículo 12. Modificación sustancial de condiciones de "
+    ],
+    [
+      "BOE-A-2012-2076",
+      "title3",
+      "art-13",
+      "Artículo 13. Suspensión del contrato o reducción de la "
+    ],
+    [
+      "BOE-A-2012-2076",
+      "title3",
+      "art-14",
+      "Artículo 14. Negociación colectiva."
     ]
   ],
   "juntas": [
@@ -32563,6 +32665,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2012-9112",
+      "title4",
+      "art-16",
+      "Artículo 16. Solicitud de inicio."
     ]
   ],
   "justa": [
@@ -34243,6 +34351,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title3",
+      "art-26",
+      "Artículo 26. Obtención y utilización de muestras biológ"
     ]
   ],
   "justificados": [
@@ -35477,6 +35591,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
       "Artículo primero. Modificación de la Ley 22/1988, de 28"
+    ],
+    [
+      "BOE-A-2012-5993",
+      "title4",
+      "art-16",
+      "Artículo 16. Requisitos de garantía."
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 54/1997, de 27 de no"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
     ]
   ],
   "jueces": [
@@ -37841,6 +37973,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-22",
       "Artículo 22. Funciones."
+    ],
+    [
+      "BOE-A-2011-18538",
+      "title4",
+      "art-8",
+      "Artículo 8. Funcionamiento del Consejo Rector."
+    ],
+    [
+      "BOE-A-2011-18538",
+      "title4",
+      "art-13",
+      "Artículo 13. Funcionamiento del Consejo de Orientación "
     ]
   ],
   "juvenil": [
@@ -40717,6 +40861,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos y principios de la Ley."
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2012-1034",
+      "title1",
+      "art-2",
+      "Artículo 2. Secretaría de Estado de Servicios Sociales "
     ]
   ],
   "juristas": [
@@ -42761,6 +42917,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-109",
+      "Artículo 109. Normas de gestión presupuestaria de deter"
     ]
   ],
   "justificandose": [
@@ -43211,6 +43373,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-14",
       "Artículo 14. Información que deben proporcionar los med"
+    ],
+    [
+      "BOE-A-2012-9111",
+      "title2",
+      "art-30",
+      "Artículo 30. Forma y contenido mínimo del contrato."
     ]
   ],
   "justificante": [
@@ -47343,6 +47511,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-6",
       "Artículo 6. Funciones."
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title5",
+      "art-31",
+      "Artículo 31. Modificación de la Ley 44/2002, de 22 de n"
     ]
   ],
   "juveniles": [
@@ -50973,6 +51147,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-23",
       "Artículo 23. Oferta de empleo público u otro instrument"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title3",
+      "art-23",
+      "Artículo 23. Oferta de empleo público u otro instrument"
     ]
   ],
   "juzgada": [
@@ -51329,6 +51509,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
       "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2012-9110",
+      "title5",
+      "art-23",
+      "Artículo 23. De las modalidades procesales."
+    ],
+    [
+      "BOE-A-2012-2076",
+      "title5",
+      "art-23",
+      "Artículo 23. De las modalidades procesales"
     ]
   ],
   "juzgador": [
@@ -51697,6 +51889,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title5",
+      "art-27",
+      "Artículo 27. Modificación de la Ley 1/2004, de 21 de di"
     ]
   ],
   "justos": [
@@ -51753,6 +51951,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
     ]
   ],
   "justificarlos": [
@@ -52149,6 +52353,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-g",
       "Artículo cuarto. Modificación del texto refundido de la"
+    ],
+    [
+      "BOE-A-2012-1310",
+      "title1",
+      "art-3",
+      "Artículo 3. Supresión de los incentivos económicos para"
     ]
   ],
   "justificaren": [
@@ -52195,6 +52405,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "articulo-septimo-modificacion-de-la-ley-15-2015-de-2-de-juli",
       "Artículo séptimo. Modificación de la Ley 15/2015, de 2 "
+    ],
+    [
+      "BOE-A-2011-19207",
+      "title4",
+      "art-9",
+      "Artículo 9. Condiciones y requisitos de las telepromoci"
     ]
   ],
   "justipreciada": [

@@ -1681,6 +1681,12 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-105",
+      "Artículo 105. Subvenciones a las Entidades locales por "
     ]
   ],
   "kilogramo": [
@@ -1935,6 +1941,18 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 38/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title4",
+      "art-24",
+      "Artículo 24. Modificación de la Ley 38/1992, de 28 de d"
+    ],
+    [
+      "BOE-A-2012-4441",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificaciones relativas al Impuesto sobre "
     ]
   ],
   "kioto": [

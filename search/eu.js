@@ -5591,6 +5591,36 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title3",
       "art-4",
       "Artículo 4. Participación."
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title1",
+      "art-12",
+      "Artículo 12. De las limitaciones presupuestarias."
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title5",
+      "art-52",
+      "Artículo 52. Importe de los Avales del Estado."
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title5",
+      "art-52-bis",
+      "Artículo 52 bis. Avales para garantizar emisiones de bo"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title6",
+      "art-73",
+      "Artículo 73. Tasas."
+    ],
+    [
+      "BOE-A-2011-18782",
+      "title1",
+      "articulo-unico-modificacion-del-real-decreto-1199-1999-de-9-",
+      "Artículo único. Modificación del Real Decreto 1199/1999"
     ]
   ],
   "europa": [
@@ -6427,6 +6457,12 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2012-1034",
+      "title1",
+      "art-2",
+      "Artículo 2. Secretaría de Estado de Servicios Sociales "
     ]
   ],
   "euromediterranea": [
@@ -6559,6 +6595,24 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title4",
       "art-8",
       "Artículo 8. Modificación del Real Decreto-ley 6/2012, d"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title7",
+      "art-40",
+      "Artículo 40. Modificación del Real Decreto 485/2009, de"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title7",
+      "art-41",
+      "Artículo 41. Modificación del Real Decreto 437/2010, de"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title7",
+      "art-42",
+      "Artículo 42. Tipo de interés definitivo a aplicar a efe"
     ]
   ],
   "euromediterraneo": [
@@ -7837,6 +7891,14 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title1",
       "art-5",
       "Artículo 5. Modalidades de primera venta."
+    ]
+  ],
+  "eunis": [
+    [
+      "BOE-A-2011-19209",
+      "title1",
+      "art-5",
+      "Artículo 5. Criterios de integración de los espacios pr"
     ]
   ]
 };

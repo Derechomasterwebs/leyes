@@ -769,6 +769,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2012-3165",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "turismo": [
@@ -4769,6 +4775,24 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-2",
       "Artículo 2. Objeto de las condecoraciones."
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title5",
+      "art-27",
+      "Artículo 27. Modificación de la Ley 1/2004, de 21 de di"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-82",
+      "Artículo 82. Regla general."
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-92",
+      "Artículo 92. Participación de los municipios en los tri"
     ]
   ],
   "tuvieran": [
@@ -9971,6 +9995,66 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-27",
       "Artículo 27. Funciones de la Junta de Gobierno territor"
+    ],
+    [
+      "BOE-A-2012-9111",
+      "title2",
+      "art-23",
+      "Artículo 23. Ámbitos objetivo y subjetivo."
+    ],
+    [
+      "BOE-A-2012-9111",
+      "title2",
+      "art-26",
+      "Artículo 26. Escritura reguladora."
+    ],
+    [
+      "BOE-A-2012-9111",
+      "title2",
+      "art-27",
+      "Artículo 27. Inscripción del régimen y su modificación."
+    ],
+    [
+      "BOE-A-2012-9110",
+      "title1",
+      "art-2",
+      "Artículo 2. Formación profesional."
+    ],
+    [
+      "BOE-A-2012-9110",
+      "title3",
+      "art-12",
+      "Artículo 12. Modificación sustancial de condiciones de "
+    ],
+    [
+      "BOE-A-2012-9110",
+      "title3",
+      "art-14",
+      "Artículo 14. Negociación colectiva."
+    ],
+    [
+      "BOE-A-2012-2076",
+      "title1",
+      "art-2",
+      "Artículo 2. Formación profesional."
+    ],
+    [
+      "BOE-A-2012-2076",
+      "title3",
+      "art-12",
+      "Artículo 12. Modificación sustancial de condiciones de "
+    ],
+    [
+      "BOE-A-2012-2076",
+      "title3",
+      "art-14",
+      "Artículo 14. Negociación colectiva."
+    ],
+    [
+      "BOE-A-2011-18539",
+      "title1",
+      "art-12",
+      "Artículo 12. Convocatorias y sesiones."
     ]
   ],
   "tuviese": [
@@ -12623,6 +12707,24 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2012-9112",
+      "title3",
+      "art-15",
+      "Artículo 15. Coste de la mediación."
+    ],
+    [
+      "BOE-A-2012-9110",
+      "title4",
+      "art-18",
+      "Artículo 18. Extinción del contrato de trabajo."
+    ],
+    [
+      "BOE-A-2012-2076",
+      "title4",
+      "art-18",
+      "Artículo 18. Extinción del contrato de trabajo."
     ]
   ],
   "tuvo": [
@@ -13279,6 +13381,24 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title10",
       "art-44",
       "Artículo 44. Inscripción en el Registro."
+    ],
+    [
+      "BOE-A-2012-9110",
+      "title5",
+      "art-23",
+      "Artículo 23. De las modalidades procesales."
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title4",
+      "art-45",
+      "Artículo 45. Reconocimiento de complementos para mínimo"
+    ],
+    [
+      "BOE-A-2012-2076",
+      "title5",
+      "art-23",
+      "Artículo 23. De las modalidades procesales"
     ]
   ],
   "tuviesen": [
@@ -14031,6 +14151,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2012-1674",
+      "title3",
+      "art-4",
+      "Artículo 4. Modificación del Real Decreto-ley 11/2010, "
     ]
   ],
   "tutelado": [
@@ -14499,6 +14625,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title5",
       "art-98",
       "Artículo 98. Tramitación de los proyectos."
+    ],
+    [
+      "BOE-A-2012-1034",
+      "title1",
+      "art-3",
+      "Artículo 3. La Delegación del Gobierno para la Violenci"
+    ],
+    [
+      "BOE-A-2012-1034",
+      "title1",
+      "art-12",
+      "Artículo 12. Dirección General de Cartera Básica de Ser"
     ]
   ],
   "turistico": [
@@ -15059,6 +15197,96 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2012-9111",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2012-9111",
+      "title1",
+      "art-2",
+      "Artículo 2. Contrato de aprovechamiento por turno de bi"
+    ],
+    [
+      "BOE-A-2012-9111",
+      "title1",
+      "art-5",
+      "Artículo 5. Contrato de reventa."
+    ],
+    [
+      "BOE-A-2012-9111",
+      "title1",
+      "art-6",
+      "Artículo 6. Contrato de intercambio."
+    ],
+    [
+      "BOE-A-2012-9111",
+      "title1",
+      "art-7",
+      "Artículo 7. Publicidad."
+    ],
+    [
+      "BOE-A-2012-9111",
+      "title1",
+      "art-9",
+      "Artículo 9. Información precontractual."
+    ],
+    [
+      "BOE-A-2012-9111",
+      "title1",
+      "art-11",
+      "Artículo 11. Forma y contenido del contrato."
+    ],
+    [
+      "BOE-A-2012-9111",
+      "title1",
+      "art-12",
+      "Artículo 12. Derecho de desistimiento."
+    ],
+    [
+      "BOE-A-2012-9111",
+      "title1",
+      "art-13",
+      "Artículo 13. Prohibición del pago de anticipos."
+    ],
+    [
+      "BOE-A-2012-9111",
+      "title1",
+      "art-15",
+      "Artículo 15. Ineficacia de contratos accesorios."
+    ],
+    [
+      "BOE-A-2012-9111",
+      "title1",
+      "art-17",
+      "Artículo 17. Normas de Derecho Internacional Privado."
+    ],
+    [
+      "BOE-A-2012-9111",
+      "title1",
+      "art-18",
+      "Artículo 18. Información al consumidor."
+    ],
+    [
+      "BOE-A-2012-9111",
+      "title1",
+      "art-19",
+      "Artículo 19. Códigos de conducta."
+    ],
+    [
+      "BOE-A-2012-9111",
+      "title2",
+      "art-23",
+      "Artículo 23. Ámbitos objetivo y subjetivo."
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-93",
+      "Artículo 93. Entregas a cuenta."
     ]
   ],
   "tumultuosos": [
@@ -15695,6 +15923,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2012-9111",
+      "title2",
+      "art-30",
+      "Artículo 30. Forma y contenido mínimo del contrato."
+    ],
+    [
+      "BOE-A-2011-19606",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "tumbas": [
@@ -15855,6 +16095,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-5",
       "Artículo 5. Requisitos de la información alimentaria ob"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title4",
+      "art-23",
+      "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
     ]
   ],
   "tunel": [
@@ -16025,6 +16271,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-65",
       "Artículo 65. Almacenes subterráneos."
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title4",
+      "art-23",
+      "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
     ]
   ],
   "turquesa": [
@@ -16291,6 +16543,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-26",
       "Artículo 26. Medidas de protección para menores, person"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title3",
+      "art-22",
+      "Artículo 22. Modificación de la Ley 39/2006, de 14 de d"
     ]
   ],
   "tuteladas": [
@@ -16395,6 +16653,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2012-1034",
+      "title1",
+      "art-6",
+      "Artículo 6. La Dirección General de Políticas de Apoyo "
     ]
   ],
   "tutelando": [
@@ -16957,6 +17221,30 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-37",
       "Artículo 37. Modificación de la Ley 39/2003, de 17 de n"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title5",
+      "art-27",
+      "Artículo 27. Modificación de la Ley 1/2004, de 21 de di"
+    ],
+    [
+      "BOE-A-2012-9111",
+      "title2",
+      "art-23",
+      "Artículo 23. Ámbitos objetivo y subjetivo."
+    ],
+    [
+      "BOE-A-2012-9111",
+      "title2",
+      "art-25",
+      "Artículo 25. Constitución del régimen."
+    ],
+    [
+      "BOE-A-2012-9111",
+      "title2",
+      "art-26",
+      "Artículo 26. Escritura reguladora."
     ]
   ],
   "tuberia": [

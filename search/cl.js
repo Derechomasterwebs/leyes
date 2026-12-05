@@ -14789,6 +14789,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2011-19606",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "clara": [
@@ -20097,6 +20103,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2012-de-27-",
       "Artículo único. Modificación de la Ley Orgánica 2/2012,"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title3",
+      "art-30",
+      "Artículo 30. Retribuciones del personal del Cuerpo Naci"
     ]
   ],
   "clasificado": [
@@ -21713,6 +21725,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
       "Artículo único. Modificación del texto refundido de la "
+    ],
+    [
+      "BOE-A-2012-5993",
+      "title4",
+      "art-16",
+      "Artículo 16. Requisitos de garantía."
+    ],
+    [
+      "BOE-A-2012-4091",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-24-1988-de-28-de-jul",
+      "Artículo tercero. Modificación de la Ley 24/1988, de 28"
     ]
   ],
   "claro": [
@@ -22315,6 +22339,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-23",
       "Artículo 23. Folleto."
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
     ]
   ],
   "clinicos": [
@@ -23507,6 +23537,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-10",
       "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2012-7655",
+      "title1",
+      "art-3",
+      "Artículo 3. Características de los vehículos."
     ]
   ],
   "clinicas": [
@@ -24157,6 +24193,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2012-5403",
+      "title2",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 16/2003, de 28 de ma"
     ]
   ],
   "cliches": [
@@ -27089,6 +27131,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del texto refundido de l"
+    ],
+    [
+      "BOE-A-2012-5989",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del texto refundido de l"
     ]
   ],
   "climaticamente": [
@@ -27775,6 +27823,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-general-de-la-ley",
       "Artículo único. Modificación del Reglamento general de "
+    ],
+    [
+      "BOE-A-2012-3164",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "clasifiquen": [
@@ -28025,6 +28079,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-32",
       "Artículo 32. Internos calificados de peligrosidad extre"
+    ],
+    [
+      "BOE-A-2012-3164",
+      "title1",
+      "art-7",
+      "Artículo 7. Retribuciones."
     ]
   ],
   "climaticos": [
@@ -30791,6 +30851,22 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title7",
       "art-91",
       "Artículo 91. Cesión de rendimientos recaudatorios del I"
+    ]
+  ],
+  "cl2009m": [
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-86",
+      "Artículo 86. Cesión de rendimientos recaudatorios del I"
+    ]
+  ],
+  "cl2009p": [
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-94",
+      "Artículo 94. Cesión de rendimientos recaudatorios del I"
     ]
   ]
 };

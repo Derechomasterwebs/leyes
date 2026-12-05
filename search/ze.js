@@ -267,6 +267,12 @@ window.BOE_SEARCH_SHARDS["ze"] = {
       "title3",
       "art-50",
       "Artículo 50. Áreas protegidas por instrumentos internac"
+    ],
+    [
+      "BOE-A-2011-19209",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos de la RAMPE."
     ]
   ],
   "zea": [

@@ -63,6 +63,12 @@ window.BOE_SEARCH_SHARDS["aq"] = {
       "title4",
       "art-133",
       "Artículo 133."
+    ],
+    [
+      "BOE-A-2012-7655",
+      "title1",
+      "art-2",
+      "Artículo 2. Clases de vehículos de transporte sanitario"
     ]
   ],
   "aquatic": [

@@ -427,6 +427,42 @@ window.BOE_SEARCH_SHARDS["94"] = {
       "title7",
       "art-98",
       "Artículo 98. Liquidación definitiva."
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-91",
+      "Artículo 91. Liquidación definitiva."
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-92",
+      "Artículo 92. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-98",
+      "Artículo 98. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-99",
+      "Artículo 99. Liquidación definitiva."
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-100",
+      "Artículo 100. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-101",
+      "Artículo 101. Liquidación definitiva."
     ]
   ],
   "942n": [
@@ -615,6 +651,24 @@ window.BOE_SEARCH_SHARDS["94"] = {
       "title7",
       "art-104",
       "Artículo 104. Otras compensaciones y subvenciones a las"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-105",
+      "Artículo 105. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-106",
+      "Artículo 106. Compensación a los Ayuntamientos de los b"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-107",
+      "Artículo 107. Otras compensaciones y subvenciones a las"
     ]
   ],
   "941m": [
@@ -809,6 +863,18 @@ window.BOE_SEARCH_SHARDS["94"] = {
       "title7",
       "art-110",
       "Artículo 110. Liquidación definitiva de los recursos de"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-114",
+      "Artículo 114. Entregas a cuenta del Fondo de Suficienci"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-115",
+      "Artículo 115. Liquidación definitiva de los recursos de"
     ]
   ],
   "941o": [
@@ -877,6 +943,12 @@ window.BOE_SEARCH_SHARDS["94"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto, ámbito de aplicación y creación de "
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-118",
+      "Artículo 118. Cancelación del anticipo de tesorería con"
     ]
   ],
   "942a": [

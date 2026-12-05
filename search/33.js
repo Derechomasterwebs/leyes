@@ -75,6 +75,12 @@ window.BOE_SEARCH_SHARDS["33"] = {
       "title7",
       "art-111",
       "Artículo 111. Financiación de instituciones del Municip"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-112",
+      "Artículo 112. Financiación de instituciones del municip"
     ]
   ]
 };

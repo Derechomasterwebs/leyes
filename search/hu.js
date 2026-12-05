@@ -4059,6 +4059,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title5",
       "art-222",
       "Artículo 222. Desviación."
+    ],
+    [
+      "BOE-A-2012-1034",
+      "title1",
+      "art-11",
+      "Artículo 11. Dirección General de Salud Pública, Calida"
     ]
   ],
   "hundimiento": [
@@ -9801,6 +9807,30 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-17",
       "Artículo 17. Gestión directa de los aeropuertos de inte"
+    ],
+    [
+      "BOE-A-2012-9110",
+      "title3",
+      "art-14",
+      "Artículo 14. Negociación colectiva."
+    ],
+    [
+      "BOE-A-2012-9110",
+      "title4",
+      "art-18",
+      "Artículo 18. Extinción del contrato de trabajo."
+    ],
+    [
+      "BOE-A-2012-2076",
+      "title3",
+      "art-14",
+      "Artículo 14. Negociación colectiva."
+    ],
+    [
+      "BOE-A-2012-2076",
+      "title4",
+      "art-18",
+      "Artículo 18. Extinción del contrato de trabajo."
     ]
   ],
   "huespedes": [
@@ -11501,6 +11531,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-12",
       "Artículo 12. Uso de conchas de moluscos y cáscaras de h"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title4",
+      "art-23",
+      "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
     ]
   ],
   "humanidades": [
@@ -12097,6 +12133,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-5",
       "Artículo 5. Medidas de fomento y protección en el ámbit"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title5",
+      "art-27",
+      "Artículo 27. Modificación de la Ley 1/2004, de 21 de di"
     ]
   ],
   "humillen": [
@@ -12897,6 +12939,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-46",
       "Artículo 46. Reconocimiento de complementos para mínimo"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title4",
+      "art-40",
+      "Artículo 40. Determinación inicial de las pensiones esp"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title4",
+      "art-45",
+      "Artículo 45. Reconocimiento de complementos para mínimo"
     ]
   ],
   "humanizacion": [
@@ -13579,6 +13633,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-47",
       "Artículo 47. Reconocimiento de los complementos para mí"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title4",
+      "art-46",
+      "Artículo 46. Reconocimiento de los complementos para mí"
     ]
   ],
   "huerfanas": [
@@ -14405,6 +14465,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title6",
       "art-77",
       "Artículo 77. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title6",
+      "art-78",
+      "Artículo 78. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-2011-19208",
+      "title1",
+      "art-5",
+      "Artículo 5. Distribución de vocales."
     ]
   ],
   "huella": [

@@ -1829,6 +1829,18 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title1",
       "art-10",
       "Artículo 10. Desplazamientos y giras."
+    ],
+    [
+      "BOE-A-2012-9110",
+      "title3",
+      "art-11",
+      "Artículo 11. Movilidad geográfica."
+    ],
+    [
+      "BOE-A-2012-2076",
+      "title3",
+      "art-11",
+      "Artículo 11. Movilidad geográfica."
     ]
   ],
   "italia": [
@@ -2075,6 +2087,12 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title7",
       "art-115",
       "Artículo 115. Garantía de financiación de los servicios"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-115",
+      "Artículo 115. Liquidación definitiva de los recursos de"
     ]
   ],
   "itc": [
@@ -3099,6 +3117,12 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title3",
       "art-10",
       "Artículo 10. Obligaciones de acceso a recursos específi"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
     ]
   ],
   "its": [

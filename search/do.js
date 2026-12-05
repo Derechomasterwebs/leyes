@@ -13855,6 +13855,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-17",
       "Artículo 17. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title2",
+      "art-17",
+      "Artículo 17. Módulo económico de distribución de fondos"
     ]
   ],
   "dotaran": [
@@ -14211,6 +14217,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-111",
       "Artículo 111. Transferencias a Comunidades Autónomas co"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-116",
+      "Artículo 116. Transferencias a Comunidades Autónomas co"
+    ],
+    [
+      "BOE-A-2012-5403",
+      "title4",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 29/2006, de 26 de ju"
     ]
   ],
   "doctorado": [
@@ -15756,6 +15774,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
     ],
     [
       "BOE-A-2012-15651",
+      "title3",
+      "art-23",
+      "Artículo 23. Oferta de empleo público u otro instrument"
+    ],
+    [
+      "BOE-A-2012-8745",
       "title3",
       "art-23",
       "Artículo 23. Oferta de empleo público u otro instrument"
@@ -21491,6 +21515,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-7-2010-de-31-de-marzo-",
       "Artículo único. Modificación de la Ley 7/2010, de 31 de"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title5",
+      "art-27",
+      "Artículo 27. Modificación de la Ley 1/2004, de 21 de di"
     ]
   ],
   "domingo": [
@@ -21607,6 +21637,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-17",
       "Artículo 17. Procedimiento de recogida y comunicación d"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title5",
+      "art-27",
+      "Artículo 27. Modificación de la Ley 1/2004, de 21 de di"
     ]
   ],
   "domiciliario": [
@@ -23505,6 +23541,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-112",
       "Artículo 112. Fondos de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-106",
+      "Artículo 106. Compensación a los Ayuntamientos de los b"
     ]
   ],
   "dotada": [
@@ -24307,6 +24349,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-9-bis",
       "Artículo 9 bis. Registro de permanencia de los animales"
+    ],
+    [
+      "BOE-A-2012-5403",
+      "title2",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 16/2003, de 28 de ma"
     ]
   ],
   "domestico": [
@@ -26561,6 +26609,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title8",
       "art-134",
       "Artículo 134. Función de vigilancia y supervisión."
+    ],
+    [
+      "BOE-A-2012-3165",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "documentar": [
@@ -27585,6 +27639,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title6",
       "art-114",
       "Artículo 114. Información que debe suministrar el adqui"
+    ],
+    [
+      "BOE-A-2012-8406",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-3-2009-de-3-de-abril",
+      "Artículo segundo. Modificación de la Ley 3/2009, de 3 d"
     ]
   ],
   "domiciliados": [
@@ -28305,6 +28365,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-6",
       "Artículo 6. Especificaciones de la receta oficial de es"
+    ],
+    [
+      "BOE-A-2012-1034",
+      "title1",
+      "art-7",
+      "Artículo 7. La Delegación del Gobierno para el Plan Nac"
     ]
   ],
   "domiciliada": [
@@ -28823,6 +28889,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title6",
       "art-123",
       "Artículo 123. Creación y adquisición de participaciones"
+    ],
+    [
+      "BOE-A-2012-9111",
+      "title2",
+      "art-25",
+      "Artículo 25. Constitución del régimen."
+    ],
+    [
+      "BOE-A-2012-9112",
+      "title1",
+      "art-3",
+      "Artículo 3. Mediación en conflictos transfronterizos."
+    ],
+    [
+      "BOE-A-2012-5993",
+      "title1",
+      "art-1",
+      "Artículo 1. Régimen de autorización y registro de las e"
     ]
   ],
   "documentaran": [
@@ -29925,6 +30009,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title6",
       "art-106-quater",
       "Artículo 106 quater. Valoración."
+    ],
+    [
+      "BOE-A-2011-18539",
+      "title1",
+      "art-10",
+      "Artículo 10. Cese de los vocales de la Comisión."
     ]
   ],
   "dominadas": [
@@ -32497,6 +32587,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title6",
       "art-106-bis",
       "Artículo 106 bis. Gestión del riesgo."
+    ],
+    [
+      "BOE-A-2012-5403",
+      "title4",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 29/2006, de 26 de ju"
     ]
   ],
   "documentada": [
@@ -35449,6 +35545,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-4",
       "Artículo primero. Modificación de las letras b) y c), a"
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title3",
+      "art-23",
+      "Artículo 23. Consentimiento para la obtención, el almac"
     ]
   ],
   "domestica": [
@@ -37091,6 +37193,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2012-9111",
+      "title2",
+      "art-23",
+      "Artículo 23. Ámbitos objetivo y subjetivo."
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title1",
+      "art-14",
+      "Artículo 14. Imputaciones de crédito."
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-119",
+      "Artículo 119. Fondos de Compensación Interterritorial."
     ]
   ],
   "dora": [
@@ -38153,6 +38273,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-30",
       "Artículo 30. Efectos del deslinde."
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 54/1997, de 27 de no"
     ]
   ],
   "dominada": [
@@ -38233,6 +38359,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "articulo-segundo",
       "Artículo segundo."
+    ],
+    [
+      "BOE-A-2012-5993",
+      "title2",
+      "art-13",
+      "Artículo 13. Creación o adquisición de participaciones "
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 54/1997, de 27 de no"
     ]
   ],
   "doctorados": [
@@ -39589,6 +39727,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-2",
       "Artículo 2. Funciones del Consejo."
+    ],
+    [
+      "BOE-A-2011-19298",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones del Consejo."
+    ],
+    [
+      "BOE-A-2011-19299",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones del Consejo."
     ]
   ],
   "donatario": [
@@ -40007,6 +40157,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title8",
       "art-114",
       "Artículo 114. Cotización a las Mutualidades Generales d"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title1",
+      "art-5-bis",
+      "Artículo 5 bis. Cuotas de derechos pasivos y de las Mut"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title8",
+      "art-121",
+      "Artículo 121. Cotización a derechos pasivos y a las Mut"
     ]
   ],
   "domiciliacion": [
@@ -40269,6 +40431,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-4",
       "Artículo 4. Informes complementarios y de control."
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title4",
+      "art-23",
+      "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
     ]
   ],
   "dominicales": [
@@ -41835,6 +42003,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-3",
       "Artículo 3. Garantía de abastecimiento."
+    ],
+    [
+      "BOE-A-2012-5403",
+      "title4",
+      "art-7",
+      "Artículo 7. Manipulación y adecuación de preparaciones "
     ]
   ],
   "domesticas": [
@@ -42005,6 +42179,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
       "Artículo primero. Modificación de la Ley Orgánica 1/199"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title3",
+      "art-22",
+      "Artículo 22. Modificación de la Ley 39/2006, de 14 de d"
     ]
   ],
   "donantes": [
@@ -42729,6 +42909,30 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-98",
       "Artículo 98. Liquidación definitiva."
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-91",
+      "Artículo 91. Liquidación definitiva."
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-92",
+      "Artículo 92. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-99",
+      "Artículo 99. Liquidación definitiva."
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-101",
+      "Artículo 101. Liquidación definitiva."
     ]
   ],
   "dor": [
@@ -43335,6 +43539,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-91",
       "Artículo 91. Cesión de rendimientos recaudatorios del I"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-94",
+      "Artículo 94. Cesión de rendimientos recaudatorios del I"
     ]
   ],
   "dotandolas": [
@@ -43809,6 +44019,42 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-106",
       "Artículo 106. Normas de gestión presupuestaria de deter"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title3",
+      "art-32",
+      "Artículo 32. Retribuciones del personal estatutario y d"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-90",
+      "Artículo 90. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-93",
+      "Artículo 93. Entregas a cuenta."
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-98",
+      "Artículo 98. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-100",
+      "Artículo 100. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-109",
+      "Artículo 109. Normas de gestión presupuestaria de deter"
     ]
   ],
   "donadas": [
@@ -45195,6 +45441,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-112",
       "Artículo 112. Fondos de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-119",
+      "Artículo 119. Fondos de Compensación Interterritorial."
     ]
   ],
   "donasen": [
@@ -45581,6 +45833,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title22",
       "art-467",
       "Art. 467."
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title3",
+      "art-23",
+      "Artículo 23. Consentimiento para la obtención, el almac"
     ]
   ],
   "dolores": [

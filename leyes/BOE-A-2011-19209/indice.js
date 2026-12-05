@@ -1,0 +1,101 @@
+// Índice de artículos de BOE-A-2011-19209 agrupados por Título.
+window.BOE_INDICES = window.BOE_INDICES || {};
+window.BOE_INDICES["BOE-A-2011-19209"] = {
+  "idBoe": "BOE-A-2011-19209",
+  "titulo": "Real Decreto 1599/2011, de 4 de noviembre, por el que se establecen los criterios de integración de los espacios marinos protegidos en la Red de Áreas Marinas Protegidas de España.",
+  "rango": "Real Decreto",
+  "ambito": "Estatal",
+  "fechaDisposicion": "20111104",
+  "fechaPublicacion": "20111207",
+  "fechaVigencia": "20111208",
+  "fechaActualizacionBoe": "20251219T130739Z",
+  "estatusDerogacion": "",
+  "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
+  "vigenciaAgotada": "N",
+  "urlEli": "https://www.boe.es/eli/es/rd/2011/11/04/1599",
+  "actualizadoLocal": "2026-12-05",
+  "proximaVigenciaBoe": "",
+  "totalBloques": 1,
+  "articulos": [
+    {
+      "id": "art-1",
+      "titulo": "Artículo 1. Objeto.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2011-19209/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-2",
+      "titulo": "Artículo 2. Principios de actuación del MARM en relación con la RAMPE.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2011-19209/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-3",
+      "titulo": "Artículo 3. Funciones de la Dirección General de Medio Natural y Política Forestal en relación con la RAMPE.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2011-19209/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-4",
+      "titulo": "Artículo 4. Objetivos de la RAMPE.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2011-19209/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-5",
+      "titulo": "Artículo 5. Criterios de integración de los espacios protegidos en la RAMPE.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2011-19209/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-6",
+      "titulo": "Artículo 6. Procedimiento para la incorporación de los espacios marinos protegidos a la Red de Áreas Marinas Protegidas de España.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2011-19209/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    }
+  ]
+};

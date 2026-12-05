@@ -53,6 +53,12 @@ window.BOE_SEARCH_SHARDS["sh"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-19534",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "ship": [
@@ -93,6 +99,22 @@ window.BOE_SEARCH_SHARDS["sh"] = {
       "title3",
       "art-12",
       "Artículo 12. Informe de Evaluación de las medidas para "
+    ]
+  ],
+  "shipping": [
+    [
+      "BOE-A-2011-19606",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
+    ]
+  ],
+  "short": [
+    [
+      "BOE-A-2011-19606",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ]
 };

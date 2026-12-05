@@ -4997,6 +4997,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
+    ],
+    [
+      "BOE-A-2012-1310",
+      "title1",
+      "art-3",
+      "Artículo 3. Supresión de los incentivos económicos para"
     ]
   ],
   "biologica": [
@@ -5581,6 +5593,36 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2011-19209",
+      "title1",
+      "art-5",
+      "Artículo 5. Criterios de integración de los espacios pr"
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title3",
+      "art-21",
+      "Artículo 21. Requisitos para la obtención de muestras b"
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title3",
+      "art-23",
+      "Artículo 23. Consentimiento para la obtención, el almac"
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title3",
+      "art-27",
+      "Artículo 27. Destino de las muestras una vez finalizada"
     ]
   ],
   "bilaterales": [
@@ -7109,6 +7151,120 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2011-19209",
+      "title1",
+      "art-5",
+      "Artículo 5. Criterios de integración de los espacios pr"
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title2",
+      "art-13",
+      "Artículo 13. Titular de la dirección científica del bio"
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title3",
+      "art-20",
+      "Artículo 20. Normativa aplicable."
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title3",
+      "art-21",
+      "Artículo 21. Requisitos para la obtención de muestras b"
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title3",
+      "art-22",
+      "Artículo 22. Almacenamiento y conservación de muestras "
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title3",
+      "art-23",
+      "Artículo 23. Consentimiento para la obtención, el almac"
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title3",
+      "art-24",
+      "Artículo 24. Tratamiento excepcional de muestras biológ"
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title3",
+      "art-26",
+      "Artículo 26. Obtención y utilización de muestras biológ"
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title3",
+      "art-28",
+      "Artículo 28. Comunicación de datos de colecciones y mue"
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title3",
+      "art-29",
+      "Artículo 29. Dictamen del Comité de Ética de la Investi"
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title3",
+      "art-30",
+      "Artículo 30. Gratuidad de la donación y utilización de "
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title3",
+      "art-31",
+      "Artículo 31. Utilización de muestras biológicas de orig"
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title3",
+      "art-32",
+      "Artículo 32. Disponibilidad de la información."
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title3",
+      "art-33",
+      "Artículo 33. Obtención de muestras biológicas de origen"
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title3",
+      "art-34",
+      "Artículo 34. Cesión de muestras biológicas de origen hu"
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title4",
+      "art-37",
+      "Artículo 37. Inscripción de datos en el Registro Nacion"
     ]
   ],
   "billete": [
@@ -8561,6 +8717,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-4",
       "Artículo 4. Funciones de la Agencia Española de Medicam"
+    ],
+    [
+      "BOE-A-2011-18721",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "biblioteca": [
@@ -9451,6 +9613,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title6",
       "art-71",
       "Artículo 71. Derechos de los colegiados y de las socied"
+    ],
+    [
+      "BOE-A-2012-1034",
+      "title1",
+      "art-9",
+      "Artículo 9. Secretaría General Técnica de Sanidad, Serv"
     ]
   ],
   "bibliotecas": [
@@ -10335,6 +10503,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-7",
       "Artículo 7. Del Real Patronato."
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title4",
+      "art-23",
+      "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
     ]
   ],
   "biotica": [
@@ -12363,6 +12537,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2012-1310",
+      "title1",
+      "art-3",
+      "Artículo 3. Supresión de los incentivos económicos para"
     ]
   ],
   "bingo": [
@@ -12661,6 +12841,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-15-2007-de-3-de-juli",
       "Artículo primero. Modificación de la Ley 15/2007, de 3 "
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
     ]
   ],
   "biotecnologia": [
@@ -13575,6 +13761,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title8",
       "art-34",
       "Artículo 34. Medidas de reducción de riesgo en zonas es"
+    ],
+    [
+      "BOE-A-2011-19209",
+      "title1",
+      "art-5",
+      "Artículo 5. Criterios de integración de los espacios pr"
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title2",
+      "art-6",
+      "Artículo 6. Solicitud de autorización para la constituc"
     ]
   ],
   "bibliografia": [
@@ -13915,6 +14113,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-40",
       "Artículo 40. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title4",
+      "art-39",
+      "Artículo 39. Determinación inicial de las pensiones del"
     ]
   ],
   "bicentenario": [
@@ -14303,6 +14507,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-105",
+      "Artículo 105. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2011-19534",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "bioetanol": [
@@ -14739,6 +14955,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-23",
       "Artículo 23. Alimentos para animales de compañía y otro"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
     ]
   ],
   "biodegradable": [
@@ -15113,6 +15335,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-16",
       "Artículo 16. Modificaciones de los programas operativos"
+    ],
+    [
+      "BOE-A-2011-20640",
+      "title1",
+      "art-3",
+      "Artículo 3. Consejo de Seguridad Nacional."
     ]
   ],
   "bimestre": [
@@ -16119,6 +16347,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2012-1034",
+      "title1",
+      "art-11",
+      "Artículo 11. Dirección General de Salud Pública, Calida"
     ]
   ],
   "biomedica": [
@@ -16295,6 +16529,150 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-4",
       "Artículo 4. Principios fundamentales que rigen la obten"
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title2",
+      "art-4",
+      "Artículo 4. Autorización para la constitución y funcion"
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title2",
+      "art-6",
+      "Artículo 6. Solicitud de autorización para la constituc"
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title2",
+      "art-18",
+      "Artículo 18. Creación, ámbito de actuación y regulación"
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title3",
+      "art-20",
+      "Artículo 20. Normativa aplicable."
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title3",
+      "art-21",
+      "Artículo 21. Requisitos para la obtención de muestras b"
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title3",
+      "art-22",
+      "Artículo 22. Almacenamiento y conservación de muestras "
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title3",
+      "art-23",
+      "Artículo 23. Consentimiento para la obtención, el almac"
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title3",
+      "art-24",
+      "Artículo 24. Tratamiento excepcional de muestras biológ"
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title3",
+      "art-26",
+      "Artículo 26. Obtención y utilización de muestras biológ"
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title3",
+      "art-27",
+      "Artículo 27. Destino de las muestras una vez finalizada"
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title3",
+      "art-28",
+      "Artículo 28. Comunicación de datos de colecciones y mue"
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title3",
+      "art-30",
+      "Artículo 30. Gratuidad de la donación y utilización de "
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title3",
+      "art-31",
+      "Artículo 31. Utilización de muestras biológicas de orig"
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title3",
+      "art-32",
+      "Artículo 32. Disponibilidad de la información."
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title3",
+      "art-33",
+      "Artículo 33. Obtención de muestras biológicas de origen"
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title3",
+      "art-34",
+      "Artículo 34. Cesión de muestras biológicas de origen hu"
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title4",
+      "art-35",
+      "Artículo 35. Naturaleza del Registro Nacional de Bioban"
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title4",
+      "art-36",
+      "Artículo 36. Dependencia del Registro Nacional de Bioba"
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title4",
+      "art-37",
+      "Artículo 37. Inscripción de datos en el Registro Nacion"
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title4",
+      "art-38",
+      "Artículo 38. Contenido y estructura del Registro Nacion"
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title4",
+      "art-39",
+      "Artículo 39. Publicación y difusión del contenido del R"
     ]
   ],
   "bilingue": [
@@ -17481,6 +17859,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-10",
       "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title2",
+      "art-6",
+      "Artículo 6. Solicitud de autorización para la constituc"
     ]
   ],
   "bifobico": [
@@ -18333,6 +18717,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title6",
       "art-77",
       "Artículo 77. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title6",
+      "art-78",
+      "Artículo 78. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-2011-19245",
+      "title1",
+      "art-5",
+      "Artículo 5. Distribución de vocales."
     ]
   ],
   "bibliometricos": [
@@ -18491,6 +18887,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-11",
       "Artículo 11. Dirección General de Cartera Básica de Ser"
+    ],
+    [
+      "BOE-A-2012-1034",
+      "title1",
+      "art-12",
+      "Artículo 12. Dirección General de Cartera Básica de Ser"
     ]
   ],
   "biparentales": [
@@ -19469,6 +19871,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title7",
       "art-102",
       "Artículo 102. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-105",
+      "Artículo 105. Subvenciones a las Entidades locales por "
     ]
   ],
   "biosimilar": [
@@ -19489,6 +19897,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title13",
       "art-123",
       "Artículo 123. Cuantía y particularidades que afectan al"
+    ],
+    [
+      "BOE-A-2012-5403",
+      "title4",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 29/2006, de 26 de ju"
     ]
   ],
   "biodisponibilidad": [
@@ -20333,6 +20747,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-4",
       "Artículo 4. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2011-19534",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "birf": [
@@ -20583,6 +21003,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-5",
       "Artículo 5. Plan estratégico."
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos mínimos para la concesión de la "
     ]
   ],
   "bioestadistico": [
@@ -20605,6 +21031,150 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-4",
       "Artículo 4. Consentimiento informado."
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title2",
+      "art-4",
+      "Artículo 4. Autorización para la constitución y funcion"
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos mínimos para la concesión de la "
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title2",
+      "art-6",
+      "Artículo 6. Solicitud de autorización para la constituc"
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title2",
+      "art-8",
+      "Artículo 8. Modificaciones de las condiciones y requisi"
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title2",
+      "art-10",
+      "Artículo 10. Revocación de la autorización para la cons"
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title2",
+      "art-11",
+      "Artículo 11. Cierre del biobanco a solicitud de su titu"
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title2",
+      "art-12",
+      "Artículo 12. Titular del biobanco."
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title2",
+      "art-13",
+      "Artículo 13. Titular de la dirección científica del bio"
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title2",
+      "art-15",
+      "Artículo 15. Comités externos del biobanco."
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title2",
+      "art-16",
+      "Artículo 16. Reglamento interno de funcionamiento del b"
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title2",
+      "art-17",
+      "Artículo 17. Biobanco en red y redes de biobancos."
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title2",
+      "art-18",
+      "Artículo 18. Creación, ámbito de actuación y regulación"
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title2",
+      "art-19",
+      "Artículo 19. Titularidad."
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title3",
+      "art-22",
+      "Artículo 22. Almacenamiento y conservación de muestras "
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title3",
+      "art-23",
+      "Artículo 23. Consentimiento para la obtención, el almac"
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title3",
+      "art-27",
+      "Artículo 27. Destino de las muestras una vez finalizada"
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title3",
+      "art-28",
+      "Artículo 28. Comunicación de datos de colecciones y mue"
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title3",
+      "art-31",
+      "Artículo 31. Utilización de muestras biológicas de orig"
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title3",
+      "art-32",
+      "Artículo 32. Disponibilidad de la información."
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title3",
+      "art-33",
+      "Artículo 33. Obtención de muestras biológicas de origen"
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title3",
+      "art-34",
+      "Artículo 34. Cesión de muestras biológicas de origen hu"
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title4",
+      "art-37",
+      "Artículo 37. Inscripción de datos en el Registro Nacion"
     ]
   ],
   "biobancos": [
@@ -20613,6 +21183,132 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-3",
       "Artículo 3. Requisitos generales."
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title2",
+      "art-4",
+      "Artículo 4. Autorización para la constitución y funcion"
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos mínimos para la concesión de la "
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title2",
+      "art-6",
+      "Artículo 6. Solicitud de autorización para la constituc"
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title2",
+      "art-7",
+      "Artículo 7. Duración de la autorización para la constit"
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title2",
+      "art-9",
+      "Artículo 9. Inspecciones."
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title2",
+      "art-10",
+      "Artículo 10. Revocación de la autorización para la cons"
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title2",
+      "art-17",
+      "Artículo 17. Biobanco en red y redes de biobancos."
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title2",
+      "art-18",
+      "Artículo 18. Creación, ámbito de actuación y regulación"
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title2",
+      "art-19",
+      "Artículo 19. Titularidad."
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title3",
+      "art-22",
+      "Artículo 22. Almacenamiento y conservación de muestras "
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title3",
+      "art-23",
+      "Artículo 23. Consentimiento para la obtención, el almac"
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title3",
+      "art-33",
+      "Artículo 33. Obtención de muestras biológicas de origen"
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title3",
+      "art-34",
+      "Artículo 34. Cesión de muestras biológicas de origen hu"
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title4",
+      "art-35",
+      "Artículo 35. Naturaleza del Registro Nacional de Bioban"
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title4",
+      "art-36",
+      "Artículo 36. Dependencia del Registro Nacional de Bioba"
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title4",
+      "art-37",
+      "Artículo 37. Inscripción de datos en el Registro Nacion"
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title4",
+      "art-38",
+      "Artículo 38. Contenido y estructura del Registro Nacion"
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title4",
+      "art-39",
+      "Artículo 39. Publicación y difusión del contenido del R"
     ]
   ],
   "bipartitas": [

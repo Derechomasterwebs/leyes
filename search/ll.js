@@ -5291,6 +5291,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2012-9112",
+      "title4",
+      "art-18",
+      "Artículo 18. Pluralidad de mediadores."
     ]
   ],
   "llevarse": [
@@ -7691,6 +7697,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-12",
       "Artículo 12. Atención de las consultas."
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
     ]
   ],
   "llevando": [
@@ -8215,6 +8227,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-27",
       "Artículo 27. Secretario General."
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
     ]
   ],
   "llevan": [
@@ -10297,6 +10315,24 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2012-9112",
+      "title4",
+      "art-22",
+      "Artículo 22. Terminación del procedimiento."
+    ],
+    [
+      "BOE-A-2012-9110",
+      "title3",
+      "art-9",
+      "Artículo 9. Tiempo de trabajo."
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
     ]
   ],
   "llevadas": [
@@ -12507,6 +12543,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title11",
       "art-506",
       "Artículo 506. Objeto del expediente y legitimación."
+    ],
+    [
+      "BOE-A-2012-9112",
+      "title4",
+      "art-16",
+      "Artículo 16. Solicitud de inicio."
     ]
   ],
   "llevanza": [
@@ -14259,6 +14301,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
     ]
   ],
   "llevaron": [
@@ -15851,6 +15899,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-7",
       "Artículo 7. Documentación."
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
     ]
   ],
   "llamamientos": [
@@ -18965,6 +19019,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-71",
       "Artículo 71. Exención de obligación de acceso de tercer"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
     ]
   ],
   "llave": [

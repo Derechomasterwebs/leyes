@@ -3189,6 +3189,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title1",
       "art-3",
       "Artículo 3. La Delegación del Gobierno para la Violenci"
+    ],
+    [
+      "BOE-A-2012-1034",
+      "title1",
+      "art-3",
+      "Artículo 3. La Delegación del Gobierno para la Violenci"
     ]
   ],
   "eran": [
@@ -4939,6 +4945,18 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title3",
       "art-11",
       "Artículo 11. Espacios y equipamientos."
+    ],
+    [
+      "BOE-A-2011-19606",
+      "title3",
+      "art-11",
+      "Artículo 11. Espacios y equipamientos."
+    ],
+    [
+      "BOE-A-2011-19534",
+      "title3",
+      "art-11",
+      "Artículo 11. Espacios y equipamientos."
     ]
   ],
   "erratica": [
@@ -5043,6 +5061,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title8",
       "art-113",
       "Artículo 113. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title8",
+      "art-120",
+      "Artículo 120. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "eresma": [

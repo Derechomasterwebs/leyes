@@ -39,6 +39,12 @@ window.BOE_SEARCH_SHARDS["pf"] = {
       "title7",
       "art-82",
       "Artículo 82. Determinación del Fondo Complementario de "
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-83",
+      "Artículo 83. Determinación del Fondo Complementario de "
     ]
   ],
   "pfanuali": [
@@ -167,6 +173,30 @@ window.BOE_SEARCH_SHARDS["pf"] = {
       "title1",
       "art-5",
       "Artículo 5. Impuesto sobre los Gases Fluorados de Efect"
+    ]
+  ],
+  "pfc2012m": [
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-83",
+      "Artículo 83. Determinación del Fondo Complementario de "
+    ]
+  ],
+  "pfc2011m": [
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-84",
+      "Artículo 84. Determinación de la participación total en"
+    ]
+  ],
+  "pfg": [
+    [
+      "BOE-A-2011-19206",
+      "title1",
+      "art-5",
+      "Artículo 5. Precio final horario del sistema eléctrico "
     ]
   ]
 };

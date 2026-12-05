@@ -1979,6 +1979,24 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title3",
       "art-10",
       "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2011-19606",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2011-19534",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2011-19207",
+      "title8",
+      "art-18",
+      "Artículo 18. Promoción de la cultura europea."
     ]
   ],
   "bloqueada": [
@@ -2789,6 +2807,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-7-2010-de-31-de-marzo-",
       "Artículo único. Modificación de la Ley 7/2010, de 31 de"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
     ]
   ],
   "bloque": [
@@ -4573,6 +4597,14 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title41",
       "art-24-6",
       "Artículo 24. Cálculo de las distancias de seguridad."
+    ]
+  ],
+  "bloqueen": [
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
     ]
   ]
 };

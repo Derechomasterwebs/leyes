@@ -12807,6 +12807,18 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title6",
       "art-21",
       "Artículo 21. Caracterización de los donantes y los órga"
+    ],
+    [
+      "BOE-A-2012-7655",
+      "title1",
+      "art-3",
+      "Artículo 3. Características de los vehículos."
+    ],
+    [
+      "BOE-A-2012-7655",
+      "title1",
+      "art-4",
+      "Artículo 4. Dotación de personal."
     ]
   ],
   "urbanizado": [
@@ -13463,6 +13475,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title1",
       "art-4",
       "Artículo 4. Exenciones a la obligación de la inspección"
+    ],
+    [
+      "BOE-A-2012-4440",
+      "title4",
+      "art-8",
+      "Artículo 8. Edificación forzosa."
     ]
   ],
   "urda": [

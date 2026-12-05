@@ -2209,6 +2209,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2011-19606",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "atribuido": [
@@ -10807,6 +10813,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-18",
       "Artículo 18. Arrendatarios."
+    ],
+    [
+      "BOE-A-2011-19527",
+      "title3",
+      "art-11",
+      "Artículo 11. Valoración de los proyectos operativos."
     ]
   ],
   "atienden": [
@@ -12999,6 +13011,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2012-4440",
+      "title3",
+      "art-5",
+      "Artículo 5. Financiación de las ayudas y de las actuaci"
     ]
   ],
   "atenuar": [
@@ -13259,6 +13277,48 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-58",
       "Artículo 58. Contenido de las normas internas de ejerci"
+    ],
+    [
+      "BOE-A-2012-9110",
+      "title3",
+      "art-11",
+      "Artículo 11. Movilidad geográfica."
+    ],
+    [
+      "BOE-A-2012-9110",
+      "title3",
+      "art-12",
+      "Artículo 12. Modificación sustancial de condiciones de "
+    ],
+    [
+      "BOE-A-2012-9110",
+      "title4",
+      "art-18",
+      "Artículo 18. Extinción del contrato de trabajo."
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2012-2076",
+      "title3",
+      "art-11",
+      "Artículo 11. Movilidad geográfica."
+    ],
+    [
+      "BOE-A-2012-2076",
+      "title3",
+      "art-12",
+      "Artículo 12. Modificación sustancial de condiciones de "
+    ],
+    [
+      "BOE-A-2012-2076",
+      "title4",
+      "art-18",
+      "Artículo 18. Extinción del contrato de trabajo."
     ]
   ],
   "atribuir": [
@@ -13921,6 +13981,78 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-18",
       "Artículo 18. Legitimación."
+    ],
+    [
+      "BOE-A-2012-9110",
+      "title3",
+      "art-11",
+      "Artículo 11. Movilidad geográfica."
+    ],
+    [
+      "BOE-A-2012-9110",
+      "title3",
+      "art-12",
+      "Artículo 12. Modificación sustancial de condiciones de "
+    ],
+    [
+      "BOE-A-2012-9110",
+      "title3",
+      "art-13",
+      "Artículo 13. Suspensión del contrato o reducción de la "
+    ],
+    [
+      "BOE-A-2012-9110",
+      "title3",
+      "art-14",
+      "Artículo 14. Negociación colectiva."
+    ],
+    [
+      "BOE-A-2012-9110",
+      "title4",
+      "art-18",
+      "Artículo 18. Extinción del contrato de trabajo."
+    ],
+    [
+      "BOE-A-2012-4440",
+      "title4",
+      "art-10",
+      "Artículo 10. Procedimiento para la atribución de actuac"
+    ],
+    [
+      "BOE-A-2012-2076",
+      "title3",
+      "art-11",
+      "Artículo 11. Movilidad geográfica."
+    ],
+    [
+      "BOE-A-2012-2076",
+      "title3",
+      "art-12",
+      "Artículo 12. Modificación sustancial de condiciones de "
+    ],
+    [
+      "BOE-A-2012-2076",
+      "title3",
+      "art-13",
+      "Artículo 13. Suspensión del contrato o reducción de la "
+    ],
+    [
+      "BOE-A-2012-2076",
+      "title3",
+      "art-14",
+      "Artículo 14. Negociación colectiva."
+    ],
+    [
+      "BOE-A-2012-2076",
+      "title4",
+      "art-18",
+      "Artículo 18. Extinción del contrato de trabajo."
+    ],
+    [
+      "BOE-A-2012-1679",
+      "title1",
+      "art-6",
+      "Artículo 6. Designación de los vocales representantes d"
     ]
   ],
   "atribuyendose": [
@@ -14219,6 +14351,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-33",
       "Artículo 33. Régimen especial de la suscripción o adqui"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 54/1997, de 27 de no"
     ]
   ],
   "atribuira": [
@@ -15959,6 +16097,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-6",
       "Artículo 6. Vocales de cada grupo de representación de "
+    ],
+    [
+      "BOE-A-2011-19527",
+      "title3",
+      "art-7",
+      "Artículo 7. Iniciación del procedimiento de asignación."
+    ],
+    [
+      "BOE-A-2011-19527",
+      "title3",
+      "art-11",
+      "Artículo 11. Valoración de los proyectos operativos."
     ]
   ],
   "atendera": [
@@ -18331,6 +18481,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2012-3395",
+      "title3",
+      "art-9",
+      "Artículo 9. Agente de pagos."
     ]
   ],
   "atendidas": [
@@ -19421,6 +19577,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-54",
       "Artículo 54. Transparencia y publicación de información"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
     ]
   ],
   "atmosferico": [
@@ -22693,6 +22855,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-5",
       "Artículo 5. Comisiones y gastos."
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-92",
+      "Artículo 92. Participación de los municipios en los tri"
     ]
   ],
   "atribuyera": [
@@ -23117,6 +23285,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-48",
       "Artículo 48. Activos aptos para la inversión."
+    ],
+    [
+      "BOE-A-2012-9111",
+      "title2",
+      "art-32",
+      "Artículo 32. Resolución por falta de pago de las cuotas"
+    ],
+    [
+      "BOE-A-2012-5993",
+      "title1",
+      "art-2",
+      "Artículo 2. Solicitudes de autorización."
     ]
   ],
   "atraido": [
@@ -23439,6 +23619,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-78",
       "Artículo 78. Cálculo del valor liquidativo y régimen de"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title1",
+      "art-14",
+      "Artículo 14. Imputaciones de crédito."
     ]
   ],
   "atribuyendola": [
@@ -24013,6 +24199,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-27",
       "Artículo 27. Autorización de las instalaciones."
+    ],
+    [
+      "BOE-A-2012-3165",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2012-3165",
+      "title1",
+      "art-7",
+      "Artículo 7. Información para las Administraciones públi"
     ]
   ],
   "athos": [
@@ -24233,6 +24431,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación del Centro de Referencia Nacional."
+    ],
+    [
+      "BOE-A-2011-19209",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos de la RAMPE."
     ]
   ],
   "atomica": [
@@ -24969,6 +25173,24 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-15",
       "Artículo 15. Correspondencia de los módulos profesional"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title3",
+      "art-36",
+      "Artículo 36. Requisitos para la determinación o modific"
+    ],
+    [
+      "BOE-A-2011-19606",
+      "title4",
+      "art-15",
+      "Artículo 15. Convalidaciones y exenciones."
+    ],
+    [
+      "BOE-A-2011-19534",
+      "title4",
+      "art-15",
+      "Artículo 15. Convalidaciones y exenciones."
     ]
   ],
   "atribuyese": [
@@ -25955,6 +26177,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-10",
       "Artículo 10. Régimen económico y de colaboración."
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title5",
+      "art-31",
+      "Artículo 31. Modificación de la Ley 44/2002, de 22 de n"
     ]
   ],
   "atribuyendoles": [
@@ -26521,6 +26749,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-15",
       "Artículo 15. Correspondencia de los módulos profesional"
+    ],
+    [
+      "BOE-A-2011-19606",
+      "title4",
+      "art-15",
+      "Artículo 15. Convalidaciones y exenciones."
+    ],
+    [
+      "BOE-A-2011-19534",
+      "title4",
+      "art-15",
+      "Artículo 15. Convalidaciones y exenciones."
     ]
   ],
   "atenuando": [
@@ -26747,6 +26987,30 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title5",
+      "art-32",
+      "Artículo 32. Modificación del Real Decreto-ley 4/2011, "
+    ],
+    [
+      "BOE-A-2011-18538",
+      "title3",
+      "art-3",
+      "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2011-18538",
+      "title3",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2011-18538",
+      "title4",
+      "art-14",
+      "Artículo 14. Funciones del Consejo de Orientación Estra"
     ]
   ],
   "atlas": [
@@ -28001,6 +28265,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title6",
       "art-73",
       "Artículo 73. Prohibiciones."
+    ],
+    [
+      "BOE-A-2012-4091",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-24-1988-de-28-de-jul",
+      "Artículo tercero. Modificación de la Ley 24/1988, de 28"
     ]
   ],
   "atane": [
@@ -28351,6 +28621,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-23",
       "Artículo 23. Folleto."
+    ],
+    [
+      "BOE-A-2012-5993",
+      "title5",
+      "art-21",
+      "Artículo 21. Entidades de dinero electrónico híbridas."
     ]
   ],
   "atraviesen": [
@@ -29651,6 +29927,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-4",
       "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title5",
+      "art-27",
+      "Artículo 27. Modificación de la Ley 1/2004, de 21 de di"
     ]
   ],
   "atraer": [
@@ -31857,6 +32139,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-53",
       "Artículo 53. Modificación de la Ley 21/2003, de 7 de ju"
+    ],
+    [
+      "BOE-A-2012-5403",
+      "title4",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 29/2006, de 26 de ju"
     ]
   ],
   "aterrizajes": [
@@ -32723,6 +33011,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-33",
       "Artículo 33. Prohibición de ingresos atípicos."
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title3",
+      "art-33",
+      "Artículo 33. Prohibición de ingresos atípicos."
     ]
   ],
   "atentados": [
@@ -33037,6 +33331,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-44",
       "Artículo 44. Pensiones que no se incrementan."
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title4",
+      "art-41",
+      "Artículo 41. Limitación del señalamiento inicial de las"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title4",
+      "art-43",
+      "Artículo 43. Pensiones no revalorizables."
     ]
   ],
   "atractivos": [
@@ -35511,6 +35817,38 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-25",
       "Artículo 25. Presidente/a."
+    ]
+  ],
+  "atemperar": [
+    [
+      "BOE-A-2012-9364",
+      "title2",
+      "art-17",
+      "Artículo 17. Modificación del Texto Refundido de la Ley"
+    ]
+  ],
+  "atraves": [
+    [
+      "BOE-A-2012-5403",
+      "title4",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 29/2006, de 26 de ju"
+    ]
+  ],
+  "atrezzo": [
+    [
+      "BOE-A-2011-19207",
+      "title4",
+      "art-9",
+      "Artículo 9. Condiciones y requisitos de las telepromoci"
+    ]
+  ],
+  "atendieron": [
+    [
+      "BOE-A-2011-18919",
+      "title3",
+      "art-26",
+      "Artículo 26. Obtención y utilización de muestras biológ"
     ]
   ]
 };

@@ -9221,6 +9221,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-9",
       "Artículo 9. Herramientas regulatorias para el cálculo d"
+    ],
+    [
+      "BOE-A-2012-9112",
+      "title5",
+      "art-27",
+      "Artículo 27. Ejecución de los acuerdos de mediación tra"
     ]
   ],
   "ejercitar": [
@@ -12653,6 +12659,30 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title7",
       "art-211",
       "Artículo 211. Tramitación del procedimiento sancionador"
+    ],
+    [
+      "BOE-A-2012-9110",
+      "title3",
+      "art-11",
+      "Artículo 11. Movilidad geográfica."
+    ],
+    [
+      "BOE-A-2012-9110",
+      "title3",
+      "art-12",
+      "Artículo 12. Modificación sustancial de condiciones de "
+    ],
+    [
+      "BOE-A-2012-2076",
+      "title3",
+      "art-11",
+      "Artículo 11. Movilidad geográfica."
+    ],
+    [
+      "BOE-A-2012-2076",
+      "title3",
+      "art-12",
+      "Artículo 12. Modificación sustancial de condiciones de "
     ]
   ],
   "ejes": [
@@ -13287,6 +13317,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2011-18538",
+      "title4",
+      "art-11",
+      "Artículo 11. Direcciones Generales."
     ]
   ],
   "ejecutiva": [
@@ -16631,6 +16667,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title4",
+      "art-23",
+      "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
     ]
   ],
   "ejercido": [
@@ -20901,6 +20943,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito objetivo del seguro de responsabilid"
+    ],
+    [
+      "BOE-A-2012-9111",
+      "title1",
+      "art-15",
+      "Artículo 15. Ineficacia de contratos accesorios."
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title8",
+      "art-120",
+      "Artículo 120. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2012-8406",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-3-2009-de-3-de-abril",
+      "Artículo segundo. Modificación de la Ley 3/2009, de 3 d"
     ]
   ],
   "ejercitarse": [
@@ -22831,6 +22891,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title9",
       "art-74",
       "Artículo 74. Imposibilidad de ejecución de sentencia di"
+    ],
+    [
+      "BOE-A-2012-9112",
+      "title5",
+      "art-25",
+      "Artículo 25. Formalización del título ejecutivo."
     ]
   ],
   "ejecutivos": [
@@ -25267,6 +25333,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title8",
       "art-129",
       "Artículo 129. Función de custodia de activos financiero"
+    ],
+    [
+      "BOE-A-2012-9111",
+      "title2",
+      "art-32",
+      "Artículo 32. Resolución por falta de pago de las cuotas"
     ]
   ],
   "ejemplo": [
@@ -27379,6 +27451,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-65",
       "Artículo 65. Protección activa del dominio público radi"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title3",
+      "art-22",
+      "Artículo 22. Modificación de la Ley 39/2006, de 14 de d"
     ]
   ],
   "ejecutoriedad": [
@@ -28471,6 +28549,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title6",
       "art-115",
       "Artículo 115. Obligaciones."
+    ],
+    [
+      "BOE-A-2012-5993",
+      "title1",
+      "art-1",
+      "Artículo 1. Régimen de autorización y registro de las e"
     ]
   ],
   "ejecuten": [
@@ -32669,6 +32753,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-45",
       "Artículo 45. Fecha de efectividad de la fusión y fecha "
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title5",
+      "art-29",
+      "Artículo 29. Modificación de la Ley 10/1970, de 4 de ju"
     ]
   ],
   "ejecutarlas": [
@@ -33579,6 +33669,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title8",
       "art-130",
       "Artículo 130. Reutilización de activos custodiados."
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title1",
+      "art-2",
+      "Artículo 2. Paga extraordinaria del mes de diciembre de"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title4",
+      "art-23",
+      "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
     ]
   ],
   "ejerciendolos": [
@@ -34309,6 +34411,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-37",
       "Artículo 37. Contratación de personal laboral con cargo"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title3",
+      "art-37",
+      "Artículo 37. Contratación de personal laboral con cargo"
+    ],
+    [
+      "BOE-A-2012-5993",
+      "title4",
+      "art-16",
+      "Artículo 16. Requisitos de garantía."
     ]
   ],
   "ejercitadas": [
@@ -34581,6 +34695,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-6",
       "Artículo 6. Modificación de la Ley 20/1991, de 7 de jun"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
     ]
   ],
   "ejercio": [
@@ -35505,6 +35625,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-51",
       "Artículo 51. Limitaciones a la capacidad de inversión."
+    ],
+    [
+      "BOE-A-2012-9110",
+      "title5",
+      "art-22",
+      "Artículo 22. De la evitación del proceso."
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title8",
+      "art-120",
+      "Artículo 120. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2012-2076",
+      "title5",
+      "art-22",
+      "Artículo 22. De la evitación del proceso"
     ]
   ],
   "ejercerlo": [
@@ -35561,6 +35699,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-21",
       "Artículo 21. Recursos."
+    ],
+    [
+      "BOE-A-2012-9111",
+      "title1",
+      "art-10",
+      "Artículo 10. Advertencia sobre el derecho de desistimie"
     ]
   ],
   "ejecutables": [
@@ -36033,6 +36177,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-53",
       "Artículo 53. Modificación de la Ley 21/2003, de 7 de ju"
+    ],
+    [
+      "BOE-A-2011-19527",
+      "title5",
+      "art-19",
+      "Artículo 19. Ejercicio de los derechos de tráfico."
     ]
   ],
   "ejemplaridad": [
@@ -38243,6 +38393,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-7",
       "Artículo 7. Modificación de la Ley 1/2000, de 7 de ener"
+    ],
+    [
+      "BOE-A-2012-3394",
+      "title4",
+      "art-12",
+      "Artículo 12. Procedimiento de ejecución extrajudicial"
     ]
   ],
   "ejerciera": [
@@ -40045,6 +40201,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-11",
       "Artículo 11. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title1",
+      "art-11",
+      "Artículo 11. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-2012-7755",
+      "title2",
+      "art-3",
+      "Artículo 3. Composición del Consejo de Personal."
     ]
   ],
   "ejercieren": [
@@ -41417,6 +41585,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-23",
       "Artículo 23. Decreto de incoación."
+    ],
+    [
+      "BOE-A-2012-3164",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "ejeme": [

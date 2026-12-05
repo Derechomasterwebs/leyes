@@ -1,0 +1,101 @@
+// Índice de artículos de BOE-A-2011-19206 agrupados por Título.
+window.BOE_INDICES = window.BOE_INDICES || {};
+window.BOE_INDICES["BOE-A-2011-19206"] = {
+  "idBoe": "BOE-A-2011-19206",
+  "titulo": "Real Decreto 1623/2011, de 14 de noviembre, por el que se regulan los efectos de la entrada en funcionamiento del enlace entre el sistema eléctrico peninsular y el balear, y se modifican otras disposiciones del sector eléctrico.",
+  "rango": "Real Decreto",
+  "ambito": "Estatal",
+  "fechaDisposicion": "20111114",
+  "fechaPublicacion": "20111207",
+  "fechaVigencia": "20111208",
+  "fechaActualizacionBoe": "20251219T130738Z",
+  "estatusDerogacion": "",
+  "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
+  "vigenciaAgotada": "N",
+  "urlEli": "https://www.boe.es/eli/es/rd/2011/11/14/1623",
+  "actualizadoLocal": "2026-12-05",
+  "proximaVigenciaBoe": "",
+  "totalBloques": 1,
+  "articulos": [
+    {
+      "id": "art-1",
+      "titulo": "Artículo 1. Objeto.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2011-19206/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-2",
+      "titulo": "Artículo 2. Ámbito de aplicación.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2011-19206/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-3",
+      "titulo": "Artículo 3. Sujetos del sistema eléctrico balear autorizados a participar en el mercado diario y en los mercados intradiarios.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2011-19206/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-4",
+      "titulo": "Artículo 4. Funcionamiento del intercambio de energía eléctrica a través del enlace entre el sistema eléctrico balear y el sistema eléctrico peninsular.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2011-19206/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-5",
+      "titulo": "Artículo 5. Precio final horario del sistema eléctrico balear.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2011-19206/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-6",
+      "titulo": "Artículo 6. Particularidades del procedimiento de liquidación de la energía en el sistema eléctrico balear.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2011-19206/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    }
+  ]
+};

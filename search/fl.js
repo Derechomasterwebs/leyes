@@ -883,6 +883,24 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title5",
+      "art-52",
+      "Artículo 52. Importe de los Avales del Estado."
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-105",
+      "Artículo 105. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2011-19606",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
     ]
   ],
   "flotante": [
@@ -4013,6 +4031,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-17",
       "Artículo 17. Modalidades de impartición."
+    ],
+    [
+      "BOE-A-2012-9110",
+      "title3",
+      "art-9",
+      "Artículo 9. Tiempo de trabajo."
     ]
   ],
   "flora": [
@@ -4645,6 +4669,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2011-19209",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos de la RAMPE."
+    ],
+    [
+      "BOE-A-2011-19209",
+      "title1",
+      "art-5",
+      "Artículo 5. Criterios de integración de los espacios pr"
     ]
   ],
   "flagrante": [
@@ -6205,6 +6241,24 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title10",
       "art-146",
       "Artículo 146. Separación del depositario."
+    ],
+    [
+      "BOE-A-2012-5989",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-22-2011-de-28-de-jul",
+      "Artículo tercero. Modificación de la Ley 22/2011, de 28"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
+    ],
+    [
+      "BOE-A-2012-3165",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "fluviales": [
@@ -7163,6 +7217,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title4",
+      "art-23",
+      "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
     ]
   ],
   "fletadores": [
@@ -7843,6 +7903,24 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-1",
       "Artículo 1. Especialidades aplicables a los expedientes"
+    ],
+    [
+      "BOE-A-2012-3394",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2012-3394",
+      "title2",
+      "art-7",
+      "Artículo 7. Consecuencias de la aplicación indebida por"
+    ],
+    [
+      "BOE-A-2012-3394",
+      "title5",
+      "art-14",
+      "Artículo 14. Personas sujetas a medidas de flexibilizac"
     ]
   ],
   "flexibles": [
@@ -9851,6 +9929,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title7",
       "art-102",
       "Artículo 102. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-105",
+      "Artículo 105. Subvenciones a las Entidades locales por "
     ]
   ],
   "flojamente": [
@@ -10456,6 +10540,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
     ],
     [
       "BOE-A-2012-10867",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2011-19606",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2011-19534",
       "title2",
       "art-5",
       "Artículo 5. Competencias profesionales, personales y so"
@@ -11109,6 +11205,14 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title4",
       "art-18",
       "Artículo 18. Niveles de capacitación."
+    ]
+  ],
+  "floristerias": [
+    [
+      "BOE-A-2012-9364",
+      "title5",
+      "art-27",
+      "Artículo 27. Modificación de la Ley 1/2004, de 21 de di"
     ]
   ]
 };

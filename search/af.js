@@ -2423,6 +2423,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title6",
       "art-106-bis",
       "Artículo 106 bis. Gestión del riesgo."
+    ],
+    [
+      "BOE-A-2012-1674",
+      "title3",
+      "art-4",
+      "Artículo 4. Modificación del Real Decreto-ley 11/2010, "
     ]
   ],
   "afectos": [
@@ -12027,6 +12033,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
     ]
   ],
   "afinidad": [
@@ -15077,6 +15089,30 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 58/2003, de 17 de di"
+    ],
+    [
+      "BOE-A-2012-9110",
+      "title3",
+      "art-14",
+      "Artículo 14. Negociación colectiva."
+    ],
+    [
+      "BOE-A-2012-9110",
+      "title4",
+      "art-18",
+      "Artículo 18. Extinción del contrato de trabajo."
+    ],
+    [
+      "BOE-A-2012-2076",
+      "title3",
+      "art-14",
+      "Artículo 14. Negociación colectiva."
+    ],
+    [
+      "BOE-A-2012-2076",
+      "title4",
+      "art-18",
+      "Artículo 18. Extinción del contrato de trabajo."
     ]
   ],
   "afiliado": [
@@ -15319,6 +15355,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-5",
       "Artículo 5. Constitución de sindicatos y asociaciones e"
+    ],
+    [
+      "BOE-A-2012-5403",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 16/2003, de 28 de ma"
     ]
   ],
   "afianzado": [
@@ -16649,6 +16691,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-10",
       "Artículo 10. Definiciones."
+    ],
+    [
+      "BOE-A-2012-7755",
+      "title2",
+      "art-4",
+      "Artículo 4. Requisitos de las asociaciones profesionale"
     ]
   ],
   "afectarles": [
@@ -18057,6 +18105,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title8",
       "art-78",
       "Artículo 78. Infracciones leves."
+    ],
+    [
+      "BOE-A-2012-4441",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación la Ley 33/2003, de 3 de noviem"
     ]
   ],
   "afectarlo": [
@@ -18239,6 +18293,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-8",
       "Artículo 8. Especialidades en la comercialización y rep"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title4",
+      "art-23",
+      "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
     ]
   ],
   "aforamiento": [
@@ -18333,6 +18393,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-6",
       "Artículo 6. Tramitación simultánea o posterior de exped"
+    ],
+    [
+      "BOE-A-2012-5993",
+      "title2",
+      "art-13",
+      "Artículo 13. Creación o adquisición de participaciones "
     ]
   ],
   "afectividad": [
@@ -19435,6 +19501,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-53",
       "Artículo 53. Modificación de la Ley 21/2003, de 7 de ju"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title5",
+      "art-27",
+      "Artículo 27. Modificación de la Ley 1/2004, de 21 de di"
     ]
   ],
   "afirmada": [
@@ -20014,6 +20086,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
     ],
     [
       "BOE-A-2012-10867",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2011-19606",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2011-19534",
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
@@ -21759,6 +21843,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-29",
       "Artículo 29. Derecho de ocupación de la propiedad priva"
+    ],
+    [
+      "BOE-A-2012-5403",
+      "title4",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 29/2006, de 26 de ju"
     ]
   ],
   "afectarla": [
@@ -21794,6 +21884,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
     ],
     [
       "BOE-A-2012-15337",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del texto refundido de l"
+    ],
+    [
+      "BOE-A-2012-5989",
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del texto refundido de l"
@@ -22553,6 +22649,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title6",
       "art-74",
       "Artículo 74. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title5",
+      "art-31",
+      "Artículo 31. Modificación de la Ley 44/2002, de 22 de n"
+    ],
+    [
+      "BOE-A-2011-19207",
+      "title3",
+      "art-7",
+      "Artículo 7. Información de programación y productos no "
     ]
   ],
   "afianzar": [
@@ -23021,6 +23129,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-6",
       "Artículo 6. Marco de prestación del servicio público de"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title3",
+      "art-22",
+      "Artículo 22. Modificación de la Ley 39/2006, de 14 de d"
     ]
   ],
   "africa": [
@@ -24263,6 +24377,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title10",
       "art-92",
       "Artículo 92. Procedimiento para la financiación pública"
+    ],
+    [
+      "BOE-A-2012-5403",
+      "title4",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 29/2006, de 26 de ju"
     ]
   ],
   "afd612": [
@@ -24791,6 +24911,14 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-7",
       "Artículo 7. Indicaciones facultativas para la categoría"
+    ]
+  ],
+  "afilia": [
+    [
+      "BOE-A-2012-9111",
+      "title1",
+      "art-6",
+      "Artículo 6. Contrato de intercambio."
     ]
   ]
 };

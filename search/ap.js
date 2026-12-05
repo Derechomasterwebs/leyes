@@ -1305,6 +1305,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title6",
       "art-76",
       "Artículo 76. Tasa de aproximación."
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title6",
+      "art-76",
+      "Artículo 76. Tasa aproximación."
     ]
   ],
   "apoyado": [
@@ -1403,6 +1409,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2012-1679",
+      "title1",
+      "art-2",
+      "Artículo 2. Vocales representantes de las infraestructu"
     ]
   ],
   "apto": [
@@ -2275,6 +2287,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-6",
       "Artículo 6. Concepto y número mínimo de accionistas."
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title4",
+      "art-23",
+      "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
     ]
   ],
   "aprobacion": [
@@ -5799,6 +5817,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-13",
       "Artículo 13. Titulación habilitante."
+    ],
+    [
+      "BOE-A-2011-18538",
+      "title4",
+      "art-8",
+      "Artículo 8. Funcionamiento del Consejo Rector."
     ]
   ],
   "aprobar": [
@@ -24347,6 +24371,24 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title11",
       "art-50",
       "Artículo 50. Condicionamientos específicos para los ámb"
+    ],
+    [
+      "BOE-A-2012-5993",
+      "title7",
+      "art-25",
+      "Artículo 25. Información sobre la estructura de capital"
+    ],
+    [
+      "BOE-A-2012-5403",
+      "title4",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 29/2006, de 26 de ju"
+    ],
+    [
+      "BOE-A-2012-3394",
+      "title2",
+      "art-6",
+      "Artículo 6. Seguimiento del cumplimiento del Código de "
     ]
   ],
   "apresar": [
@@ -26375,6 +26417,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-106",
       "Artículo 106. Medidas y acciones."
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
     ]
   ],
   "aprendizaje": [
@@ -33007,6 +33055,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-5",
       "Artículo 5. Pleno."
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
     ]
   ],
   "aparezca": [
@@ -33789,6 +33843,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley Hipotecaria, Texto R"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title5",
+      "art-28",
+      "Artículo 28. Modificación de la Ley 7/1996, de 15 de en"
     ]
   ],
   "aparecera": [
@@ -33887,6 +33947,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-18",
       "Artículo 18. Requisitos comunes aplicables a la recogid"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-115",
+      "Artículo 115. Liquidación definitiva de los recursos de"
     ]
   ],
   "aptas": [
@@ -34279,6 +34345,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-9",
       "Artículo 9. Condiciones aplicables a la producción de c"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title4",
+      "art-23",
+      "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
     ]
   ],
   "apertura": [
@@ -37645,6 +37717,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title9",
       "art-74",
       "Artículo 74. Imposibilidad de ejecución de sentencia di"
+    ],
+    [
+      "BOE-A-2012-9110",
+      "title5",
+      "art-23",
+      "Artículo 23. De las modalidades procesales."
+    ],
+    [
+      "BOE-A-2012-1674",
+      "title4",
+      "art-5",
+      "Artículo 5. Remuneraciones en las entidades que reciban"
     ]
   ],
   "aprueban": [
@@ -45245,6 +45329,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title10",
       "art-142",
       "Artículo 142. Reglamento interno de conducta."
+    ],
+    [
+      "BOE-A-2012-4091",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-13-1985-de-25-de-may",
+      "Artículo primero. Modificación de la Ley 13/1985, de 25"
     ]
   ],
   "aprecien": [
@@ -45643,6 +45733,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-13",
       "Artículo 13. Mercados de referencia y operadores con po"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title2",
+      "art-17",
+      "Artículo 17. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "apropiadas": [
@@ -51817,6 +51913,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2012-9111",
+      "title1",
+      "art-11",
+      "Artículo 11. Forma y contenido del contrato."
     ]
   ],
   "aplicativa": [
@@ -51837,6 +51939,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-3",
       "Artículo 3. Facultades de organización y dirección."
+    ],
+    [
+      "BOE-A-2012-9110",
+      "title3",
+      "art-14",
+      "Artículo 14. Negociación colectiva."
+    ],
+    [
+      "BOE-A-2012-2076",
+      "title3",
+      "art-14",
+      "Artículo 14. Negociación colectiva."
     ]
   ],
   "aplica": [
@@ -57721,6 +57835,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-19",
       "Artículo 19. Principios generales."
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
     ]
   ],
   "apreciacion": [
@@ -65233,6 +65353,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title5",
       "art-71",
       "Artículo 71. Obligaciones frente a terceros."
+    ],
+    [
+      "BOE-A-2012-4440",
+      "title5",
+      "art-12",
+      "Artículo 12. Aplazamiento de deudas tributarias."
     ]
   ],
   "apreciar": [
@@ -67587,6 +67713,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2012-de-27-",
       "Artículo único. Modificación de la Ley Orgánica 2/2012,"
+    ],
+    [
+      "BOE-A-2011-18538",
+      "title4",
+      "art-8",
+      "Artículo 8. Funcionamiento del Consejo Rector."
     ]
   ],
   "aplazadas": [
@@ -67793,6 +67925,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
       "Artículo único. Modificación de la Ley 58/2003, de 17 d"
+    ],
+    [
+      "BOE-A-2012-4440",
+      "title5",
+      "art-12",
+      "Artículo 12. Aplazamiento de deudas tributarias."
     ]
   ],
   "apreciaran": [
@@ -69215,6 +69353,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-9",
       "Artículo 9. Normas comunes de procedimiento de la Comis"
+    ],
+    [
+      "BOE-A-2012-9110",
+      "title5",
+      "art-23",
+      "Artículo 23. De las modalidades procesales."
     ]
   ],
   "aparicion": [
@@ -69907,6 +70051,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-47",
       "Artículo 47. Régimen jurídico de las sociedades gestora"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
     ]
   ],
   "aprobando": [
@@ -71275,6 +71425,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title10",
       "art-491",
       "Artículo 491. Admisión y subsanación."
+    ],
+    [
+      "BOE-A-2012-4441",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación la Ley 33/2003, de 3 de noviem"
     ]
   ],
   "aprovisionamiento": [
@@ -71784,6 +71940,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
     ],
     [
       "BOE-A-2012-10867",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2011-19606",
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
@@ -74600,6 +74762,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
     ],
     [
       "BOE-A-2012-15651",
+      "title1",
+      "art-15",
+      "Artículo 15. De la Seguridad Social."
+    ],
+    [
+      "BOE-A-2012-8745",
       "title1",
       "art-15",
       "Artículo 15. De la Seguridad Social."
@@ -78071,6 +78239,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-28",
       "Artículo 28. Retribuciones del personal de las Fuerzas "
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title3",
+      "art-26",
+      "Artículo 26. Retribuciones de los funcionarios del Esta"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title3",
+      "art-28",
+      "Artículo 28. Retribuciones del personal de las Fuerzas "
     ]
   ],
   "apartandose": [
@@ -78515,6 +78695,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2011-19527",
+      "title4",
+      "art-14",
+      "Artículo 14. Obligaciones de las compañías aéreas en el"
     ]
   ],
   "apareciere": [
@@ -80281,6 +80467,30 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2012-9111",
+      "title2",
+      "art-27",
+      "Artículo 27. Inscripción del régimen y su modificación."
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-110",
+      "Artículo 110. Información a suministrar por las Corpora"
+    ],
+    [
+      "BOE-A-2012-5403",
+      "title4",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 29/2006, de 26 de ju"
+    ],
+    [
+      "BOE-A-2012-1674",
+      "title3",
+      "art-4",
+      "Artículo 4. Modificación del Real Decreto-ley 11/2010, "
     ]
   ],
   "apoyaran": [
@@ -80553,6 +80763,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title6",
       "art-68",
       "Artículo 68. Competencias de la Administración General "
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
     ]
   ],
   "aportarlo": [
@@ -81103,6 +81319,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-1",
       "Artículo 1. Naturaleza jurídica de la Organización Cole"
+    ],
+    [
+      "BOE-A-2011-19597",
+      "title1",
+      "art-5",
+      "Artículo 5. Relaciones directas entre titulaciones."
     ]
   ],
   "aportarlos": [
@@ -82673,6 +82895,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title2",
+      "art-17",
+      "Artículo 17. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2012-4440",
+      "title5",
+      "art-12",
+      "Artículo 12. Aplazamiento de deudas tributarias."
     ]
   ],
   "aplicabilidad": [
@@ -83759,6 +83993,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-15",
       "Artículo 15. Correspondencia de los módulos profesional"
+    ],
+    [
+      "BOE-A-2011-19606",
+      "title4",
+      "art-15",
+      "Artículo 15. Convalidaciones y exenciones."
+    ],
+    [
+      "BOE-A-2011-19534",
+      "title4",
+      "art-15",
+      "Artículo 15. Convalidaciones y exenciones."
     ]
   ],
   "aplicandolo": [
@@ -86747,6 +86993,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title5",
       "art-53",
       "Artículo 53. Ejecución de la sanción."
+    ],
+    [
+      "BOE-A-2012-1034",
+      "title1",
+      "art-7",
+      "Artículo 7. La Delegación del Gobierno para el Plan Nac"
     ]
   ],
   "aparecieren": [
@@ -88037,6 +88289,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-17-2001-de-7-de-dici",
       "Artículo primero. Modificación de la Ley 17/2001, de 7 "
+    ],
+    [
+      "BOE-A-2012-9111",
+      "title1",
+      "art-22",
+      "Artículo 22. Régimen sancionador."
     ]
   ],
   "apicultura": [
@@ -88551,6 +88809,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title5",
       "art-19",
       "Artículo 19. Competencias del Pleno."
+    ],
+    [
+      "BOE-A-2012-8406",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-3-2009-de-3-de-abril",
+      "Artículo segundo. Modificación de la Ley 3/2009, de 3 d"
     ]
   ],
   "apropiacion": [
@@ -88833,6 +89097,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title6",
       "art-74",
       "Artículo 74. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2011-19207",
+      "title3",
+      "art-5",
+      "Artículo 5. Autopromociones de productos."
     ]
   ],
   "aplicarla": [
@@ -89075,6 +89345,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title6",
+      "art-34",
+      "Artículo 34. Modificación de la Ley 21/2003, de 7 de ju"
     ]
   ],
   "aprobasen": [
@@ -89915,6 +90191,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2011-19606",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
     ]
   ],
   "aproximar": [
@@ -90063,6 +90345,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-84",
       "Artículo 84. Aplazamiento del reconocimiento de la reso"
+    ],
+    [
+      "BOE-A-2012-4091",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-13-1985-de-25-de-may",
+      "Artículo primero. Modificación de la Ley 13/1985, de 25"
     ]
   ],
   "apalancadas": [
@@ -90609,6 +90897,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title33",
       "art-1687",
       "Artículo 1687."
+    ],
+    [
+      "BOE-A-2012-9111",
+      "title2",
+      "art-26",
+      "Artículo 26. Escritura reguladora."
     ]
   ],
   "aportables": [
@@ -92847,6 +93141,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title8",
       "art-82",
       "Artículo 82. Medidas cautelares en el procedimiento san"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
     ]
   ],
   "aprobandose": [
@@ -94873,6 +95173,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title5",
       "art-95",
       "Artículo 95. Modificación de la Ley 42/1998, de 15 de d"
+    ],
+    [
+      "BOE-A-2012-9111",
+      "title2",
+      "art-30",
+      "Artículo 30. Forma y contenido mínimo del contrato."
     ]
   ],
   "apuntados": [
@@ -96251,6 +96557,14 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ]
+  ],
+  "apalancada": [
+    [
+      "BOE-A-2012-9364",
+      "title6",
+      "art-34",
+      "Artículo 34. Modificación de la Ley 21/2003, de 7 de ju"
     ]
   ]
 };

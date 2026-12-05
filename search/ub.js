@@ -3891,6 +3891,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2011-18782",
+      "title1",
+      "articulo-unico-modificacion-del-real-decreto-1199-1999-de-9-",
+      "Artículo único. Modificación del Real Decreto 1199/1999"
     ]
   ],
   "ubicaciones": [
@@ -4963,6 +4969,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title2",
       "art-5",
       "Artículo 5. Criterios para la definición de las categor"
+    ],
+    [
+      "BOE-A-2011-19209",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "ubica": [
@@ -6197,6 +6209,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title10",
       "art-44",
       "Artículo 44. Inscripción en el Registro."
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
     ]
   ],
   "ubicarla": [
@@ -7109,6 +7127,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title10",
       "art-44",
       "Artículo 44. Inscripción en el Registro."
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
     ]
   ],
   "ubicaran": [
@@ -7347,6 +7371,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title6",
       "art-50",
       "Artículo 50. Almacenamiento geológico de dióxido de car"
+    ],
+    [
+      "BOE-A-2011-18782",
+      "title1",
+      "articulo-unico-modificacion-del-real-decreto-1199-1999-de-9-",
+      "Artículo único. Modificación del Real Decreto 1199/1999"
     ]
   ],
   "ubicara": [
@@ -7481,6 +7511,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title1",
       "art-6",
       "Artículo 6. Procedimiento de determinación de afección "
+    ],
+    [
+      "BOE-A-2011-19606",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "ubl": [

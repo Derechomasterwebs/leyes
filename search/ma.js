@@ -15487,6 +15487,30 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-11",
       "Artículo 11. Comisión Permanente."
+    ],
+    [
+      "BOE-A-2012-9110",
+      "title4",
+      "art-18",
+      "Artículo 18. Extinción del contrato de trabajo."
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title4",
+      "art-43",
+      "Artículo 43. Pensiones no revalorizables."
+    ],
+    [
+      "BOE-A-2012-2076",
+      "title4",
+      "art-18",
+      "Artículo 18. Extinción del contrato de trabajo."
+    ],
+    [
+      "BOE-A-2011-18538",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza, adscripción y denominación."
     ]
   ],
   "maximo": [
@@ -19017,6 +19041,48 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2011-19534",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2011-19209",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2011-19209",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios de actuación del MARM en relació"
+    ],
+    [
+      "BOE-A-2011-19209",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones de la Dirección General de Medio "
+    ],
+    [
+      "BOE-A-2011-19209",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos de la RAMPE."
+    ],
+    [
+      "BOE-A-2011-19209",
+      "title1",
+      "art-5",
+      "Artículo 5. Criterios de integración de los espacios pr"
+    ],
+    [
+      "BOE-A-2011-19209",
+      "title1",
+      "art-6",
+      "Artículo 6. Procedimiento para la incorporación de los "
     ]
   ],
   "mancomunadamente": [
@@ -19759,6 +19825,30 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2011-19606",
+      "title2",
+      "art-4",
+      "Artículo 4. Competencia general."
+    ],
+    [
+      "BOE-A-2011-19606",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2011-19606",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2011-19606",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "maniobra": [
@@ -20448,6 +20538,24 @@ window.BOE_SEARCH_SHARDS["ma"] = {
     ],
     [
       "BOE-A-2012-10865",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2011-19606",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2011-19606",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2011-19606",
       "title3",
       "art-10",
       "Artículo 10. Módulos profesionales."
@@ -24765,6 +24873,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-6",
       "Artículo 6. Solicitud y emisión del certificado acredit"
+    ],
+    [
+      "BOE-A-2011-19597",
+      "title1",
+      "art-7",
+      "Artículo 7. Iniciación del procedimiento."
     ]
   ],
   "marcadas": [
@@ -26061,6 +26175,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-80",
       "Artículo 80. Patente de Navegación."
+    ],
+    [
+      "BOE-A-2011-19209",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos de la RAMPE."
     ]
   ],
   "manifiesten": [
@@ -26933,6 +27053,30 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-14",
       "Artículo 14. Modificación de proyectos de constitución,"
+    ],
+    [
+      "BOE-A-2012-8406",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-3-2009-de-3-de-abril",
+      "Artículo segundo. Modificación de la Ley 3/2009, de 3 d"
+    ],
+    [
+      "BOE-A-2012-5403",
+      "title4",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 29/2006, de 26 de ju"
+    ],
+    [
+      "BOE-A-2012-4441",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación la Ley 33/2003, de 3 de noviem"
+    ],
+    [
+      "BOE-A-2012-3394",
+      "title2",
+      "art-5",
+      "Artículo 5. Sujeción al Código de Buenas Prácticas."
     ]
   ],
   "manipule": [
@@ -51837,6 +51981,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-19",
       "Artículo 19. Marcado de ciertos productos derivados."
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title5",
+      "art-27",
+      "Artículo 27. Modificación de la Ley 1/2004, de 21 de di"
     ]
   ],
   "mantenga": [
@@ -53611,6 +53761,36 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title8",
       "art-113",
       "Artículo 113. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2012-9110",
+      "title1",
+      "art-2",
+      "Artículo 2. Formación profesional."
+    ],
+    [
+      "BOE-A-2012-9110",
+      "title4",
+      "art-18",
+      "Artículo 18. Extinción del contrato de trabajo."
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title8",
+      "art-120",
+      "Artículo 120. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2012-2076",
+      "title1",
+      "art-2",
+      "Artículo 2. Formación profesional."
+    ],
+    [
+      "BOE-A-2012-2076",
+      "title4",
+      "art-18",
+      "Artículo 18. Extinción del contrato de trabajo."
     ]
   ],
   "manifestara": [
@@ -67097,6 +67277,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-43",
       "Artículo 43. Consultas previas a las Comunidades autóno"
+    ],
+    [
+      "BOE-A-2012-4091",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-13-1985-de-25-de-may",
+      "Artículo primero. Modificación de la Ley 13/1985, de 25"
     ]
   ],
   "magistrados": [
@@ -71915,6 +72101,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-21",
       "Artículo 21. Posesión y duración de los cargos."
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title1",
+      "art-12",
+      "Artículo 12. Determinación de las unidades electorales "
+    ],
+    [
+      "BOE-A-2012-5338",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 17/2006, de 5 de jun"
     ]
   ],
   "mancomunidades": [
@@ -72525,6 +72723,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-5",
       "Artículo 5. Cancelación en el Registro Nacional de Infr"
+    ],
+    [
+      "BOE-A-2011-19239",
+      "title1",
+      "art-2",
+      "Artículo 2. Certificados de profesionalidad que se esta"
     ]
   ],
   "mancomunadas": [
@@ -75525,6 +75729,30 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title9",
       "art-37",
       "Artículo 37. Objeto del programa."
+    ],
+    [
+      "BOE-A-2012-9111",
+      "title2",
+      "art-31",
+      "Artículo 31. Formalización notarial y publicidad regist"
+    ],
+    [
+      "BOE-A-2012-8406",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-3-2009-de-3-de-abril",
+      "Artículo segundo. Modificación de la Ley 3/2009, de 3 d"
+    ],
+    [
+      "BOE-A-2011-19206",
+      "title1",
+      "art-4",
+      "Artículo 4. Funcionamiento del intercambio de energía e"
+    ],
+    [
+      "BOE-A-2011-19206",
+      "title1",
+      "art-5",
+      "Artículo 5. Precio final horario del sistema eléctrico "
     ]
   ],
   "materialice": [
@@ -75957,6 +76185,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-26",
       "Artículo 26. Infracciones."
+    ],
+    [
+      "BOE-A-2012-1679",
+      "title1",
+      "art-2",
+      "Artículo 2. Vocales representantes de las infraestructu"
     ]
   ],
   "matematica": [
@@ -76657,6 +76891,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-19-1994-de-6-de-julio-",
       "Artículo único. Modificación de la Ley 19/1994, de 6 de"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-112",
+      "Artículo 112. Financiación de instituciones del municip"
     ]
   ],
   "magnitud": [
@@ -80487,6 +80727,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-34",
       "Artículo 34. Requisitos para la determinación o modific"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title1",
+      "art-2",
+      "Artículo 2. Paga extraordinaria del mes de diciembre de"
     ]
   ],
   "manifestados": [
@@ -81513,6 +81759,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title6",
+      "art-68",
+      "Artículo 68. Servicios de restauración y catering."
+    ],
+    [
+      "BOE-A-2012-4091",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-legislativo-1",
+      "Artículo segundo. Modificación del Real Decreto Legisla"
     ]
   ],
   "maremotos": [
@@ -82847,6 +83105,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-80",
       "Artículo 80. Concepto, capital social y obligaciones fr"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title6",
+      "art-65",
+      "Artículo 65. Rentas exentas."
     ]
   ],
   "man": [
@@ -82975,6 +83239,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-59",
       "Artículo 59. Sostenibilidad económica y financiera."
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
     ]
   ],
   "matrices": [
@@ -83547,6 +83817,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-8",
       "Artículo 8. Reparto del coste del bono social."
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title6",
+      "art-65",
+      "Artículo 65. Rentas exentas."
+    ],
+    [
+      "BOE-A-2012-4091",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-13-1985-de-25-de-may",
+      "Artículo primero. Modificación de la Ley 13/1985, de 25"
     ]
   ],
   "maquetas": [
@@ -83611,6 +83893,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title6",
       "art-78",
       "Artículo 78. Tipos impositivos."
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title4",
+      "art-23",
+      "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
     ]
   ],
   "magistrales": [
@@ -84329,6 +84617,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-5",
       "Artículo 5. Contenido de los distintos planes de contin"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title4",
+      "art-23",
+      "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
     ]
   ],
   "manufactura": [
@@ -84513,6 +84807,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title6",
       "art-7-2",
       "Artículo 7. Módulo C1 Conformidad con el tipo basada en"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
     ]
   ],
   "magneticas": [
@@ -85087,6 +85387,24 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 54/1997, de 27 de no"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
     ]
   ],
   "mantenedora": [
@@ -87837,6 +88155,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title7",
       "art-106",
       "Artículo 106. Normas de gestión presupuestaria de deter"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-109",
+      "Artículo 109. Normas de gestión presupuestaria de deter"
     ]
   ],
   "materialicen": [
@@ -90403,6 +90727,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "mantenida": [
@@ -90615,6 +90951,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title6",
       "art-125",
       "Artículo 125. Apertura de sucursales y prestación de se"
+    ],
+    [
+      "BOE-A-2012-5993",
+      "title1",
+      "art-4",
+      "Artículo 4. Autorización del establecimiento en España "
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "mancomunen": [
@@ -91127,6 +91475,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title7",
       "art-107",
       "Artículo 107. Información a suministrar por las Corpora"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-110",
+      "Artículo 110. Información a suministrar por las Corpora"
     ]
   ],
   "mallorca": [
@@ -93391,6 +93745,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-52",
       "Artículo 52. Requisitos para la inversión en instrument"
+    ],
+    [
+      "BOE-A-2012-4091",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-legislativo-1",
+      "Artículo segundo. Modificación del Real Decreto Legisla"
+    ],
+    [
+      "BOE-A-2012-4091",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-24-1988-de-28-de-jul",
+      "Artículo tercero. Modificación de la Ley 24/1988, de 28"
     ]
   ],
   "manantiales": [
@@ -93918,6 +94284,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
     ],
     [
       "BOE-A-2012-15337",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del texto refundido de l"
+    ],
+    [
+      "BOE-A-2012-5989",
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del texto refundido de l"
@@ -96079,6 +96451,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-2",
       "Artículo 2. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2011-19534",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
     ]
   ],
   "matriculas": [
@@ -97876,6 +98254,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
     ],
     [
       "BOE-A-2012-10863",
+      "title3",
+      "art-11",
+      "Artículo 11. Espacios y equipamientos."
+    ],
+    [
+      "BOE-A-2011-19606",
+      "title3",
+      "art-11",
+      "Artículo 11. Espacios y equipamientos."
+    ],
+    [
+      "BOE-A-2011-19534",
       "title3",
       "art-11",
       "Artículo 11. Espacios y equipamientos."
@@ -100051,6 +100441,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title7",
       "art-22",
       "Artículo 22. Cooperación con las autoridades inspectora"
+    ],
+    [
+      "BOE-A-2012-5403",
+      "title4",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 29/2006, de 26 de ju"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
     ]
   ],
   "manejen": [
@@ -100749,6 +101151,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-23",
       "Artículo 23. Inspecciones de farmacovigilancia."
+    ],
+    [
+      "BOE-A-2011-20370",
+      "title1",
+      "art-5",
+      "Artículo 5. Formadores."
+    ],
+    [
+      "BOE-A-2011-19239",
+      "title1",
+      "art-5",
+      "Artículo 5. Formadores."
     ]
   ],
   "maestros": [
@@ -101755,6 +102169,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2011-18782",
+      "title1",
+      "articulo-unico-modificacion-del-real-decreto-1199-1999-de-9-",
+      "Artículo único. Modificación del Real Decreto 1199/1999"
     ]
   ],
   "manipulaciones": [
@@ -102511,6 +102931,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-101",
       "Artículo 101. Modificación de los datos y baja en el si"
+    ],
+    [
+      "BOE-A-2012-7755",
+      "title5",
+      "art-26",
+      "Artículo 26. Informes del Consejo de Personal."
     ]
   ],
   "marginales": [
@@ -102973,6 +103399,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-30",
       "Artículo 30. Retribuciones del personal del Cuerpo de l"
+    ],
+    [
+      "BOE-A-2012-5403",
+      "title5",
+      "art-10",
+      "Artículo 10. Modificación de la Ley 55/2003, de 16 de d"
     ]
   ],
   "matrona": [
@@ -103257,6 +103689,30 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-11",
       "Artículo 11. Realización de las inspecciones."
+    ],
+    [
+      "BOE-A-2011-19209",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2011-19209",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios de actuación del MARM en relació"
+    ],
+    [
+      "BOE-A-2011-19209",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones de la Dirección General de Medio "
+    ],
+    [
+      "BOE-A-2011-19209",
+      "title1",
+      "art-5",
+      "Artículo 5. Criterios de integración de los espacios pr"
     ]
   ],
   "manifestaron": [
@@ -103321,6 +103777,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title6",
       "art-27",
       "Artículo 27. Patrimonio de la Fundación."
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 54/1997, de 27 de no"
+    ],
+    [
+      "BOE-A-2012-1679",
+      "title1",
+      "art-13",
+      "Artículo 13. Régimen de funcionamiento del Comité Consu"
     ]
   ],
   "mantenerlas": [
@@ -103458,6 +103926,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
     ],
     [
       "BOE-A-2012-15651",
+      "title2",
+      "art-17",
+      "Artículo 17. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2012-8745",
       "title2",
       "art-17",
       "Artículo 17. Módulo económico de distribución de fondos"
@@ -105157,6 +105631,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2012-7755",
+      "title2",
+      "art-3",
+      "Artículo 3. Composición del Consejo de Personal."
     ]
   ],
   "manifestarlas": [
@@ -105743,6 +106223,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title6",
       "art-77",
       "Artículo 77. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title6",
+      "art-78",
+      "Artículo 78. Coeficientes correctores de aplicación a l"
     ]
   ],
   "marismas": [
@@ -107957,6 +108443,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-62",
       "Artículo 62. Adquisición de acciones y participaciones "
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title5",
+      "art-59",
+      "Artículo 59. Adquisición de acciones y participaciones "
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title3",
+      "art-10",
+      "Artículo 10. Planificación de la red de transporte de e"
     ]
   ],
   "materializados": [
@@ -108157,6 +108655,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-21",
       "Artículo 21. Reglas especiales para actividades pesquer"
+    ],
+    [
+      "BOE-A-2011-19606",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2011-19606",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "malla": [
@@ -109369,6 +109879,48 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title7",
       "art-112",
       "Artículo 112. Fondos de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-119",
+      "Artículo 119. Fondos de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-2011-19298",
+      "title1",
+      "art-5",
+      "Artículo 5. Distribución de vocales."
+    ],
+    [
+      "BOE-A-2011-19298",
+      "title1",
+      "art-7",
+      "Artículo 7. Composición de la Comisión de Planificación"
+    ],
+    [
+      "BOE-A-2011-19299",
+      "title1",
+      "art-5",
+      "Artículo 5. Distribución de vocales."
+    ],
+    [
+      "BOE-A-2011-19299",
+      "title1",
+      "art-7",
+      "Artículo 7. Composición de la Comisión de Planificación"
+    ],
+    [
+      "BOE-A-2011-19208",
+      "title1",
+      "art-5",
+      "Artículo 5. Distribución de vocales."
+    ],
+    [
+      "BOE-A-2011-19208",
+      "title1",
+      "art-7",
+      "Artículo 7. Composición de la Comisión de Planificación"
     ]
   ],
   "mazonado": [
@@ -110447,6 +110999,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title6",
       "art-77",
       "Artículo 77. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title6",
+      "art-78",
+      "Artículo 78. Coeficientes correctores de aplicación a l"
     ]
   ],
   "masia": [
@@ -110545,6 +111103,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-45",
       "Artículo 45. Otros documentos a bordo."
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
     ]
   ],
   "majadas": [
@@ -111063,6 +111627,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-5",
       "Artículo 5. Organización contable."
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title5",
+      "art-31",
+      "Artículo 31. Modificación de la Ley 44/2002, de 22 de n"
     ]
   ],
   "maltratarlos": [
@@ -112143,6 +112713,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2012-5993",
+      "title3",
+      "art-15",
+      "Artículo 15. Externalización de funciones."
     ]
   ],
   "malintencionada": [
@@ -112897,6 +113473,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-4",
       "Artículo 4. Competencia general."
+    ],
+    [
+      "BOE-A-2011-19606",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2011-19534",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "marinero": [
@@ -117809,6 +118397,46 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ]
+  ],
+  "map234": [
+    [
+      "BOE-A-2011-19606",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ]
+  ],
+  "map232": [
+    [
+      "BOE-A-2011-19534",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ]
+  ],
+  "map233": [
+    [
+      "BOE-A-2011-19534",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ]
+  ],
+  "magazines": [
+    [
+      "BOE-A-2011-19207",
+      "title3",
+      "art-7",
+      "Artículo 7. Información de programación y productos no "
+    ]
+  ],
+  "matasellos": [
+    [
+      "BOE-A-2011-18539",
+      "title2",
+      "art-19",
+      "Artículo 19. Deber de colaboración."
     ]
   ]
 };

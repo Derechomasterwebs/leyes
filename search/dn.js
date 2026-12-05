@@ -541,6 +541,12 @@ window.BOE_SEARCH_SHARDS["dn"] = {
       "title5",
       "art-20",
       "Artículo 20. Documentación."
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title1",
+      "art-10",
+      "Artículo 10. Créditos vinculantes."
     ]
   ],
   "dnsh": [

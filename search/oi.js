@@ -2633,6 +2633,12 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
       "Artículo primero. Modificación de la Ley 22/1988, de 28"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
     ]
   ],
   "oidas": [
@@ -3511,6 +3517,12 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title5",
       "art-20",
       "Artículo 20. Procedimiento para la concesión, renovació"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title8",
+      "art-120",
+      "Artículo 120. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "oicvm": [

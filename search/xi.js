@@ -957,6 +957,18 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title1",
       "art-6",
       "Artículo 6. De los presupuestos de los Entes referidos "
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los Entes referidos "
+    ],
+    [
+      "BOE-A-2012-5403",
+      "title5",
+      "art-10",
+      "Artículo 10. Modificación de la Ley 55/2003, de 16 de d"
     ]
   ],
   "xiii": [
@@ -1397,6 +1409,12 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title1",
       "art-23",
       "Artículo 23. Alimentos para animales de compañía y otro"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los Entes referidos "
     ]
   ],
   "xiphias": [

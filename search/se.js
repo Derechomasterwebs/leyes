@@ -8907,6 +8907,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-30",
       "Artículo 30. Hechos relevantes."
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 54/1997, de 27 de no"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
     ]
   ],
   "seran": [
@@ -32499,6 +32511,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-11",
       "Artículo 11. Calificación de las lesiones."
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title3",
+      "art-14",
+      "Artículo 14. Retribución de almacenamientos subterráneo"
     ]
   ],
   "sexies": [
@@ -33751,6 +33769,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-15",
       "Artículo 15. Coordinación en la extensión de normas ent"
+    ],
+    [
+      "BOE-A-2012-4091",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-24-1988-de-28-de-jul",
+      "Artículo tercero. Modificación de la Ley 24/1988, de 28"
     ]
   ],
   "sexual": [
@@ -45921,6 +45945,36 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-80",
       "Artículo 80. Concepto, capital social y obligaciones fr"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title4",
+      "art-23",
+      "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2011-19207",
+      "title6",
+      "art-14",
+      "Artículo 14. Condiciones y requisitos del emplazamiento"
+    ],
+    [
+      "BOE-A-2011-18539",
+      "title2",
+      "art-16",
+      "Artículo 16. Programa anual de emisiones de sellos de c"
+    ],
+    [
+      "BOE-A-2011-18539",
+      "title2",
+      "art-17",
+      "Artículo 17. Autorización de emisiones."
     ]
   ],
   "seguras": [
@@ -46277,6 +46331,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
     ]
   ],
   "secundarias": [
@@ -51079,6 +51139,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title6",
       "art-37",
       "Artículo 37. Recursos ordinarios."
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title4",
+      "art-25",
+      "Artículo 25. Modificación de la Ley 35/2006, de 28 de n"
     ]
   ],
   "serie": [
@@ -55109,6 +55175,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-16",
       "Artículo 16. Normas especiales de recogida y eliminació"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title2",
+      "art-17",
+      "Artículo 17. Módulo económico de distribución de fondos"
     ]
   ],
   "semestral": [
@@ -55945,6 +56017,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title10",
       "art-150",
       "Artículo 150. Obligaciones de información sobre la ejec"
+    ],
+    [
+      "BOE-A-2012-8406",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-3-2009-de-3-de-abril",
+      "Artículo segundo. Modificación de la Ley 3/2009, de 3 d"
+    ],
+    [
+      "BOE-A-2012-5403",
+      "title4",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 29/2006, de 26 de ju"
     ]
   ],
   "seria": [
@@ -56367,6 +56451,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2011-19207",
+      "title3",
+      "art-5",
+      "Artículo 5. Autopromociones de productos."
     ]
   ],
   "sesgos": [
@@ -58113,6 +58203,30 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-20",
       "Artículo 20. Periodo de consultas."
+    ],
+    [
+      "BOE-A-2012-9110",
+      "title3",
+      "art-9",
+      "Artículo 9. Tiempo de trabajo."
+    ],
+    [
+      "BOE-A-2012-9110",
+      "title3",
+      "art-13",
+      "Artículo 13. Suspensión del contrato o reducción de la "
+    ],
+    [
+      "BOE-A-2012-2076",
+      "title3",
+      "art-9",
+      "Artículo 9. Tiempo de trabajo."
+    ],
+    [
+      "BOE-A-2012-2076",
+      "title3",
+      "art-13",
+      "Artículo 13. Suspensión del contrato o reducción de la "
     ]
   ],
   "senalar": [
@@ -59157,6 +59271,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-7-2010-de-31-de-marzo-",
       "Artículo único. Modificación de la Ley 7/2010, de 31 de"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
     ]
   ],
   "senalen": [
@@ -60835,6 +60955,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title9",
       "art-138",
       "Artículo 138. Contenido del acuerdo escrito del deposit"
+    ],
+    [
+      "BOE-A-2012-1679",
+      "title1",
+      "art-13",
+      "Artículo 13. Régimen de funcionamiento del Comité Consu"
     ]
   ],
   "secreto": [
@@ -62051,6 +62177,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-37",
       "Artículo 37. Periodicidad de las mediciones a la atmósf"
+    ],
+    [
+      "BOE-A-2011-19207",
+      "title5",
+      "art-12",
+      "Artículo 12. Condiciones y requisitos del patrocinio pa"
     ]
   ],
   "secretos": [
@@ -62791,6 +62923,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-35",
       "Artículo 35. Información suministrada."
+    ],
+    [
+      "BOE-A-2012-1679",
+      "title1",
+      "art-2",
+      "Artículo 2. Vocales representantes de las infraestructu"
     ]
   ],
   "setecientos": [
@@ -65903,6 +66041,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-14",
       "Artículo 14. Obligaciones específicas aplicables a los "
+    ],
+    [
+      "BOE-A-2012-4091",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-legislativo-1",
+      "Artículo segundo. Modificación del Real Decreto Legisla"
     ]
   ],
   "seguros": [
@@ -68093,6 +68237,66 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-26",
       "Artículo 26. Funciones del Secretario General."
+    ],
+    [
+      "BOE-A-2011-18539",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza y adscripción."
+    ],
+    [
+      "BOE-A-2011-18539",
+      "title1",
+      "art-2",
+      "Artículo 2. Competencias."
+    ],
+    [
+      "BOE-A-2011-18539",
+      "title1",
+      "art-7",
+      "Artículo 7. Secretaría de la Comisión."
+    ],
+    [
+      "BOE-A-2011-18539",
+      "title1",
+      "art-11",
+      "Artículo 11. Funcionamiento."
+    ],
+    [
+      "BOE-A-2011-18539",
+      "title2",
+      "art-14",
+      "Artículo 14. Características generales de las emisiones"
+    ],
+    [
+      "BOE-A-2011-18539",
+      "title2",
+      "art-15",
+      "Artículo 15. Solicitudes de emisiones."
+    ],
+    [
+      "BOE-A-2011-18539",
+      "title2",
+      "art-16",
+      "Artículo 16. Programa anual de emisiones de sellos de c"
+    ],
+    [
+      "BOE-A-2011-18539",
+      "title2",
+      "art-17",
+      "Artículo 17. Autorización de emisiones."
+    ],
+    [
+      "BOE-A-2011-18539",
+      "title2",
+      "art-18",
+      "Artículo 18. Diseño y fabricación de emisiones."
+    ],
+    [
+      "BOE-A-2011-18539",
+      "title2",
+      "art-19",
+      "Artículo 19. Deber de colaboración."
     ]
   ],
   "sello": [
@@ -72465,6 +72669,30 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-47",
       "Artículo 47. Comunicación de la decisión de despido col"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title3",
+      "art-23",
+      "Artículo 23. Oferta de empleo público u otro instrument"
+    ],
+    [
+      "BOE-A-2011-20640",
+      "title1",
+      "art-7",
+      "Artículo 7. Comisión Delegada del Gobierno para Asuntos"
+    ],
+    [
+      "BOE-A-2011-20640",
+      "title1",
+      "art-8",
+      "Artículo 8. Comisión Delegada del Gobierno para Asuntos"
+    ],
+    [
+      "BOE-A-2011-20640",
+      "title1",
+      "art-9",
+      "Artículo 9. Asistencia y apoyo administrativo a las Com"
     ]
   ],
   "selectivas": [
@@ -75803,6 +76031,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title6",
       "art-106-quater",
       "Artículo 106 quater. Valoración."
+    ],
+    [
+      "BOE-A-2012-5403",
+      "title4",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 29/2006, de 26 de ju"
+    ],
+    [
+      "BOE-A-2011-18538",
+      "title5",
+      "art-16",
+      "Artículo 16. Régimen del personal no directivo."
     ]
   ],
   "serle": [
@@ -76585,6 +76825,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-5",
       "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2011-18538",
+      "title6",
+      "art-18",
+      "Artículo 18. Recursos."
     ]
   ],
   "seleccionan": [
@@ -77839,6 +78085,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-9",
       "Artículo 9. Actualización de balances."
+    ],
+    [
+      "BOE-A-2012-8406",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-3-2009-de-3-de-abril",
+      "Artículo segundo. Modificación de la Ley 3/2009, de 3 d"
+    ],
+    [
+      "BOE-A-2011-19207",
+      "title8",
+      "art-18",
+      "Artículo 18. Promoción de la cultura europea."
     ]
   ],
   "separase": [
@@ -78730,6 +78988,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
     ],
     [
       "BOE-A-2012-15651",
+      "title3",
+      "art-26",
+      "Artículo 26. Retribuciones de los funcionarios del Esta"
+    ],
+    [
+      "BOE-A-2012-8745",
       "title3",
       "art-26",
       "Artículo 26. Retribuciones de los funcionarios del Esta"
@@ -80111,6 +80375,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title8",
       "art-129",
       "Artículo 129. Función de custodia de activos financiero"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
+    ],
+    [
+      "BOE-A-2012-3164",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "senadores": [
@@ -84711,6 +84987,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title4",
+      "art-23",
+      "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
+    ],
+    [
+      "BOE-A-2011-19534",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
     ]
   ],
   "sensibilizacion": [
@@ -85991,6 +86279,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-4",
       "Artículo 4. Asignación del nivel mínimo de protección a"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title3",
+      "art-22",
+      "Artículo 22. Modificación de la Ley 39/2006, de 14 de d"
     ]
   ],
   "senalarse": [
@@ -86245,6 +86539,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-23",
       "Artículo 23. Folleto."
+    ],
+    [
+      "BOE-A-2012-9110",
+      "title5",
+      "art-23",
+      "Artículo 23. De las modalidades procesales."
+    ],
+    [
+      "BOE-A-2012-2076",
+      "title5",
+      "art-23",
+      "Artículo 23. De las modalidades procesales"
     ]
   ],
   "secuelas": [
@@ -86637,6 +86943,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title6",
       "art-49",
       "Artículo 49. Plazo de presentación de solicitudes."
+    ],
+    [
+      "BOE-A-2012-5403",
+      "title4",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 29/2006, de 26 de ju"
     ]
   ],
   "sensorial": [
@@ -87101,6 +87413,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-20",
       "Artículo 20. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2012-3394",
+      "title2",
+      "art-3",
+      "Artículo 3. Definición del umbral de exclusión."
     ]
   ],
   "sensibilidad": [
@@ -87397,6 +87715,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-5",
       "Artículo 5. Contenido de los distintos planes de contin"
+    ],
+    [
+      "BOE-A-2011-19209",
+      "title1",
+      "art-5",
+      "Artículo 5. Criterios de integración de los espacios pr"
     ]
   ],
   "senalaran": [
@@ -88687,6 +89011,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title9",
       "art-138",
       "Artículo 138. Contenido del acuerdo escrito del deposit"
+    ],
+    [
+      "BOE-A-2012-1674",
+      "title3",
+      "art-4",
+      "Artículo 4. Modificación del Real Decreto-ley 11/2010, "
     ]
   ],
   "secundario": [
@@ -90513,6 +90843,30 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title1",
+      "art-16",
+      "Artículo 16. Información a las Cortes Generales en mate"
+    ],
+    [
+      "BOE-A-2012-5993",
+      "title7",
+      "art-25",
+      "Artículo 25. Información sobre la estructura de capital"
+    ],
+    [
+      "BOE-A-2012-3394",
+      "title2",
+      "art-6",
+      "Artículo 6. Seguimiento del cumplimiento del Código de "
+    ],
+    [
+      "BOE-A-2011-19527",
+      "title5",
+      "art-20",
+      "Artículo 20. Control y revocación."
     ]
   ],
   "sensibles": [
@@ -91085,6 +91439,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-82",
       "Artículo 82. Admisión a negociación en bolsa."
+    ],
+    [
+      "BOE-A-2012-5993",
+      "title1",
+      "art-2",
+      "Artículo 2. Solicitudes de autorización."
     ]
   ],
   "separables": [
@@ -95555,6 +95915,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title12",
       "art-55",
       "Artículo 55. Controles y actuaciones."
+    ],
+    [
+      "BOE-A-2012-9111",
+      "title2",
+      "art-23",
+      "Artículo 23. Ámbitos objetivo y subjetivo."
+    ],
+    [
+      "BOE-A-2012-8406",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-3-2009-de-3-de-abril",
+      "Artículo segundo. Modificación de la Ley 3/2009, de 3 d"
+    ],
+    [
+      "BOE-A-2012-4091",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-legislativo-1",
+      "Artículo segundo. Modificación del Real Decreto Legisla"
     ]
   ],
   "serviran": [
@@ -97007,6 +97385,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title7",
       "art-24",
       "Artículo 24. Metodología para la fijación de la retribu"
+    ],
+    [
+      "BOE-A-2012-5403",
+      "title4",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 29/2006, de 26 de ju"
+    ],
+    [
+      "BOE-A-2011-19527",
+      "title3",
+      "art-10",
+      "Artículo 10. Propuesta de resolución."
+    ],
+    [
+      "BOE-A-2011-18721",
+      "title1",
+      "art-10",
+      "Artículo 10. Funcionamiento."
     ]
   ],
   "segundas": [
@@ -97207,6 +97603,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title6",
       "art-106",
       "Artículo 106. Mecanismos de organización y control inte"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title5",
+      "art-27",
+      "Artículo 27. Modificación de la Ley 1/2004, de 21 de di"
     ]
   ],
   "secuestro": [
@@ -99345,6 +99747,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2012-7755",
+      "title5",
+      "art-24",
+      "Artículo 24. Inicio de las sesiones."
     ]
   ],
   "secundaria": [
@@ -100697,6 +101105,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title8",
       "art-35",
       "Artículo 35. Medidas específicas para zonas tratadas re"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title4",
+      "art-23",
+      "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
     ]
   ],
   "sensoriales": [
@@ -101651,6 +102065,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-42",
       "Artículo 42. Deberes de información de las IIC."
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
     ]
   ],
   "separador": [
@@ -103001,6 +103421,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-17",
       "Artículo séptimo. Modificación del artículo 17 de la Le"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title5",
+      "art-31",
+      "Artículo 31. Modificación de la Ley 44/2002, de 22 de n"
+    ],
+    [
+      "BOE-A-2012-4091",
+      "title1",
+      "articulo-septimo-modificacion-de-la-ley-5-2005-de-22-de-abri",
+      "Artículo séptimo. Modificación de la Ley 5/2005, de 22 "
+    ],
+    [
+      "BOE-A-2012-1674",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación del Real Decreto-ley 9/2009, d"
     ]
   ],
   "servian": [
@@ -103643,6 +104081,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-19",
       "Artículo 19. Controles."
+    ],
+    [
+      "BOE-A-2012-4440",
+      "title2",
+      "art-3",
+      "Artículo 3. Procedimiento de concesión de las ayudas."
     ]
   ],
   "sentaran": [
@@ -104001,6 +104445,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title4",
+      "art-41",
+      "Artículo 41. Limitación del señalamiento inicial de las"
     ]
   ],
   "servidos": [
@@ -104407,6 +104857,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2011-20640",
+      "title1",
+      "art-9",
+      "Artículo 9. Asistencia y apoyo administrativo a las Com"
     ]
   ],
   "senoria": [
@@ -104761,6 +105217,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2012-5403",
+      "title4",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 29/2006, de 26 de ju"
     ]
   ],
   "senalandose": [
@@ -105431,6 +105893,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-3",
       "Artículo 3. Requisitos de los comercializadores de refe"
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title2",
+      "art-15",
+      "Artículo 15. Comités externos del biobanco."
     ]
   ],
   "seleccionaran": [
@@ -110573,6 +111041,36 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-2",
       "Artículo 2. Reducción del número mínimo de jornadas rea"
+    ],
+    [
+      "BOE-A-2011-19298",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones del Consejo."
+    ],
+    [
+      "BOE-A-2011-19299",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones del Consejo."
+    ],
+    [
+      "BOE-A-2011-19244",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones del Consejo."
+    ],
+    [
+      "BOE-A-2011-19245",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones del Consejo."
+    ],
+    [
+      "BOE-A-2011-19208",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones del Consejo."
     ]
   ],
   "sebastian": [
@@ -113577,6 +114075,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title6",
       "art-74",
       "Artículo 74. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2012-3165",
+      "title1",
+      "art-6",
+      "Artículo 6. Información al consumidor."
+    ],
+    [
+      "BOE-A-2011-19207",
+      "title5",
+      "art-12",
+      "Artículo 12. Condiciones y requisitos del patrocinio pa"
     ]
   ],
   "semiurbanas": [
@@ -114459,6 +114969,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-59",
       "Artículo 59. Fondo de Cooperación para Agua y Saneamien"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title5",
+      "art-56",
+      "Artículo 56. Fondo de Cooperación para Agua y Saneamien"
     ]
   ],
   "sellarse": [
@@ -115187,6 +115703,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
       "Artículo único. Modificación del texto refundido de la "
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 34/2002, de 11 de ju"
     ]
   ],
   "sensato": [
@@ -116731,6 +117253,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title6",
       "art-77",
       "Artículo 77. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title6",
+      "art-78",
+      "Artículo 78. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-2011-19208",
+      "title1",
+      "art-5",
+      "Artículo 5. Distribución de vocales."
     ]
   ],
   "senas": [
@@ -117883,6 +118417,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-18",
       "Artículo 18. Distancia entre recipientes."
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title6",
+      "art-34",
+      "Artículo 34. Modificación de la Ley 21/2003, de 7 de ju"
     ]
   ],
   "selva": [
@@ -118867,6 +119407,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title6",
       "art-65",
       "Artículo 65. Pago fraccionado del Impuesto sobre Socied"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title4",
+      "art-26",
+      "Artículo 26. Modificaciones relativas al Impuesto sobre"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title6",
+      "art-63",
+      "Artículo 63. Pago fraccionado del Impuesto sobre Socied"
     ]
   ],
   "segrega": [
@@ -123759,6 +124311,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title6",
       "art-31",
       "Artículo 31. Especialidades del derecho de superficie o"
+    ],
+    [
+      "BOE-A-2012-4440",
+      "title2",
+      "art-4",
+      "Artículo 4. Pago de las ayudas."
+    ],
+    [
+      "BOE-A-2012-4440",
+      "title4",
+      "art-9",
+      "Artículo 9. Condición de agente edificador de SEPES en "
+    ],
+    [
+      "BOE-A-2012-4440",
+      "title4",
+      "art-10",
+      "Artículo 10. Procedimiento para la atribución de actuac"
     ]
   ],
   "secularizado": [

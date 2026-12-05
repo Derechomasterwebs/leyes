@@ -277,6 +277,12 @@ window.BOE_SEARCH_SHARDS["pv"] = {
       "title10",
       "art-27",
       "Artículo 27. Tipos de reservas singulares."
+    ],
+    [
+      "BOE-A-2012-5403",
+      "title4",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 29/2006, de 26 de ju"
     ]
   ],
   "pvlrp": [
@@ -299,6 +305,12 @@ window.BOE_SEARCH_SHARDS["pv"] = {
       "title1",
       "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo segundo. Modificación del texto refundido de l"
+    ],
+    [
+      "BOE-A-2012-5403",
+      "title4",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 29/2006, de 26 de ju"
     ]
   ],
   "pvb": [

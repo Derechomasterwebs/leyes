@@ -10381,6 +10381,36 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-118",
       "Artículo 118. Sustitución."
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title5",
+      "art-28",
+      "Artículo 28. Modificación de la Ley 7/1996, de 15 de en"
+    ],
+    [
+      "BOE-A-2012-9111",
+      "title1",
+      "art-21",
+      "Artículo 21. Acción de cesación."
+    ],
+    [
+      "BOE-A-2012-9110",
+      "title4",
+      "art-18",
+      "Artículo 18. Extinción del contrato de trabajo."
+    ],
+    [
+      "BOE-A-2012-2076",
+      "title4",
+      "art-18",
+      "Artículo 18. Extinción del contrato de trabajo."
+    ],
+    [
+      "BOE-A-2012-1034",
+      "title1",
+      "art-3",
+      "Artículo 3. La Delegación del Gobierno para la Violenci"
     ]
   ],
   "certificado": [
@@ -12883,6 +12913,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-4",
       "Artículo 4. Aportación de documentación a los efectos p"
+    ],
+    [
+      "BOE-A-2012-1034",
+      "title1",
+      "art-12",
+      "Artículo 12. Dirección General de Cartera Básica de Ser"
     ]
   ],
   "cerdas": [
@@ -14453,6 +14489,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones relativas a los productos y a "
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title4",
+      "art-23",
+      "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
     ]
   ],
   "cebo": [
@@ -18845,6 +18887,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-24",
       "Artículo 24. Funciones del Decano-Presidente."
+    ],
+    [
+      "BOE-A-2012-3165",
+      "title1",
+      "art-5",
+      "Artículo 5. Verificaciones periódicas."
     ]
   ],
   "celebradas": [
@@ -19219,6 +19267,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-20",
       "Artículo 20. Documentación."
+    ],
+    [
+      "BOE-A-2012-5989",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-24-1988-de-28-de-juli",
+      "Artículo cuarto. Modificación de la Ley 24/1988, de 28 "
     ]
   ],
   "cedidas": [
@@ -19695,6 +19749,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title8",
       "art-31",
       "Artículo 31. Obligaciones de información."
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title3",
+      "art-32",
+      "Artículo 32. Disponibilidad de la información."
     ]
   ],
   "celebrar": [
@@ -24483,6 +24555,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-6",
       "Artículo 6. Modificación de la Ley 38/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title2",
+      "art-19",
+      "Artículo 19. Titularidad."
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title3",
+      "art-34",
+      "Artículo 34. Cesión de muestras biológicas de origen hu"
     ]
   ],
   "celeridad": [
@@ -25037,6 +25121,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-6",
       "Artículo 6. Propuestas de alta médica formuladas por la"
+    ],
+    [
+      "BOE-A-2012-4440",
+      "title2",
+      "art-3",
+      "Artículo 3. Procedimiento de concesión de las ayudas."
     ]
   ],
   "cesionaria": [
@@ -26321,6 +26411,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-20",
       "Artículo 20. Confidencialidad y protección de datos de "
+    ],
+    [
+      "BOE-A-2012-9110",
+      "title1",
+      "art-1",
+      "Artículo 1. Intermediación laboral."
+    ],
+    [
+      "BOE-A-2012-2076",
+      "title1",
+      "art-1",
+      "Artículo 1. Intermediación laboral."
     ]
   ],
   "cesionario": [
@@ -27711,6 +27813,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title10",
       "art-145",
       "Artículo 145. Régimen específico de los conflictos de i"
+    ],
+    [
+      "BOE-A-2012-8406",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del Texto Refundido de l"
     ]
   ],
   "cesar": [
@@ -28975,6 +29083,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-32",
       "Artículo 32. Nombramiento."
+    ],
+    [
+      "BOE-A-2011-18538",
+      "title4",
+      "art-6",
+      "Artículo 6. Presidencia."
     ]
   ],
   "cerradas": [
@@ -31449,6 +31563,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-29",
       "Artículo 29. Directores de División."
+    ],
+    [
+      "BOE-A-2011-18538",
+      "title4",
+      "art-12",
+      "Artículo 12. Consejo de Orientación Estratégica."
+    ],
+    [
+      "BOE-A-2011-18538",
+      "title5",
+      "art-17",
+      "Artículo 17. Régimen del personal directivo."
     ]
   ],
   "cesado": [
@@ -33457,6 +33583,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
       "Artículo único. Modificación del texto refundido de la "
+    ],
+    [
+      "BOE-A-2012-9111",
+      "title2",
+      "art-31",
+      "Artículo 31. Formalización notarial y publicidad regist"
     ]
   ],
   "celebrarlo": [
@@ -36055,6 +36187,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-21",
       "Artículo 21. Oferta de Empleo Público u otro instrument"
+    ],
+    [
+      "BOE-A-2012-7755",
+      "title2",
+      "art-4",
+      "Artículo 4. Requisitos de las asociaciones profesionale"
     ]
   ],
   "cedido": [
@@ -36921,6 +37059,36 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title5",
+      "art-52-bis",
+      "Artículo 52 bis. Avales para garantizar emisiones de bo"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title5",
+      "art-53",
+      "Artículo 53. Avales para garantizar valores de renta fi"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-86",
+      "Artículo 86. Cesión de rendimientos recaudatorios del I"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-94",
+      "Artículo 94. Cesión de rendimientos recaudatorios del I"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
     ]
   ],
   "cede": [
@@ -37361,6 +37529,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-55",
       "Artículo 55. Avales para garantizar valores de renta fi"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title5",
+      "art-53",
+      "Artículo 53. Avales para garantizar valores de renta fi"
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title3",
+      "art-23",
+      "Artículo 23. Consentimiento para la obtención, el almac"
     ]
   ],
   "certificaran": [
@@ -39499,6 +39679,42 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-16",
       "Artículo 16. Registro de los tratamientos fitosanitario"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title4",
+      "art-23",
+      "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 54/1997, de 27 de no"
+    ],
+    [
+      "BOE-A-2012-3165",
+      "title1",
+      "art-4",
+      "Artículo 4. Nivel mínimo de recuperación de vapores de "
+    ],
+    [
+      "BOE-A-2012-2722",
+      "title1",
+      "art-3",
+      "Artículo 3. Obligaciones de suministro de información p"
+    ],
+    [
+      "BOE-A-2012-2722",
+      "title1",
+      "art-4",
+      "Artículo 4. Consulta de información y expedición de cer"
+    ],
+    [
+      "BOE-A-2012-2722",
+      "title1",
+      "art-7",
+      "Artículo 7. Plan de ajuste."
     ]
   ],
   "celebrando": [
@@ -40017,6 +40233,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title3",
+      "art-34",
+      "Artículo 34. Cesión de muestras biológicas de origen hu"
     ]
   ],
   "ceder": [
@@ -42531,6 +42753,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-55",
       "Artículo 55. Avales para garantizar valores de renta fi"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title4",
+      "art-25",
+      "Artículo 25. Modificación de la Ley 35/2006, de 28 de n"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title5",
+      "art-53",
+      "Artículo 53. Avales para garantizar valores de renta fi"
     ]
   ],
   "cedulas": [
@@ -42905,6 +43139,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-50",
       "Artículo 50. Diversificación del riesgo."
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title5",
+      "art-30",
+      "Artículo 30. Modificación de la Ley 24/1988, de 28 de j"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title5",
+      "art-31",
+      "Artículo 31. Modificación de la Ley 44/2002, de 22 de n"
     ]
   ],
   "cedula": [
@@ -44073,6 +44319,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-7",
       "Artículo 7. Complementos por mínimos en las pensiones d"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title1",
+      "art-1",
+      "Artículo 1. Régimen de incompatibilidades de pensiones "
     ]
   ],
   "cerramientos": [
@@ -44258,6 +44510,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
     ],
     [
       "BOE-A-2012-10863",
+      "title3",
+      "art-11",
+      "Artículo 11. Espacios y equipamientos."
+    ],
+    [
+      "BOE-A-2011-19606",
+      "title3",
+      "art-11",
+      "Artículo 11. Espacios y equipamientos."
+    ],
+    [
+      "BOE-A-2011-19534",
       "title3",
       "art-11",
       "Artículo 11. Espacios y equipamientos."
@@ -44839,6 +45103,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-88",
+      "Artículo 88. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-96",
+      "Artículo 96. Cesión de la recaudación líquida por Impue"
     ]
   ],
   "ceremonias": [
@@ -45593,6 +45869,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-4",
       "Artículo 4. Integración de la etiqueta ecológica en la "
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
+    ],
+    [
+      "BOE-A-2012-4440",
+      "title2",
+      "art-4",
+      "Artículo 4. Pago de las ayudas."
+    ],
+    [
+      "BOE-A-2012-2722",
+      "title1",
+      "art-5",
+      "Artículo 5. Efectos de la expedición de certificados."
     ]
   ],
   "cesionarios": [
@@ -46089,6 +46383,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-113",
       "Artículo 113. Participaciones significativas."
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
     ]
   ],
   "cero": [
@@ -47911,6 +48211,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-2",
       "Artículo 2. Medidas temporales aplicables en el Impuest"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title4",
+      "art-26",
+      "Artículo 26. Modificaciones relativas al Impuesto sobre"
+    ],
+    [
+      "BOE-A-2012-4441",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificaciones relativas al Impuesto sobre "
     ]
   ],
   "celebraran": [
@@ -48465,6 +48777,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-64",
       "Artículo 64. Auditores de las IIC principal y subordina"
+    ],
+    [
+      "BOE-A-2012-4440",
+      "title4",
+      "art-9",
+      "Artículo 9. Condición de agente edificador de SEPES en "
+    ],
+    [
+      "BOE-A-2012-1674",
+      "title3",
+      "art-4",
+      "Artículo 4. Modificación del Real Decreto-ley 11/2010, "
+    ],
+    [
+      "BOE-A-2012-1679",
+      "title1",
+      "art-13",
+      "Artículo 13. Régimen de funcionamiento del Comité Consu"
     ]
   ],
   "censal": [
@@ -49057,6 +49387,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-11",
       "Artículo 11. Inspecciones."
+    ],
+    [
+      "BOE-A-2012-1674",
+      "title3",
+      "art-4",
+      "Artículo 4. Modificación del Real Decreto-ley 11/2010, "
     ]
   ],
   "cesaran": [
@@ -49809,6 +50145,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title8",
       "art-54",
       "Artículo 54. Gobierno del Fondo de Reestructuración Ord"
+    ],
+    [
+      "BOE-A-2012-1679",
+      "title1",
+      "art-10",
+      "Artículo 10. Cese de los vocales."
     ]
   ],
   "cervantes": [
@@ -50006,6 +50348,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
     ],
     [
       "BOE-A-2012-15651",
+      "title1",
+      "art-5",
+      "Artículo 5. De la cuenta de operaciones comerciales."
+    ],
+    [
+      "BOE-A-2012-8745",
       "title1",
       "art-5",
       "Artículo 5. De la cuenta de operaciones comerciales."
@@ -51827,6 +52175,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-58",
       "Artículo 58. Convenio de Ajuste Recíproco de Intereses "
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title5",
+      "art-29",
+      "Artículo 29. Modificación de la Ley 10/1970, de 4 de ju"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title5",
+      "art-31",
+      "Artículo 31. Modificación de la Ley 44/2002, de 22 de n"
     ]
   ],
   "cesta": [
@@ -52185,6 +52545,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
       "Artículo único. Modificación de la Ley de Enjuiciamient"
+    ],
+    [
+      "BOE-A-2011-18538",
+      "title4",
+      "art-10",
+      "Artículo 10. Consejería delegada."
     ]
   ],
   "centraran": [
@@ -52987,6 +53353,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-8",
       "Artículo 8. Modificación del Real Decreto-ley 6/2012, d"
+    ],
+    [
+      "BOE-A-2012-3394",
+      "title2",
+      "art-3",
+      "Artículo 3. Definición del umbral de exclusión."
     ]
   ],
   "ceso": [
@@ -53211,6 +53583,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-12",
       "Artículo 12. Garantía equivalente al seguro de responsa"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title2",
+      "art-17",
+      "Artículo 17. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title8",
+      "art-120",
+      "Artículo 120. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "cercas": [
@@ -55719,6 +56103,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-31",
       "Artículo 31. Acciones ordinarias o aportaciones al capi"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title6",
+      "art-73",
+      "Artículo 73. Tasas."
     ]
   ],
   "certificable": [
@@ -56237,6 +56627,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-27",
       "Artículo 27. Prórroga del nombramiento."
+    ],
+    [
+      "BOE-A-2011-18538",
+      "title4",
+      "art-11",
+      "Artículo 11. Direcciones Generales."
     ]
   ],
   "celebrase": [
@@ -56813,6 +57209,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-73",
       "Artículo 73. Tasas."
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title6",
+      "art-73",
+      "Artículo 73. Tasas."
+    ],
+    [
+      "BOE-A-2011-18782",
+      "title1",
+      "articulo-unico-modificacion-del-real-decreto-1199-1999-de-9-",
+      "Artículo único. Modificación del Real Decreto 1199/1999"
     ]
   ],
   "centralizando": [
@@ -57281,6 +57689,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2011-19239",
+      "title1",
+      "art-2",
+      "Artículo 2. Certificados de profesionalidad que se esta"
     ]
   ],
   "centrado": [
@@ -57385,6 +57799,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-7",
       "Artículo 7. Diseño y personalización gráfica."
+    ],
+    [
+      "BOE-A-2012-5403",
+      "title2",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 16/2003, de 28 de ma"
     ]
   ],
   "centesimas": [
@@ -57511,6 +57931,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-34-ter",
       "Artículo 34 ter. Actuaciones de las autoridades compete"
+    ],
+    [
+      "BOE-A-2012-7655",
+      "title1",
+      "art-3",
+      "Artículo 3. Características de los vehículos."
     ]
   ],
   "centradas": [
@@ -58219,6 +58645,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-29",
       "Artículo 29. Comisión Permanente de Trasplantes del Con"
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title3",
+      "art-30",
+      "Artículo 30. Gratuidad de la donación y utilización de "
     ]
   ],
   "ceguera": [
@@ -59149,6 +59581,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-11",
       "Artículo 11. Normas técnicas."
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
     ]
   ],
   "cept": [
@@ -59187,6 +59625,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-11",
       "Artículo 11. Normas técnicas."
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
     ]
   ],
   "ceramistas": [
@@ -59539,6 +59983,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-10",
       "Artículo 10. Dirección General de Salud Pública, Calida"
+    ],
+    [
+      "BOE-A-2012-1034",
+      "title1",
+      "art-11",
+      "Artículo 11. Dirección General de Salud Pública, Calida"
     ]
   ],
   "celda": [
@@ -59661,6 +60111,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-15",
       "Artículo 15. Correspondencia de los módulos profesional"
+    ],
+    [
+      "BOE-A-2011-19606",
+      "title4",
+      "art-15",
+      "Artículo 15. Convalidaciones y exenciones."
+    ],
+    [
+      "BOE-A-2011-19534",
+      "title4",
+      "art-15",
+      "Artículo 15. Convalidaciones y exenciones."
     ]
   ],
   "censadas": [
@@ -59735,6 +60197,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-102",
       "Artículo 102. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-105",
+      "Artículo 105. Subvenciones a las Entidades locales por "
     ]
   ],
   "cerradura": [
@@ -61815,6 +62283,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title3",
+      "art-34",
+      "Artículo 34. Cesión de muestras biológicas de origen hu"
     ]
   ],
   "centrar": [

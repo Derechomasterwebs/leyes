@@ -6277,6 +6277,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title3",
       "art-13",
       "Artículo 13. Zonas de protección."
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title4",
+      "art-23",
+      "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
     ]
   ],
   "niquel": [
@@ -7115,6 +7121,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title10",
       "art-43",
       "Artículo 43. Estructura y funcionamiento del Registro."
+    ],
+    [
+      "BOE-A-2012-4440",
+      "title3",
+      "art-6",
+      "Artículo 6. Obligaciones de suministro de información."
     ]
   ],
   "nie": [
@@ -8923,6 +8935,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2012-7655",
+      "title1",
+      "art-3",
+      "Artículo 3. Características de los vehículos."
     ]
   ],
   "nicotina": [
@@ -10889,6 +10907,14 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ]
+  ],
+  "night": [
+    [
+      "BOE-A-2012-8745",
+      "title5",
+      "art-52-bis",
+      "Artículo 52 bis. Avales para garantizar emisiones de bo"
     ]
   ]
 };

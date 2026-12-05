@@ -3791,6 +3791,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-18",
       "Artículo 18. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2012-1034",
+      "title1",
+      "art-3",
+      "Artículo 3. La Delegación del Gobierno para la Violenci"
     ]
   ],
   "fermentacion": [
@@ -6265,6 +6271,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title5",
+      "art-27",
+      "Artículo 27. Modificación de la Ley 1/2004, de 21 de di"
     ]
   ],
   "fenomenos": [
@@ -15229,6 +15241,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-23",
       "Artículo 23. Alimentos para animales de compañía y otro"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title4",
+      "art-23",
+      "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
     ]
   ],
   "fermentada": [
@@ -15981,6 +15999,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-88",
+      "Artículo 88. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-96",
+      "Artículo 96. Cesión de la recaudación líquida por Impue"
     ]
   ],
   "feto": [
@@ -16552,6 +16582,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
     ],
     [
       "BOE-A-2017-5271",
+      "title1",
+      "art-2",
+      "Artículo 2. Secretaría de Estado de Servicios Sociales "
+    ],
+    [
+      "BOE-A-2012-1034",
       "title1",
       "art-2",
       "Artículo 2. Secretaría de Estado de Servicios Sociales "
@@ -17613,6 +17649,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-13",
       "Artículo 13. Libro de registro del coral rojo."
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title5",
+      "art-27",
+      "Artículo 27. Modificación de la Ley 1/2004, de 21 de di"
     ]
   ],
   "ferreas": [
@@ -18416,6 +18458,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
     ],
     [
       "BOE-A-2012-15651",
+      "title3",
+      "art-34",
+      "Artículo 34. Recompensas, cruces, medallas y pensiones "
+    ],
+    [
+      "BOE-A-2012-8745",
       "title3",
       "art-34",
       "Artículo 34. Recompensas, cruces, medallas y pensiones "
@@ -21239,6 +21287,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title6",
       "art-77",
       "Artículo 77. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title6",
+      "art-78",
+      "Artículo 78. Coeficientes correctores de aplicación a l"
     ]
   ],
   "fecharla": [
@@ -21753,6 +21807,24 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-41",
       "Artículo 41. Supresión de títulos nobiliarios."
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title7",
+      "art-39",
+      "Artículo 39. Modificación de la retribución de la activ"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title3",
+      "art-5",
+      "Artículo 5. Modificación de la retribución de la activi"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title3",
+      "art-6",
+      "Artículo 6. Retribución de la actividad de transporte d"
     ]
   ],
   "feoga": [
@@ -22867,6 +22939,22 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title5",
       "art-48",
       "Artículo 48. Activos aptos para la inversión."
+    ]
+  ],
+  "fevasa": [
+    [
+      "BOE-A-2012-4442",
+      "title3",
+      "art-5",
+      "Artículo 5. Modificación de la retribución de la activi"
+    ]
+  ],
+  "fesofi": [
+    [
+      "BOE-A-2011-18539",
+      "title1",
+      "art-6",
+      "Artículo 6. Vocales."
     ]
   ]
 };

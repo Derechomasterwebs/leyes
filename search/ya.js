@@ -433,6 +433,12 @@ window.BOE_SEARCH_SHARDS["ya"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
       "Artículo primero. Modificación de la Ley 22/1988, de 28"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
     ]
   ],
   "yacentes": [
@@ -827,6 +833,18 @@ window.BOE_SEARCH_SHARDS["ya"] = {
       "title4",
       "art-18",
       "Artículo 18. Sistemas de ventilación."
+    ],
+    [
+      "BOE-A-2011-19606",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2011-19606",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "yate": [

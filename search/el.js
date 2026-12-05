@@ -6665,6 +6665,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-5",
       "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2012-1034",
+      "title1",
+      "art-9",
+      "Artículo 9. Secretaría General Técnica de Sanidad, Serv"
+    ],
+    [
+      "BOE-A-2011-19534",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "elaboracion": [
@@ -19393,6 +19405,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-105",
+      "Artículo 105. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2012-4091",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-13-1985-de-25-de-may",
+      "Artículo primero. Modificación de la Ley 13/1985, de 25"
+    ],
+    [
+      "BOE-A-2012-4091",
+      "title1",
+      "articulo-septimo-modificacion-de-la-ley-5-2005-de-22-de-abri",
+      "Artículo séptimo. Modificación de la Ley 5/2005, de 22 "
     ]
   ],
   "elaborada": [
@@ -20199,6 +20229,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
     ]
   ],
   "electronicas": [
@@ -25347,6 +25383,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-34",
       "Artículo 34. Colaboración entre administraciones públic"
+    ],
+    [
+      "BOE-A-2012-1674",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación del Real Decreto-ley 9/2009, d"
     ]
   ],
   "elegir": [
@@ -26647,6 +26689,42 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title9",
       "art-135",
       "Artículo 135. Delegación de la función de depósito."
+    ],
+    [
+      "BOE-A-2012-9110",
+      "title3",
+      "art-11",
+      "Artículo 11. Movilidad geográfica."
+    ],
+    [
+      "BOE-A-2012-9110",
+      "title3",
+      "art-12",
+      "Artículo 12. Modificación sustancial de condiciones de "
+    ],
+    [
+      "BOE-A-2012-9110",
+      "title4",
+      "art-18",
+      "Artículo 18. Extinción del contrato de trabajo."
+    ],
+    [
+      "BOE-A-2012-2076",
+      "title3",
+      "art-11",
+      "Artículo 11. Movilidad geográfica."
+    ],
+    [
+      "BOE-A-2012-2076",
+      "title3",
+      "art-12",
+      "Artículo 12. Modificación sustancial de condiciones de "
+    ],
+    [
+      "BOE-A-2012-2076",
+      "title4",
+      "art-18",
+      "Artículo 18. Extinción del contrato de trabajo."
     ]
   ],
   "elegiran": [
@@ -27057,6 +27135,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-42",
       "Artículo 42. Forma de elección."
+    ],
+    [
+      "BOE-A-2012-5338",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 17/2006, de 5 de jun"
     ]
   ],
   "electorales": [
@@ -33027,6 +33111,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-46",
       "Artículo 46. Procedimiento electivo."
+    ],
+    [
+      "BOE-A-2012-5338",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 17/2006, de 5 de jun"
     ]
   ],
   "electronicamente": [
@@ -34225,6 +34315,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2012-9111",
+      "title2",
+      "art-30",
+      "Artículo 30. Forma y contenido mínimo del contrato."
     ]
   ],
   "eluda": [
@@ -36127,6 +36223,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-22",
       "Artículo 22. Comité de Auditoría y Comité de Retribucio"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title1",
+      "art-12",
+      "Artículo 12. Determinación de las unidades electorales "
     ]
   ],
   "els": [
@@ -36251,6 +36353,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-23",
       "Artículo 23. Comunicación y notificación mediante corre"
+    ],
+    [
+      "BOE-A-2012-9111",
+      "title2",
+      "art-30",
+      "Artículo 30. Forma y contenido mínimo del contrato."
     ]
   ],
   "eligen": [
@@ -37877,6 +37985,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "articulo-primero-regimen-excepcional-de-disposicion-de-los-a",
       "Artículo primero. Régimen excepcional de disposición de"
+    ],
+    [
+      "BOE-A-2012-5403",
+      "title4",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 29/2006, de 26 de ju"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
     ]
   ],
   "eleven": [
@@ -38035,6 +38155,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-12",
       "Artículo 12. Valoración de solicitudes y propuesta de r"
+    ],
+    [
+      "BOE-A-2011-18538",
+      "title4",
+      "art-9",
+      "Artículo 9. Funciones del Consejo Rector."
     ]
   ],
   "elegible": [
@@ -39107,6 +39233,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2012-8406",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-3-2009-de-3-de-abril",
+      "Artículo segundo. Modificación de la Ley 3/2009, de 3 d"
     ]
   ],
   "elevado": [
@@ -40095,6 +40227,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-7",
       "Artículo 7. Presentación de documentación."
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title5",
+      "art-31",
+      "Artículo 31. Modificación de la Ley 44/2002, de 22 de n"
     ]
   ],
   "elija": [
@@ -40741,6 +40879,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-14",
       "Artículo 14. Composición."
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title1",
+      "art-1",
+      "Artículo 1. Régimen de incompatibilidades de pensiones "
     ]
   ],
   "elaborarlo": [
@@ -42949,6 +43093,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-66",
       "Artículo 66. Neutralidad tecnológica y de servicios en "
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
     ]
   ],
   "eludan": [
@@ -44157,6 +44307,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2012-5993",
+      "title4",
+      "art-19",
+      "Artículo 19. Adopción de medidas para retornar al cumpl"
     ]
   ],
   "elevando": [
@@ -47221,6 +47377,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del título III de la Ley 34/19"
+    ],
+    [
+      "BOE-A-2012-4441",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificaciones relativas al Impuesto sobre "
+    ],
+    [
+      "BOE-A-2012-4091",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-13-1985-de-25-de-may",
+      "Artículo primero. Modificación de la Ley 13/1985, de 25"
     ]
   ],
   "elegibilidad": [
@@ -47787,6 +47955,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-47",
       "Artículo 47. Duración del mandato y causas del cese."
+    ],
+    [
+      "BOE-A-2012-3394",
+      "title2",
+      "art-3",
+      "Artículo 3. Definición del umbral de exclusión."
     ]
   ],
   "elusion": [
@@ -48485,6 +48659,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title7",
       "art-112",
       "Artículo 112. Fondos de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-119",
+      "Artículo 119. Fondos de Compensación Interterritorial."
     ]
   ],
   "elcano": [
@@ -50461,6 +50641,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title6",
       "art-73",
       "Artículo 73. Tasas."
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title6",
+      "art-61",
+      "Artículo 61. Gravamen complementario a la cuota íntegra"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title6",
+      "art-66",
+      "Artículo 66. Tipo de gravamen en los ejercicios 2012 y "
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title6",
+      "art-73",
+      "Artículo 73. Tasas."
     ]
   ],
   "electromagneticas": [
@@ -50949,6 +51147,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2012-9110",
+      "title5",
+      "art-23",
+      "Artículo 23. De las modalidades procesales."
+    ],
+    [
+      "BOE-A-2012-2076",
+      "title5",
+      "art-23",
+      "Artículo 23. De las modalidades procesales"
     ]
   ],
   "elite": [
@@ -51713,6 +51923,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-11",
       "Artículo 11. Normas técnicas."
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
     ]
   ],
   "elenco": [
@@ -52243,6 +52459,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-44",
       "Artículo 44. Bajas."
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title7",
+      "art-37",
+      "Artículo 37. Establecimiento de medidas en los sistemas"
     ]
   ],
   "eligio": [
@@ -52495,6 +52717,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-79",
       "Artículo 79. Contenido de la prestación."
+    ],
+    [
+      "BOE-A-2012-5403",
+      "title4",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 29/2006, de 26 de ju"
     ]
   ],
   "electrocucion": [
@@ -52679,6 +52907,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "articulo-decimo-modificacion-del-texto-refundido-de-la-ley-d",
       "Artículo décimo. Modificación del texto refundido de la"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title6",
+      "art-61",
+      "Artículo 61. Gravamen complementario a la cuota íntegra"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title6",
+      "art-64",
+      "Artículo 64. Porcentajes de retención o ingreso a cuent"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title6",
+      "art-66",
+      "Artículo 66. Tipo de gravamen en los ejercicios 2012 y "
     ]
   ],
   "elevador": [
@@ -53035,6 +53281,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-121",
       "Artículo 121."
+    ],
+    [
+      "BOE-A-2012-9110",
+      "title5",
+      "art-23",
+      "Artículo 23. De las modalidades procesales."
+    ],
+    [
+      "BOE-A-2012-2076",
+      "title5",
+      "art-23",
+      "Artículo 23. De las modalidades procesales"
     ]
   ],
   "eludida": [

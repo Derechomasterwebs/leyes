@@ -2573,6 +2573,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-48",
       "Artículo 48. Activos aptos para la inversión."
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title4",
+      "art-23",
+      "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
     ]
   ],
   "fuera": [
@@ -22667,6 +22679,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-42",
       "Artículo 42. Deberes de información de las IIC."
+    ],
+    [
+      "BOE-A-2012-9110",
+      "title4",
+      "art-18",
+      "Artículo 18. Extinción del contrato de trabajo."
+    ],
+    [
+      "BOE-A-2012-2076",
+      "title4",
+      "art-18",
+      "Artículo 18. Extinción del contrato de trabajo."
+    ],
+    [
+      "BOE-A-2011-19527",
+      "title2",
+      "art-3",
+      "Artículo 3. Obligaciones de información sobre los acuer"
     ]
   ],
   "fundamentada": [
@@ -22864,6 +22894,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
     ],
     [
       "BOE-A-2012-10867",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2011-19606",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2011-19534",
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
@@ -32287,6 +32329,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2012-4441",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificaciones relativas al Impuesto sobre "
+    ],
+    [
+      "BOE-A-2011-18782",
+      "title1",
+      "articulo-unico-modificacion-del-real-decreto-1199-1999-de-9-",
+      "Artículo único. Modificación del Real Decreto 1199/1999"
     ]
   ],
   "funiculares": [
@@ -33001,6 +33055,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-11",
       "Artículo 11. Comisión Permanente."
+    ],
+    [
+      "BOE-A-2011-18539",
+      "title1",
+      "art-11",
+      "Artículo 11. Funcionamiento."
     ]
   ],
   "fuesen": [
@@ -35797,6 +35857,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-7",
       "Artículo 7. Composición."
+    ],
+    [
+      "BOE-A-2011-18721",
+      "title1",
+      "art-8",
+      "Artículo 8. Secretaría."
     ]
   ],
   "funerario": [
@@ -36299,6 +36365,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2012-1034",
+      "title1",
+      "art-11",
+      "Artículo 11. Dirección General de Salud Pública, Calida"
     ]
   ],
   "funde": [
@@ -37161,6 +37233,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
       "Artículo único. Modificación de la Ley 58/2003, de 17 d"
+    ],
+    [
+      "BOE-A-2011-19527",
+      "title3",
+      "art-9",
+      "Artículo 9. Instrucción del procedimiento y confidencia"
     ]
   ],
   "fundamente": [
@@ -37887,6 +37965,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-46",
       "Artículo 46. Consecuencias de la fusión."
+    ],
+    [
+      "BOE-A-2012-5993",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificaciones estructurales de entidades d"
     ]
   ],
   "fundados": [
@@ -38741,6 +38825,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title11",
       "art-49",
       "Artículo 49. Condicionamientos generales para los usos "
+    ],
+    [
+      "BOE-A-2012-5993",
+      "title1",
+      "art-5",
+      "Artículo 5. Registros del Banco de España."
+    ],
+    [
+      "BOE-A-2012-5403",
+      "title5",
+      "art-10",
+      "Artículo 10. Modificación de la Ley 55/2003, de 16 de d"
+    ],
+    [
+      "BOE-A-2012-4091",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-24-1988-de-28-de-jul",
+      "Artículo tercero. Modificación de la Ley 24/1988, de 28"
     ]
   ],
   "funcionalidad": [
@@ -39421,6 +39523,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2011-19534",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "fundamentara": [
@@ -40007,6 +40121,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "art-78",
       "Artículo 78. Tipos impositivos."
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title4",
+      "art-23",
+      "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
     ]
   ],
   "fueros": [
@@ -41379,6 +41499,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-8",
       "Artículo 8. Seguimiento y control de la prestación econ"
+    ],
+    [
+      "BOE-A-2011-18539",
+      "title2",
+      "art-15",
+      "Artículo 15. Solicitudes de emisiones."
     ]
   ],
   "fundamentadas": [
@@ -42391,6 +42517,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-3",
       "Artículo 3. Fines de la Organización Colegial Veterinar"
+    ],
+    [
+      "BOE-A-2012-3164",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "fundarse": [
@@ -42783,6 +42915,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "art-122",
       "Artículo 122. Actuación de las SGIIC autorizadas en Esp"
+    ],
+    [
+      "BOE-A-2012-9110",
+      "title5",
+      "art-23",
+      "Artículo 23. De las modalidades procesales."
+    ],
+    [
+      "BOE-A-2012-2076",
+      "title5",
+      "art-23",
+      "Artículo 23. De las modalidades procesales"
     ]
   ],
   "funcionado": [
@@ -42803,6 +42947,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title8",
       "art-10-7",
       "Artículo 10. Obligaciones de las usuarias y usuarios."
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title3",
+      "art-14",
+      "Artículo 14. Retribución de almacenamientos subterráneo"
     ]
   ],
   "fundamentado": [
@@ -43309,6 +43459,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
     ]
   ],
   "funerarias": [
@@ -44819,6 +44975,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title7",
       "art-94",
       "Artículo 94. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-89",
+      "Artículo 89. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-97",
+      "Artículo 97. Cesión de la recaudación líquida por Impue"
     ]
   ],
   "fueloleo": [
@@ -45249,6 +45417,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-5",
       "Artículo 5. Procedimiento de cancelación."
+    ],
+    [
+      "BOE-A-2012-5993",
+      "title2",
+      "art-12",
+      "Artículo 12. Solicitud del ejercicio de derecho de esta"
     ]
   ],
   "funerarios": [
@@ -46803,6 +46977,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-61",
       "Artículo 61. Fusión y escisión."
+    ],
+    [
+      "BOE-A-2011-19527",
+      "title4",
+      "art-18",
+      "Artículo 18. Transferencia de derechos de tráfico."
     ]
   ],
   "fuga": [
@@ -47253,6 +47433,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-7",
       "Artículo 7. Representación de las personas o entidades "
+    ],
+    [
+      "BOE-A-2012-1674",
+      "title3",
+      "art-4",
+      "Artículo 4. Modificación del Real Decreto-ley 11/2010, "
     ]
   ],
   "futbolisticas": [
@@ -47353,6 +47539,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-4",
       "Artículo 4. Aprobación de los planes de gestión."
+    ],
+    [
+      "BOE-A-2012-8406",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-3-2009-de-3-de-abril",
+      "Artículo segundo. Modificación de la Ley 3/2009, de 3 d"
     ]
   ],
   "funcione": [
@@ -47457,6 +47649,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
     ]
   ],
   "fusiona": [

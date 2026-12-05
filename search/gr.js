@@ -9075,6 +9075,30 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title9",
       "art-33",
       "Artículo 33. Infracciones."
+    ],
+    [
+      "BOE-A-2012-9110",
+      "title1",
+      "art-1",
+      "Artículo 1. Intermediación laboral."
+    ],
+    [
+      "BOE-A-2012-2076",
+      "title1",
+      "art-1",
+      "Artículo 1. Intermediación laboral."
+    ],
+    [
+      "BOE-A-2012-1034",
+      "title1",
+      "art-12",
+      "Artículo 12. Dirección General de Cartera Básica de Ser"
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title3",
+      "art-30",
+      "Artículo 30. Gratuidad de la donación y utilización de "
     ]
   ],
   "gratuita": [
@@ -10785,6 +10809,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-17",
       "Artículo 17. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title3",
+      "art-22",
+      "Artículo 22. Modificación de la Ley 39/2006, de 14 de d"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title2",
+      "art-17",
+      "Artículo 17. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2012-3394",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación del texto refundido de la Ley "
     ]
   ],
   "grafica": [
@@ -11639,6 +11681,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-7",
       "Artículo 7. Convalidaciones y exenciones."
+    ],
+    [
+      "BOE-A-2012-9111",
+      "title2",
+      "art-26",
+      "Artículo 26. Escritura reguladora."
+    ],
+    [
+      "BOE-A-2011-19207",
+      "title8",
+      "art-18",
+      "Artículo 18. Promoción de la cultura europea."
     ]
   ],
   "grosor": [
@@ -14827,6 +14881,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title9",
       "art-33",
       "Artículo 33. Infracciones."
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title1",
+      "art-2",
+      "Artículo 2. Paga extraordinaria del mes de diciembre de"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title1",
+      "art-6",
+      "Artículo 6. Aplicación del artículo 31 del Estatuto de "
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title3",
+      "art-28",
+      "Artículo 28. Retribuciones del personal de las Fuerzas "
     ]
   ],
   "gratificaciones": [
@@ -15570,6 +15642,30 @@ window.BOE_SEARCH_SHARDS["gr"] = {
     ],
     [
       "BOE-A-2012-15651",
+      "title3",
+      "art-30",
+      "Artículo 30. Retribuciones del personal del Cuerpo Naci"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title3",
+      "art-26",
+      "Artículo 26. Retribuciones de los funcionarios del Esta"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title3",
+      "art-28",
+      "Artículo 28. Retribuciones del personal de las Fuerzas "
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title3",
+      "art-29",
+      "Artículo 29. Retribuciones del personal del Cuerpo de l"
+    ],
+    [
+      "BOE-A-2012-8745",
       "title3",
       "art-30",
       "Artículo 30. Retribuciones del personal del Cuerpo Naci"
@@ -21821,6 +21917,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-12",
       "Artículo 12. Atención de las consultas."
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title3",
+      "art-30",
+      "Artículo 30. Gratuidad de la donación y utilización de "
     ]
   ],
   "graficos": [
@@ -22461,6 +22563,30 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-68",
       "Artículo 68. Exención de los servicios prestados por la"
+    ],
+    [
+      "BOE-A-2012-8406",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-3-2009-de-3-de-abril",
+      "Artículo segundo. Modificación de la Ley 3/2009, de 3 d"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 54/1997, de 27 de no"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 34/2002, de 11 de ju"
     ]
   ],
   "gramos": [
@@ -23793,6 +23919,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-19-1994-de-6-de-julio-",
       "Artículo único. Modificación de la Ley 19/1994, de 6 de"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title4",
+      "art-23",
+      "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
     ]
   ],
   "gravados": [
@@ -24395,6 +24527,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title4",
+      "art-24",
+      "Artículo 24. Modificación de la Ley 38/1992, de 28 de d"
+    ],
+    [
+      "BOE-A-2012-9111",
+      "title2",
+      "art-26",
+      "Artículo 26. Escritura reguladora."
+    ],
+    [
+      "BOE-A-2012-4441",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificaciones relativas al Impuesto sobre "
     ]
   ],
   "grasas": [
@@ -25687,6 +25837,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2012-9111",
+      "title2",
+      "art-31",
+      "Artículo 31. Formalización notarial y publicidad regist"
     ]
   ],
   "graven": [
@@ -26175,6 +26331,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-81",
       "Artículo 81. Cálculo del valor liquidativo."
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title4",
+      "art-23",
+      "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
     ]
   ],
   "granalla": [
@@ -26611,6 +26773,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-6",
       "Artículo 6. Modificación de la Ley 20/1991, de 7 de jun"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title4",
+      "art-24",
+      "Artículo 24. Modificación de la Ley 38/1992, de 28 de d"
+    ],
+    [
+      "BOE-A-2012-4441",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificaciones relativas al Impuesto sobre "
     ]
   ],
   "grandeza": [
@@ -26742,6 +26916,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
     ],
     [
       "BOE-A-2012-15651",
+      "title6",
+      "art-70",
+      "Artículo 70. Escala por transmisiones y rehabilitacione"
+    ],
+    [
+      "BOE-A-2012-8745",
       "title6",
       "art-70",
       "Artículo 70. Escala por transmisiones y rehabilitacione"
@@ -27891,6 +28071,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-84",
       "Artículo 84. Gravamen de rentas irregulares."
+    ],
+    [
+      "BOE-A-2012-9111",
+      "title2",
+      "art-23",
+      "Artículo 23. Ámbitos objetivo y subjetivo."
     ]
   ],
   "grandezas": [
@@ -28034,6 +28220,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
     ],
     [
       "BOE-A-2012-15651",
+      "title6",
+      "art-70",
+      "Artículo 70. Escala por transmisiones y rehabilitacione"
+    ],
+    [
+      "BOE-A-2012-8745",
       "title6",
       "art-70",
       "Artículo 70. Escala por transmisiones y rehabilitacione"
@@ -28447,6 +28639,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-122",
       "Artículo 122. Régimen jurídico de los privilegios marít"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title6",
+      "art-65",
+      "Artículo 65. Rentas exentas."
     ]
   ],
   "grad": [
@@ -31797,6 +31995,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-5",
       "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2011-19606",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2011-19534",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
     ]
   ],
   "grafes": [
@@ -31885,6 +32095,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-61",
       "Artículo 61. Tipos impositivos. Equipos médicos, aparat"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title4",
+      "art-23",
+      "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
     ]
   ],
   "gravasen": [

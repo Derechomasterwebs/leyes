@@ -6421,6 +6421,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title7",
       "art-86",
       "Artículo 86. Recursos económicos extraordinarios de los"
+    ],
+    [
+      "BOE-A-2012-1674",
+      "title3",
+      "art-4",
+      "Artículo 4. Modificación del Real Decreto-ley 11/2010, "
     ]
   ],
   "becas": [
@@ -7877,6 +7883,24 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title5",
       "art-50",
       "Artículo 50. Acciones formativas vinculadas a los benef"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title6",
+      "art-61",
+      "Artículo 61. Gravamen complementario a la cuota íntegra"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2011-18538",
+      "title3",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "bebidas": [
@@ -8961,6 +8985,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-9",
       "Artículo 9. Modificación de la Ley 20/2007, de 11 de ju"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title4",
+      "art-23",
+      "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
     ]
   ],
   "beneficiarse": [
@@ -10291,6 +10321,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2012-3394",
+      "title2",
+      "art-7",
+      "Artículo 7. Consecuencias de la aplicación indebida por"
     ]
   ],
   "beneficencia": [
@@ -10661,6 +10697,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-22-2011-de-28-de-jul",
       "Artículo tercero. Modificación de la Ley 22/2011, de 28"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title4",
+      "art-23",
+      "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
     ]
   ],
   "belico": [
@@ -13833,6 +13875,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title5",
       "art-25",
       "Artículo 25. Condiciones que debe cumplir la prueba de "
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title6",
+      "art-34",
+      "Artículo 34. Modificación de la Ley 21/2003, de 7 de ju"
     ]
   ],
   "beneficiaros": [

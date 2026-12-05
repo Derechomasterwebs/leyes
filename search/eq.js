@@ -4323,6 +4323,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title10",
       "art-144",
       "Artículo 144. Conflictos de interés."
+    ],
+    [
+      "BOE-A-2012-5989",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del texto refundido de l"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
     ]
   ],
   "equivalencia": [
@@ -5533,6 +5545,24 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title8",
       "art-58",
       "Artículo 58. Cooperación y coordinación con otras autor"
+    ],
+    [
+      "BOE-A-2012-4091",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-legislativo-1",
+      "Artículo segundo. Modificación del Real Decreto Legisla"
+    ],
+    [
+      "BOE-A-2012-4091",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-24-1988-de-28-de-jul",
+      "Artículo tercero. Modificación de la Ley 24/1988, de 28"
+    ],
+    [
+      "BOE-A-2012-1674",
+      "title4",
+      "art-5",
+      "Artículo 5. Remuneraciones en las entidades que reciban"
     ]
   ],
   "equidad": [
@@ -6467,6 +6497,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-69",
       "Artículo 69. Creación de un sistema nacional de obligac"
+    ],
+    [
+      "BOE-A-2012-9110",
+      "title4",
+      "art-18",
+      "Artículo 18. Extinción del contrato de trabajo."
+    ],
+    [
+      "BOE-A-2012-2076",
+      "title4",
+      "art-18",
+      "Artículo 18. Extinción del contrato de trabajo."
     ]
   ],
   "equivalgan": [
@@ -7929,6 +7971,30 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-17",
       "Artículo 17. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2012-9110",
+      "title3",
+      "art-8",
+      "Artículo 8. Clasificación profesional."
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title2",
+      "art-17",
+      "Artículo 17. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2012-2076",
+      "title3",
+      "art-8",
+      "Artículo 8. Clasificación profesional."
     ]
   ],
   "equivalentes": [
@@ -9073,6 +9139,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
       "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2012-4091",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-26-1988-de-29-de-juli",
+      "Artículo cuarto. Modificación de la Ley 26/1988, de 29 "
     ]
   ],
   "equipajes": [
@@ -9561,6 +9633,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title4",
+      "art-23",
+      "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
     ]
   ],
   "equipamiento": [
@@ -10801,6 +10879,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-10",
       "Artículo 10. Publicidad de las restricciones operativas"
+    ],
+    [
+      "BOE-A-2012-9112",
+      "title4",
+      "art-21",
+      "Artículo 21. Desarrollo de las actuaciones de mediación"
     ]
   ],
   "equilibrio": [
@@ -12073,6 +12157,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title5",
       "art-48",
       "Artículo 48. Activos aptos para la inversión."
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title4",
+      "art-45",
+      "Artículo 45. Reconocimiento de complementos para mínimo"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title4",
+      "art-46",
+      "Artículo 46. Reconocimiento de los complementos para mí"
     ]
   ],
   "equitativo": [
@@ -13413,6 +13509,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-22",
       "Artículo 22. Bases y coordinación de la planificación g"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title3",
+      "art-22",
+      "Artículo 22. Bases y coordinación de la planificación g"
+    ],
+    [
+      "BOE-A-2012-5403",
+      "title5",
+      "art-10",
+      "Artículo 10. Modificación de la Ley 55/2003, de 16 de d"
     ]
   ],
   "equiparable": [
@@ -14161,6 +14269,30 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-15",
       "Artículo 15. Correspondencia de los módulos profesional"
+    ],
+    [
+      "BOE-A-2011-19606",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2011-19606",
+      "title4",
+      "art-15",
+      "Artículo 15. Convalidaciones y exenciones."
+    ],
+    [
+      "BOE-A-2011-19534",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2011-19534",
+      "title4",
+      "art-15",
+      "Artículo 15. Convalidaciones y exenciones."
     ]
   ],
   "equilibrar": [
@@ -15803,6 +15935,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 3/2013, de 4 de juni"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
     ]
   ],
   "equitativas": [
@@ -16009,6 +16147,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title6",
       "art-18",
       "Artículo 18. Contratos necesarios para el suministro de"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
     ]
   ],
   "equivaldria": [
@@ -16055,6 +16199,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-12-bis",
       "Artículo 12 bis. Pactos sobre actividades promocionales"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
     ]
   ],
   "equivoco": [
@@ -16437,6 +16587,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-115",
+      "Artículo 115. Liquidación definitiva de los recursos de"
     ]
   ],
   "equiparaciones": [
@@ -16992,6 +17148,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
     ],
     [
       "BOE-A-2012-10867",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2011-19606",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2011-19534",
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."

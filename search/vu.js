@@ -3443,6 +3443,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title3",
       "art-18",
       "Artículo 18. Contenido mínimo del plan de asistencia a "
+    ],
+    [
+      "BOE-A-2011-19527",
+      "title4",
+      "art-16",
+      "Artículo 16. Revocación."
     ]
   ],
   "vuelo": [
@@ -4871,6 +4877,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title10",
       "art-17",
       "Artículo 17. Modificación de la Ley 20/1991, de 7 de ju"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title6",
+      "art-68",
+      "Artículo 68. Servicios de restauración y catering."
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-105",
+      "Artículo 105. Subvenciones a las Entidades locales por "
     ]
   ],
   "vulnerabilidad": [
@@ -6815,6 +6833,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title1",
       "art-7",
       "Artículo 7. Fases y situaciones de emergencia."
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 54/1997, de 27 de no"
     ]
   ],
   "vui": [
@@ -7239,6 +7263,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2012-9110",
+      "title5",
+      "art-23",
+      "Artículo 23. De las modalidades procesales."
     ]
   ],
   "vuelto": [

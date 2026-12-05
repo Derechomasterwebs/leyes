@@ -13039,6 +13039,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title6",
       "art-113",
       "Artículo 113. Participaciones significativas."
+    ],
+    [
+      "BOE-A-2012-5993",
+      "title1",
+      "art-2",
+      "Artículo 2. Solicitudes de autorización."
     ]
   ],
   "notorio": [
@@ -13673,6 +13679,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-48",
       "Artículo 48. Activos aptos para la inversión."
+    ],
+    [
+      "BOE-A-2012-4440",
+      "title4",
+      "art-8",
+      "Artículo 8. Edificación forzosa."
+    ],
+    [
+      "BOE-A-2012-4440",
+      "title4",
+      "art-9",
+      "Artículo 9. Condición de agente edificador de SEPES en "
     ]
   ],
   "notificado": [
@@ -26349,6 +26367,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-8",
       "Artículo 8. Jornada."
+    ],
+    [
+      "BOE-A-2012-9110",
+      "title1",
+      "art-2",
+      "Artículo 2. Formación profesional."
+    ],
+    [
+      "BOE-A-2012-2076",
+      "title1",
+      "art-2",
+      "Artículo 2. Formación profesional."
     ]
   ],
   "noventa": [
@@ -27783,6 +27813,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-27",
       "Artículo 27. Reglas de rumbo y gobierno y navegación en"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title3",
+      "art-22",
+      "Artículo 22. Modificación de la Ley 39/2006, de 14 de d"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title4",
+      "art-23",
+      "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
     ]
   ],
   "normalmente": [
@@ -28625,6 +28667,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title11",
       "art-46",
       "Artículo 46. Ámbitos distintos de la producción primari"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
     ]
   ],
   "notificadas": [
@@ -30222,6 +30270,30 @@ window.BOE_SEARCH_SHARDS["no"] = {
     ],
     [
       "BOE-A-2012-10863",
+      "title2",
+      "art-2",
+      "Artículo 2. Identificación."
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title8",
+      "art-120",
+      "Artículo 120. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2011-19606",
+      "title2",
+      "art-2",
+      "Artículo 2. Identificación."
+    ],
+    [
+      "BOE-A-2011-19606",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2011-19534",
       "title2",
       "art-2",
       "Artículo 2. Identificación."
@@ -32993,6 +33065,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-14",
       "Artículo 14. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2012-9110",
+      "title3",
+      "art-14",
+      "Artículo 14. Negociación colectiva."
+    ],
+    [
+      "BOE-A-2012-2076",
+      "title3",
+      "art-14",
+      "Artículo 14. Negociación colectiva."
     ]
   ],
   "notificaciones": [
@@ -34461,6 +34545,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-33",
       "Artículo 33. Prohibición de ingresos atípicos."
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title3",
+      "art-33",
+      "Artículo 33. Prohibición de ingresos atípicos."
     ]
   ],
   "nombraran": [
@@ -35293,6 +35383,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title7",
       "art-104",
       "Artículo 104. Otras compensaciones y subvenciones a las"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title1",
+      "art-10",
+      "Artículo 10. Créditos vinculantes."
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-107",
+      "Artículo 107. Otras compensaciones y subvenciones a las"
     ]
   ],
   "nomenclatura": [
@@ -37575,6 +37677,30 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-6",
       "Artículo 6. Funciones."
+    ],
+    [
+      "BOE-A-2012-9111",
+      "title2",
+      "art-30",
+      "Artículo 30. Forma y contenido mínimo del contrato."
+    ],
+    [
+      "BOE-A-2012-4440",
+      "title4",
+      "art-10",
+      "Artículo 10. Procedimiento para la atribución de actuac"
+    ],
+    [
+      "BOE-A-2012-3394",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2012-3394",
+      "title3",
+      "art-11",
+      "Artículo 11. Bonificación de derechos arancelarios"
     ]
   ],
   "nombrarle": [
@@ -40823,6 +40949,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title6",
       "art-97",
       "Artículo 97. Régimen de la representación."
+    ],
+    [
+      "BOE-A-2012-5993",
+      "title1",
+      "art-2",
+      "Artículo 2. Solicitudes de autorización."
     ]
   ],
   "notablemente": [
@@ -42245,6 +42377,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-55",
       "Artículo 55. Autorización de la IIC subordinada."
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title4",
+      "art-23",
+      "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
     ]
   ],
   "normalizadas": [
@@ -42517,6 +42655,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title8",
       "art-113",
       "Artículo 113. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title8",
+      "art-120",
+      "Artículo 120. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "nominados": [
@@ -43595,6 +43739,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-3",
       "Artículo 3. Tensiones nominales. Clasificación de las i"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title3",
+      "art-14",
+      "Artículo 14. Retribución de almacenamientos subterráneo"
     ]
   ],
   "notificados": [
@@ -44709,6 +44859,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title9",
       "art-16",
       "Artículo 16. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2012-8406",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
     ]
   ],
   "norte": [
@@ -46815,6 +46977,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "articulo-noveno-modificacion-de-la-disposicion-adicional-sex",
       "Artículo noveno. Modificación de la disposición adicion"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title5",
+      "art-31",
+      "Artículo 31. Modificación de la Ley 44/2002, de 22 de n"
+    ],
+    [
+      "BOE-A-2011-18914",
+      "title1",
+      "art-5",
+      "Artículo 5. Subsidio por incapacidad temporal."
     ]
   ],
   "nonies": [
@@ -47197,6 +47371,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-4",
       "Artículo 4. Aportación de documentación a los efectos p"
+    ],
+    [
+      "BOE-A-2012-4440",
+      "title3",
+      "art-6",
+      "Artículo 6. Obligaciones de suministro de información."
     ]
   ],
   "notoria": [
@@ -47789,6 +47969,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-34",
       "Artículo 34. Gerente."
+    ],
+    [
+      "BOE-A-2011-18539",
+      "title1",
+      "art-6",
+      "Artículo 6. Vocales."
     ]
   ],
   "nombradas": [
@@ -48403,6 +48589,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-14",
       "Artículo 14. Composición y organización."
+    ],
+    [
+      "BOE-A-2011-18721",
+      "title1",
+      "art-7",
+      "Artículo 7. Vocalías."
+    ],
+    [
+      "BOE-A-2011-18538",
+      "title4",
+      "art-11",
+      "Artículo 11. Direcciones Generales."
     ]
   ],
   "noticias": [
@@ -48783,6 +48981,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title9",
       "art-449",
       "Artículo 449. Casos de abandono."
+    ],
+    [
+      "BOE-A-2012-5403",
+      "title4",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 29/2006, de 26 de ju"
+    ],
+    [
+      "BOE-A-2011-19207",
+      "title5",
+      "art-13",
+      "Artículo 13. Programas en los que no se admite el patro"
     ]
   ],
   "nombro": [
@@ -49723,6 +49933,36 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito subjetivo a la obligación de asegura"
+    ],
+    [
+      "BOE-A-2011-18721",
+      "title1",
+      "art-6",
+      "Artículo 6. Vicepresidencias."
+    ],
+    [
+      "BOE-A-2011-18721",
+      "title1",
+      "art-7",
+      "Artículo 7. Vocalías."
+    ],
+    [
+      "BOE-A-2011-18721",
+      "title1",
+      "art-8",
+      "Artículo 8. Secretaría."
+    ],
+    [
+      "BOE-A-2011-18538",
+      "title4",
+      "art-10",
+      "Artículo 10. Consejería delegada."
+    ],
+    [
+      "BOE-A-2011-18538",
+      "title4",
+      "art-12",
+      "Artículo 12. Consejo de Orientación Estratégica."
     ]
   ],
   "nombrarlos": [
@@ -50247,6 +50487,36 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-22",
       "Artículo 22. Bases y coordinación de la planificación g"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title1",
+      "art-2",
+      "Artículo 2. Paga extraordinaria del mes de diciembre de"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title1",
+      "art-3",
+      "Artículo 3. Paga extraordinaria y adicional o equivalen"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title1",
+      "art-4",
+      "Artículo 4. Paga extraordinaria del mes de diciembre de"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title3",
+      "art-22",
+      "Artículo 22. Bases y coordinación de la planificación g"
+    ],
+    [
+      "BOE-A-2012-3394",
+      "title2",
+      "art-3",
+      "Artículo 3. Definición del umbral de exclusión."
     ]
   ],
   "notificandolo": [
@@ -50447,6 +50717,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-32",
       "Artículo 32. Tramitación."
+    ],
+    [
+      "BOE-A-2012-9111",
+      "title1",
+      "art-14",
+      "Artículo 14. Disposiciones específicas para los contrat"
     ]
   ],
   "nomenclator": [
@@ -50587,6 +50863,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-7",
       "Artículo 7. Funciones de la Comisión Permanente de Farm"
+    ],
+    [
+      "BOE-A-2012-5403",
+      "title4",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 29/2006, de 26 de ju"
     ]
   ],
   "notificando": [
@@ -51071,6 +51353,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-4",
       "Artículo 4. Procedimiento para la suscripción del conve"
+    ],
+    [
+      "BOE-A-2012-5993",
+      "title1",
+      "art-1",
+      "Artículo 1. Régimen de autorización y registro de las e"
     ]
   ],
   "nocivos": [
@@ -51565,6 +51853,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title11",
       "art-50",
       "Artículo 50. Condicionamientos específicos para los ámb"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
     ]
   ],
   "notifica": [
@@ -52139,6 +52433,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-22-2011-de-28-de-jul",
       "Artículo tercero. Modificación de la Ley 22/2011, de 28"
+    ],
+    [
+      "BOE-A-2012-5989",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-22-2011-de-28-de-jul",
+      "Artículo tercero. Modificación de la Ley 22/2011, de 28"
+    ],
+    [
+      "BOE-A-2012-4091",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-24-1988-de-28-de-jul",
+      "Artículo tercero. Modificación de la Ley 24/1988, de 28"
     ]
   ],
   "noalcanzara": [
@@ -52515,6 +52821,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title8",
       "art-67",
       "Artículo 67. Condiciones aplicables a las operaciones f"
+    ],
+    [
+      "BOE-A-2012-3394",
+      "title2",
+      "art-5",
+      "Artículo 5. Sujeción al Código de Buenas Prácticas."
+    ],
+    [
+      "BOE-A-2012-3394",
+      "title3",
+      "art-11",
+      "Artículo 11. Bonificación de derechos arancelarios"
     ]
   ],
   "notoriedad": [
@@ -52789,6 +53107,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title6",
       "art-70",
       "Artículo 70. Escala por transmisiones y rehabilitacione"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title6",
+      "art-70",
+      "Artículo 70. Escala por transmisiones y rehabilitacione"
     ]
   ],
   "novaciones": [
@@ -52857,6 +53181,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-13",
       "Artículo 13. Formalización en escritura pública."
+    ],
+    [
+      "BOE-A-2012-3394",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2012-3394",
+      "title3",
+      "art-11",
+      "Artículo 11. Bonificación de derechos arancelarios"
     ]
   ],
   "nomina": [
@@ -53183,6 +53519,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-17",
       "Artículo 17. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title1",
+      "art-2",
+      "Artículo 2. Paga extraordinaria del mes de diciembre de"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title2",
+      "art-17",
+      "Artículo 17. Módulo económico de distribución de fondos"
     ]
   ],
   "notifico": [
@@ -53499,6 +53847,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
       "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2012-9111",
+      "title2",
+      "art-27",
+      "Artículo 27. Inscripción del régimen y su modificación."
     ]
   ],
   "notificase": [
@@ -54635,6 +54989,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-1",
       "Artículo 1. El Cachucho como Área Marina Protegida, Zon"
+    ],
+    [
+      "BOE-A-2011-19209",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos de la RAMPE."
     ]
   ],
   "nocturna": [
@@ -55481,6 +55841,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title8",
       "art-113",
       "Artículo 113. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title8",
+      "art-120",
+      "Artículo 120. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "noia": [
@@ -56735,6 +57101,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "articulo-sexto",
       "Artículo sexto."
+    ],
+    [
+      "BOE-A-2012-9111",
+      "title2",
+      "art-30",
+      "Artículo 30. Forma y contenido mínimo del contrato."
     ]
   ],
   "nombrandosele": [
@@ -57085,6 +57457,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-8",
       "Artículo 8. Modificación del Real Decreto-ley 6/2012, d"
+    ],
+    [
+      "BOE-A-2012-3394",
+      "title2",
+      "art-5",
+      "Artículo 5. Sujeción al Código de Buenas Prácticas."
     ]
   ],
   "nominen": [
@@ -57237,6 +57615,14 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ]
+  ],
+  "notificaron": [
+    [
+      "BOE-A-2012-8406",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-3-2009-de-3-de-abril",
+      "Artículo segundo. Modificación de la Ley 3/2009, de 3 d"
     ]
   ]
 };

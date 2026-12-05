@@ -14271,6 +14271,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title6",
       "art-65",
       "Artículo 65. Solicitudes de colegiación."
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title8",
+      "art-120",
+      "Artículo 120. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "tituladas": [
@@ -15567,6 +15573,30 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title1",
+      "art-10",
+      "Artículo 10. Créditos vinculantes."
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title1",
+      "art-11",
+      "Artículo 11. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-2011-18782",
+      "title1",
+      "articulo-unico-modificacion-del-real-decreto-1199-1999-de-9-",
+      "Artículo único. Modificación del Real Decreto 1199/1999"
+    ],
+    [
+      "BOE-A-2011-18539",
+      "title1",
+      "art-6",
+      "Artículo 6. Vocales."
     ]
   ],
   "tiendas": [
@@ -15791,6 +15821,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-72",
       "Artículo 72. Usos prohibidos de estacionamiento, circul"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title5",
+      "art-27",
+      "Artículo 27. Modificación de la Ley 1/2004, de 21 de di"
+    ],
+    [
+      "BOE-A-2011-18782",
+      "title1",
+      "articulo-unico-modificacion-del-real-decreto-1199-1999-de-9-",
+      "Artículo único. Modificación del Real Decreto 1199/1999"
     ]
   ],
   "tiendan": [
@@ -16039,6 +16081,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-32",
       "Artículo 32. Régimen de las tarifas aeroportuarias."
+    ],
+    [
+      "BOE-A-2012-9111",
+      "title2",
+      "art-33",
+      "Artículo 33. Facultades del titular de derechos de apro"
     ]
   ],
   "ticu": [
@@ -18095,6 +18143,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2011-19534",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "tipifique": [
@@ -18827,6 +18881,42 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-73",
       "Artículo 73. Disposiciones especiales de las IIC de inv"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title5",
+      "art-29",
+      "Artículo 29. Modificación de la Ley 10/1970, de 4 de ju"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title5",
+      "art-31",
+      "Artículo 31. Modificación de la Ley 44/2002, de 22 de n"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title7",
+      "art-41",
+      "Artículo 41. Modificación del Real Decreto 437/2010, de"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title7",
+      "art-42",
+      "Artículo 42. Tipo de interés definitivo a aplicar a efe"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title5",
+      "art-52",
+      "Artículo 52. Importe de los Avales del Estado."
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title5",
+      "art-53",
+      "Artículo 53. Avales para garantizar valores de renta fi"
     ]
   ],
   "timbrados": [
@@ -19779,6 +19869,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-17",
       "Artículo 17. Recogida, transporte e identificación."
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title4",
+      "art-23",
+      "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
     ]
   ],
   "tirada": [
@@ -19823,6 +19919,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title14",
       "art-56",
       "Artículo 56. Disolución del Colegio."
+    ],
+    [
+      "BOE-A-2011-18539",
+      "title2",
+      "art-17",
+      "Artículo 17. Autorización de emisiones."
+    ],
+    [
+      "BOE-A-2011-18539",
+      "title2",
+      "art-18",
+      "Artículo 18. Diseño y fabricación de emisiones."
     ]
   ],
   "tiradas": [
@@ -21423,6 +21531,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-23",
       "Artículo 23. Publicación de la resolución."
+    ],
+    [
+      "BOE-A-2012-9111",
+      "title1",
+      "art-11",
+      "Artículo 11. Forma y contenido del contrato."
     ]
   ],
   "tipograficos": [
@@ -22711,6 +22825,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-41",
       "Artículo 41. Objetivos obligatorios mínimos de venta o "
+    ],
+    [
+      "BOE-A-2012-3394",
+      "title2",
+      "art-3",
+      "Artículo 3. Definición del umbral de exclusión."
     ]
   ],
   "tireostatico": [
@@ -23435,6 +23555,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-55",
       "Artículo 55. Avales para garantizar valores de renta fi"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title5",
+      "art-53",
+      "Artículo 53. Avales para garantizar valores de renta fi"
     ]
   ],
   "tintes": [
@@ -23849,6 +23975,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-6",
       "Artículo 6. Unidades mínimas de cultivo agroambiental."
+    ],
+    [
+      "BOE-A-2011-19606",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "tiva": [

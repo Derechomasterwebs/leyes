@@ -1697,6 +1697,12 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
       "Artículo primero. Modificación de la Ley 22/1988, de 28"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
     ]
   ],
   "isla": [
@@ -2575,6 +2581,12 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-19-1994-de-6-de-julio-",
       "Artículo único. Modificación de la Ley 19/1994, de 6 de"
+    ],
+    [
+      "BOE-A-2011-19206",
+      "title1",
+      "art-4",
+      "Artículo 4. Funcionamiento del intercambio de energía e"
     ]
   ],
   "islenos": [
@@ -3349,6 +3361,12 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title8",
       "art-114",
       "Artículo 114. Cotización a las Mutualidades Generales d"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title8",
+      "art-121",
+      "Artículo 121. Cotización a derechos pasivos y a las Mut"
     ]
   ],
   "isciii": [
@@ -4409,6 +4427,14 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ]
+  ],
+  "isotermia": [
+    [
+      "BOE-A-2012-7655",
+      "title1",
+      "art-3",
+      "Artículo 3. Características de los vehículos."
     ]
   ]
 };

@@ -7013,6 +7013,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-60",
       "Artículo 60. Responsabilidad del proveedor de servicios"
+    ],
+    [
+      "BOE-A-2012-5993",
+      "title1",
+      "art-2",
+      "Artículo 2. Solicitudes de autorización."
     ]
   ],
   "radiquen": [
@@ -10415,6 +10421,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-49",
       "Artículo 49. Inversión en valores no cotizados."
+    ],
+    [
+      "BOE-A-2011-19597",
+      "title1",
+      "art-5",
+      "Artículo 5. Relaciones directas entre titulaciones."
     ]
   ],
   "razonable": [
@@ -12673,6 +12685,30 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2012-5403",
+      "title4",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 29/2006, de 26 de ju"
+    ],
+    [
+      "BOE-A-2012-1674",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación del Real Decreto-ley 9/2009, d"
+    ],
+    [
+      "BOE-A-2012-1034",
+      "title1",
+      "art-7",
+      "Artículo 7. La Delegación del Gobierno para el Plan Nac"
+    ],
+    [
+      "BOE-A-2012-1034",
+      "title1",
+      "art-8",
+      "Artículo 8. Subsecretaría de Sanidad, Servicios Sociale"
     ]
   ],
   "razonada": [
@@ -16445,6 +16481,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-13",
       "Artículo 13. Titulación habilitante."
+    ],
+    [
+      "BOE-A-2012-1679",
+      "title1",
+      "art-13",
+      "Artículo 13. Régimen de funcionamiento del Comité Consu"
     ]
   ],
   "ratificado": [
@@ -16723,6 +16765,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-26",
       "Artículo 26. Funciones del Secretario General."
+    ],
+    [
+      "BOE-A-2012-1679",
+      "title1",
+      "art-13",
+      "Artículo 13. Régimen de funcionamiento del Comité Consu"
     ]
   ],
   "ratificar": [
@@ -17953,6 +18001,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-74",
       "Artículo 74. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
     ]
   ],
   "radio": [
@@ -19361,6 +19415,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-50",
       "Artículo 50. Diversificación del riesgo."
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title1",
+      "art-12",
+      "Artículo 12. Determinación de las unidades electorales "
+    ],
+    [
+      "BOE-A-2012-5993",
+      "title2",
+      "art-11",
+      "Artículo 11. Actuación en España de entidades de dinero"
     ]
   ],
   "racismo": [
@@ -21675,6 +21741,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-25",
       "Artículo 25. Programa marco de calidad y seguridad."
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
     ]
   ],
   "ratificadas": [
@@ -22065,6 +22137,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-74",
       "Artículo 74. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2011-19207",
+      "title2",
+      "art-2",
+      "Artículo 2. Limitaciones del tiempo dedicado a la emisi"
     ]
   ],
   "radiofonica": [
@@ -22133,6 +22217,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2012-5338",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 7/2010, de 31 de mar"
     ]
   ],
   "rama": [
@@ -23435,6 +23525,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title7",
       "art-102",
       "Artículo 102. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title2",
+      "art-17",
+      "Artículo 17. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-105",
+      "Artículo 105. Subvenciones a las Entidades locales por "
     ]
   ],
   "ratios": [
@@ -23751,6 +23853,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-51",
       "Artículo 51. Acceso a números o servicios."
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
     ]
   ],
   "raiz": [
@@ -24263,6 +24371,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-61",
       "Artículo 61. Fusión y escisión."
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
     ]
   ],
   "racionalizar": [
@@ -24427,6 +24541,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-7",
       "Artículo 7. Grupos de Trabajo."
+    ],
+    [
+      "BOE-A-2012-5403",
+      "title5",
+      "art-10",
+      "Artículo 10. Modificación de la Ley 55/2003, de 16 de d"
+    ],
+    [
+      "BOE-A-2012-4441",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación la Ley 33/2003, de 3 de noviem"
     ]
   ],
   "ramos": [
@@ -27329,6 +27455,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-4",
       "Artículo 4. Participación."
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2012-1679",
+      "title1",
+      "art-2",
+      "Artículo 2. Vocales representantes de las infraestructu"
     ]
   ],
   "racionales": [
@@ -28861,6 +28999,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title7",
       "art-22",
       "Artículo 22. Cooperación con las autoridades inspectora"
+    ],
+    [
+      "BOE-A-2012-5993",
+      "title3",
+      "art-15",
+      "Artículo 15. Externalización de funciones."
+    ],
+    [
+      "BOE-A-2012-3394",
+      "title2",
+      "art-5",
+      "Artículo 5. Sujeción al Código de Buenas Prácticas."
     ]
   ],
   "radicara": [
@@ -31869,6 +32019,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-15",
       "Artículo 15. Resolución de conflictos."
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
     ]
   ],
   "ratificarla": [
@@ -37051,6 +37207,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-74",
       "Artículo 74. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
     ]
   ],
   "rasantes": [
@@ -37899,6 +38061,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-74",
       "Artículo 74. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
     ]
   ],
   "radiocomunicaciones": [
@@ -38321,6 +38489,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-74",
       "Artículo 74. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
     ]
   ],
   "ralentizaran": [
@@ -38459,6 +38633,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-69",
       "Artículo 69. Ministerio de Industria, Energía y Turismo"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
     ]
   ],
   "radiocomunicacion": [
@@ -38527,6 +38707,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-69",
       "Artículo 69. Ministerio de Industria, Energía y Turismo"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
     ]
   ],
   "radioaficionado": [
@@ -38989,6 +39175,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-74",
       "Artículo 74. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
     ]
   ],
   "radioenlaces": [
@@ -40217,6 +40409,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2011-19534",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "radiofonicas": [
@@ -40371,6 +40569,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-50",
       "Artículo 50. Calidad de servicio."
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
     ]
   ],
   "radiografias": [
@@ -40467,6 +40671,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2011-19209",
+      "title1",
+      "art-5",
+      "Artículo 5. Criterios de integración de los espacios pr"
     ]
   ],
   "radicase": [
@@ -43855,6 +44065,42 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-3",
       "Artículo 3. Directrices para la planificación y conserv"
+    ],
+    [
+      "BOE-A-2011-19209",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2011-19209",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios de actuación del MARM en relació"
+    ],
+    [
+      "BOE-A-2011-19209",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones de la Dirección General de Medio "
+    ],
+    [
+      "BOE-A-2011-19209",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos de la RAMPE."
+    ],
+    [
+      "BOE-A-2011-19209",
+      "title1",
+      "art-5",
+      "Artículo 5. Criterios de integración de los espacios pr"
+    ],
+    [
+      "BOE-A-2011-19209",
+      "title1",
+      "art-6",
+      "Artículo 6. Procedimiento para la incorporación de los "
     ]
   ],
   "rasposo": [

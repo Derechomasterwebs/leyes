@@ -1467,6 +1467,42 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-22",
       "Artículo 22. Informe de la Inspección de Trabajo y Segu"
+    ],
+    [
+      "BOE-A-2012-9110",
+      "title3",
+      "art-12",
+      "Artículo 12. Modificación sustancial de condiciones de "
+    ],
+    [
+      "BOE-A-2012-9110",
+      "title5",
+      "art-23",
+      "Artículo 23. De las modalidades procesales."
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title3",
+      "art-36",
+      "Artículo 36. Requisitos para la determinación o modific"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title3",
+      "art-37",
+      "Artículo 37. Contratación de personal laboral con cargo"
+    ],
+    [
+      "BOE-A-2012-2076",
+      "title3",
+      "art-12",
+      "Artículo 12. Modificación sustancial de condiciones de "
+    ],
+    [
+      "BOE-A-2012-2076",
+      "title5",
+      "art-23",
+      "Artículo 23. De las modalidades procesales"
     ]
   ],
   "verse": [
@@ -11487,6 +11523,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title10",
       "art-144",
       "Artículo 144. Conflictos de interés."
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title4",
+      "art-47",
+      "Artículo 47. Determinación inicial y revalorización de "
     ]
   ],
   "vendran": [
@@ -12835,6 +12877,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-23",
       "Artículo 23. Inspecciones de farmacovigilancia."
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title2",
+      "art-18",
+      "Artículo 18. Modificación de la Ley 56/2003, de 16 de d"
     ]
   ],
   "verificacion": [
@@ -22473,6 +22521,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2011-18782",
+      "title1",
+      "articulo-unico-modificacion-del-real-decreto-1199-1999-de-9-",
+      "Artículo único. Modificación del Real Decreto 1199/1999"
     ]
   ],
   "veinticinco": [
@@ -24193,6 +24247,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2012-4091",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-24-1988-de-28-de-jul",
+      "Artículo tercero. Modificación de la Ley 24/1988, de 28"
     ]
   ],
   "venian": [
@@ -24653,6 +24725,36 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-44",
       "Artículo 44. Desarrollo del periodo de consultas."
+    ],
+    [
+      "BOE-A-2012-9112",
+      "title4",
+      "art-23",
+      "Artículo 23. El acuerdo de mediación."
+    ],
+    [
+      "BOE-A-2012-9110",
+      "title3",
+      "art-11",
+      "Artículo 11. Movilidad geográfica."
+    ],
+    [
+      "BOE-A-2012-9110",
+      "title4",
+      "art-18",
+      "Artículo 18. Extinción del contrato de trabajo."
+    ],
+    [
+      "BOE-A-2012-2076",
+      "title3",
+      "art-11",
+      "Artículo 11. Movilidad geográfica."
+    ],
+    [
+      "BOE-A-2012-2076",
+      "title4",
+      "art-18",
+      "Artículo 18. Extinción del contrato de trabajo."
     ]
   ],
   "vendra": [
@@ -27823,6 +27925,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title6",
       "art-106-quater",
       "Artículo 106 quater. Valoración."
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title1",
+      "art-2",
+      "Artículo 2. Paga extraordinaria del mes de diciembre de"
     ]
   ],
   "veintidos": [
@@ -28701,6 +28809,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2012-4091",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-24-1988-de-28-de-jul",
+      "Artículo tercero. Modificación de la Ley 24/1988, de 28"
     ]
   ],
   "verificara": [
@@ -30807,6 +30933,30 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-21",
       "Artículo 21. Medidas de seguridad extraordinarias."
+    ],
+    [
+      "BOE-A-2011-19207",
+      "title3",
+      "art-6",
+      "Artículo 6. Locuciones verbales."
+    ],
+    [
+      "BOE-A-2011-19207",
+      "title3",
+      "art-8",
+      "Artículo 8. La publicidad en la autopromoción."
+    ],
+    [
+      "BOE-A-2011-19207",
+      "title5",
+      "art-12",
+      "Artículo 12. Condiciones y requisitos del patrocinio pa"
+    ],
+    [
+      "BOE-A-2011-19207",
+      "title7",
+      "art-17",
+      "Artículo 17. Disposiciones comunes."
     ]
   ],
   "veintiuno": [
@@ -31649,6 +31799,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2012-4091",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-24-1988-de-28-de-jul",
+      "Artículo tercero. Modificación de la Ley 24/1988, de 28"
     ]
   ],
   "vencido": [
@@ -32461,6 +32629,30 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-42",
       "Artículo 42. Informe anual."
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title4",
+      "art-26",
+      "Artículo 26. Modificaciones relativas al Impuesto sobre"
+    ],
+    [
+      "BOE-A-2012-9111",
+      "title1",
+      "art-22",
+      "Artículo 22. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2012-8406",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-3-2009-de-3-de-abril",
+      "Artículo segundo. Modificación de la Ley 3/2009, de 3 d"
+    ],
+    [
+      "BOE-A-2012-1310",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "vehiculo": [
@@ -33797,6 +33989,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-23",
       "Artículo 23. Información en el momento de la venta."
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title4",
+      "art-23",
+      "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title8",
+      "art-120",
+      "Artículo 120. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "veintisiete": [
@@ -34495,6 +34699,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2012-4091",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-24-1988-de-28-de-jul",
+      "Artículo tercero. Modificación de la Ley 24/1988, de 28"
     ]
   ],
   "veintiseis": [
@@ -35325,6 +35547,36 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title6",
+      "art-76",
+      "Artículo 76. Tasa aproximación."
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2012-4091",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-24-1988-de-28-de-jul",
+      "Artículo tercero. Modificación de la Ley 24/1988, de 28"
+    ],
+    [
+      "BOE-A-2011-19208",
+      "title1",
+      "art-5",
+      "Artículo 5. Distribución de vocales."
     ]
   ],
   "ventilacion": [
@@ -36763,6 +37015,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-42",
       "Artículo 42. Modificación del Real Decreto 1597/2011, d"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
     ]
   ],
   "vela": [
@@ -41671,6 +41929,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-88",
       "Artículo 88. Prevención de conflictos de interés."
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
     ]
   ],
   "verdadera": [
@@ -41949,6 +42219,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title6",
       "art-100",
       "Artículo 100. Recursos propios."
+    ],
+    [
+      "BOE-A-2012-9111",
+      "title1",
+      "art-8",
+      "Artículo 8. Requisitos de la información."
     ]
   ],
   "vencimientos": [
@@ -42401,6 +42677,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2012-de-27-",
       "Artículo único. Modificación de la Ley Orgánica 2/2012,"
+    ],
+    [
+      "BOE-A-2012-2722",
+      "title1",
+      "art-3",
+      "Artículo 3. Obligaciones de suministro de información p"
     ]
   ],
   "veran": [
@@ -42703,6 +42985,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-8",
       "Artículo 8. Inaplicación del régimen económico primado "
+    ],
+    [
+      "BOE-A-2012-5403",
+      "title4",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 29/2006, de 26 de ju"
     ]
   ],
   "venido": [
@@ -43221,6 +43509,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-21",
       "Artículo 21. Consejo de Administración."
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title2",
+      "art-17",
+      "Artículo 17. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title3",
+      "art-22",
+      "Artículo 22. Bases y coordinación de la planificación g"
     ]
   ],
   "versen": [
@@ -43691,6 +43991,36 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación del Título II de la Ley 34/199"
+    ],
+    [
+      "BOE-A-2012-9110",
+      "title5",
+      "art-22",
+      "Artículo 22. De la evitación del proceso."
+    ],
+    [
+      "BOE-A-2012-9110",
+      "title5",
+      "art-23",
+      "Artículo 23. De las modalidades procesales."
+    ],
+    [
+      "BOE-A-2012-4091",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-24-1988-de-28-de-jul",
+      "Artículo tercero. Modificación de la Ley 24/1988, de 28"
+    ],
+    [
+      "BOE-A-2012-2076",
+      "title5",
+      "art-22",
+      "Artículo 22. De la evitación del proceso"
+    ],
+    [
+      "BOE-A-2012-2076",
+      "title5",
+      "art-23",
+      "Artículo 23. De las modalidades procesales"
     ]
   ],
   "vendedores": [
@@ -45979,6 +46309,30 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-11",
       "Artículo 11. Contenido de los estatutos sociales de las"
+    ],
+    [
+      "BOE-A-2012-9111",
+      "title1",
+      "art-3",
+      "Artículo 3. Contrato de producto vacacional de larga du"
+    ],
+    [
+      "BOE-A-2012-9111",
+      "title1",
+      "art-6",
+      "Artículo 6. Contrato de intercambio."
+    ],
+    [
+      "BOE-A-2012-5403",
+      "title2",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 16/2003, de 28 de ma"
+    ],
+    [
+      "BOE-A-2011-19527",
+      "title3",
+      "art-9",
+      "Artículo 9. Instrucción del procedimiento y confidencia"
     ]
   ],
   "vertical": [
@@ -48427,6 +48781,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-5",
       "Artículo 5. Valores límite de exposición y niveles de a"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title3",
+      "art-14",
+      "Artículo 14. Retribución de almacenamientos subterráneo"
     ]
   ],
   "venia": [
@@ -51675,6 +52035,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-33",
       "Artículo 33. Modificación de la Ley 3/2004, de 29 de di"
+    ],
+    [
+      "BOE-A-2012-2722",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "venzan": [
@@ -53033,6 +53399,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title8",
       "art-113",
       "Artículo 113. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title8",
+      "art-120",
+      "Artículo 120. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "venda": [
@@ -54697,6 +55069,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-72",
       "Artículo 72.Tipo impositivo aplicable temporalmente del"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title4",
+      "art-23",
+      "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
     ]
   ],
   "vestibulo": [
@@ -55687,6 +56065,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-6-11",
       "Artículo 6. Zonas de almacenamiento."
+    ],
+    [
+      "BOE-A-2011-18782",
+      "title1",
+      "articulo-unico-modificacion-del-real-decreto-1199-1999-de-9-",
+      "Artículo único. Modificación del Real Decreto 1199/1999"
     ]
   ],
   "verano": [
@@ -56080,6 +56464,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
     ],
     [
       "BOE-A-2012-15651",
+      "title3",
+      "art-28",
+      "Artículo 28. Retribuciones del personal de las Fuerzas "
+    ],
+    [
+      "BOE-A-2012-8745",
       "title3",
       "art-28",
       "Artículo 28. Retribuciones del personal de las Fuerzas "
@@ -57341,6 +57731,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2012-4091",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-24-1988-de-28-de-jul",
+      "Artículo tercero. Modificación de la Ley 24/1988, de 28"
     ]
   ],
   "veintiocho": [
@@ -58075,6 +58483,30 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2012-4091",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-24-1988-de-28-de-jul",
+      "Artículo tercero. Modificación de la Ley 24/1988, de 28"
+    ],
+    [
+      "BOE-A-2011-19299",
+      "title1",
+      "art-5",
+      "Artículo 5. Distribución de vocales."
     ]
   ],
   "verosimilitud": [
@@ -59085,6 +59517,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-11",
       "Artículo 11. Fines y actividades."
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
     ]
   ],
   "veintiun": [
@@ -60723,6 +61161,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-6",
       "Artículo 6. Confidencialidad."
+    ],
+    [
+      "BOE-A-2012-1034",
+      "title1",
+      "art-8",
+      "Artículo 8. Subsecretaría de Sanidad, Servicios Sociale"
     ]
   ],
   "vertebracion": [
@@ -61651,6 +62095,30 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-5",
       "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2012-5403",
+      "title5",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 16/2003, de 28 de ma"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2012-1034",
+      "title1",
+      "art-3",
+      "Artículo 3. La Delegación del Gobierno para la Violenci"
+    ],
+    [
+      "BOE-A-2012-1034",
+      "title1",
+      "art-11",
+      "Artículo 11. Dirección General de Salud Pública, Calida"
     ]
   ],
   "verdadero": [
@@ -62723,6 +63191,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-53",
       "Artículo 53. Liquidez."
+    ],
+    [
+      "BOE-A-2012-9111",
+      "title1",
+      "art-7",
+      "Artículo 7. Publicidad."
     ]
   ],
   "vegetacion": [
@@ -63655,6 +64129,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-49",
       "Artículo 49. Pensiones del extinguido Seguro Obligatori"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title4",
+      "art-48",
+      "Artículo 48. Pensiones del extinguido Seguro Obligatori"
     ]
   ],
   "veda": [
@@ -63989,6 +64469,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-276",
       "Artículo 276. Venta del buque."
+    ],
+    [
+      "BOE-A-2012-4441",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificaciones relativas al Impuesto sobre "
     ]
   ],
   "veleros": [
@@ -64785,6 +65271,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-2",
       "Artículo 2. Pago escalonado."
+    ],
+    [
+      "BOE-A-2012-9111",
+      "title1",
+      "art-12",
+      "Artículo 12. Derecho de desistimiento."
     ]
   ],
   "velen": [
@@ -65215,6 +65707,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title9",
       "art-38",
       "Artículo 38. Transporte de productos fitosanitarios."
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 54/1997, de 27 de no"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
     ]
   ],
   "ventanas": [
@@ -68855,6 +69365,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-14",
       "Artículo 14. Modificación de proyectos de constitución,"
+    ],
+    [
+      "BOE-A-2012-9111",
+      "title2",
+      "art-30",
+      "Artículo 30. Forma y contenido mínimo del contrato."
     ]
   ],
   "vetar": [
@@ -69465,6 +69981,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-7",
       "Artículo 7. Medidas de prevención."
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title5",
+      "art-28",
+      "Artículo 28. Modificación de la Ley 7/1996, de 15 de en"
     ]
   ],
   "vertices": [
@@ -69947,6 +70469,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-21",
       "Artículo 21. Requisitos para la expedición del certific"
+    ],
+    [
+      "BOE-A-2011-19606",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "vease": [
@@ -72277,6 +72805,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title6",
       "art-72",
       "Artículo 72. Deberes de los colegiados."
+    ],
+    [
+      "BOE-A-2012-1034",
+      "title1",
+      "art-3",
+      "Artículo 3. La Delegación del Gobierno para la Violenci"
     ]
   ],
   "vertebrar": [
@@ -72651,6 +73185,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title22",
       "art-238",
       "Artículo 238."
+    ],
+    [
+      "BOE-A-2011-19207",
+      "title7",
+      "art-16",
+      "Artículo 16. Inserción de comunicación comercial que no"
     ]
   ],
   "ventiladas": [
@@ -72773,6 +73313,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-2",
       "Artículo 2. Medidas temporales aplicables en el Impuest"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title4",
+      "art-26",
+      "Artículo 26. Modificaciones relativas al Impuesto sobre"
     ]
   ],
   "verificarla": [

@@ -7543,6 +7543,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title5",
+      "art-52",
+      "Artículo 52. Importe de los Avales del Estado."
+    ],
+    [
+      "BOE-A-2011-19606",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
     ]
   ],
   "medidas": [
@@ -21501,6 +21513,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-20",
       "Artículo 20. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2011-18538",
+      "title3",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "mecanismos": [
@@ -25473,6 +25491,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-1",
       "Artículo 1. Establecimiento de una zona económica exclu"
+    ],
+    [
+      "BOE-A-2011-19209",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos de la RAMPE."
     ]
   ],
   "mencion": [
@@ -35141,6 +35165,114 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-38",
       "Artículo 38. Posiciones de las partes."
+    ],
+    [
+      "BOE-A-2012-9112",
+      "title1",
+      "art-1",
+      "Artículo 1. Concepto."
+    ],
+    [
+      "BOE-A-2012-9112",
+      "title1",
+      "art-4",
+      "Artículo 4. Efectos de la mediación sobre los plazos de"
+    ],
+    [
+      "BOE-A-2012-9112",
+      "title2",
+      "art-6",
+      "Artículo 6. Requisito de procedibilidad y libre disposi"
+    ],
+    [
+      "BOE-A-2012-9112",
+      "title2",
+      "art-7",
+      "Artículo 7. Igualdad de las partes e imparcialidad de l"
+    ],
+    [
+      "BOE-A-2012-9112",
+      "title2",
+      "art-8",
+      "Artículo 8. Neutralidad."
+    ],
+    [
+      "BOE-A-2012-9112",
+      "title2",
+      "art-9",
+      "Artículo 9. Confidencialidad."
+    ],
+    [
+      "BOE-A-2012-9112",
+      "title2",
+      "art-10",
+      "Artículo 10. Las partes en la mediación."
+    ],
+    [
+      "BOE-A-2012-9112",
+      "title3",
+      "art-11",
+      "Artículo 11. Condiciones para ejercer de mediador."
+    ],
+    [
+      "BOE-A-2012-9112",
+      "title3",
+      "art-13",
+      "Artículo 13. Actuación del mediador."
+    ],
+    [
+      "BOE-A-2012-9112",
+      "title3",
+      "art-14",
+      "Artículo 14. Responsabilidad de los mediadores."
+    ],
+    [
+      "BOE-A-2012-9112",
+      "title3",
+      "art-15",
+      "Artículo 15. Coste de la mediación."
+    ],
+    [
+      "BOE-A-2012-9112",
+      "title4",
+      "art-16",
+      "Artículo 16. Solicitud de inicio."
+    ],
+    [
+      "BOE-A-2012-9112",
+      "title4",
+      "art-17",
+      "Artículo 17. Sesión inicial."
+    ],
+    [
+      "BOE-A-2012-9112",
+      "title4",
+      "art-20",
+      "Artículo 20. Duración del procedimiento."
+    ],
+    [
+      "BOE-A-2012-9112",
+      "title4",
+      "art-21",
+      "Artículo 21. Desarrollo de las actuaciones de mediación"
+    ],
+    [
+      "BOE-A-2012-9112",
+      "title4",
+      "art-22",
+      "Artículo 22. Terminación del procedimiento."
+    ],
+    [
+      "BOE-A-2012-9112",
+      "title4",
+      "art-23",
+      "Artículo 23. El acuerdo de mediación."
+    ],
+    [
+      "BOE-A-2012-9112",
+      "title5",
+      "art-25",
+      "Artículo 25. Formalización del título ejecutivo."
     ]
   ],
   "mejorara": [
@@ -35787,6 +35919,24 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-40",
       "Artículo 40. Comprobación por los depositarios."
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-92",
+      "Artículo 92. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2012-1679",
+      "title1",
+      "art-2",
+      "Artículo 2. Vocales representantes de las infraestructu"
+    ],
+    [
+      "BOE-A-2011-19209",
+      "title1",
+      "art-5",
+      "Artículo 5. Criterios de integración de los espacios pr"
     ]
   ],
   "metodos": [
@@ -40155,6 +40305,90 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-5",
       "Artículo 5. Intercambio de datos."
+    ],
+    [
+      "BOE-A-2012-8406",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2011-19606",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2011-19207",
+      "title2",
+      "art-2",
+      "Artículo 2. Limitaciones del tiempo dedicado a la emisi"
+    ],
+    [
+      "BOE-A-2011-19207",
+      "title3",
+      "art-5",
+      "Artículo 5. Autopromociones de productos."
+    ],
+    [
+      "BOE-A-2011-19207",
+      "title3",
+      "art-6",
+      "Artículo 6. Locuciones verbales."
+    ],
+    [
+      "BOE-A-2011-19207",
+      "title3",
+      "art-7",
+      "Artículo 7. Información de programación y productos no "
+    ],
+    [
+      "BOE-A-2011-19207",
+      "title3",
+      "art-8",
+      "Artículo 8. La publicidad en la autopromoción."
+    ],
+    [
+      "BOE-A-2011-19207",
+      "title4",
+      "art-9",
+      "Artículo 9. Condiciones y requisitos de las telepromoci"
+    ],
+    [
+      "BOE-A-2011-19207",
+      "title4",
+      "art-10",
+      "Artículo 10. Limitación diaria y horaria del tiempo ded"
+    ],
+    [
+      "BOE-A-2011-19207",
+      "title5",
+      "art-12",
+      "Artículo 12. Condiciones y requisitos del patrocinio pa"
+    ],
+    [
+      "BOE-A-2011-19207",
+      "title7",
+      "art-15",
+      "Artículo 15. Emisión de comunicación comercial que inte"
+    ],
+    [
+      "BOE-A-2011-19207",
+      "title7",
+      "art-16",
+      "Artículo 16. Inserción de comunicación comercial que no"
+    ],
+    [
+      "BOE-A-2011-19207",
+      "title7",
+      "art-17",
+      "Artículo 17. Disposiciones comunes."
     ]
   ],
   "meces": [
@@ -49187,6 +49421,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-9",
       "Artículo 9. Revisión de grado."
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title3",
+      "art-22",
+      "Artículo 22. Modificación de la Ley 39/2006, de 14 de d"
     ]
   ],
   "medie": [
@@ -50721,6 +50961,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-54",
       "Artículo 54. Constitución, funcionamiento y funciones."
+    ],
+    [
+      "BOE-A-2012-9112",
+      "title3",
+      "art-13",
+      "Artículo 13. Actuación del mediador."
     ]
   ],
   "meteorologicos": [
@@ -56505,6 +56751,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-7-2010-de-31-de-marzo-",
       "Artículo único. Modificación de la Ley 7/2010, de 31 de"
+    ],
+    [
+      "BOE-A-2012-3394",
+      "title2",
+      "art-3",
+      "Artículo 3. Definición del umbral de exclusión."
     ]
   ],
   "metropolitanas": [
@@ -58845,6 +59097,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-5",
       "Artículo 5. Contenido de los distintos planes de contin"
+    ],
+    [
+      "BOE-A-2011-19606",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2011-19606",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "meteorologia": [
@@ -62855,6 +63119,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title6",
       "art-106-bis",
       "Artículo 106 bis. Gestión del riesgo."
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
     ]
   ],
   "menoscabar": [
@@ -63097,6 +63367,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-6",
       "Artículo 6. Evaluación de los riesgos."
+    ],
+    [
+      "BOE-A-2012-5993",
+      "title3",
+      "art-15",
+      "Artículo 15. Externalización de funciones."
     ]
   ],
   "meramente": [
@@ -64849,6 +65125,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-55",
       "Artículo 55. Avales para garantizar valores de renta fi"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title5",
+      "art-27",
+      "Artículo 27. Modificación de la Ley 1/2004, de 21 de di"
+    ],
+    [
+      "BOE-A-2011-18538",
+      "title3",
+      "art-3",
+      "Artículo 3. Fines."
     ]
   ],
   "mediadores": [
@@ -65493,6 +65781,78 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-31",
       "Artículo 31. Responsables del procedimiento de mediació"
+    ],
+    [
+      "BOE-A-2012-9112",
+      "title1",
+      "art-5",
+      "Artículo 5. Las instituciones de mediación."
+    ],
+    [
+      "BOE-A-2012-9112",
+      "title2",
+      "art-7",
+      "Artículo 7. Igualdad de las partes e imparcialidad de l"
+    ],
+    [
+      "BOE-A-2012-9112",
+      "title2",
+      "art-9",
+      "Artículo 9. Confidencialidad."
+    ],
+    [
+      "BOE-A-2012-9112",
+      "title3",
+      "art-11",
+      "Artículo 11. Condiciones para ejercer de mediador."
+    ],
+    [
+      "BOE-A-2012-9112",
+      "title3",
+      "art-12",
+      "Artículo 12. Calidad y autorregulación de la mediación."
+    ],
+    [
+      "BOE-A-2012-9112",
+      "title3",
+      "art-14",
+      "Artículo 14. Responsabilidad de los mediadores."
+    ],
+    [
+      "BOE-A-2012-9112",
+      "title3",
+      "art-15",
+      "Artículo 15. Coste de la mediación."
+    ],
+    [
+      "BOE-A-2012-9112",
+      "title4",
+      "art-16",
+      "Artículo 16. Solicitud de inicio."
+    ],
+    [
+      "BOE-A-2012-9112",
+      "title4",
+      "art-18",
+      "Artículo 18. Pluralidad de mediadores."
+    ],
+    [
+      "BOE-A-2012-9112",
+      "title4",
+      "art-22",
+      "Artículo 22. Terminación del procedimiento."
+    ],
+    [
+      "BOE-A-2012-9112",
+      "title4",
+      "art-23",
+      "Artículo 23. El acuerdo de mediación."
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title6",
+      "art-81",
+      "Artículo 81. Tasa por la solicitud de inscripción de di"
     ]
   ],
   "metricas": [
@@ -65645,6 +66005,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title6",
       "art-67",
       "Artículo 67. Tasa de aproximación."
+    ],
+    [
+      "BOE-A-2011-18721",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "mediciones": [
@@ -67227,6 +67593,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title7",
       "art-95",
       "Artículo 95. Compraventa de bienes inmuebles."
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title6",
+      "art-80",
+      "Artículo 80. Actualización de los precios básicos del c"
+    ],
+    [
+      "BOE-A-2012-3394",
+      "title2",
+      "art-5",
+      "Artículo 5. Sujeción al Código de Buenas Prácticas."
     ]
   ],
   "merezca": [
@@ -68409,6 +68787,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title6",
       "art-119",
       "Artículo 119. Operaciones societarias de las SGIIC."
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title4",
+      "art-41",
+      "Artículo 41. Limitación del señalamiento inicial de las"
     ]
   ],
   "mencionaran": [
@@ -69325,6 +69709,24 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title7",
       "art-107",
       "Artículo 107. Información a suministrar por las Corpora"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-92",
+      "Artículo 92. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-107",
+      "Artículo 107. Otras compensaciones y subvenciones a las"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-110",
+      "Artículo 110. Información a suministrar por las Corpora"
     ]
   ],
   "metalico": [
@@ -70221,6 +70623,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2012-4440",
+      "title4",
+      "art-10",
+      "Artículo 10. Procedimiento para la atribución de actuac"
     ]
   ],
   "menciona": [
@@ -72073,6 +72481,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-34",
       "Artículo 34. Recompensas, cruces, medallas y pensiones "
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title3",
+      "art-34",
+      "Artículo 34. Recompensas, cruces, medallas y pensiones "
     ]
   ],
   "mecenazgo": [
@@ -73401,6 +73815,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-22",
       "Artículo 22. Abonos y enmiendas del suelo de origen org"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title4",
+      "art-23",
+      "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
+    ],
+    [
+      "BOE-A-2012-5989",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-22-2011-de-28-de-jul",
+      "Artículo tercero. Modificación de la Ley 22/2011, de 28"
     ]
   ],
   "medicinales": [
@@ -73655,6 +74081,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-19-1994-de-6-de-julio-",
       "Artículo único. Modificación de la Ley 19/1994, de 6 de"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title4",
+      "art-23",
+      "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
     ]
   ],
   "metodologica": [
@@ -74253,6 +74685,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title7",
       "art-89",
       "Artículo 89. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-92",
+      "Artículo 92. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2012-4441",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación la Ley 33/2003, de 3 de noviem"
     ]
   ],
   "menguadas": [
@@ -74699,6 +75143,36 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2011-19207",
+      "title2",
+      "art-2",
+      "Artículo 2. Limitaciones del tiempo dedicado a la emisi"
+    ],
+    [
+      "BOE-A-2011-19207",
+      "title3",
+      "art-5",
+      "Artículo 5. Autopromociones de productos."
+    ],
+    [
+      "BOE-A-2011-19207",
+      "title4",
+      "art-9",
+      "Artículo 9. Condiciones y requisitos de las telepromoci"
+    ],
+    [
+      "BOE-A-2011-19207",
+      "title5",
+      "art-12",
+      "Artículo 12. Condiciones y requisitos del patrocinio pa"
+    ],
+    [
+      "BOE-A-2011-19207",
+      "title6",
+      "art-14",
+      "Artículo 14. Condiciones y requisitos del emplazamiento"
     ]
   ],
   "mencione": [
@@ -75443,6 +75917,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-3",
       "Artículo 3. Modalidades de la Medalla y de la Placa al "
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title3",
+      "art-34",
+      "Artículo 34. Recompensas, cruces, medallas y pensiones "
     ]
   ],
   "merecer": [
@@ -76403,6 +76883,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-31",
       "Artículo 31. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title3",
+      "art-31",
+      "Artículo 31. Retribuciones de los miembros de las Carre"
     ]
   ],
   "mediadora": [
@@ -76507,6 +76993,24 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2012-9112",
+      "title1",
+      "art-4",
+      "Artículo 4. Efectos de la mediación sobre los plazos de"
+    ],
+    [
+      "BOE-A-2012-9112",
+      "title3",
+      "art-11",
+      "Artículo 11. Condiciones para ejercer de mediador."
+    ],
+    [
+      "BOE-A-2012-9112",
+      "title4",
+      "art-19",
+      "Artículo 19. Sesión constitutiva."
     ]
   ],
   "menorca": [
@@ -77905,6 +78409,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2011-19534",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
     ]
   ],
   "medibles": [
@@ -79075,6 +79585,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-5",
       "Artículo 5. Funciones de las comunidades autónomas."
+    ],
+    [
+      "BOE-A-2011-19534",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "mejoraran": [
@@ -79271,6 +79787,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title7",
       "art-102",
       "Artículo 102. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-105",
+      "Artículo 105. Subvenciones a las Entidades locales por "
     ]
   ],
   "metas": [
@@ -80123,6 +80645,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del texto refundido de l"
+    ],
+    [
+      "BOE-A-2012-5989",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del texto refundido de l"
+    ],
+    [
+      "BOE-A-2012-3394",
+      "title4",
+      "art-12",
+      "Artículo 12. Procedimiento de ejecución extrajudicial"
     ]
   ],
   "medien": [
@@ -84867,6 +85401,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-246",
       "Artículo 246. Obligación de entrega del conocimiento de"
+    ],
+    [
+      "BOE-A-2012-8406",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-3-2009-de-3-de-abril",
+      "Artículo segundo. Modificación de la Ley 3/2009, de 3 d"
     ]
   ],
   "meros": [
@@ -86017,6 +86557,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-8",
       "Artículo 8. Mezcla y reventa."
+    ],
+    [
+      "BOE-A-2011-19207",
+      "title3",
+      "art-8",
+      "Artículo 8. La publicidad en la autopromoción."
     ]
   ],
   "metrica": [
@@ -87797,6 +88343,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-19",
       "Artículo 19. Organismos designados."
+    ],
+    [
+      "BOE-A-2012-3165",
+      "title1",
+      "art-4",
+      "Artículo 4. Nivel mínimo de recuperación de vapores de "
     ]
   ],
   "metabolicas": [
@@ -87825,6 +88377,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title8",
       "art-97",
       "Artículo 97. Reutilización de sistemas, infraestructura"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
     ]
   ],
   "mercantilizada": [
@@ -88443,6 +89001,42 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title7",
       "art-96",
       "Artículo 96. Liquidación definitiva."
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-90",
+      "Artículo 90. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-91",
+      "Artículo 91. Liquidación definitiva."
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-92",
+      "Artículo 92. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-93",
+      "Artículo 93. Entregas a cuenta."
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-98",
+      "Artículo 98. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-99",
+      "Artículo 99. Liquidación definitiva."
     ]
   ],
   "mediateca": [
@@ -88577,6 +89171,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-8",
       "Artículo 8. Prácticas agresivas."
+    ],
+    [
+      "BOE-A-2011-19527",
+      "title3",
+      "art-9",
+      "Artículo 9. Instrucción del procedimiento y confidencia"
     ]
   ],
   "mermen": [
@@ -90211,6 +90811,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title6",
       "art-68",
       "Artículo 68. Competencias de la Administración General "
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
     ]
   ],
   "mecanizado": [
@@ -90347,6 +90953,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title8",
       "art-113",
       "Artículo 113. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title8",
+      "art-120",
+      "Artículo 120. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "mejorandolas": [
@@ -90509,6 +91121,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2011-19207",
+      "title6",
+      "art-14",
+      "Artículo 14. Condiciones y requisitos del emplazamiento"
     ]
   ],
   "membrana": [
@@ -90705,6 +91323,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-11",
       "Artículo 11. Convocatoria y tramitación."
+    ],
+    [
+      "BOE-A-2012-9112",
+      "title4",
+      "art-19",
+      "Artículo 19. Sesión constitutiva."
     ]
   ],
   "mecanicamente": [
@@ -91279,6 +91903,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2012-9327",
+      "title1",
+      "art-6",
+      "Artículo 6. Requisitos para la importación de piensos c"
     ]
   ],
   "metabolica": [
@@ -92281,6 +92911,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title7",
       "art-56",
       "Artículo 56. Objetos prohibidos y no autorizados."
+    ],
+    [
+      "BOE-A-2012-9327",
+      "title1",
+      "art-7",
+      "Artículo 7. Etiquetado de piensos destinados a animales"
     ]
   ],
   "mengua": [
@@ -92625,6 +93261,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title8",
       "art-91",
       "Artículo 91. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2012-5993",
+      "title3",
+      "art-15",
+      "Artículo 15. Externalización de funciones."
     ]
   ],
   "menoscaban": [
@@ -92987,6 +93629,24 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-21",
       "Artículo 21. Información a proporcionar al Registro."
+    ],
+    [
+      "BOE-A-2012-9112",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2012-9110",
+      "title5",
+      "art-22",
+      "Artículo 22. De la evitación del proceso."
+    ],
+    [
+      "BOE-A-2012-2076",
+      "title5",
+      "art-22",
+      "Artículo 22. De la evitación del proceso"
     ]
   ],
   "mezquitas": [
@@ -94489,6 +95149,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-19",
       "Artículo 19. Organismos designados."
+    ],
+    [
+      "BOE-A-2012-3165",
+      "title1",
+      "art-4",
+      "Artículo 4. Nivel mínimo de recuperación de vapores de "
     ]
   ],
   "menoscabada": [

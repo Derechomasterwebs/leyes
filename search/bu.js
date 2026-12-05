@@ -6237,6 +6237,24 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title3",
       "art-11",
       "Artículo 11. Centros de obtención de órganos de donante"
+    ],
+    [
+      "BOE-A-2012-7755",
+      "title4",
+      "art-15",
+      "Artículo 15. Del secretario permanente del Consejo de P"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 54/1997, de 27 de no"
+    ],
+    [
+      "BOE-A-2011-18538",
+      "title4",
+      "art-8",
+      "Artículo 8. Funcionamiento del Consejo Rector."
     ]
   ],
   "bulto": [
@@ -7395,6 +7413,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title5",
       "art-72",
       "Artículo 72. Disposiciones especiales aplicables a IIC "
+    ],
+    [
+      "BOE-A-2012-1679",
+      "title1",
+      "art-2",
+      "Artículo 2. Vocales representantes de las infraestructu"
     ]
   ],
   "busquen": [
@@ -7547,6 +7571,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title3",
       "art-58",
       "Artículo 58. Listado de operadores al por mayor de GLP "
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
     ]
   ],
   "bulbos": [
@@ -7585,6 +7615,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-21",
       "Artículo 21. Marcas en la obra muerta del buque."
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title4",
+      "art-23",
+      "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
     ]
   ],
   "bultos": [
@@ -9121,6 +9157,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title3",
       "art-6",
       "Artículo 6. Consecuencias de la aplicación indebida del"
+    ],
+    [
+      "BOE-A-2012-3394",
+      "title2",
+      "art-7",
+      "Artículo 7. Consecuencias de la aplicación indebida por"
     ]
   ],
   "bucodental": [
@@ -10103,6 +10145,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
     ]
   ],
   "burocraticos": [
@@ -10627,6 +10675,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title7",
       "art-102",
       "Artículo 102. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-105",
+      "Artículo 105. Subvenciones a las Entidades locales por "
     ]
   ],
   "burla": [
@@ -10643,6 +10697,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title4",
       "art-43",
       "Artículo 43. Movilidad de los profesionales."
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title2",
+      "art-21",
+      "Artículo 21. Se modifica el Real Decreto 1369/2006, de "
     ]
   ],
   "buhardilla": [

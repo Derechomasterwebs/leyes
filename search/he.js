@@ -8981,6 +8981,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title6",
       "art-78",
       "Artículo 78. Tipos impositivos."
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title4",
+      "art-23",
+      "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
     ]
   ],
   "heraldica": [
@@ -12995,6 +13001,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-10",
       "Artículo 10. Dirección General de Salud Pública, Calida"
+    ],
+    [
+      "BOE-A-2012-1034",
+      "title1",
+      "art-11",
+      "Artículo 11. Dirección General de Salud Pública, Calida"
     ]
   ],
   "heridas": [
@@ -13409,6 +13421,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title3",
       "art-34",
       "Artículo 34. Recompensas, cruces, medallas y pensiones "
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title3",
+      "art-34",
+      "Artículo 34. Recompensas, cruces, medallas y pensiones "
     ]
   ],
   "henares": [
@@ -13729,6 +13747,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title3",
       "art-28",
       "Artículo 28. Causas de la pérdida de la condición de pr"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
     ]
   ],
   "hermeticos": [
@@ -13781,6 +13805,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title3",
       "art-11",
       "Artículo 11. Trazabilidad."
+    ],
+    [
+      "BOE-A-2012-1034",
+      "title1",
+      "art-11",
+      "Artículo 11. Dirección General de Salud Pública, Calida"
     ]
   ],
   "he1": [

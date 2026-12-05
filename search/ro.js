@@ -301,6 +301,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del régimen fiscal aplicable a"
+    ],
+    [
+      "BOE-A-2012-1034",
+      "title1",
+      "art-6",
+      "Artículo 6. La Dirección General de Políticas de Apoyo "
     ]
   ],
   "rol": [
@@ -5047,6 +5053,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
       "Artículo único. Modificación del texto refundido de la "
+    ],
+    [
+      "BOE-A-2012-9111",
+      "title1",
+      "art-17",
+      "Artículo 17. Normas de Derecho Internacional Privado."
+    ],
+    [
+      "BOE-A-2012-9111",
+      "title2",
+      "art-23",
+      "Artículo 23. Ámbitos objetivo y subjetivo."
     ]
   ],
   "robustos": [
@@ -5709,6 +5727,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-4",
       "Artículo 4. Composición."
+    ],
+    [
+      "BOE-A-2011-18538",
+      "title4",
+      "art-7",
+      "Artículo 7. Consejo Rector."
     ]
   ],
   "roland": [
@@ -7377,6 +7401,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title16",
       "art-9-6",
       "Artículo 9. Utilización."
+    ],
+    [
+      "BOE-A-2011-19207",
+      "title3",
+      "art-7",
+      "Artículo 7. Información de programación y productos no "
     ]
   ],
   "rompedores": [

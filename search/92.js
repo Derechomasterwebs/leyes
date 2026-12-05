@@ -139,6 +139,18 @@ window.BOE_SEARCH_SHARDS["92"] = {
       "title5",
       "art-62",
       "Artículo 62. Adquisición de acciones y participaciones "
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title1",
+      "art-12",
+      "Artículo 12. De las limitaciones presupuestarias."
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title5",
+      "art-59",
+      "Artículo 59. Adquisición de acciones y participaciones "
     ]
   ],
   "923m": [
@@ -275,6 +287,12 @@ window.BOE_SEARCH_SHARDS["92"] = {
       "title5",
       "art-62",
       "Artículo 62. Adquisición de acciones y participaciones "
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title5",
+      "art-59",
+      "Artículo 59. Adquisición de acciones y participaciones "
     ]
   ],
   "921p": [

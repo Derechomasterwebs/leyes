@@ -1493,6 +1493,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-34",
       "Artículo 34. Seguimiento y evaluación."
+    ],
+    [
+      "BOE-A-2011-20370",
+      "title1",
+      "art-6",
+      "Artículo 6. Contratos para la formación y el aprendizaj"
+    ],
+    [
+      "BOE-A-2011-19239",
+      "title1",
+      "art-6",
+      "Artículo 6. Contratos para la formación y el aprendizaj"
     ]
   ],
   "duelo": [
@@ -2561,6 +2573,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title4",
       "art-10",
       "Artículo 10. Obligaciones en relación a los informes pe"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2012-4091",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-13-1985-de-25-de-may",
+      "Artículo primero. Modificación de la Ley 13/1985, de 25"
     ]
   ],
   "duplicidad": [
@@ -3347,6 +3371,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-12",
       "Artículo 12. Pagos a cuenta."
+    ],
+    [
+      "BOE-A-2012-9111",
+      "title1",
+      "art-13",
+      "Artículo 13. Prohibición del pago de anticipos."
     ]
   ],
   "dudas": [
@@ -5291,6 +5321,36 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title10",
       "art-150",
       "Artículo 150. Obligaciones de información sobre la ejec"
+    ],
+    [
+      "BOE-A-2012-9111",
+      "title1",
+      "art-8",
+      "Artículo 8. Requisitos de la información."
+    ],
+    [
+      "BOE-A-2012-9111",
+      "title1",
+      "art-9",
+      "Artículo 9. Información precontractual."
+    ],
+    [
+      "BOE-A-2012-9111",
+      "title1",
+      "art-11",
+      "Artículo 11. Forma y contenido del contrato."
+    ],
+    [
+      "BOE-A-2012-9111",
+      "title1",
+      "art-12",
+      "Artículo 12. Derecho de desistimiento."
+    ],
+    [
+      "BOE-A-2012-9111",
+      "title1",
+      "art-14",
+      "Artículo 14. Disposiciones específicas para los contrat"
     ]
   ],
   "duplicados": [
@@ -6287,6 +6347,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title4",
       "art-32",
       "Artículo 32. Delegación de funciones y sustitución."
+    ],
+    [
+      "BOE-A-2011-19207",
+      "title7",
+      "art-17",
+      "Artículo 17. Disposiciones comunes."
     ]
   ],
   "dueno": [
@@ -9439,6 +9505,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title5",
       "art-67",
       "Artículo 67. Obligaciones de la IIC subordinada."
+    ],
+    [
+      "BOE-A-2012-4091",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-26-1988-de-29-de-juli",
+      "Artículo cuarto. Modificación de la Ley 26/1988, de 29 "
     ]
   ],
   "dulce": [
@@ -10457,6 +10529,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title5",
       "art-73",
       "Artículo 73. Disposiciones especiales de las IIC de inv"
+    ],
+    [
+      "BOE-A-2012-1674",
+      "title1",
+      "art-1",
+      "Artículo 1. Medidas para el saneamiento de los balances"
     ]
   ],
   "dudosa": [
@@ -11657,6 +11735,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-11",
       "Artículo 11. Duración y prórroga de los contratos."
+    ],
+    [
+      "BOE-A-2012-9110",
+      "title1",
+      "art-2",
+      "Artículo 2. Formación profesional."
+    ],
+    [
+      "BOE-A-2012-2076",
+      "title1",
+      "art-2",
+      "Artículo 2. Formación profesional."
     ]
   ],
   "duplicar": [

@@ -321,6 +321,12 @@ window.BOE_SEARCH_SHARDS["rt"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-7-2010-de-31-de-marzo-",
       "Artículo único. Modificación de la Ley 7/2010, de 31 de"
+    ],
+    [
+      "BOE-A-2012-5338",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 17/2006, de 5 de jun"
     ]
   ],
   "rtc": [

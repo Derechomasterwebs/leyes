@@ -713,6 +713,12 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-7-2010-de-31-de-marzo-",
       "Artículo único. Modificación de la Ley 7/2010, de 31 de"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title6",
+      "art-73",
+      "Artículo 73. Tasas."
     ]
   ],
   "azucares": [

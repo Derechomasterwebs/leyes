@@ -2511,6 +2511,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title7",
       "art-339",
       "Artículo 339. Régimen jurídico y concepto de abordaje."
+    ],
+    [
+      "BOE-A-2012-6810",
+      "title1",
+      "art-1",
+      "Artículo 1. Supresión de la Representación Permanente d"
     ]
   ],
   "brevedad": [
@@ -4972,6 +4978,18 @@ window.BOE_SEARCH_SHARDS["br"] = {
     ],
     [
       "BOE-A-2012-15651",
+      "title3",
+      "art-27",
+      "Artículo 27. Personal laboral del sector público estata"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title2",
+      "art-21",
+      "Artículo 21. Agencia Estatal de Administración Tributar"
+    ],
+    [
+      "BOE-A-2012-8745",
       "title3",
       "art-27",
       "Artículo 27. Personal laboral del sector público estata"

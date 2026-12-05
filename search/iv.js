@@ -811,6 +811,12 @@ window.BOE_SEARCH_SHARDS["iv"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-87",
+      "Artículo 87. Cesión de la recaudación líquida del Impue"
     ]
   ],
   "ive": [

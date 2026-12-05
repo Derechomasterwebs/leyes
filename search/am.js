@@ -1085,6 +1085,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-16",
       "Artículo 16. Atraque, amarre y fondeo de buques inactiv"
+    ],
+    [
+      "BOE-A-2011-19239",
+      "title1",
+      "art-2",
+      "Artículo 2. Certificados de profesionalidad que se esta"
     ]
   ],
   "ambiente": [
@@ -12597,6 +12603,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-24",
       "Artículo 24. Financiación y gestión."
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title1",
+      "art-13",
+      "Artículo 13. De las ampliaciones e incorporaciones de c"
     ]
   ],
   "ampare": [
@@ -13961,6 +13973,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-6",
       "Artículo 6. Fecha y frecuencia de las inspecciones técn"
+    ],
+    [
+      "BOE-A-2012-7655",
+      "title1",
+      "art-2",
+      "Artículo 2. Clases de vehículos de transporte sanitario"
+    ],
+    [
+      "BOE-A-2012-7655",
+      "title1",
+      "art-3",
+      "Artículo 3. Características de los vehículos."
+    ],
+    [
+      "BOE-A-2012-7655",
+      "title1",
+      "art-4",
+      "Artículo 4. Dotación de personal."
     ]
   ],
   "amejoramiento": [
@@ -15327,6 +15357,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-78",
       "Artículo 78. Cálculo del valor liquidativo y régimen de"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
     ]
   ],
   "amortizacion": [
@@ -16905,6 +16941,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-51",
       "Artículo 51. Limitaciones a la capacidad de inversión."
+    ],
+    [
+      "BOE-A-2012-4440",
+      "title4",
+      "art-9",
+      "Artículo 9. Condición de agente edificador de SEPES en "
+    ],
+    [
+      "BOE-A-2012-4440",
+      "title4",
+      "art-10",
+      "Artículo 10. Procedimiento para la atribución de actuac"
     ]
   ],
   "amortizar": [
@@ -17153,6 +17201,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-49",
       "Artículo 49. Inversión en valores no cotizados."
+    ],
+    [
+      "BOE-A-2012-1674",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación del Real Decreto-ley 9/2009, d"
     ]
   ],
   "ambulancia": [
@@ -17245,6 +17299,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-38",
       "Artículo 38. Objeto, ámbito de aplicación y régimen jur"
+    ],
+    [
+      "BOE-A-2012-7655",
+      "title1",
+      "art-3",
+      "Artículo 3. Características de los vehículos."
     ]
   ],
   "ampliados": [
@@ -17927,6 +17987,30 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title6",
       "art-100",
       "Artículo 100. Recursos propios."
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title5",
+      "art-51",
+      "Artículo 51. Información de la evolución de la Deuda de"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title6",
+      "art-60",
+      "Artículo 60. Coeficientes de actualización del valor de"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title6",
+      "art-62",
+      "Artículo 62. Coeficientes de corrección monetaria."
+    ],
+    [
+      "BOE-A-2012-4441",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificaciones en el Impuesto sobre la Rent"
     ]
   ],
   "ampliada": [
@@ -19227,6 +19311,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2011-19606",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "amparandose": [
@@ -20023,6 +20113,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-2",
       "Artículo 2. Supresión de la entidad pública empresarial"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-112",
+      "Artículo 112. Financiación de instituciones del municip"
+    ],
+    [
+      "BOE-A-2011-18721",
+      "title1",
+      "art-7",
+      "Artículo 7. Vocalías."
     ]
   ],
   "amplie": [
@@ -20455,6 +20557,30 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-34",
       "Artículo 34. Conversión y desinversión de los instrumen"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title5",
+      "art-31",
+      "Artículo 31. Modificación de la Ley 44/2002, de 22 de n"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title7",
+      "art-39",
+      "Artículo 39. Modificación de la retribución de la activ"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title3",
+      "art-5",
+      "Artículo 5. Modificación de la retribución de la activi"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title3",
+      "art-6",
+      "Artículo 6. Retribución de la actividad de transporte d"
     ]
   ],
   "amueblados": [
@@ -20585,6 +20711,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-59",
       "Artículo 59. Protocolos de actuación en el ámbito de la"
+    ],
+    [
+      "BOE-A-2012-5403",
+      "title2",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 16/2003, de 28 de ma"
+    ],
+    [
+      "BOE-A-2012-5403",
+      "title4",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 29/2006, de 26 de ju"
     ]
   ],
   "amparado": [
@@ -22197,6 +22335,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-10",
       "Artículo 10. Emisión de certificados veterinarios de ex"
+    ],
+    [
+      "BOE-A-2012-4440",
+      "title3",
+      "art-5",
+      "Artículo 5. Financiación de las ayudas y de las actuaci"
     ]
   ],
   "amenazados": [
@@ -22397,6 +22541,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
       "Artículo primero. Modificación de la Ley 22/1988, de 28"
+    ],
+    [
+      "BOE-A-2011-19209",
+      "title1",
+      "art-5",
+      "Artículo 5. Criterios de integración de los espacios pr"
     ]
   ],
   "amojonamiento": [
@@ -22781,6 +22931,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title8",
       "art-113",
       "Artículo 113. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title8",
+      "art-120",
+      "Artículo 120. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "amenazada": [
@@ -24271,6 +24427,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-23",
       "Artículo 23. Oferta de empleo público u otro instrument"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title3",
+      "art-23",
+      "Artículo 23. Oferta de empleo público u otro instrument"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title3",
+      "art-7",
+      "Artículo 7. Establecimiento de medidas en los sistemas "
     ]
   ],
   "amparadas": [
@@ -25755,6 +25923,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-10",
       "Artículo 10. Conceptos de inversión."
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title3",
+      "art-7",
+      "Artículo 7. Establecimiento de medidas en los sistemas "
     ]
   ],
   "aminoradas": [
@@ -26787,6 +26961,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title8",
       "art-34",
       "Artículo 34. Medidas de reducción de riesgo en zonas es"
+    ],
+    [
+      "BOE-A-2011-19209",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos de la RAMPE."
+    ],
+    [
+      "BOE-A-2011-19209",
+      "title1",
+      "art-6",
+      "Artículo 6. Procedimiento para la incorporación de los "
     ]
   ],
   "america": [
@@ -28615,6 +28801,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title6",
       "art-11",
       "Artículo 11. Inspecciones."
+    ],
+    [
+      "BOE-A-2012-5403",
+      "title4",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 29/2006, de 26 de ju"
     ]
   ],
   "amarras": [
@@ -28855,6 +29047,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-9",
       "Artículo 9. Actualización de balances."
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title3",
+      "art-23",
+      "Artículo 23. Oferta de empleo público u otro instrument"
     ]
   ],
   "amortizando": [
@@ -29055,6 +29253,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
     ]
   ],
   "amplificacion": [
@@ -29495,6 +29699,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title7",
       "art-130",
       "Artículo 130. Telepromoción."
+    ],
+    [
+      "BOE-A-2011-19207",
+      "title4",
+      "art-9",
+      "Artículo 9. Condiciones y requisitos de las telepromoci"
     ]
   ],
   "amueblada": [
@@ -30973,6 +31183,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-1",
       "Artículo 1. Declaración del Corredor de migración de ce"
+    ],
+    [
+      "BOE-A-2011-19209",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones de la Dirección General de Medio "
+    ],
+    [
+      "BOE-A-2011-19209",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos de la RAMPE."
     ]
   ],
   "amparos": [

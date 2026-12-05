@@ -441,6 +441,18 @@ window.BOE_SEARCH_SHARDS["ie"] = {
       "title1",
       "art-3",
       "Artículo 3. Retribución de la actividad distribución y "
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title3",
+      "art-5",
+      "Artículo 5. Modificación de la retribución de la activi"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title3",
+      "art-6",
+      "Artículo 6. Retribución de la actividad de transporte d"
     ]
   ],
   "ie2004": [
@@ -713,6 +725,22 @@ window.BOE_SEARCH_SHARDS["ie"] = {
       "title7",
       "art-83",
       "Artículo 83. Determinación de la participación total en"
+    ]
+  ],
+  "ie2012": [
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-83",
+      "Artículo 83. Determinación del Fondo Complementario de "
+    ]
+  ],
+  "ie2011": [
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-84",
+      "Artículo 84. Determinación de la participación total en"
     ]
   ]
 };

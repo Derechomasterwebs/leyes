@@ -2261,6 +2261,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-21-2003-de-7-de-juli",
       "Artículo segundo. Modificación de la Ley 21/2003, de 7 "
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title6",
+      "art-34",
+      "Artículo 34. Modificación de la Ley 21/2003, de 7 de ju"
     ]
   ],
   "aereas": [
@@ -5425,6 +5431,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title2",
       "art-8",
       "Artículo 8. Coordinación de las distintas administracio"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title6",
+      "art-33",
+      "Artículo 33. Modificación del Real Decreto-ley 13/2010,"
     ]
   ],
   "aeroportuarias": [
@@ -5973,6 +5985,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title6",
+      "art-33",
+      "Artículo 33. Modificación del Real Decreto-ley 13/2010,"
     ]
   ],
   "aespj": [
@@ -7485,6 +7503,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-21-2003-de-7-de-juli",
       "Artículo segundo. Modificación de la Ley 21/2003, de 7 "
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title6",
+      "art-33",
+      "Artículo 33. Modificación del Real Decreto-ley 13/2010,"
     ]
   ],
   "aeronave": [
@@ -9175,6 +9199,60 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title10",
       "art-42",
       "Artículo 42. Registro Oficial de Productores y Operador"
+    ],
+    [
+      "BOE-A-2011-19527",
+      "title2",
+      "art-3",
+      "Artículo 3. Obligaciones de información sobre los acuer"
+    ],
+    [
+      "BOE-A-2011-19527",
+      "title2",
+      "art-4",
+      "Artículo 4. Consulta a las compañías aéreas."
+    ],
+    [
+      "BOE-A-2011-19527",
+      "title3",
+      "art-5",
+      "Artículo 5. Procedimiento de asignación de derechos de "
+    ],
+    [
+      "BOE-A-2011-19527",
+      "title3",
+      "art-6",
+      "Artículo 6. Legitimación."
+    ],
+    [
+      "BOE-A-2011-19527",
+      "title3",
+      "art-9",
+      "Artículo 9. Instrucción del procedimiento y confidencia"
+    ],
+    [
+      "BOE-A-2011-19527",
+      "title3",
+      "art-11",
+      "Artículo 11. Valoración de los proyectos operativos."
+    ],
+    [
+      "BOE-A-2011-19527",
+      "title3",
+      "art-13",
+      "Artículo 13. Terminación del procedimiento."
+    ],
+    [
+      "BOE-A-2011-19527",
+      "title4",
+      "art-16",
+      "Artículo 16. Revocación."
+    ],
+    [
+      "BOE-A-2011-19527",
+      "title5",
+      "art-20",
+      "Artículo 20. Control y revocación."
     ]
   ],
   "aeronautica": [
@@ -11519,6 +11597,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-3",
       "Artículo 3. Organismos públicos supervisores y organism"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title6",
+      "art-33",
+      "Artículo 33. Modificación del Real Decreto-ley 13/2010,"
     ]
   ],
   "aeroespaciales": [
@@ -12109,6 +12193,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title5",
       "art-51",
       "Artículo 51. Operaciones de crédito autorizadas a organ"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title5",
+      "art-50",
+      "Artículo 50. Operaciones de crédito autorizadas a Organ"
     ]
   ],
   "aerotermica": [
@@ -13225,6 +13315,18 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title6",
       "art-81",
       "Artículo 81. Actualización de las prestaciones patrimon"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title6",
+      "art-33",
+      "Artículo 33. Modificación del Real Decreto-ley 13/2010,"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title6",
+      "art-34",
+      "Artículo 34. Modificación de la Ley 21/2003, de 7 de ju"
     ]
   ],
   "aede": [
@@ -15241,6 +15343,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title2",
       "art-50",
       "Artículo 50. Operación de aeronaves civiles pilotadas p"
+    ],
+    [
+      "BOE-A-2011-19527",
+      "title3",
+      "art-12",
+      "Artículo 12. Criterios de valoración de los proyectos o"
     ]
   ],
   "aeroclubes": [

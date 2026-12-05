@@ -326,5 +326,27 @@ window.BOE_SEARCH_SHARDS["ia"] = {
       "art-91",
       "Artículo 91. Cesión de rendimientos recaudatorios del I"
     ]
+  ],
+  "ia2012": [
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-86",
+      "Artículo 86. Cesión de rendimientos recaudatorios del I"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-94",
+      "Artículo 94. Cesión de rendimientos recaudatorios del I"
+    ]
+  ],
+  "iata": [
+    [
+      "BOE-A-2011-19527",
+      "title5",
+      "art-20",
+      "Artículo 20. Control y revocación."
+    ]
   ]
 };

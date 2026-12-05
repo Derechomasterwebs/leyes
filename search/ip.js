@@ -241,6 +241,18 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title6",
       "art-81",
       "Artículo 81. Actualización de las prestaciones patrimon"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title6",
+      "art-34",
+      "Artículo 34. Modificación de la Ley 21/2003, de 7 de ju"
+    ],
+    [
+      "BOE-A-2012-5403",
+      "title4",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 29/2006, de 26 de ju"
     ]
   ],
   "iprem": [
@@ -823,6 +835,12 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title7",
       "art-86",
       "Artículo 86. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-89",
+      "Artículo 89. Cesión de la recaudación líquida por Impue"
     ]
   ],
   "ipp": [
@@ -897,6 +915,12 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title7",
       "art-94",
       "Artículo 94. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-97",
+      "Artículo 97. Cesión de la recaudación líquida por Impue"
     ]
   ],
   "ipsi": [
@@ -1077,6 +1101,14 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title10",
       "art-39",
       "Artículo 39. Cálculo del valor del incentivo a la mejor"
+    ]
+  ],
+  "ip04": [
+    [
+      "BOE-A-2012-3165",
+      "title1",
+      "art-5",
+      "Artículo 5. Verificaciones periódicas."
     ]
   ]
 };

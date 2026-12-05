@@ -5663,6 +5663,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title5",
+      "art-52",
+      "Artículo 52. Importe de los Avales del Estado."
+    ],
+    [
+      "BOE-A-2011-19606",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "naviera": [
@@ -9899,6 +9911,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title5",
+      "art-52",
+      "Artículo 52. Importe de los Avales del Estado."
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title8",
+      "art-121",
+      "Artículo 121. Cotización a derechos pasivos y a las Mut"
     ]
   ],
   "navieros": [
@@ -13209,6 +13233,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-42-2007-de-13-de-dic",
       "Artículo segundo. Modificación de la Ley 42/2007, de 13"
+    ],
+    [
+      "BOE-A-2012-5989",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-42-2007-de-13-de-dic",
+      "Artículo segundo. Modificación de la Ley 42/2007, de 13"
+    ],
+    [
+      "BOE-A-2011-19209",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos de la RAMPE."
     ]
   ],
   "nacera": [
@@ -13609,6 +13645,24 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-30",
       "Artículo 30. Jornada, horario, vacaciones, permisos, li"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title1",
+      "art-2",
+      "Artículo 2. Paga extraordinaria del mes de diciembre de"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title1",
+      "art-6",
+      "Artículo 6. Aplicación del artículo 31 del Estatuto de "
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title5",
+      "art-27",
+      "Artículo 27. Modificación de la Ley 1/2004, de 21 de di"
     ]
   ],
   "natividad": [
@@ -14287,6 +14341,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-7",
       "Artículo 7. Beneficiarios."
+    ],
+    [
+      "BOE-A-2012-8406",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-3-2009-de-3-de-abril",
+      "Artículo segundo. Modificación de la Ley 3/2009, de 3 d"
     ]
   ],
   "nacion": [
@@ -15751,6 +15811,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
       "Artículo primero. Modificación de la Ley 22/1988, de 28"
+    ],
+    [
+      "BOE-A-2011-19606",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "naciones": [
@@ -18519,6 +18585,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title11",
       "art-521",
       "Artículo 521. Amortización del conocimiento."
+    ],
+    [
+      "BOE-A-2012-9112",
+      "title2",
+      "art-6",
+      "Artículo 6. Requisito de procedibilidad y libre disposi"
     ]
   ],
   "nace": [
@@ -19065,6 +19137,24 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title7",
       "art-108",
       "Artículo 108. Retenciones a practicar a las Entidades l"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title2",
+      "art-17",
+      "Artículo 17. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title4",
+      "art-23",
+      "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-111",
+      "Artículo 111. Retenciones a practicar a las Entidades l"
     ]
   ],
   "nave": [
@@ -22213,6 +22303,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-244-quater",
       "Artículo 244 quáter. Protección de las reservas."
+    ],
+    [
+      "BOE-A-2011-19209",
+      "title1",
+      "art-5",
+      "Artículo 5. Criterios de integración de los espacios pr"
     ]
   ],
   "naturalistica": [
@@ -22791,6 +22887,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title16",
       "art-265",
       "Artículo 265."
+    ],
+    [
+      "BOE-A-2011-19207",
+      "title7",
+      "art-16",
+      "Artículo 16. Inserción de comunicación comercial que no"
     ]
   ],
   "narrar": [
@@ -22855,6 +22957,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 34/2002, de 11 de ju"
     ]
   ],
   "nacras": [
@@ -23065,6 +23173,14 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-1",
       "Artículo 1. Naturaleza jurídica de la Organización Cole"
+    ]
+  ],
+  "navegan": [
+    [
+      "BOE-A-2011-19606",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ]
 };

@@ -1045,6 +1045,12 @@ window.BOE_SEARCH_SHARDS["ov"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "ovoproductos": [
@@ -1187,6 +1193,12 @@ window.BOE_SEARCH_SHARDS["ov"] = {
       "title6",
       "art-24",
       "Artículo 24. Generalidades."
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title5",
+      "art-52-bis",
+      "Artículo 52 bis. Avales para garantizar emisiones de bo"
     ]
   ],
   "ovi": [

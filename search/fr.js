@@ -2449,6 +2449,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-7-2010-de-31-de-marzo-",
       "Artículo único. Modificación de la Ley 7/2010, de 31 de"
+    ],
+    [
+      "BOE-A-2011-19207",
+      "title6",
+      "art-14",
+      "Artículo 14. Condiciones y requisitos del emplazamiento"
     ]
   ],
   "fresco": [
@@ -6191,6 +6197,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title7",
       "art-12",
       "Artículo 12. Conservación de la información alimentaria"
+    ],
+    [
+      "BOE-A-2012-2722",
+      "title1",
+      "art-3",
+      "Artículo 3. Obligaciones de suministro de información p"
     ]
   ],
   "fraccionaria": [
@@ -7281,6 +7293,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-18",
       "Artículo 18. Documento comercial y certificado sanitari"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title5",
+      "art-27",
+      "Artículo 27. Modificación de la Ley 1/2004, de 21 de di"
     ]
   ],
   "fraudulentas": [
@@ -7603,6 +7621,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title6",
       "art-95",
       "Artículo 95. Comercialización por las SGIIC de acciones"
+    ],
+    [
+      "BOE-A-2012-1679",
+      "title1",
+      "art-2",
+      "Artículo 2. Vocales representantes de las infraestructu"
     ]
   ],
   "frecuencia": [
@@ -9269,6 +9293,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
       "Artículo único. Modificación del texto refundido de la "
+    ],
+    [
+      "BOE-A-2011-19209",
+      "title1",
+      "art-5",
+      "Artículo 5. Criterios de integración de los espacios pr"
     ]
   ],
   "francesa": [
@@ -9349,6 +9379,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-30",
       "Artículo 30. Acuerdo entre el Reino de España, la Repúb"
+    ],
+    [
+      "BOE-A-2011-19245",
+      "title1",
+      "art-3",
+      "Artículo 3. Estructura."
     ]
   ],
   "francia": [
@@ -9805,6 +9841,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-6",
       "Artículo 6. Modificación de la Ley 7/1996, de 15 de ene"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title4",
+      "art-23",
+      "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
     ]
   ],
   "frio": [
@@ -10245,6 +10287,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title6",
+      "art-67",
+      "Artículo 67. Adquisiciones intracomunitarias de gas, el"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title6",
+      "art-69",
+      "Artículo 69. Sujeto pasivo en las adquisiciones intraco"
     ]
   ],
   "fronteriza": [
@@ -12631,6 +12685,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title4",
+      "art-23",
+      "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
     ]
   ],
   "franqueados": [
@@ -14535,6 +14595,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-10",
       "Artículo 10. Puntos habilitados para los controles y pe"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title5",
+      "art-27",
+      "Artículo 27. Modificación de la Ley 1/2004, de 21 de di"
     ]
   ],
   "fraudulenta": [
@@ -15535,6 +15601,30 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-8",
       "Artículo 8. Tipo de gravamen reducido en el Impuesto so"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title4",
+      "art-26",
+      "Artículo 26. Modificaciones relativas al Impuesto sobre"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-86",
+      "Artículo 86. Cesión de rendimientos recaudatorios del I"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-94",
+      "Artículo 94. Cesión de rendimientos recaudatorios del I"
+    ],
+    [
+      "BOE-A-2012-4441",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificaciones relativas al Impuesto sobre "
     ]
   ],
   "frustrado": [
@@ -16061,6 +16151,24 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-8",
       "Artículo 8. Tipo de gravamen reducido en el Impuesto so"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title4",
+      "art-26",
+      "Artículo 26. Modificaciones relativas al Impuesto sobre"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title6",
+      "art-63",
+      "Artículo 63. Pago fraccionado del Impuesto sobre Socied"
+    ],
+    [
+      "BOE-A-2012-4441",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificaciones relativas al Impuesto sobre "
     ]
   ],
   "franjas": [
@@ -20151,6 +20259,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title8",
       "art-82",
       "Artículo 82. Medidas cautelares en el procedimiento san"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
     ]
   ],
   "fragilidad": [
@@ -20201,6 +20315,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2011-19209",
+      "title1",
+      "art-5",
+      "Artículo 5. Criterios de integración de los espacios pr"
     ]
   ],
   "franquicias": [
@@ -20395,6 +20515,66 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-26",
       "Artículo 26. Gestión de casilleros domiciliarios por lo"
+    ],
+    [
+      "BOE-A-2011-18539",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza y adscripción."
+    ],
+    [
+      "BOE-A-2011-18539",
+      "title1",
+      "art-2",
+      "Artículo 2. Competencias."
+    ],
+    [
+      "BOE-A-2011-18539",
+      "title1",
+      "art-7",
+      "Artículo 7. Secretaría de la Comisión."
+    ],
+    [
+      "BOE-A-2011-18539",
+      "title1",
+      "art-11",
+      "Artículo 11. Funcionamiento."
+    ],
+    [
+      "BOE-A-2011-18539",
+      "title2",
+      "art-14",
+      "Artículo 14. Características generales de las emisiones"
+    ],
+    [
+      "BOE-A-2011-18539",
+      "title2",
+      "art-15",
+      "Artículo 15. Solicitudes de emisiones."
+    ],
+    [
+      "BOE-A-2011-18539",
+      "title2",
+      "art-16",
+      "Artículo 16. Programa anual de emisiones de sellos de c"
+    ],
+    [
+      "BOE-A-2011-18539",
+      "title2",
+      "art-17",
+      "Artículo 17. Autorización de emisiones."
+    ],
+    [
+      "BOE-A-2011-18539",
+      "title2",
+      "art-18",
+      "Artículo 18. Diseño y fabricación de emisiones."
+    ],
+    [
+      "BOE-A-2011-18539",
+      "title2",
+      "art-19",
+      "Artículo 19. Deber de colaboración."
     ]
   ],
   "fregeneda": [
@@ -21761,6 +21941,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-19",
       "Artículo 19. Normas de circulación."
+    ],
+    [
+      "BOE-A-2012-7655",
+      "title1",
+      "art-3",
+      "Artículo 3. Características de los vehículos."
     ]
   ],
   "franquearlas": [
@@ -22182,6 +22368,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
     ],
     [
       "BOE-A-2012-10867",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2011-19606",
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."

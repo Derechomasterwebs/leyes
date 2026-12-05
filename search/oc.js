@@ -1667,6 +1667,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-51",
       "Artículo 51. Operaciones de crédito autorizadas a organ"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title5",
+      "art-50",
+      "Artículo 50. Operaciones de crédito autorizadas a Organ"
     ]
   ],
   "ocasionados": [
@@ -6625,6 +6631,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
       "Artículo primero. Modificación de la Ley 22/1988, de 28"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title2",
+      "art-17",
+      "Artículo 17. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2011-19207",
+      "title7",
+      "art-16",
+      "Artículo 16. Inserción de comunicación comercial que no"
     ]
   ],
   "ocasione": [
@@ -7487,6 +7505,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-4",
       "Artículo 4. Ampliación de las posibilidades de aplicaci"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title2",
+      "art-17",
+      "Artículo 17. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title2",
+      "art-21",
+      "Artículo 21. Se modifica el Real Decreto 1369/2006, de "
     ]
   ],
   "ocupacional": [
@@ -7795,6 +7825,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-3",
       "Artículo 3. Fuentes de información en farmacovigilancia"
+    ],
+    [
+      "BOE-A-2011-20370",
+      "title1",
+      "art-5",
+      "Artículo 5. Formadores."
+    ],
+    [
+      "BOE-A-2011-19239",
+      "title1",
+      "art-5",
+      "Artículo 5. Formadores."
     ]
   ],
   "ocupaciones": [
@@ -9281,6 +9323,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-114",
       "Artículo 114. Modificación de la Ley 56/2003, de 16 de "
+    ],
+    [
+      "BOE-A-2012-2076",
+      "title2",
+      "art-7",
+      "Artículo 7. Bonificaciones de cuotas por transformación"
+    ],
+    [
+      "BOE-A-2011-18721",
+      "title1",
+      "art-7",
+      "Artículo 7. Vocalías."
     ]
   ],
   "octies": [
@@ -10428,6 +10482,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
     ],
     [
       "BOE-A-2012-10863",
+      "title3",
+      "art-11",
+      "Artículo 11. Espacios y equipamientos."
+    ],
+    [
+      "BOE-A-2011-19606",
+      "title3",
+      "art-11",
+      "Artículo 11. Espacios y equipamientos."
+    ],
+    [
+      "BOE-A-2011-19534",
       "title3",
       "art-11",
       "Artículo 11. Espacios y equipamientos."
@@ -14301,6 +14367,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-4",
       "Artículo 4. Participación."
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title3",
+      "art-26",
+      "Artículo 26. Retribuciones de los funcionarios del Esta"
     ]
   ],
   "ocurra": [
@@ -15343,6 +15415,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-18",
       "Artículo octavo. Modificación del párrafo inicial, supr"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title5",
+      "art-31",
+      "Artículo 31. Modificación de la Ley 44/2002, de 22 de n"
+    ],
+    [
+      "BOE-A-2011-18914",
+      "title1",
+      "art-5",
+      "Artículo 5. Subsidio por incapacidad temporal."
     ]
   ],
   "ocupen": [
@@ -17955,6 +18039,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title7",
       "art-40",
       "Artículo 40. Régimen disciplinario."
+    ],
+    [
+      "BOE-A-2012-9110",
+      "title5",
+      "art-23",
+      "Artículo 23. De las modalidades procesales."
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
+    ],
+    [
+      "BOE-A-2012-2076",
+      "title5",
+      "art-23",
+      "Artículo 23. De las modalidades procesales"
     ]
   ],
   "ocurridas": [
@@ -23801,6 +23903,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-27",
       "Artículo 27. Condiciones particulares de los ámbitos y "
+    ],
+    [
+      "BOE-A-2012-9111",
+      "title2",
+      "art-28",
+      "Artículo 28. Seguro."
     ]
   ],
   "ocasionadas": [
@@ -25803,6 +25911,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-9",
       "Artículo 9. Arbitrio sobre Importaciones y Entregas de "
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title6",
+      "art-71",
+      "Artículo 71. Modificación de las definiciones de gasoli"
     ]
   ],
   "ocultar": [
@@ -26669,6 +26783,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2011-19606",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2011-19606",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "ocular": [
@@ -26991,6 +27117,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Real Decreto 661/2007, de "
+    ],
+    [
+      "BOE-A-2011-19606",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
     ]
   ],
   "oceanos": [
@@ -27471,6 +27603,36 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-19-1994-de-6-de-julio-",
       "Artículo único. Modificación de la Ley 19/1994, de 6 de"
+    ],
+    [
+      "BOE-A-2012-6810",
+      "title1",
+      "art-1",
+      "Artículo 1. Supresión de la Representación Permanente d"
+    ],
+    [
+      "BOE-A-2011-19244",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2011-19244",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones del Consejo."
+    ],
+    [
+      "BOE-A-2011-19244",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición del Pleno."
+    ],
+    [
+      "BOE-A-2011-19244",
+      "title1",
+      "art-9",
+      "Artículo 9. Órganos de apoyo."
     ]
   ],
   "ocupo": [
@@ -28045,6 +28207,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 34/2002, de 11 de ju"
     ]
   ],
   "ocasionare": [

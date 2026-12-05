@@ -485,6 +485,18 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title2",
       "art-4",
       "Artículo 4. Servicios de cercanías y regionales traspas"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 54/1997, de 27 de no"
+    ],
+    [
+      "BOE-A-2012-4091",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-24-1988-de-28-de-jul",
+      "Artículo tercero. Modificación de la Ley 24/1988, de 28"
     ]
   ],
   "ibericas": [
@@ -1217,6 +1229,18 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title8",
       "art-43",
       "Artículo 43. Relaciones científicas, técnicas y cultura"
+    ],
+    [
+      "BOE-A-2011-20640",
+      "title1",
+      "art-7",
+      "Artículo 7. Comisión Delegada del Gobierno para Asuntos"
+    ],
+    [
+      "BOE-A-2011-20640",
+      "title1",
+      "art-8",
+      "Artículo 8. Comisión Delegada del Gobierno para Asuntos"
     ]
   ],
   "iberoamericana": [
@@ -1569,6 +1593,12 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title3",
       "art-9",
       "Artículo 9. Titulares iniciales."
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title3",
+      "art-5",
+      "Artículo 5. Modificación de la retribución de la activi"
     ]
   ],
   "ibte": [
@@ -1651,6 +1681,20 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title3",
       "art-11",
       "Artículo 11. Cálculo de la retribución base."
+    ]
+  ],
+  "ibex": [
+    [
+      "BOE-A-2012-1679",
+      "title1",
+      "art-2",
+      "Artículo 2. Vocales representantes de las infraestructu"
+    ],
+    [
+      "BOE-A-2012-1679",
+      "title1",
+      "art-4",
+      "Artículo 4. Designación de los vocales representantes d"
     ]
   ]
 };

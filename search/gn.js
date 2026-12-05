@@ -229,6 +229,12 @@ window.BOE_SEARCH_SHARDS["gn"] = {
       "title2",
       "art-2",
       "Artículo 2. Instalaciones incluidas en el régimen de ac"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
     ]
   ],
   "gnc": [
@@ -345,6 +351,12 @@ window.BOE_SEARCH_SHARDS["gn"] = {
       "title7",
       "art-102",
       "Artículo 102. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-105",
+      "Artículo 105. Subvenciones a las Entidades locales por "
     ]
   ],
   "gnss": [

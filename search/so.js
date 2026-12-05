@@ -18567,6 +18567,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-5",
       "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2011-19606",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
     ]
   ],
   "solidos": [
@@ -32449,6 +32455,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2011-19606",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "soporta": [
@@ -32493,6 +32505,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-6",
       "Artículo 6. Composición y funciones de la Comisión de C"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
     ]
   ],
   "sorteos": [
@@ -32621,6 +32639,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-7-2010-de-31-de-marzo-",
       "Artículo único. Modificación de la Ley 7/2010, de 31 de"
+    ],
+    [
+      "BOE-A-2012-1679",
+      "title1",
+      "art-9",
+      "Artículo 9. Procedimiento para el nombramiento de los v"
     ]
   ],
   "solicitada": [
@@ -36631,6 +36655,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title9",
       "art-89",
       "Artículo 89. Criterios para la determinación de sancion"
+    ],
+    [
+      "BOE-A-2012-5993",
+      "title3",
+      "art-15",
+      "Artículo 15. Externalización de funciones."
+    ],
+    [
+      "BOE-A-2012-5993",
+      "title5",
+      "art-22",
+      "Artículo 22. Deber de constitución de una entidad de di"
+    ],
+    [
+      "BOE-A-2012-4091",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-legislativo-1",
+      "Artículo segundo. Modificación del Real Decreto Legisla"
     ]
   ],
   "solucion": [
@@ -37709,6 +37751,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-50",
       "Artículo 50. Deuda Pública."
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title5",
+      "art-49",
+      "Artículo 49. Deuda Pública."
     ]
   ],
   "solicitaran": [
@@ -42725,6 +42773,36 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-23",
       "Artículo 23. Designación de árbitros."
+    ],
+    [
+      "BOE-A-2012-1679",
+      "title1",
+      "art-2",
+      "Artículo 2. Vocales representantes de las infraestructu"
+    ],
+    [
+      "BOE-A-2012-1679",
+      "title1",
+      "art-4",
+      "Artículo 4. Designación de los vocales representantes d"
+    ],
+    [
+      "BOE-A-2012-1679",
+      "title1",
+      "art-5",
+      "Artículo 5. Designación de los vocales representantes d"
+    ],
+    [
+      "BOE-A-2012-1679",
+      "title1",
+      "art-6",
+      "Artículo 6. Designación de los vocales representantes d"
+    ],
+    [
+      "BOE-A-2012-1679",
+      "title1",
+      "art-7",
+      "Artículo 7. Designación de los vocales representantes d"
     ]
   ],
   "sobrantes": [
@@ -44453,6 +44531,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title8",
       "art-134",
       "Artículo 134. Función de vigilancia y supervisión."
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title2",
+      "art-15",
+      "Artículo 15. Comités externos del biobanco."
     ]
   ],
   "solucionado": [
@@ -44497,6 +44581,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-9",
       "Artículo 9. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2012-9110",
+      "title3",
+      "art-14",
+      "Artículo 14. Negociación colectiva."
+    ],
+    [
+      "BOE-A-2012-2076",
+      "title3",
+      "art-14",
+      "Artículo 14. Negociación colectiva."
     ]
   ],
   "solventar": [
@@ -44805,6 +44901,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-16",
       "Artículo 16. Objeto."
+    ],
+    [
+      "BOE-A-2012-9110",
+      "title3",
+      "art-14",
+      "Artículo 14. Negociación colectiva."
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
+    ],
+    [
+      "BOE-A-2012-2076",
+      "title3",
+      "art-14",
+      "Artículo 14. Negociación colectiva."
     ]
   ],
   "sometan": [
@@ -45569,6 +45683,30 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2012-1679",
+      "title1",
+      "art-14",
+      "Artículo 14. Ejercicio de las funciones de los vocales."
+    ],
+    [
+      "BOE-A-2012-1034",
+      "title1",
+      "art-9",
+      "Artículo 9. Secretaría General Técnica de Sanidad, Serv"
+    ],
+    [
+      "BOE-A-2011-18539",
+      "title1",
+      "art-2",
+      "Artículo 2. Competencias."
     ]
   ],
   "soportar": [
@@ -49085,6 +49223,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2012-9111",
+      "title2",
+      "art-26",
+      "Artículo 26. Escritura reguladora."
     ]
   ],
   "sobreseimiento": [
@@ -51453,6 +51597,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-14",
       "Artículo 14. Modificación de proyectos de constitución,"
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title3",
+      "art-34",
+      "Artículo 34. Cesión de muestras biológicas de origen hu"
     ]
   ],
   "sostenidos": [
@@ -52171,6 +52321,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-5",
       "Artículo 5. Área de influencia socioeconómica."
+    ],
+    [
+      "BOE-A-2012-1679",
+      "title1",
+      "art-2",
+      "Artículo 2. Vocales representantes de las infraestructu"
     ]
   ],
   "sordera": [
@@ -54467,6 +54623,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-6",
       "Artículo 6. Prestaciones causadas por las y los profesi"
+    ],
+    [
+      "BOE-A-2012-5403",
+      "title2",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 16/2003, de 28 de ma"
+    ],
+    [
+      "BOE-A-2012-5403",
+      "title4",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 29/2006, de 26 de ju"
     ]
   ],
   "sonido": [
@@ -55553,6 +55721,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title6",
       "art-119",
       "Artículo 119. Operaciones societarias de las SGIIC."
+    ],
+    [
+      "BOE-A-2012-5993",
+      "title1",
+      "art-2",
+      "Artículo 2. Solicitudes de autorización."
     ]
   ],
   "societarias": [
@@ -56671,6 +56845,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2012-5403",
+      "title4",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 29/2006, de 26 de ju"
     ]
   ],
   "socavar": [
@@ -56923,6 +57103,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-74",
       "Artículo 74. Disposiciones especiales de las IIC de IIC"
+    ],
+    [
+      "BOE-A-2012-9111",
+      "title1",
+      "art-12",
+      "Artículo 12. Derecho de desistimiento."
+    ],
+    [
+      "BOE-A-2012-3394",
+      "title3",
+      "art-11",
+      "Artículo 11. Bonificación de derechos arancelarios"
     ]
   ],
   "solicitarse": [
@@ -58115,6 +58307,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-12",
       "Artículo 12. Acreditación de la condición de asesor."
+    ],
+    [
+      "BOE-A-2012-3394",
+      "title2",
+      "art-3",
+      "Artículo 3. Definición del umbral de exclusión."
     ]
   ],
   "sobrevaloracion": [
@@ -59443,6 +59641,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-8",
       "Artículo 8. Determinación de los componentes de la fact"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
+    ],
+    [
+      "BOE-A-2012-1674",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación del Real Decreto-ley 9/2009, d"
     ]
   ],
   "sobrepasara": [
@@ -59565,6 +59775,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 54/1997, de 27 de no"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title5",
+      "art-31",
+      "Artículo 31. Modificación de la Ley 44/2002, de 22 de n"
     ]
   ],
   "sobrepasar": [
@@ -60107,6 +60323,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title6",
       "art-100",
       "Artículo 100. Recursos propios."
+    ],
+    [
+      "BOE-A-2012-1674",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación del Real Decreto-ley 9/2009, d"
     ]
   ],
   "soportado": [
@@ -62903,6 +63125,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-61",
       "Artículo 61. Competencias específicas de los Colegios O"
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title3",
+      "art-24",
+      "Artículo 24. Tratamiento excepcional de muestras biológ"
     ]
   ],
   "sondeos": [
@@ -63653,6 +63881,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-15",
       "Artículo 15. Reglas sobre buques que practican diferent"
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title2",
+      "art-10",
+      "Artículo 10. Revocación de la autorización para la cons"
     ]
   ],
   "solar": [
@@ -63991,6 +64225,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-8",
       "Artículo 8. Inaplicación del régimen económico primado "
+    ],
+    [
+      "BOE-A-2012-1310",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "sobrante": [
@@ -64455,6 +64695,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title3",
+      "art-34",
+      "Artículo 34. Cesión de muestras biológicas de origen hu"
     ]
   ],
   "soportaron": [
@@ -65135,6 +65381,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-5",
       "Artículo 5. Actuaciones financiables."
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title4",
+      "art-23",
+      "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
     ]
   ],
   "soja": [
@@ -66123,6 +66375,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title6",
       "art-55",
       "Artículo 55. Comunicación de información a la Comisión "
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title4",
+      "art-23",
+      "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
     ]
   ],
   "soporto": [
@@ -66737,6 +66995,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-17",
       "Artículo 17. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title2",
+      "art-17",
+      "Artículo 17. Módulo económico de distribución de fondos"
     ]
   ],
   "solicitare": [
@@ -67263,6 +67527,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title6",
       "art-22",
       "Artículo 22. Sesiones públicas."
+    ],
+    [
+      "BOE-A-2012-9112",
+      "title4",
+      "art-17",
+      "Artículo 17. Sesión inicial."
     ]
   ],
   "solemnes": [
@@ -68941,6 +69211,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "articulo-decimo-modificacion-de-las-disposicion-adicional-se",
       "Artículo décimo. Modificación de las disposición adicio"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 54/1997, de 27 de no"
     ]
   ],
   "soberana": [
@@ -70641,6 +70917,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-43",
       "Artículo 43. Normas específicas relativas al contenido "
+    ],
+    [
+      "BOE-A-2012-9111",
+      "title2",
+      "art-30",
+      "Artículo 30. Forma y contenido mínimo del contrato."
     ]
   ],
   "sobrepasarse": [
@@ -71061,6 +71343,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-12",
       "Artículo 12. Uso de conchas de moluscos y cáscaras de h"
+    ],
+    [
+      "BOE-A-2012-5993",
+      "title2",
+      "art-11",
+      "Artículo 11. Actuación en España de entidades de dinero"
+    ],
+    [
+      "BOE-A-2012-4091",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-24-1988-de-28-de-jul",
+      "Artículo tercero. Modificación de la Ley 24/1988, de 28"
     ]
   ],
   "sospechosas": [
@@ -71529,6 +71823,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del texto refundido de l"
+    ],
+    [
+      "BOE-A-2012-5989",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del texto refundido de l"
     ]
   ],
   "sobreexplotacion": [
@@ -71645,6 +71945,36 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title9",
       "art-37",
       "Artículo 37. Objeto del programa."
+    ],
+    [
+      "BOE-A-2011-19298",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones del Consejo."
+    ],
+    [
+      "BOE-A-2011-19299",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones del Consejo."
+    ],
+    [
+      "BOE-A-2011-19244",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones del Consejo."
+    ],
+    [
+      "BOE-A-2011-19245",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones del Consejo."
+    ],
+    [
+      "BOE-A-2011-19208",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones del Consejo."
     ]
   ],
   "sostenidas": [
@@ -72917,6 +73247,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-32",
       "Artículo 32. Objetivos de valorización."
+    ],
+    [
+      "BOE-A-2011-19207",
+      "title7",
+      "art-17",
+      "Artículo 17. Disposiciones comunes."
     ]
   ],
   "sordociegas": [
@@ -74455,6 +74791,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-14",
       "Artículo 14. Régimen de personal."
+    ],
+    [
+      "BOE-A-2011-18538",
+      "title5",
+      "art-17",
+      "Artículo 17. Régimen del personal directivo."
     ]
   ],
   "sospechas": [
@@ -76129,6 +76471,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title6",
       "art-74",
       "Artículo 74. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
     ]
   ],
   "sostenido": [
@@ -78151,6 +78499,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-19",
       "Artículo 19. Responsabilidad del deportista y de las de"
+    ],
+    [
+      "BOE-A-2011-18914",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones de acceso a las prestaciones."
     ]
   ],
   "sobrevino": [
@@ -78645,6 +78999,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-20",
       "Artículo 20. Concepto de entidad inviable."
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title5",
+      "art-52-bis",
+      "Artículo 52 bis. Avales para garantizar emisiones de bo"
     ]
   ],
   "sobrepescas": [
@@ -80047,6 +80407,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-55",
       "Artículo 55. Resolución de controversias."
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
     ]
   ],
   "solucione": [
@@ -80075,6 +80441,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-9",
       "Artículo 9. Presentación de escritos y documentos por c"
+    ],
+    [
+      "BOE-A-2012-9111",
+      "title2",
+      "art-30",
+      "Artículo 30. Forma y contenido mínimo del contrato."
     ]
   ],
   "sobrefinanciacion": [
@@ -80337,6 +80709,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title11",
       "art-158",
       "Artículo 158. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-19207",
+      "title3",
+      "art-4",
+      "Artículo 4. Autopromociones relativas a la programación"
+    ],
+    [
+      "BOE-A-2011-19207",
+      "title3",
+      "art-7",
+      "Artículo 7. Información de programación y productos no "
+    ],
+    [
+      "BOE-A-2011-19207",
+      "title7",
+      "art-16",
+      "Artículo 16. Inserción de comunicación comercial que no"
     ]
   ],
   "sostengan": [
@@ -81120,6 +81510,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
     ],
     [
       "BOE-A-2012-15337",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-42-2007-de-13-de-dic",
+      "Artículo segundo. Modificación de la Ley 42/2007, de 13"
+    ],
+    [
+      "BOE-A-2012-5989",
       "title1",
       "articulo-segundo-modificacion-de-la-ley-42-2007-de-13-de-dic",
       "Artículo segundo. Modificación de la Ley 42/2007, de 13"
@@ -82051,6 +82447,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2011-19606",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "sopladas": [
@@ -82327,6 +82729,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-37",
       "Artículo 37. Reglas de provisión y funcionamiento de lo"
+    ],
+    [
+      "BOE-A-2011-18782",
+      "title1",
+      "articulo-unico-modificacion-del-real-decreto-1199-1999-de-9-",
+      "Artículo único. Modificación del Real Decreto 1199/1999"
     ]
   ],
   "sobrecarga": [
@@ -83997,6 +84405,36 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2011-19298",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones del Consejo."
+    ],
+    [
+      "BOE-A-2011-19299",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones del Consejo."
+    ],
+    [
+      "BOE-A-2011-19244",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones del Consejo."
+    ],
+    [
+      "BOE-A-2011-19245",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones del Consejo."
+    ],
+    [
+      "BOE-A-2011-19208",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones del Consejo."
     ]
   ],
   "sobrevolar": [
@@ -85269,6 +85707,22 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title11",
       "art-46",
       "Artículo 46. Ámbitos distintos de la producción primari"
+    ]
+  ],
+  "solanar": [
+    [
+      "BOE-A-2012-4442",
+      "title3",
+      "art-5",
+      "Artículo 5. Modificación de la retribución de la activi"
+    ]
+  ],
+  "solicitarsele": [
+    [
+      "BOE-A-2011-18919",
+      "title3",
+      "art-23",
+      "Artículo 23. Consentimiento para la obtención, el almac"
     ]
   ]
 };

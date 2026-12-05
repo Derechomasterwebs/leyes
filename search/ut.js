@@ -9353,6 +9353,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title2",
       "art-6",
       "Artículo 6. Contenido del Plan de Acción Nacional."
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
     ]
   ],
   "utilicen": [
@@ -15519,6 +15525,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title6",
       "art-69",
       "Artículo 69. Limitación de la exención en los contratos"
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title3",
+      "art-32",
+      "Artículo 32. Disponibilidad de la información."
     ]
   ],
   "utilizarlos": [
@@ -16573,6 +16585,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
     ]
   ],
   "utilizandolas": [

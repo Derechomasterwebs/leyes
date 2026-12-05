@@ -2183,6 +2183,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
       "Artículo primero. Modificación de la Ley 22/1988, de 28"
+    ],
+    [
+      "BOE-A-2012-5993",
+      "title4",
+      "art-16",
+      "Artículo 16. Requisitos de garantía."
     ]
   ],
   "uniformes": [
@@ -14137,6 +14143,30 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-32",
       "Artículo 32. Instrumentos convertibles en acciones ordi"
+    ],
+    [
+      "BOE-A-2012-9110",
+      "title3",
+      "art-12",
+      "Artículo 12. Modificación sustancial de condiciones de "
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title3",
+      "art-36",
+      "Artículo 36. Requisitos para la determinación o modific"
+    ],
+    [
+      "BOE-A-2012-5403",
+      "title4",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 29/2006, de 26 de ju"
+    ],
+    [
+      "BOE-A-2012-2076",
+      "title3",
+      "art-12",
+      "Artículo 12. Modificación sustancial de condiciones de "
     ]
   ],
   "unilaterales": [
@@ -14225,6 +14255,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-45",
       "Artículo 45. Funciones del Consejo General."
+    ],
+    [
+      "BOE-A-2012-9110",
+      "title3",
+      "art-8",
+      "Artículo 8. Clasificación profesional."
+    ],
+    [
+      "BOE-A-2012-2076",
+      "title3",
+      "art-8",
+      "Artículo 8. Clasificación profesional."
     ]
   ],
   "unanime": [
@@ -14389,6 +14431,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title11",
       "art-127",
       "Artículo 127. Recompensas."
+    ],
+    [
+      "BOE-A-2012-4440",
+      "title4",
+      "art-10",
+      "Artículo 10. Procedimiento para la atribución de actuac"
     ]
   ],
   "uniendose": [
@@ -14475,6 +14523,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-9",
       "Artículo 9. Normas comunes de procedimiento de la Comis"
+    ],
+    [
+      "BOE-A-2012-7755",
+      "title5",
+      "art-27",
+      "Artículo 27. Actas de la sesiones."
     ]
   ],
   "uniones": [
@@ -16059,6 +16113,36 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title7",
       "art-105",
       "Artículo 105. Anticipos a favor de los Ayuntamientos po"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-85",
+      "Artículo 85. Régimen jurídico y saldos deudores."
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-99",
+      "Artículo 99. Liquidación definitiva."
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-100",
+      "Artículo 100. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-101",
+      "Artículo 101. Liquidación definitiva."
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-108",
+      "Artículo 108. Anticipos a favor de los Ayuntamientos po"
     ]
   ],
   "universalmente": [
@@ -16507,6 +16591,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-9",
       "Artículo 9. Funcionamiento."
+    ],
+    [
+      "BOE-A-2012-8406",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-3-2009-de-3-de-abril",
+      "Artículo segundo. Modificación de la Ley 3/2009, de 3 d"
     ]
   ],
   "unidas": [
@@ -18029,6 +18119,42 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-39",
       "Artículo 39. Modificación de la Ley 34/1998, de 7 de oc"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title4",
+      "art-23",
+      "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 54/1997, de 27 de no"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
+    ],
+    [
+      "BOE-A-2012-4441",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificaciones relativas al Impuesto sobre "
+    ],
+    [
+      "BOE-A-2012-4441",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificaciones en el Impuesto sobre la Rent"
+    ],
+    [
+      "BOE-A-2012-1034",
+      "title1",
+      "art-10",
+      "Artículo 10. Secretaría General de Sanidad y Consumo."
     ]
   ],
   "universalidad": [
@@ -22037,6 +22163,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-47",
       "Artículo 47. Reconocimiento de los complementos para mí"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title4",
+      "art-46",
+      "Artículo 46. Reconocimiento de los complementos para mí"
     ]
   ],
   "unipersonales": [
@@ -24203,6 +24335,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "articulo-undecimo-modificacion-de-la-disposicion-adicional-n",
       "Artículo undécimo. Modificación de la disposición adici"
+    ],
+    [
+      "BOE-A-2012-4091",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-13-1985-de-25-de-may",
+      "Artículo primero. Modificación de la Ley 13/1985, de 25"
     ]
   ],
   "unifamiliares": [
@@ -25169,6 +25307,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-21",
       "Artículo 21. Consejo de Administración."
+    ],
+    [
+      "BOE-A-2012-1674",
+      "title1",
+      "art-2",
+      "Artículo 2. Procesos de integración."
     ]
   ],
   "unit": [
@@ -26007,6 +26151,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-18",
       "Artículo 18. Autorización de los costes de personal de "
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title2",
+      "art-18",
+      "Artículo 18. Autorización de los costes de personal de "
     ]
   ],
   "universales": [
@@ -26123,6 +26273,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-19",
       "Artículo 19. Principios generales."
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
     ]
   ],
   "uniran": [
@@ -27895,6 +28051,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title8",
       "art-113",
       "Artículo 113. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title8",
+      "art-120",
+      "Artículo 120. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "unificar": [
@@ -28053,6 +28215,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2012-1034",
+      "title1",
+      "art-12",
+      "Artículo 12. Dirección General de Cartera Básica de Ser"
     ]
   ],
   "unira": [
@@ -28963,6 +29131,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title7",
       "art-104",
       "Artículo 104. Otras compensaciones y subvenciones a las"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-107",
+      "Artículo 107. Otras compensaciones y subvenciones a las"
     ]
   ],
   "unificadas": [
@@ -29627,6 +29801,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-47",
       "Artículo 47. Reconocimiento de los complementos para mí"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title4",
+      "art-45",
+      "Artículo 45. Reconocimiento de complementos para mínimo"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title4",
+      "art-46",
+      "Artículo 46. Reconocimiento de los complementos para mí"
+    ],
+    [
+      "BOE-A-2011-18538",
+      "title4",
+      "art-6",
+      "Artículo 6. Presidencia."
     ]
   ],
   "unifican": [
@@ -29818,6 +30010,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
     ],
     [
       "BOE-A-2012-15337",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-42-2007-de-13-de-dic",
+      "Artículo segundo. Modificación de la Ley 42/2007, de 13"
+    ],
+    [
+      "BOE-A-2012-5989",
       "title1",
       "articulo-segundo-modificacion-de-la-ley-42-2007-de-13-de-dic",
       "Artículo segundo. Modificación de la Ley 42/2007, de 13"
@@ -30191,6 +30389,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title6",
       "art-29",
       "Artículo 29. Tipo y cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title6",
+      "art-34",
+      "Artículo 34. Modificación de la Ley 21/2003, de 7 de ju"
     ]
   ],
   "unifilar": [
@@ -30374,6 +30578,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
     ],
     [
       "BOE-A-2012-15651",
+      "title1",
+      "art-8",
+      "Artículo 8. Presupuesto de los Consorcios de la disposi"
+    ],
+    [
+      "BOE-A-2012-8745",
       "title1",
       "art-8",
       "Artículo 8. Presupuesto de los Consorcios de la disposi"

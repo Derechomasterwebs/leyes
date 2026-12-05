@@ -511,6 +511,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-48",
       "Artículo 48. Categoría de activos a transferir a la SAR"
+    ],
+    [
+      "BOE-A-2012-3394",
+      "title2",
+      "art-5",
+      "Artículo 5. Sujeción al Código de Buenas Prácticas."
     ]
   ],
   "historico": [
@@ -2439,6 +2445,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-19",
       "Artículo 19. Capital y fondos propios."
+    ],
+    [
+      "BOE-A-2012-5993",
+      "title5",
+      "art-21",
+      "Artículo 21. Entidades de dinero electrónico híbridas."
     ]
   ],
   "hibrida": [
@@ -2657,6 +2669,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-22",
       "Artículo 22. Revocación, renuncia y caducidad de la aut"
+    ],
+    [
+      "BOE-A-2012-5993",
+      "title5",
+      "art-21",
+      "Artículo 21. Entidades de dinero electrónico híbridas."
+    ],
+    [
+      "BOE-A-2012-5993",
+      "title5",
+      "art-22",
+      "Artículo 22. Deber de constitución de una entidad de di"
     ]
   ],
   "higher": [
@@ -5134,6 +5158,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
     ],
     [
       "BOE-A-2017-5271",
+      "title1",
+      "art-3",
+      "Artículo 3. La Delegación del Gobierno para la Violenci"
+    ],
+    [
+      "BOE-A-2012-1034",
       "title1",
       "art-3",
       "Artículo 3. La Delegación del Gobierno para la Violenci"
@@ -7647,6 +7677,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-23-bis",
       "Artículo 23 bis. Información adicional a incluir en el "
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title2",
+      "art-13",
+      "Artículo 13. Titular de la dirección científica del bio"
     ]
   ],
   "historicos": [
@@ -8833,6 +8869,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-19",
       "Artículo 19. Deberes de información del Coordinador."
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title2",
+      "art-6",
+      "Artículo 6. Solicitud de autorización para la constituc"
     ]
   ],
   "hidraulicos": [
@@ -9327,6 +9369,66 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-10",
       "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2011-19298",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones del Consejo."
+    ],
+    [
+      "BOE-A-2011-19298",
+      "title1",
+      "art-5",
+      "Artículo 5. Distribución de vocales."
+    ],
+    [
+      "BOE-A-2011-19299",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones del Consejo."
+    ],
+    [
+      "BOE-A-2011-19299",
+      "title1",
+      "art-5",
+      "Artículo 5. Distribución de vocales."
+    ],
+    [
+      "BOE-A-2011-19244",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones del Consejo."
+    ],
+    [
+      "BOE-A-2011-19244",
+      "title1",
+      "art-5",
+      "Artículo 5. Distribución de vocales."
+    ],
+    [
+      "BOE-A-2011-19245",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones del Consejo."
+    ],
+    [
+      "BOE-A-2011-19245",
+      "title1",
+      "art-5",
+      "Artículo 5. Distribución de vocales."
+    ],
+    [
+      "BOE-A-2011-19208",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones del Consejo."
+    ],
+    [
+      "BOE-A-2011-19208",
+      "title1",
+      "art-5",
+      "Artículo 5. Distribución de vocales."
     ]
   ],
   "hierbas": [
@@ -13077,6 +13179,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del texto refundido de l"
+    ],
+    [
+      "BOE-A-2012-5989",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del texto refundido de l"
+    ],
+    [
+      "BOE-A-2012-1310",
+      "title1",
+      "art-3",
+      "Artículo 3. Supresión de los incentivos económicos para"
     ]
   ],
   "hidricos": [
@@ -15977,6 +16091,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-8",
       "Artículo 8. Cierre de puertos."
+    ],
+    [
+      "BOE-A-2011-19244",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2011-19245",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones del Consejo."
     ]
   ],
   "hipotecarios": [
@@ -16723,6 +16849,48 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-50",
       "Artículo 50. Diversificación del riesgo."
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title5",
+      "art-31",
+      "Artículo 31. Modificación de la Ley 44/2002, de 22 de n"
+    ],
+    [
+      "BOE-A-2012-3394",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2012-3394",
+      "title2",
+      "art-5",
+      "Artículo 5. Sujeción al Código de Buenas Prácticas."
+    ],
+    [
+      "BOE-A-2012-3394",
+      "title2",
+      "art-6",
+      "Artículo 6. Seguimiento del cumplimiento del Código de "
+    ],
+    [
+      "BOE-A-2012-3394",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2012-3394",
+      "title3",
+      "art-9",
+      "Artículo 9. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2012-3394",
+      "title3",
+      "art-10",
+      "Artículo 10. Modificación de la Ley 35/2006, de 28 de n"
     ]
   ],
   "hidrologicos": [
@@ -17325,6 +17493,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-3",
       "Artículo 3. Valores mensuales de los consumos de refere"
+    ],
+    [
+      "BOE-A-2011-19208",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "hicieron": [
@@ -20383,6 +20557,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-7",
       "Artículo 7. Modificación de la Ley 1/2000, de 7 de ener"
+    ],
+    [
+      "BOE-A-2012-3394",
+      "title4",
+      "art-12",
+      "Artículo 12. Procedimiento de ejecución extrajudicial"
     ]
   ],
   "historial": [
@@ -21243,6 +21423,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title6",
       "art-55",
       "Artículo 55. Comunicación de información a la Comisión "
+    ],
+    [
+      "BOE-A-2012-5993",
+      "title2",
+      "art-12",
+      "Artículo 12. Solicitud del ejercicio de derecho de esta"
     ]
   ],
   "hipotecar": [
@@ -22187,6 +22373,24 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-7",
       "Artículo 7. Modificación de la Ley 1/2000, de 7 de ener"
+    ],
+    [
+      "BOE-A-2012-9110",
+      "title5",
+      "art-23",
+      "Artículo 23. De las modalidades procesales."
+    ],
+    [
+      "BOE-A-2012-3394",
+      "title4",
+      "art-12",
+      "Artículo 12. Procedimiento de ejecución extrajudicial"
+    ],
+    [
+      "BOE-A-2012-2076",
+      "title5",
+      "art-23",
+      "Artículo 23. De las modalidades procesales"
     ]
   ],
   "hipotecarias": [
@@ -22489,6 +22693,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-8",
       "Artículo 8. Modificación del Real Decreto-ley 6/2012, d"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title5",
+      "art-31",
+      "Artículo 31. Modificación de la Ley 44/2002, de 22 de n"
     ]
   ],
   "hipotecado": [
@@ -22665,6 +22875,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-8",
       "Artículo 8. Modificación del Real Decreto-ley 6/2012, d"
+    ],
+    [
+      "BOE-A-2012-3394",
+      "title2",
+      "art-5",
+      "Artículo 5. Sujeción al Código de Buenas Prácticas."
+    ],
+    [
+      "BOE-A-2012-3394",
+      "title3",
+      "art-11",
+      "Artículo 11. Bonificación de derechos arancelarios"
     ]
   ],
   "hipotecante": [
@@ -23231,6 +23453,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
       "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2012-9112",
+      "title3",
+      "art-14",
+      "Artículo 14. Responsabilidad de los mediadores."
     ]
   ],
   "hicieran": [
@@ -24991,6 +25219,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-19",
       "Artículo 19. Inicio del procedimiento."
+    ],
+    [
+      "BOE-A-2012-3394",
+      "title4",
+      "art-12",
+      "Artículo 12. Procedimiento de ejecución extrajudicial"
     ]
   ],
   "hipocarbonicos": [
@@ -28227,6 +28461,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del texto refundido de l"
+    ],
+    [
+      "BOE-A-2012-5989",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del texto refundido de l"
     ]
   ],
   "hidroelectricas": [
@@ -29341,6 +29581,30 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2012-1034",
+      "title1",
+      "art-11",
+      "Artículo 11. Dirección General de Salud Pública, Calida"
+    ],
+    [
+      "BOE-A-2011-19606",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2011-19606",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2011-19534",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "hibridada": [
@@ -29701,6 +29965,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-33",
       "Artículo 33. Ejercicio de la supervisión del cumplimien"
+    ],
+    [
+      "BOE-A-2012-5993",
+      "title5",
+      "art-21",
+      "Artículo 21. Entidades de dinero electrónico híbridas."
     ]
   ],
   "hibridos": [
@@ -30087,6 +30357,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-105",
+      "Artículo 105. Subvenciones a las Entidades locales por "
     ]
   ],
   "hibridaciones": [
@@ -31921,6 +32197,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title38",
       "art-11-9",
       "Artículo 11. Protección activa contra incendios."
+    ],
+    [
+      "BOE-A-2012-7655",
+      "title1",
+      "art-3",
+      "Artículo 3. Características de los vehículos."
     ]
   ],
   "hibridado": [
@@ -34317,6 +34599,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-8",
       "Artículo 8. Modificación del Real Decreto-ley 6/2012, d"
+    ],
+    [
+      "BOE-A-2012-3394",
+      "title2",
+      "art-3-bis",
+      "Artículo 3 bis. Fiadores, avalistas e hipotecantes no d"
     ]
   ],
   "hipc": [
@@ -35451,6 +35739,14 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-10",
       "Artículo 10. Módulos profesionales."
+    ]
+  ],
+  "hidrocantabrico": [
+    [
+      "BOE-A-2012-4442",
+      "title3",
+      "art-5",
+      "Artículo 5. Modificación de la retribución de la activi"
     ]
   ]
 };

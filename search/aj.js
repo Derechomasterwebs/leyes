@@ -3851,6 +3851,18 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title4",
       "art-10",
       "Artículo 10. Contenido del reglamento de gestión."
+    ],
+    [
+      "BOE-A-2012-9110",
+      "title4",
+      "art-19",
+      "Artículo 19. Fondo de Garantía Salarial."
+    ],
+    [
+      "BOE-A-2012-2076",
+      "title4",
+      "art-19",
+      "Artículo 19. Fondo de Garantía Salarial."
     ]
   ],
   "ajena": [
@@ -5589,6 +5601,36 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2012-9110",
+      "title5",
+      "art-23",
+      "Artículo 23. De las modalidades procesales."
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-115",
+      "Artículo 115. Liquidación definitiva de los recursos de"
+    ],
+    [
+      "BOE-A-2012-7655",
+      "title1",
+      "art-3",
+      "Artículo 3. Características de los vehículos."
+    ],
+    [
+      "BOE-A-2012-5993",
+      "title1",
+      "art-2",
+      "Artículo 2. Solicitudes de autorización."
+    ],
+    [
+      "BOE-A-2012-2076",
+      "title5",
+      "art-23",
+      "Artículo 23. De las modalidades procesales"
     ]
   ],
   "ajustan": [
@@ -6383,6 +6425,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title2",
       "art-5",
       "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2012-9110",
+      "title1",
+      "art-1",
+      "Artículo 1. Intermediación laboral."
     ]
   ],
   "ajusta": [
@@ -11051,6 +11099,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title8",
       "art-52",
       "Artículo 52. Fondo de Reestructuración Ordenada Bancari"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title5",
+      "art-29",
+      "Artículo 29. Modificación de la Ley 10/1970, de 4 de ju"
     ]
   ],
   "ajusten": [
@@ -13511,6 +13565,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title6",
       "art-97",
       "Artículo 97. Régimen de la representación."
+    ],
+    [
+      "BOE-A-2012-9112",
+      "title4",
+      "art-23",
+      "Artículo 23. El acuerdo de mediación."
     ]
   ],
   "ajeno": [
@@ -14197,6 +14257,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title3",
       "art-19",
       "Artículo 19. Formación del personal, actualización del "
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "ajuar": [
@@ -14289,6 +14355,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title1",
       "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
       "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2012-9111",
+      "title2",
+      "art-30",
+      "Artículo 30. Forma y contenido mínimo del contrato."
     ]
   ],
   "ajustaren": [

@@ -12691,6 +12691,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title9",
       "art-48",
       "Artículo 48. Modificación de Estatutos."
+    ],
+    [
+      "BOE-A-2012-8406",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-3-2009-de-3-de-abril",
+      "Artículo segundo. Modificación de la Ley 3/2009, de 3 d"
     ]
   ],
   "vote": [
@@ -13753,6 +13759,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-4",
       "Artículo 4. Régimen de colaboración entre las entidades"
+    ],
+    [
+      "BOE-A-2012-1034",
+      "title1",
+      "art-2",
+      "Artículo 2. Secretaría de Estado de Servicios Sociales "
+    ],
+    [
+      "BOE-A-2012-1034",
+      "title1",
+      "art-5",
+      "Artículo 5. La Dirección General de Servicios para la F"
     ]
   ],
   "vocalias": [
@@ -14911,6 +14929,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title5",
       "art-75",
       "Artículo 75. Fondos y compartimentos de propósito espec"
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "volcanicas": [
@@ -17171,6 +17195,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title9",
       "art-48",
       "Artículo 48. Modificación de Estatutos."
+    ],
+    [
+      "BOE-A-2012-1674",
+      "title1",
+      "art-2",
+      "Artículo 2. Procesos de integración."
     ]
   ],
   "votarse": [
@@ -20083,6 +20113,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2012-3165",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "voltio": [

@@ -193,6 +193,18 @@ window.BOE_SEARCH_SHARDS["pc"] = {
       "title7",
       "art-92",
       "Artículo 92. Cesión de la recaudación líquida del Impue"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-87",
+      "Artículo 87. Cesión de la recaudación líquida del Impue"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-95",
+      "Artículo 95. Cesión de la recaudación líquida del Impue"
     ]
   ],
   "pciiee": [
@@ -411,6 +423,30 @@ window.BOE_SEARCH_SHARDS["pc"] = {
       "title7",
       "art-94",
       "Artículo 94. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-88",
+      "Artículo 88. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-89",
+      "Artículo 89. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-96",
+      "Artículo 96. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-97",
+      "Artículo 97. Cesión de la recaudación líquida por Impue"
     ]
   ],
   "pcr": [

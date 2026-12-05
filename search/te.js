@@ -18851,6 +18851,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-44",
       "Artículo 44. Pensiones que no se incrementan."
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title4",
+      "art-41",
+      "Artículo 41. Limitación del señalamiento inicial de las"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title4",
+      "art-43",
+      "Artículo 43. Pensiones no revalorizables."
     ]
   ],
   "termino": [
@@ -26833,6 +26845,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-69",
       "Artículo 69. Limitación de la exención en los contratos"
+    ],
+    [
+      "BOE-A-2012-9111",
+      "title2",
+      "art-25",
+      "Artículo 25. Constitución del régimen."
     ]
   ],
   "terminacion": [
@@ -28529,6 +28547,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-4",
       "Artículo 4. Ratios."
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title4",
+      "art-44",
+      "Artículo 44. Limitación del importe de la revalorizació"
     ]
   ],
   "testigos": [
@@ -31021,6 +31045,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-6",
       "Artículo 6. Contenido del Plan de Acción Nacional."
+    ],
+    [
+      "BOE-A-2012-5989",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del texto refundido de l"
+    ],
+    [
+      "BOE-A-2011-18538",
+      "title4",
+      "art-12",
+      "Artículo 12. Consejo de Orientación Estratégica."
+    ],
+    [
+      "BOE-A-2011-18538",
+      "title4",
+      "art-14",
+      "Artículo 14. Funciones del Consejo de Orientación Estra"
     ]
   ],
   "ter": [
@@ -37313,6 +37355,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-10",
       "Artículo 10. Selección y evaluación del donante."
+    ],
+    [
+      "BOE-A-2011-19534",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "terminales": [
@@ -39485,6 +39533,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-54",
       "Artículo 54. Constitución, funcionamiento y funciones."
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
     ]
   ],
   "telematico": [
@@ -46249,6 +46303,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title8",
       "art-15",
       "Artículo 15. Modificación del Real Decreto Legislativo "
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title5",
+      "art-28",
+      "Artículo 28. Modificación de la Ley 7/1996, de 15 de en"
+    ],
+    [
+      "BOE-A-2011-19527",
+      "title5",
+      "art-20",
+      "Artículo 20. Control y revocación."
     ]
   ],
   "tenidas": [
@@ -47945,6 +48011,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title7",
       "art-29",
       "Artículo 29. Comisión Permanente de Trasplantes del Con"
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title3",
+      "art-30",
+      "Artículo 30. Gratuidad de la donación y utilización de "
     ]
   ],
   "terminado": [
@@ -56343,6 +56415,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-12",
       "Artículo 12. Atención de las consultas."
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
     ]
   ],
   "terminando": [
@@ -57133,6 +57211,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-62",
       "Artículo 62. Ejercicio profesional."
+    ],
+    [
+      "BOE-A-2012-1679",
+      "title1",
+      "art-13",
+      "Artículo 13. Régimen de funcionamiento del Comité Consu"
     ]
   ],
   "termales": [
@@ -58821,6 +58905,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title9",
       "art-441",
       "Artículo 441. Comienzo y fin de la cobertura en el segu"
+    ],
+    [
+      "BOE-A-2012-9111",
+      "title2",
+      "art-30",
+      "Artículo 30. Forma y contenido mínimo del contrato."
     ]
   ],
   "tercios": [
@@ -61787,6 +61877,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-74",
       "Artículo 74. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
     ]
   ],
   "tenerse": [
@@ -64321,6 +64417,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-11",
       "Artículo 11. Extinción y prescripción."
+    ],
+    [
+      "BOE-A-2012-4091",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-24-1988-de-28-de-jul",
+      "Artículo tercero. Modificación de la Ley 24/1988, de 28"
     ]
   ],
   "terminados": [
@@ -69279,6 +69381,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-48",
       "Artículo 48. Categoría de activos a transferir a la SAR"
+    ],
+    [
+      "BOE-A-2012-9112",
+      "title4",
+      "art-22",
+      "Artículo 22. Terminación del procedimiento."
     ]
   ],
   "tenedores": [
@@ -69635,6 +69743,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-36",
       "Artículo 36. Escritura de constitución."
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title5",
+      "art-31",
+      "Artículo 31. Modificación de la Ley 44/2002, de 22 de n"
+    ],
+    [
+      "BOE-A-2012-5993",
+      "title7",
+      "art-25",
+      "Artículo 25. Información sobre la estructura de capital"
     ]
   ],
   "telecomunicacion": [
@@ -71657,6 +71777,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2012-5403",
+      "title2",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 16/2003, de 28 de ma"
+    ],
+    [
+      "BOE-A-2012-5403",
+      "title4",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 29/2006, de 26 de ju"
     ]
   ],
   "telex": [
@@ -71895,6 +72027,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title8",
       "art-113",
       "Artículo 113. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title8",
+      "art-120",
+      "Artículo 120. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "tema": [
@@ -72257,6 +72395,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-28",
       "Artículo 28. Difusión externa de información."
+    ],
+    [
+      "BOE-A-2012-1679",
+      "title1",
+      "art-13",
+      "Artículo 13. Régimen de funcionamiento del Comité Consu"
     ]
   ],
   "termica": [
@@ -74499,6 +74643,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-12",
       "Artículo 12. Preparación de los órganos humanos."
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
     ]
   ],
   "teleasistencia": [
@@ -74585,6 +74735,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-5",
       "Artículo 5. Medidas relativas al personal que presta se"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title3",
+      "art-22",
+      "Artículo 22. Modificación de la Ley 39/2006, de 14 de d"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title4",
+      "art-23",
+      "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
     ]
   ],
   "teatros": [
@@ -76131,6 +76293,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-46",
       "Artículo 46. Prohibiciones en la zona de servidumbre de"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
     ]
   ],
   "terminal": [
@@ -76673,6 +76841,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-3",
       "Artículo 3. Subsistemas de respuesta."
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title6",
+      "art-34",
+      "Artículo 34. Modificación de la Ley 21/2003, de 7 de ju"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
     ]
   ],
   "teu": [
@@ -79063,6 +79243,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-4",
       "Artículo 4. Integración de la etiqueta ecológica en la "
+    ],
+    [
+      "BOE-A-2012-3164",
+      "title1",
+      "art-8",
+      "Artículo 8. Asistencias."
     ]
   ],
   "testamentaria": [
@@ -79741,6 +79927,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title7",
       "art-102",
       "Artículo 102. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-105",
+      "Artículo 105. Subvenciones a las Entidades locales por "
     ]
   ],
   "ternas": [
@@ -80652,6 +80844,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
     ],
     [
       "BOE-A-2012-15651",
+      "title3",
+      "art-31",
+      "Artículo 31. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-2012-8745",
       "title3",
       "art-31",
       "Artículo 31. Retribuciones de los miembros de las Carre"
@@ -81671,6 +81869,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-31",
       "Artículo 31. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title3",
+      "art-31",
+      "Artículo 31. Retribuciones de los miembros de las Carre"
     ]
   ],
   "teruel": [
@@ -82077,6 +82281,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-43",
       "Artículo 43. Normas específicas relativas al contenido "
+    ],
+    [
+      "BOE-A-2012-9112",
+      "title3",
+      "art-13",
+      "Artículo 13. Actuación del mediador."
     ]
   ],
   "terrenales": [
@@ -84033,6 +84243,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-7",
       "Artículo 7. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2012-8406",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-3-2009-de-3-de-abril",
+      "Artículo segundo. Modificación de la Ley 3/2009, de 3 d"
     ]
   ],
   "tenderse": [
@@ -85141,6 +85357,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-18",
       "Artículo 18. Centros de trasplante de órganos humanos: "
+    ],
+    [
+      "BOE-A-2012-5403",
+      "title4",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 29/2006, de 26 de ju"
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title3",
+      "art-21",
+      "Artículo 21. Requisitos para la obtención de muestras b"
     ]
   ],
   "telefonico": [
@@ -85581,6 +85809,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-47",
       "Artículo 47. Derechos específicos de los usuarios final"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
     ]
   ],
   "temeraria": [
@@ -86215,6 +86449,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2012-5403",
+      "title4",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 29/2006, de 26 de ju"
+    ],
+    [
+      "BOE-A-2012-1034",
+      "title1",
+      "art-11",
+      "Artículo 11. Dirección General de Salud Pública, Calida"
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title3",
+      "art-25",
+      "Artículo 25. Prioridad de los intereses asistenciales d"
     ]
   ],
   "terrazas": [
@@ -90685,6 +90937,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-13",
       "Artículo 13. Cálculo del término de retribución por otr"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 54/1997, de 27 de no"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
     ]
   ],
   "telegestion": [
@@ -91551,6 +91821,36 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-25",
       "Artículo 25. Evaluación, seguimiento de la formación y "
+    ],
+    [
+      "BOE-A-2011-20370",
+      "title1",
+      "art-5",
+      "Artículo 5. Formadores."
+    ],
+    [
+      "BOE-A-2011-20370",
+      "title1",
+      "art-7",
+      "Artículo 7. Formación mediante teleformación."
+    ],
+    [
+      "BOE-A-2011-19606",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2011-19239",
+      "title1",
+      "art-5",
+      "Artículo 5. Formadores."
+    ],
+    [
+      "BOE-A-2011-19239",
+      "title1",
+      "art-7",
+      "Artículo 7. Formación mediante teleformación."
     ]
   ],
   "termofilo": [
@@ -92139,6 +92439,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-18",
       "Artículo 18. Centros de trasplante de órganos humanos: "
+    ],
+    [
+      "BOE-A-2012-5403",
+      "title4",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 29/2006, de 26 de ju"
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title3",
+      "art-25",
+      "Artículo 25. Prioridad de los intereses asistenciales d"
     ]
   ],
   "teorias": [
@@ -92963,6 +93275,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-77",
       "Artículo 77. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title6",
+      "art-78",
+      "Artículo 78. Coeficientes correctores de aplicación a l"
     ]
   ],
   "termia": [
@@ -93645,6 +93963,30 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-7-2010-de-31-de-marzo-",
       "Artículo único. Modificación de la Ley 7/2010, de 31 de"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2011-19207",
+      "title1",
+      "articulo-unico-aprobacion-del-reglamento",
+      "Artículo único. Aprobación del Reglamento."
+    ],
+    [
+      "BOE-A-2011-19207",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación del Reglament"
+    ],
+    [
+      "BOE-A-2011-19207",
+      "title2",
+      "art-2",
+      "Artículo 2. Limitaciones del tiempo dedicado a la emisi"
     ]
   ],
   "terapias": [
@@ -93785,6 +94127,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2012-1034",
+      "title1",
+      "art-10",
+      "Artículo 10. Secretaría General de Sanidad y Consumo."
+    ],
+    [
+      "BOE-A-2012-1034",
+      "title1",
+      "art-13",
+      "Artículo 13. Dirección General de Ordenación Profesiona"
     ]
   ],
   "tecnologos": [
@@ -94231,6 +94585,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-90",
       "Artículo 90. Inversión en inmuebles y liquidez."
+    ],
+    [
+      "BOE-A-2012-5403",
+      "title4",
+      "art-6",
+      "Artículo 6. Medidas relativas a la atención farmacéutic"
     ]
   ],
   "teniendola": [
@@ -96249,6 +96609,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title31",
       "art-1575",
       "Artículo 1575."
+    ],
+    [
+      "BOE-A-2012-4440",
+      "title4",
+      "art-9",
+      "Artículo 9. Condición de agente edificador de SEPES en "
     ]
   ],
   "terminantemente": [
@@ -96601,6 +96967,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-61",
       "Artículo 61. Facultades del Gobierno para la administra"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2011-19207",
+      "title2",
+      "art-2",
+      "Artículo 2. Limitaciones del tiempo dedicado a la emisi"
+    ],
+    [
+      "BOE-A-2011-19207",
+      "title2",
+      "art-3",
+      "Artículo 3. Interrupciones de programas."
     ]
   ],
   "tenadas": [
@@ -97043,6 +97427,36 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title11",
       "art-158",
       "Artículo 158. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-19207",
+      "title2",
+      "art-2",
+      "Artículo 2. Limitaciones del tiempo dedicado a la emisi"
+    ],
+    [
+      "BOE-A-2011-19207",
+      "title3",
+      "art-5",
+      "Artículo 5. Autopromociones de productos."
+    ],
+    [
+      "BOE-A-2011-19207",
+      "title4",
+      "art-9",
+      "Artículo 9. Condiciones y requisitos de las telepromoci"
+    ],
+    [
+      "BOE-A-2011-19207",
+      "title4",
+      "art-10",
+      "Artículo 10. Limitación diaria y horaria del tiempo ded"
+    ],
+    [
+      "BOE-A-2011-19207",
+      "title5",
+      "art-12",
+      "Artículo 12. Condiciones y requisitos del patrocinio pa"
     ]
   ],
   "telepromocion": [
@@ -97051,6 +97465,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title7",
       "art-130",
       "Artículo 130. Telepromoción."
+    ],
+    [
+      "BOE-A-2011-19207",
+      "title2",
+      "art-2",
+      "Artículo 2. Limitaciones del tiempo dedicado a la emisi"
+    ],
+    [
+      "BOE-A-2011-19207",
+      "title4",
+      "art-9",
+      "Artículo 9. Condiciones y requisitos de las telepromoci"
+    ],
+    [
+      "BOE-A-2011-19207",
+      "title5",
+      "art-12",
+      "Artículo 12. Condiciones y requisitos del patrocinio pa"
     ]
   ],
   "tenistas": [
@@ -98269,6 +98701,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-51",
       "Artículo 51. Operaciones de crédito autorizadas a organ"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title5",
+      "art-50",
+      "Artículo 50. Operaciones de crédito autorizadas a Organ"
     ]
   ],
   "termobatido": [
@@ -98297,6 +98735,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-15",
       "Artículo 15. Modificación de los estatutos sociales."
+    ],
+    [
+      "BOE-A-2012-5993",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de los Estatutos sociales."
     ]
   ],
   "teratogenia": [
@@ -100245,6 +100689,74 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ]
+  ],
+  "telepromociones": [
+    [
+      "BOE-A-2011-19207",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación del Reglament"
+    ],
+    [
+      "BOE-A-2011-19207",
+      "title2",
+      "art-2",
+      "Artículo 2. Limitaciones del tiempo dedicado a la emisi"
+    ],
+    [
+      "BOE-A-2011-19207",
+      "title4",
+      "art-9",
+      "Artículo 9. Condiciones y requisitos de las telepromoci"
+    ],
+    [
+      "BOE-A-2011-19207",
+      "title4",
+      "art-10",
+      "Artículo 10. Limitación diaria y horaria del tiempo ded"
+    ],
+    [
+      "BOE-A-2011-19207",
+      "title4",
+      "art-11",
+      "Artículo 11. Identificación de las telepromociones."
+    ]
+  ],
+  "telespectadores": [
+    [
+      "BOE-A-2011-19207",
+      "title3",
+      "art-4",
+      "Artículo 4. Autopromociones relativas a la programación"
+    ],
+    [
+      "BOE-A-2011-19207",
+      "title7",
+      "art-15",
+      "Artículo 15. Emisión de comunicación comercial que inte"
+    ]
+  ],
+  "telespectador": [
+    [
+      "BOE-A-2011-19207",
+      "title3",
+      "art-7",
+      "Artículo 7. Información de programación y productos no "
+    ],
+    [
+      "BOE-A-2011-19207",
+      "title7",
+      "art-16",
+      "Artículo 16. Inserción de comunicación comercial que no"
+    ]
+  ],
+  "telediario": [
+    [
+      "BOE-A-2011-19207",
+      "title5",
+      "art-13",
+      "Artículo 13. Programas en los que no se admite el patro"
     ]
   ]
 };

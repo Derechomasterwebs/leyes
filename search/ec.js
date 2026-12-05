@@ -6923,6 +6923,30 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title4",
       "art-14",
       "Artículo 14. Acceso y vinculación a otros estudios."
+    ],
+    [
+      "BOE-A-2011-19606",
+      "title4",
+      "art-14",
+      "Artículo 14. Acceso y vinculación a otros estudios."
+    ],
+    [
+      "BOE-A-2011-19597",
+      "title1",
+      "art-2",
+      "Artículo 2. Estudios susceptibles de reconocimiento."
+    ],
+    [
+      "BOE-A-2011-19597",
+      "title1",
+      "art-4",
+      "Artículo 4. Criterios de valoración."
+    ],
+    [
+      "BOE-A-2011-19534",
+      "title4",
+      "art-14",
+      "Artículo 14. Acceso y vinculación a otros estudios."
     ]
   ],
   "ecologia": [
@@ -7973,6 +7997,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title5",
       "art-60",
       "Artículo 60. De la administración del dominio público r"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
     ]
   ],
   "eco": [
@@ -8101,6 +8131,18 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title2",
       "art-5",
       "Artículo 5. Cumplimentación de los estatutos-tipo."
+    ],
+    [
+      "BOE-A-2012-5993",
+      "title1",
+      "art-2",
+      "Artículo 2. Solicitudes de autorización."
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title3",
+      "art-9",
+      "Artículo 9. Instituto para la Diversificación y Ahorro "
     ]
   ],
   "ecologicas": [
@@ -10397,6 +10439,36 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-5",
       "Artículo 5. Distribución de vocales."
+    ],
+    [
+      "BOE-A-2011-19298",
+      "title1",
+      "art-5",
+      "Artículo 5. Distribución de vocales."
+    ],
+    [
+      "BOE-A-2011-19299",
+      "title1",
+      "art-5",
+      "Artículo 5. Distribución de vocales."
+    ],
+    [
+      "BOE-A-2011-19244",
+      "title1",
+      "art-5",
+      "Artículo 5. Distribución de vocales."
+    ],
+    [
+      "BOE-A-2011-19245",
+      "title1",
+      "art-5",
+      "Artículo 5. Distribución de vocales."
+    ],
+    [
+      "BOE-A-2011-19208",
+      "title1",
+      "art-5",
+      "Artículo 5. Distribución de vocales."
     ]
   ],
   "ecodiseno": [
@@ -10805,6 +10877,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title2",
       "art-5",
       "Artículo 5. Objetivos de la ordenación del espacio marí"
+    ],
+    [
+      "BOE-A-2011-19534",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "ecu": [
@@ -12287,6 +12365,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title7",
       "art-83",
       "Artículo 83. Cesión de rendimientos recaudatorios del I"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-86",
+      "Artículo 86. Cesión de rendimientos recaudatorios del I"
     ]
   ],
   "ecivam": [
@@ -12361,6 +12445,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title7",
       "art-84",
       "Artículo 84. Cesión de la recaudación líquida del Impue"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-87",
+      "Artículo 87. Cesión de la recaudación líquida del Impue"
     ]
   ],
   "eciiee": [
@@ -12657,6 +12747,30 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title7",
       "art-94",
       "Artículo 94. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-88",
+      "Artículo 88. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-89",
+      "Artículo 89. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-96",
+      "Artículo 96. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-97",
+      "Artículo 97. Cesión de la recaudación líquida por Impue"
     ]
   ],
   "ecirpfp": [
@@ -12731,6 +12845,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title7",
       "art-91",
       "Artículo 91. Cesión de rendimientos recaudatorios del I"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-94",
+      "Artículo 94. Cesión de rendimientos recaudatorios del I"
     ]
   ],
   "ecivap": [
@@ -12805,6 +12925,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title7",
       "art-92",
       "Artículo 92. Cesión de la recaudación líquida del Impue"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-95",
+      "Artículo 95. Cesión de la recaudación líquida del Impue"
     ]
   ],
   "ecd": [

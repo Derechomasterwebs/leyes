@@ -2839,6 +2839,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2012-7655",
+      "title1",
+      "art-4",
+      "Artículo 4. Dotación de personal."
     ]
   ],
   "ayudar": [
@@ -4459,6 +4465,18 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title3",
       "art-31",
       "Artículo 31. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title3",
+      "art-31",
+      "Artículo 31. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title8",
+      "art-120",
+      "Artículo 120. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "ayudarse": [
@@ -4757,6 +4775,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title2",
       "art-22",
       "Artículo 22. Información y orientación."
+    ],
+    [
+      "BOE-A-2011-19606",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "ayudara": [

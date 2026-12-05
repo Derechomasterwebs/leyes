@@ -14485,6 +14485,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-51",
       "Artículo 51. Navegación por aguas interiores marítimas "
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 34/2002, de 11 de ju"
     ]
   ],
   "visualizacion": [
@@ -20975,6 +20981,30 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-89",
       "Artículo 89. Especialidades en materia de obligaciones "
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title5",
+      "art-49",
+      "Artículo 49. Deuda Pública."
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title5",
+      "art-53",
+      "Artículo 53. Avales para garantizar valores de renta fi"
+    ],
+    [
+      "BOE-A-2012-1674",
+      "title1",
+      "art-1",
+      "Artículo 1. Medidas para el saneamiento de los balances"
+    ],
+    [
+      "BOE-A-2011-19534",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "vii": [
@@ -24071,6 +24101,30 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title10",
       "art-146",
       "Artículo 146. Separación del depositario."
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title3",
+      "art-5",
+      "Artículo 5. Modificación de la retribución de la activi"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title3",
+      "art-6",
+      "Artículo 6. Retribución de la actividad de transporte d"
+    ],
+    [
+      "BOE-A-2012-3164",
+      "title1",
+      "art-7",
+      "Artículo 7. Retribuciones."
+    ],
+    [
+      "BOE-A-2011-19207",
+      "title5",
+      "art-12",
+      "Artículo 12. Condiciones y requisitos del patrocinio pa"
     ]
   ],
   "virtuales": [
@@ -26895,6 +26949,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title8",
       "art-31",
       "Artículo 31. Sistemas de información."
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
     ]
   ],
   "vinculos": [
@@ -32255,6 +32315,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-4",
       "Artículo 4. Aportación de los activos."
+    ],
+    [
+      "BOE-A-2012-9110",
+      "title4",
+      "art-18",
+      "Artículo 18. Extinción del contrato de trabajo."
+    ],
+    [
+      "BOE-A-2012-2076",
+      "title4",
+      "art-18",
+      "Artículo 18. Extinción del contrato de trabajo."
     ]
   ],
   "vigesimoquinta": [
@@ -33051,6 +33123,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title11",
       "art-50",
       "Artículo 50. Condicionamientos específicos para los ámb"
+    ],
+    [
+      "BOE-A-2012-1674",
+      "title1",
+      "art-2",
+      "Artículo 2. Procesos de integración."
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title3",
+      "art-24",
+      "Artículo 24. Tratamiento excepcional de muestras biológ"
     ]
   ],
   "violacion": [
@@ -33845,6 +33929,36 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-44",
       "Artículo 44. Integridad y seguridad de las redes y de l"
+    ],
+    [
+      "BOE-A-2012-9110",
+      "title5",
+      "art-23",
+      "Artículo 23. De las modalidades procesales."
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2012-4091",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-24-1988-de-28-de-jul",
+      "Artículo tercero. Modificación de la Ley 24/1988, de 28"
+    ],
+    [
+      "BOE-A-2012-2076",
+      "title5",
+      "art-23",
+      "Artículo 23. De las modalidades procesales"
+    ],
+    [
+      "BOE-A-2012-1679",
+      "title1",
+      "art-2",
+      "Artículo 2. Vocales representantes de las infraestructu"
     ]
   ],
   "viii": [
@@ -35133,6 +35247,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title9",
       "art-445",
       "Artículo 445. Vicios ocultos."
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title1",
+      "art-13",
+      "Artículo 13. Creación del Registro de órganos de repres"
+    ],
+    [
+      "BOE-A-2012-9111",
+      "title2",
+      "art-25",
+      "Artículo 25. Constitución del régimen."
     ]
   ],
   "videoconferencias": [
@@ -35273,6 +35399,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-54",
       "Artículo 54. Constitución, funcionamiento y funciones."
+    ],
+    [
+      "BOE-A-2011-18538",
+      "title4",
+      "art-8",
+      "Artículo 8. Funcionamiento del Consejo Rector."
     ]
   ],
   "visto": [
@@ -36819,6 +36951,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-5",
       "Artículo 5. Presidencia de la Comisión."
+    ],
+    [
+      "BOE-A-2012-7755",
+      "title4",
+      "art-13",
+      "Artículo 13. Del presidente."
+    ],
+    [
+      "BOE-A-2011-18721",
+      "title1",
+      "art-5",
+      "Artículo 5. Presidencia."
     ]
   ],
   "vinculo": [
@@ -39255,6 +39399,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-26",
       "Artículo 26. Requisitos para ocupar cargos directivos."
+    ],
+    [
+      "BOE-A-2011-18721",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición."
+    ],
+    [
+      "BOE-A-2011-18721",
+      "title1",
+      "art-6",
+      "Artículo 6. Vicepresidencias."
     ]
   ],
   "vigilara": [
@@ -40491,6 +40647,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-58",
       "Artículo 58. Recurso administrativo."
+    ],
+    [
+      "BOE-A-2012-9112",
+      "title4",
+      "art-24",
+      "Artículo 24. Actuaciones desarrolladas por medios elect"
     ]
   ],
   "viajeros": [
@@ -42059,6 +42221,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2012-5993",
+      "title5",
+      "art-21",
+      "Artículo 21. Entidades de dinero electrónico híbridas."
     ]
   ],
   "vial": [
@@ -43847,6 +44015,42 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-24",
       "Artículo 24. Retribuciones de los Altos Cargos del Gobi"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title3",
+      "art-24",
+      "Artículo 24. Retribuciones de los Altos Cargos del Gobi"
+    ],
+    [
+      "BOE-A-2011-19298",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición del Pleno."
+    ],
+    [
+      "BOE-A-2011-19299",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición del Pleno."
+    ],
+    [
+      "BOE-A-2011-19244",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición del Pleno."
+    ],
+    [
+      "BOE-A-2011-19245",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición del Pleno."
+    ],
+    [
+      "BOE-A-2011-19208",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición del Pleno."
     ]
   ],
   "vinculan": [
@@ -47417,6 +47621,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-90",
       "Artículo 90. Objetivos."
+    ],
+    [
+      "BOE-A-2012-4091",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-13-1985-de-25-de-may",
+      "Artículo primero. Modificación de la Ley 13/1985, de 25"
     ]
   ],
   "viniendo": [
@@ -50713,6 +50923,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2012-1034",
+      "title1",
+      "art-12",
+      "Artículo 12. Dirección General de Cartera Básica de Ser"
     ]
   ],
   "viniese": [
@@ -53973,6 +54189,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-7",
       "Artículo 7. Emisión de bonos de internacionalización."
+    ],
+    [
+      "BOE-A-2012-9111",
+      "title2",
+      "art-23",
+      "Artículo 23. Ámbitos objetivo y subjetivo."
     ]
   ],
   "vivas": [
@@ -54137,6 +54359,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-10",
       "Artículo 10. Registro contable especial."
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title4",
+      "art-23",
+      "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
+    ],
+    [
+      "BOE-A-2011-18539",
+      "title2",
+      "art-14",
+      "Artículo 14. Características generales de las emisiones"
     ]
   ],
   "viaductos": [
@@ -57143,6 +57377,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-88",
+      "Artículo 88. Cesión de la recaudación líquida por Impue"
     ]
   ],
   "visitantes": [
@@ -57433,6 +57673,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-26",
       "Artículo 26. Funciones del Secretario General."
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title5",
+      "art-27",
+      "Artículo 27. Modificación de la Ley 1/2004, de 21 de di"
     ]
   ],
   "visuales": [
@@ -57771,6 +58017,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-50",
       "Artículo 50. Operación de aeronaves civiles pilotadas p"
+    ],
+    [
+      "BOE-A-2011-19207",
+      "title5",
+      "art-12",
+      "Artículo 12. Condiciones y requisitos del patrocinio pa"
     ]
   ],
   "vistos": [
@@ -58037,6 +58289,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-78",
       "Artículo 78. Tipos impositivos."
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title4",
+      "art-23",
+      "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
     ]
   ],
   "video": [
@@ -58335,6 +58593,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-78",
       "Artículo 78. Tipos impositivos."
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title4",
+      "art-23",
+      "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
     ]
   ],
   "viniesen": [
@@ -60015,6 +60279,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-17",
       "Artículo 17. Recogida, transporte e identificación."
+    ],
+    [
+      "BOE-A-2012-5993",
+      "title2",
+      "art-11",
+      "Artículo 11. Actuación en España de entidades de dinero"
     ]
   ],
   "viajen": [
@@ -60119,6 +60389,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-7",
       "Artículo 7. Persona de contacto con las víctimas y sus "
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
     ]
   ],
   "viajado": [
@@ -62207,6 +62483,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "articulo-cuarto-modificacion-de-la-ley-24-1988-de-28-de-juli",
       "Artículo cuarto. Modificación de la Ley 24/1988, de 28 "
+    ],
+    [
+      "BOE-A-2012-5989",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-24-1988-de-28-de-juli",
+      "Artículo cuarto. Modificación de la Ley 24/1988, de 28 "
     ]
   ],
   "vinculaciones": [
@@ -62675,6 +62957,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title1",
+      "art-10",
+      "Artículo 10. Créditos vinculantes."
+    ],
+    [
+      "BOE-A-2012-5989",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del texto refundido de l"
     ]
   ],
   "viese": [
@@ -63585,6 +63879,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-5",
       "Artículo 5. Determinación e incremento de las pensiones"
+    ],
+    [
+      "BOE-A-2012-1034",
+      "title1",
+      "art-5",
+      "Artículo 5. La Dirección General de Servicios para la F"
     ]
   ],
   "visibilidad": [
@@ -64325,6 +64625,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-19",
       "Artículo 19. Refuerzo del control y la capacidad sancio"
+    ],
+    [
+      "BOE-A-2011-19606",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "viario": [
@@ -65153,6 +65459,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-5",
       "Artículo 5. Programa de control de vigilancia."
+    ],
+    [
+      "BOE-A-2011-18538",
+      "title4",
+      "art-14",
+      "Artículo 14. Funciones del Consejo de Orientación Estra"
     ]
   ],
   "vicesecretaria": [
@@ -65509,6 +65821,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-22",
       "Artículo 22. Vicesecretaría."
+    ],
+    [
+      "BOE-A-2012-1034",
+      "title1",
+      "art-9",
+      "Artículo 9. Secretaría General Técnica de Sanidad, Serv"
     ]
   ],
   "vitales": [
@@ -65981,6 +66299,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title8",
       "art-73",
       "Artículo 73. Facultades de inspección."
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title5",
+      "art-27",
+      "Artículo 27. Modificación de la Ley 1/2004, de 21 de di"
     ]
   ],
   "victimizacion": [
@@ -66371,6 +66695,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-44",
       "Artículo 44. Integridad y seguridad de las redes y de l"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2012-4091",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-24-1988-de-28-de-jul",
+      "Artículo tercero. Modificación de la Ley 24/1988, de 28"
     ]
   ],
   "viera": [
@@ -66769,6 +67105,48 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-5",
       "Artículo 5. Formato de las facturas electrónicas y su f"
+    ],
+    [
+      "BOE-A-2011-20640",
+      "title1",
+      "art-2",
+      "Artículo 2. Comisión Delegada del Gobierno para Asuntos"
+    ],
+    [
+      "BOE-A-2011-20640",
+      "title1",
+      "art-3",
+      "Artículo 3. Consejo de Seguridad Nacional."
+    ],
+    [
+      "BOE-A-2011-20640",
+      "title1",
+      "art-4",
+      "Artículo 4. Comisión Delegada del Gobierno para Asuntos"
+    ],
+    [
+      "BOE-A-2011-20640",
+      "title1",
+      "art-5",
+      "Artículo 5. Comisión Delegada del Gobierno para Polític"
+    ],
+    [
+      "BOE-A-2011-20640",
+      "title1",
+      "art-6",
+      "Artículo 6. Comisión Delegada del Gobierno para Polític"
+    ],
+    [
+      "BOE-A-2011-20640",
+      "title1",
+      "art-7",
+      "Artículo 7. Comisión Delegada del Gobierno para Asuntos"
+    ],
+    [
+      "BOE-A-2011-20640",
+      "title1",
+      "art-8",
+      "Artículo 8. Comisión Delegada del Gobierno para Asuntos"
     ]
   ],
   "vicerrectoras": [
@@ -68321,6 +68699,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-47",
       "Artículo 47. Reconocimiento de los complementos para mí"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title4",
+      "art-46",
+      "Artículo 46. Reconocimiento de los complementos para mí"
     ]
   ],
   "viuda": [
@@ -70807,6 +71191,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-10",
       "Artículo 10. Dirección General de Salud Pública, Calida"
+    ],
+    [
+      "BOE-A-2012-1034",
+      "title1",
+      "art-5",
+      "Artículo 5. La Dirección General de Servicios para la F"
     ]
   ],
   "visor": [
@@ -73307,6 +73697,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-77",
       "Artículo 77. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title6",
+      "art-78",
+      "Artículo 78. Coeficientes correctores de aplicación a l"
     ]
   ],
   "visitante": [
@@ -74183,6 +74579,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
       "Artículo primero. Modificación de la Ley 22/1988, de 28"
+    ],
+    [
+      "BOE-A-2011-19606",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "viticultoras": [
@@ -74567,6 +74969,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-77",
       "Artículo 77. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title6",
+      "art-78",
+      "Artículo 78. Coeficientes correctores de aplicación a l"
     ]
   ],
   "vise": [
@@ -75076,6 +75484,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
     ],
     [
       "BOE-A-2012-15651",
+      "title1",
+      "art-11",
+      "Artículo 11. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-2012-8745",
       "title1",
       "art-11",
       "Artículo 11. Competencias específicas en materia de mod"
@@ -75635,6 +76049,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-75",
       "Artículo 75. Características del visado."
+    ],
+    [
+      "BOE-A-2012-7755",
+      "title5",
+      "art-27",
+      "Artículo 27. Actas de la sesiones."
     ]
   ],
   "visitado": [
@@ -78045,6 +78465,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-25",
       "Artículo 25. Baja de personal retirado, o con la condic"
+    ],
+    [
+      "BOE-A-2011-19207",
+      "title5",
+      "art-12",
+      "Artículo 12. Condiciones y requisitos del patrocinio pa"
     ]
   ],
   "vistiendo": [
@@ -80283,6 +80709,14 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ]
+  ],
+  "vigesimonovena": [
+    [
+      "BOE-A-2011-18538",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza, adscripción y denominación."
     ]
   ]
 };

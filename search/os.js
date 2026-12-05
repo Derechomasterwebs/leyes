@@ -4119,6 +4119,18 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title4",
       "art-40",
       "Artículo 40. Juntas de Gobierno."
+    ],
+    [
+      "BOE-A-2012-9110",
+      "title4",
+      "art-18",
+      "Artículo 18. Extinción del contrato de trabajo."
+    ],
+    [
+      "BOE-A-2012-2076",
+      "title4",
+      "art-18",
+      "Artículo 18. Extinción del contrato de trabajo."
     ]
   ],
   "ostentada": [
@@ -5799,6 +5811,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title8",
       "art-53",
       "Artículo 53. Infracciones."
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
     ]
   ],
   "ostentando": [
@@ -6865,6 +6883,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title10",
       "art-38",
       "Artículo 38. Intensidad del incentivo a la mejora de la"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title6",
+      "art-34",
+      "Artículo 34. Modificación de la Ley 21/2003, de 7 de ju"
     ]
   ],
   "ostentare": [
@@ -6969,6 +6993,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "art-1",
       "Artículo 1. El Cachucho como Área Marina Protegida, Zon"
+    ],
+    [
+      "BOE-A-2011-19209",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos de la RAMPE."
     ]
   ],
   "ostensible": [

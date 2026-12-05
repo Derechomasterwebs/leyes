@@ -10599,6 +10599,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-65",
       "Artículo 65. Información obligatoria y comunicaciones p"
+    ],
+    [
+      "BOE-A-2012-4091",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-24-1988-de-28-de-jul",
+      "Artículo tercero. Modificación de la Ley 24/1988, de 28"
+    ],
+    [
+      "BOE-A-2011-18538",
+      "title4",
+      "art-15",
+      "Artículo 15. Centros de actuación de ICEX."
     ]
   ],
   "agroalimentario": [
@@ -14529,6 +14541,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title9",
       "art-73",
       "Artículo 73. Especialidades del recurso contra las deci"
+    ],
+    [
+      "BOE-A-2012-9110",
+      "title3",
+      "art-8",
+      "Artículo 8. Clasificación profesional."
+    ],
+    [
+      "BOE-A-2012-2076",
+      "title3",
+      "art-8",
+      "Artículo 8. Clasificación profesional."
+    ],
+    [
+      "BOE-A-2011-18721",
+      "title1",
+      "art-7",
+      "Artículo 7. Vocalías."
     ]
   ],
   "agilidad": [
@@ -15687,6 +15717,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-1",
       "Artículo 1. Prórroga del programa de recualificación pr"
+    ],
+    [
+      "BOE-A-2012-4441",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificaciones relativas al Impuesto sobre "
+    ],
+    [
+      "BOE-A-2012-2076",
+      "title4",
+      "art-17",
+      "Artículo 17. Suspensión temporal de la aplicación del a"
     ]
   ],
   "agrupaciones": [
@@ -18359,6 +18401,30 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-3",
       "Artículo 3. Conceptos para la determinación del importe"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title6",
+      "art-36",
+      "Artículo 36. Renta básica de emancipación."
+    ],
+    [
+      "BOE-A-2012-9110",
+      "title3",
+      "art-16",
+      "Artículo 16. Reposición del derecho a la prestación por"
+    ],
+    [
+      "BOE-A-2012-5403",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 16/2003, de 28 de ma"
+    ],
+    [
+      "BOE-A-2012-2076",
+      "title3",
+      "art-16",
+      "Artículo 16. Reposición del derecho a la prestación por"
     ]
   ],
   "agota": [
@@ -19251,6 +19317,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-39",
       "Artículo 39. Modificación de la Ley 34/1998, de 7 de oc"
+    ],
+    [
+      "BOE-A-2012-5403",
+      "title4",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 29/2006, de 26 de ju"
     ]
   ],
   "agregada": [
@@ -21689,6 +21761,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-26",
       "Artículo 26. Tipos de negociación."
+    ],
+    [
+      "BOE-A-2012-5403",
+      "title4",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 29/2006, de 26 de ju"
     ]
   ],
   "agilizacion": [
@@ -23641,6 +23719,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-9",
       "Artículo 9. Cálculo de la renta familiar."
+    ],
+    [
+      "BOE-A-2012-5403",
+      "title4",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 29/2006, de 26 de ju"
     ]
   ],
   "agropecuarios": [
@@ -24965,6 +25049,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-3",
       "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2012-1034",
+      "title1",
+      "art-6",
+      "Artículo 6. La Dirección General de Políticas de Apoyo "
     ]
   ],
   "agricultores": [
@@ -26473,6 +26563,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-50",
       "Artículo 50. Vicepresidente."
+    ],
+    [
+      "BOE-A-2012-3394",
+      "title2",
+      "art-3-bis",
+      "Artículo 3 bis. Fiadores, avalistas e hipotecantes no d"
     ]
   ],
   "agresion": [
@@ -26819,6 +26915,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-40",
       "Artículo 40. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title4",
+      "art-39",
+      "Artículo 39. Determinación inicial de las pensiones del"
     ]
   ],
   "agotados": [
@@ -26899,6 +27001,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title8",
       "art-46",
       "Artículo 46. Recursos contra los actos colegiales."
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 54/1997, de 27 de no"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
     ]
   ],
   "agregarla": [
@@ -28681,6 +28795,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title2",
+      "art-17",
+      "Artículo 17. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2012-9110",
+      "title5",
+      "art-22",
+      "Artículo 22. De la evitación del proceso."
+    ],
+    [
+      "BOE-A-2012-2076",
+      "title5",
+      "art-22",
+      "Artículo 22. De la evitación del proceso"
     ]
   ],
   "agrarios": [
@@ -29855,6 +29987,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title8",
       "art-46",
       "Artículo 46. Recursos contra los actos colegiales."
+    ],
+    [
+      "BOE-A-2011-18538",
+      "title4",
+      "art-5",
+      "Artículo 5. Órganos de gobierno."
     ]
   ],
   "agruparan": [
@@ -30007,6 +30145,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-22",
       "Artículo 22. Creación. Adscripción de colegiados."
+    ],
+    [
+      "BOE-A-2012-4091",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-24-1988-de-28-de-jul",
+      "Artículo tercero. Modificación de la Ley 24/1988, de 28"
     ]
   ],
   "agilizara": [
@@ -30587,6 +30731,30 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title7",
       "art-102",
       "Artículo 102. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2012-9110",
+      "title5",
+      "art-23",
+      "Artículo 23. De las modalidades procesales."
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-105",
+      "Artículo 105. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2012-2076",
+      "title5",
+      "art-23",
+      "Artículo 23. De las modalidades procesales"
     ]
   ],
   "agricultora": [
@@ -31495,6 +31663,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2011-19207",
+      "title5",
+      "art-12",
+      "Artículo 12. Condiciones y requisitos del patrocinio pa"
     ]
   ],
   "agraviada": [
@@ -32633,6 +32807,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-11",
       "Artículo 11. Subsecretaría de Agricultura, Pesca y Alim"
+    ],
+    [
+      "BOE-A-2011-18538",
+      "title4",
+      "art-15",
+      "Artículo 15. Centros de actuación de ICEX."
     ]
   ],
   "agroalimentarios": [
@@ -33727,6 +33907,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del texto refundido de l"
+    ],
+    [
+      "BOE-A-2012-5989",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del texto refundido de l"
     ]
   ],
   "agotando": [
@@ -34509,6 +34695,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title8",
       "art-113",
       "Artículo 113. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title8",
+      "art-120",
+      "Artículo 120. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "aglutina": [
@@ -35301,6 +35493,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-26",
       "Artículo 26. Información y sensibilización al público."
+    ],
+    [
+      "BOE-A-2012-5403",
+      "title4",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 29/2006, de 26 de ju"
     ]
   ],
   "agotaron": [
@@ -36079,6 +36277,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title8",
       "art-114",
       "Artículo 114. Cotización a las Mutualidades Generales d"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title8",
+      "art-121",
+      "Artículo 121. Cotización a derechos pasivos y a las Mut"
     ]
   ],
   "agravaran": [

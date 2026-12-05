@@ -653,6 +653,30 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title5",
       "art-61",
       "Artículo 61. Reembolsos del Estado al Instituto de Créd"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title5",
+      "art-55",
+      "Artículo 55. Fondo para la Promoción del Desarrollo (FO"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title5",
+      "art-57",
+      "Artículo 57. Fondo para la Internacionalización de la E"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title5",
+      "art-58",
+      "Artículo 58. Reembolsos del Estado al Instituto de Créd"
+    ],
+    [
+      "BOE-A-2012-4440",
+      "title3",
+      "art-5",
+      "Artículo 5. Financiación de las ayudas y de las actuaci"
     ]
   ],
   "icom": [
@@ -873,6 +897,180 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title1",
       "art-3",
       "Artículo 3. Composición."
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title5",
+      "art-32",
+      "Artículo 32. Modificación del Real Decreto-ley 4/2011, "
+    ],
+    [
+      "BOE-A-2011-18538",
+      "title1",
+      "articulo-unico-aprobacion-del-estatuto",
+      "Artículo único. Aprobación del Estatuto."
+    ],
+    [
+      "BOE-A-2011-18538",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza, adscripción y denominación."
+    ],
+    [
+      "BOE-A-2011-18538",
+      "title2",
+      "art-2",
+      "Artículo 2. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2011-18538",
+      "title3",
+      "art-3",
+      "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2011-18538",
+      "title3",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2011-18538",
+      "title4",
+      "art-5",
+      "Artículo 5. Órganos de gobierno."
+    ],
+    [
+      "BOE-A-2011-18538",
+      "title4",
+      "art-6",
+      "Artículo 6. Presidencia."
+    ],
+    [
+      "BOE-A-2011-18538",
+      "title4",
+      "art-7",
+      "Artículo 7. Consejo Rector."
+    ],
+    [
+      "BOE-A-2011-18538",
+      "title4",
+      "art-8",
+      "Artículo 8. Funcionamiento del Consejo Rector."
+    ],
+    [
+      "BOE-A-2011-18538",
+      "title4",
+      "art-9",
+      "Artículo 9. Funciones del Consejo Rector."
+    ],
+    [
+      "BOE-A-2011-18538",
+      "title4",
+      "art-10",
+      "Artículo 10. Consejería delegada."
+    ],
+    [
+      "BOE-A-2011-18538",
+      "title4",
+      "art-11",
+      "Artículo 11. Direcciones Generales."
+    ],
+    [
+      "BOE-A-2011-18538",
+      "title4",
+      "art-12",
+      "Artículo 12. Consejo de Orientación Estratégica."
+    ],
+    [
+      "BOE-A-2011-18538",
+      "title4",
+      "art-14",
+      "Artículo 14. Funciones del Consejo de Orientación Estra"
+    ],
+    [
+      "BOE-A-2011-18538",
+      "title4",
+      "art-15",
+      "Artículo 15. Centros de actuación de ICEX."
+    ],
+    [
+      "BOE-A-2011-18538",
+      "title5",
+      "art-16",
+      "Artículo 16. Régimen del personal no directivo."
+    ],
+    [
+      "BOE-A-2011-18538",
+      "title5",
+      "art-17",
+      "Artículo 17. Régimen del personal directivo."
+    ],
+    [
+      "BOE-A-2011-18538",
+      "title5",
+      "art-17-bis",
+      "Artículo 17 bis. Régimen de los subdirectores y directo"
+    ],
+    [
+      "BOE-A-2011-18538",
+      "title6",
+      "art-18",
+      "Artículo 18. Recursos."
+    ],
+    [
+      "BOE-A-2011-18538",
+      "title6",
+      "art-19",
+      "Artículo 19. Elaboración del presupuesto."
+    ],
+    [
+      "BOE-A-2011-18538",
+      "title6",
+      "art-22",
+      "Artículo 22. Aplicación de resultados."
+    ],
+    [
+      "BOE-A-2011-18538",
+      "title6",
+      "art-23",
+      "Artículo 23. Operaciones financieras."
+    ],
+    [
+      "BOE-A-2011-18538",
+      "title6",
+      "art-24",
+      "Artículo 24. Contabilidad."
+    ],
+    [
+      "BOE-A-2011-18538",
+      "title6",
+      "art-25",
+      "Artículo 25. Inventario."
+    ],
+    [
+      "BOE-A-2011-18538",
+      "title6",
+      "art-26",
+      "Artículo 26. Régimen de control."
+    ],
+    [
+      "BOE-A-2011-18538",
+      "title6",
+      "art-27",
+      "Artículo 27. Patrimonio."
+    ],
+    [
+      "BOE-A-2011-18538",
+      "title6",
+      "art-28",
+      "Artículo 28. Gestión patrimonial."
+    ],
+    [
+      "BOE-A-2011-18538",
+      "title7",
+      "art-29",
+      "Artículo 29. Contratación."
     ]
   ],
   "icts": [
@@ -1213,6 +1411,30 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title7",
       "art-93",
       "Artículo 93. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-87",
+      "Artículo 87. Cesión de la recaudación líquida del Impue"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-88",
+      "Artículo 88. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-95",
+      "Artículo 95. Cesión de la recaudación líquida del Impue"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-96",
+      "Artículo 96. Cesión de la recaudación líquida por Impue"
     ]
   ],
   "icei": [

@@ -6667,6 +6667,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title7",
       "art-61",
       "Artículo 61. Carácter de las condecoraciones y tratamie"
+    ],
+    [
+      "BOE-A-2012-5993",
+      "title4",
+      "art-18",
+      "Artículo 18. Cálculo de los requerimientos de recursos "
     ]
   ],
   "otorgue": [
@@ -12695,6 +12701,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "art-11",
       "Artículo 11. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title1",
+      "art-11",
+      "Artículo 11. Competencias específicas en materia de mod"
     ]
   ],
   "otpce": [
@@ -13647,6 +13659,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title3",
       "art-12",
       "Artículo 12. Acreditación de la condición de asesor."
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
     ]
   ],
   "otorgandoles": [

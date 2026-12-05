@@ -64,5 +64,13 @@ window.BOE_SEARCH_SHARDS["lm"] = {
       "art-16",
       "Artículo 16. Obligaciones de los organismos independien"
     ]
+  ],
+  "lmpuesto": [
+    [
+      "BOE-A-2012-4441",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificaciones relativas al Impuesto sobre "
+    ]
   ]
 };

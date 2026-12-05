@@ -3863,6 +3863,30 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title1",
+      "art-15",
+      "Artículo 15. Asignación eficiente y evaluación de efect"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 54/1997, de 27 de no"
+    ],
+    [
+      "BOE-A-2012-4441",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación la Ley 33/2003, de 3 de noviem"
+    ],
+    [
+      "BOE-A-2011-19527",
+      "title3",
+      "art-12",
+      "Artículo 12. Criterios de valoración de los proyectos o"
     ]
   ],
   "operen": [
@@ -11117,6 +11141,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-5",
       "Artículo 5. Soporte documental y personalización."
+    ],
+    [
+      "BOE-A-2012-7655",
+      "title1",
+      "art-3",
+      "Artículo 3. Características de los vehículos."
     ]
   ],
   "operadores": [
@@ -16907,6 +16937,30 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-18",
       "Artículo 18. Contenido mínimo del plan de asistencia a "
+    ],
+    [
+      "BOE-A-2012-9110",
+      "title1",
+      "art-2",
+      "Artículo 2. Formación profesional."
+    ],
+    [
+      "BOE-A-2012-9110",
+      "title4",
+      "art-18",
+      "Artículo 18. Extinción del contrato de trabajo."
+    ],
+    [
+      "BOE-A-2012-2076",
+      "title1",
+      "art-2",
+      "Artículo 2. Formación profesional."
+    ],
+    [
+      "BOE-A-2012-2076",
+      "title4",
+      "art-18",
+      "Artículo 18. Extinción del contrato de trabajo."
     ]
   ],
   "operara": [
@@ -17245,6 +17299,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title8",
       "art-35",
       "Artículo 35. Medidas específicas para zonas tratadas re"
+    ],
+    [
+      "BOE-A-2012-5403",
+      "title4",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 29/2006, de 26 de ju"
     ]
   ],
   "optara": [
@@ -20579,6 +20639,24 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2012-9110",
+      "title4",
+      "art-18",
+      "Artículo 18. Extinción del contrato de trabajo."
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title8",
+      "art-120",
+      "Artículo 120. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2012-2076",
+      "title4",
+      "art-18",
+      "Artículo 18. Extinción del contrato de trabajo."
     ]
   ],
   "opte": [
@@ -22293,6 +22371,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-23",
       "Artículo 23. Opiniones emitidas por la Autoridad Indepe"
+    ],
+    [
+      "BOE-A-2012-4091",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-13-1985-de-25-de-may",
+      "Artículo primero. Modificación de la Ley 13/1985, de 25"
     ]
   ],
   "oportunidad": [
@@ -26409,6 +26493,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title8",
       "art-58",
       "Artículo 58. Cooperación y coordinación con otras autor"
+    ],
+    [
+      "BOE-A-2011-19527",
+      "title4",
+      "art-16",
+      "Artículo 16. Revocación."
     ]
   ],
   "operar": [
@@ -29159,6 +29249,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos de las sociedades de gestión de a"
+    ],
+    [
+      "BOE-A-2011-19606",
+      "title2",
+      "art-4",
+      "Artículo 4. Competencia general."
     ]
   ],
   "optarse": [
@@ -29827,6 +29923,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-16",
       "Artículo 16. Revocación de la autorización."
+    ],
+    [
+      "BOE-A-2011-19606",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "opcionalmente": [
@@ -31187,6 +31289,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title8",
       "art-73",
       "Artículo 73. Facultades de inspección."
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
     ]
   ],
   "optico": [
@@ -32535,6 +32643,24 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-32",
       "Artículo 32. Distribución de resultados."
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title1",
+      "art-14",
+      "Artículo 14. Unidades electorales, créditos horarios y "
+    ],
+    [
+      "BOE-A-2012-3164",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen de contratación."
+    ],
+    [
+      "BOE-A-2011-18538",
+      "title5",
+      "art-17",
+      "Artículo 17. Régimen del personal directivo."
     ]
   ],
   "oponen": [
@@ -32942,6 +33068,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
     ],
     [
       "BOE-A-2012-10863",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2011-19606",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2011-19534",
       "title3",
       "art-10",
       "Artículo 10. Módulos profesionales."
@@ -33743,6 +33881,24 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-5",
       "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title5",
+      "art-58",
+      "Artículo 58. Reembolsos del Estado al Instituto de Créd"
+    ],
+    [
+      "BOE-A-2011-19606",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2011-19534",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "operatividad": [
@@ -34165,6 +34321,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2011-19534",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2011-19534",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "optimicen": [
@@ -34355,6 +34523,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-13-2",
       "Artículo 13. Operadores u operadoras de calderas."
+    ],
+    [
+      "BOE-A-2011-19527",
+      "title3",
+      "art-12",
+      "Artículo 12. Criterios de valoración de los proyectos o"
     ]
   ],
   "operadora": [
@@ -34881,6 +35055,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 39/2003, de 17 de no"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
     ]
   ],
   "oponible": [
@@ -34973,6 +35153,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title9",
       "art-437",
       "Artículo 437. Liquidación del siniestro y pago de la in"
+    ],
+    [
+      "BOE-A-2012-3394",
+      "title2",
+      "art-5",
+      "Artículo 5. Sujeción al Código de Buenas Prácticas."
     ]
   ],
   "opondra": [
@@ -36199,6 +36385,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
       "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2012-8406",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-3-2009-de-3-de-abril",
+      "Artículo segundo. Modificación de la Ley 3/2009, de 3 d"
     ]
   ],
   "opuestas": [
@@ -36419,6 +36611,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title6",
       "art-122",
       "Artículo 122. Actuación de las SGIIC autorizadas en Esp"
+    ],
+    [
+      "BOE-A-2012-5993",
+      "title2",
+      "art-12",
+      "Artículo 12. Solicitud del ejercicio de derecho de esta"
     ]
   ],
   "optare": [
@@ -37009,6 +37207,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-12",
       "Artículo 12. Profesorado."
+    ],
+    [
+      "BOE-A-2011-19606",
+      "title3",
+      "art-12",
+      "Artículo 12. Profesorado."
+    ],
+    [
+      "BOE-A-2011-19534",
+      "title3",
+      "art-12",
+      "Artículo 12. Profesorado."
     ]
   ],
   "optativa": [
@@ -37239,6 +37449,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-5",
       "Artículo 5. Condiciones sobre infraestructuras, equipam"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
     ]
   ],
   "operada": [
@@ -38031,6 +38247,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title7",
       "art-158",
       "Artículo 158. Comisión de Coordinación financiera de Ac"
+    ],
+    [
+      "BOE-A-2012-4441",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación la Ley 33/2003, de 3 de noviem"
     ]
   ],
   "opacas": [
@@ -39091,6 +39313,14 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-5",
       "Artículo 5. Competencias profesionales, personales y so"
+    ]
+  ],
+  "operarlos": [
+    [
+      "BOE-A-2011-19527",
+      "title5",
+      "art-19",
+      "Artículo 19. Ejercicio de los derechos de tráfico."
     ]
   ]
 };

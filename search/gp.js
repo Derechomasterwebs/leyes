@@ -21,6 +21,20 @@ window.BOE_SEARCH_SHARDS["gp"] = {
       "title1",
       "art-1",
       "Artículo 1. Localización de los dispositivos de los usu"
+    ],
+    [
+      "BOE-A-2012-7655",
+      "title1",
+      "art-3",
+      "Artículo 3. Características de los vehículos."
+    ]
+  ],
+  "gpotn": [
+    [
+      "BOE-A-2012-9364",
+      "title7",
+      "art-37",
+      "Artículo 37. Establecimiento de medidas en los sistemas"
     ]
   ]
 };

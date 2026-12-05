@@ -465,6 +465,12 @@ window.BOE_SEARCH_SHARDS["sc"] = {
       "title1",
       "art-3",
       "Artículo 3. Garantía de abastecimiento."
+    ],
+    [
+      "BOE-A-2012-1034",
+      "title1",
+      "art-7",
+      "Artículo 7. La Delegación del Gobierno para el Plan Nac"
     ]
   ],
   "scb": [

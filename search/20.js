@@ -100,5 +100,21 @@ window.BOE_SEARCH_SHARDS["20"] = {
       "art-83",
       "Artículo 83. Determinación de la participación total en"
     ]
+  ],
+  "2012m": [
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-83",
+      "Artículo 83. Determinación del Fondo Complementario de "
+    ]
+  ],
+  "2011m": [
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-84",
+      "Artículo 84. Determinación de la participación total en"
+    ]
   ]
 };

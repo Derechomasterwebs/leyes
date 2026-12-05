@@ -2475,6 +2475,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title4",
       "art-13",
       "Artículo 13. Información suministrada por el titular de"
+    ],
+    [
+      "BOE-A-2012-9327",
+      "title1",
+      "art-7",
+      "Artículo 7. Etiquetado de piensos destinados a animales"
     ]
   ],
   "omitido": [
@@ -2873,6 +2879,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 58/2003, de 17 de di"
+    ],
+    [
+      "BOE-A-2012-9327",
+      "title1",
+      "art-7",
+      "Artículo 7. Etiquetado de piensos destinados a animales"
     ]
   ],
   "omitida": [

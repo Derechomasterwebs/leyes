@@ -4279,6 +4279,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2012-4091",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-24-1988-de-28-de-jul",
+      "Artículo tercero. Modificación de la Ley 24/1988, de 28"
     ]
   ],
   "gozara": [
@@ -4953,6 +4959,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title2",
       "art-2",
       "Artículo 2. Relaciones con la Administración General de"
+    ],
+    [
+      "BOE-A-2012-5403",
+      "title2",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 16/2003, de 28 de ma"
     ]
   ],
   "gozan": [
@@ -5489,6 +5501,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title7",
       "art-382",
       "Artículo 382. Buques y embarcaciones de Estado naufraga"
+    ],
+    [
+      "BOE-A-2012-5403",
+      "title3",
+      "art-3",
+      "Artículo 3. Fondo de Garantía Asistencial."
     ]
   ],
   "goza": [
@@ -5773,6 +5791,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title2",
       "art-1",
       "Artículo 1. Naturaleza y régimen jurídico."
+    ],
+    [
+      "BOE-A-2011-18538",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza, adscripción y denominación."
     ]
   ],
   "gocen": [
@@ -6375,6 +6399,24 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title5",
+      "art-31",
+      "Artículo 31. Modificación de la Ley 44/2002, de 22 de n"
+    ],
+    [
+      "BOE-A-2012-5403",
+      "title3",
+      "art-3",
+      "Artículo 3. Fondo de Garantía Asistencial."
+    ],
+    [
+      "BOE-A-2012-5403",
+      "title4",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 29/2006, de 26 de ju"
     ]
   ],
   "gob": [
@@ -9245,6 +9287,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title3",
       "art-9",
       "Artículo 9. Opción por la inclusión de ganancias o pérd"
+    ],
+    [
+      "BOE-A-2012-4441",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificaciones en el Impuesto sobre la Rent"
     ]
   ],
   "gofrado": [

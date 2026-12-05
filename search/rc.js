@@ -167,6 +167,12 @@ window.BOE_SEARCH_SHARDS["rc"] = {
       "title7",
       "art-89",
       "Artículo 89. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-92",
+      "Artículo 92. Participación de los municipios en los tri"
     ]
   ],
   "rcer": [

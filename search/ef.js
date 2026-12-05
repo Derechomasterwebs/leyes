@@ -12129,6 +12129,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title3",
       "art-5",
       "Artículo 5. Comisiones y gastos."
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
     ]
   ],
   "efectuara": [
@@ -22959,6 +22965,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title6",
       "art-122",
       "Artículo 122. Actuación de las SGIIC autorizadas en Esp"
+    ],
+    [
+      "BOE-A-2012-5993",
+      "title2",
+      "art-12",
+      "Artículo 12. Solicitud del ejercicio de derecho de esta"
     ]
   ],
   "eficazmente": [
@@ -24037,6 +24049,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
     ]
   ],
   "efectuando": [
@@ -24885,6 +24903,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title1",
       "art-7",
       "Artículo 7. Limitaciones a los pagos en efectivo."
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-111",
+      "Artículo 111. Retenciones a practicar a las Entidades l"
     ]
   ],
   "efluente": [
@@ -25255,6 +25279,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title5",
       "art-125",
       "Artículo 125. Prohibición de procesos industriales con "
+    ],
+    [
+      "BOE-A-2011-19534",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "efectuarle": [
@@ -25627,6 +25657,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title7",
       "art-89",
       "Artículo 89. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-92",
+      "Artículo 92. Participación de los municipios en los tri"
     ]
   ],
   "efp": [
@@ -25825,6 +25861,18 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title22",
       "art-455",
       "Art. 455."
+    ],
+    [
+      "BOE-A-2011-18539",
+      "title2",
+      "art-14",
+      "Artículo 14. Características generales de las emisiones"
+    ],
+    [
+      "BOE-A-2011-18539",
+      "title2",
+      "art-16",
+      "Artículo 16. Programa anual de emisiones de sellos de c"
     ]
   ],
   "eft": [

@@ -11231,6 +11231,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-9-4",
       "Artículo 9. Obligaciones de las usuarios y usuarios."
+    ],
+    [
+      "BOE-A-2011-19209",
+      "title1",
+      "art-5",
+      "Artículo 5. Criterios de integración de los espacios pr"
     ]
   ],
   "lentamente": [
@@ -12083,6 +12089,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-42-1997-de-14-de-nov",
       "Artículo tercero. Modificación de la Ley 42/1997, de 14"
+    ],
+    [
+      "BOE-A-2012-9111",
+      "title1",
+      "art-11",
+      "Artículo 11. Forma y contenido del contrato."
+    ],
+    [
+      "BOE-A-2011-19207",
+      "title4",
+      "art-11",
+      "Artículo 11. Identificación de las telepromociones."
+    ],
+    [
+      "BOE-A-2011-19207",
+      "title7",
+      "art-17",
+      "Artículo 17. Disposiciones comunes."
     ]
   ],
   "legitimo": [
@@ -15371,6 +15395,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-333",
       "Artículo 333. Fundamento de la responsabilidad del mani"
+    ],
+    [
+      "BOE-A-2012-9110",
+      "title5",
+      "art-23",
+      "Artículo 23. De las modalidades procesales."
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 54/1997, de 27 de no"
+    ],
+    [
+      "BOE-A-2012-1034",
+      "title1",
+      "art-3",
+      "Artículo 3. La Delegación del Gobierno para la Violenci"
     ]
   ],
   "lesiona": [
@@ -20175,6 +20217,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-1",
       "Artículo 1. Naturaleza jurídica de la Organización Cole"
+    ],
+    [
+      "BOE-A-2012-9111",
+      "title2",
+      "art-27",
+      "Artículo 27. Inscripción del régimen y su modificación."
+    ],
+    [
+      "BOE-A-2011-19527",
+      "title3",
+      "art-7",
+      "Artículo 7. Iniciación del procedimiento de asignación."
     ]
   ],
   "legitima": [
@@ -21703,6 +21757,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-106",
       "Artículo 106. Mecanismos de organización y control inte"
+    ],
+    [
+      "BOE-A-2012-9112",
+      "title2",
+      "art-10",
+      "Artículo 10. Las partes en la mediación."
     ]
   ],
   "legislativas": [
@@ -25039,6 +25099,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-101",
       "Artículo 101. Contabilidad de los recursos propios."
+    ],
+    [
+      "BOE-A-2011-18538",
+      "title6",
+      "art-18",
+      "Artículo 18. Recursos."
     ]
   ],
   "lesivas": [
@@ -28401,6 +28467,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-10",
       "Artículo 10. Requisitos para la coproducción."
+    ],
+    [
+      "BOE-A-2012-4091",
+      "title1",
+      "articulo-septimo-modificacion-de-la-ley-5-2005-de-22-de-abri",
+      "Artículo séptimo. Modificación de la Ley 5/2005, de 22 "
     ]
   ],
   "leve": [
@@ -30735,6 +30807,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title8",
       "art-82",
       "Artículo 82. Medidas cautelares en el procedimiento san"
+    ],
+    [
+      "BOE-A-2012-1674",
+      "title4",
+      "art-5",
+      "Artículo 5. Remuneraciones en las entidades que reciban"
     ]
   ],
   "levantandose": [
@@ -31603,6 +31681,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-72",
       "Artículo 72.Tipo impositivo aplicable temporalmente del"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title4",
+      "art-23",
+      "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
     ]
   ],
   "leche": [
@@ -36743,6 +36827,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-9",
       "Artículo 9. Delimitación temporal."
+    ],
+    [
+      "BOE-A-2012-9111",
+      "title1",
+      "art-21",
+      "Artículo 21. Acción de cesación."
     ]
   ],
   "legitime": [
@@ -37865,6 +37955,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-4",
       "Artículo 4. Uso de la tarjeta de movimiento equina."
+    ],
+    [
+      "BOE-A-2012-7655",
+      "title1",
+      "art-3",
+      "Artículo 3. Características de los vehículos."
     ]
   ],
   "levantada": [
@@ -38965,6 +39061,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-19",
       "Artículo 19. Acceso a la formación."
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title2",
+      "art-17",
+      "Artículo 17. Módulo económico de distribución de fondos"
     ]
   ],
   "lechos": [
@@ -39481,6 +39583,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-83",
       "Artículo 83. Sanción de utilizaciones no autorizadas pr"
+    ],
+    [
+      "BOE-A-2012-1034",
+      "title1",
+      "art-9",
+      "Artículo 9. Secretaría General Técnica de Sanidad, Serv"
     ]
   ],
   "leon": [
@@ -40829,6 +40937,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-35",
       "Artículo 35. Recursos económicos."
+    ],
+    [
+      "BOE-A-2012-8406",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-3-2009-de-3-de-abril",
+      "Artículo segundo. Modificación de la Ley 3/2009, de 3 d"
     ]
   ],
   "legitiman": [
@@ -41511,6 +41625,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-9",
       "Artículo 9. Determinación del coste de producción de la"
+    ],
+    [
+      "BOE-A-2011-19606",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "leyenda": [
@@ -43065,6 +43185,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-65",
       "Artículo 65. Derechos de acceso, rectificación y cancel"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title6",
+      "art-36",
+      "Artículo 36. Renta básica de emancipación."
     ]
   ],
   "leopardo": [
@@ -43383,6 +43509,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-9",
       "Artículo 9. Reducción en 2020 del rendimiento neto calc"
+    ],
+    [
+      "BOE-A-2012-7655",
+      "title1",
+      "art-3",
+      "Artículo 3. Características de los vehículos."
     ]
   ],
   "levan": [
@@ -46143,6 +46275,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-78",
       "Artículo 78. Tipos impositivos."
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title4",
+      "art-23",
+      "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
     ]
   ],
   "leza": [
@@ -46209,6 +46347,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title11",
       "art-245",
       "Artículo 245."
+    ],
+    [
+      "BOE-A-2012-9111",
+      "title2",
+      "art-27",
+      "Artículo 27. Inscripción del régimen y su modificación."
     ]
   ],
   "legalizaran": [

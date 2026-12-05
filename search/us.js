@@ -2003,6 +2003,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title5",
       "art-290",
       "Artículo 290. Estado de navegabilidad."
+    ],
+    [
+      "BOE-A-2011-19534",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "uso": [
@@ -8935,6 +8941,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-20",
       "Artículo 20. Tutorías vinculadas al contrato."
+    ],
+    [
+      "BOE-A-2012-9110",
+      "title1",
+      "art-1",
+      "Artículo 1. Intermediación laboral."
+    ],
+    [
+      "BOE-A-2012-2076",
+      "title1",
+      "art-1",
+      "Artículo 1. Intermediación laboral."
     ]
   ],
   "usen": [

@@ -2581,6 +2581,24 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-21",
       "Artículo 21. Requisitos específicos para el uso de dete"
+    ],
+    [
+      "BOE-A-2012-9327",
+      "title1",
+      "art-3",
+      "Artículo 3. Etiquetado de piensos destinados a la expor"
+    ],
+    [
+      "BOE-A-2012-9327",
+      "title1",
+      "art-6",
+      "Artículo 6. Requisitos para la importación de piensos c"
+    ],
+    [
+      "BOE-A-2012-9327",
+      "title1",
+      "art-7",
+      "Artículo 7. Etiquetado de piensos destinados a animales"
     ]
   ],
   "pierda": [
@@ -2961,6 +2979,24 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title6",
       "art-118",
       "Artículo 118. Sustitución."
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title2",
+      "art-17",
+      "Artículo 17. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2012-7755",
+      "title3",
+      "art-11",
+      "Artículo 11. Suplencias de los miembros del Consejo de "
+    ],
+    [
+      "BOE-A-2011-19527",
+      "title4",
+      "art-16",
+      "Artículo 16. Revocación."
     ]
   ],
   "pierdan": [
@@ -4203,6 +4239,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title6",
       "art-60",
       "Artículo 60. Tipos impositivos reducidos."
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title4",
+      "art-23",
+      "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
     ]
   ],
   "pintura": [
@@ -5575,6 +5617,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-122",
       "Artículo 122. Destrucción y desnaturalización de labore"
+    ],
+    [
+      "BOE-A-2012-4091",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-24-1988-de-28-de-jul",
+      "Artículo tercero. Modificación de la Ley 24/1988, de 28"
     ]
   ],
   "pia": [
@@ -6313,6 +6361,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title7",
       "art-83",
       "Artículo 83. Determinación de la participación total en"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-83",
+      "Artículo 83. Determinación del Fondo Complementario de "
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-84",
+      "Artículo 84. Determinación de la participación total en"
     ]
   ],
   "piva2004m": [
@@ -6355,6 +6415,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title7",
       "art-83",
       "Artículo 83. Determinación de la participación total en"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-84",
+      "Artículo 84. Determinación de la participación total en"
     ]
   ],
   "pirpf2004m": [
@@ -6551,6 +6617,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 38/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title4",
+      "art-24",
+      "Artículo 24. Modificación de la Ley 38/1992, de 28 de d"
+    ],
+    [
+      "BOE-A-2012-4441",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificaciones relativas al Impuesto sobre "
     ]
   ],
   "piloto": [
@@ -15177,6 +15255,60 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-37",
       "Artículo 37. Autorización de fusiones cuando al menos u"
+    ]
+  ],
+  "pie2011m": [
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-83",
+      "Artículo 83. Determinación del Fondo Complementario de "
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-84",
+      "Artículo 84. Determinación de la participación total en"
+    ]
+  ],
+  "piva2012m": [
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-83",
+      "Artículo 83. Determinación del Fondo Complementario de "
+    ]
+  ],
+  "pie2012m": [
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-83",
+      "Artículo 83. Determinación del Fondo Complementario de "
+    ]
+  ],
+  "pirpf2012m": [
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-83",
+      "Artículo 83. Determinación del Fondo Complementario de "
+    ]
+  ],
+  "pirpf2011m": [
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-84",
+      "Artículo 84. Determinación de la participación total en"
+    ]
+  ],
+  "piva2011m": [
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-84",
+      "Artículo 84. Determinación de la participación total en"
     ]
   ]
 };

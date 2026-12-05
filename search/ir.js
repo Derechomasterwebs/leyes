@@ -3303,6 +3303,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-16",
       "Artículo sexto. Modificación del apartado tres del artí"
+    ],
+    [
+      "BOE-A-2012-4091",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-legislativo-1",
+      "Artículo segundo. Modificación del Real Decreto Legisla"
     ]
   ],
   "irregularidades": [
@@ -5149,6 +5155,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-4",
       "Artículo primero. Modificación de las letras b) y c), a"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title5",
+      "art-52-bis",
+      "Artículo 52 bis. Avales para garantizar emisiones de bo"
     ]
   ],
   "irse": [
@@ -5871,6 +5883,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del texto refundido de l"
+    ],
+    [
+      "BOE-A-2012-9112",
+      "title2",
+      "art-10",
+      "Artículo 10. Las partes en la mediación."
+    ],
+    [
+      "BOE-A-2012-5989",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del texto refundido de l"
     ]
   ],
   "irrogarian": [
@@ -6145,6 +6169,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title4",
       "art-34",
       "Artículo 34. Aportación de elementos de descargo."
+    ],
+    [
+      "BOE-A-2011-19527",
+      "title3",
+      "art-9",
+      "Artículo 9. Instrucción del procedimiento y confidencia"
     ]
   ],
   "irrepetible": [
@@ -7189,6 +7219,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title4",
       "art-13",
       "Artículo 13. Terminación del procedimiento."
+    ],
+    [
+      "BOE-A-2012-9112",
+      "title4",
+      "art-22",
+      "Artículo 22. Terminación del procedimiento."
     ]
   ],
   "iregua": [
@@ -7459,6 +7495,14 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-1",
       "Artículo 1. Reestructuración de la entidad pública empr"
+    ]
+  ],
+  "irrompibles": [
+    [
+      "BOE-A-2012-7655",
+      "title1",
+      "art-3",
+      "Artículo 3. Características de los vehículos."
     ]
   ]
 };

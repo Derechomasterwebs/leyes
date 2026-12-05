@@ -241,6 +241,12 @@ window.BOE_SEARCH_SHARDS["cc"] = {
       "title7",
       "art-110",
       "Artículo 110. Liquidación definitiva de los recursos de"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-115",
+      "Artículo 115. Liquidación definitiva de los recursos de"
     ]
   ],
   "cceguci": [
@@ -423,6 +429,14 @@ window.BOE_SEARCH_SHARDS["cc"] = {
       "title1",
       "art-1",
       "Artículo 1. Determinación del coste de producción de en"
+    ]
+  ],
+  "ccu": [
+    [
+      "BOE-A-2012-7655",
+      "title1",
+      "art-3",
+      "Artículo 3. Características de los vehículos."
     ]
   ]
 };

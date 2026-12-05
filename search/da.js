@@ -10733,6 +10733,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-42-1997-de-14-de-nov",
       "Artículo tercero. Modificación de la Ley 42/1997, de 14"
+    ],
+    [
+      "BOE-A-2011-19207",
+      "title5",
+      "art-12",
+      "Artículo 12. Condiciones y requisitos del patrocinio pa"
     ]
   ],
   "dada": [
@@ -12779,6 +12785,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title5",
       "art-37",
       "Artículo 37. Infracciones leves."
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title4",
+      "art-23",
+      "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
     ]
   ],
   "dados": [
@@ -13617,6 +13629,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title4",
       "art-18",
       "Artículo 18. Del destino de los bienes y productos rete"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title5",
+      "art-31",
+      "Artículo 31. Modificación de la Ley 44/2002, de 22 de n"
     ]
   ],
   "dacion": [
@@ -13769,6 +13787,30 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title4",
       "art-8",
       "Artículo 8. Modificación del Real Decreto-ley 6/2012, d"
+    ],
+    [
+      "BOE-A-2012-3394",
+      "title3",
+      "art-9",
+      "Artículo 9. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2012-3394",
+      "title3",
+      "art-10",
+      "Artículo 10. Modificación de la Ley 35/2006, de 28 de n"
+    ],
+    [
+      "BOE-A-2012-3394",
+      "title3",
+      "art-11",
+      "Artículo 11. Bonificación de derechos arancelarios"
+    ],
+    [
+      "BOE-A-2012-3394",
+      "title5",
+      "art-14",
+      "Artículo 14. Personas sujetas a medidas de flexibilizac"
     ]
   ],
   "danosa": [
@@ -16897,6 +16939,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title16",
       "art-358",
       "Art. 358."
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
     ]
   ],
   "damping": [

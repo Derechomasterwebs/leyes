@@ -79,6 +79,12 @@ window.BOE_SEARCH_SHARDS["14"] = {
       "title5",
       "art-58",
       "Artículo 58. Fondo de Cooperación para la Promoción del"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title5",
+      "art-55",
+      "Artículo 55. Fondo para la Promoción del Desarrollo (FO"
     ]
   ],
   "142a": [

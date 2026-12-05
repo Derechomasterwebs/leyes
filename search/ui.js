@@ -145,6 +145,12 @@ window.BOE_SEARCH_SHARDS["ui"] = {
       "title2",
       "art-11",
       "Artículo 11. Normas técnicas."
+    ],
+    [
+      "BOE-A-2012-4442",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
     ]
   ],
   "uimp": [
@@ -167,6 +173,12 @@ window.BOE_SEARCH_SHARDS["ui"] = {
       "title2",
       "art-5",
       "Artículo 5. Aprobación de las unidades de conservación "
+    ],
+    [
+      "BOE-A-2011-19209",
+      "title1",
+      "art-6",
+      "Artículo 6. Procedimiento para la incorporación de los "
     ]
   ],
   "uif": [

@@ -13157,6 +13157,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title13",
       "art-56",
       "Artículo 56. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2011-19534",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "quioscos": [
@@ -13189,6 +13195,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-18782",
+      "title1",
+      "articulo-unico-modificacion-del-real-decreto-1199-1999-de-9-",
+      "Artículo único. Modificación del Real Decreto 1199/1999"
     ]
   ],
   "quintas": [
@@ -17761,6 +17773,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-6",
       "Artículo 6. Régimen de cotización por contingencias pro"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-118",
+      "Artículo 118. Cancelación del anticipo de tesorería con"
+    ],
+    [
+      "BOE-A-2011-18914",
+      "title1",
+      "art-1",
+      "Artículo 1. Contingencias protegidas y prestaciones."
     ]
   ],
   "quedo": [
@@ -18959,6 +18983,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-4",
       "Artículo 4. Productos."
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title4",
+      "art-23",
+      "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
     ]
   ],
   "quinque": [
@@ -19805,6 +19835,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title10",
       "art-147",
       "Artículo 147. Deber de actuación en interés de las IIC "
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-111",
+      "Artículo 111. Retenciones a practicar a las Entidades l"
+    ],
+    [
+      "BOE-A-2012-5403",
+      "title5",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 16/2003, de 28 de ma"
     ]
   ],
   "quaterdecies": [
@@ -20499,6 +20541,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title9",
       "art-135",
       "Artículo 135. Delegación de la función de depósito."
+    ],
+    [
+      "BOE-A-2012-9111",
+      "title2",
+      "art-27",
+      "Artículo 27. Inscripción del régimen y su modificación."
     ]
   ],
   "quisiera": [
@@ -20597,6 +20645,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-24",
       "Artículo 24. Documentación de la labor inspectora, su n"
+    ],
+    [
+      "BOE-A-2012-9112",
+      "title4",
+      "art-22",
+      "Artículo 22. Terminación del procedimiento."
     ]
   ],
   "querella": [
@@ -23341,6 +23395,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "articulo-unico-aprobacion-del-plan-estatal-de-proteccion-civ",
       "Artículo único. Aprobación del Plan Estatal de Protecci"
+    ],
+    [
+      "BOE-A-2012-5989",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del texto refundido de l"
     ]
   ],
   "quiebra": [
@@ -23949,6 +24009,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title7",
       "art-89",
       "Artículo 89. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title7",
+      "art-92",
+      "Artículo 92. Participación de los municipios en los tri"
     ]
   ],
   "quincena": [
@@ -24559,6 +24625,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title6",
+      "art-72",
+      "Artículo 72. Adaptación a la normativa comunitaria."
     ]
   ],
   "querosenos": [
@@ -26725,6 +26797,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-22",
       "Artículo 22. Medidas de apoyo en el ámbito de la partic"
+    ],
+    [
+      "BOE-A-2012-2722",
+      "title1",
+      "art-10",
+      "Artículo 10. Operaciones de endeudamiento."
     ]
   ],
   "quehaceres": [

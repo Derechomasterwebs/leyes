@@ -8,5 +8,21 @@ window.BOE_SEARCH_SHARDS["ue"] = {
       "art-7",
       "Artículo 7. Diseño y personalización gráfica."
     ]
+  ],
+  "uem": [
+    [
+      "BOE-A-2012-8745",
+      "title5",
+      "art-52-bis",
+      "Artículo 52 bis. Avales para garantizar emisiones de bo"
+    ]
+  ],
+  "ueo": [
+    [
+      "BOE-A-2012-6810",
+      "title1",
+      "art-1",
+      "Artículo 1. Supresión de la Representación Permanente d"
+    ]
   ]
 };

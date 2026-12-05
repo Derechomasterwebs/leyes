@@ -272,5 +272,21 @@ window.BOE_SEARCH_SHARDS["cm"] = {
       "art-11",
       "Artículo 11. Acuerdos, decisiones y prácticas concertad"
     ]
+  ],
+  "cmpcdi": [
+    [
+      "BOE-A-2012-9364",
+      "title6",
+      "art-34",
+      "Artículo 34. Modificación de la Ley 21/2003, de 7 de ju"
+    ]
+  ],
+  "cmpcai": [
+    [
+      "BOE-A-2012-9364",
+      "title6",
+      "art-34",
+      "Artículo 34. Modificación de la Ley 21/2003, de 7 de ju"
+    ]
   ]
 };

@@ -6307,6 +6307,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title4",
       "art-15",
       "Artículo 15. Intercambio de órganos humanos con otros p"
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title2",
+      "art-15",
+      "Artículo 15. Comités externos del biobanco."
     ]
   ],
   "etiquetas": [
@@ -7535,6 +7541,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title2",
       "art-3",
       "Artículo 3. Fines de la Organización Colegial Veterinar"
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title2",
+      "art-15",
+      "Artículo 15. Comités externos del biobanco."
+    ],
+    [
+      "BOE-A-2011-18538",
+      "title4",
+      "art-10",
+      "Artículo 10. Consejería delegada."
     ]
   ],
   "etnicas": [
@@ -7737,6 +7755,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2012-9364",
+      "title4",
+      "art-23",
+      "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
     ]
   ],
   "etnografico": [
@@ -8691,6 +8715,36 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-5",
       "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos mínimos para la concesión de la "
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title2",
+      "art-6",
+      "Artículo 6. Solicitud de autorización para la constituc"
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title2",
+      "art-13",
+      "Artículo 13. Titular de la dirección científica del bio"
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title2",
+      "art-15",
+      "Artículo 15. Comités externos del biobanco."
+    ],
+    [
+      "BOE-A-2011-18919",
+      "title3",
+      "art-23",
+      "Artículo 23. Consentimiento para la obtención, el almac"
     ]
   ],
   "etiquetados": [
@@ -8891,6 +8945,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-5",
       "Artículo 5. Impuesto sobre los Gases Fluorados de Efect"
+    ],
+    [
+      "BOE-A-2012-9327",
+      "title1",
+      "art-3",
+      "Artículo 3. Etiquetado de piensos destinados a la expor"
     ]
   ],
   "etnica": [

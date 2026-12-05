@@ -61,6 +61,12 @@ window.BOE_SEARCH_SHARDS["13"] = {
       "title1",
       "art-10",
       "Artículo 10. Créditos vinculantes."
+    ],
+    [
+      "BOE-A-2012-8745",
+      "title1",
+      "art-10",
+      "Artículo 10. Créditos vinculantes."
     ]
   ],
   "131m": [
