@@ -325,6 +325,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title6",
       "art-70",
       "Artículo 70. Homogeneización, eliminaciones de resultad"
+    ],
+    [
+      "BOE-A-2007-22438",
+      "title1",
+      "art-5",
+      "Artículo 5. Intervención de las Entidades Públicas."
     ]
   ],
   "horizonte": [
@@ -903,6 +909,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-25",
       "Artículo 25. Contenido del proyecto de reparación."
+    ],
+    [
+      "BOE-A-2008-5159",
+      "title2",
+      "art-4",
+      "Artículo 4. Gestores de las redes de distribución."
     ]
   ],
   "homologaciones": [
@@ -16599,6 +16611,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title6",
       "art-43",
       "Artículo 43. Modificación de la Ley 13/1998, de 4 de ma"
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title5",
+      "art-14",
+      "Artículo 14. Normas específicas de seguridad."
     ]
   ],
   "homogenea": [
@@ -17407,6 +17425,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-17",
       "Artículo 17. Homogeneización valorativa."
+    ],
+    [
+      "BOE-A-2007-22438",
+      "title1",
+      "art-10",
+      "Artículo 10. Idoneidad de los adoptantes."
     ]
   ],
   "hoteles": [
@@ -18145,6 +18169,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-6",
       "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2008-646",
+      "title2",
+      "art-2",
+      "Artículo 2. Identificación."
+    ],
+    [
+      "BOE-A-2008-646",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
     ]
   ],
   "homofobia": [
@@ -18557,6 +18593,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-23",
       "Artículo 23. Información sobre la recogida y transporte"
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "honorabilidad": [
@@ -21651,6 +21693,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-9",
       "Artículo 9. Deducciones sobre las compras de los medica"
+    ],
+    [
+      "BOE-A-2008-646",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
     ]
   ],
   "horizontal": [
@@ -23631,6 +23679,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-10",
       "Artículo 10. Documentación requerida para el abanderami"
+    ],
+    [
+      "BOE-A-2007-21086",
+      "title3",
+      "art-4",
+      "Artículo 4. Régimen sancionador."
     ]
   ],
   "homologada": [
@@ -23839,6 +23893,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
       "Artículo único. Modificación de la Ley 21/2013, de 9 de"
+    ],
+    [
+      "BOE-A-2008-646",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "horticolas": [
@@ -26383,6 +26443,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-4",
       "Artículo 4. Objeto de la inspección aeronáutica."
+    ],
+    [
+      "BOE-A-2008-5159",
+      "title2",
+      "art-4",
+      "Artículo 4. Gestores de las redes de distribución."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title2",
+      "art-17",
+      "Artículo 17. Módulo económico de distribución de fondos"
     ]
   ],
   "honorifica": [
@@ -28073,6 +28145,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-27",
       "Artículo 27. La zona de obtención de datos «ante mortem"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-101",
+      "Artículo 101. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-102",
+      "Artículo 102. Liquidación definitiva."
     ]
   ],
   "hospederia": [
@@ -29299,6 +29389,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-2486",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-2486",
+      "title1",
+      "art-5",
+      "Artículo 5. Obligaciones del poseedor de residuos de co"
     ]
   ],
   "homopolar": [
@@ -30391,6 +30493,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-646",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
     ]
   ],
   "homogeneizados": [
@@ -30553,6 +30661,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-12",
       "Artículo 12. Dirección General de Cartera Básica de Ser"
+    ],
+    [
+      "BOE-A-2008-646",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
     ]
   ],
   "homonimas": [
@@ -31331,6 +31445,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-10",
       "Artículo 10. Obligaciones en relación a los informes pe"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-82",
+      "Artículo 82. Tasa por prestación de servicios y realiza"
     ]
   ],
   "homeopatico": [
@@ -31381,6 +31501,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-29",
       "Artículo 29. Etiquetado y prospecto."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-82",
+      "Artículo 82. Tasa por prestación de servicios y realiza"
     ]
   ],
   "hotelero": [
@@ -32371,6 +32497,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-6",
       "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2008-646",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
     ]
   ],
   "hot332": [
@@ -32415,6 +32547,30 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
+    ]
+  ],
+  "hot333": [
+    [
+      "BOE-A-2008-646",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ]
+  ],
+  "hot094": [
+    [
+      "BOE-A-2008-646",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ]
+  ],
+  "hot326": [
+    [
+      "BOE-A-2008-646",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
     ]
   ]
 };

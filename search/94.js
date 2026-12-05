@@ -499,6 +499,30 @@ window.BOE_SEARCH_SHARDS["94"] = {
       "title7",
       "art-115",
       "Artículo 115. Liquidación definitiva."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-92",
+      "Artículo 92. Liquidación definitiva."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-93",
+      "Artículo 93. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-100",
+      "Artículo 100. Liquidación definitiva."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-102",
+      "Artículo 102. Liquidación definitiva."
     ]
   ],
   "942n": [
@@ -717,6 +741,12 @@ window.BOE_SEARCH_SHARDS["94"] = {
       "title7",
       "art-126",
       "Artículo 126. Financiación de instituciones del municip"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-113",
+      "Artículo 113. Financiación de instituciones del Municip"
     ]
   ],
   "941m": [
@@ -935,6 +965,24 @@ window.BOE_SEARCH_SHARDS["94"] = {
       "title7",
       "art-129",
       "Artículo 129. Liquidación definitiva de los recursos de"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-115",
+      "Artículo 115. Entregas a cuenta del Fondo de Suficienci"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-116",
+      "Artículo 116. Liquidación definitiva del Fondo de Sufic"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-117",
+      "Artículo 117. Garantía de financiación de los servicios"
     ]
   ],
   "941o": [
@@ -1015,6 +1063,18 @@ window.BOE_SEARCH_SHARDS["94"] = {
       "title1",
       "art-11",
       "Artículo 11. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-120",
+      "Artículo 120. Dotación Complementaria para la Financiac"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-121",
+      "Artículo 121. Dotación de Compensación de Insularidad."
     ]
   ],
   "942a": [

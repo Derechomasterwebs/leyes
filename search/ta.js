@@ -6293,6 +6293,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "articulo-cuarto-modificacion-del-reglamento-sobre-colaboraci",
       "Artículo cuarto. Modificación del Reglamento sobre cola"
+    ],
+    [
+      "BOE-A-2008-747",
+      "title6",
+      "art-13",
+      "Artículo 13. Procedimiento a seguir para el inicio de l"
     ]
   ],
   "tareas": [
@@ -8569,6 +8575,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-5",
       "Artículo 5. Movimiento."
+    ],
+    [
+      "BOE-A-2007-21501",
+      "title1",
+      "art-3",
+      "Artículo 3. Solicitud del ejercicio del derecho de sufr"
+    ],
+    [
+      "BOE-A-2007-21501",
+      "title1",
+      "art-4",
+      "Artículo 4. Envío de la documentación electoral."
     ]
   ],
   "tacita": [
@@ -9009,6 +9027,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-4",
       "Artículo 4. Cálculo de la duración de los contratos."
+    ],
+    [
+      "BOE-A-2008-747",
+      "title6",
+      "art-13",
+      "Artículo 13. Procedimiento a seguir para el inicio de l"
     ]
   ],
   "tablon": [
@@ -9785,6 +9809,78 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-64",
       "Artículo 64. Contenido y publicidad del acuerdo de inic"
+    ],
+    [
+      "BOE-A-2008-2389",
+      "title2",
+      "art-7",
+      "Artículo 7. Estructura del diario oficial."
+    ],
+    [
+      "BOE-A-2008-2389",
+      "title2",
+      "art-8",
+      "Artículo 8. Contenido de las secciones y suplementos."
+    ],
+    [
+      "BOE-A-2008-2389",
+      "title3",
+      "art-13",
+      "Artículo 13. Garantía de la edición."
+    ],
+    [
+      "BOE-A-2008-2389",
+      "title4",
+      "art-14",
+      "Artículo 14. Acceso de los ciudadanos."
+    ],
+    [
+      "BOE-A-2008-2389",
+      "title4",
+      "art-15",
+      "Artículo 15. Servicio de ayuda."
+    ],
+    [
+      "BOE-A-2008-2389",
+      "title4",
+      "art-17",
+      "Artículo 17. Servicio de base de datos."
+    ],
+    [
+      "BOE-A-2008-2389",
+      "title5",
+      "art-19",
+      "Artículo 19. Facultad de ordenar la inserción."
+    ],
+    [
+      "BOE-A-2008-2389",
+      "title5",
+      "art-20",
+      "Artículo 20. Remisión de documentos."
+    ],
+    [
+      "BOE-A-2008-2389",
+      "title5",
+      "art-21",
+      "Artículo 21. Autenticidad de los documentos."
+    ],
+    [
+      "BOE-A-2008-2389",
+      "title5",
+      "art-22",
+      "Artículo 22. Competencia en relación con las diversas s"
+    ],
+    [
+      "BOE-A-2008-2389",
+      "title5",
+      "art-24",
+      "Artículo 24. Publicación íntegra y en extracto."
+    ],
+    [
+      "BOE-A-2008-2389",
+      "title5",
+      "art-27",
+      "Artículo 27. Inserciones gratuitas y de pago."
     ]
   ],
   "tablones": [
@@ -9955,6 +10051,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-42-1997-de-14-de-nov",
       "Artículo tercero. Modificación de la Ley 42/1997, de 14"
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title4",
+      "art-12",
+      "Artículo 12. Obligaciones del coordinador de seguridad "
     ]
   ],
   "tasacion": [
@@ -11991,6 +12093,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-82",
       "Artículo 82. Adecuación al ordenamiento comunitario de "
+    ],
+    [
+      "BOE-A-2007-20785",
+      "title1",
+      "art-8-bis",
+      "Artículo 8 bis. Transporte en vehículo adaptado de arre"
     ]
   ],
   "tabaquica": [
@@ -14665,6 +14773,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-15",
       "Artículo 15. Correspondencia de los módulos profesional"
+    ],
+    [
+      "BOE-A-2008-750",
+      "title4",
+      "art-15",
+      "Artículo 15. Convalidaciones y exenciones."
     ]
   ],
   "taxonomia": [
@@ -15051,6 +15165,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación de la Ley 3/1993, de 22 de mar"
+    ],
+    [
+      "BOE-A-2007-21086",
+      "title3",
+      "art-3",
+      "Artículo 3. Fomento de la independencia de las entidade"
     ]
   ],
   "tarifa": [
@@ -16165,6 +16285,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-42",
       "Artículo 42. Préstamos convenidos a los adquirentes."
+    ],
+    [
+      "BOE-A-2008-747",
+      "title6",
+      "art-13",
+      "Artículo 13. Procedimiento a seguir para el inicio de l"
     ]
   ],
   "tasador": [
@@ -16305,6 +16431,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2007-21086",
+      "title3",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "talonarios": [
@@ -17053,6 +17185,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "articulo-decimocuarto-modificacion-del-real-decreto-1416-200",
       "Artículo decimocuarto. Modificación del Real Decreto 14"
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title3",
+      "art-9",
+      "Artículo 9. Obligaciones de los patrones de las embarca"
     ]
   ],
   "tarjetas": [
@@ -19643,6 +19781,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-39",
       "Artículo 39. Procedimiento para el reconocimiento del d"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title8",
+      "art-122",
+      "Artículo 122. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "tarjeta": [
@@ -22917,6 +23061,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-10",
       "Artículo 10. Soporte documental y personalización del S"
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title4",
+      "art-10",
+      "Artículo 10. Recogida de los residuos de pilas y acumul"
     ]
   ],
   "tacticos": [
@@ -24005,6 +24155,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-20785",
+      "title1",
+      "art-1",
+      "Artículo 1. Condiciones básicas de accesibilidad y util"
+    ],
+    [
+      "BOE-A-2007-20785",
+      "title1",
+      "art-8",
+      "Artículo 8. Transporte en taxi adaptado."
     ]
   ],
   "tardia": [
@@ -25139,6 +25301,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-9",
       "Artículo 9. Certificación de antecedentes siniestrales."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-81",
+      "Artículo 81. Tasa por prestación de servicios y utiliza"
     ]
   ],
   "tarifarios": [
@@ -28439,6 +28607,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-39",
       "Artículo 39. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title4",
+      "art-39",
+      "Artículo 39. Determinación inicial de las pensiones del"
     ]
   ],
   "tabulado": [
@@ -28525,6 +28699,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-93",
       "Artículo 93. Tasas en materia de Telecomunicaciones."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-75",
+      "Artículo 75. Cuantificación de la tasa por reserva del "
     ]
   ],
   "tabulados": [
@@ -28617,6 +28797,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-93",
       "Artículo 93. Tasas en materia de Telecomunicaciones."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-75",
+      "Artículo 75. Cuantificación de la tasa por reserva del "
     ]
   ],
   "tabulacion": [
@@ -28703,6 +28889,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-93",
       "Artículo 93. Tasas en materia de Telecomunicaciones."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-75",
+      "Artículo 75. Cuantificación de la tasa por reserva del "
     ]
   ],
   "talavera": [
@@ -30715,6 +30907,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-5",
       "Artículo 5. Criterios de reparto de los ingresos entre "
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title2",
+      "art-14",
+      "Artículo 14. Normas generales."
     ]
   ],
   "taquillaje": [

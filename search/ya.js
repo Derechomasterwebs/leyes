@@ -457,6 +457,12 @@ window.BOE_SEARCH_SHARDS["ya"] = {
       "title2",
       "art-4",
       "Artículo 4. Ámbito."
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title3",
+      "art-5",
+      "Artículo 5. Clasificación de la cartografía oficial."
     ]
   ],
   "yacentes": [

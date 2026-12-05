@@ -2321,6 +2321,18 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title3",
       "art-8",
       "Artículo 8. Designación del personal para el ejercicio "
+    ],
+    [
+      "BOE-A-2008-750",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2008-646",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "jerarquicamente": [
@@ -6637,6 +6649,26 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
       "Artículo único. Modificación de la Ley 21/2013, de 9 de"
+    ]
+  ],
+  "jehova": [
+    [
+      "BOE-A-2007-22111",
+      "title1",
+      "art-1",
+      "Artículo 1. Asimilación a trabajadores por cuenta ajena"
+    ],
+    [
+      "BOE-A-2007-22111",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito personal de aplicación."
+    ],
+    [
+      "BOE-A-2007-22111",
+      "title1",
+      "art-5",
+      "Artículo 5. Obligaciones empresariales."
     ]
   ]
 };

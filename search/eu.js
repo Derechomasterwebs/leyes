@@ -5717,6 +5717,36 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title1",
       "art-1",
       "Artículo 1. Autorización para el otorgamiento de avales"
+    ],
+    [
+      "BOE-A-2008-646",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2007-22456",
+      "title1",
+      "articulo-unico-valor-unitario-especifico-por-central-a-aplic",
+      "Artículo único. Valor unitario específico por central a"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-74",
+      "Artículo 74. Tasas."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-75",
+      "Artículo 75. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2007-19966",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación del Plan General de Co"
     ]
   ],
   "europa": [
@@ -6613,6 +6643,12 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title2",
       "art-4",
       "Artículo 4. Ámbito."
+    ],
+    [
+      "BOE-A-2007-22438",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios informadores."
     ]
   ],
   "euromediterranea": [

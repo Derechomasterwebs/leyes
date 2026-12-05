@@ -1847,6 +1847,12 @@ window.BOE_SEARCH_SHARDS["um"] = {
       "title6",
       "art-93",
       "Artículo 93. Tasas en materia de Telecomunicaciones."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-75",
+      "Artículo 75. Cuantificación de la tasa por reserva del "
     ]
   ],
   "ume": [

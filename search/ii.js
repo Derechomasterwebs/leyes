@@ -947,6 +947,12 @@ window.BOE_SEARCH_SHARDS["ii"] = {
       "title1",
       "art-11",
       "Artículo 11. Procedimiento de inclusión de una sustanci"
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title4",
+      "art-12",
+      "Artículo 12. Tratamiento y reciclaje."
     ]
   ],
   "iinv": [

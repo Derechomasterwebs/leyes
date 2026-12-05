@@ -43,6 +43,12 @@ window.BOE_SEARCH_SHARDS["mm"] = {
       "title1",
       "art-3",
       "Artículo 3. Conceptos subvencionables."
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "mms": [

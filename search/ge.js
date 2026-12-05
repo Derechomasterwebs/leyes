@@ -9585,6 +9585,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-1",
       "Artículo 1. Organización del servicio penitenciario."
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title5",
+      "art-30",
+      "Artículo 30. Servicios de información geográfica."
     ]
   ],
   "genere": [
@@ -11325,6 +11331,54 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-11",
       "Artículo 11. Criterios geográficos de actuación."
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title4",
+      "art-11",
+      "Artículo 11. Obligaciones de la entidad organizadora y "
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title5",
+      "art-16",
+      "Artículo 16. Disposiciones especiales para las regatas "
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title3",
+      "art-5",
+      "Artículo 5. Clasificación de la cartografía oficial."
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title4",
+      "art-15",
+      "Artículo 15. El Registro Central de Cartografía."
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title4",
+      "art-23",
+      "Artículo 23. Nomenclátor Geográfico Nacional."
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title4",
+      "art-24",
+      "Artículo 24. Nomenclátor Geográfico Básico de España."
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title6",
+      "art-33",
+      "Artículo 33. Funciones del Pleno."
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title6",
+      "art-36",
+      "Artículo 36. Comisiones Especializadas."
     ]
   ],
   "generar": [
@@ -16575,6 +16629,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-61",
       "Artículo 61. Solicitud de suspensión."
+    ],
+    [
+      "BOE-A-2008-5159",
+      "title3",
+      "art-6",
+      "Artículo 6. Modelo de Red de Referencia."
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title6",
+      "art-18",
+      "Artículo 18. Información a las Administraciones pública"
     ]
   ],
   "geografico": [
@@ -20847,6 +20913,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 26/2009, de 23 de di"
+    ],
+    [
+      "BOE-A-2007-21086",
+      "title4",
+      "art-9",
+      "Artículo 9. Compensación por riesgo de tipo de interés."
     ]
   ],
   "generador": [
@@ -22939,6 +23011,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-2251",
+      "title3",
+      "art-7",
+      "Artículo 7. Requisitos."
+    ],
+    [
+      "BOE-A-2007-20274",
+      "title1",
+      "art-6",
+      "Artículo 6. Modalidad y cuantía de la ayuda."
     ]
   ],
   "geolocalizacion": [
@@ -25153,6 +25237,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2007-20910",
+      "title1",
+      "art-3",
+      "Artículo 3. Jubilación."
     ]
   ],
   "generalizado": [
@@ -25431,6 +25521,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-9",
       "Artículo 9. Sede electrónica."
+    ],
+    [
+      "BOE-A-2008-2389",
+      "title3",
+      "art-10",
+      "Artículo 10. Publicación de la edición electrónica."
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title3",
+      "art-5",
+      "Artículo 5. Clasificación de la cartografía oficial."
     ]
   ],
   "generada": [
@@ -28299,6 +28401,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-12",
       "Artículo 12. De las limitaciones presupuestarias."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title1",
+      "art-11",
+      "Artículo 11. De las limitaciones presupuestarias."
     ]
   ],
   "generaus": [
@@ -31627,6 +31741,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-12",
       "Artículo 12. Convenios con empresas para facilitar la c"
+    ],
+    [
+      "BOE-A-2007-22438",
+      "title1",
+      "art-6",
+      "Artículo 6. La actividad de intermediación en la adopci"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title5",
+      "art-52",
+      "Artículo 52. Asunción de deuda de Renfe-Operadora y ADI"
     ]
   ],
   "generica": [
@@ -32343,6 +32469,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-31",
+      "Artículo 31. Acceso al expediente."
+    ],
+    [
+      "BOE-A-2007-20785",
+      "title1",
+      "art-1",
+      "Artículo 1. Condiciones básicas de accesibilidad y util"
     ]
   ],
   "generalmente": [
@@ -34033,6 +34171,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2008-5159",
+      "title3",
+      "art-7",
+      "Artículo 7. Propuesta de nivel de retribución de refere"
     ]
   ],
   "generico": [
@@ -34641,6 +34785,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title3",
+      "art-23",
+      "Artículo 23. Oferta de empleo público u otro instrument"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-82",
+      "Artículo 82. Tasa por prestación de servicios y realiza"
     ]
   ],
   "geotecnico": [
@@ -34801,6 +34963,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-24",
       "Artículo 24. Tasación conjunta del suelo y la edificaci"
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title4",
+      "art-21",
+      "Artículo 21. Organización de la información sobre Delim"
     ]
   ],
   "generalizar": [
@@ -37291,6 +37459,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
       "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2008-2251",
+      "title4",
+      "art-12",
+      "Artículo 12. Instrucción de las ayudas."
+    ],
+    [
+      "BOE-A-2008-2251",
+      "title4",
+      "art-13",
+      "Artículo 13. Resolución."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title4",
+      "art-39",
+      "Artículo 39. Determinación inicial de las pensiones del"
     ]
   ],
   "genericos": [
@@ -38571,6 +38757,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-24",
       "Artículo 24. Lugar de reparación."
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title4",
+      "art-23",
+      "Artículo 23. Nomenclátor Geográfico Nacional."
     ]
   ],
   "genital": [
@@ -39619,6 +39811,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-76",
       "Artículo 76. El Registro de Conductores e Infractores."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title3",
+      "art-36",
+      "Artículo 36. Fomento de la cinematografía y el audiovis"
     ]
   ],
   "gestoria": [
@@ -40107,6 +40305,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-5",
       "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2008-646",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title5",
+      "art-28",
+      "Artículo 28. Competencias."
     ]
   ],
   "genericamente": [
@@ -40533,6 +40743,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-10",
       "Artículo 10. Régimen de funcionamiento."
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title6",
+      "art-32",
+      "Artículo 32. Composición del Pleno."
     ]
   ],
   "geografia": [
@@ -40691,6 +40907,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-organica-2-2006-de-3",
       "Artículo segundo. Modificación de la Ley Orgánica 2/200"
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title6",
+      "art-32",
+      "Artículo 32. Composición del Pleno."
     ]
   ],
   "geofisicos": [
@@ -40791,6 +41013,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-16",
       "Artículo 16. Dirección General del Instituto Geográfico"
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title2",
+      "art-4",
+      "Artículo 4. Contenido, elaboración y difusión."
     ]
   ],
   "geoinformacion": [
@@ -40903,6 +41131,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-17",
       "Artículo 17. El Sistema Cartográfico Nacional."
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title2",
+      "art-4",
+      "Artículo 4. Contenido, elaboración y difusión."
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title6",
+      "art-33",
+      "Artículo 33. Funciones del Pleno."
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title6",
+      "art-36",
+      "Artículo 36. Comisiones Especializadas."
     ]
   ],
   "geoespacial": [
@@ -41101,6 +41347,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-18",
       "Artículo 18. Acceso a la cotitularidad."
+    ],
+    [
+      "BOE-A-2007-21493",
+      "title2",
+      "art-22",
+      "Artículo 22. Creación y mantenimiento del empleo."
     ]
   ],
   "geologicas": [
@@ -41591,6 +41843,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-4",
       "Artículo 4. Ámbito."
+    ],
+    [
+      "BOE-A-2007-21493",
+      "title2",
+      "art-20",
+      "Artículo 20. Diversificación Económica."
     ]
   ],
   "geologico": [
@@ -42013,6 +42271,36 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-47",
       "Artículo 47. Operaciones de crédito autorizadas a Organ"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title1",
+      "art-9",
+      "Artículo 9. Créditos vinculantes."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-2007-21493",
+      "title2",
+      "art-19",
+      "Artículo 19. Planificación ambiental."
+    ],
+    [
+      "BOE-A-2007-21493",
+      "title2",
+      "art-22",
+      "Artículo 22. Creación y mantenimiento del empleo."
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title6",
+      "art-32",
+      "Artículo 32. Composición del Pleno."
     ]
   ],
   "generaran": [
@@ -42309,6 +42597,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-1",
       "Artículo 1. Financiación del déficit de tarifa."
+    ],
+    [
+      "BOE-A-2008-2486",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligaciones del productor de residuos de c"
     ]
   ],
   "generarse": [
@@ -43809,6 +44103,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-6",
       "Artículo 6. Concepto y número mínimo de accionistas."
+    ],
+    [
+      "BOE-A-2008-2486",
+      "title1",
+      "art-5",
+      "Artículo 5. Obligaciones del poseedor de residuos de co"
     ]
   ],
   "generalist": [
@@ -44351,6 +44651,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-5-2002-de-1",
       "Artículo primero. Modificación de la Ley Orgánica 5/200"
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title3",
+      "art-5",
+      "Artículo 5. Clasificación de la cartografía oficial."
     ]
   ],
   "generalizaran": [
@@ -44497,6 +44803,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-6",
       "Artículo 6. Recopilación de información."
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title5",
+      "art-27",
+      "Artículo 27. Contenido de la Infraestructura Nacional d"
     ]
   ],
   "ged": [
@@ -45645,6 +45957,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito objetivo de aplicación."
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title4",
+      "art-23",
+      "Artículo 23. Nomenclátor Geográfico Nacional."
     ]
   ],
   "georreferenciada": [
@@ -46233,6 +46551,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-32",
       "Artículo 32. Vertido de desechos u otras materias desde"
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title3",
+      "art-5",
+      "Artículo 5. Clasificación de la cartografía oficial."
     ]
   ],
   "gestcuotas": [
@@ -46539,6 +46863,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito objetivo de aplicación."
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title5",
+      "art-26",
+      "Artículo 26. Infraestructura Nacional de Información Ge"
     ]
   ],
   "geltru": [
@@ -46855,6 +47185,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-23",
       "Artículo 23. Funciones de la Junta Ejecutiva Permanente"
+    ],
+    [
+      "BOE-A-2008-646",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "gelida": [
@@ -47019,6 +47355,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2007-21493",
+      "title2",
+      "art-19",
+      "Artículo 19. Planificación ambiental."
     ]
   ],
   "gea": [
@@ -48385,6 +48727,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title10",
       "art-72",
       "Artículo 72. Concesión directa de subvenciones a entida"
+    ],
+    [
+      "BOE-A-2008-5159",
+      "title2",
+      "art-4",
+      "Artículo 4. Gestores de las redes de distribución."
     ]
   ],
   "geies": [
@@ -48799,6 +49147,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-4",
       "Artículo 4. Nombramiento y mandato."
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title6",
+      "art-32",
+      "Artículo 32. Composición del Pleno."
     ]
   ],
   "geografo": [
@@ -48839,6 +49193,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title11",
       "art-59",
       "Artículo 59. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title6",
+      "art-22",
+      "Artículo 22. Régimen sancionador."
     ]
   ],
   "georreferenciar": [
@@ -48899,6 +49259,14 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-2",
       "Artículo 2. Emblema."
+    ]
+  ],
+  "geomatica": [
+    [
+      "BOE-A-2007-20556",
+      "title6",
+      "art-32",
+      "Artículo 32. Composición del Pleno."
     ]
   ]
 };

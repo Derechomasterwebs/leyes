@@ -1152,5 +1152,13 @@ window.BOE_SEARCH_SHARDS["st"] = {
       "art-12",
       "Artículo 12. Control de la media del contenido efectivo"
     ]
+  ],
+  "ste": [
+    [
+      "BOE-A-2007-20785",
+      "title1",
+      "art-9",
+      "Artículo 9. Servicios de transporte especial."
+    ]
   ]
 };

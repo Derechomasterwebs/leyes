@@ -59,6 +59,12 @@ window.BOE_SEARCH_SHARDS["pd"] = {
       "title2",
       "art-12",
       "Artículo 12. Aprobación y publicación del listado de em"
+    ],
+    [
+      "BOE-A-2008-746",
+      "title1",
+      "art-4",
+      "Artículo 4. Procedimiento de remisión y formatos."
     ]
   ],
   "pdj": [

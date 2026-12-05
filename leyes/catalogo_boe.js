@@ -1,7 +1,7 @@
 // Catálogo maestro de legislación consolidada BOE.
 window.BOE_CATALOGO = {
-  "actualizado": "2026-12-05T18:34:27.814097+00:00",
-  "totalNormas": 2480,
+  "actualizado": "2026-12-05T19:05:11.768213+00:00",
+  "totalNormas": 2530,
   "meta": {},
   "normas": {
     "BOE-A-2014-318": {
@@ -310531,6 +310531,6025 @@ window.BOE_CATALOGO = {
       "relevancia": 2,
       "alias": [
         "383/2008"
+      ]
+    },
+    "BOE-A-2008-5269": {
+      "idBoe": "BOE-A-2008-5269",
+      "titulo": "Real Decreto 223/2008, de 15 de febrero, por el que se aprueban el Reglamento sobre condiciones técnicas y garantías de seguridad en líneas eléctricas de alta tensión y sus instrucciones técnicas complementarias ITC-LAT 01 a 09.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20080215",
+      "fechaPublicacion": "20080319",
+      "fechaActualizacionBoe": "20251219T114522Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20080919",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2008/02/15/223",
+      "indiceScript": "leyes/BOE-A-2008-5269/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 22,
+      "totalBloques": 4,
+      "articulosConHistorial": 9,
+      "modificadosUltimaPasada": 22,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-aprobacion-del-reglamento-y-sus-instrucciones",
+          "titulo": "Artículo único. Aprobación del Reglamento y sus instrucciones técnicas complementarias.",
+          "nota": "Ref. BOE-A-2008-5269 (vigencia 2008-09-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2008-5269 (vigencia 2008-09-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2008-5269 (vigencia 2008-09-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Tensiones nominales. Categorías de las líneas.",
+          "nota": "Ref. BOE-A-2008-5269 (vigencia 2008-09-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Frecuencia de la red eléctrica nacional.",
+          "nota": "Ref. BOE-A-2008-5269 (vigencia 2008-09-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Compatibilidad con otras instalaciones.",
+          "nota": "Ref. BOE-A-2008-5269 (vigencia 2008-09-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Cumplimiento de las prescripciones y excepciones.",
+          "nota": "Ref. BOE-A-2008-5269 (vigencia 2008-09-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Reconocimiento mutuo.",
+          "nota": "Redacción anterior:",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Normas de obligado cumplimiento.",
+          "nota": "Ref. BOE-A-2008-5269 (vigencia 2008-09-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Accidentes.",
+          "nota": "Se modifica por el art. 9.1 del Real Decreto 542/2020, de 26 de mayo. Ref. BOE-A-2020-6472#an",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Infracciones y sanciones.",
+          "nota": "Se modifica por el art. 9.2 del Real Decreto 542/2020, de 26 de mayo. Ref. BOE-A-2020-6472#an",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Guía técnica.",
+          "nota": "Ref. BOE-A-2008-5269 (vigencia 2008-09-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Equipos y materiales.",
+          "nota": "Ref. BOE-A-2008-5269 (vigencia 2008-09-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Proyecto de las líneas.",
+          "nota": "Se modifica el apartado 2 por el art. 9.3 del Real Decreto 542/2020, de 26 de mayo. Ref. BOE-A-2020-6472#an",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Interrupción y alteración del servicio.",
+          "nota": "Ref. BOE-A-2008-5269 (vigencia 2008-09-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Especificaciones particulares de las empresas de transporte y distribución de energía eléctrica.",
+          "nota": "Se modifica por el art. 9.4 del Real Decreto 542/2020, de 26 de mayo. Ref. BOE-A-2020-6472#an",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Capacidad técnica de las empresas de transporte y distribución de energía eléctrica para la ejecución y mantenimiento de líneas eléctricas de su propiedad.",
+          "nota": "Se modifica por el art. 15.1 y 7 del Real Decreto 560/2010, de 7 de mayo. Ref. BOE-A-2010-8190#adecimoquinto.",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Documentación y puesta en servicio de las líneas propiedad de empresas de transporte y distribución de energía eléctrica.",
+          "nota": "Ref. BOE-A-2008-5269 (vigencia 2008-09-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Mantenimiento, verificaciones periódicas e inspecciones de las líneas propiedad de empresas de transporte y distribución de energía eléctrica.",
+          "nota": "Se sustituye la expresión indicada por el art. 15.1 del Real Decreto 560/2010, de 7 de mayo. Ref. BOE-A-2010-8190#adecimoquinto.",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Empresas instaladoras para líneas de alta tensión.",
+          "nota": "Se modifica por el art. 15.1 y 8 del Real Decreto 560/2010, de 7 de mayo. Ref. BOE-A-2010-8190#adecimoquinto.",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Documentación, puesta en servicio y mantenimiento de las líneas.",
+          "nota": "Se sustituye la expresión indicada por el art. 15.1 del Real Decreto 560/2010, de 7 de mayo. Ref. BOE-A-2010-8190#adecimoquinto.",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Inspecciones periódicas de las líneas.",
+          "nota": "Ref. BOE-A-2008-5269 (vigencia 2008-09-19)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "223/2008"
+      ]
+    },
+    "BOE-A-2008-5379": {
+      "idBoe": "BOE-A-2008-5379",
+      "titulo": "Real Decreto 324/2008, de 29 de febrero, por el que se establecen las condiciones y el procedimiento de funcionamiento y participación en las emisiones primarias de energía eléctrica.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20080229",
+      "fechaPublicacion": "20080320",
+      "fechaActualizacionBoe": "20251219T114522Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20080321",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2008/02/29/324",
+      "indiceScript": "leyes/BOE-A-2008-5379/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 9,
+      "totalBloques": 1,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 9,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2008-5379 (vigencia 2008-03-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Descripción de las emisiones primarias.",
+          "nota": "Ref. BOE-A-2008-5379 (vigencia 2008-03-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Sujetos vendedores.",
+          "nota": "Se declara la nulidad del apartado 1 por sentencia del TS de 25 de mayo de 2010. Ref. BOE-A-2010-9997.",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Calendario y características de las subastas.",
+          "nota": "Ref. BOE-A-2008-5379 (vigencia 2008-03-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Ejercicio de opciones.",
+          "nota": "Téngase en cuenta que se declara la nulidad del inciso destacado por sentencia del TS de 25 de mayo de 2010. Ref. BOE-A-2010-9997.",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Sujetos compradores.",
+          "nota": "Ref. BOE-A-2008-5379 (vigencia 2008-03-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Supervisión de las subastas.",
+          "nota": "Ref. BOE-A-2008-5379 (vigencia 2008-03-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Colaboración entre autoridades competentes.",
+          "nota": "Ref. BOE-A-2008-5379 (vigencia 2008-03-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Gestión de las subastas.",
+          "nota": "Redactado el apartado 2 conforme a la corrección de errores publicada en BOE núm. 123, de 21 de mayo de 2008. Ref. BOE-A-2008-8813.",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "324/2008"
+      ]
+    },
+    "BOE-A-2008-5159": {
+      "idBoe": "BOE-A-2008-5159",
+      "titulo": "Real Decreto 222/2008, de 15 de febrero, por el que se establece el régimen retributivo de la actividad de distribución de energía eléctrica.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20080215",
+      "fechaPublicacion": "20080318",
+      "fechaActualizacionBoe": "20251219T114521Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20080319",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2008/02/15/222",
+      "indiceScript": "leyes/BOE-A-2008-5159/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 11,
+      "totalBloques": 5,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 11,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2008-5159 (vigencia 2008-03-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Actividad de distribución.",
+          "nota": "Ref. BOE-A-2008-5159 (vigencia 2008-03-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Redes de distribución.",
+          "nota": "Ref. BOE-A-2008-5159 (vigencia 2008-03-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Gestores de las redes de distribución.",
+          "nota": "Ref. BOE-A-2008-5159 (vigencia 2008-03-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Retribución de la actividad de distribución.",
+          "nota": "Ref. BOE-A-2008-5159 (vigencia 2008-03-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Modelo de Red de Referencia.",
+          "nota": "Ref. BOE-A-2008-5159 (vigencia 2008-03-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Propuesta de nivel de retribución de referencia de la Comisión Nacional de Energía para el cálculo de la retribución de la distribución.",
+          "nota": "Ref. BOE-A-2008-5159 (vigencia 2008-03-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Retribución anual de la actividad de distribución.",
+          "nota": "Ref. BOE-A-2008-5159 (vigencia 2008-03-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Extensión de las redes de distribución.",
+          "nota": "Se modifica el apartado 3 por la disposición final 4 del Real Decreto 1623/2011, de 14 de noviembre. Ref. BOE-A-2011-19206.",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Retribución por acometidas.",
+          "nota": "Ref. BOE-A-2008-5159 (vigencia 2008-03-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Obligaciones de información.",
+          "nota": "Ref. BOE-A-2008-5159 (vigencia 2008-03-19)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "222/2008"
+      ]
+    },
+    "BOE-A-2008-4728": {
+      "idBoe": "BOE-A-2008-4728",
+      "titulo": "Real Decreto 266/2008, de 22 de febrero, por el que se modifica la Confederación Hidrográfica del Norte y se divide en la Confederación Hidrográfica del Miño-Sil y en la Confederación Hidrográfica del Cantábrico.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20080222",
+      "fechaPublicacion": "20080312",
+      "fechaActualizacionBoe": "20251219T114519Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20080313",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2008/02/22/266",
+      "indiceScript": "leyes/BOE-A-2008-4728/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 5,
+      "totalBloques": 1,
+      "articulosConHistorial": 2,
+      "modificadosUltimaPasada": 5,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Modificación de la Confederación Hidrográfica del Norte.",
+          "nota": "Se modifica por la disposición final 13 del Real Decreto 895/2017, de 6 de octubre. Ref. BOE-A-2017-11984#df-13",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Sucesión de la Confederación Hidrográfica del Norte.",
+          "nota": "Ref. BOE-A-2008-4728 (vigencia 2008-03-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Afectación de los bienes de dominio público.",
+          "nota": "Ref. BOE-A-2008-4728 (vigencia 2008-03-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Estructura orgánica y funciones.",
+          "nota": "Se deroga el apartado 2 por la disposición derogatoria única del Real Decreto 1626/2011, de 14 de noviembre. Ref. BOE-A-2011-19244",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Composición de los órganos de gobierno, administración y cooperación.",
+          "nota": "Ref. BOE-A-2008-4728 (vigencia 2008-03-13)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "266/2008"
+      ]
+    },
+    "BOE-A-2008-4482": {
+      "idBoe": "BOE-A-2008-4482",
+      "titulo": "Real Decreto 170/2008, de 8 de febrero, por el que se delimita la zona de promoción económica de la Comunidad Autónoma de Extremadura.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20080208",
+      "fechaPublicacion": "20080308",
+      "fechaActualizacionBoe": "20251219T114516Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20080309",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2008/02/08/170",
+      "indiceScript": "leyes/BOE-A-2008-4482/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 13,
+      "totalBloques": 1,
+      "articulosConHistorial": 7,
+      "modificadosUltimaPasada": 13,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Ámbito geográfico.",
+          "nota": "Ref. BOE-A-2008-4482 (vigencia 2008-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Techo máximo de las ayudas.",
+          "nota": "Se modifica el apartado 1 por el art. único.1 del Real Decreto 995/2024, de 1 de octubre. Ref. BOE-A-2024-22302",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Zonas prioritarias.",
+          "nota": "Ref. BOE-A-2008-4482 (vigencia 2008-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Objetivos.",
+          "nota": "Ref. BOE-A-2008-4482 (vigencia 2008-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Plazo de vigencia.",
+          "nota": "Se modifica el apartado 1 por el art. único.2 del Real Decreto 623/2022, de 26 de julio. Ref. BOE-A-2022-12498",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Clases de incentivos regionales.",
+          "nota": "Ref. BOE-A-2008-4482 (vigencia 2008-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Sectores económicos promocionables.",
+          "nota": "Ref. BOE-A-2008-4482 (vigencia 2008-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Tipos y dimensiones mínimas de los proyectos.",
+          "nota": "Se modifica el apartado 1 por el art. único.3 del Real Decreto 313/2015, de 24 de abril. Ref. BOE-A-2015-4677.",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Requisitos de los proyectos.",
+          "nota": "Se modifica el apartado 2 por el art. único.3 del Real Decreto 623/2022, de 26 de julio. Ref. BOE-A-2022-12498",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Conceptos de inversión.",
+          "nota": "Se modifican las letras c) y d) y se añade la e) por el art. único.5 del Real Decreto 313/2015, de 24 de abril. Ref. BOE-A-2015-4677.",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Criterios de valoración de los proyectos.",
+          "nota": "Se modifica por el art. único.2 del Real Decreto 995/2024, de 1 de octubre. Ref. BOE-A-2024-22302",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Administración y gestión de los incentivos regionales.",
+          "nota": "Se modifica el apartado 1.b) por el art. único.6 del Real Decreto 313/2015, de 24 de abril. Ref. BOE-A-2015-4677.",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Informe sobre el grado de ejecución de los proyectos.",
+          "nota": "Ref. BOE-A-2008-4482 (vigencia 2008-03-09)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "170/2008"
+      ]
+    },
+    "BOE-A-2008-4483": {
+      "idBoe": "BOE-A-2008-4483",
+      "titulo": "Real Decreto 171/2008, de 8 de febrero, por el que se delimita la zona de promoción económica de la Comunidad de Castilla y León.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20080208",
+      "fechaPublicacion": "20080308",
+      "fechaActualizacionBoe": "20251219T114516Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20080309",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2008/02/08/171",
+      "indiceScript": "leyes/BOE-A-2008-4483/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 13,
+      "totalBloques": 1,
+      "articulosConHistorial": 7,
+      "modificadosUltimaPasada": 13,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Ámbito geográfico.",
+          "nota": "Ref. BOE-A-2008-4483 (vigencia 2008-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Techo máximo de las ayudas.",
+          "nota": "Se modifica el apartado 1 por el art. único del Real Decreto 996/2024, de 1 de octubre. Ref. BOE-A-2024-22303",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Zonas prioritarias.",
+          "nota": "Se modifica el apartado 2 por el art. único.2 del Real Decreto 314/2015, de 24 de abril. Ref. BOE-A-2015-4678.",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Objetivos.",
+          "nota": "Ref. BOE-A-2008-4483 (vigencia 2008-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Plazo de vigencia.",
+          "nota": "Se modifica el apartado 1 por el art. único.2 del Real Decreto 625/2022, de 26 de julio. Ref. BOE-A-2022-12500",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Clases de incentivos regionales.",
+          "nota": "Ref. BOE-A-2008-4483 (vigencia 2008-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Sectores económicos promocionables.",
+          "nota": "Ref. BOE-A-2008-4483 (vigencia 2008-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Tipos y dimensiones mínimas de los proyectos.",
+          "nota": "Se modifica el apartado 2 por el art. único.3 del Real Decreto 625/2022, de 26 de julio. Ref. BOE-A-2022-12500",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Requisitos de los proyectos.",
+          "nota": "Se modifica el apartado 2 por el art. único.4 del Real Decreto 625/2022, de 26 de julio. Ref. BOE-A-2022-12500",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Conceptos de inversión.",
+          "nota": "Se modifican las letras c), d) y se añade la e) por el art. único.6 del Real Decreto 314/2015, de 24 de abril. Ref. BOE-A-2015-4678.",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Criterios de valoración de los proyectos.",
+          "nota": "Ref. BOE-A-2008-4483 (vigencia 2008-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Administración y gestión de los incentivos regionales.",
+          "nota": "Se modifica el apartado 1.b) por Real Decreto 314/2015, de 24 de abril. Ref. BOE-A-2015-4678.",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Informe sobre el grado de ejecución de los proyectos.",
+          "nota": "Ref. BOE-A-2008-4483 (vigencia 2008-03-09)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "171/2008"
+      ]
+    },
+    "BOE-A-2008-4484": {
+      "idBoe": "BOE-A-2008-4484",
+      "titulo": "Real Decreto 172/2008, de 8 de febrero, por el que se delimita la zona de promoción económica de la ciudad de Ceuta.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20080208",
+      "fechaPublicacion": "20080308",
+      "fechaActualizacionBoe": "20251219T114516Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20080309",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2008/02/08/172",
+      "indiceScript": "leyes/BOE-A-2008-4484/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 13,
+      "totalBloques": 1,
+      "articulosConHistorial": 6,
+      "modificadosUltimaPasada": 13,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Ámbito geográfico.",
+          "nota": "Ref. BOE-A-2008-4484 (vigencia 2008-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Techo máximo de las ayudas.",
+          "nota": "Se modifica el apartado 1 por el art. unico.1 del Real Decreto 627/2022, de 26 de julio. Ref. BOE-A-2022-12502",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Zonas prioritarias.",
+          "nota": "Ref. BOE-A-2008-4484 (vigencia 2008-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Objetivos.",
+          "nota": "Ref. BOE-A-2008-4484 (vigencia 2008-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Plazo de vigencia.",
+          "nota": "Se modifica el apartado 1 por el art. unico.2 del Real Decreto 627/2022, de 26 de julio. Ref. BOE-A-2022-12502",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Clases de incentivos regionales.",
+          "nota": "Ref. BOE-A-2008-4484 (vigencia 2008-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Sectores económicos promocionables.",
+          "nota": "Ref. BOE-A-2008-4484 (vigencia 2008-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Tipos y dimensiones mínimas de los proyectos.",
+          "nota": "Se suprime el apartado 2 por el art. unico.3 del Real Decreto 627/2022, de 26 de julio. Ref. BOE-A-2022-12502",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Requisitos de los proyectos.",
+          "nota": "Se modifica el apartado 2 por el art. unico.4 del Real Decreto 627/2022, de 26 de julio. Ref. BOE-A-2022-12502",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Concepto de inversión.",
+          "nota": "Se modifican las letras c) y d) y se añade la e) por el art. único.5 del Real Decreto 315/2015, de 24 de abril. Ref. BOE-A-2015-4679.",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Criterios de valoración de proyectos.",
+          "nota": "Ref. BOE-A-2008-4484 (vigencia 2008-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Administración y gestión de los incentivos regionales.",
+          "nota": "Se modifica la letra b) del apartado 1 por el art. único.6 del Real Decreto 315/2015, de 24 de abril. Ref. BOE-A-2015-4679.",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Informe sobre el grado de ejecución de los proyectos.",
+          "nota": "Ref. BOE-A-2008-4484 (vigencia 2008-03-09)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "172/2008"
+      ]
+    },
+    "BOE-A-2008-4485": {
+      "idBoe": "BOE-A-2008-4485",
+      "titulo": "Real Decreto 173/2008, de 8 de febrero, por el que se delimita la zona de promoción económica de la ciudad de Melilla.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20080208",
+      "fechaPublicacion": "20080308",
+      "fechaActualizacionBoe": "20251219T114516Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20080309",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2008/02/08/173",
+      "indiceScript": "leyes/BOE-A-2008-4485/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 13,
+      "totalBloques": 1,
+      "articulosConHistorial": 7,
+      "modificadosUltimaPasada": 13,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Ámbito geográfico.",
+          "nota": "Ref. BOE-A-2008-4485 (vigencia 2008-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Techo máximo de las ayudas.",
+          "nota": "Se modifica el apartado 1 por el art. único.1 del Real Decreto 997/2024, de 1 de octubre. Ref. BOE-A-2024-22304",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Zonas prioritarias.",
+          "nota": "Ref. BOE-A-2008-4485 (vigencia 2008-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Objetivos.",
+          "nota": "Ref. BOE-A-2008-4485 (vigencia 2008-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Plazo de vigencia.",
+          "nota": "Se modifica el apartado 1 por el art. único.2 del Real Decreto 626/2022, de 26 de julio. Ref. BOE-A-2022-12501",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Clases de incentivos regionales.",
+          "nota": "Ref. BOE-A-2008-4485 (vigencia 2008-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Sectores económicos promocionables.",
+          "nota": "Ref. BOE-A-2008-4485 (vigencia 2008-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Tipos y dimensiones mínimas de los proyectos.",
+          "nota": "Se suprime el apartado 2 y el apartado 3 pasa a ser el 2 por el art. único.2 del Real Decreto 740/2016, de 30 de diciembre. Ref. BOE-A-2016-12595.",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Requisitos de los proyectos.",
+          "nota": "Se modifica el apartado 2 por el art. único.3 del Real Decreto 626/2022, de 26 de julio. Ref. BOE-A-2022-12501",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Conceptos de inversión.",
+          "nota": "Se modifican las letras c) y d) y se añade la e) por el artículo único.5 del Real Decreto 316/2015, de 24 de abril. Ref. BOE-A-2015-4680.",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Criterios de valoración de los proyectos.",
+          "nota": "Se modifica por el art. único.2 del Real Decreto 997/2024, de 1 de octubre. Ref. BOE-A-2024-22304",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Administración y gestión de los incentivos regionales.",
+          "nota": "Se modifican las letra b) del apartado 1 por el artículo único.6 del Real Decreto 316/2015, de 24 de abril. Ref. BOE-A-2015-4680.",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Informe sobre el grado de ejecución de los proyectos.",
+          "nota": "Ref. BOE-A-2008-4485 (vigencia 2008-03-09)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "173/2008"
+      ]
+    },
+    "BOE-A-2008-4477": {
+      "idBoe": "BOE-A-2008-4477",
+      "titulo": "Real Decreto 165/2008, de 8 de febrero, por el que se delimita la zona de promoción económica de la Comunidad Autónoma de la Región de Murcia.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20080208",
+      "fechaPublicacion": "20080308",
+      "fechaActualizacionBoe": "20251219T114515Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20080309",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2008/02/08/165",
+      "indiceScript": "leyes/BOE-A-2008-4477/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 13,
+      "totalBloques": 1,
+      "articulosConHistorial": 7,
+      "modificadosUltimaPasada": 13,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Ámbito geográfico.",
+          "nota": "Ref. BOE-A-2008-4477 (vigencia 2008-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Techo máximo de las ayudas.",
+          "nota": "Se modifica el apartado 1 por el art. único.1 del Real Decreto 993/2024, de 1 de octubre. Ref. BOE-A-2024-22300",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Zonas prioritarias.",
+          "nota": "Se modifica el apartado 2 por el art. único.2 del Real Decreto 308/2015, de 24 de abril. Ref. BOE-A-2015-4672.",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Objetivos.",
+          "nota": "Ref. BOE-A-2008-4477 (vigencia 2008-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Plazo de vigencia.",
+          "nota": "Se modifica el apartado 1 por el art. único.2 del Real Decreto 617/2022, de 26 de julio. Ref. BOE-A-2022-12492",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Clases de incentivos regionales.",
+          "nota": "Ref. BOE-A-2008-4477 (vigencia 2008-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Sectores económicos y promocionables.",
+          "nota": "Ref. BOE-A-2008-4477 (vigencia 2008-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Tipos y dimensiones mínimas de los proyectos.",
+          "nota": "Se suprime el apartado 1 bis por el art. único.2 del Real Decreto 993/2024, de 1 de octubre. Ref. BOE-A-2024-22300",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Requisitos de los proyectos.",
+          "nota": "Se modifica el apartado 2 por el art. único.4 del Real Decreto 617/2022, de 26 de julio. Ref. BOE-A-2022-12492",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Concepto de inversión.",
+          "nota": "Se modifican las letras c), d) y se añade la e) por el art. único.6 del Real Decreto 308/2015, de 24 de abril. Ref. BOE-A-2015-4672.",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Criterios de valoración de los proyectos.",
+          "nota": "Ref. BOE-A-2008-4477 (vigencia 2008-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Administración y gestión de los incentivos regionales.",
+          "nota": "Se modifica el apartado 1 b) por el art. único.7 del Real Decreto 308/2015, de 24 de abril. Ref. BOE-A-2015-4672.",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Informe sobre el grado de ejecución de los proyectos.",
+          "nota": "Ref. BOE-A-2008-4477 (vigencia 2008-03-09)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "165/2008"
+      ]
+    },
+    "BOE-A-2008-4479": {
+      "idBoe": "BOE-A-2008-4479",
+      "titulo": "Real Decreto 167/2008, de 8 de febrero, por el que se delimita la zona de promoción económica de Aragón.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20080208",
+      "fechaPublicacion": "20080308",
+      "fechaActualizacionBoe": "20251219T114515Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20080309",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2008/02/08/167",
+      "indiceScript": "leyes/BOE-A-2008-4479/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 13,
+      "totalBloques": 1,
+      "articulosConHistorial": 7,
+      "modificadosUltimaPasada": 13,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Ámbito geográfico.",
+          "nota": "Ref. BOE-A-2008-4479 (vigencia 2008-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Techo máximo de las ayudas.",
+          "nota": "Se modifica el apartado 1 por el art. único.1 del Real Decreto 619/2022, de 26 de julio. Ref. BOE-A-2022-12494",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Zonas prioritarias.",
+          "nota": "Se modifica el apartado 2 por el art. único.2 del Real Decreto 310/2015, de 24 de abril. Ref. BOE-A-2015-4674.",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Objetivos.",
+          "nota": "Ref. BOE-A-2008-4479 (vigencia 2008-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Plazo de vigencia.",
+          "nota": "Se modifica el apartado 1 por el art. único.2 del Real Decreto 619/2022, de 26 de julio. Ref. BOE-A-2022-12494",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Clases de incentivos regionales.",
+          "nota": "Ref. BOE-A-2008-4479 (vigencia 2008-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Sectores económicos promocionables.",
+          "nota": "Ref. BOE-A-2008-4479 (vigencia 2008-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Tipos y dimensiones mínimas de los proyectos.",
+          "nota": "Se modifica el apartado 2 por el art. único.3 del Real Decreto 619/2022, de 26 de julio. Ref. BOE-A-2022-12494",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Requisitos de los proyectos.",
+          "nota": "Se modifica el apartado 2 por el art. único.4 del Real Decreto 619/2022, de 26 de julio. Ref. BOE-A-2022-12494",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Conceptos de inversión.",
+          "nota": "Se modifican las letras c) y d) y se añade la e) por el art. único.6 del Real Decreto 310/2015, de 24 de abril. Ref. BOE-A-2015-4674.",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Criterios de valoración de los proyectos.",
+          "nota": "Ref. BOE-A-2008-4479 (vigencia 2008-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Administración y gestión de los incentivos regionales.",
+          "nota": "Se modifica la letra b) del apartado1 por el art. único.7 del Real Decreto 310/2015, de 24 de abril. Ref. BOE-A-2015-4674.",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Informe sobre el grado de ejecución de los proyectos.",
+          "nota": "Ref. BOE-A-2008-4479 (vigencia 2008-03-09)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "167/2008"
+      ]
+    },
+    "BOE-A-2008-4480": {
+      "idBoe": "BOE-A-2008-4480",
+      "titulo": "Real Decreto 168/2008, de 8 de febrero, por el que se delimita la zona de promoción económica de la Comunidad Autónoma de Castilla-La Mancha.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20080208",
+      "fechaPublicacion": "20080308",
+      "fechaActualizacionBoe": "20251219T114515Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20080309",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2008/02/08/168",
+      "indiceScript": "leyes/BOE-A-2008-4480/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 13,
+      "totalBloques": 1,
+      "articulosConHistorial": 8,
+      "modificadosUltimaPasada": 13,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Ámbito geográfico.",
+          "nota": "Ref. BOE-A-2008-4480 (vigencia 2008-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Techo máximo de las ayudas.",
+          "nota": "Se modifica el apartado 1 por el art. único.1 del Real Decreto 620/2022, de 26 de julio. Ref. BOE-A-2022-12495",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Zonas prioritarias.",
+          "nota": "Se modifica el apartado 2 por el art. único.2 del Real Decreto 311/2015, de 24 de abril. Ref. BOE-A-2015-4675.",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Objetivos.",
+          "nota": "Ref. BOE-A-2008-4480 (vigencia 2008-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Plazo de vigencia.",
+          "nota": "Se modifica el apartado 1 por el art. único.2 del Real Decreto 620/2022, de 26 de julio. Ref. BOE-A-2022-12495",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Clases de incentivos regionales.",
+          "nota": "Ref. BOE-A-2008-4480 (vigencia 2008-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Sectores económicos promocionables.",
+          "nota": "Se modifica el apartado 1.a) por el art. único.3 del Real Decreto 620/2022, de 26 de julio. Ref. BOE-A-2022-12495",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Tipos y dimensiones mínimas de los proyectos.",
+          "nota": "Se suprime el apartado 2 y el apartado 3 pasa a ser el 2 por el art. único. 2 del Real Decreto 739/2016, de 30 de diciembre. Ref. BOE-A-2016-12594.",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Requisitos de los proyectos.",
+          "nota": "Se modifica el apartado 2 por el art. único.4 del Real Decreto 620/2022, de 26 de julio. Ref. BOE-A-2022-12495",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Concepto de inversión.",
+          "nota": "Se modifican las letras c), d) y se añade la e) por el art. único.6 del Real Decreto 311/2015, de 24 de abril. Ref. BOE-A-2015-4675.",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Criterios de valoración de los proyectos.",
+          "nota": "Ref. BOE-A-2008-4480 (vigencia 2008-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Administración y gestión de los incentivos regionales.",
+          "nota": "Se modifica el apartado 1.b) por el art. único.7 del Real Decreto 311/2015, de 24 de abril. Ref. BOE-A-2015-4675.",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Informe sobre el grado de ejecución de los proyectos.",
+          "nota": "Ref. BOE-A-2008-4480 (vigencia 2008-03-09)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "168/2008"
+      ]
+    },
+    "BOE-A-2008-4481": {
+      "idBoe": "BOE-A-2008-4481",
+      "titulo": "Real Decreto 169/2008, de 8 de febrero, por el que se delimita la zona de promoción económica de Canarias.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20080208",
+      "fechaPublicacion": "20080308",
+      "fechaActualizacionBoe": "20251219T114515Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20080309",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2008/02/08/169",
+      "indiceScript": "leyes/BOE-A-2008-4481/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 13,
+      "totalBloques": 1,
+      "articulosConHistorial": 9,
+      "modificadosUltimaPasada": 13,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Ámbito geográfico.",
+          "nota": "Ref. BOE-A-2008-4481 (vigencia 2008-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Techo máximo de las ayudas.",
+          "nota": "Se modifica el apartado 1 por el art. único.1 del Real Decreto 994/2024, de 1 de octubre. Ref. BOE-A-2024-22301",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Zonas prioritarias.",
+          "nota": "Se modifica el apartado 2 por el art. único.2 del Real Decreto 312/2015, de 24 de abril. Ref. BOE-A-2015-4676.",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Objetivos.",
+          "nota": "Ref. BOE-A-2008-4481 (vigencia 2008-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Plazo de vigencia.",
+          "nota": "Se modifica el apartado 1 por el art. único.2 del Real Decreto 622/2022, de 26 de julio. Ref. BOE-A-2022-12497",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Clases de incentivos regionales.",
+          "nota": "Ref. BOE-A-2008-4481 (vigencia 2008-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Sectores económicos promocionables.",
+          "nota": "Se modifica el apartado 2 por el art. único.3 del Real Decreto 622/2022, de 26 de julio. Ref. BOE-A-2022-12497",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Tipos y dimensión mínima de los proyectos.",
+          "nota": "Se modifica el apartado 1 por el art. único.4 del Real Decreto 622/2022, de 26 de julio. Ref. BOE-A-2022-12497",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Requisitos de los proyectos.",
+          "nota": "Se modifica el apartado 2 por el art. único.5 del Real Decreto 622/2022, de 26 de julio. Ref. BOE-A-2022-12497",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Conceptos de inversión.",
+          "nota": "Se modifican las letras c) y d) y se añade la e) por el art. único.6 del Real Decreto 312/2015, de 24 de abril. Ref. BOE-A-2015-4676.",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Criterios de valoración de los proyectos.",
+          "nota": "Se modifica por el art. único.2 del Real Decreto 994/2024, de 1 de octubre. Ref. BOE-A-2024-22301",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Administración y gestión de los incentivos regionales.",
+          "nota": "Se modifica la letra b) del apartado 1 por el art. único.7 del Real Decreto 312/2015, de 24 de abril. Ref. BOE-A-2015-4676.",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Informe sobre el grado de ejecución de los proyectos.",
+          "nota": "Ref. BOE-A-2008-4481 (vigencia 2008-03-09)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "169/2008"
+      ]
+    },
+    "BOE-A-2008-4473": {
+      "idBoe": "BOE-A-2008-4473",
+      "titulo": "Real Decreto 161/2008, de 8 de febrero, por el que se delimita la zona de promoción económica de la Comunidad Autónoma de Galicia.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20080208",
+      "fechaPublicacion": "20080308",
+      "fechaActualizacionBoe": "20251219T114514Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20080309",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2008/02/08/161",
+      "indiceScript": "leyes/BOE-A-2008-4473/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 13,
+      "totalBloques": 1,
+      "articulosConHistorial": 7,
+      "modificadosUltimaPasada": 13,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Ámbito geográfico.",
+          "nota": "Ref. BOE-A-2008-4473 (vigencia 2008-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Techo máximo de las ayudas.",
+          "nota": "Se modifica el apartado 1 por el art. único.1 del Real Decreto 613/2022, de 26 de julio. Ref. BOE-A-2022-12488",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Zonas prioritarias.",
+          "nota": "Se modifica el apartado 2 por el art. único.2 del Real Decreto 304/2015, de 24 de abril. Ref. BOE-A-2015-4668.",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Objetivos.",
+          "nota": "Ref. BOE-A-2008-4473 (vigencia 2008-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Plazo de vigencia.",
+          "nota": "Se modifica el apartado 1 por el art. único.2 del Real Decreto 613/2022, de 26 de julio. Ref. BOE-A-2022-12488",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Clases de incentivos regionales.",
+          "nota": "Ref. BOE-A-2008-4473 (vigencia 2008-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Sectores económicos promocionables.",
+          "nota": "Ref. BOE-A-2008-4473 (vigencia 2008-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Tipos y dimensiones mínimas de los proyectos.",
+          "nota": "Se modifica el apartado 2 por el art. único.3 del Real Decreto 613/2022, de 26 de julio. Ref. BOE-A-2022-12488",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Requisitos de los proyectos.",
+          "nota": "Se modifica el apartado 2 por el art. único.4 del Real Decreto 613/2022, de 26 de julio. Ref. BOE-A-2022-12488",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Conceptos de inversión.",
+          "nota": "Se modifican las letras c), d) y añade la e) por el art. único.6 del Real Decreto 304/2015, de 24 de abril. Ref. BOE-A-2015-4668.",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Criterios de valoración de los proyectos.",
+          "nota": "Ref. BOE-A-2008-4473 (vigencia 2008-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Administración y gestión de los incentivos regionales.",
+          "nota": "Se modifica el apartado 1.b) por el art. único.7 del Real Decreto 304/2015, de 24 de abril. Ref. BOE-A-2015-4668.",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Informe sobre el grado de ejecución de los proyectos.",
+          "nota": "Ref. BOE-A-2008-4473 (vigencia 2008-03-09)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "161/2008"
+      ]
+    },
+    "BOE-A-2008-4474": {
+      "idBoe": "BOE-A-2008-4474",
+      "titulo": "Real Decreto 162/2008, de 8 de febrero, por el que se delimita la zona de promoción económica de Andalucía.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20080208",
+      "fechaPublicacion": "20080308",
+      "fechaActualizacionBoe": "20251219T114514Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20080309",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2008/02/08/162",
+      "indiceScript": "leyes/BOE-A-2008-4474/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 13,
+      "totalBloques": 1,
+      "articulosConHistorial": 9,
+      "modificadosUltimaPasada": 13,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Ámbito geográfico.",
+          "nota": "Ref. BOE-A-2008-4474 (vigencia 2008-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Techo máximo de las ayudas.",
+          "nota": "Se modifica el apartado 1 por el art. único.1 del Real Decreto 992/2024, de 1 de octubre. Ref. BOE-A-2024-22299",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Zonas prioritarias.",
+          "nota": "Se modifica el apartado 2 por el art. único.2 del Real Decreto 305/2015, de 24 de abril. Ref. BOE-A-2015-4669.",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Objetivos.",
+          "nota": "Ref. BOE-A-2008-4474 (vigencia 2008-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Plazo de vigencia.",
+          "nota": "Se modifica el apartado 1 por el art. único.2 del Real Decreto 614/2022, de 26 de julio. Ref. BOE-A-2022-12489",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Clases de incentivos regionales.",
+          "nota": "Ref. BOE-A-2008-4474 (vigencia 2008-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Sectores económicos promocionables.",
+          "nota": "Se modifica el apartado 1.a) por el art. único.3 del Real Decreto 614/2022, de 26 de julio. Ref. BOE-A-2022-12489",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Tipos y dimensiones mínimas de los proyectos.",
+          "nota": "Se suprime el apartado 2 y el anterior 3 pasa a ser el 2 por el art. único.2 del Real Decreto 737/2016, de 30 de diciembre. Ref. BOE-A-2016-12592.",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Requisitos de los proyectos.",
+          "nota": "Se modifica el apartado 2 por el art. único.4 del Real Decreto 614/2022, de 26 de julio. Ref. BOE-A-2022-12489",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Conceptos de inversión.",
+          "nota": "Se modifican las letras c) y d) y se añade la e) por el art. único.6 del Real Decreto 305/2015, de 24 de abril. Ref. BOE-A-2015-4669.",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Criterios de valoración de los proyectos.",
+          "nota": "Se modifica por el art. único.2 del Real Decreto 992/2024, de 1 de octubre. Ref. BOE-A-2024-22299",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Administración y gestión de los incentivos regionales.",
+          "nota": "Se modifica el apartado 1.b) por el art. único.7 del Real Decreto 305/2015, de 24 de abril. Ref. BOE-A-2015-4669.",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Informe sobre el grado de ejecución de los proyectos.",
+          "nota": "Ref. BOE-A-2008-4474 (vigencia 2008-03-09)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "162/2008"
+      ]
+    },
+    "BOE-A-2008-4475": {
+      "idBoe": "BOE-A-2008-4475",
+      "titulo": "Real Decreto 163/2008, de 8 de febrero, por el que se delimita la zona de promoción económica del Principado de Asturias.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20080208",
+      "fechaPublicacion": "20080308",
+      "fechaActualizacionBoe": "20251219T114514Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20080309",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2008/02/08/163",
+      "indiceScript": "leyes/BOE-A-2008-4475/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 13,
+      "totalBloques": 1,
+      "articulosConHistorial": 7,
+      "modificadosUltimaPasada": 13,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Ámbito geográfico.",
+          "nota": "Ref. BOE-A-2008-4475 (vigencia 2008-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Techo máximo de las ayudas.",
+          "nota": "Se modifica el apartado 1 por el art. único.1 del Real Decreto 615/2022, de 26 de julio. Ref. BOE-A-2022-12490",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Zonas prioritarias.",
+          "nota": "Se modifica el apartado 2 por el art. único.2 del Real Decreto 306/2015, de 24 de abril. Ref. BOE-A-2015-4670.",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Objetivos.",
+          "nota": "Ref. BOE-A-2008-4475 (vigencia 2008-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Plazo de vigencia.",
+          "nota": "Se modifica el apartado 1 por el art. único.2 del Real Decreto 615/2022, de 26 de julio. Ref. BOE-A-2022-12490",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Clases de incentivos regionales.",
+          "nota": "Ref. BOE-A-2008-4475 (vigencia 2008-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Sectores económicos promocionables.",
+          "nota": "Ref. BOE-A-2008-4475 (vigencia 2008-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Tipos y dimensiones mínimas de los proyectos.",
+          "nota": "Se modifica el apartado 2 por el art. único.3 del Real Decreto 615/2022, de 26 de julio. Ref. BOE-A-2022-12490",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Requisitos de los proyectos.",
+          "nota": "Se modifica el apartado 2 por el art. único.4 del Real Decreto 615/2022, de 26 de julio. Ref. BOE-A-2022-12490",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Conceptos de inversión.",
+          "nota": "Se modifican las letras c) y d) y se añade la e) por el art. único.6 del Real Decreto 306/2015, de 24 de abril. Ref. BOE-A-2015-4670.",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Criterios de valoración de los proyectos.",
+          "nota": "Ref. BOE-A-2008-4475 (vigencia 2008-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Administración y gestión de los incentivos regionales.",
+          "nota": "Se modifica la letra b) del apartado 1 por el art. único.7 del Real Decreto 306/2015, de 24 de abril. Ref. BOE-A-2015-4670.",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Informe sobre el grado de ejecución de los proyectos.",
+          "nota": "Ref. BOE-A-2008-4475 (vigencia 2008-03-09)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "163/2008"
+      ]
+    },
+    "BOE-A-2008-4476": {
+      "idBoe": "BOE-A-2008-4476",
+      "titulo": "Real Decreto 164/2008, de 8 de febrero, por el que se delimita la zona de promoción económica de la Comunidad Autónoma de Cantabria.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20080208",
+      "fechaPublicacion": "20080308",
+      "fechaActualizacionBoe": "20251219T114514Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20080309",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2008/02/08/164",
+      "indiceScript": "leyes/BOE-A-2008-4476/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 13,
+      "totalBloques": 1,
+      "articulosConHistorial": 7,
+      "modificadosUltimaPasada": 13,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Ámbito geográfico.",
+          "nota": "Ref. BOE-A-2008-4476 (vigencia 2008-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Techo máximo de las ayudas.",
+          "nota": "Se modifica el apartado 1 por el art. único.1 del Real Decreto 616/2022, de 26 de julio. Ref. BOE-A-2022-12491",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Zonas prioritarias.",
+          "nota": "Se modifica el apartado 2 por el art. único.2 del Real Decreto 307/2015, de 24 de abril. Ref. BOE-A-2015-4671.",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Objetivos.",
+          "nota": "Ref. BOE-A-2008-4476 (vigencia 2008-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Plazo de vigencia.",
+          "nota": "Se modifica el apartado 1 por el art. único.2 del Real Decreto 616/2022, de 26 de julio. Ref. BOE-A-2022-12491",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Clases de incentivos regionales.",
+          "nota": "Ref. BOE-A-2008-4476 (vigencia 2008-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Sectores económicos promocionables.",
+          "nota": "Ref. BOE-A-2008-4476 (vigencia 2008-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Tipos y dimensiones mínimas de los proyectos.",
+          "nota": "Se modifica el apartado 2 por el art. único.3 del Real Decreto 616/2022, de 26 de julio. Ref. BOE-A-2022-12491",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Requisitos de los proyectos.",
+          "nota": "Se modifica el apartado 2 por el art. único.4 del Real Decreto 616/2022, de 26 de julio. Ref. BOE-A-2022-12491",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Conceptos de inversión.",
+          "nota": "Se modifican las letras c) y d) y se añade la e) por el art. único.6 del Real Decreto 307/2015, de 24 de abril. Ref. BOE-A-2015-4671.",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Criterios de valoración de los proyectos.",
+          "nota": "Ref. BOE-A-2008-4476 (vigencia 2008-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Administración y gestión de los incentivos regionales.",
+          "nota": "Se modifica la letra b) del apartado 1 por el art. único.7 del Real Decreto 307/2015, de 24 de abril. Ref. BOE-A-2015-4671.",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Informe sobre el grado de ejecución de los proyectos.",
+          "nota": "Ref. BOE-A-2008-4476 (vigencia 2008-03-09)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "164/2008"
+      ]
+    },
+    "BOE-A-2008-4478": {
+      "idBoe": "BOE-A-2008-4478",
+      "titulo": "Real Decreto 166/2008, de 8 de febrero, por el que se delimita la zona de promoción económica de la Comunitat Valenciana.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20080208",
+      "fechaPublicacion": "20080308",
+      "fechaActualizacionBoe": "20251219T114513Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20080309",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2008/02/08/166",
+      "indiceScript": "leyes/BOE-A-2008-4478/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 13,
+      "totalBloques": 1,
+      "articulosConHistorial": 8,
+      "modificadosUltimaPasada": 13,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Ámbito geográfico.",
+          "nota": "Se modifica por el art. único.1 del Real Decreto 618/2022, de 26 de julio. Ref. BOE-A-2022-12493",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Techo máximo de las ayudas.",
+          "nota": "Se modifica el apartado 1 por el art. único.2 del Real Decreto 618/2022, de 26 de julio. Ref. BOE-A-2022-12493",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Zonas prioritarias.",
+          "nota": "Se modifica el apartado 2 por el art. único.3 del Real Decreto 309/2015, de 24 de abril. Ref. BOE-A-2015-4673.",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Objetivos.",
+          "nota": "Ref. BOE-A-2008-4478 (vigencia 2008-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Plazo de vigencia.",
+          "nota": "Se modifica el apartado 1 por el art. único.3 del Real Decreto 618/2022, de 26 de julio. Ref. BOE-A-2022-12493",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Clases de incentivos regionales.",
+          "nota": "Ref. BOE-A-2008-4478 (vigencia 2008-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Sectores económicos promocionables.",
+          "nota": "Ref. BOE-A-2008-4478 (vigencia 2008-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Tipos y dimensiones mínimas de los proyectos.",
+          "nota": "Se modifica el apartado 2 por el art. único.4 del Real Decreto 618/2022, de 26 de julio. Ref. BOE-A-2022-12493",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Requisitos de los proyectos.",
+          "nota": "Se modifica el apartado 2 por el art. único.5 del Real Decreto 618/2022, de 26 de julio. Ref. BOE-A-2022-12493",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Conceptos de inversión.",
+          "nota": "Se modifican las letras c) y d) y se añade la e) por el art. único.7 del Real Decreto 309/2015, de 24 de abril. Ref. BOE-A-2015-4673.",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Criterios de valoración de los proyectos.",
+          "nota": "Ref. BOE-A-2008-4478 (vigencia 2008-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Administración y gestión de los incentivos regionales.",
+          "nota": "Se modifica la letra b) del apartado 1 por el art. único.8 del Real Decreto 309/2015, de 24 de abril. Ref. BOE-A-2015-4673.",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Informe sobre el grado de ejecución de los proyectos.",
+          "nota": "Ref. BOE-A-2008-4478 (vigencia 2008-03-09)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "166/2008"
+      ]
+    },
+    "BOE-A-2008-3646": {
+      "idBoe": "BOE-A-2008-3646",
+      "titulo": "Real Decreto 261/2008, de 22 de febrero, por el que se aprueba el Reglamento de Defensa de la Competencia.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20080222",
+      "fechaPublicacion": "20080227",
+      "fechaActualizacionBoe": "20251219T114507Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20080228",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2008/02/22/261",
+      "indiceScript": "leyes/BOE-A-2008-3646/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 80,
+      "totalBloques": 3,
+      "articulosConHistorial": 10,
+      "modificadosUltimaPasada": 80,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-aprobacion-del-reglamento-de-defensa-de-la-co",
+          "titulo": "Artículo único. Aprobación del Reglamento de Defensa de la Competencia.",
+          "nota": "Ref. BOE-A-2008-3646 (vigencia 2008-02-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Conductas de menor importancia atendiendo a la cuota de mercado.",
+          "nota": "Ref. BOE-A-2008-3646 (vigencia 2008-02-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Conductas excluidas del concepto de menor importancia.",
+          "nota": "Ref. BOE-A-2008-3646 (vigencia 2008-02-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Otras conductas de menor importancia.",
+          "nota": "Ref. BOE-A-2008-3646 (vigencia 2008-02-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Cálculo de la cuota de mercado.",
+          "nota": "Ref. BOE-A-2008-3646 (vigencia 2008-02-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Cálculo del volumen de negocios.",
+          "nota": "Ref. BOE-A-2008-3646 (vigencia 2008-02-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Valoración de las eficiencias económicas.",
+          "nota": "Ref. BOE-A-2008-3646 (vigencia 2008-02-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Informes y propuestas.",
+          "nota": "Ref. BOE-A-2008-3646 (vigencia 2008-02-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Mecanismos de comunicación de las ayudas públicas.",
+          "nota": "Ref. BOE-A-2008-3646 (vigencia 2008-02-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Ejercicio de la función de promoción de la competencia.",
+          "nota": "Ref. BOE-A-2008-3646 (vigencia 2008-02-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Deber de colaboración e información en relación con la promoción de la competencia.",
+          "nota": "Ref. BOE-A-2008-3646 (vigencia 2008-02-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Práctica de las notificaciones.",
+          "nota": "Ref. BOE-A-2008-3646 (vigencia 2008-02-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Cómputo de los plazos máximos de los procedimientos en casos de suspensión.",
+          "nota": "Ref. BOE-A-2008-3646 (vigencia 2008-02-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. . Facultades de inspección.",
+          "nota": "Se modifica por la disposición final 1.1 del Real Decreto-ley 7/2021, de 27 de abril. Ref. BOE-A-2021-6872#df",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Colaboración con los órganos competentes de las comunidades autónomas en materia de poderes de investigación.",
+          "nota": "Ref. BOE-A-2008-3646 (vigencia 2008-02-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Colaboración con la Comisión Europea y con otras Autoridades Nacionales de Competencia en materia de poderes de investigación.",
+          "nota": "Se modifica por la disposición final 1.2 del Real Decreto-ley 7/2021, de 27 de abril. Ref. BOE-A-2021-6872#df",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Coordinación con los Presidentes de los órganos reguladores sectoriales.",
+          "nota": "Ref. BOE-A-2008-3646 (vigencia 2008-02-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Deber de colaboración.",
+          "nota": "Ref. BOE-A-2008-3646 (vigencia 2008-02-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Información administrativa y atención al ciudadano.",
+          "nota": "Ref. BOE-A-2008-3646 (vigencia 2008-02-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Vista ante el Consejo de la Comisión Nacional de la Competencia.",
+          "nota": "Ref. BOE-A-2008-3646 (vigencia 2008-02-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Tratamiento de información confidencial.",
+          "nota": "Ref. BOE-A-2008-3646 (vigencia 2008-02-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Imposición de multas coercitivas.",
+          "nota": "Se modifica por la disposición final 1.3 del Real Decreto-ley 7/2021, de 27 de abril. Ref. BOE-A-2021-6872#df",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Pago de las multas, multas coercitivas y tasas.",
+          "nota": "Ref. BOE-A-2008-3646 (vigencia 2008-02-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Publicidad.",
+          "nota": "Ref. BOE-A-2008-3646 (vigencia 2008-02-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Recurso contra las resoluciones y actos dictados por la Dirección de Investigación.",
+          "nota": "Ref. BOE-A-2008-3646 (vigencia 2008-02-28)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "261/2008"
+      ]
+    },
+    "BOE-A-2008-2486": {
+      "idBoe": "BOE-A-2008-2486",
+      "titulo": "Real Decreto 105/2008, de 1 de febrero, por el que se regula la producción y gestión de los residuos de construcción y demolición.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20080201",
+      "fechaPublicacion": "20080213",
+      "fechaActualizacionBoe": "20251219T114457Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20080214",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2008/02/01/105",
+      "indiceScript": "leyes/BOE-A-2008-2486/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 15,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 15,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2008-2486 (vigencia 2008-02-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2008-2486 (vigencia 2008-02-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2008-2486 (vigencia 2008-02-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Obligaciones del productor de residuos de construcción y demolición.",
+          "nota": "Ref. BOE-A-2008-2486 (vigencia 2008-02-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Obligaciones del poseedor de residuos de construcción y demolición.",
+          "nota": "Ref. BOE-A-2008-2486 (vigencia 2008-02-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Régimen de control de la producción, posesión y gestión de los residuos de construcción y demolición.",
+          "nota": "Ref. BOE-A-2008-2486 (vigencia 2008-02-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Obligaciones generales del gestor de residuos de construcción y demolición.",
+          "nota": "Ref. BOE-A-2008-2486 (vigencia 2008-02-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Actividades de valorización de residuos de construcción y demolición.",
+          "nota": "Ref. BOE-A-2008-2486 (vigencia 2008-02-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Actividades de valorización de residuos de construcción y demolición en la obra en que se han producido.",
+          "nota": "Ref. BOE-A-2008-2486 (vigencia 2008-02-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Tratamiento de residuos de construcción y demolición mediante plantas móviles en centros fijos de valorización o de eliminación de residuos.",
+          "nota": "Ref. BOE-A-2008-2486 (vigencia 2008-02-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Actividades de eliminación de residuos de construcción y demolición mediante depósito en vertedero.",
+          "nota": "Ref. BOE-A-2008-2486 (vigencia 2008-02-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Actividades de recogida, transporte y almacenamiento de residuos de construcción y demolición.",
+          "nota": "Ref. BOE-A-2008-2486 (vigencia 2008-02-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Utilización de residuos inertes en obras de restauración, acondicionamiento o relleno.",
+          "nota": "Ref. BOE-A-2008-2486 (vigencia 2008-02-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Planificación sobre residuos de construcción y demolición.",
+          "nota": "Ref. BOE-A-2008-2486 (vigencia 2008-02-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Responsabilidad administrativa y régimen sancionador.",
+          "nota": "Ref. BOE-A-2008-2486 (vigencia 2008-02-14)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "105/2008"
+      ]
+    },
+    "BOE-A-2008-2251": {
+      "idBoe": "BOE-A-2008-2251",
+      "titulo": "Real Decreto 180/2008, de 8 de febrero, por el que se establece el régimen de ayudas de los costes derivados de las labores de cese, abandono y rehabilitación de antiguas zonas de extracción de carbón.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20080208",
+      "fechaPublicacion": "20080209",
+      "fechaActualizacionBoe": "20251219T114455Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20080210",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2008/02/08/180",
+      "indiceScript": "leyes/BOE-A-2008-2251/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 16,
+      "totalBloques": 5,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 16,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2008-2251 (vigencia 2008-02-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Finalidad y carácter singular de las ayudas.",
+          "nota": "Redactado conforme a la corrección de errores publicada en BOE núm. 67, de 18 de marzo de 2008. Ref. BOE-A-2008-5160.",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Límites temporales.",
+          "nota": "Redactado conforme a la corrección de errores publicada en BOE núm. 67, de 18 de marzo de 2008. Ref. BOE-A-2008-5160.",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Beneficiarios.",
+          "nota": "Redactado conforme a la corrección de errores publicada en BOE núm. 67, de 18 de marzo de 2008. Ref. BOE-A-2008-5160.",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Financiación.",
+          "nota": "Redactado conforme a la corrección de errores publicada en BOE núm. 67, de 18 de marzo de 2008. Ref. BOE-A-2008-5160.",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Régimen jurídico aplicable.",
+          "nota": "Ref. BOE-A-2008-2251 (vigencia 2008-02-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Requisitos.",
+          "nota": "Redactado conforme a la corrección de errores publicada en BOE núm 67, de 18 de marzo de 2008. Ref. BOE-A-2008-5160.",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Cuantificación de las ayudas de los gastos corrientes asociados a las labores de cese y abandono y de rehabilitación medioambiental.",
+          "nota": "Ref. BOE-A-2008-2251 (vigencia 2008-02-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Cuantificación de las ayudas por costes salariales y de cotización.",
+          "nota": "Ref. BOE-A-2008-2251 (vigencia 2008-02-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Tope máximo.",
+          "nota": "Ref. BOE-A-2008-2251 (vigencia 2008-02-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Solicitud.",
+          "nota": "Ref. BOE-A-2008-2251 (vigencia 2008-02-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Instrucción de las ayudas.",
+          "nota": "Ref. BOE-A-2008-2251 (vigencia 2008-02-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Resolución.",
+          "nota": "Redactado conforme a la corrección de errores publicada en BOE núm. 67, de 18 de marzo de 2008. Ref. BOE-A-2008-5160.",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Justificación y pago de las ayudas.",
+          "nota": "Redactado conforme a la corrección de errores publicada en BOE núm. 67, de 18 de marzo de 2008. Ref. BOE-A-2008-5160.",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Inspección e información.",
+          "nota": "Ref. BOE-A-2008-2251 (vigencia 2008-02-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Reintegro.",
+          "nota": "Ref. BOE-A-2008-2251 (vigencia 2008-02-10)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "180/2008"
+      ]
+    },
+    "BOE-A-2008-2387": {
+      "idBoe": "BOE-A-2008-2387",
+      "titulo": "Real Decreto 106/2008, de 1 de febrero, sobre pilas y acumuladores y la gestión ambiental de sus residuos.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20080201",
+      "fechaPublicacion": "20080212",
+      "fechaActualizacionBoe": "20251219T114455Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20080926",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2008/02/01/106",
+      "indiceScript": "leyes/BOE-A-2008-2387/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 23,
+      "totalBloques": 6,
+      "articulosConHistorial": 20,
+      "modificadosUltimaPasada": 23,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2008-2387 (vigencia 2008-09-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Se modifica el apartado 1 por el el art. único.1 del Real Decreto 710/2015, de 24 de julio. Ref. BOE-A-2015-8340.",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Definiciones.",
+          "nota": "Se modifica la letra j) por el art. 1.1 del Real Decreto 27/2021, de 19 de enero. Ref. BOE-A-2021-796",
+          "derogado": false
+        },
+        {
+          "slug": "art-3-bis",
+          "titulo": "Artículo 3 bis. Inscripción de autorizaciones y comunicaciones en el Registro de producción y gestión de residuos.",
+          "nota": "Se modifica por el art. único.3 del Real Decreto 710/2015, de 24 de julio. Ref. BOE-A-2015-8340.",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Prohibiciones.",
+          "nota": "Se modifican los apartados 1 y 4, y la letra c) del apartado 5 por el art. único.4 del Real Decreto 710/2015, de 24 de julio. Ref. BOE-A-2015-8340.",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Obligaciones derivadas de la puesta en el mercado de pilas, acumuladores o baterías.",
+          "nota": "Se modifica el apartado 6 por el art. 1.2 del Real Decreto 27/2021, de 19 de enero. Ref. BOE-A-2021-796",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Sistemas públicos de gestión.",
+          "nota": "Ref. BOE-A-2008-2387 (vigencia 2008-09-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Sistemas individuales de responsabilidad ampliada.",
+          "nota": "Se modifica por el art. único.7 del Real Decreto 710/2015, de 24 de julio. Ref. BOE-A-2015-8340.",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Sistemas colectivos de responsabilidad ampliada.",
+          "nota": "Se modifica por el art. único.8 del Real Decreto 710/2015, de 24 de julio. Ref. BOE-A-2015-8340.",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Sistema de depósito, devolución y retorno.",
+          "nota": "Se modifican los apartados 1 y 4 y se eliminan el 5 y 6 por el art. único.9 del Real Decreto 710/2015, de 24 de julio. Ref. BOE-A-2015-8340.",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Recogida de los residuos de pilas y acumuladores portátiles.",
+          "nota": "Se modifican los apartados 1, 4.c), 5 y 7 y se suprime el 3 por el art. único.10 del Real Decreto 710/2015, de 24 de julio. Ref. BOE-A-2015-8340.",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Recogida de los residuos de pilas y acumuladores industriales o de automoción.",
+          "nota": "Se modifican los apartados 1 y 3 por el art. único.11 del Real Decreto 710/2015, de 24 de julio. Ref. BOE-A-2015-8340.",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Tratamiento y reciclaje.",
+          "nota": "Se modifica el apartado 5 por el art. 1.3 del Real Decreto 27/2021, de 19 de enero. Ref. BOE-A-2021-796",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Medidas de prevención, de mejora del rendimiento ambiental de pilas y acumuladores y de fomento de nuevas tecnologías de tratamiento y reciclaje.",
+          "nota": "Se añade la letra f) por el art. 1.4 del Real Decreto 27/2021, de 19 de enero. Ref. BOE-A-2021-796",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Financiación de la recogida y gestión de los residuos de pilas y acumuladores.",
+          "nota": "Se modifica por el art. único.13 del Real Decreto 710/2015, de 24 de julio. Ref. BOE-A-2015-8340.",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Objetivos ecológicos de recogida.",
+          "nota": "Se modifica el apartado 6 por el art. 1.5 del Real Decreto 27/2021, de 19 de enero. Ref. BOE-A-2021-796",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Marcado e identificación de pilas, acumuladores y baterías.",
+          "nota": "Ref. BOE-A-2008-2387 (vigencia 2008-09-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Extracción de las pilas y acumuladores de los aparatos que los contienen.",
+          "nota": "Se modifica por el art. único.15 del Real Decreto 710/2015, de 24 de julio. Ref. BOE-A-2015-8340.",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Información a las Administraciones públicas.",
+          "nota": "Se modifica por el art. único.16 del Real Decreto 710/2015, de 24 de julio. Ref. BOE-A-2015-8340.",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Información a los consumidores.",
+          "nota": "Se modifica el párrafo primero del apartado 1 por el art. único.17 del Real Decreto 710/2015, de 24 de julio. Ref. BOE-A-2015-8340.",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Acuerdos Voluntarios.",
+          "nota": "Se añade el apartado 3 por el art. 1.6 del Real Decreto 27/2021, de 19 de enero. Ref. BOE-A-2021-796",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Obligaciones de los usuarios finales y poseedores.",
+          "nota": "Se modifica por el art. único.19 del Real Decreto 710/2015, de 24 de julio. Ref. BOE-A-2015-8340.",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Régimen sancionador.",
+          "nota": "Se modifica por el art. único.20 del Real Decreto 710/2015, de 24 de julio. Ref. BOE-A-2015-8340.",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "106/2008"
+      ]
+    },
+    "BOE-A-2008-2389": {
+      "idBoe": "BOE-A-2008-2389",
+      "titulo": "Real Decreto 181/2008, de 8 de febrero, de ordenación del diario oficial «Boletín Oficial del Estado»",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20080208",
+      "fechaPublicacion": "20080212",
+      "fechaActualizacionBoe": "20251219T114455Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20090101",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2008/02/08/181",
+      "indiceScript": "leyes/BOE-A-2008-2389/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 27,
+      "totalBloques": 5,
+      "articulosConHistorial": 16,
+      "modificadosUltimaPasada": 27,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Definición.",
+          "nota": "Ref. BOE-A-2008-2389 (vigencia 2009-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Edición electrónica.",
+          "nota": "Ref. BOE-A-2008-2389 (vigencia 2009-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Carácter oficial y auténtico.",
+          "nota": "Ref. BOE-A-2008-2389 (vigencia 2009-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Características.",
+          "nota": "Se modifica por el art. único.1 del Real Decreto 385/2015, de 22 de mayo. Ref. BOE-A-2015-5675.",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Competencias.",
+          "nota": "Se modifica la mención a la Dirección General del Secretariado del Gobierno según establece la disposición adicional 1 del Real Decreto 385/2015, de 22 de mayo. Ref. BOE-A-2015-5675.",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Contenido.",
+          "nota": "Ref. BOE-A-2008-2389 (vigencia 2009-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Estructura del diario oficial.",
+          "nota": "Se modifica el apartado 2 por el art. único.1 del Real Decreto 327/2021, de 11 de mayo. Ref. BOE-A-2021-7843",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Contenido de las secciones y suplementos.",
+          "nota": "Se modifica el apartado 4 y se añade el 8 por el art. único.2 del Real Decreto 327/2021, de 11 de mayo. Ref. BOE-A-2021-7843",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Estructura de las secciones y subsecciones.",
+          "nota": "Ref. BOE-A-2008-2389 (vigencia 2009-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Publicación de la edición electrónica.",
+          "nota": "Ref. BOE-A-2008-2389 (vigencia 2009-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Acceso a la edición electrónica.",
+          "nota": "Se modifica el apartado 1 por el art. único.4 del Real Decreto 385/2015, de 22 de mayo. Ref. BOE-A-2015-5675.",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Requisitos de la edición electrónica.",
+          "nota": "Ref. BOE-A-2008-2389 (vigencia 2009-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Garantía de la edición.",
+          "nota": "Se modifica el apartado 4 por el art. único.3 del Real Decreto 327/2021, de 11 de mayo. Ref. BOE-A-2021-7843",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Acceso de los ciudadanos.",
+          "nota": "Téngase en cuenta que se declara la nulidad del párrafo tercero del apartado 4, en la redacción dada por el art. único.4 del Real Decreto 327/2021, de 11 de mayo, por Sentencia del TS de 5 de julio de 2022, en los términos de su fundamento de derecho quinto. Ref. BOE-A-2022-15542",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Servicio de ayuda.",
+          "nota": "Se modifica el segundo párrafo por el art. único.5 del Real Decreto 327/2021, de 11 de mayo. Ref. BOE-A-2021-7843",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Convenios con otras Administraciones públicas.",
+          "nota": "Ref. BOE-A-2008-2389 (vigencia 2009-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Servicio de base de datos.",
+          "nota": "Se modifica por el art. único.6 del Real Decreto 327/2021, de 11 de mayo. Ref. BOE-A-2021-7843",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Accesibilidad.",
+          "nota": "Ref. BOE-A-2008-2389 (vigencia 2009-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Facultad de ordenar la inserción.",
+          "nota": "Se añade el apartado 6 por el art. único.7 del Real Decreto 327/2021, de 11 de mayo. Ref. BOE-A-2021-7843",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Remisión de documentos.",
+          "nota": "Se modifican los apartados 3 y 4 y se renumera el anterior 4 como 5 por el art. único.8 del Real Decreto 327/2021, de 11 de mayo. Ref. BOE-A-2021-7843",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Autenticidad de los documentos.",
+          "nota": "Se añade el apartado 4 por el art. único.9 del Real Decreto 327/2021, de 11 de mayo. Ref. BOE-A-2021-7843",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Competencia en relación con las diversas secciones.",
+          "nota": "Se añade el apartado 4 por el art. único.10 del Real Decreto 327/2021, de 11 de mayo. Ref. BOE-A-2021-7843",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Tramitación de la documentación.",
+          "nota": "Ref. BOE-A-2008-2389 (vigencia 2009-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Publicación íntegra y en extracto.",
+          "nota": "Se añade el párrafo segundo al apartado 2 por el art. único.11 del Real Decreto 327/2021, de 11 de mayo. Ref. BOE-A-2021-7843",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Justificación de la obligatoriedad de la inserción.",
+          "nota": "Ref. BOE-A-2008-2389 (vigencia 2009-01-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "181/2008"
+      ]
+    },
+    "BOE-A-2008-2112": {
+      "idBoe": "BOE-A-2008-2112",
+      "titulo": "Real Decreto 62/2008, de 25 de enero, por el que se aprueba el Reglamento de las condiciones de seguridad marítima, de la navegación y de la vida humana en la mar aplicables a las concentraciones náuticas de carácter conmemorativo y pruebas náutico-deportivas.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20080125",
+      "fechaPublicacion": "20080207",
+      "fechaActualizacionBoe": "20251219T114453Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20080507",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2008/01/25/62",
+      "indiceScript": "leyes/BOE-A-2008-2112/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 21,
+      "totalBloques": 6,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 21,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-aprobacion-del-reglamento",
+          "titulo": "Artículo único. Aprobación del Reglamento.",
+          "nota": "Ref. BOE-A-2008-2112 (vigencia 2008-05-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2008-2112 (vigencia 2008-05-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2008-2112 (vigencia 2008-05-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2008-2112 (vigencia 2008-05-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Excepciones.",
+          "nota": "Ref. BOE-A-2008-2112 (vigencia 2008-05-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Funciones de los capitanes marítimos.",
+          "nota": "Ref. BOE-A-2008-2112 (vigencia 2008-05-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Seguros y garantías de la responsabilidad.",
+          "nota": "Ref. BOE-A-2008-2112 (vigencia 2008-05-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Obligaciones de la entidad organizadora.",
+          "nota": "Ref. BOE-A-2008-2112 (vigencia 2008-05-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Obligaciones del coordinador de seguridad.",
+          "nota": "Ref. BOE-A-2008-2112 (vigencia 2008-05-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Obligaciones de los patrones de las embarcaciones.",
+          "nota": "Ref. BOE-A-2008-2112 (vigencia 2008-05-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Obligaciones de las personas embarcadas.",
+          "nota": "Ref. BOE-A-2008-2112 (vigencia 2008-05-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Obligaciones de la entidad organizadora y de los clubes y federaciones deportivas.",
+          "nota": "Ref. BOE-A-2008-2112 (vigencia 2008-05-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Obligaciones del coordinador de seguridad y de los comités de regatas.",
+          "nota": "Ref. BOE-A-2008-2112 (vigencia 2008-05-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Obligaciones del personal que gobierne las embarcaciones.",
+          "nota": "Ref. BOE-A-2008-2112 (vigencia 2008-05-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Normas específicas de seguridad.",
+          "nota": "Ref. BOE-A-2008-2112 (vigencia 2008-05-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Disposiciones especiales para las pruebas deportivas de circuito.",
+          "nota": "Ref. BOE-A-2008-2112 (vigencia 2008-05-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Disposiciones especiales para las regatas de altura o de largo recorrido.",
+          "nota": "Ref. BOE-A-2008-2112 (vigencia 2008-05-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Regatas internacionales.",
+          "nota": "Ref. BOE-A-2008-2112 (vigencia 2008-05-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Infracciones.",
+          "nota": "Ref. BOE-A-2008-2112 (vigencia 2008-05-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Procedimiento.",
+          "nota": "Ref. BOE-A-2008-2112 (vigencia 2008-05-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Personas responsables.",
+          "nota": "Ref. BOE-A-2008-2112 (vigencia 2008-05-07)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "62/2008"
+      ]
+    },
+    "BOE-A-2008-1180": {
+      "idBoe": "BOE-A-2008-1180",
+      "titulo": "Real Decreto 1722/2007, de 21 de diciembre, por el que se desarrolla la Ley 56/2003, de 16 de diciembre, de Empleo, en materia de órganos, instrumentos de coordinación y evaluación del Sistema Nacional de Empleo.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20071221",
+      "fechaPublicacion": "20080123",
+      "fechaActualizacionBoe": "20251219T114446Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20080124",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2007/12/21/1722",
+      "indiceScript": "leyes/BOE-A-2008-1180/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 30,
+      "totalBloques": 4,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 30,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. El Sistema Nacional de Empleo.",
+          "nota": "Ref. BOE-A-2008-1180 (vigencia 2008-01-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Órganos del Sistema Nacional de Empleo.",
+          "nota": "Ref. BOE-A-2008-1180 (vigencia 2008-01-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Instrumentos de coordinación del Sistema Nacional de Empleo.",
+          "nota": "Ref. BOE-A-2008-1180 (vigencia 2008-01-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Evaluación del Sistema Nacional de Empleo.",
+          "nota": "Ref. BOE-A-2008-1180 (vigencia 2008-01-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Naturaleza.",
+          "nota": "Ref. BOE-A-2008-1180 (vigencia 2008-01-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Funciones.",
+          "nota": "Ref. BOE-A-2008-1180 (vigencia 2008-01-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Comisión Técnica de Trabajo de Directores Generales de los Servicios Públicos de Empleo.",
+          "nota": "Ref. BOE-A-2008-1180 (vigencia 2008-01-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Naturaleza.",
+          "nota": "Ref. BOE-A-2008-1180 (vigencia 2008-01-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Funciones.",
+          "nota": "Ref. BOE-A-2008-1180 (vigencia 2008-01-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Composición.",
+          "nota": "Ref. BOE-A-2008-1180 (vigencia 2008-01-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Sede.",
+          "nota": "Ref. BOE-A-2008-1180 (vigencia 2008-01-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Del Presidente.",
+          "nota": "Ref. BOE-A-2008-1180 (vigencia 2008-01-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. De los Vicepresidentes.",
+          "nota": "Ref. BOE-A-2008-1180 (vigencia 2008-01-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. De los Vocales.",
+          "nota": "Ref. BOE-A-2008-1180 (vigencia 2008-01-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Del Secretario General del Consejo General del Sistema Nacional de Empleo y de la Comisión Permanente.",
+          "nota": "Ref. BOE-A-2008-1180 (vigencia 2008-01-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Funcionamiento del Consejo General del Sistema Nacional de Empleo.",
+          "nota": "Ref. BOE-A-2008-1180 (vigencia 2008-01-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Del Pleno del Consejo General del Sistema Nacional de Empleo.",
+          "nota": "Ref. BOE-A-2008-1180 (vigencia 2008-01-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. De la Comisión Permanente.",
+          "nota": "Ref. BOE-A-2008-1180 (vigencia 2008-01-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. De las Comisiones especiales.",
+          "nota": "Ref. BOE-A-2008-1180 (vigencia 2008-01-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Convocatoria.",
+          "nota": "Ref. BOE-A-2008-1180 (vigencia 2008-01-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Orden del día de la sesión.",
+          "nota": "Ref. BOE-A-2008-1180 (vigencia 2008-01-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Del funcionamiento del Pleno y las Comisiones.",
+          "nota": "Ref. BOE-A-2008-1180 (vigencia 2008-01-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Elaboración de los Planes de ejecución de la Estrategia Europea de Empleo.",
+          "nota": "Ref. BOE-A-2008-1180 (vigencia 2008-01-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Seguimiento de los Planes de ejecución de la Estrategia Europea de Empleo.",
+          "nota": "Ref. BOE-A-2008-1180 (vigencia 2008-01-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Programa Anual de Trabajo.",
+          "nota": "Ref. BOE-A-2008-1180 (vigencia 2008-01-24)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1722/2007",
+        "56/2003"
+      ]
+    },
+    "BOE-A-2008-899": {
+      "idBoe": "BOE-A-2008-899",
+      "titulo": "Real Decreto 1755/2007, de 28 de diciembre, de prevención de riesgos laborales del personal militar de las Fuerzas Armadas y de la organización de los servicios de prevención del Ministerio de Defensa.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20071228",
+      "fechaPublicacion": "20080118",
+      "fechaActualizacionBoe": "20251219T114443Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20080119",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2007/12/28/1755",
+      "indiceScript": "leyes/BOE-A-2008-899/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 25,
+      "totalBloques": 3,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 25,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2008-899 (vigencia 2008-01-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Se modifica la letra a) por el art. único del Real Decreto 640/2011, de 9 de mayo. Ref. BOE-A-2011-9449.",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Definiciones.",
+          "nota": "Ref. BOE-A-2008-899 (vigencia 2008-01-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Derecho a la protección frente a los riesgos laborales.",
+          "nota": "Ref. BOE-A-2008-899 (vigencia 2008-01-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Principios de la acción preventiva.",
+          "nota": "Ref. BOE-A-2008-899 (vigencia 2008-01-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Integración de la prevención de riesgos laborales, plan de prevención, evaluación de los riesgos y planificación de la actividad preventiva.",
+          "nota": "Ref. BOE-A-2008-899 (vigencia 2008-01-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Información.",
+          "nota": "Ref. BOE-A-2008-899 (vigencia 2008-01-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Participación.",
+          "nota": "Ref. BOE-A-2008-899 (vigencia 2008-01-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Formación.",
+          "nota": "Ref. BOE-A-2008-899 (vigencia 2008-01-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Plan General de Prevención de Riesgos Laborales.",
+          "nota": "Ref. BOE-A-2008-899 (vigencia 2008-01-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Plan Ordinario de Prevención de Riesgos Laborales.",
+          "nota": "Ref. BOE-A-2008-899 (vigencia 2008-01-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Medidas de emergencia.",
+          "nota": "Ref. BOE-A-2008-899 (vigencia 2008-01-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Difusión de los planes.",
+          "nota": "Ref. BOE-A-2008-899 (vigencia 2008-01-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Vigilancia de la salud.",
+          "nota": "Ref. BOE-A-2008-899 (vigencia 2008-01-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Medidas de protección de la maternidad.",
+          "nota": "Ref. BOE-A-2008-899 (vigencia 2008-01-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Medidas de protección al personal con insuficiencia de condiciones psicofísicas.",
+          "nota": "Ref. BOE-A-2008-899 (vigencia 2008-01-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Protección de los datos relativos a la salud.",
+          "nota": "Ref. BOE-A-2008-899 (vigencia 2008-01-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Obligaciones del Ministerio de Defensa.",
+          "nota": "Ref. BOE-A-2008-899 (vigencia 2008-01-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Documentación.",
+          "nota": "Ref. BOE-A-2008-899 (vigencia 2008-01-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Obligaciones del personal.",
+          "nota": "Ref. BOE-A-2008-899 (vigencia 2008-01-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Servicio de Prevención.",
+          "nota": "Ref. BOE-A-2008-899 (vigencia 2008-01-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Estructura de los servicios de prevención.",
+          "nota": "Ref. BOE-A-2008-899 (vigencia 2008-01-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Procedimiento para el establecimiento de medidas correctoras y actividad de control.",
+          "nota": "Ref. BOE-A-2008-899 (vigencia 2008-01-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Unidad de coordinación de los servicios de prevención.",
+          "nota": "Ref. BOE-A-2008-899 (vigencia 2008-01-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Auditorias.",
+          "nota": "Ref. BOE-A-2008-899 (vigencia 2008-01-19)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1755/2007"
+      ]
+    },
+    "BOE-A-2008-750": {
+      "idBoe": "BOE-A-2008-750",
+      "titulo": "Real Decreto 1688/2007, de 14 de diciembre, por el que se establece el título de Técnico Superior en Vitivinicultura y se fijan sus enseñanzas mínimas.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20071214",
+      "fechaPublicacion": "20080116",
+      "fechaActualizacionBoe": "20251219T114439Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20080117",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2007/12/14/1688",
+      "indiceScript": "leyes/BOE-A-2008-750/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 16,
+      "totalBloques": 4,
+      "articulosConHistorial": 4,
+      "modificadosUltimaPasada": 16,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2008-750 (vigencia 2008-01-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Identificación.",
+          "nota": "Se añade el párrafo final por el art. 2 del Real Decreto 500/2024, de 21 de mayo. Ref. BOE-A-2024-10685",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Perfil profesional del título.",
+          "nota": "Ref. BOE-A-2008-750 (vigencia 2008-01-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Competencia general.",
+          "nota": "Ref. BOE-A-2008-750 (vigencia 2008-01-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Competencias profesionales, personales y sociales.",
+          "nota": "Ref. BOE-A-2008-750 (vigencia 2008-01-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Relación de cualificaciones y unidades de competencia del Catálogo Nacional de Cualificaciones Profesionales incluidas en el título.",
+          "nota": "Ref. BOE-A-2008-750 (vigencia 2008-01-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Entorno profesional.",
+          "nota": "Ref. BOE-A-2008-750 (vigencia 2008-01-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Prospectiva del título en el sector o sectores.",
+          "nota": "Ref. BOE-A-2008-750 (vigencia 2008-01-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Objetivos generales.",
+          "nota": "Ref. BOE-A-2008-750 (vigencia 2008-01-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Módulos profesionales.",
+          "nota": "Se modifica por el art. 4 del Real Decreto 500/2024, de 21 de mayo. Ref. BOE-A-2024-10685",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Espacios y equipamientos.",
+          "nota": "Ref. BOE-A-2008-750 (vigencia 2008-01-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Profesorado.",
+          "nota": "Se modifica por el art. 5.1 del Real Decreto 500/2024, de 21 de mayo. Ref. BOE-A-2024-10685",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Preferencias para el acceso a este ciclo formativo en relación con las modalidades y materias de Bachillerato cursadas.",
+          "nota": "Ref. BOE-A-2008-750 (vigencia 2008-01-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Acceso y vinculación a otros estudios.",
+          "nota": "Ref. BOE-A-2008-750 (vigencia 2008-01-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Convalidaciones y exenciones.",
+          "nota": "Se modifica por el art. 6.1 del Real Decreto 500/2024, de 21 de mayo. Ref. BOE-A-2024-10685",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Correspondencia de los módulos profesionales con las unidades de competencia para su acreditación, convalidación o exención.",
+          "nota": "Ref. BOE-A-2008-750 (vigencia 2008-01-17)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1688/2007"
+      ]
+    },
+    "BOE-A-2008-746": {
+      "idBoe": "BOE-A-2008-746",
+      "titulo": "Real Decreto 1759/2007, de 28 de diciembre, por el que se regulan los modelos y el procedimiento de remisión de la información que deben presentar las empresas públicas y determinadas empresas en virtud de lo establecido en la Ley 4/2007, de 3 de abril, de transparencia de las relaciones financieras entre las Administraciones públicas y las empresas públicas, y de transparencia financiera de determinadas empresas.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20071228",
+      "fechaPublicacion": "20080116",
+      "fechaActualizacionBoe": "20251219T114438Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20080117",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2007/12/28/1759",
+      "indiceScript": "leyes/BOE-A-2008-746/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 5,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 5,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2008-746 (vigencia 2008-01-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2008-746 (vigencia 2008-01-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Tipos de información a remitir.",
+          "nota": "Ref. BOE-A-2008-746 (vigencia 2008-01-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Procedimiento de remisión y formatos.",
+          "nota": "Ref. BOE-A-2008-746 (vigencia 2008-01-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Solicitud de acceso y gestión de usuarios.",
+          "nota": "Ref. BOE-A-2008-746 (vigencia 2008-01-17)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1759/2007",
+        "4/2007"
+      ]
+    },
+    "BOE-A-2008-747": {
+      "idBoe": "BOE-A-2008-747",
+      "titulo": "Real Decreto 1760/2007, de 28 de diciembre, por el que se aprueba el Reglamento de la Junta Arbitral prevista en el Concierto Económico con la Comunidad Autónoma del País Vasco.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20071228",
+      "fechaPublicacion": "20080116",
+      "fechaActualizacionBoe": "20251219T114438Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20080117",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2007/12/28/1760",
+      "indiceScript": "leyes/BOE-A-2008-747/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 23,
+      "totalBloques": 7,
+      "articulosConHistorial": 11,
+      "modificadosUltimaPasada": 23,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-aprobacion-del-reglamento-de-la-junta-arbitra",
+          "titulo": "Artículo único. Aprobación del Reglamento de la Junta Arbitral prevista en el Concierto Económico con la Comunidad Autónoma del País Vasco.",
+          "nota": "Ref. BOE-A-2008-747 (vigencia 2008-01-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto del Reglamento.",
+          "nota": "Ref. BOE-A-2008-747 (vigencia 2008-01-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Naturaleza de la Junta Arbitral.",
+          "nota": "Ref. BOE-A-2008-747 (vigencia 2008-01-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Competencias de la Junta Arbitral.",
+          "nota": "Se modifica por el art. único.1 del Real Decreto 392/2022, de 24 de mayo. Ref. BOE-A-2022-8520",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Composición de la Junta Arbitral.",
+          "nota": "Ref. BOE-A-2008-747 (vigencia 2008-01-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Nombramiento, cese y retribución de los árbitros.",
+          "nota": "Se modifica por el art. único.2 del Real Decreto 392/2022, de 24 de mayo. Ref. BOE-A-2022-8520",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Competencias de los árbitros.",
+          "nota": "Ref. BOE-A-2008-747 (vigencia 2008-01-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. El Secretario de la Junta Arbitral.",
+          "nota": "Se modifica por el art. único.3 del Real Decreto 392/2022, de 24 de mayo. Ref. BOE-A-2022-8520",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Régimen de funcionamiento de la Junta Arbitral.",
+          "nota": "Se modifica por el art. único.4 del Real Decreto 392/2022, de 24 de mayo. Ref. BOE-A-2022-8520",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Iniciación del procedimiento ante la Junta Arbitral.",
+          "nota": "Se modifica por el art. único.5 del Real Decreto 392/2022, de 24 de mayo. Ref. BOE-A-2022-8520",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Planteamiento del conflicto por la Administración del Estado.",
+          "nota": "Se modifica por el art. único.6 del Real Decreto 392/2022, de 24 de mayo. Ref. BOE-A-2022-8520",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Planteamiento del conflicto por las Diputaciones Forales.",
+          "nota": "Se modifica por el art. único.7 del Real Decreto 392/2022, de 24 de mayo. Ref. BOE-A-2022-8520",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Planteamiento del conflicto por la Administración de cualquier comunidad autónoma.",
+          "nota": "Ref. BOE-A-2008-747 (vigencia 2008-01-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Procedimiento a seguir para el inicio de los conflictos que se planteen entre Administraciones tributarias.",
+          "nota": "Se modifica por el art. único.8 del Real Decreto 392/2022, de 24 de mayo. Ref. BOE-A-2022-8520",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Planteamiento del conflicto por falta de acuerdo en la Comisión de Coordinación y Evaluación Normativa.",
+          "nota": "Se modifica por el art. único.9 del Real Decreto 392/2022, de 24 de mayo. Ref. BOE-A-2022-8520",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Notificación del planteamiento del conflicto y efectos.",
+          "nota": "Se modifica por el art. único.10 del Real Decreto 392/2022, de 24 de mayo. Ref. BOE-A-2022-8520",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Tramitación.",
+          "nota": "Se modifica por el art. único.11 del Real Decreto 392/2022, de 24 de mayo. Ref. BOE-A-2022-8520",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Resolución.",
+          "nota": "Ref. BOE-A-2008-747 (vigencia 2008-01-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Notificación y ejecución de las resoluciones.",
+          "nota": "Ref. BOE-A-2008-747 (vigencia 2008-01-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Impugnación.",
+          "nota": "Ref. BOE-A-2008-747 (vigencia 2008-01-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Procedimiento abreviado.",
+          "nota": "Se añade por el art. único.12 del Real Decreto 392/2022, de 24 de mayo. Ref. BOE-A-2022-8520",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Extensión de efectos de la resolución firme.",
+          "nota": "Se añade por el art. único.12 del Real Decreto 392/2022, de 24 de mayo. Ref. BOE-A-2022-8520",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Incidente de ejecución.",
+          "nota": "Se añade por el art. único.12 del Real Decreto 392/2022, de 24 de mayo. Ref. BOE-A-2022-8520",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1760/2007"
+      ]
+    },
+    "BOE-A-2008-646": {
+      "idBoe": "BOE-A-2008-646",
+      "titulo": "Real Decreto 1686/2007, de 14 de diciembre, por el que se establece el título de Técnico Superior en Gestión de Alojamientos Turísticos y se fijan sus enseñanzas mínimas.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20071214",
+      "fechaPublicacion": "20080115",
+      "fechaActualizacionBoe": "20251219T114437Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20080116",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2007/12/14/1686",
+      "indiceScript": "leyes/BOE-A-2008-646/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 16,
+      "totalBloques": 4,
+      "articulosConHistorial": 2,
+      "modificadosUltimaPasada": 16,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2008-646 (vigencia 2008-01-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Identificación.",
+          "nota": "Se añade un párrafo por el art. 2 del Real Decreto 500/2024, de 21 de mayo. Ref. BOE-A-2024-10685",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Perfil profesional del título.",
+          "nota": "Ref. BOE-A-2008-646 (vigencia 2008-01-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Competencia general.",
+          "nota": "Ref. BOE-A-2008-646 (vigencia 2008-01-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Competencias profesionales, personales y sociales.",
+          "nota": "Ref. BOE-A-2008-646 (vigencia 2008-01-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Relación de cualificaciones y unidades de competencia del Catálogo Nacional de Cualificaciones Profesionales incluidas en el título.",
+          "nota": "Se modifica por el art. 3.2 del Real Decreto 500/2024, de 21 de mayo. Ref. BOE-A-2024-10685",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Entorno profesional.",
+          "nota": "Ref. BOE-A-2008-646 (vigencia 2008-01-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Prospectiva del título en el sector o sectores.",
+          "nota": "Ref. BOE-A-2008-646 (vigencia 2008-01-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Objetivos generales.",
+          "nota": "Ref. BOE-A-2008-646 (vigencia 2008-01-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Módulos profesionales.",
+          "nota": "Ref. BOE-A-2008-646 (vigencia 2008-01-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Espacios y equipamientos.",
+          "nota": "Ref. BOE-A-2008-646 (vigencia 2008-01-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Profesorado.",
+          "nota": "Ref. BOE-A-2008-646 (vigencia 2008-01-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Preferencias para el acceso a este ciclo formativo en relación con las modalidades y materias de Bachillerato cursadas.",
+          "nota": "Ref. BOE-A-2008-646 (vigencia 2008-01-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Acceso y vinculación con otros estudios.",
+          "nota": "Ref. BOE-A-2008-646 (vigencia 2008-01-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Convalidaciones y exenciones.",
+          "nota": "Ref. BOE-A-2008-646 (vigencia 2008-01-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Correspondencia de los módulos profesionales con las unidades de competencia para su acreditación, convalidación o exención.",
+          "nota": "Ref. BOE-A-2008-646 (vigencia 2008-01-16)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1686/2007"
+      ]
+    },
+    "BOE-A-2008-516": {
+      "idBoe": "BOE-A-2008-516",
+      "titulo": "Real Decreto 1727/2007, de 21 de diciembre, por el que se establecen medidas de protección de los cetáceos.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20071221",
+      "fechaPublicacion": "20080112",
+      "fechaActualizacionBoe": "20251219T114436Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20080113",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2007/12/21/1727",
+      "indiceScript": "leyes/BOE-A-2008-516/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 7,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 7,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2008-516 (vigencia 2008-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2008-516 (vigencia 2008-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2008-516 (vigencia 2008-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Medidas generales de protección.",
+          "nota": "Ref. BOE-A-2008-516 (vigencia 2008-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Medidas complementarias de protección.",
+          "nota": "Ref. BOE-A-2008-516 (vigencia 2008-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Labores de vigilancia, inspección y control.",
+          "nota": "Ref. BOE-A-2008-516 (vigencia 2008-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Régimen sancionador.",
+          "nota": "Ref. BOE-A-2008-516 (vigencia 2008-01-13)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1727/2007"
+      ]
+    },
+    "BOE-A-2008-517": {
+      "idBoe": "BOE-A-2008-517",
+      "titulo": "Real Decreto 1729/2007, de 21 de diciembre, por el que se regula la elaboración del Informe Periódico, relativo a la efectividad del principio de Igualdad entre mujeres y hombres.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20071221",
+      "fechaPublicacion": "20080112",
+      "fechaActualizacionBoe": "20251219T114436Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20080113",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2007/12/21/1729",
+      "indiceScript": "leyes/BOE-A-2008-517/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 6,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 6,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2008-517 (vigencia 2008-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Competencia.",
+          "nota": "Ref. BOE-A-2008-517 (vigencia 2008-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Funciones.",
+          "nota": "Ref. BOE-A-2008-517 (vigencia 2008-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Periodicidad.",
+          "nota": "Ref. BOE-A-2008-517 (vigencia 2008-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Contenido.",
+          "nota": "Ref. BOE-A-2008-517 (vigencia 2008-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Procedimiento.",
+          "nota": "Ref. BOE-A-2008-517 (vigencia 2008-01-13)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1729/2007"
+      ]
+    },
+    "BOE-A-2008-1": {
+      "idBoe": "BOE-A-2008-1",
+      "titulo": "Real Decreto 1572/2007, de 30 de noviembre, por el que se regulan los órganos de coordinación de las bibliotecas de la Administración General del Estado y de sus organismos públicos.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20071130",
+      "fechaPublicacion": "20080101",
+      "fechaActualizacionBoe": "20251219T114433Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20080102",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2007/11/30/1572",
+      "indiceScript": "leyes/BOE-A-2008-1/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 10,
+      "totalBloques": 1,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 10,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y fines.",
+          "nota": "Ref. BOE-A-2008-1 (vigencia 2008-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Redactado el apartado 3 conforme a la corrección de errores publicada en BOE núm 35, de 9 de febrero de 2008. Ref. BOE-A-2008-2253.",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Colecciones y accesibilidad a las bibliotecas.",
+          "nota": "Ref. BOE-A-2008-1 (vigencia 2008-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. De la Comisión General de Coordinación de Bibliotecas de la Administración General del Estado y su composición.",
+          "nota": "Redactado el apartado 5.c) conforme a la corrección de errores publicada en BOE núm. 35, de 9 de febrero de 2008. Ref. BOE-A-2008-2253.",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Funciones de la Comisión General de Coordinación de Bibliotecas de la Administración General del Estado.",
+          "nota": "Ref. BOE-A-2008-1 (vigencia 2008-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Formas de funcionamiento de la Comisión General de Coordinación de Bibliotecas de la Administración General del Estado.",
+          "nota": "Ref. BOE-A-2008-1 (vigencia 2008-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Comisiones ministeriales de coordinación de bibliotecas.",
+          "nota": "Se deroga por la disposición derogatoria única.e) del Real Decreto 776/2011, de 3 de junio. Ref. BOE-A-2011-9736.",
+          "derogado": true
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. De los grupos de trabajo.",
+          "nota": "Ref. BOE-A-2008-1 (vigencia 2008-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. De la secretaría permanente.",
+          "nota": "Ref. BOE-A-2008-1 (vigencia 2008-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Régimen jurídico de los órganos colegiados.",
+          "nota": "Ref. BOE-A-2008-1 (vigencia 2008-01-02)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1572/2007"
+      ]
+    },
+    "BOE-A-2008-2": {
+      "idBoe": "BOE-A-2008-2",
+      "titulo": "Real Decreto 1573/2007, de 30 de noviembre, por el que se aprueba el Reglamento del Consejo de Cooperación Bibliotecaria.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20071130",
+      "fechaPublicacion": "20080101",
+      "fechaActualizacionBoe": "20251219T114433Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20080102",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2007/11/30/1573",
+      "indiceScript": "leyes/BOE-A-2008-2/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 18,
+      "totalBloques": 4,
+      "articulosConHistorial": 4,
+      "modificadosUltimaPasada": 18,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-aprobacion-del-reglamento-del-consejo-de-coop",
+          "titulo": "Artículo único. Aprobación del Reglamento del Consejo de Cooperación Bibliotecaria.",
+          "nota": "Ref. BOE-A-2008-2 (vigencia 2008-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2008-2 (vigencia 2008-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Composición.",
+          "nota": "Se modifican los apartados 2 y 4.a) por la disposición final 1.1 y 2 del Real Decreto 323/2024, de 26 de marzo. Ref. BOE-A-2024-6087#df",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Nombramiento, renovación y sustitución de los vocales.",
+          "nota": "Ref. BOE-A-2008-2 (vigencia 2008-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Funciones del Consejo de Cooperación Bibliotecaria.",
+          "nota": "Ref. BOE-A-2008-2 (vigencia 2008-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Del Pleno, de la Comisión Permanente y de las comisiones técnicas de cooperación.",
+          "nota": "Ref. BOE-A-2008-2 (vigencia 2008-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Del Presidente del Consejo de Cooperación Bibliotecaria.",
+          "nota": "Ref. BOE-A-2008-2 (vigencia 2008-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Del Vicepresidente.",
+          "nota": "Ref. BOE-A-2008-2 (vigencia 2008-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Del Pleno.",
+          "nota": "Ref. BOE-A-2008-2 (vigencia 2008-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. De la Comisión Permanente.",
+          "nota": "Se modifica el apartado 1 por la disposición final 1.3 del Real Decreto 323/2024, de 26 de marzo. Ref. BOE-A-2024-6087#df",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. De las comisiones técnicas de cooperación.",
+          "nota": "Se modifica el apartado 1.e) por la disposición final 1.4 del Real Decreto 323/2024, de 26 de marzo. Ref. BOE-A-2024-6087#df",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. De la secretaría permanente.",
+          "nota": "Ref. BOE-A-2008-2 (vigencia 2008-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. De los derechos y obligaciones de los miembros de los órganos del Consejo de Cooperación Bibliotecaria.",
+          "nota": "Ref. BOE-A-2008-2 (vigencia 2008-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Convocatorias.",
+          "nota": "Se modifica el apartado 3 por la disposición final 1.5 del Real Decreto 323/2024, de 26 de marzo. Ref. BOE-A-2024-6087#df",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. De las sesiones.",
+          "nota": "Ref. BOE-A-2008-2 (vigencia 2008-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. De los acuerdos.",
+          "nota": "Ref. BOE-A-2008-2 (vigencia 2008-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. De los medios.",
+          "nota": "Ref. BOE-A-2008-2 (vigencia 2008-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Régimen jurídico.",
+          "nota": "Ref. BOE-A-2008-2 (vigencia 2008-01-02)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1573/2007"
+      ]
+    },
+    "BOE-A-2007-22456": {
+      "idBoe": "BOE-A-2007-22456",
+      "titulo": "Real Decreto 1767/2007, de 28 de diciembre, por el que se determinan los valores a aplicar en el año 2008 para la financiación de los costes correspondientes a la gestión de los residuos radiactivos y del combustible gastado, y al desmantelamiento y clausura de instalaciones.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20071228",
+      "fechaPublicacion": "20071229",
+      "fechaActualizacionBoe": "20251219T112132Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20080101",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2007/12/28/1767",
+      "indiceScript": "leyes/BOE-A-2007-22456/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 1,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 1,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-valor-unitario-especifico-por-central-a-aplic",
+          "titulo": "Artículo único. Valor unitario específico por central a aplicar por ENRESA para la financiación de los costes correspondientes a la gestión de los residuos radiactivos y del combustible gastado, y al desmantelamiento y clausura.",
+          "nota": "Ref. BOE-A-2007-22456 (vigencia 2008-01-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1767/2007"
+      ]
+    },
+    "BOE-A-2007-22438": {
+      "idBoe": "BOE-A-2007-22438",
+      "titulo": "Ley 54/2007, de 28 de diciembre, de Adopción internacional.",
+      "rango": "Ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20071228",
+      "fechaPublicacion": "20071229",
+      "fechaActualizacionBoe": "20251219T112130Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20071230",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/l/2007/12/28/54",
+      "indiceScript": "leyes/BOE-A-2007-22438/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 34,
+      "totalBloques": 3,
+      "articulosConHistorial": 30,
+      "modificadosUltimaPasada": 34,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación de la ley.",
+          "nota": "Se modifica por el art. 3.1 de la Ley 26/2015, de 28 de julio. Ref. BOE-A-2015-8470#atercero.",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Objeto y finalidad de la Ley.",
+          "nota": "Se modifica el apartado 2 por el art. 3.2 de la Ley 26/2015, de 28 de julio. Ref. BOE-A-2015-8470#atercero.",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Principios informadores.",
+          "nota": "Se modifica por el art. 3.3 de la Ley 26/2015, de 28 de julio. Ref. BOE-A-2015-8470#atercero.",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Política Exterior.",
+          "nota": "Se modifica por el art. 3.4 de la Ley 26/2015, de 28 de julio. Ref. BOE-A-2015-8470#atercero.",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Intervención de las Entidades Públicas.",
+          "nota": "Se modifica por el art. 3.6 de la Ley 26/2015, de 28 de julio. Ref. BOE-A-2015-8470#atercero.",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. La actividad de intermediación en la adopción internacional.",
+          "nota": "Se modifica por el art. 3.7 de la Ley 26/2015, de 28 de julio. Ref. BOE-A-2015-8470#atercero.",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Acreditación, seguimiento y control de los organismos acreditados.",
+          "nota": "Se declara la inconstitucionalidad y nulidad, con los efectos establecidos en el fundamento jurídico 16, del párrafo primero del apartado 2, por Sentencia del TC 36/2021, de 18 de febrero. Ref. BOE-A-2021-4511",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Relación de las personas que se ofrecen para la adopción y los organismos acreditados.",
+          "nota": "Téngase en cuenta que se declara la inconstitucionalidad y nulidad del inciso destacado del apartado 1, con los efectos establecidos en el fundamento jurídico 16, por Sentencia del TC 36/2021, de 18 de febrero. Ref. BOE-A-2021-4511",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Comunicación entre autoridades competentes españolas y autoridades competentes de otros Estados.",
+          "nota": "Se modifica por el art. 3.10 de la Ley 26/2015, de 28 de julio. Ref. BOE-A-2015-8470#atercero.",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Idoneidad de los adoptantes.",
+          "nota": "Se modifica por el art. 3.11 de la Ley 26/2015, de 28 de julio. Ref. BOE-A-2015-8470#atercero.",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Obligaciones preadoptivas y postadoptivas de los adoptantes.",
+          "nota": "Se modifica por el art. 3.12 de la Ley 26/2015, de 28 de julio. Ref. BOE-A-2015-8470#atercero.",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Derecho a conocer los orígenes biológicos.",
+          "nota": "Se modifica por el art. 3.13 de la Ley 26/2015, de 28 de julio. Ref. BOE-A-2015-8470#atercero.",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Protección de datos de carácter personal.",
+          "nota": "Se modifica por el art. 3.14 de la Ley 26/2015, de 28 de julio. Ref. BOE-A-2015-8470#atercero.",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Competencia judicial internacional para la constitución de adopción en supuestos internacionales.",
+          "nota": "Se modifica el apartado 2 por el art. 3.15 de la Ley 26/2015, de 28 de julio. Ref. BOE-A-2015-8470#atercero.",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Competencia judicial internacional para la declaración de nulidad o conversión en adopción plena de una adopción no plena en supuestos internacionales.",
+          "nota": "Se modifica la rúbrica, se suprime el apartado 3 y se renumera el 4 como 3 por el art. 3.16 de la Ley 26/2015, de 28 de julio. Ref. BOE-A-2015-8470#atercero.",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Competencia objetiva y territorial del órgano jurisdiccional.",
+          "nota": "Ref. BOE-A-2007-22438 (vigencia 2007-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Competencia de los cónsules en la constitución de adopciones internacionales.",
+          "nota": "Se modifica por el art. 3.17 de la Ley 26/2015, de 28 de julio. Ref. BOE-A-2015-8470#atercero.",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Ley aplicable a la constitución de la adopción.",
+          "nota": "Se modifica por el art. 3.19 de la Ley 26/2015, de 28 de julio. Ref. BOE-A-2015-8470#atercero.",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Capacidad del adoptando y consentimientos necesarios.",
+          "nota": "Se añade el apartado 4 por el art. 3.20 de la Ley 26/2015, de 28 de julio. Ref. BOE-A-2015-8470#atercero.",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Consentimientos, audiencias y autorizaciones.",
+          "nota": "Ref. BOE-A-2007-22438 (vigencia 2007-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Ley aplicable a la constitución de la adopción.",
+          "nota": "Se suprime por el art. 3.21 de la Ley 26/2015, de 28 de julio. Ref. BOE-A-2015-8470#atercero.",
+          "derogado": true
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Ley aplicable a la conversión y nulidad de la adopción.",
+          "nota": "Se modifica por el art. 3.22 de la Ley 26/2015, de 28 de julio. Ref. BOE-A-2015-8470#atercero.",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Orden público internacional español.",
+          "nota": "Ref. BOE-A-2007-22438 (vigencia 2007-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Cooperación internacional de autoridades.",
+          "nota": "Se modifica por el art. 3.23 de la Ley 26/2015, de 28 de julio. Ref. BOE-A-2015-8470#atercero.",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Normas internacionales.",
+          "nota": "Ref. BOE-A-2007-22438 (vigencia 2007-12-30)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "54/2007"
+      ]
+    },
+    "BOE-A-2007-22439": {
+      "idBoe": "BOE-A-2007-22439",
+      "titulo": "Ley 55/2007, de 28 de diciembre, del Cine.",
+      "rango": "Ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20071228",
+      "fechaPublicacion": "20071229",
+      "fechaActualizacionBoe": "20251219T112130Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20071230",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/l/2007/12/28/55",
+      "indiceScript": "leyes/BOE-A-2007-22439/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 40,
+      "totalBloques": 4,
+      "articulosConHistorial": 16,
+      "modificadosUltimaPasada": 40,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2007-22439 (vigencia 2007-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2007-22439 (vigencia 2007-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Órgano competente de la Administración General del Estado.",
+          "nota": "Ref. BOE-A-2007-22439 (vigencia 2007-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Definiciones.",
+          "nota": "Ref. BOE-A-2007-22439 (vigencia 2007-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Nacionalidad de las obras cinematográficas y audiovisuales.",
+          "nota": "Ref. BOE-A-2007-22439 (vigencia 2007-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Protección del patrimonio cinematográfico y audiovisual.",
+          "nota": "Ref. BOE-A-2007-22439 (vigencia 2007-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Registro Administrativo de Empresas Cinematográficas y Audiovisuales.",
+          "nota": "Se modifica por el art. 8.1 de la Ley 18/2014, de 15 de octubre. Ref. BOE-A-2014-10517.",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Calificación de las películas y obras audiovisuales.",
+          "nota": "Se modifica el apartado 2 y se añade el 3 por el art. 1.1 del Real Decreto-ley 6/2015, de 14 de mayo. Ref. BOE-A-2015-5368.",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Publicidad de la calificación de las películas y obras audiovisuales.",
+          "nota": "Se modifica el apartado 1 por el art. 1.2 del Real Decreto-ley 6/2015, de 14 de mayo. Ref. BOE-A-2015-5368.",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Defensa de la libre competencia.",
+          "nota": "Ref. BOE-A-2007-22439 (vigencia 2007-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Normas generales.",
+          "nota": "Se suprime el apartado 1 y se mantiene el 2 como único por el art. 8.2 de la Ley 18/2014, de 15 de octubre. Ref. BOE-A-2014-10517.",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Certificado de nacionalidad española de una obra cinematográfica o audiovisual.",
+          "nota": "Se modifica por el art. 8.3 de la Ley 18/2014, de 15 de octubre. Ref. BOE-A-2014-10517.",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Acreditación del coste de las películas.",
+          "nota": "Ref. BOE-A-2007-22439 (vigencia 2007-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Normas generales.",
+          "nota": "Se suprime el apartado 1 y se mantiene el 2 como único por el art. 8.3 de la Ley 18/2014, de 15 de octubre. Ref. BOE-A-2014-10517.",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Normas generales.",
+          "nota": "Se modifican los apartados 1 y 4 por el art. 8.5 de la Ley 18/2014, de 15 de octubre. Ref. BOE-A-2014-10517.",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Control de asistencia y rendimientos de las obras cinematográficas.",
+          "nota": "Ref. BOE-A-2007-22439 (vigencia 2007-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Normas generales para Salas «X».",
+          "nota": "Ref. BOE-A-2007-22439 (vigencia 2007-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Cuota de pantalla.",
+          "nota": "Ref. BOE-A-2007-22439 (vigencia 2007-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Disposiciones generales.",
+          "nota": "Ref. BOE-A-2007-22439 (vigencia 2007-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Normativa aplicable.",
+          "nota": "Se modifican los apartados 2 y 3 por el art. 1.3 del Real Decreto-ley 6/2015, de 14 de mayo. Ref. BOE-A-2015-5368.",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Incentivos fiscales.",
+          "nota": "Se añade el apartado 3 por el art. 1.4 del Real Decreto-ley 6/2015, de 14 de mayo. Ref. BOE-A-2015-5368.",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Ayudas para la creación de guiones y al desarrollo de proyectos.",
+          "nota": "Ref. BOE-A-2007-22439 (vigencia 2007-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Ayudas a proyectos culturales y de formación no reglada.",
+          "nota": "Ref. BOE-A-2007-22439 (vigencia 2007-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Criterios generales.",
+          "nota": "Se modifican los apartados 3 y 4 y se añaden los apartados 5 y 6 por el art. 1.5 del Real Decreto-ley 6/2015, de 14 de mayo. Ref. BOE-A-2015-5368.",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Ayudas selectivas para la producción de largometrajes sobre proyecto.",
+          "nota": "Se modifica el título y el apartado 4 por el art. 1.6 del Real Decreto-ley 6/2015, de 14 de mayo. Ref. BOE-A-2015-5368.",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "55/2007"
+      ]
+    },
+    "BOE-A-2007-22111": {
+      "idBoe": "BOE-A-2007-22111",
+      "titulo": "Real Decreto 1614/2007, de 7 de diciembre, por el que se regulan los términos y las condiciones de inclusión en el Régimen General de la Seguridad Social de los miembros de la Orden religiosa de los Testigos de Jehová en España.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20071207",
+      "fechaPublicacion": "20071222",
+      "fechaActualizacionBoe": "20251219T112129Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20080201",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2007/12/07/1614",
+      "indiceScript": "leyes/BOE-A-2007-22111/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 5,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 5,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Asimilación a trabajadores por cuenta ajena.",
+          "nota": "Ref. BOE-A-2007-22111 (vigencia 2008-02-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito personal de aplicación.",
+          "nota": "Ref. BOE-A-2007-22111 (vigencia 2008-02-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Acción protectora.",
+          "nota": "Ref. BOE-A-2007-22111 (vigencia 2008-02-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Cotización.",
+          "nota": "Ref. BOE-A-2007-22111 (vigencia 2008-02-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Obligaciones empresariales.",
+          "nota": "Ref. BOE-A-2007-22111 (vigencia 2008-02-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1614/2007"
+      ]
+    },
+    "BOE-A-2007-22295": {
+      "idBoe": "BOE-A-2007-22295",
+      "titulo": "Ley 51/2007, de 26 de diciembre, de Presupuestos Generales del Estado para el año 2008.",
+      "rango": "Ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20071226",
+      "fechaPublicacion": "20071227",
+      "fechaActualizacionBoe": "20251219T112129Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20080101",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/l/2007/12/26/51",
+      "indiceScript": "leyes/BOE-A-2007-22295/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 123,
+      "totalBloques": 8,
+      "articulosConHistorial": 2,
+      "modificadosUltimaPasada": 123,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Ámbito de los Presupuestos Generales del Estado.",
+          "nota": "Ref. BOE-A-2007-22295 (vigencia 2008-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. De la aprobación de los estados de gastos e ingresos de los Entes referidos en las letras a) a d) del artículo 1 de la presente Ley.",
+          "nota": "Ref. BOE-A-2007-22295 (vigencia 2008-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. De los beneficios fiscales.",
+          "nota": "Ref. BOE-A-2007-22295 (vigencia 2008-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. De la financiación de los créditos aprobados en el artículo 2 de la presente Ley.",
+          "nota": "Ref. BOE-A-2007-22295 (vigencia 2008-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. De la cuenta de operaciones comerciales.",
+          "nota": "Ref. BOE-A-2007-22295 (vigencia 2008-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. De los presupuestos de los Entes referidos en las letras f), g), h) e i) del artículo 1 de esta Ley.",
+          "nota": "Ref. BOE-A-2007-22295 (vigencia 2008-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Presupuesto del Banco de España.",
+          "nota": "Ref. BOE-A-2007-22295 (vigencia 2008-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Principios generales.",
+          "nota": "Ref. BOE-A-2007-22295 (vigencia 2008-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Créditos vinculantes.",
+          "nota": "Ref. BOE-A-2007-22295 (vigencia 2008-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Competencias específicas en materia de modificaciones presupuestarias.",
+          "nota": "Ref. BOE-A-2007-22295 (vigencia 2008-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. De las limitaciones presupuestarias.",
+          "nota": "Ref. BOE-A-2007-22295 (vigencia 2008-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. De las ampliaciones e incorporaciones de crédito.",
+          "nota": "Ref. BOE-A-2007-22295 (vigencia 2008-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Imputaciones de crédito.",
+          "nota": "Ref. BOE-A-2007-22295 (vigencia 2008-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Modificaciones de crédito por reprogramación de actuaciones cofinanciadas con la Unión Europea.",
+          "nota": "Ref. BOE-A-2007-22295 (vigencia 2008-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Autorización para adquirir compromisos de gasto con cargo a ejercicios futuros.",
+          "nota": "Ref. BOE-A-2007-22295 (vigencia 2008-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. De la Seguridad Social.",
+          "nota": "Ref. BOE-A-2007-22295 (vigencia 2008-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Módulo económico de distribución de fondos públicos para sostenimiento de centros concertados.",
+          "nota": "Ref. BOE-A-2007-22295 (vigencia 2008-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Autorización de los costes de personal de la Universidad Nacional de Educación a Distancia (UNED).",
+          "nota": "Ref. BOE-A-2007-22295 (vigencia 2008-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Competencias específicas en materia de modificaciones presupuestarias del Instituto Nacional de Gestión Sanitaria y del Instituto de Mayores y Servicios Sociales.",
+          "nota": "Ref. BOE-A-2007-22295 (vigencia 2008-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Aplicación de remanentes de tesorería en el Presupuesto del Instituto de Mayores y Servicios Sociales.",
+          "nota": "Ref. BOE-A-2007-22295 (vigencia 2008-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Agencia Estatal de Administración Tributaria.",
+          "nota": "Ref. BOE-A-2007-22295 (vigencia 2008-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Bases y coordinación de la planificación general de la actividad económica en materia de gastos de personal al servicio del sector público.",
+          "nota": "Ref. BOE-A-2007-22295 (vigencia 2008-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Oferta de empleo público u otro instrumento similar de gestión de la provisión de necesidades de personal.",
+          "nota": "Ref. BOE-A-2007-22295 (vigencia 2008-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Personal del sector público estatal sometido a régimen administrativo y estatutario.",
+          "nota": "Ref. BOE-A-2007-22295 (vigencia 2008-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Personal laboral del sector público estatal.",
+          "nota": "Ref. BOE-A-2007-22295 (vigencia 2008-01-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "51/2007"
+      ]
+    },
+    "BOE-A-2007-21916": {
+      "idBoe": "BOE-A-2007-21916",
+      "titulo": "Real Decreto 1615/2007, de 7 de diciembre, por el que se establecen las bases reguladoras para la concesión de las subvenciones para fomentar la producción de productos agroalimentarios de calidad de origen animal.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20071207",
+      "fechaPublicacion": "20071220",
+      "fechaActualizacionBoe": "20251219T112126Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20071221",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2007/12/07/1615",
+      "indiceScript": "leyes/BOE-A-2007-21916/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 14,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 14,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2007-21916 (vigencia 2007-12-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2007-21916 (vigencia 2007-12-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Beneficiarios.",
+          "nota": "Ref. BOE-A-2007-21916 (vigencia 2007-12-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Requisitos.",
+          "nota": "Ref. BOE-A-2007-21916 (vigencia 2007-12-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Actividad subvencionable.",
+          "nota": "Ref. BOE-A-2007-21916 (vigencia 2007-12-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Criterios objetivos de otorgamiento de la subvención.",
+          "nota": "Ref. BOE-A-2007-21916 (vigencia 2007-12-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Presentación de solicitudes.",
+          "nota": "Se amplía el plazo que figura en el apartado 3, durante el año 2008, hasta el día 31 de mayo inclusive, por el art. 3 de la Orden ARM/1221/2008, de 29 de abril. Ref. BOE-A-2008-7711",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Límites y cuantías de las subvenciones.",
+          "nota": "Ref. BOE-A-2007-21916 (vigencia 2007-12-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Transferencia de fondos.",
+          "nota": "Ref. BOE-A-2007-21916 (vigencia 2007-12-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Instrucción, resolución y pago.",
+          "nota": "Ref. BOE-A-2007-21916 (vigencia 2007-12-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Compatibilidad de las subvenciones.",
+          "nota": "Ref. BOE-A-2007-21916 (vigencia 2007-12-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Modificación de la resolución, incumplimiento y reintegro.",
+          "nota": "Ref. BOE-A-2007-21916 (vigencia 2007-12-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Justificación del cumplimiento y controles.",
+          "nota": "Ref. BOE-A-2007-21916 (vigencia 2007-12-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Deber de información.",
+          "nota": "Ref. BOE-A-2007-21916 (vigencia 2007-12-21)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1615/2007"
+      ]
+    },
+    "BOE-A-2007-21501": {
+      "idBoe": "BOE-A-2007-21501",
+      "titulo": "Real Decreto 1621/2007, de 7 de diciembre, por el que se regula un procedimiento de votación para los ciudadanos españoles que se encuentran temporalmente en el extranjero.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20071207",
+      "fechaPublicacion": "20071214",
+      "fechaActualizacionBoe": "20251219T112124Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20071215",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2007/12/07/1621",
+      "indiceScript": "leyes/BOE-A-2007-21501/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 5,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 5,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2007-21501 (vigencia 2007-12-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2007-21501 (vigencia 2007-12-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Solicitud del ejercicio del derecho de sufragio.",
+          "nota": "Ref. BOE-A-2007-21501 (vigencia 2007-12-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Envío de la documentación electoral.",
+          "nota": "Ref. BOE-A-2007-21501 (vigencia 2007-12-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Votación.",
+          "nota": "Ref. BOE-A-2007-21501 (vigencia 2007-12-15)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1621/2007"
+      ]
+    },
+    "BOE-A-2007-21489": {
+      "idBoe": "BOE-A-2007-21489",
+      "titulo": "Ley Orgánica 16/2007, de 13 de diciembre, complementaria de la Ley para el desarrollo sostenible del medio rural.",
+      "rango": "Ley Orgánica",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20071213",
+      "fechaPublicacion": "20071214",
+      "fechaActualizacionBoe": "20251219T112123Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20080103",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/lo/2007/12/13/16",
+      "indiceScript": "leyes/BOE-A-2007-21489/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 1,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 1,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-modificacion-de-la-ley-organica-2-1986-de-13-",
+          "titulo": "Artículo único. Modificación de la Ley Orgánica 2/1986, de 13 de marzo, de Fuerzas y Cuerpos de Seguridad.",
+          "nota": "Ref. BOE-A-2007-21489 (vigencia 2008-01-03)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "16/2007"
+      ]
+    },
+    "BOE-A-2007-21493": {
+      "idBoe": "BOE-A-2007-21493",
+      "titulo": "Ley 45/2007, de 13 de diciembre, para el desarrollo sostenible del medio rural.",
+      "rango": "Ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20071213",
+      "fechaPublicacion": "20071214",
+      "fechaActualizacionBoe": "20251219T112123Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20080103",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/l/2007/12/13/45",
+      "indiceScript": "leyes/BOE-A-2007-21493/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 40,
+      "totalBloques": 4,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 40,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto de la Ley.",
+          "nota": "Ref. BOE-A-2007-21493 (vigencia 2008-01-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Objetivos.",
+          "nota": "Ref. BOE-A-2007-21493 (vigencia 2008-01-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Definiciones.",
+          "nota": "Ref. BOE-A-2007-21493 (vigencia 2008-01-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Disposición general.",
+          "nota": "Ref. BOE-A-2007-21493 (vigencia 2008-01-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Programa de Desarrollo Rural Sostenible.",
+          "nota": "Ref. BOE-A-2007-21493 (vigencia 2008-01-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Determinaciones del Programa.",
+          "nota": "Ref. BOE-A-2007-21493 (vigencia 2008-01-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Atención social prioritaria.",
+          "nota": "Ref. BOE-A-2007-21493 (vigencia 2008-01-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Igualdad de trato y oportunidades entre mujeres y hombres.",
+          "nota": "Ref. BOE-A-2007-21493 (vigencia 2008-01-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Zonas rurales.",
+          "nota": "Ref. BOE-A-2007-21493 (vigencia 2008-01-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Delimitación y calificación de zonas rurales.",
+          "nota": "Ref. BOE-A-2007-21493 (vigencia 2008-01-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Convenios de colaboración.",
+          "nota": "Ref. BOE-A-2007-21493 (vigencia 2008-01-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Directrices Estratégicas Territoriales de Ordenación Rural.",
+          "nota": "Ref. BOE-A-2007-21493 (vigencia 2008-01-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Plan por zona rural.",
+          "nota": "Ref. BOE-A-2007-21493 (vigencia 2008-01-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Seguimiento interno.",
+          "nota": "Ref. BOE-A-2007-21493 (vigencia 2008-01-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Seguimiento externo.",
+          "nota": "Ref. BOE-A-2007-21493 (vigencia 2008-01-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Apoyo a la agricultura territorial.",
+          "nota": "Se modifica el apartado 3 por la disposición final 3 de la Ley 10/2009, de 20 de octubre. Ref. BOE-A-2009-16726",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Fomento de la actividad económica en el medio rural.",
+          "nota": "Ref. BOE-A-2007-21493 (vigencia 2008-01-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Infraestructuras de interés general.",
+          "nota": "Ref. BOE-A-2007-21493 (vigencia 2008-01-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Planificación ambiental.",
+          "nota": "Ref. BOE-A-2007-21493 (vigencia 2008-01-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Diversificación Económica.",
+          "nota": "Ref. BOE-A-2007-21493 (vigencia 2008-01-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Conservación de la naturaleza y gestión de los recursos naturales.",
+          "nota": "Ref. BOE-A-2007-21493 (vigencia 2008-01-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Creación y mantenimiento del empleo.",
+          "nota": "Ref. BOE-A-2007-21493 (vigencia 2008-01-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Infraestructuras, equipamientos y servicios básicos.",
+          "nota": "Ref. BOE-A-2007-21493 (vigencia 2008-01-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Energías renovables.",
+          "nota": "Ref. BOE-A-2007-21493 (vigencia 2008-01-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Agua.",
+          "nota": "Ref. BOE-A-2007-21493 (vigencia 2008-01-03)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "45/2007"
+      ]
+    },
+    "BOE-A-2007-21086": {
+      "idBoe": "BOE-A-2007-21086",
+      "titulo": "Ley 41/2007, de 7 de diciembre, por la que se modifica la Ley 2/1981, de 25 de marzo, de Regulación del Mercado Hipotecario y otras normas del sistema hipotecario y financiero, de regulación de las hipotecas inversas y el seguro de dependencia y por la que se establece determinada norma tributaria.",
+      "rango": "Ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20071207",
+      "fechaPublicacion": "20071208",
+      "fechaActualizacionBoe": "20251219T112122Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20071209",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/l/2007/12/07/41",
+      "indiceScript": "leyes/BOE-A-2007-21086/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 13,
+      "totalBloques": 6,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 13,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Modificación de la Ley 26/1988, de 29 de julio, sobre Disciplina e Intervención de las entidades de crédito.",
+          "nota": "Ref. BOE-A-2007-21086 (vigencia 2007-12-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Modificación de la Ley 2/1981, de 25 de marzo, de Regulación del Mercado Hipotecario.",
+          "nota": "Ref. BOE-A-2007-21086 (vigencia 2007-12-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Fomento de la independencia de las entidades de tasación.",
+          "nota": "Ref. BOE-A-2007-21086 (vigencia 2007-12-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Régimen sancionador.",
+          "nota": "Ref. BOE-A-2007-21086 (vigencia 2007-12-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5.",
+          "nota": "Ref. BOE-A-2007-21086 (vigencia 2007-12-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Régimen de participaciones significativas.",
+          "nota": "Ref. BOE-A-2007-21086 (vigencia 2007-12-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2007-21086 (vigencia 2007-12-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Compensación por desistimiento.",
+          "nota": "Ref. BOE-A-2007-21086 (vigencia 2007-12-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Compensación por riesgo de tipo de interés.",
+          "nota": "Ref. BOE-A-2007-21086 (vigencia 2007-12-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Cálculo de los costes arancelarios.",
+          "nota": "Ref. BOE-A-2007-21086 (vigencia 2007-12-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Modificación de la Ley Hipotecaria de 8 de febrero de 1946.",
+          "nota": "Ref. BOE-A-2007-21086 (vigencia 2007-12-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Modificación de la Ley 2/1981, de 25 de marzo, de Regulación del Mercado Hipotecario.",
+          "nota": "Ref. BOE-A-2007-21086 (vigencia 2007-12-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Modificación de la Ley 2/1994, de 30 de marzo, de subrogación y modificación de préstamos hipotecarios.",
+          "nota": "Ref. BOE-A-2007-21086 (vigencia 2007-12-09)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "41/2007",
+        "2/1981"
+      ]
+    },
+    "BOE-A-2007-21091": {
+      "idBoe": "BOE-A-2007-21091",
+      "titulo": "Real Decreto 1518/2007, de 16 de noviembre, por el que se establecen parámetros mínimos de calidad en zumos de frutas y los métodos de análisis aplicables.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20071116",
+      "fechaPublicacion": "20071208",
+      "fechaActualizacionBoe": "20251219T112121Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20071209",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2007/11/16/1518",
+      "indiceScript": "leyes/BOE-A-2007-21091/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 5,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 5,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto de la norma.",
+          "nota": "Ref. BOE-A-2007-21091 (vigencia 2007-12-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2007-21091 (vigencia 2007-12-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Parámetros mínimos de autenticidad y calidad y métodos de análisis.",
+          "nota": "Ref. BOE-A-2007-21091 (vigencia 2007-12-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Criterios de autenticidad y calidad de los productos regulados.",
+          "nota": "Ref. BOE-A-2007-21091 (vigencia 2007-12-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Infracciones y sanciones.",
+          "nota": "Ref. BOE-A-2007-21091 (vigencia 2007-12-09)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1518/2007"
+      ]
+    },
+    "BOE-A-2007-20910": {
+      "idBoe": "BOE-A-2007-20910",
+      "titulo": "Ley 40/2007, de 4 de diciembre, de medidas en materia de Seguridad Social.",
+      "rango": "Ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20071204",
+      "fechaPublicacion": "20071205",
+      "fechaActualizacionBoe": "20251219T112120Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20080101",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/l/2007/12/04/40",
+      "indiceScript": "leyes/BOE-A-2007-20910/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 9,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 9,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Incapacidad temporal.",
+          "nota": "Ref. BOE-A-2007-20910 (vigencia 2008-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Incapacidad permanente.",
+          "nota": "Ref. BOE-A-2007-20910 (vigencia 2008-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Jubilación.",
+          "nota": "Ref. BOE-A-2007-20910 (vigencia 2008-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Jubilación parcial.",
+          "nota": "Ref. BOE-A-2007-20910 (vigencia 2008-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Muerte y supervivencia.",
+          "nota": "Téngase en cuenta que se declara inconstitucional y nulo el inciso destacado del apartado 3, en los términos señalados en el Fundamento Jurídico 6, por Sentencia TC 40/2014, de 11 de marzo. Ref. BOE-A-2014-3883.",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Asignaciones familiares por hijo a cargo.",
+          "nota": "Ref. BOE-A-2007-20910 (vigencia 2008-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Cotización durante la percepción del subsidio por desempleo para mayores de 52 años.",
+          "nota": "Ref. BOE-A-2007-20910 (vigencia 2008-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Incapacidad temporal y desempleo.",
+          "nota": "Ref. BOE-A-2007-20910 (vigencia 2008-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Normas de desarrollo y aplicación a Regímenes Especiales.",
+          "nota": "Ref. BOE-A-2007-20910 (vigencia 2008-01-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "40/2007"
+      ]
+    },
+    "BOE-A-2007-20785": {
+      "idBoe": "BOE-A-2007-20785",
+      "titulo": "Real Decreto 1544/2007, de 23 de noviembre, por el que se regulan las condiciones básicas de accesibilidad y no discriminación para el acceso y utilización de los modos de transporte para personas con discapacidad.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20071123",
+      "fechaPublicacion": "20071204",
+      "fechaActualizacionBoe": "20251219T112119Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20071205",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2007/11/23/1544",
+      "indiceScript": "leyes/BOE-A-2007-20785/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 10,
+      "totalBloques": 1,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 10,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Condiciones básicas de accesibilidad y utilización de los distintos modos de transporte para personas con discapacidad.",
+          "nota": "Ref. BOE-A-2007-20785 (vigencia 2007-12-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Transporte ferroviario.",
+          "nota": "Ref. BOE-A-2007-20785 (vigencia 2007-12-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Transporte marítimo.",
+          "nota": "Ref. BOE-A-2007-20785 (vigencia 2007-12-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Transporte aéreo.",
+          "nota": "Ref. BOE-A-2007-20785 (vigencia 2007-12-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Transporte por carretera.",
+          "nota": "Ref. BOE-A-2007-20785 (vigencia 2007-12-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Transporte urbano y suburbano en autobús.",
+          "nota": "Ref. BOE-A-2007-20785 (vigencia 2007-12-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Transporte en ferrocarril metropolitano.",
+          "nota": "Ref. BOE-A-2007-20785 (vigencia 2007-12-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Transporte en taxi adaptado.",
+          "nota": "Se añade el apartado 4 por la disposición final 2.1 del Real Decreto 193/2023, de 21 de marzo. Ref. BOE-A-2023-7417#df-2",
+          "derogado": false
+        },
+        {
+          "slug": "art-8-bis",
+          "titulo": "Artículo 8 bis. Transporte en vehículo adaptado de arrendamiento con conductor.",
+          "nota": "Se añade por la disposición final 2.2 del Real Decreto 193/2023, de 21 de marzo. Ref. BOE-A-2023-7417#df-2",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Servicios de transporte especial.",
+          "nota": "Ref. BOE-A-2007-20785 (vigencia 2007-12-05)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1544/2007"
+      ]
+    },
+    "BOE-A-2007-20556": {
+      "idBoe": "BOE-A-2007-20556",
+      "titulo": "Real Decreto 1545/2007, de 23 de noviembre, por el que se regula el Sistema Cartográfico Nacional.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20071123",
+      "fechaPublicacion": "20071130",
+      "fechaActualizacionBoe": "20251219T112117Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20071201",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2007/11/23/1545",
+      "indiceScript": "leyes/BOE-A-2007-20556/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 37,
+      "totalBloques": 6,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 37,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2007-20556 (vigencia 2007-12-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. El Sistema Cartográfico Nacional.",
+          "nota": "Ref. BOE-A-2007-20556 (vigencia 2007-12-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito subjetivo de aplicación.",
+          "nota": "Ref. BOE-A-2007-20556 (vigencia 2007-12-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Contenido, elaboración y difusión.",
+          "nota": "Ref. BOE-A-2007-20556 (vigencia 2007-12-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Clasificación de la cartografía oficial.",
+          "nota": "Ref. BOE-A-2007-20556 (vigencia 2007-12-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Competencias de producción cartográfica.",
+          "nota": "Ref. BOE-A-2007-20556 (vigencia 2007-12-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Competencias de la Administración General del Estado.",
+          "nota": "Ref. BOE-A-2007-20556 (vigencia 2007-12-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. El Plan Cartográfico Nacional.",
+          "nota": "Ref. BOE-A-2007-20556 (vigencia 2007-12-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Estructura del Plan Cartográfico Nacional.",
+          "nota": "Ref. BOE-A-2007-20556 (vigencia 2007-12-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Programas operativos anuales.",
+          "nota": "Ref. BOE-A-2007-20556 (vigencia 2007-12-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Planes y programas de producción cartográfica de las Administraciones Autonómicas y Locales.",
+          "nota": "Ref. BOE-A-2007-20556 (vigencia 2007-12-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Producción cartográfica oficial no planificada.",
+          "nota": "Ref. BOE-A-2007-20556 (vigencia 2007-12-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Normalización de criterios de producción cartográfica.",
+          "nota": "Ref. BOE-A-2007-20556 (vigencia 2007-12-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Difusión pública de la información cartográfica.",
+          "nota": "Ref. BOE-A-2007-20556 (vigencia 2007-12-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. El Registro Central de Cartografía.",
+          "nota": "Ref. BOE-A-2007-20556 (vigencia 2007-12-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Acceso al Registro.",
+          "nota": "Ref. BOE-A-2007-20556 (vigencia 2007-12-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Cartografía inscribible.",
+          "nota": "Ref. BOE-A-2007-20556 (vigencia 2007-12-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Procedimiento de inscripción de la cartografía oficial.",
+          "nota": "Ref. BOE-A-2007-20556 (vigencia 2007-12-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Efectos de la inscripción.",
+          "nota": "Ref. BOE-A-2007-20556 (vigencia 2007-12-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Delimitaciones territoriales.",
+          "nota": "Ref. BOE-A-2007-20556 (vigencia 2007-12-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Organización de la información sobre Delimitaciones Territoriales.",
+          "nota": "Ref. BOE-A-2007-20556 (vigencia 2007-12-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Procedimiento de inscripción de las Delimitaciones Territoriales.",
+          "nota": "Ref. BOE-A-2007-20556 (vigencia 2007-12-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Nomenclátor Geográfico Nacional.",
+          "nota": "Ref. BOE-A-2007-20556 (vigencia 2007-12-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Nomenclátor Geográfico Básico de España.",
+          "nota": "Ref. BOE-A-2007-20556 (vigencia 2007-12-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Inscripción de las denominaciones oficiales.",
+          "nota": "Ref. BOE-A-2007-20556 (vigencia 2007-12-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1545/2007"
+      ]
+    },
+    "BOE-A-2007-20274": {
+      "idBoe": "BOE-A-2007-20274",
+      "titulo": "Real Decreto 1493/2007, de 12 de noviembre, por el que se aprueban las normas reguladoras de la concesión directa de ayudas destinadas a atender las situaciones de extraordinaria necesidad de los españoles retornados.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20071112",
+      "fechaPublicacion": "20071126",
+      "fechaActualizacionBoe": "20251219T112115Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20071127",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2007/11/12/1493",
+      "indiceScript": "leyes/BOE-A-2007-20274/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 13,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 13,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2007-20274 (vigencia 2007-11-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Normativa aplicable y procedimiento de concesión.",
+          "nota": "Ref. BOE-A-2007-20274 (vigencia 2007-11-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Beneficiarios.",
+          "nota": "Ref. BOE-A-2007-20274 (vigencia 2007-11-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Criterios para la concesión de las ayudas.",
+          "nota": "Ref. BOE-A-2007-20274 (vigencia 2007-11-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Necesidades y gastos subvencionables.",
+          "nota": "Ref. BOE-A-2007-20274 (vigencia 2007-11-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Modalidad y cuantía de la ayuda.",
+          "nota": "Ref. BOE-A-2007-20274 (vigencia 2007-11-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Financiación.",
+          "nota": "Ref. BOE-A-2007-20274 (vigencia 2007-11-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Solicitudes.",
+          "nota": "Ref. BOE-A-2007-20274 (vigencia 2007-11-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Instrucción del procedimiento.",
+          "nota": "Ref. BOE-A-2007-20274 (vigencia 2007-11-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Resolución.",
+          "nota": "Ref. BOE-A-2007-20274 (vigencia 2007-11-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Pago de las ayudas y régimen de justificación.",
+          "nota": "Redactado conforme a la corrección de errores publicada en el BOE núm. 119, de 16 de mayo de 2008. Ref. BOE-A-2008-8611.",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Obligaciones de los beneficiarios y reintegro.",
+          "nota": "Ref. BOE-A-2007-20274 (vigencia 2007-11-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Régimen de responsabilidad y sancionador.",
+          "nota": "Ref. BOE-A-2007-20274 (vigencia 2007-11-27)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1493/2007"
+      ]
+    },
+    "BOE-A-2007-19966": {
+      "idBoe": "BOE-A-2007-19966",
+      "titulo": "Real Decreto 1515/2007, de 16 de noviembre, por el que se aprueba el Plan General de Contabilidad de Pequeñas y Medianas Empresas y los criterios contables específicos para microempresas.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20071116",
+      "fechaPublicacion": "20071121",
+      "fechaActualizacionBoe": "20251219T112113Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20080101",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2007/11/16/1515",
+      "indiceScript": "leyes/BOE-A-2007-19966/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 5,
+      "totalBloques": 1,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 5,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Aprobación del Plan General de Contabilidad de Pequeñas y Medianas Empresas.",
+          "nota": "Ref. BOE-A-2007-19966 (vigencia 2008-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación del Plan General de Contabilidad de Pequeñas y Medianas Empresas.",
+          "nota": "Se modifican los apartados 1 y 2 por el art. 2.1 del Real Decreto 602/2016, de 2 de diciembre. Ref. BOE-A-2016-11954#as.",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Aplicación del Plan General de Contabilidad de Pequeñas y Medianas Empresas.",
+          "nota": "Ref. BOE-A-2007-19966 (vigencia 2008-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Criterios específicos aplicables por microempresas.",
+          "nota": "Ref. BOE-A-2007-19966 (vigencia 2008-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Entidades no mercantiles.",
+          "nota": "Ref. BOE-A-2007-19966 (vigencia 2008-01-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1515/2007"
+      ]
+    },
+    "BOE-A-2007-19968": {
+      "idBoe": "BOE-A-2007-19968",
+      "titulo": "Real Decreto 1494/2007, de 12 de noviembre, por el que se aprueba el Reglamento sobre las condiciones básicas para el acceso de las personas con discapacidad a las tecnologías, productos y servicios relacionados con la sociedad de la información y medios de comunicación social.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20071112",
+      "fechaPublicacion": "20071121",
+      "fechaActualizacionBoe": "20251219T112113Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20071122",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2007/11/12/1494",
+      "indiceScript": "leyes/BOE-A-2007-19968/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 13,
+      "totalBloques": 5,
+      "articulosConHistorial": 4,
+      "modificadosUltimaPasada": 13,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-aprobacion-del-reglamento",
+          "titulo": "Artículo único. Aprobación del Reglamento.",
+          "nota": "Ref. BOE-A-2007-19968 (vigencia 2007-11-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto del reglamento.",
+          "nota": "Ref. BOE-A-2007-19968 (vigencia 2007-11-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2007-19968 (vigencia 2007-11-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Condiciones básicas de accesibilidad a los servicios de atención al cliente y al contenido de los contratos, facturas y demás información exigida.",
+          "nota": "Ref. BOE-A-2007-19968 (vigencia 2007-11-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Condiciones básicas de accesibilidad al servicio de telefonía móvil.",
+          "nota": "Ref. BOE-A-2007-19968 (vigencia 2007-11-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Criterios de accesibilidad aplicables a las páginas de internet de las administraciones públicas o con financiación pública.",
+          "nota": "Se deroga por la disposición derogatoria única del Real Decreto 1112/2018, de 7 de septiembre. Ref. BOE-A-2018-12699#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Criterios de accesibilidad a otras páginas de internet.",
+          "nota": "Se deroga por la disposición derogatoria única del Real Decreto 1112/2018, de 7 de septiembre. Ref. BOE-A-2018-12699#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Sistema de certificación de páginas de internet.",
+          "nota": "Se deroga por la disposición derogatoria única del Real Decreto 1112/2018, de 7 de septiembre. Ref. BOE-A-2018-12699#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Condiciones básicas de accesibilidad a los equipos informáticos y a los programas de ordenador.",
+          "nota": "Ref. BOE-A-2007-19968 (vigencia 2007-11-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Condiciones básicas de accesibilidad en servicios y productos de confianza.",
+          "nota": "Se modifica por la disposición final 1 del Real Decreto 1112/2018, de 7 de septiembre. Ref. BOE-A-2018-12699#df",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Condiciones básicas de accesibilidad a los contenidos de la televisión.",
+          "nota": "Ref. BOE-A-2007-19968 (vigencia 2007-11-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Condiciones básicas de accesibilidad a la televisión digital.",
+          "nota": "Ref. BOE-A-2007-19968 (vigencia 2007-11-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Condiciones básicas de accesibilidad de la publicidad institucional en soporte audiovisual.",
+          "nota": "Ref. BOE-A-2007-19968 (vigencia 2007-11-22)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1494/2007"
       ]
     }
   }

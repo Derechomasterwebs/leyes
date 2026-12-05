@@ -15983,6 +15983,48 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines del Museo Nacional de Escultura."
+    ],
+    [
+      "BOE-A-2007-21493",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2007-21493",
+      "title2",
+      "art-20",
+      "Artículo 20. Diversificación Económica."
+    ],
+    [
+      "BOE-A-2007-21493",
+      "title2",
+      "art-23",
+      "Artículo 23. Infraestructuras, equipamientos y servicio"
+    ],
+    [
+      "BOE-A-2007-21493",
+      "title2",
+      "art-24",
+      "Artículo 24. Energías renovables."
+    ],
+    [
+      "BOE-A-2007-21493",
+      "title2",
+      "art-26",
+      "Artículo 26. Tecnologías de la información y la comunic"
+    ],
+    [
+      "BOE-A-2007-21493",
+      "title2",
+      "art-27",
+      "Artículo 27. Seguridad ciudadana."
+    ],
+    [
+      "BOE-A-2007-21493",
+      "title2",
+      "art-32",
+      "Artículo 32. Protección social."
     ]
   ],
   "porten": [
@@ -16057,6 +16099,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-23",
       "Artículo 23. La zona de conservación y de custodia de o"
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title3",
+      "art-9",
+      "Artículo 9. Obligaciones de los patrones de las embarca"
     ]
   ],
   "posterior": [
@@ -38089,6 +38137,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
       "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2008-747",
+      "title6",
+      "art-16",
+      "Artículo 16. Tramitación."
+    ],
+    [
+      "BOE-A-2008-747",
+      "title6",
+      "art-17",
+      "Artículo 17. Resolución."
     ]
   ],
   "posibilitan": [
@@ -42953,6 +43013,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-1",
       "Artículo 1. Bonificación en la cotización empresarial a"
+    ],
+    [
+      "BOE-A-2007-21493",
+      "title2",
+      "art-29",
+      "Artículo 29. Cultura."
     ]
   ],
   "posiciones": [
@@ -45931,6 +45997,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title6",
       "art-93",
       "Artículo 93. Tasas en materia de Telecomunicaciones."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-75",
+      "Artículo 75. Cuantificación de la tasa por reserva del "
     ]
   ],
   "portados": [
@@ -50583,6 +50655,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-4",
       "Artículo 4. Composición."
+    ],
+    [
+      "BOE-A-2007-21489",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-1986-de-13-",
+      "Artículo único. Modificación de la Ley Orgánica 2/1986,"
     ]
   ],
   "pobreza": [
@@ -51429,6 +51507,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-13",
       "Artículo 13. Estructura y contenido del manual del aero"
+    ],
+    [
+      "BOE-A-2007-21493",
+      "title2",
+      "art-10",
+      "Artículo 10. Delimitación y calificación de zonas rural"
     ]
   ],
   "poblaciones": [
@@ -54959,6 +55043,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificación del Reglamento del Dominio Púb"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-93",
+      "Artículo 93. Participación de los municipios en los tri"
     ]
   ],
   "ponerse": [
@@ -58549,6 +58639,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-3",
       "Artículo 3. Responsabilidades de los operadores de expl"
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title2",
+      "art-7",
+      "Artículo 7. Informes y propuestas."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title5",
+      "art-58",
+      "Artículo 58. Reembolsos del Estado al Instituto de Créd"
     ]
   ],
   "ponderarse": [
@@ -59929,6 +60031,30 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-4",
       "Artículo 4. Determinación y acreditación de los ingreso"
+    ],
+    [
+      "BOE-A-2008-5159",
+      "title3",
+      "art-7",
+      "Artículo 7. Propuesta de nivel de retribución de refere"
+    ],
+    [
+      "BOE-A-2008-2251",
+      "title3",
+      "art-10",
+      "Artículo 10. Tope máximo."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-75",
+      "Artículo 75. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-93",
+      "Artículo 93. Participación de los municipios en los tri"
     ]
   ],
   "poliza": [
@@ -66383,6 +66509,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-14",
       "Artículo 14. Consideraciones sobre la justificación de "
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-93",
+      "Artículo 93. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-106",
+      "Artículo 106. Subvenciones a las Entidades locales por "
     ]
   ],
   "pormenorizado": [
@@ -68343,6 +68481,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-2",
       "Artículo 2. Autoridad competente."
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title5",
+      "art-28",
+      "Artículo 28. Competencias."
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title5",
+      "art-29",
+      "Artículo 29. Infraestructura de Datos Espaciales de Esp"
     ]
   ],
   "ponerla": [
@@ -71035,6 +71185,54 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "articulo-sexto-modificacion-de-la-ley-20-1991-de-7-de-junio-",
       "Artículo sexto. Modificación de la Ley 20/1991, de 7 de"
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title2",
+      "art-4",
+      "Artículo 4. Prohibiciones."
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title2",
+      "art-5",
+      "Artículo 5. Obligaciones derivadas de la puesta en el m"
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title4",
+      "art-10",
+      "Artículo 10. Recogida de los residuos de pilas y acumul"
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title5",
+      "art-14",
+      "Artículo 14. Financiación de la recogida y gestión de l"
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title6",
+      "art-15",
+      "Artículo 15. Objetivos ecológicos de recogida."
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title6",
+      "art-16",
+      "Artículo 16. Marcado e identificación de pilas, acumula"
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title6",
+      "art-19",
+      "Artículo 19. Información a los consumidores."
     ]
   ],
   "portes": [
@@ -73257,6 +73455,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-33",
       "Artículo 33. Requisitos relativos a las instalaciones d"
+    ],
+    [
+      "BOE-A-2008-646",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "policial": [
@@ -75081,6 +75285,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title11",
       "art-36",
       "Artículo 36. Patrocinio de reuniones científicas."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-70",
+      "Artículo 70. Impuesto sobre Bienes Inmuebles."
     ]
   ],
   "potenciarse": [
@@ -75483,6 +75693,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title9",
       "art-20",
       "Artículo 20. Plataformas de validación de certificados "
+    ],
+    [
+      "BOE-A-2008-1",
+      "title1",
+      "art-3",
+      "Artículo 3. Colecciones y accesibilidad a las bibliotec"
     ]
   ],
   "potencialmente": [
@@ -76627,6 +76843,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-4",
       "Artículo 4. Determinación de los puestos de trabajo."
+    ],
+    [
+      "BOE-A-2008-1180",
+      "title3",
+      "art-14",
+      "Artículo 14. De los Vocales."
     ]
   ],
   "posesionarse": [
@@ -79839,6 +80061,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title2",
+      "art-17",
+      "Artículo 17. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2007-21493",
+      "title2",
+      "art-28",
+      "Artículo 28. Educación."
     ]
   ],
   "potenciando": [
@@ -80039,6 +80273,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2008-2",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones del Consejo de Cooperación Biblio"
+    ],
+    [
+      "BOE-A-2007-21493",
+      "title2",
+      "art-24",
+      "Artículo 24. Energías renovables."
     ]
   ],
   "postura": [
@@ -80563,6 +80809,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-4",
       "Artículo 4. Criterios de planificación en el medio mari"
+    ],
+    [
+      "BOE-A-2007-21493",
+      "title2",
+      "art-12",
+      "Artículo 12. Directrices Estratégicas Territoriales de "
     ]
   ],
   "poseidos": [
@@ -81173,6 +81425,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-23",
       "Artículo 23. Activos de cobertura admisibles para las c"
+    ],
+    [
+      "BOE-A-2007-21086",
+      "title2",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 2/1981, de 25 de mar"
     ]
   ],
   "pontificios": [
@@ -82573,6 +82831,24 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-26",
       "Artículo 26. Evaluaciones y proceso selectivo para el a"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-90",
+      "Artículo 90. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-93",
+      "Artículo 93. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-98",
+      "Artículo 98. Cesión de la recaudación líquida por Impue"
     ]
   ],
   "porosas": [
@@ -84409,6 +84685,42 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-104",
       "Artículo 104. Carga y recarga de cartuchería por partic"
+    ],
+    [
+      "BOE-A-2008-2486",
+      "title1",
+      "art-5",
+      "Artículo 5. Obligaciones del poseedor de residuos de co"
+    ],
+    [
+      "BOE-A-2008-2486",
+      "title1",
+      "art-9",
+      "Artículo 9. Actividades de valorización de residuos de "
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title3",
+      "art-6",
+      "Artículo 6. Sistemas públicos de gestión."
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title4",
+      "art-10",
+      "Artículo 10. Recogida de los residuos de pilas y acumul"
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title4",
+      "art-11",
+      "Artículo 11. Recogida de los residuos de pilas y acumul"
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title6",
+      "art-21",
+      "Artículo 21. Obligaciones de los usuarios finales y pos"
     ]
   ],
   "postores": [
@@ -86363,6 +86675,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2007-21493",
+      "title2",
+      "art-22",
+      "Artículo 22. Creación y mantenimiento del empleo."
     ]
   ],
   "postcombustion": [
@@ -87253,6 +87571,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title6",
       "art-129",
       "Artículo 129. Establecimientos temporales."
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "postautorizacion": [
@@ -92383,6 +92707,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title6",
       "art-93",
       "Artículo 93. Tasas en materia de Telecomunicaciones."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-75",
+      "Artículo 75. Cuantificación de la tasa por reserva del "
     ]
   ],
   "pozuelo": [
@@ -92463,6 +92793,24 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-11",
       "Artículo 11. Aportaciones."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title2",
+      "art-5",
+      "Artículo 5. Nacionalidad de las obras cinematográficas "
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title3",
+      "art-24",
+      "Artículo 24. Criterios generales."
     ]
   ],
   "porta": [
@@ -94303,6 +94651,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title2",
+      "art-9",
+      "Artículo 9. Publicidad de la calificación de las pelícu"
     ]
   ],
   "postproduccion": [
@@ -95485,6 +95839,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-12",
       "Artículo 12. Garantía y servicio postventa."
+    ],
+    [
+      "BOE-A-2008-646",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
     ]
   ],
   "pollos": [
@@ -95737,6 +96097,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-54-2007-de-28-de-dic",
       "Artículo tercero. Modificación de la Ley 54/2007, de 28"
+    ],
+    [
+      "BOE-A-2007-22438",
+      "title1",
+      "art-11",
+      "Artículo 11. Obligaciones preadoptivas y postadoptivas "
     ]
   ],
   "postadoptivo": [
@@ -95757,6 +96123,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-54-2007-de-28-de-dic",
       "Artículo tercero. Modificación de la Ley 54/2007, de 28"
+    ],
+    [
+      "BOE-A-2007-22438",
+      "title1",
+      "art-5",
+      "Artículo 5. Intervención de las Entidades Públicas."
+    ],
+    [
+      "BOE-A-2007-22438",
+      "title1",
+      "art-11",
+      "Artículo 11. Obligaciones preadoptivas y postadoptivas "
     ]
   ],
   "pomatomidae": [
@@ -96551,6 +96929,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-54-2007-de-28-de-dic",
       "Artículo tercero. Modificación de la Ley 54/2007, de 28"
+    ],
+    [
+      "BOE-A-2007-22438",
+      "title1",
+      "art-6",
+      "Artículo 6. La actividad de intermediación en la adopci"
+    ],
+    [
+      "BOE-A-2007-22438",
+      "title1",
+      "art-11",
+      "Artículo 11. Obligaciones preadoptivas y postadoptivas "
     ]
   ],
   "posgraduados": [
@@ -96633,6 +97023,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2008-5269",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "potpa": [
@@ -96679,6 +97075,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title7",
       "art-25",
       "Artículo 25. Criterios para la determinación de los pag"
+    ],
+    [
+      "BOE-A-2008-5159",
+      "title4",
+      "art-9",
+      "Artículo 9. Extensión de las redes de distribución."
     ]
   ],
   "policlorobifenilos": [

@@ -2669,6 +2669,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title4",
       "art-31",
       "Artículo 31. Documentación."
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title5",
+      "art-14",
+      "Artículo 14. Financiación de la recogida y gestión de l"
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title3",
+      "art-30",
+      "Artículo 30. Ayudas para la conservación del patrimonio"
     ]
   ],
   "duplicidad": [
@@ -2989,6 +3001,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-10",
       "Artículo 10. Identificación de los recursos naturales y"
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title1",
+      "art-2",
+      "Artículo 2. El Sistema Cartográfico Nacional."
     ]
   ],
   "duplicidades": [
@@ -5489,6 +5507,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-14",
       "Artículo 14. Disposiciones específicas para los contrat"
+    ],
+    [
+      "BOE-A-2007-21086",
+      "title2",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 2/1981, de 25 de mar"
     ]
   ],
   "duplicados": [
@@ -11857,6 +11881,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title3",
+      "art-11",
+      "Artículo 11. Planes y programas de producción cartográf"
     ]
   ],
   "duros": [

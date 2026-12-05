@@ -2221,6 +2221,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-6",
       "Artículo 6. Ceremonial en buques de la Armada."
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title3",
+      "art-9",
+      "Artículo 9. Obligaciones de los patrones de las embarca"
     ]
   ],
   "atribuido": [
@@ -11483,6 +11489,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-6",
       "Artículo 6. Itinerario de inserción sociolaboral realiz"
+    ],
+    [
+      "BOE-A-2007-21493",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "atribucion": [
@@ -16445,6 +16457,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "articulo-unico-creacion-de-la-oficina-del-fondo-de-cooperaci",
       "Artículo único. Creación de la Oficina del Fondo de Coo"
+    ],
+    [
+      "BOE-A-2008-1180",
+      "title3",
+      "art-14",
+      "Artículo 14. De los Vocales."
     ]
   ],
   "atendera": [
@@ -22823,6 +22841,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-34",
+      "Artículo 34. Propuesta de resolución e informe."
     ]
   ],
   "atribuible": [
@@ -23425,6 +23449,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-93",
+      "Artículo 93. Participación de los municipios en los tri"
     ]
   ],
   "atribuyera": [
@@ -23873,6 +23903,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-20",
       "Artículo 20. Informe de maternidad."
+    ],
+    [
+      "BOE-A-2008-747",
+      "title6",
+      "art-13",
+      "Artículo 13. Procedimiento a seguir para el inicio de l"
+    ],
+    [
+      "BOE-A-2007-20910",
+      "title1",
+      "art-2",
+      "Artículo 2. Incapacidad permanente."
     ]
   ],
   "atraido": [
@@ -24219,6 +24261,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-2",
       "Artículo 2. Financiación del Fondo para la Adquisición "
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title1",
+      "art-13",
+      "Artículo 13. Imputaciones de crédito."
     ]
   ],
   "atribuyendola": [
@@ -25995,6 +26043,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-15",
       "Artículo 15. Correspondencia de los módulos profesional"
+    ],
+    [
+      "BOE-A-2008-750",
+      "title4",
+      "art-15",
+      "Artículo 15. Convalidaciones y exenciones."
     ]
   ],
   "atribuyese": [
@@ -26071,6 +26125,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-12",
       "Artículo 12. Competencias."
+    ],
+    [
+      "BOE-A-2007-21086",
+      "title3",
+      "art-4",
+      "Artículo 4. Régimen sancionador."
     ]
   ],
   "atravesar": [
@@ -26211,6 +26271,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title10",
       "art-179",
       "Artículo 179. Normas generales."
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title5",
+      "art-15",
+      "Artículo 15. Disposiciones especiales para las pruebas "
+    ],
+    [
+      "BOE-A-2008-516",
+      "title1",
+      "art-4",
+      "Artículo 4. Medidas generales de protección."
     ]
   ],
   "atenderan": [
@@ -27041,6 +27113,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-44",
       "Artículo 44. Fondo de compensación de daños medioambien"
+    ],
+    [
+      "BOE-A-2007-21086",
+      "title2",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 2/1981, de 25 de mar"
     ]
   ],
   "atribuyendoles": [
@@ -27721,6 +27799,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-15",
       "Artículo 15. Correspondencia de los módulos profesional"
+    ],
+    [
+      "BOE-A-2008-750",
+      "title4",
+      "art-15",
+      "Artículo 15. Convalidaciones y exenciones."
     ]
   ],
   "atenuando": [
@@ -29073,6 +29157,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-30",
       "Artículo 30. Gestión de las viviendas protegidas en arr"
+    ],
+    [
+      "BOE-A-2007-21086",
+      "title6",
+      "art-12",
+      "Artículo 12. Modificación de la Ley 2/1981, de 25 de ma"
     ]
   ],
   "atentar": [
@@ -29991,6 +30081,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
       "Artículo único. Modificación del texto articulado de la"
+    ],
+    [
+      "BOE-A-2007-20910",
+      "title1",
+      "art-2",
+      "Artículo 2. Incapacidad permanente."
     ]
   ],
   "atracciones": [
@@ -31079,6 +31175,72 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-3",
       "Artículo 3. Programa específico para la dinamización in"
+    ],
+    [
+      "BOE-A-2008-4482",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2008-4483",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2008-4477",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2008-4479",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2008-4480",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2008-4481",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2008-4473",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2008-4474",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2008-4475",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2008-4476",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2008-4478",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
     ]
   ],
   "atraer": [
@@ -31237,6 +31399,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2008-646",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "atenuacion": [
@@ -31715,6 +31883,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-5",
       "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title3",
+      "art-5",
+      "Artículo 5. Clasificación de la cartografía oficial."
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title4",
+      "art-18",
+      "Artículo 18. Procedimiento de inscripción de la cartogr"
     ]
   ],
   "atendiendose": [
@@ -32509,6 +32689,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-20",
       "Artículo 20. Servicios de emergencia aeronáuticos."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-79",
+      "Artículo 79. Tasa de aterrizaje."
     ]
   ],
   "atacar": [
@@ -34199,6 +34385,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title6",
       "art-93",
       "Artículo 93. Tasas en materia de Telecomunicaciones."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-75",
+      "Artículo 75. Cuantificación de la tasa por reserva del "
     ]
   ],
   "atentara": [
@@ -34251,6 +34443,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-20",
       "Artículo 20. De otras formas de cooperación con la Cort"
+    ],
+    [
+      "BOE-A-2007-20274",
+      "title1",
+      "art-3",
+      "Artículo 3. Beneficiarios."
     ]
   ],
   "atipicos": [
@@ -34397,6 +34595,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-6",
       "Artículo 6. Aportación a realizar por los prestadores d"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title3",
+      "art-34",
+      "Artículo 34. Prohibición de ingresos atípicos."
     ]
   ],
   "atentados": [
@@ -34723,6 +34927,24 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-43",
       "Artículo 43. Pensiones no revalorizables."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title4",
+      "art-42",
+      "Artículo 42. Limitación del señalamiento inicial de las"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title4",
+      "art-44",
+      "Artículo 44. Pensiones no revalorizables durante el año"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title4",
+      "art-45",
+      "Artículo 45. Limitación del importe de la revalorizació"
     ]
   ],
   "atractivos": [
@@ -37465,6 +37687,14 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-6",
       "Artículo 6. Medidas de prevención contra la electrocuci"
+    ]
+  ],
+  "atraerlos": [
+    [
+      "BOE-A-2008-516",
+      "title1",
+      "art-4",
+      "Artículo 4. Medidas generales de protección."
     ]
   ]
 };

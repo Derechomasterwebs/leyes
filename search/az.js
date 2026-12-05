@@ -761,6 +761,12 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title1",
       "art-10",
       "Artículo 10. Modalidades en el control estadístico de l"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-74",
+      "Artículo 74. Tasas."
     ]
   ],
   "azucares": [

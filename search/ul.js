@@ -6777,6 +6777,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title7",
       "art-131",
       "Artículo 131. Fondos de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title3",
+      "art-25",
+      "Artículo 25. Ayudas selectivas para la producción de la"
     ]
   ],
   "ultrarrapida": [
@@ -6987,6 +6993,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-38-1992-de-28-de-dic",
       "Artículo tercero. Modificación de la Ley 38/1992, de 28"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title5",
+      "art-54",
+      "Artículo 54. Importe de los avales del Estado."
     ]
   ],
   "ultimara": [
@@ -7293,6 +7305,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title3",
       "art-9",
       "Artículo 9. Declaraciones especiales."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-82",
+      "Artículo 82. Tasa por prestación de servicios y realiza"
     ]
   ],
   "ulldecona": [

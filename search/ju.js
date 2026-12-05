@@ -24583,6 +24583,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-9",
       "Artículo 9. Condiciones y requisitos de las telepromoci"
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title5",
+      "art-30",
+      "Artículo 30. Servicios de información geográfica."
     ]
   ],
   "justifican": [
@@ -26725,6 +26731,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-17",
       "Artículo 17. Derecho preferente a localidad o ámbito te"
+    ],
+    [
+      "BOE-A-2007-20910",
+      "title1",
+      "art-4",
+      "Artículo 4. Jubilación parcial."
     ]
   ],
   "justifique": [
@@ -34501,6 +34513,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2008-750",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "justificados": [
@@ -38225,6 +38243,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-13",
       "Artículo 13. Académicos Correspondientes."
+    ],
+    [
+      "BOE-A-2008-2389",
+      "title5",
+      "art-26",
+      "Artículo 26. Correcciones."
     ]
   ],
   "juvenil": [
@@ -43259,6 +43283,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-22",
       "Artículo 22. Canje de los permisos de conducción por su"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-110",
+      "Artículo 110. Normas de gestión presupuestaria de deter"
     ]
   ],
   "justificandose": [
@@ -46885,6 +46915,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-18",
       "Artículo 18. Requisitos para el reconocimiento."
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title5",
+      "art-30",
+      "Artículo 30. Servicios de información geográfica."
     ]
   ],
   "justificaciones": [
@@ -51231,6 +51267,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-7",
       "Artículo 7. El Pleno."
+    ],
+    [
+      "BOE-A-2008-747",
+      "title6",
+      "art-17",
+      "Artículo 17. Resolución."
     ]
   ],
   "jurados": [

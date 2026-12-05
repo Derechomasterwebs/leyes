@@ -951,6 +951,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-16",
       "Artículo 16. Significatividad del daño por referencia a"
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title3",
+      "art-5",
+      "Artículo 5. Clasificación de la cartografía oficial."
     ]
   ],
   "artefacto": [
@@ -1761,6 +1767,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-11",
       "Artículo 11. Clasificación."
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title6",
+      "art-33",
+      "Artículo 33. Funciones del Pleno."
     ]
   ],
   "areas": [
@@ -5629,6 +5641,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-7",
       "Artículo 7. Patronato. Composición."
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title3",
+      "art-5",
+      "Artículo 5. Clasificación de la cartografía oficial."
     ]
   ],
   "artefactos": [
@@ -6111,6 +6129,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title3",
+      "art-7",
+      "Artículo 7. Obligaciones de la entidad organizadora."
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title3",
+      "art-8",
+      "Artículo 8. Obligaciones del coordinador de seguridad."
     ]
   ],
   "arqueo": [
@@ -9989,6 +10019,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-7",
       "Artículo 7. Programa formativo específico para favorece"
+    ],
+    [
+      "BOE-A-2007-21493",
+      "title2",
+      "art-4",
+      "Artículo 4. Disposición general."
     ]
   ],
   "articula": [
@@ -10147,6 +10183,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-3",
       "Artículo 3. Órganos rectores."
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title3",
+      "art-10",
+      "Artículo 10. Programas operativos anuales."
     ]
   ],
   "articule": [
@@ -13049,6 +13091,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-14",
       "Artículo 14. Distribución del caudal hereditario."
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title4",
+      "art-11",
+      "Artículo 11. Recogida de los residuos de pilas y acumul"
     ]
   ],
   "arbitral": [
@@ -16725,6 +16773,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines del Museo Nacional de Escultura."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title2",
+      "art-5",
+      "Artículo 5. Nacionalidad de las obras cinematográficas "
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title8",
+      "art-122",
+      "Artículo 122. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "artes": [
@@ -19825,6 +19891,30 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2008-747",
+      "title4",
+      "art-4",
+      "Artículo 4. Composición de la Junta Arbitral."
+    ],
+    [
+      "BOE-A-2008-747",
+      "title4",
+      "art-5",
+      "Artículo 5. Nombramiento, cese y retribución de los árb"
+    ],
+    [
+      "BOE-A-2008-747",
+      "title4",
+      "art-6",
+      "Artículo 6. Competencias de los árbitros."
+    ],
+    [
+      "BOE-A-2008-747",
+      "title6",
+      "art-17",
+      "Artículo 17. Resolución."
     ]
   ],
   "arbitro": [
@@ -20037,6 +20127,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-60-2003-de-23-de-dicie",
       "Artículo único. Modificación de la Ley 60/2003, de 23 d"
+    ],
+    [
+      "BOE-A-2008-747",
+      "title4",
+      "art-5",
+      "Artículo 5. Nombramiento, cese y retribución de los árb"
+    ],
+    [
+      "BOE-A-2008-747",
+      "title6",
+      "art-16",
+      "Artículo 16. Tramitación."
+    ],
+    [
+      "BOE-A-2008-747",
+      "title6",
+      "art-17",
+      "Artículo 17. Resolución."
     ]
   ],
   "articularse": [
@@ -20911,6 +21019,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title2",
+      "art-17",
+      "Artículo 17. Módulo económico de distribución de fondos"
     ]
   ],
   "arancel": [
@@ -23475,6 +23589,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-22",
       "Artículo 22. Supervisión y control de las estaciones IT"
+    ],
+    [
+      "BOE-A-2007-21493",
+      "title2",
+      "art-29",
+      "Artículo 29. Cultura."
+    ],
+    [
+      "BOE-A-2007-21493",
+      "title2",
+      "art-33",
+      "Artículo 33. Urbanismo y vivienda."
     ]
   ],
   "armonizacion": [
@@ -26587,6 +26713,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-3",
       "Artículo 3. El Sistema Español de Archivos."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title4",
+      "art-39",
+      "Artículo 39. Determinación inicial de las pensiones del"
     ]
   ],
   "arrendatario": [
@@ -27895,6 +28027,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-5",
       "Artículo 5. Medidas para agilizar y simplificar la cons"
+    ],
+    [
+      "BOE-A-2007-21086",
+      "title5",
+      "art-10",
+      "Artículo 10. Cálculo de los costes arancelarios."
     ]
   ],
   "arbitrarse": [
@@ -29223,6 +29361,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-2",
       "Artículo 2. Competencias administrativas."
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title6",
+      "art-15",
+      "Artículo 15. Objetivos ecológicos de recogida."
     ]
   ],
   "armonizada": [
@@ -33089,6 +33233,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title8",
       "art-135",
       "Artículo 135. Composición."
+    ],
+    [
+      "BOE-A-2007-21493",
+      "title2",
+      "art-33",
+      "Artículo 33. Urbanismo y vivienda."
     ]
   ],
   "art": [
@@ -39895,6 +40045,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-12",
       "Artículo 12. Los Consejos Artísticos."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title3",
+      "art-28",
+      "Artículo 28. Ayudas para la distribución de películas."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title3",
+      "art-31",
+      "Artículo 31. Ayudas para la participación en festivales"
     ]
   ],
   "arroz": [
@@ -41077,6 +41239,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
       "Artículo único. Modificación del texto articulado de la"
+    ],
+    [
+      "BOE-A-2007-19966",
+      "title1",
+      "art-4",
+      "Artículo 4. Criterios específicos aplicables por microe"
     ]
   ],
   "armarios": [
@@ -41649,6 +41817,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title8",
       "art-132",
       "Artículo 132. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title8",
+      "art-122",
+      "Artículo 122. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "arancelarios": [
@@ -42053,6 +42227,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-11",
       "Artículo 11. Competencias de los cursos de formación pa"
+    ],
+    [
+      "BOE-A-2007-21086",
+      "title5",
+      "art-10",
+      "Artículo 10. Cálculo de los costes arancelarios."
     ]
   ],
   "archivada": [
@@ -42791,6 +42971,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-11",
       "Artículo 11. Obligaciones que entraña la autorización."
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-27",
+      "Artículo 27. Acuerdo de no incoación y archivo de la de"
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-38",
+      "Artículo 38. Contenido de la resolución."
     ]
   ],
   "archivarse": [
@@ -47385,6 +47577,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-22",
       "Artículo 22. Aplicación de resultados."
+    ],
+    [
+      "BOE-A-2007-21086",
+      "title4",
+      "art-9",
+      "Artículo 9. Compensación por riesgo de tipo de interés."
     ]
   ],
   "arroyos": [
@@ -47817,6 +48015,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificación del Reglamento del Dominio Púb"
+    ],
+    [
+      "BOE-A-2008-2486",
+      "title1",
+      "art-8",
+      "Artículo 8. Actividades de valorización de residuos de "
     ]
   ],
   "arborea": [
@@ -49307,6 +49511,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-5",
       "Artículo 5. Condicionalidad."
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title4",
+      "art-46",
+      "Artículo 46. Reconocimiento de complementos para mínimo"
     ]
   ],
   "armonizara": [
@@ -50305,6 +50521,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title8",
       "art-14",
       "Artículo 14. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title3",
+      "art-5",
+      "Artículo 5. Clasificación de la cartografía oficial."
     ]
   ],
   "arrastrados": [
@@ -54191,6 +54413,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-16",
       "Artículo 16. Principios rectores de las políticas públi"
+    ],
+    [
+      "BOE-A-2008-1180",
+      "title2",
+      "art-6",
+      "Artículo 6. Funciones."
     ]
   ],
   "articuladas": [
@@ -54321,6 +54549,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title3",
+      "art-5",
+      "Artículo 5. Clasificación de la cartografía oficial."
     ]
   ],
   "arraigadas": [
@@ -56403,6 +56637,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-1",
       "Artículo 1. Cobertura de la responsabilidad civil nacid"
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title4",
+      "art-11",
+      "Artículo 11. Obligaciones de la entidad organizadora y "
     ]
   ],
   "argelia": [
@@ -57345,6 +57585,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-8",
       "Artículo 8. Contenido de los proyectos."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title4",
+      "art-40",
+      "Artículo 40. Determinación inicial y cuantía de las pen"
     ]
   ],
   "armazon": [
@@ -58301,6 +58547,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-3",
       "Artículo 3. Responsabilidades de los operadores de expl"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-117",
+      "Artículo 117. Garantía de financiación de los servicios"
     ]
   ],
   "arreglados": [
@@ -58539,6 +58791,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-7",
       "Artículo 7. Procedimiento de calificación efectuado por"
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title2",
+      "art-9",
+      "Artículo 9. Publicidad de la calificación de las pelícu"
     ]
   ],
   "arabe": [
@@ -59337,6 +59595,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
       "Artículo único. Modificación del texto articulado de la"
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title3",
+      "art-10",
+      "Artículo 10. Obligaciones de las personas embarcadas."
     ]
   ],
   "arbitrarias": [
@@ -62415,6 +62679,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-25",
       "Artículo 25. Sanciones."
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title3",
+      "art-9",
+      "Artículo 9. Obligaciones de los patrones de las embarca"
     ]
   ],
   "aromatizacion": [
@@ -64257,6 +64527,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-24",
       "Artículo 24. Infracciones."
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title3",
+      "art-9",
+      "Artículo 9. Obligaciones de los patrones de las embarca"
     ]
   ],
   "artico": [

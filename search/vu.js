@@ -289,6 +289,24 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title8",
       "art-84",
       "Artículo 84. Competencias sancionadoras."
+    ],
+    [
+      "BOE-A-2008-747",
+      "title6",
+      "art-13",
+      "Artículo 13. Procedimiento a seguir para el inicio de l"
+    ],
+    [
+      "BOE-A-2007-22438",
+      "title3",
+      "art-34",
+      "Artículo 34. Efectos legales en España de las decisione"
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title3",
+      "art-19",
+      "Artículo 19. Disposiciones generales."
     ]
   ],
   "vulnerar": [
@@ -4605,6 +4623,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-organica-6-1985-de-1",
       "Artículo tercero. Modificación de la Ley Orgánica 6/198"
+    ],
+    [
+      "BOE-A-2007-22438",
+      "title2",
+      "art-26",
+      "Artículo 26. Requisitos para la validez en España de ad"
     ]
   ],
   "vuelta": [
@@ -5105,6 +5129,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-20-1991-de-7-de-juni",
       "Artículo segundo. Modificación de la Ley 20/1991, de 7 "
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-106",
+      "Artículo 106. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2007-20274",
+      "title1",
+      "art-5",
+      "Artículo 5. Necesidades y gastos subvencionables."
     ]
   ],
   "vulnerabilidad": [
@@ -6305,6 +6341,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title3",
       "art-35",
       "Artículo 35. Descripción registral de las fincas que in"
+    ],
+    [
+      "BOE-A-2007-22438",
+      "title2",
+      "art-26",
+      "Artículo 26. Requisitos para la validez en España de ad"
     ]
   ],
   "vuelvan": [
@@ -7453,6 +7495,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title1",
       "art-6",
       "Artículo 6. Grupos de trabajo."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title3",
+      "art-19",
+      "Artículo 19. Disposiciones generales."
     ]
   ],
   "vulnerando": [

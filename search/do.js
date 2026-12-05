@@ -5987,6 +5987,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-6",
       "Artículo 6. Obligación de consolidar."
+    ],
+    [
+      "BOE-A-2008-5379",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2008-5379",
+      "title1",
+      "art-6",
+      "Artículo 6. Sujetos compradores."
+    ],
+    [
+      "BOE-A-2008-5379",
+      "title1",
+      "art-9",
+      "Artículo 9. Gestión de las subastas."
     ]
   ],
   "documentos": [
@@ -13933,6 +13951,30 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-2",
       "Artículo 2. Financiación del Fondo para la Adquisición "
+    ],
+    [
+      "BOE-A-2008-2389",
+      "title3",
+      "art-10",
+      "Artículo 10. Publicación de la edición electrónica."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title3",
+      "art-19",
+      "Artículo 19. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title3",
+      "art-36",
+      "Artículo 36. Fomento de la cinematografía y el audiovis"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title2",
+      "art-17",
+      "Artículo 17. Módulo económico de distribución de fondos"
     ]
   ],
   "dotaran": [
@@ -14313,6 +14355,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-13",
       "Artículo 13. Procedimiento de elaboración y aprobación "
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title3",
+      "art-9",
+      "Artículo 9. Sistema de depósito, devolución y retorno."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-118",
+      "Artículo 118. Transferencias a Comunidades Autónomas co"
     ]
   ],
   "doctorado": [
@@ -22055,6 +22109,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-3",
       "Artículo 3. Características."
+    ],
+    [
+      "BOE-A-2008-5379",
+      "title1",
+      "art-2",
+      "Artículo 2. Descripción de las emisiones primarias."
+    ],
+    [
+      "BOE-A-2008-2389",
+      "title1",
+      "art-4",
+      "Artículo 4. Características."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-81",
+      "Artículo 81. Tasa por prestación de servicios y utiliza"
     ]
   ],
   "domingo": [
@@ -23875,6 +23947,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-29",
       "Artículo 29. De la policía militar, naval o aérea."
+    ],
+    [
+      "BOE-A-2008-5269",
+      "title2",
+      "art-5",
+      "Artículo 5. Compatibilidad con otras instalaciones."
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title3",
+      "art-8",
+      "Artículo 8. Obligaciones del coordinador de seguridad."
     ]
   ],
   "dota": [
@@ -24159,6 +24243,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-11",
       "Articulo 11. Dotación y finalidad del Fondo."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-107",
+      "Artículo 107. Compensación a los Ayuntamientos de los b"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-114",
+      "Artículo 114. Fondo especial de financiación a favor de"
     ]
   ],
   "dotada": [
@@ -25545,6 +25641,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-2",
       "Artículo 2. Bonificación en las facturas domésticas."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title3",
+      "art-34",
+      "Artículo 34. Nuevas tecnologías."
     ]
   ],
   "doctrina": [
@@ -29217,6 +29319,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-6",
       "Artículo 6. Criterios de inclusión de productos dietéti"
+    ],
+    [
+      "BOE-A-2008-2486",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "domiciliada": [
@@ -37595,6 +37703,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-8",
       "Artículo 8. Información de carácter general contenida e"
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-13",
+      "Artículo 13. . Facultades de inspección."
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title4",
+      "art-10",
+      "Artículo 10. Recogida de los residuos de pilas y acumul"
     ]
   ],
   "doctrinal": [
@@ -41803,6 +41923,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación del Reglamento General de Reca"
+    ],
+    [
+      "BOE-A-2008-747",
+      "title3",
+      "art-3",
+      "Artículo 3. Competencias de la Junta Arbitral."
+    ],
+    [
+      "BOE-A-2008-747",
+      "title6",
+      "art-13",
+      "Artículo 13. Procedimiento a seguir para el inicio de l"
     ]
   ],
   "dolencias": [
@@ -44523,6 +44655,30 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-115",
       "Artículo 115. Liquidación definitiva."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-92",
+      "Artículo 92. Liquidación definitiva."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-93",
+      "Artículo 93. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-100",
+      "Artículo 100. Liquidación definitiva."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-102",
+      "Artículo 102. Liquidación definitiva."
     ]
   ],
   "dor": [
@@ -45171,6 +45327,30 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-108",
       "Artículo 108. Cesión de rendimientos recaudatorios del "
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title3",
+      "art-33",
+      "Artículo 33. Retribuciones del personal de la Seguridad"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-95",
+      "Artículo 95. Cesión de rendimientos recaudatorios del I"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-120",
+      "Artículo 120. Dotación Complementaria para la Financiac"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-121",
+      "Artículo 121. Dotación de Compensación de Insularidad."
     ]
   ],
   "dotandolas": [
@@ -45723,6 +45903,36 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 26/2009, de 23 de di"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-91",
+      "Artículo 91. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-94",
+      "Artículo 94. Entregas a cuenta."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-99",
+      "Artículo 99. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-101",
+      "Artículo 101. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-110",
+      "Artículo 110. Normas de gestión presupuestaria de deter"
     ]
   ],
   "donadas": [
@@ -47193,6 +47403,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-131",
       "Artículo 131. Fondos de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-119",
+      "Artículo 119. Fondos de Compensación Interterritorial."
     ]
   ],
   "donasen": [
@@ -47475,6 +47691,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-9",
       "Artículo 9. Extensión de los períodos de actividad de v"
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title2",
+      "art-14",
+      "Artículo 14. Normas generales."
     ]
   ],
   "domoticos": [

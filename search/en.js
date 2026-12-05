@@ -3013,6 +3013,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-10",
       "Artículo 10. Subvenciones para facilitar la movilidad g"
+    ],
+    [
+      "BOE-A-2007-20274",
+      "title1",
+      "art-5",
+      "Artículo 5. Necesidades y gastos subvencionables."
     ]
   ],
   "entendiendo": [
@@ -26379,6 +26385,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-5",
       "Artículo 5. Calificación energética de las instalacione"
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title4",
+      "art-11",
+      "Artículo 11. Recogida de los residuos de pilas y acumul"
     ]
   ],
   "encomendar": [
@@ -27221,6 +27239,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-2",
       "Artículo 2. Medidas relativas a la ordenación del perso"
+    ],
+    [
+      "BOE-A-2008-2486",
+      "title1",
+      "art-5",
+      "Artículo 5. Obligaciones del poseedor de residuos de co"
     ]
   ],
   "enfoque": [
@@ -30805,6 +30829,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-9",
       "Articulo 9. Especialidades en la contratación a realiza"
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title2",
+      "art-2",
+      "Artículo 2. Conductas excluidas del concepto de menor i"
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title1",
+      "art-2",
+      "Artículo 2. El Sistema Cartográfico Nacional."
     ]
   ],
   "encomienda": [
@@ -33245,6 +33281,84 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-8",
       "Artículo 8. Modificación del Reglamento del Impuesto so"
+    ],
+    [
+      "BOE-A-2008-4482",
+      "title1",
+      "art-11",
+      "Artículo 11. Criterios de valoración de los proyectos."
+    ],
+    [
+      "BOE-A-2008-4483",
+      "title1",
+      "art-11",
+      "Artículo 11. Criterios de valoración de los proyectos."
+    ],
+    [
+      "BOE-A-2008-4484",
+      "title1",
+      "art-11",
+      "Artículo 11. Criterios de valoración de proyectos."
+    ],
+    [
+      "BOE-A-2008-4485",
+      "title1",
+      "art-11",
+      "Artículo 11. Criterios de valoración de los proyectos."
+    ],
+    [
+      "BOE-A-2008-4477",
+      "title1",
+      "art-11",
+      "Artículo 11. Criterios de valoración de los proyectos."
+    ],
+    [
+      "BOE-A-2008-4479",
+      "title1",
+      "art-11",
+      "Artículo 11. Criterios de valoración de los proyectos."
+    ],
+    [
+      "BOE-A-2008-4480",
+      "title1",
+      "art-11",
+      "Artículo 11. Criterios de valoración de los proyectos."
+    ],
+    [
+      "BOE-A-2008-4481",
+      "title1",
+      "art-11",
+      "Artículo 11. Criterios de valoración de los proyectos."
+    ],
+    [
+      "BOE-A-2008-4473",
+      "title1",
+      "art-11",
+      "Artículo 11. Criterios de valoración de los proyectos."
+    ],
+    [
+      "BOE-A-2008-4474",
+      "title1",
+      "art-11",
+      "Artículo 11. Criterios de valoración de los proyectos."
+    ],
+    [
+      "BOE-A-2008-4475",
+      "title1",
+      "art-11",
+      "Artículo 11. Criterios de valoración de los proyectos."
+    ],
+    [
+      "BOE-A-2008-4476",
+      "title1",
+      "art-11",
+      "Artículo 11. Criterios de valoración de los proyectos."
+    ],
+    [
+      "BOE-A-2008-4478",
+      "title1",
+      "art-11",
+      "Artículo 11. Criterios de valoración de los proyectos."
     ]
   ],
   "encuentran": [
@@ -40863,6 +40977,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title4",
       "art-15",
       "Artículo 15. Tratamiento de los datos objeto de publica"
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "entienda": [
@@ -41717,6 +41837,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title6",
       "art-18",
       "Artículo 18. Informe con resultado de apto con condicio"
+    ],
+    [
+      "BOE-A-2008-747",
+      "title6",
+      "art-13",
+      "Artículo 13. Procedimiento a seguir para el inicio de l"
+    ],
+    [
+      "BOE-A-2008-747",
+      "title6",
+      "art-14",
+      "Artículo 14. Planteamiento del conflicto por falta de a"
     ]
   ],
   "energetica": [
@@ -43941,6 +44073,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-9",
       "Artículo 9. Autorización temporal de utilización de med"
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-15",
+      "Artículo 15. Colaboración con la Comisión Europea y con"
     ]
   ],
   "enmarcadas": [
@@ -47685,6 +47823,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title6",
       "art-12",
       "Artículo 12. Funciones."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title2",
+      "art-9",
+      "Artículo 9. Publicidad de la calificación de las pelícu"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-75",
+      "Artículo 75. Cuantificación de la tasa por reserva del "
     ]
   ],
   "entenderan": [
@@ -53255,6 +53405,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-13",
       "Artículo 13. Medición del contenido efectivo de los env"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-111",
+      "Artículo 111. Información a suministrar por las Corpora"
     ]
   ],
   "entienden": [
@@ -63339,6 +63495,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de las disposiciones adicional"
+    ],
+    [
+      "BOE-A-2008-2486",
+      "title1",
+      "art-7",
+      "Artículo 7. Obligaciones generales del gestor de residu"
     ]
   ],
   "enjuiciamiento": [
@@ -66707,6 +66869,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-32",
       "Artículo 32. Disponibilidad de la información."
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title6",
+      "art-15",
+      "Artículo 15. Objetivos ecológicos de recogida."
+    ],
+    [
+      "BOE-A-2007-21501",
+      "title1",
+      "art-4",
+      "Artículo 4. Envío de la documentación electoral."
     ]
   ],
   "encuestas": [
@@ -69921,6 +70095,24 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-3",
       "Artículo 3. Información precontractual al potencial fra"
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-39",
+      "Artículo 39. Terminación convencional de los procedimie"
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-56",
+      "Artículo 56. Forma y contenido de la notificación."
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-57",
+      "Artículo 57. Formulario abreviado de notificación."
     ]
   ],
   "encuadrarse": [
@@ -71359,6 +71551,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-12",
       "Artículo 12. Profesorado."
+    ],
+    [
+      "BOE-A-2008-750",
+      "title3",
+      "art-12",
+      "Artículo 12. Profesorado."
+    ],
+    [
+      "BOE-A-2008-646",
+      "title3",
+      "art-12",
+      "Artículo 12. Profesorado."
     ]
   ],
   "entres": [
@@ -72065,6 +72269,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-3",
       "Artículo 3. Derechos y deberes del obligado tributario."
+    ],
+    [
+      "BOE-A-2007-21086",
+      "title6",
+      "art-13",
+      "Artículo 13. Modificación de la Ley 2/1994, de 30 de ma"
     ]
   ],
   "encomendarse": [
@@ -72331,6 +72541,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-1",
       "Artículo 1. Designación de proveedores civiles de servi"
+    ],
+    [
+      "BOE-A-2007-22438",
+      "title1",
+      "art-5",
+      "Artículo 5. Intervención de las Entidades Públicas."
     ]
   ],
   "encontrandose": [
@@ -72723,6 +72939,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-general-sobre-i",
       "Artículo primero. Modificación del Reglamento general s"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-81",
+      "Artículo 81. Tasa por prestación de servicios y utiliza"
     ]
   ],
   "enumeren": [
@@ -77677,6 +77899,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title5",
       "art-19",
       "Artículo 19. Voto por correspondencia."
+    ],
+    [
+      "BOE-A-2007-22438",
+      "title1",
+      "art-13",
+      "Artículo 13. Protección de datos de carácter personal."
     ]
   ],
   "entredicho": [
@@ -77957,6 +78185,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title4",
       "art-41",
       "Artículo 41. Avales."
+    ],
+    [
+      "BOE-A-2008-1",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "entregarse": [
@@ -78385,6 +78619,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
       "Artículo único. Modificación del texto articulado de la"
+    ],
+    [
+      "BOE-A-2007-21501",
+      "title1",
+      "art-3",
+      "Artículo 3. Solicitud del ejercicio del derecho de sufr"
     ]
   ],
   "envasado": [
@@ -79937,6 +80177,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title5",
       "art-49",
       "Artículo 49. Normas de funcionamiento."
+    ],
+    [
+      "BOE-A-2008-2389",
+      "title5",
+      "art-24",
+      "Artículo 24. Publicación íntegra y en extracto."
     ]
   ],
   "enumeraran": [
@@ -80815,6 +81061,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-3",
       "Artículo 3. Se modifica el artículo 63.1.a) de la Ley 4"
+    ],
+    [
+      "BOE-A-2008-746",
+      "title1",
+      "art-4",
+      "Artículo 4. Procedimiento de remisión y formatos."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title2",
+      "art-19",
+      "Artículo 19. Competencias específicas en materia de mod"
     ]
   ],
   "enmendar": [
@@ -81931,6 +82189,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-5",
       "Artículo 5. Notificación de los datos de emisiones."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title1",
+      "art-5",
+      "Artículo 5. De la cuenta de operaciones comerciales."
     ]
   ],
   "entregare": [
@@ -85221,6 +85485,24 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-12",
       "Artículo 12. Efectos de la solicitud y de la proposició"
+    ],
+    [
+      "BOE-A-2008-2486",
+      "title1",
+      "art-5",
+      "Artículo 5. Obligaciones del poseedor de residuos de co"
+    ],
+    [
+      "BOE-A-2008-2486",
+      "title1",
+      "art-7",
+      "Artículo 7. Obligaciones generales del gestor de residu"
+    ],
+    [
+      "BOE-A-2007-21086",
+      "title6",
+      "art-13",
+      "Artículo 13. Modificación de la Ley 2/1994, de 30 de ma"
     ]
   ],
   "envien": [
@@ -85567,6 +85849,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2008-2486",
+      "title1",
+      "art-5",
+      "Artículo 5. Obligaciones del poseedor de residuos de co"
     ]
   ],
   "encontrasen": [
@@ -87477,6 +87765,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "articulo-cuarto-modificacion-del-reglamento-sobre-colaboraci",
       "Artículo cuarto. Modificación del Reglamento sobre cola"
+    ],
+    [
+      "BOE-A-2007-20910",
+      "title1",
+      "art-5",
+      "Artículo 5. Muerte y supervivencia."
     ]
   ],
   "envejecimiento": [
@@ -87707,6 +88001,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-3",
       "Artículo 3. Normas complementarias para la producción, "
+    ],
+    [
+      "BOE-A-2008-750",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
     ]
   ],
   "entregaran": [
@@ -88297,6 +88597,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title5",
       "art-24",
       "Artículo 24. Proclamación de electos y acta de proclama"
+    ],
+    [
+      "BOE-A-2008-5269",
+      "title4",
+      "art-21",
+      "Artículo 21. Inspecciones periódicas de las líneas."
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title4",
+      "art-10",
+      "Artículo 10. Recogida de los residuos de pilas y acumul"
     ]
   ],
   "encuentro": [
@@ -90965,6 +91277,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-29",
       "Artículo 29. Generación de un estado de conservación su"
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-13",
+      "Artículo 13. . Facultades de inspección."
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title3",
+      "art-9",
+      "Artículo 9. Obligaciones de los patrones de las embarca"
     ]
   ],
   "enfermeria": [
@@ -92605,6 +92929,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-5",
       "Artículo 5. Requisitos."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-93",
+      "Artículo 93. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-111",
+      "Artículo 111. Información a suministrar por las Corpora"
     ]
   ],
   "entenderlo": [
@@ -93757,6 +94093,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-18",
       "Artículo 18. Retribución por participación en trabajos "
+    ],
+    [
+      "BOE-A-2007-21086",
+      "title3",
+      "art-3",
+      "Artículo 3. Fomento de la independencia de las entidade"
     ]
   ],
   "encomendara": [
@@ -95395,6 +95737,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-6",
       "Artículo 6. Itinerario de inserción sociolaboral realiz"
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-52",
+      "Artículo 52. Deber de cooperación de los solicitantes d"
+    ],
+    [
+      "BOE-A-2007-22438",
+      "title1",
+      "art-11",
+      "Artículo 11. Obligaciones preadoptivas y postadoptivas "
     ]
   ],
   "encubrieren": [
@@ -96847,6 +97201,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title4",
       "art-11",
       "Artículo 11. Umbrales indicativos de patrimonio familia"
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title4",
+      "art-21",
+      "Artículo 21. Organización de la información sobre Delim"
     ]
   ],
   "entorpecer": [
@@ -97107,6 +97467,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title5",
       "art-34",
       "Artículo 34. Cumplimiento de trámites por los inspeccio"
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title3",
+      "art-9",
+      "Artículo 9. Obligaciones de los patrones de las embarca"
     ]
   ],
   "energeticas": [
@@ -97619,6 +97985,84 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title5",
       "art-47",
       "Artículo 47. Operaciones de crédito autorizadas a Organ"
+    ],
+    [
+      "BOE-A-2008-4482",
+      "title1",
+      "art-10",
+      "Artículo 10. Conceptos de inversión."
+    ],
+    [
+      "BOE-A-2008-4483",
+      "title1",
+      "art-10",
+      "Artículo 10. Conceptos de inversión."
+    ],
+    [
+      "BOE-A-2008-4484",
+      "title1",
+      "art-10",
+      "Artículo 10. Concepto de inversión."
+    ],
+    [
+      "BOE-A-2008-4485",
+      "title1",
+      "art-10",
+      "Artículo 10. Conceptos de inversión."
+    ],
+    [
+      "BOE-A-2008-4477",
+      "title1",
+      "art-10",
+      "Artículo 10. Concepto de inversión."
+    ],
+    [
+      "BOE-A-2008-4479",
+      "title1",
+      "art-10",
+      "Artículo 10. Conceptos de inversión."
+    ],
+    [
+      "BOE-A-2008-4480",
+      "title1",
+      "art-10",
+      "Artículo 10. Concepto de inversión."
+    ],
+    [
+      "BOE-A-2008-4481",
+      "title1",
+      "art-10",
+      "Artículo 10. Conceptos de inversión."
+    ],
+    [
+      "BOE-A-2008-4473",
+      "title1",
+      "art-10",
+      "Artículo 10. Conceptos de inversión."
+    ],
+    [
+      "BOE-A-2008-4474",
+      "title1",
+      "art-10",
+      "Artículo 10. Conceptos de inversión."
+    ],
+    [
+      "BOE-A-2008-4475",
+      "title1",
+      "art-10",
+      "Artículo 10. Conceptos de inversión."
+    ],
+    [
+      "BOE-A-2008-4476",
+      "title1",
+      "art-10",
+      "Artículo 10. Conceptos de inversión."
+    ],
+    [
+      "BOE-A-2008-4478",
+      "title1",
+      "art-10",
+      "Artículo 10. Conceptos de inversión."
     ]
   ],
   "enchufable": [
@@ -102679,6 +103123,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-39",
       "Artículo 39. Cuantía y gestión de la ayuda."
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title4",
+      "art-10",
+      "Artículo 10. Recogida de los residuos de pilas y acumul"
     ]
   ],
   "enmarquen": [
@@ -103425,6 +103875,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "articulo-unico-creacion-de-la-oficina-del-fondo-de-cooperaci",
       "Artículo único. Creación de la Oficina del Fondo de Coo"
+    ],
+    [
+      "BOE-A-2008-899",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "entable": [
@@ -104059,6 +104515,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-5",
       "Artículo 5. Efectos del coeficiente reductor."
+    ],
+    [
+      "BOE-A-2007-21493",
+      "title2",
+      "art-16",
+      "Artículo 16. Apoyo a la agricultura territorial."
     ]
   ],
   "enviadas": [
@@ -105985,6 +106447,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
       "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2007-21086",
+      "title6",
+      "art-13",
+      "Artículo 13. Modificación de la Ley 2/1994, de 30 de ma"
     ]
   ],
   "enervada": [
@@ -106061,6 +106529,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
       "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2007-21086",
+      "title6",
+      "art-13",
+      "Artículo 13. Modificación de la Ley 2/1994, de 30 de ma"
     ]
   ],
   "enervado": [
@@ -107721,6 +108195,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title7",
       "art-24",
       "Artículo 24. Retribución por acometidas."
+    ],
+    [
+      "BOE-A-2008-5159",
+      "title4",
+      "art-10",
+      "Artículo 10. Retribución por acometidas."
     ]
   ],
   "envergadura": [
@@ -108507,6 +108987,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-43",
       "Artículo 43. Derechos y deberes de carácter militar."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title8",
+      "art-122",
+      "Artículo 122. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "enmarcarse": [
@@ -110905,6 +111391,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines del Museo Nacional de Escultura."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title3",
+      "art-23",
+      "Artículo 23. Ayudas a proyectos culturales y de formaci"
     ]
   ],
   "enclavamiento": [
@@ -112183,6 +112675,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "articulo-unico-valor-unitario-especifico-por-central-a-aplic",
       "Artículo único. Valor unitario específico por central a"
+    ],
+    [
+      "BOE-A-2007-22456",
+      "title1",
+      "articulo-unico-valor-unitario-especifico-por-central-a-aplic",
+      "Artículo único. Valor unitario específico por central a"
     ]
   ],
   "enld": [
@@ -112489,6 +112987,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title6",
       "art-83",
       "Artículo 83. Tasas."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-74",
+      "Artículo 74. Tasas."
     ]
   ],
   "enmarcaran": [
@@ -112971,6 +113475,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-2486",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "entregarle": [
@@ -113255,6 +113765,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
       "Artículo único. Modificación del texto refundido de la "
+    ],
+    [
+      "BOE-A-2008-2486",
+      "title1",
+      "art-7",
+      "Artículo 7. Obligaciones generales del gestor de residu"
     ]
   ],
   "engendrar": [
@@ -114421,6 +114937,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-5",
       "Artículo 5. Impuesto sobre los Gases Fluorados de Efect"
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-48",
+      "Artículo 48. Solicitudes abreviadas de exención."
     ]
   ],
   "enarbola": [
@@ -114577,6 +115099,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title4",
       "art-15",
       "Artículo 15. Geoportal de la Infraestructura de Informa"
+    ],
+    [
+      "BOE-A-2008-5159",
+      "title3",
+      "art-6",
+      "Artículo 6. Modelo de Red de Referencia."
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title5",
+      "art-28",
+      "Artículo 28. Competencias."
     ]
   ],
   "entrevistarse": [
@@ -116261,6 +116795,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-8",
       "Artículo 8. Régimen de funcionamiento."
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "entregan": [
@@ -117679,6 +118219,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title6",
       "art-93",
       "Artículo 93. Tasas en materia de Telecomunicaciones."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-75",
+      "Artículo 75. Cuantificación de la tasa por reserva del "
     ]
   ],
   "entregarles": [
@@ -119553,6 +120099,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title5",
       "art-58",
       "Artículo 58. Pérdida de la condición de sociedad asocia"
+    ],
+    [
+      "BOE-A-2007-19966",
+      "title1",
+      "art-3",
+      "Artículo 3. Aplicación del Plan General de Contabilidad"
     ]
   ],
   "encamine": [
@@ -121589,6 +122141,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title6",
       "art-95",
       "Artículo 95."
+    ],
+    [
+      "BOE-A-2008-5269",
+      "title4",
+      "art-20",
+      "Artículo 20. Documentación, puesta en servicio y manten"
     ]
   ],
   "encubiertos": [
@@ -121653,6 +122211,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-10",
       "Artículo 10. Definición y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2008-1180",
+      "title4",
+      "art-23",
+      "Artículo 23. Elaboración de los Planes de ejecución de "
     ]
   ],
   "enlazaran": [
@@ -122197,6 +122761,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-4",
       "Artículo 4. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2008-1180",
+      "title4",
+      "art-25",
+      "Artículo 25. Programa Anual de Trabajo."
     ]
   ],
   "enjuiciarse": [
@@ -124153,6 +124723,162 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-7",
       "Artículo 7. Sectores económicos promocionables."
+    ],
+    [
+      "BOE-A-2008-4482",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2008-4482",
+      "title1",
+      "art-7",
+      "Artículo 7. Sectores económicos promocionables."
+    ],
+    [
+      "BOE-A-2008-4483",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2008-4483",
+      "title1",
+      "art-7",
+      "Artículo 7. Sectores económicos promocionables."
+    ],
+    [
+      "BOE-A-2008-4484",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2008-4484",
+      "title1",
+      "art-7",
+      "Artículo 7. Sectores económicos promocionables."
+    ],
+    [
+      "BOE-A-2008-4485",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2008-4485",
+      "title1",
+      "art-7",
+      "Artículo 7. Sectores económicos promocionables."
+    ],
+    [
+      "BOE-A-2008-4477",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2008-4477",
+      "title1",
+      "art-7",
+      "Artículo 7. Sectores económicos y promocionables."
+    ],
+    [
+      "BOE-A-2008-4479",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2008-4479",
+      "title1",
+      "art-7",
+      "Artículo 7. Sectores económicos promocionables."
+    ],
+    [
+      "BOE-A-2008-4480",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2008-4480",
+      "title1",
+      "art-7",
+      "Artículo 7. Sectores económicos promocionables."
+    ],
+    [
+      "BOE-A-2008-4481",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2008-4481",
+      "title1",
+      "art-7",
+      "Artículo 7. Sectores económicos promocionables."
+    ],
+    [
+      "BOE-A-2008-4473",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2008-4473",
+      "title1",
+      "art-7",
+      "Artículo 7. Sectores económicos promocionables."
+    ],
+    [
+      "BOE-A-2008-4474",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2008-4474",
+      "title1",
+      "art-7",
+      "Artículo 7. Sectores económicos promocionables."
+    ],
+    [
+      "BOE-A-2008-4475",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2008-4475",
+      "title1",
+      "art-7",
+      "Artículo 7. Sectores económicos promocionables."
+    ],
+    [
+      "BOE-A-2008-4476",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2008-4476",
+      "title1",
+      "art-7",
+      "Artículo 7. Sectores económicos promocionables."
+    ],
+    [
+      "BOE-A-2008-4478",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2008-4478",
+      "title1",
+      "art-7",
+      "Artículo 7. Sectores económicos promocionables."
     ]
   ],
   "enlatadas": [
@@ -125199,6 +125925,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-9",
       "Artículo 9. Herramientas regulatorias para el cálculo d"
+    ],
+    [
+      "BOE-A-2008-5159",
+      "title3",
+      "art-6",
+      "Artículo 6. Modelo de Red de Referencia."
     ]
   ],
   "enriquecida": [
@@ -125459,6 +126191,38 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title4",
       "art-14",
       "Artículo 14. Actuaciones inspectoras de control normati"
+    ]
+  ],
+  "encofrados": [
+    [
+      "BOE-A-2008-2486",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "enotecnia": [
+    [
+      "BOE-A-2008-750",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ]
+  ],
+  "enfocan": [
+    [
+      "BOE-A-2008-750",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
+    ]
+  ],
+  "enologico": [
+    [
+      "BOE-A-2008-750",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
     ]
   ]
 };

@@ -5177,6 +5177,84 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title4",
       "art-14",
       "Artículo 14. Seguridad del sistema."
+    ],
+    [
+      "BOE-A-2008-4482",
+      "title1",
+      "art-11",
+      "Artículo 11. Criterios de valoración de los proyectos."
+    ],
+    [
+      "BOE-A-2008-4483",
+      "title1",
+      "art-11",
+      "Artículo 11. Criterios de valoración de los proyectos."
+    ],
+    [
+      "BOE-A-2008-4484",
+      "title1",
+      "art-11",
+      "Artículo 11. Criterios de valoración de proyectos."
+    ],
+    [
+      "BOE-A-2008-4485",
+      "title1",
+      "art-11",
+      "Artículo 11. Criterios de valoración de los proyectos."
+    ],
+    [
+      "BOE-A-2008-4477",
+      "title1",
+      "art-11",
+      "Artículo 11. Criterios de valoración de los proyectos."
+    ],
+    [
+      "BOE-A-2008-4479",
+      "title1",
+      "art-11",
+      "Artículo 11. Criterios de valoración de los proyectos."
+    ],
+    [
+      "BOE-A-2008-4480",
+      "title1",
+      "art-11",
+      "Artículo 11. Criterios de valoración de los proyectos."
+    ],
+    [
+      "BOE-A-2008-4481",
+      "title1",
+      "art-11",
+      "Artículo 11. Criterios de valoración de los proyectos."
+    ],
+    [
+      "BOE-A-2008-4473",
+      "title1",
+      "art-11",
+      "Artículo 11. Criterios de valoración de los proyectos."
+    ],
+    [
+      "BOE-A-2008-4474",
+      "title1",
+      "art-11",
+      "Artículo 11. Criterios de valoración de los proyectos."
+    ],
+    [
+      "BOE-A-2008-4475",
+      "title1",
+      "art-11",
+      "Artículo 11. Criterios de valoración de los proyectos."
+    ],
+    [
+      "BOE-A-2008-4476",
+      "title1",
+      "art-11",
+      "Artículo 11. Criterios de valoración de los proyectos."
+    ],
+    [
+      "BOE-A-2008-4478",
+      "title1",
+      "art-11",
+      "Artículo 11. Criterios de valoración de los proyectos."
     ]
   ],
   "guardar": [
@@ -7717,6 +7795,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title4",
       "art-11",
       "Artículo 11. Estructura orgánica básica."
+    ],
+    [
+      "BOE-A-2008-747",
+      "title7",
+      "art-21",
+      "Artículo 21. Extensión de efectos de la resolución firm"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title4",
+      "art-45",
+      "Artículo 45. Limitación del importe de la revalorizació"
     ]
   ],
   "guie": [
@@ -9639,6 +9729,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title2",
+      "art-6",
+      "Artículo 6. Protección del patrimonio cinematográfico y"
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title3",
+      "art-22",
+      "Artículo 22. Ayudas para la creación de guiones y al de"
     ]
   ],
   "guion": [
@@ -9935,6 +10037,36 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title6",
       "art-23",
       "Artículo 23. Distribución y venta."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title2",
+      "art-5",
+      "Artículo 5. Nacionalidad de las obras cinematográficas "
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title3",
+      "art-22",
+      "Artículo 22. Ayudas para la creación de guiones y al de"
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title3",
+      "art-25",
+      "Artículo 25. Ayudas selectivas para la producción de la"
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title3",
+      "art-27",
+      "Artículo 27. Ayudas para la producción de cortometrajes"
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title3",
+      "art-34",
+      "Artículo 34. Nuevas tecnologías."
     ]
   ],
   "guarderia": [
@@ -12601,6 +12733,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-1",
       "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title3",
+      "art-22",
+      "Artículo 22. Ayudas para la creación de guiones y al de"
     ]
   ],
   "guarderias": [
@@ -15403,6 +15541,24 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-11",
       "Artículo 11. Aportaciones."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title2",
+      "art-5",
+      "Artículo 5. Nacionalidad de las obras cinematográficas "
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title3",
+      "art-22",
+      "Artículo 22. Ayudas para la creación de guiones y al de"
     ]
   ],
   "guatemala": [
@@ -15465,6 +15621,14 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-6",
       "Artículo 6. Relación de cualificaciones y unidades de c"
+    ]
+  ],
+  "guarnidos": [
+    [
+      "BOE-A-2008-2112",
+      "title3",
+      "art-9",
+      "Artículo 9. Obligaciones de los patrones de las embarca"
     ]
   ]
 };

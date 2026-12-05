@@ -4609,6 +4609,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-5",
       "Artículo 5. El Servicio Público de Empleo Estatal."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-76",
+      "Artículo 76. Tasas administrativas del Ministerio de Ju"
     ]
   ],
   "universal": [
@@ -14263,6 +14269,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title7",
       "art-134",
       "Artículo 134. Requisitos y procedimiento."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title3",
+      "art-37",
+      "Artículo 37. Requisitos para la determinación o modific"
     ]
   ],
   "unilaterales": [
@@ -14655,6 +14667,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-20",
       "Artículo 20. Representación voluntaria."
+    ],
+    [
+      "BOE-A-2008-1180",
+      "title3",
+      "art-22",
+      "Artículo 22. Del funcionamiento del Pleno y las Comisio"
     ]
   ],
   "uniones": [
@@ -16395,6 +16413,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-15",
       "Artículo 15. Coordinadores Territoriales."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-101",
+      "Artículo 101. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-102",
+      "Artículo 102. Liquidación definitiva."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-109",
+      "Artículo 109. Anticipos a favor de los Ayuntamientos po"
     ]
   ],
   "universalmente": [
@@ -20101,6 +20137,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "articulo-primero-modificacion-real-decreto-1631-2006-de-29-d",
       "Artículo primero. Modificación Real Decreto 1631/2006, "
+    ],
+    [
+      "BOE-A-2008-2",
+      "title3",
+      "art-10",
+      "Artículo 10. De las comisiones técnicas de cooperación."
     ]
   ],
   "univocamente": [
@@ -21781,6 +21823,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-8",
       "Artículo 8. La Comisión Permanente."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "unida": [
@@ -22727,6 +22775,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-15",
       "Artículo 15. Utilización de los derechos de ayuda."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title4",
+      "art-47",
+      "Artículo 47. Reconocimiento de los complementos para la"
+    ],
+    [
+      "BOE-A-2007-20910",
+      "title1",
+      "art-5",
+      "Artículo 5. Muerte y supervivencia."
     ]
   ],
   "unipersonales": [
@@ -24667,6 +24727,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-8",
       "Artículo 8. Régimen de funcionamiento."
+    ],
+    [
+      "BOE-A-2008-5269",
+      "title3",
+      "art-15",
+      "Artículo 15. Especificaciones particulares de las empre"
     ]
   ],
   "univoca": [
@@ -26925,6 +26991,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 26/2009, de 23 de di"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title2",
+      "art-18",
+      "Artículo 18. Autorización de los costes de personal de "
     ]
   ],
   "universales": [
@@ -27065,6 +27137,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-26",
       "Artículo 26. Obligación de llevanza de contabilidad ana"
+    ],
+    [
+      "BOE-A-2007-19968",
+      "title5",
+      "art-10",
+      "Artículo 10. Condiciones básicas de accesibilidad a los"
     ]
   ],
   "uniran": [
@@ -28933,6 +29011,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-general-sobre-i",
       "Artículo primero. Modificación del Reglamento general s"
+    ],
+    [
+      "BOE-A-2008-5269",
+      "title3",
+      "art-15",
+      "Artículo 15. Especificaciones particulares de las empre"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title8",
+      "art-122",
+      "Artículo 122. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "unificar": [
@@ -30085,6 +30175,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "articulo-tercero-modificacion-del-real-decreto-1955-2000-de-",
       "Artículo tercero. Modificación del Real Decreto 1955/20"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-108",
+      "Artículo 108. Otras subvenciones a las Entidades locale"
     ]
   ],
   "unificadas": [
@@ -31667,6 +31763,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-8",
       "Artículo 8. Presupuesto de los Consorcios de la Disposi"
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title4",
+      "art-21",
+      "Artículo 21. Organización de la información sobre Delim"
     ]
   ],
   "unicliente": [

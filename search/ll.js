@@ -5315,6 +5315,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-47",
       "Artículo 47. Procedimiento para el reconocimiento del d"
+    ],
+    [
+      "BOE-A-2008-5159",
+      "title2",
+      "art-2",
+      "Artículo 2. Actividad de distribución."
     ]
   ],
   "llevarse": [
@@ -8275,6 +8281,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-2",
       "Artículo 2. Medidas de actuación."
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-71",
+      "Artículo 71. Vigilancia de las obligaciones, resolucion"
     ]
   ],
   "llevan": [
@@ -9111,6 +9123,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-25",
       "Artículo 25. Contenido del proyecto de reparación."
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title4",
+      "art-12",
+      "Artículo 12. Tratamiento y reciclaje."
+    ],
+    [
+      "BOE-A-2008-1180",
+      "title4",
+      "art-26",
+      "Artículo 26. Concepto."
     ]
   ],
   "llamamiento": [
@@ -13843,6 +13867,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title15",
       "art-540",
       "Artículo 540. Informe anual de gobierno corporativo."
+    ],
+    [
+      "BOE-A-2008-516",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "llegado": [
@@ -15211,6 +15241,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "articulo-quinto-modificacion-de-la-ley-37-1992-de-28-de-dici",
       "Artículo quinto. Modificación de la Ley 37/1992, de 28 "
+    ],
+    [
+      "BOE-A-2008-747",
+      "title3",
+      "art-3",
+      "Artículo 3. Competencias de la Junta Arbitral."
     ]
   ],
   "llegaren": [
@@ -15693,6 +15729,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title9",
       "art-318",
       "Artículo 318. El acuerdo de reducción del capital socia"
+    ],
+    [
+      "BOE-A-2008-899",
+      "title2",
+      "art-6",
+      "Artículo 6. Integración de la prevención de riesgos lab"
     ]
   ],
   "llamada": [
@@ -17019,6 +17061,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-24",
       "Artículo 24. Derechos del niño."
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title6",
+      "art-18",
+      "Artículo 18. Información a las Administraciones pública"
     ]
   ],
   "llamados": [
@@ -18519,6 +18567,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-13",
       "Artículo 13. Zona de recepción de cadáveres y restos hu"
+    ],
+    [
+      "BOE-A-2007-21086",
+      "title3",
+      "art-6",
+      "Artículo 6. Régimen de participaciones significativas."
     ]
   ],
   "llevarlos": [
@@ -20389,6 +20443,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title9",
       "art-145",
       "Artículo 145. Depósito reglamentario."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "llubi": [
@@ -20751,6 +20811,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title7",
       "art-32",
       "Artículo 32. Medidas para evitar la contaminación puntu"
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title3",
+      "art-9",
+      "Artículo 9. Obligaciones de los patrones de las embarca"
     ]
   ],
   "llanta": [

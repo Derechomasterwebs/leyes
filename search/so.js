@@ -2189,6 +2189,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title10",
       "art-184",
       "Artículo 184. Jurisdicción de las aguas."
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-516",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "soberania": [
@@ -36447,6 +36459,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title3",
+      "art-5",
+      "Artículo 5. Clasificación de la cartografía oficial."
     ]
   ],
   "solidarias": [
@@ -37015,6 +37033,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo tercero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title3",
+      "art-32",
+      "Artículo 32. Ayudas para la organización de festivales "
     ]
   ],
   "solucion": [
@@ -38111,6 +38135,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-2",
       "Artículo 2. Financiación."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title5",
+      "art-49",
+      "Artículo 49. Deuda Pública."
     ]
   ],
   "solicitaran": [
@@ -45453,6 +45483,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-6",
       "Artículo 6. Contenido de los convenios colectivos."
+    ],
+    [
+      "BOE-A-2007-22438",
+      "title1",
+      "art-6",
+      "Artículo 6. La actividad de intermediación en la adopci"
     ]
   ],
   "sometan": [
@@ -46307,6 +46343,30 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-12",
       "Artículo 12. Funciones."
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-13",
+      "Artículo 13. . Facultades de inspección."
+    ],
+    [
+      "BOE-A-2007-20785",
+      "title1",
+      "art-2",
+      "Artículo 2. Transporte ferroviario."
+    ],
+    [
+      "BOE-A-2007-20785",
+      "title1",
+      "art-7",
+      "Artículo 7. Transporte en ferrocarril metropolitano."
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title6",
+      "art-33",
+      "Artículo 33. Funciones del Pleno."
     ]
   ],
   "soportar": [
@@ -53077,6 +53137,90 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title7",
       "art-213",
       "Artículo 213. Prohibiciones."
+    ],
+    [
+      "BOE-A-2008-4482",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2008-4483",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2008-4484",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2008-4485",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2008-4477",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2008-4479",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2008-4480",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2008-4481",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2008-4473",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2008-4474",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2008-4475",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2008-4476",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2008-4478",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title3",
+      "art-26",
+      "Artículo 26. Ayudas generales para la producción de lar"
     ]
   ],
   "sordera": [
@@ -55909,6 +56053,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-21",
       "Artículo 21. Otras excepciones para fabricantes, import"
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title2",
+      "art-15",
+      "Artículo 15. Normas generales."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title3",
+      "art-30",
+      "Artículo 30. Ayudas para la conservación del patrimonio"
     ]
   ],
   "someterla": [
@@ -56555,6 +56717,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title9",
       "art-143",
       "Artículo 143. Publicidad de la actividad societaria."
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-54",
+      "Artículo 54. Notificación de concentración económica."
+    ],
+    [
+      "BOE-A-2007-19966",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación del Plan General de Co"
     ]
   ],
   "societarias": [
@@ -57733,6 +57907,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-14",
       "Artículo 14. Presentación de propuestas."
+    ],
+    [
+      "BOE-A-2008-516",
+      "title1",
+      "art-4",
+      "Artículo 4. Medidas generales de protección."
     ]
   ],
   "socavar": [
@@ -61457,6 +61637,90 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-6",
       "Artículo 6. Medidas de prevención contra la electrocuci"
+    ],
+    [
+      "BOE-A-2008-4482",
+      "title1",
+      "art-2",
+      "Artículo 2. Techo máximo de las ayudas."
+    ],
+    [
+      "BOE-A-2008-4483",
+      "title1",
+      "art-2",
+      "Artículo 2. Techo máximo de las ayudas."
+    ],
+    [
+      "BOE-A-2008-4484",
+      "title1",
+      "art-2",
+      "Artículo 2. Techo máximo de las ayudas."
+    ],
+    [
+      "BOE-A-2008-4485",
+      "title1",
+      "art-2",
+      "Artículo 2. Techo máximo de las ayudas."
+    ],
+    [
+      "BOE-A-2008-4477",
+      "title1",
+      "art-2",
+      "Artículo 2. Techo máximo de las ayudas."
+    ],
+    [
+      "BOE-A-2008-4479",
+      "title1",
+      "art-2",
+      "Artículo 2. Techo máximo de las ayudas."
+    ],
+    [
+      "BOE-A-2008-4480",
+      "title1",
+      "art-2",
+      "Artículo 2. Techo máximo de las ayudas."
+    ],
+    [
+      "BOE-A-2008-4481",
+      "title1",
+      "art-2",
+      "Artículo 2. Techo máximo de las ayudas."
+    ],
+    [
+      "BOE-A-2008-4473",
+      "title1",
+      "art-2",
+      "Artículo 2. Techo máximo de las ayudas."
+    ],
+    [
+      "BOE-A-2008-4474",
+      "title1",
+      "art-2",
+      "Artículo 2. Techo máximo de las ayudas."
+    ],
+    [
+      "BOE-A-2008-4475",
+      "title1",
+      "art-2",
+      "Artículo 2. Techo máximo de las ayudas."
+    ],
+    [
+      "BOE-A-2008-4476",
+      "title1",
+      "art-2",
+      "Artículo 2. Techo máximo de las ayudas."
+    ],
+    [
+      "BOE-A-2008-4478",
+      "title1",
+      "art-2",
+      "Artículo 2. Techo máximo de las ayudas."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title4",
+      "art-45",
+      "Artículo 45. Limitación del importe de la revalorizació"
     ]
   ],
   "soportado": [
@@ -62191,6 +62455,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-20-1991-de-7-de-juni",
       "Artículo segundo. Modificación de la Ley 20/1991, de 7 "
+    ],
+    [
+      "BOE-A-2007-20910",
+      "title1",
+      "art-5",
+      "Artículo 5. Muerte y supervivencia."
     ]
   ],
   "solicitarlo": [
@@ -63625,6 +63895,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-17",
       "Artículo 17. Familiares reagrupables."
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title3",
+      "art-9",
+      "Artículo 9. Obligaciones de los patrones de las embarca"
     ]
   ],
   "sobres": [
@@ -64065,6 +64341,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-23",
       "Artículo 23. Escrutinio general y actas de escrutinio y"
+    ],
+    [
+      "BOE-A-2007-21501",
+      "title1",
+      "art-5",
+      "Artículo 5. Votación."
     ]
   ],
   "solicito": [
@@ -65707,6 +65989,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-58",
       "Artículo 58. Actuaciones protegidas."
+    ],
+    [
+      "BOE-A-2007-21493",
+      "title2",
+      "art-24",
+      "Artículo 24. Energías renovables."
     ]
   ],
   "sobrante": [
@@ -66709,6 +66997,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-67",
       "Artículo 67. El operador público de suelo SEPES."
+    ],
+    [
+      "BOE-A-2007-19966",
+      "title1",
+      "art-4",
+      "Artículo 4. Criterios específicos aplicables por microe"
     ]
   ],
   "sobrevuelen": [
@@ -67185,6 +67479,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-20-1991-de-7-de-juni",
       "Artículo segundo. Modificación de la Ley 20/1991, de 7 "
+    ],
+    [
+      "BOE-A-2008-516",
+      "title1",
+      "art-4",
+      "Artículo 4. Medidas generales de protección."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title2",
+      "art-6",
+      "Artículo 6. Protección del patrimonio cinematográfico y"
     ]
   ],
   "solidarios": [
@@ -68269,6 +68575,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-9",
       "Artículo 9. Mantenimiento de las líneas eléctricas."
+    ],
+    [
+      "BOE-A-2007-20785",
+      "title1",
+      "art-2",
+      "Artículo 2. Transporte ferroviario."
     ]
   ],
   "sobraron": [
@@ -68687,6 +68999,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-5",
       "Artículo 5. Determinación e inversión de tendencias sig"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title2",
+      "art-17",
+      "Artículo 17. Módulo económico de distribución de fondos"
     ]
   ],
   "solicitare": [
@@ -69677,6 +69995,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
       "Artículo único. Modificación del texto articulado de la"
+    ],
+    [
+      "BOE-A-2008-747",
+      "title6",
+      "art-15",
+      "Artículo 15. Notificación del planteamiento del conflic"
     ]
   ],
   "solicitaren": [
@@ -70591,6 +70915,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-4",
       "Artículo 4. Derecho a entender y ser entendida."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title3",
+      "art-28",
+      "Artículo 28. Ayudas para la distribución de películas."
+    ],
+    [
+      "BOE-A-2007-19968",
+      "title5",
+      "art-12",
+      "Artículo 12. Condiciones básicas de accesibilidad de la"
     ]
   ],
   "sobrevengan": [
@@ -71023,6 +71359,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-5",
       "Artículo 5. Precisiones específicas del contrato."
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-54",
+      "Artículo 54. Notificación de concentración económica."
     ]
   ],
   "soberana": [
@@ -71379,6 +71721,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-9",
       "Artículo 9. Inventarios de información administrativa."
+    ],
+    [
+      "BOE-A-2007-20785",
+      "title1",
+      "art-5",
+      "Artículo 5. Transporte por carretera."
     ]
   ],
   "socioambiental": [
@@ -73779,6 +74127,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del texto refundido de l"
+    ],
+    [
+      "BOE-A-2007-21493",
+      "title2",
+      "art-25",
+      "Artículo 25. Agua."
     ]
   ],
   "sobreexplotacion": [
@@ -74307,6 +74661,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-8",
       "Artículo 8. Nacimiento, duración y extinción del derech"
+    ],
+    [
+      "BOE-A-2007-20910",
+      "title1",
+      "art-5",
+      "Artículo 5. Muerte y supervivencia."
     ]
   ],
   "sobresalgan": [
@@ -75613,6 +75973,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-4",
       "Artículo 4. Derecho a entender y ser entendida."
+    ],
+    [
+      "BOE-A-2007-19968",
+      "title5",
+      "art-12",
+      "Artículo 12. Condiciones básicas de accesibilidad de la"
     ]
   ],
   "sostuviere": [
@@ -76313,6 +76679,84 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-3",
       "Artículo 3. Actuaciones de las Administraciones pública"
+    ],
+    [
+      "BOE-A-2008-4482",
+      "title1",
+      "art-2",
+      "Artículo 2. Techo máximo de las ayudas."
+    ],
+    [
+      "BOE-A-2008-4483",
+      "title1",
+      "art-2",
+      "Artículo 2. Techo máximo de las ayudas."
+    ],
+    [
+      "BOE-A-2008-4484",
+      "title1",
+      "art-2",
+      "Artículo 2. Techo máximo de las ayudas."
+    ],
+    [
+      "BOE-A-2008-4485",
+      "title1",
+      "art-2",
+      "Artículo 2. Techo máximo de las ayudas."
+    ],
+    [
+      "BOE-A-2008-4477",
+      "title1",
+      "art-2",
+      "Artículo 2. Techo máximo de las ayudas."
+    ],
+    [
+      "BOE-A-2008-4479",
+      "title1",
+      "art-2",
+      "Artículo 2. Techo máximo de las ayudas."
+    ],
+    [
+      "BOE-A-2008-4480",
+      "title1",
+      "art-2",
+      "Artículo 2. Techo máximo de las ayudas."
+    ],
+    [
+      "BOE-A-2008-4481",
+      "title1",
+      "art-2",
+      "Artículo 2. Techo máximo de las ayudas."
+    ],
+    [
+      "BOE-A-2008-4473",
+      "title1",
+      "art-2",
+      "Artículo 2. Techo máximo de las ayudas."
+    ],
+    [
+      "BOE-A-2008-4474",
+      "title1",
+      "art-2",
+      "Artículo 2. Techo máximo de las ayudas."
+    ],
+    [
+      "BOE-A-2008-4475",
+      "title1",
+      "art-2",
+      "Artículo 2. Techo máximo de las ayudas."
+    ],
+    [
+      "BOE-A-2008-4476",
+      "title1",
+      "art-2",
+      "Artículo 2. Techo máximo de las ayudas."
+    ],
+    [
+      "BOE-A-2008-4478",
+      "title1",
+      "art-2",
+      "Artículo 2. Techo máximo de las ayudas."
     ]
   ],
   "solapa": [
@@ -78775,6 +79219,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-2",
       "Artículo 2. Definición de documento judicial militar."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-75",
+      "Artículo 75. Cuantificación de la tasa por reserva del "
     ]
   ],
   "sostenido": [
@@ -80479,6 +80929,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-5",
       "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2008-750",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title3",
+      "art-5",
+      "Artículo 5. Clasificación de la cartografía oficial."
     ]
   ],
   "solados": [
@@ -81147,6 +81609,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-33",
       "Artículo 33. Cobertura del seguro para la demostración "
+    ],
+    [
+      "BOE-A-2008-516",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "sondeo": [
@@ -82501,6 +82969,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-2",
       "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2008-4483",
+      "title1",
+      "art-2",
+      "Artículo 2. Techo máximo de las ayudas."
     ]
   ],
   "sobordo": [
@@ -83303,6 +83777,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-10",
       "Artículo 10. Incompatibilidad de los consejeros general"
+    ],
+    [
+      "BOE-A-2008-747",
+      "title6",
+      "art-12",
+      "Artículo 12. Planteamiento del conflicto por la Adminis"
     ]
   ],
   "sobrevivir": [
@@ -85423,6 +85903,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-61",
       "Artículo 61. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2007-20910",
+      "title1",
+      "art-5",
+      "Artículo 5. Muerte y supervivencia."
     ]
   ],
   "soluciona": [
@@ -85531,6 +86017,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title6",
       "art-2-6",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-747",
+      "title6",
+      "art-10",
+      "Artículo 10. Planteamiento del conflicto por la Adminis"
+    ],
+    [
+      "BOE-A-2008-747",
+      "title6",
+      "art-11",
+      "Artículo 11. Planteamiento del conflicto por las Diputa"
     ]
   ],
   "solidificado": [
@@ -87167,6 +87665,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-14",
       "Artículo 14. Especificaciones particulares de las insta"
+    ],
+    [
+      "BOE-A-2008-5269",
+      "title2",
+      "art-5",
+      "Artículo 5. Compatibilidad con otras instalaciones."
+    ],
+    [
+      "BOE-A-2008-5269",
+      "title3",
+      "art-15",
+      "Artículo 15. Especificaciones particulares de las empre"
     ]
   ],
   "sobreintensidades": [
@@ -87255,6 +87765,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-35",
       "Artículo 35. Residuos de la incineración."
+    ],
+    [
+      "BOE-A-2008-2486",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "so42": [
@@ -88475,6 +88991,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-13",
       "Artículo 13. Limitaciones de acceso público a los datos"
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title5",
+      "art-30",
+      "Artículo 30. Servicios de información geográfica."
     ]
   ],
   "sobrevivientes": [
@@ -88537,6 +89059,22 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-16",
       "Artículo 16. Terminación mediante acuerdo entre las aut"
+    ]
+  ],
+  "sopesamiento": [
+    [
+      "BOE-A-2008-3646",
+      "title2",
+      "art-7",
+      "Artículo 7. Informes y propuestas."
+    ]
+  ],
+  "solitarios": [
+    [
+      "BOE-A-2008-2112",
+      "title5",
+      "art-15",
+      "Artículo 15. Disposiciones especiales para las pruebas "
     ]
   ]
 };

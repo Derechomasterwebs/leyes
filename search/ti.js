@@ -12285,6 +12285,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-5",
       "Artículo 5. Infracciones en materia de precursores de d"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-75",
+      "Artículo 75. Cuantificación de la tasa por reserva del "
     ]
   ],
   "tiempos": [
@@ -15181,6 +15187,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-9",
       "Artículo 9. Actividades subvencionables."
+    ],
+    [
+      "BOE-A-2008-5269",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "tipicidad": [
@@ -16127,6 +16139,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2008-750",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "tiendan": [
@@ -18085,6 +18103,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-19",
       "Artículo 19. Accionistas."
+    ],
+    [
+      "BOE-A-2007-21086",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 26/1988, de 29 de ju"
     ]
   ],
   "tipicos": [
@@ -19439,6 +19463,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-7",
       "Artículo 7. Avales para garantizar valores de renta fij"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title5",
+      "art-57",
+      "Artículo 57. Avales para garantizar valores de renta fi"
+    ],
+    [
+      "BOE-A-2007-21086",
+      "title2",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 2/1981, de 25 de mar"
     ]
   ],
   "timbrados": [
@@ -20469,6 +20505,24 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-2",
       "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2008-5269",
+      "title2",
+      "art-13",
+      "Artículo 13. Proyecto de las líneas."
+    ],
+    [
+      "BOE-A-2008-2486",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-21493",
+      "title2",
+      "art-25",
+      "Artículo 25. Agua."
     ]
   ],
   "tirada": [
@@ -20753,6 +20807,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-26",
       "Artículo 26. Derechos y obligaciones de los productores"
+    ],
+    [
+      "BOE-A-2008-1180",
+      "title3",
+      "art-13",
+      "Artículo 13. De los Vicepresidentes."
     ]
   ],
   "tinta": [
@@ -22807,6 +22867,30 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-17",
       "Artículo 17. Beneficiarios y requisitos."
+    ],
+    [
+      "BOE-A-2008-5269",
+      "title2",
+      "art-13",
+      "Artículo 13. Proyecto de las líneas."
+    ],
+    [
+      "BOE-A-2008-5269",
+      "title2",
+      "art-14",
+      "Artículo 14. Interrupción y alteración del servicio."
+    ],
+    [
+      "BOE-A-2008-5269",
+      "title3",
+      "art-17",
+      "Artículo 17. Documentación y puesta en servicio de las "
+    ],
+    [
+      "BOE-A-2008-5269",
+      "title4",
+      "art-20",
+      "Artículo 20. Documentación, puesta en servicio y manten"
     ]
   ],
   "ticket": [
@@ -24331,6 +24415,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title6",
       "art-93",
       "Artículo 93. Tasas en materia de Telecomunicaciones."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-75",
+      "Artículo 75. Cuantificación de la tasa por reserva del "
     ]
   ],
   "tirajana": [
@@ -24443,6 +24533,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-7",
       "Artículo 7. Avales para garantizar valores de renta fij"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title5",
+      "art-57",
+      "Artículo 57. Avales para garantizar valores de renta fi"
     ]
   ],
   "tintes": [
@@ -24539,6 +24635,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "articulo-decimotercero-modificacion-del-real-decreto-919-200",
       "Artículo decimotercero. Modificación del Real Decreto 9"
+    ],
+    [
+      "BOE-A-2007-21086",
+      "title3",
+      "art-3",
+      "Artículo 3. Fomento de la independencia de las entidade"
+    ],
+    [
+      "BOE-A-2007-21086",
+      "title5",
+      "art-10",
+      "Artículo 10. Cálculo de los costes arancelarios."
     ]
   ],
   "tietar": [
@@ -25023,6 +25131,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-11",
       "Artículo 11. Aportaciones."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title3",
+      "art-28",
+      "Artículo 28. Ayudas para la distribución de películas."
     ]
   ],
   "tienta": [
@@ -25557,6 +25671,14 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-19",
       "Artículo 19. Programa de Protección Radiológica."
+    ]
+  ],
+  "tirar": [
+    [
+      "BOE-A-2008-516",
+      "title1",
+      "art-4",
+      "Artículo 4. Medidas generales de protección."
     ]
   ]
 };

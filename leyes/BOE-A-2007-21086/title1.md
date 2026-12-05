@@ -1,0 +1,10 @@
+<!-- ART:art-1 -->
+# Artículo 1. Modificación de la Ley 26/1988, de 29 de julio, sobre Disciplina e Intervención de las entidades de crédito.
+
+1. El artículo 48, apartado 2, letra a) de la Ley 26/1988, de 29 de julio, sobre Disciplina e Intervención de las entidades de crédito, pasa a tener el siguiente texto:
+
+«a) Establecer que los correspondientes contratos se formalicen por escrito y dictar las normas precisas para asegurar que los mismos reflejen de forma explícita y con la necesaria claridad los compromisos contraídos por las partes y los derechos de las mismas ante las eventualidades propias de cada clase de operación, en especial, las cuestiones referidas a la transparencia de las condiciones financieras de los créditos o préstamos hipotecarios. A tal efecto, podrá determinar las cuestiones o eventualidades que los contratos referentes a operaciones financieras típicas con su clientela habrán de tratar o prever de forma expresa, exigir el establecimiento por las entidades de modelos para ellos e imponer alguna modalidad de control administrativo sobre dichos modelos. La información relativa a la transparencia de los créditos o préstamos hipotecarios, siempre que la hipoteca recaiga sobre una vivienda, se suministrará con independencia de la cuantía de los mismos.»
+
+2. Se introduce una nueva letra h), en el apartado 2 del artículo 48.2 de la Ley 26/1988, de 29 de julio, sobre Disciplina e Intervención de las entidades de crédito, con el siguiente tenor literal:
+
+«h) Determinar la información mínima que las entidades de crédito deberán facilitar a sus clientes con antelación razonable a que estos asuman cualquier obligación contractual con la entidad o acepten cualquier contrato u oferta de contrato, así como las operaciones o contratos bancarios en que tal información pre-contractual será exigible. Dicha información tendrá por objeto permitir al cliente conocer las características esenciales de los productos propuestos y evaluar si estos se ajustan a sus necesidades y, cuando pueda verse afectada, a su situación financiera.»

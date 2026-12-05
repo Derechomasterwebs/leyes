@@ -2657,6 +2657,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-12",
       "Artículo 12. Mantenimiento de la eficiencia energética "
+    ],
+    [
+      "BOE-A-2008-750",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2008-646",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
     ]
   ],
   "fuera": [
@@ -6681,6 +6693,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-general-sobre-pro",
       "Artículo único. Modificación del Reglamento general sob"
+    ],
+    [
+      "BOE-A-2008-747",
+      "title6",
+      "art-13",
+      "Artículo 13. Procedimiento a seguir para el inicio de l"
     ]
   ],
   "futuro": [
@@ -7813,6 +7831,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "art-93",
       "Artículo 93. Tasas en materia de Telecomunicaciones."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-75",
+      "Artículo 75. Cuantificación de la tasa por reserva del "
     ]
   ],
   "funcionarios": [
@@ -31601,6 +31625,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title8",
       "art-16",
       "Artículo 16. Condiciones de licenciamiento aplicables."
+    ],
+    [
+      "BOE-A-2008-5159",
+      "title3",
+      "art-6",
+      "Artículo 6. Modelo de Red de Referencia."
+    ],
+    [
+      "BOE-A-2007-19968",
+      "title3",
+      "art-4",
+      "Artículo 4. Condiciones básicas de accesibilidad al ser"
     ]
   ],
   "funcionar": [
@@ -32077,6 +32113,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-18",
       "Artículo 18. Comisiones Ejecutivas Territoriales."
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title3",
+      "art-9",
+      "Artículo 9. Sistema de depósito, devolución y retorno."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title2",
+      "art-17",
+      "Artículo 17. Normas generales para Salas «X»."
     ]
   ],
   "fumando": [
@@ -33349,6 +33397,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-13",
       "Artículo 13. Normas de funcionamiento."
+    ],
+    [
+      "BOE-A-2008-1180",
+      "title3",
+      "art-16",
+      "Artículo 16. Funcionamiento del Consejo General del Sis"
+    ],
+    [
+      "BOE-A-2008-2",
+      "title3",
+      "art-5",
+      "Artículo 5. Del Pleno, de la Comisión Permanente y de l"
     ]
   ],
   "fuesen": [
@@ -34457,6 +34517,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-25",
       "Artículo 25. Contenido del proyecto de reparación."
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title3",
+      "art-10",
+      "Artículo 10. Obligaciones de las personas embarcadas."
     ]
   ],
   "funciona": [
@@ -36307,6 +36373,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-3",
       "Artículo 3. Composición."
+    ],
+    [
+      "BOE-A-2008-2",
+      "title3",
+      "art-9",
+      "Artículo 9. De la Comisión Permanente."
     ]
   ],
   "funerario": [
@@ -38129,6 +38201,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "art-17",
       "Artículo 17. Informe con resultado de apto."
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title4",
+      "art-25",
+      "Artículo 25. Inscripción de las denominaciones oficiale"
     ]
   ],
   "fundacionales": [
@@ -40117,6 +40195,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2008-5269",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2007-21493",
+      "title2",
+      "art-10",
+      "Artículo 10. Delimitación y calificación de zonas rural"
     ]
   ],
   "fundamentara": [
@@ -42207,6 +42297,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-46",
       "Artículo 46. Lista de personalidades independientes."
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-45",
+      "Artículo 45. Procedimiento de retirada de la exención p"
+    ],
+    [
+      "BOE-A-2007-20910",
+      "title1",
+      "art-1",
+      "Artículo 1. Incapacidad temporal."
     ]
   ],
   "fundamentadas": [
@@ -43755,6 +43857,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo tercero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2007-21086",
+      "title3",
+      "art-6",
+      "Artículo 6. Régimen de participaciones significativas."
     ]
   ],
   "funcionado": [
@@ -45373,6 +45481,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo tercero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-54",
+      "Artículo 54. Notificación de concentración económica."
     ]
   ],
   "funcionariado": [
@@ -45941,6 +46055,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title7",
       "art-111",
       "Artículo 111. Cesión de la recaudación líquida por Impu"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-90",
+      "Artículo 90. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-98",
+      "Artículo 98. Cesión de la recaudación líquida por Impue"
     ]
   ],
   "fueloleo": [
@@ -46681,6 +46807,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-3",
       "Artículo 3. Régimen aplicable a las ayudas a personas f"
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-57",
+      "Artículo 57. Formulario abreviado de notificación."
+    ],
+    [
+      "BOE-A-2008-516",
+      "title1",
+      "art-4",
+      "Artículo 4. Medidas generales de protección."
     ]
   ],
   "fugas": [
@@ -48613,6 +48751,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "art-59",
       "Artículo 59. Objeto, ámbito de aplicación y dotación."
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-57",
+      "Artículo 57. Formulario abreviado de notificación."
     ]
   ],
   "fundadora": [

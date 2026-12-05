@@ -278,5 +278,13 @@ window.BOE_SEARCH_SHARDS["mt"] = {
       "art-40",
       "Artículo 40. Zonas geográficas de UAS generales por raz"
     ]
+  ],
+  "mtas": [
+    [
+      "BOE-A-2007-20274",
+      "title1",
+      "art-8",
+      "Artículo 8. Solicitudes."
+    ]
   ]
 };

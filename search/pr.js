@@ -5189,6 +5189,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title4",
       "art-32",
       "Artículo 32. Producción."
+    ],
+    [
+      "BOE-A-2008-516",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "presentacion": [
@@ -29501,6 +29507,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "art-9",
       "Artículo 9. Mantenimiento de las líneas eléctricas."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-75",
+      "Artículo 75. Cuantificación de la tasa por reserva del "
     ]
   ],
   "procedimiento": [
@@ -62787,6 +62799,48 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "art-13",
       "Artículo 13. La Subdirección General de Políticas Activ"
+    ],
+    [
+      "BOE-A-2008-750",
+      "title2",
+      "art-4",
+      "Artículo 4. Competencia general."
+    ],
+    [
+      "BOE-A-2008-750",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2008-750",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2008-750",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title2",
+      "art-18",
+      "Artículo 18. Cuota de pantalla."
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title5",
+      "art-28",
+      "Artículo 28. Competencias."
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title6",
+      "art-33",
+      "Artículo 33. Funciones del Pleno."
     ]
   ],
   "problemas": [
@@ -64713,6 +64767,18 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines del Museo Nacional de Escultura."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title2",
+      "art-17",
+      "Artículo 17. Normas generales para Salas «X»."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title4",
+      "art-39",
+      "Artículo 39. Infracciones."
     ]
   ],
   "promover": [
@@ -77589,6 +77655,18 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title2",
       "art-10",
       "Artículo 10. Maternidad, incapacidad temporal y extinci"
+    ],
+    [
+      "BOE-A-2008-747",
+      "title6",
+      "art-13",
+      "Artículo 13. Procedimiento a seguir para el inicio de l"
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title4",
+      "art-39",
+      "Artículo 39. Infracciones."
     ]
   ],
   "propiedad": [
@@ -113873,6 +113951,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-general-sobre-i",
       "Artículo primero. Modificación del Reglamento general s"
+    ],
+    [
+      "BOE-A-2007-21086",
+      "title2",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 2/1981, de 25 de mar"
     ]
   ],
   "practicajes": [
@@ -116865,6 +116949,18 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title3",
       "art-22",
       "Artículo 22. Entrega y traslado."
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-56",
+      "Artículo 56. Forma y contenido de la notificación."
+    ],
+    [
+      "BOE-A-2007-20910",
+      "title1",
+      "art-1",
+      "Artículo 1. Incapacidad temporal."
     ]
   ],
   "prototipos": [
@@ -121691,6 +121787,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title2",
       "art-9",
       "Artículo 9. Concurso con otros procedimientos."
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-38",
+      "Artículo 38. Contenido de la resolución."
     ]
   ],
   "procedido": [
@@ -123575,6 +123677,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title2",
       "art-36",
       "Artículo 36. Procedimiento para la declaración de pérdi"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-81",
+      "Artículo 81. Tasa por prestación de servicios y utiliza"
     ]
   ],
   "prohibir": [
@@ -132733,6 +132841,18 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title3",
+      "art-22",
+      "Artículo 22. Bases y coordinación de la planificación g"
+    ],
+    [
+      "BOE-A-2007-19968",
+      "title4",
+      "art-8",
+      "Artículo 8. Condiciones básicas de accesibilidad a los "
     ]
   ],
   "prestando": [
@@ -137005,6 +137125,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "art-8",
       "Artículo 8. Etiquetado específico de los preparados de "
+    ],
+    [
+      "BOE-A-2008-516",
+      "title1",
+      "art-5",
+      "Artículo 5. Medidas complementarias de protección."
     ]
   ],
   "prestaran": [
@@ -139693,6 +139819,24 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title6",
       "art-66",
       "Artículo 66. Priorización de la ayuda por explotación p"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title3",
+      "art-23",
+      "Artículo 23. Oferta de empleo público u otro instrument"
+    ],
+    [
+      "BOE-A-2007-21493",
+      "title2",
+      "art-20",
+      "Artículo 20. Diversificación Económica."
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title3",
+      "art-7",
+      "Artículo 7. Competencias de la Administración General d"
     ]
   ],
   "preceptos": [
@@ -144655,6 +144799,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title3",
       "art-9",
       "Artículo 9. Suministro de información e inteligencia."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title2",
+      "art-17",
+      "Artículo 17. Módulo económico de distribución de fondos"
     ]
   ],
   "productivos": [
@@ -148865,6 +149015,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title3",
       "art-9",
       "Artículo 9. Plan de seguridad."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title2",
+      "art-17",
+      "Artículo 17. Módulo económico de distribución de fondos"
     ]
   ],
   "proporcional": [
@@ -152565,6 +152721,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "articulo-decimosexto-modificacion-del-real-decreto-2060-2008",
       "Artículo decimosexto. Modificación del Real Decreto 206"
+    ],
+    [
+      "BOE-A-2008-2486",
+      "title1",
+      "art-9",
+      "Artículo 9. Actividades de valorización de residuos de "
     ]
   ],
   "proyeccion": [
@@ -153585,6 +153747,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "art-7",
       "Artículo 7. Calificación de las infracciones. Infraccio"
+    ],
+    [
+      "BOE-A-2007-21493",
+      "title2",
+      "art-10",
+      "Artículo 10. Delimitación y calificación de zonas rural"
     ]
   ],
   "preparaciones": [
@@ -174623,6 +174791,48 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "art-4",
       "Artículo 4. Zonas de protección."
+    ],
+    [
+      "BOE-A-2008-4482",
+      "title1",
+      "art-3",
+      "Artículo 3. Zonas prioritarias."
+    ],
+    [
+      "BOE-A-2008-4483",
+      "title1",
+      "art-3",
+      "Artículo 3. Zonas prioritarias."
+    ],
+    [
+      "BOE-A-2008-4483",
+      "title1",
+      "art-11",
+      "Artículo 11. Criterios de valoración de los proyectos."
+    ],
+    [
+      "BOE-A-2008-4484",
+      "title1",
+      "art-3",
+      "Artículo 3. Zonas prioritarias."
+    ],
+    [
+      "BOE-A-2008-4485",
+      "title1",
+      "art-3",
+      "Artículo 3. Zonas prioritarias."
+    ],
+    [
+      "BOE-A-2008-4477",
+      "title1",
+      "art-3",
+      "Artículo 3. Zonas prioritarias."
+    ],
+    [
+      "BOE-A-2008-4477",
+      "title1",
+      "art-11",
+      "Artículo 11. Criterios de valoración de los proyectos."
     ]
   ],
   "probables": [
@@ -180437,6 +180647,24 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo tercero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title3",
+      "art-38",
+      "Artículo 38. Contratación de personal laboral con cargo"
+    ],
+    [
+      "BOE-A-2007-21086",
+      "title3",
+      "art-6",
+      "Artículo 6. Régimen de participaciones significativas."
+    ],
+    [
+      "BOE-A-2007-20910",
+      "title1",
+      "art-1",
+      "Artículo 1. Incapacidad temporal."
     ]
   ],
   "protocolos": [
@@ -187241,6 +187469,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title3",
       "art-11",
       "Artículo 11. Ordenación de las actuaciones de inspecció"
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title2",
+      "art-18",
+      "Artículo 18. Cuota de pantalla."
     ]
   ],
   "provienen": [
@@ -187959,6 +188193,18 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "art-8",
       "Artículo 8. Instrucción, resolución y pago."
+    ],
+    [
+      "BOE-A-2008-2486",
+      "title1",
+      "art-7",
+      "Artículo 7. Obligaciones generales del gestor de residu"
+    ],
+    [
+      "BOE-A-2007-21916",
+      "title1",
+      "art-10",
+      "Artículo 10. Instrucción, resolución y pago."
     ]
   ],
   "pretende": [
@@ -191051,6 +191297,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title4",
       "art-24",
       "Artículo 24. Derechos del niño."
+    ],
+    [
+      "BOE-A-2008-1180",
+      "title2",
+      "art-7",
+      "Artículo 7. Comisión Técnica de Trabajo de Directores G"
     ]
   ],
   "preparen": [
@@ -196157,6 +196409,18 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2008-750",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2008-646",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "presidencia": [
@@ -197709,6 +197973,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title6",
       "art-63",
       "Artículo 63. Efectos de la concesión o de la denegación"
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones de los capitanes marítimos."
     ]
   ],
   "propuestos": [
@@ -199881,6 +200151,18 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "articulo-sexto-modificacion-de-la-ley-20-1991-de-7-de-junio-",
       "Artículo sexto. Modificación de la Ley 20/1991, de 7 de"
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title3",
+      "art-8",
+      "Artículo 8. Obligaciones del coordinador de seguridad."
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title4",
+      "art-12",
+      "Artículo 12. Obligaciones del coordinador de seguridad "
     ]
   ],
   "proponente": [
@@ -215311,6 +215593,18 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 35/2006, de 28 de no"
+    ],
+    [
+      "BOE-A-2008-5269",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2008-899",
+      "title2",
+      "art-20",
+      "Artículo 20. Obligaciones del personal."
     ]
   ],
   "presume": [
@@ -219515,6 +219809,24 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "art-4",
       "Artículo 4. Objetivos del Fondo y principios que lo ins"
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title4",
+      "art-13",
+      "Artículo 13. Medidas de prevención, de mejora del rendi"
+    ],
+    [
+      "BOE-A-2008-1",
+      "title1",
+      "art-3",
+      "Artículo 3. Colecciones y accesibilidad a las bibliotec"
+    ],
+    [
+      "BOE-A-2007-21493",
+      "title2",
+      "art-16",
+      "Artículo 16. Apoyo a la agricultura territorial."
     ]
   ],
   "preferencias": [
@@ -220405,6 +220717,18 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "art-10",
       "Artículo 10. Características y organización de los peri"
+    ],
+    [
+      "BOE-A-2008-750",
+      "title4",
+      "art-13",
+      "Artículo 13. Preferencias para el acceso a este ciclo f"
+    ],
+    [
+      "BOE-A-2008-646",
+      "title4",
+      "art-13",
+      "Artículo 13. Preferencias para el acceso a este ciclo f"
     ]
   ],
   "prioritariamente": [
@@ -220803,6 +221127,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title2",
       "art-9",
       "Articulo 9. Subvenciones durante el proceso de búsqueda"
+    ],
+    [
+      "BOE-A-2007-21493",
+      "title2",
+      "art-16",
+      "Artículo 16. Apoyo a la agricultura territorial."
     ]
   ],
   "probabilidad": [
@@ -226591,6 +226921,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title15",
       "art-532",
       "Artículo 532. Legitimación para publicidad de los pacto"
+    ],
+    [
+      "BOE-A-2007-21086",
+      "title6",
+      "art-12",
+      "Artículo 12. Modificación de la Ley 2/1981, de 25 de ma"
     ]
   ],
   "preferentes": [
@@ -228073,6 +228409,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
       "Artículo único. Modificación del texto articulado de la"
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-48",
+      "Artículo 48. Solicitudes abreviadas de exención."
     ]
   ],
   "prorrata": [
@@ -228675,6 +229017,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title7",
       "art-94",
       "Artículo 94. Venta directa."
+    ],
+    [
+      "BOE-A-2007-21086",
+      "title2",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 2/1981, de 25 de mar"
     ]
   ],
   "presumiendose": [
@@ -231579,6 +231927,84 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title2",
       "art-3",
       "Artículo 3. Comisión técnica de prevención y reparación"
+    ],
+    [
+      "BOE-A-2008-4482",
+      "title1",
+      "art-9",
+      "Artículo 9. Requisitos de los proyectos."
+    ],
+    [
+      "BOE-A-2008-4483",
+      "title1",
+      "art-9",
+      "Artículo 9. Requisitos de los proyectos."
+    ],
+    [
+      "BOE-A-2008-4484",
+      "title1",
+      "art-9",
+      "Artículo 9. Requisitos de los proyectos."
+    ],
+    [
+      "BOE-A-2008-4485",
+      "title1",
+      "art-9",
+      "Artículo 9. Requisitos de los proyectos."
+    ],
+    [
+      "BOE-A-2008-4477",
+      "title1",
+      "art-9",
+      "Artículo 9. Requisitos de los proyectos."
+    ],
+    [
+      "BOE-A-2008-4479",
+      "title1",
+      "art-9",
+      "Artículo 9. Requisitos de los proyectos."
+    ],
+    [
+      "BOE-A-2008-4480",
+      "title1",
+      "art-9",
+      "Artículo 9. Requisitos de los proyectos."
+    ],
+    [
+      "BOE-A-2008-4481",
+      "title1",
+      "art-9",
+      "Artículo 9. Requisitos de los proyectos."
+    ],
+    [
+      "BOE-A-2008-4473",
+      "title1",
+      "art-9",
+      "Artículo 9. Requisitos de los proyectos."
+    ],
+    [
+      "BOE-A-2008-4474",
+      "title1",
+      "art-9",
+      "Artículo 9. Requisitos de los proyectos."
+    ],
+    [
+      "BOE-A-2008-4475",
+      "title1",
+      "art-9",
+      "Artículo 9. Requisitos de los proyectos."
+    ],
+    [
+      "BOE-A-2008-4476",
+      "title1",
+      "art-9",
+      "Artículo 9. Requisitos de los proyectos."
+    ],
+    [
+      "BOE-A-2008-4478",
+      "title1",
+      "art-9",
+      "Artículo 9. Requisitos de los proyectos."
     ]
   ],
   "progenitor": [
@@ -233795,6 +234221,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title2",
       "art-25",
       "Artículo 25. Precios máximos de venta."
+    ],
+    [
+      "BOE-A-2008-899",
+      "title2",
+      "art-14",
+      "Artículo 14. Vigilancia de la salud."
     ]
   ],
   "proporcionalmente": [
@@ -242029,6 +242461,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title3",
       "art-8",
       "Artículo 8. Modificación del Reglamento del Impuesto so"
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-57",
+      "Artículo 57. Formulario abreviado de notificación."
     ]
   ],
   "primero": [
@@ -245133,6 +245571,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "articulo-cuarto-modificacion-del-reglamento-sobre-colaboraci",
       "Artículo cuarto. Modificación del Reglamento sobre cola"
+    ],
+    [
+      "BOE-A-2008-747",
+      "title4",
+      "art-5",
+      "Artículo 5. Nombramiento, cese y retribución de los árb"
     ]
   ],
   "prevenido": [
@@ -246919,6 +247363,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title2",
       "art-36",
       "Artículo 36. Procedimiento para la declaración de pérdi"
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-29",
+      "Artículo 29. Acumulación, desglose y ampliación de expe"
     ]
   ],
   "probase": [
@@ -249341,6 +249791,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title3",
       "art-12",
       "Artículo 12. Información contenida en las inscripciones"
+    ],
+    [
+      "BOE-A-2008-747",
+      "title6",
+      "art-16",
+      "Artículo 16. Tramitación."
     ]
   ],
   "promuevan": [
@@ -250755,6 +251211,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title4",
       "art-15",
       "Artículo 15. Correspondencia de los módulos profesional"
+    ],
+    [
+      "BOE-A-2008-750",
+      "title4",
+      "art-15",
+      "Artículo 15. Convalidaciones y exenciones."
     ]
   ],
   "promotores": [
@@ -253065,6 +253527,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title5",
       "art-25",
       "Artículo 25. Constitución del Consejo."
+    ],
+    [
+      "BOE-A-2007-21501",
+      "title1",
+      "art-4",
+      "Artículo 4. Envío de la documentación electoral."
     ]
   ],
   "protestas": [
@@ -256639,6 +257107,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "articulo-sexto-modificacion-de-la-ley-20-1991-de-7-de-junio-",
       "Artículo sexto. Modificación de la Ley 20/1991, de 7 de"
+    ],
+    [
+      "BOE-A-2008-747",
+      "title6",
+      "art-15",
+      "Artículo 15. Notificación del planteamiento del conflic"
     ]
   ],
   "proximidad": [
@@ -257457,6 +257931,30 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title2",
       "art-13",
       "Artículo 13. Zonas y límites para la demostración."
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title4",
+      "art-12",
+      "Artículo 12. Tratamiento y reciclaje."
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title5",
+      "art-14",
+      "Artículo 14. Normas específicas de seguridad."
+    ],
+    [
+      "BOE-A-2007-21493",
+      "title2",
+      "art-22",
+      "Artículo 22. Creación y mantenimiento del empleo."
+    ],
+    [
+      "BOE-A-2007-21493",
+      "title2",
+      "art-30",
+      "Artículo 30. Sanidad."
     ]
   ],
   "preven": [
@@ -258323,6 +258821,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "art-2",
       "Artículo 2. Derechos y obligaciones de los suministrado"
+    ],
+    [
+      "BOE-A-2007-21493",
+      "title2",
+      "art-14",
+      "Artículo 14. Seguimiento interno."
     ]
   ],
   "presidencias": [
@@ -266623,6 +267127,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title3",
       "art-13",
       "Artículo 13. Requisitos para el acceso a medicamentos e"
+    ],
+    [
+      "BOE-A-2008-2486",
+      "title1",
+      "art-10",
+      "Artículo 10. Tratamiento de residuos de construcción y "
     ]
   ],
   "promovera": [
@@ -272329,6 +272839,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2007-22438",
+      "title2",
+      "art-27",
+      "Artículo 27. Control de la validez de la adopción const"
     ]
   ],
   "produce": [
@@ -276655,6 +277171,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2007-19968",
+      "title5",
+      "art-12",
+      "Artículo 12. Condiciones básicas de accesibilidad de la"
     ]
   ],
   "preparatorio": [
@@ -278125,6 +278647,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title4",
       "art-25",
       "Artículo 25. Obligaciones del centinela."
+    ],
+    [
+      "BOE-A-2008-516",
+      "title1",
+      "art-5",
+      "Artículo 5. Medidas complementarias de protección."
     ]
   ],
   "presida": [
@@ -280751,6 +281279,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2007-21086",
+      "title3",
+      "art-6",
+      "Artículo 6. Régimen de participaciones significativas."
     ]
   ],
   "proviene": [
@@ -283255,6 +283789,24 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificación del Reglamento del Dominio Púb"
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title2",
+      "art-2",
+      "Artículo 2. Conductas excluidas del concepto de menor i"
+    ],
+    [
+      "BOE-A-2007-22438",
+      "title2",
+      "art-17",
+      "Artículo 17. Competencia de los cónsules en la constitu"
+    ],
+    [
+      "BOE-A-2007-22438",
+      "title2",
+      "art-19",
+      "Artículo 19. Capacidad del adoptando y consentimientos "
     ]
   ],
   "prensa": [
@@ -286385,6 +286937,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "art-4",
       "Artículo 4. Régimen de las convocatorias."
+    ],
+    [
+      "BOE-A-2008-2486",
+      "title1",
+      "art-6",
+      "Artículo 6. Régimen de control de la producción, posesi"
     ]
   ],
   "provistas": [
@@ -288091,6 +288649,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "art-4",
       "Artículo 4. Comunicación de las medidas adoptadas en el"
+    ],
+    [
+      "BOE-A-2007-20910",
+      "title1",
+      "art-1",
+      "Artículo 1. Incapacidad temporal."
     ]
   ],
   "prevaleceran": [
@@ -288309,6 +288873,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-22438",
+      "title2",
+      "art-25",
+      "Artículo 25. Normas internacionales."
     ]
   ],
   "promulgarse": [
@@ -292099,6 +292669,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title2",
       "art-9",
       "Articulo 9. Especialidades en la contratación a realiza"
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title2",
+      "art-9",
+      "Artículo 9. Ejercicio de la función de promoción de la "
     ]
   ],
   "prelacion": [
@@ -296127,6 +296703,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title2",
       "art-7",
       "Artículo 7. Programa formativo específico para favorece"
+    ],
+    [
+      "BOE-A-2007-21493",
+      "title2",
+      "art-23",
+      "Artículo 23. Infraestructuras, equipamientos y servicio"
     ]
   ],
   "prioritaria": [
@@ -296999,6 +297581,36 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title2",
       "art-64",
       "Artículo 64. Condiciones de las actuaciones protegidas."
+    ],
+    [
+      "BOE-A-2008-4482",
+      "title1",
+      "art-3",
+      "Artículo 3. Zonas prioritarias."
+    ],
+    [
+      "BOE-A-2008-4482",
+      "title1",
+      "art-11",
+      "Artículo 11. Criterios de valoración de los proyectos."
+    ],
+    [
+      "BOE-A-2008-4484",
+      "title1",
+      "art-3",
+      "Artículo 3. Zonas prioritarias."
+    ],
+    [
+      "BOE-A-2008-4484",
+      "title1",
+      "art-11",
+      "Artículo 11. Criterios de valoración de proyectos."
+    ],
+    [
+      "BOE-A-2008-4485",
+      "title1",
+      "art-3",
+      "Artículo 3. Zonas prioritarias."
     ]
   ],
   "presidenta": [
@@ -297647,6 +298259,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title6",
       "art-24",
       "Artículo 24. Presidencia de los actos corporativos públ"
+    ],
+    [
+      "BOE-A-2008-2389",
+      "title2",
+      "art-9",
+      "Artículo 9. Estructura de las secciones y subsecciones."
     ]
   ],
   "preeminente": [
@@ -298383,6 +299001,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-general-sobre-i",
       "Artículo primero. Modificación del Reglamento general s"
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title3",
+      "art-7",
+      "Artículo 7. Sistemas individuales de responsabilidad am"
     ]
   ],
   "practicantes": [
@@ -299059,6 +299683,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-5269",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "preinscripcion": [
@@ -301807,6 +302437,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2008-747",
+      "title6",
+      "art-16",
+      "Artículo 16. Tramitación."
     ]
   ],
   "provenga": [
@@ -302175,6 +302811,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title2",
       "art-4",
       "Artículo 4. Clases de permiso de conducción y edad requ"
+    ],
+    [
+      "BOE-A-2007-20910",
+      "title1",
+      "art-2",
+      "Artículo 2. Incapacidad permanente."
     ]
   ],
   "provisiones": [
@@ -310379,6 +311021,18 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title3",
       "art-11",
       "Artículo 11. Comisión Técnico-Asesora de Catalogación."
+    ],
+    [
+      "BOE-A-2008-5159",
+      "title3",
+      "art-5",
+      "Artículo 5. Retribución de la actividad de distribución"
+    ],
+    [
+      "BOE-A-2007-21493",
+      "title2",
+      "art-22",
+      "Artículo 22. Creación y mantenimiento del empleo."
     ]
   ],
   "proveedoras": [
@@ -316087,6 +316741,24 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title2",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title2",
+      "art-15",
+      "Artículo 15. Normas generales."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title2",
+      "art-18",
+      "Artículo 18. Cuota de pantalla."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title4",
+      "art-39",
+      "Artículo 39. Infracciones."
     ]
   ],
   "proyectado": [
@@ -321781,6 +322453,18 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title2",
       "art-20",
       "Artículo 20. Encomienda de funciones en materia de prot"
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title4",
+      "art-10",
+      "Artículo 10. Recogida de los residuos de pilas y acumul"
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title3",
+      "art-7",
+      "Artículo 7. Competencias de la Administración General d"
     ]
   ],
   "preestablecidos": [
@@ -323261,6 +323945,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "art-8",
       "Artículo 8. Obligaciones de los titulares."
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title6",
+      "art-37",
+      "Artículo 37. Secretaría Técnica."
     ]
   ],
   "proporciona": [
@@ -323689,6 +324379,18 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito objetivo de aplicación."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-117",
+      "Artículo 117. Garantía de financiación de los servicios"
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title3",
+      "art-5",
+      "Artículo 5. Clasificación de la cartografía oficial."
     ]
   ],
   "previabilidad": [
@@ -328803,6 +329505,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title2",
       "art-10",
       "Artículo 10. Eficacia del certificado."
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-50",
+      "Artículo 50. Presentación y tramitación de las solicitu"
     ]
   ],
   "proporcionales": [
@@ -331639,6 +332347,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title5",
       "art-49",
       "Artículo 49. Normas de funcionamiento."
+    ],
+    [
+      "BOE-A-2008-1180",
+      "title2",
+      "art-6",
+      "Artículo 6. Funciones."
     ]
   ],
   "prestada": [
@@ -333011,6 +333725,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title15",
       "art-498",
       "Artículo 498. Obligación de acordar el reparto del divi"
+    ],
+    [
+      "BOE-A-2007-21086",
+      "title2",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 2/1981, de 25 de mar"
     ]
   ],
   "preliminares": [
@@ -335907,6 +336627,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title4",
       "art-16",
       "Artículo 16. Modalidades de actuaciones de inspección a"
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-49",
+      "Artículo 49. Solicitudes de reducción del importe de la"
     ]
   ],
   "prestaba": [
@@ -336419,6 +337145,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title4",
       "art-26",
       "Artículo 26. Acceso a la red de transporte y a los luga"
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title3",
+      "art-9",
+      "Artículo 9. Estructura del Plan Cartográfico Nacional."
     ]
   ],
   "preponderancia": [
@@ -337351,6 +338083,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title5",
       "art-46",
       "Artículo 46. Lista de personalidades independientes."
+    ],
+    [
+      "BOE-A-2008-1180",
+      "title4",
+      "art-27",
+      "Artículo 27. Objetivos."
     ]
   ],
   "proseguira": [
@@ -338861,6 +339599,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title6",
       "art-29",
       "Artículo 29. Indemnización de la iniciativa y promoción"
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title3",
+      "art-8",
+      "Artículo 8. Obligaciones del coordinador de seguridad."
     ]
   ],
   "productores": [
@@ -340607,6 +341351,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title3",
       "art-9",
       "Artículo 9. Toma de posesión de los Académicos de Númer"
+    ],
+    [
+      "BOE-A-2008-5269",
+      "title3",
+      "art-17",
+      "Artículo 17. Documentación y puesta en servicio de las "
     ]
   ],
   "prestare": [
@@ -342893,6 +343643,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title4",
       "art-17",
       "Artículo 17. Desarrollo de las actuaciones."
+    ],
+    [
+      "BOE-A-2008-2251",
+      "title2",
+      "art-2",
+      "Artículo 2. Finalidad y carácter singular de las ayudas"
     ]
   ],
   "proviniere": [
@@ -343809,6 +344565,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title4",
       "art-26",
       "Artículo 26. Daños en establecimientos mercantiles o in"
+    ],
+    [
+      "BOE-A-2007-21086",
+      "title6",
+      "art-12",
+      "Artículo 12. Modificación de la Ley 2/1981, de 25 de ma"
     ]
   ],
   "procediese": [
@@ -344153,6 +344915,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "articulo-cuarto-bonificacion-en-el-impuesto-sobre-actividade",
       "Artículo cuarto. Bonificación en el Impuesto sobre Acti"
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title3",
+      "art-8",
+      "Artículo 8. Sistemas colectivos de responsabilidad ampl"
     ]
   ],
   "pretendido": [
@@ -346037,6 +346805,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "art-4",
       "Artículo 4. Patronato del Museo Nacional Colegio de San"
+    ],
+    [
+      "BOE-A-2008-1180",
+      "title4",
+      "art-29",
+      "Artículo 29. Órganos."
     ]
   ],
   "proyecten": [
@@ -346183,6 +346957,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title3",
       "art-42",
       "Artículo 42. Programa de fundación."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title2",
+      "art-18",
+      "Artículo 18. Cuota de pantalla."
     ]
   ],
   "problema": [
@@ -346623,6 +347403,18 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title5",
       "art-55",
       "Artículo 55. Publicación del acuerdo."
+    ],
+    [
+      "BOE-A-2008-5269",
+      "title2",
+      "art-12",
+      "Artículo 12. Equipos y materiales."
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-69",
+      "Artículo 69. Presentación de compromisos en primera y e"
     ]
   ],
   "profesionalizacion": [
@@ -347445,6 +348237,18 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title2",
       "art-66",
       "Artículo 66. Financiación de las actuaciones protegidas"
+    ],
+    [
+      "BOE-A-2007-21086",
+      "title4",
+      "art-7",
+      "Artículo 7. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-21086",
+      "title4",
+      "art-9",
+      "Artículo 9. Compensación por riesgo de tipo de interés."
     ]
   ],
   "prorrogarlo": [
@@ -347713,6 +348517,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title5",
       "art-55",
       "Artículo 55. Ajustes al valor inicial de la participaci"
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title2",
+      "art-18",
+      "Artículo 18. Cuota de pantalla."
     ]
   ],
   "principado": [
@@ -348339,6 +349149,48 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-38-1992-de-28-de-dic",
       "Artículo tercero. Modificación de la Ley 38/1992, de 28"
+    ],
+    [
+      "BOE-A-2008-4728",
+      "title1",
+      "art-5",
+      "Artículo 5. Composición de los órganos de gobierno, adm"
+    ],
+    [
+      "BOE-A-2008-4475",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito geográfico."
+    ],
+    [
+      "BOE-A-2008-4475",
+      "title1",
+      "art-3",
+      "Artículo 3. Zonas prioritarias."
+    ],
+    [
+      "BOE-A-2008-4475",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2008-4475",
+      "title1",
+      "art-8",
+      "Artículo 8. Tipos y dimensiones mínimas de los proyecto"
+    ],
+    [
+      "BOE-A-2008-4475",
+      "title1",
+      "art-12",
+      "Artículo 12. Administración y gestión de los incentivos"
+    ],
+    [
+      "BOE-A-2008-4475",
+      "title1",
+      "art-13",
+      "Artículo 13. Informe sobre el grado de ejecución de los"
     ]
   ],
   "practiquen": [
@@ -352225,6 +353077,18 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "art-9",
       "Artículo 9. Presentación y publicidad."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title2",
+      "art-18",
+      "Artículo 18. Cuota de pantalla."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title3",
+      "art-19",
+      "Artículo 19. Disposiciones generales."
     ]
   ],
   "preservarlos": [
@@ -352567,6 +353431,18 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title3",
       "art-21",
       "Artículo 21. Identificación de las medidas de reparació"
+    ],
+    [
+      "BOE-A-2008-5379",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2008-5379",
+      "title1",
+      "art-2",
+      "Artículo 2. Descripción de las emisiones primarias."
     ]
   ],
   "propano": [
@@ -353461,6 +354337,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title3",
       "art-8",
       "Artículo 8. Dispensa de la obligación de consolidar por"
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title3",
+      "art-8",
+      "Artículo 8. Sistemas colectivos de responsabilidad ampl"
     ]
   ],
   "presumiran": [
@@ -355279,6 +356161,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "articulo-cuarto-modificacion-del-reglamento-sobre-colaboraci",
       "Artículo cuarto. Modificación del Reglamento sobre cola"
+    ],
+    [
+      "BOE-A-2007-20910",
+      "title1",
+      "art-1",
+      "Artículo 1. Incapacidad temporal."
     ]
   ],
   "practicando": [
@@ -355733,6 +356621,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "art-5",
       "Artículo 5. El Comité de Evaluación. Creación, composic"
+    ],
+    [
+      "BOE-A-2008-2",
+      "title3",
+      "art-9",
+      "Artículo 9. De la Comisión Permanente."
     ]
   ],
   "profesores": [
@@ -357057,6 +357951,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title3",
       "art-19",
       "Artículo 19. Convocatoria de elecciones a los cargos de"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title1",
+      "art-14",
+      "Artículo 14. Modificaciones de crédito por reprogramaci"
     ]
   ],
   "promulgados": [
@@ -360501,6 +361401,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "art-6",
       "Artículo 6. Indemnización de daños en producciones agrí"
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title3",
+      "art-9",
+      "Artículo 9. Obligaciones de los patrones de las embarca"
     ]
   ],
   "presion": [
@@ -362705,6 +363611,90 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "art-14",
       "Artículo 14. Excepciones."
+    ],
+    [
+      "BOE-A-2008-4482",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2008-4483",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2008-4484",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2008-4485",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2008-4477",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2008-4479",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2008-4480",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2008-4481",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2008-4473",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2008-4474",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2008-4475",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2008-4476",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2008-4478",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-45",
+      "Artículo 45. Procedimiento de retirada de la exención p"
     ]
   ],
   "pronto": [
@@ -364193,6 +365183,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "articulo-segundo-modificacion-del-reglamento-general-sobre-c",
       "Artículo segundo. Modificación del Reglamento general s"
+    ],
+    [
+      "BOE-A-2007-20910",
+      "title1",
+      "art-1",
+      "Artículo 1. Incapacidad temporal."
     ]
   ],
   "probada": [
@@ -364669,6 +365665,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "art-1",
       "Artículo 1. Financiación del déficit de tarifa."
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title4",
+      "art-12",
+      "Artículo 12. Obligaciones del coordinador de seguridad "
     ]
   ],
   "presentarlo": [
@@ -365823,6 +366825,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title2",
       "art-49",
       "Artículo 49. Objeto del programa."
+    ],
+    [
+      "BOE-A-2008-5269",
+      "title3",
+      "art-16",
+      "Artículo 16. Capacidad técnica de las empresas de trans"
     ]
   ],
   "prostitucion": [
@@ -368119,6 +369127,18 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title3",
       "art-23",
       "Artículo 23. Oferta de empleo público u otro instrument"
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title3",
+      "art-7",
+      "Artículo 7. Obligaciones de la entidad organizadora."
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title4",
+      "art-11",
+      "Artículo 11. Obligaciones de la entidad organizadora y "
     ]
   ],
   "preceden": [
@@ -370907,6 +371927,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "art-5",
       "Artículo 5. Procedimiento especial."
+    ],
+    [
+      "BOE-A-2008-899",
+      "title2",
+      "art-15",
+      "Artículo 15. Medidas de protección de la maternidad."
     ]
   ],
   "provocadas": [
@@ -378721,6 +379747,24 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-general-sobre-i",
       "Artículo primero. Modificación del Reglamento general s"
+    ],
+    [
+      "BOE-A-2008-747",
+      "title6",
+      "art-15",
+      "Artículo 15. Notificación del planteamiento del conflic"
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title3",
+      "art-34",
+      "Artículo 34. Nuevas tecnologías."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-112",
+      "Artículo 112. Retenciones a practicar a las Entidades l"
     ]
   ],
   "prolongue": [
@@ -379873,6 +380917,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title3",
       "art-30",
       "Artículo 30. Solicitud de la prestación económica por p"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-66",
+      "Artículo 66. Mínimo personal y familiar."
     ]
   ],
   "proveen": [
@@ -381757,6 +382807,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2008-5379",
+      "title1",
+      "art-2",
+      "Artículo 2. Descripción de las emisiones primarias."
     ]
   ],
   "prorrogables": [
@@ -382155,6 +383211,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title2",
       "art-24",
       "Artículo 24. Primera remisión de datos y su actualizaci"
+    ],
+    [
+      "BOE-A-2007-20910",
+      "title1",
+      "art-1",
+      "Artículo 1. Incapacidad temporal."
     ]
   ],
   "progresar": [
@@ -382921,6 +383983,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title4",
       "art-59",
       "Artículo 59. Derecho a premio."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title3",
+      "art-34",
+      "Artículo 34. Prohibición de ingresos atípicos."
     ]
   ],
   "primacia": [
@@ -383197,6 +384265,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title4",
       "art-43",
       "Artículo 43. Reconocimiento de los complementos para la"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title4",
+      "art-47",
+      "Artículo 47. Reconocimiento de los complementos para la"
     ]
   ],
   "progresos": [
@@ -384991,6 +386065,24 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title5",
       "art-41",
       "Artículo 41. Desarrollo de las actuaciones."
+    ],
+    [
+      "BOE-A-2007-22438",
+      "title1",
+      "art-5",
+      "Artículo 5. Intervención de las Entidades Públicas."
+    ],
+    [
+      "BOE-A-2007-22438",
+      "title1",
+      "art-7",
+      "Artículo 7. Acreditación, seguimiento y control de los "
+    ],
+    [
+      "BOE-A-2007-22438",
+      "title1",
+      "art-10",
+      "Artículo 10. Idoneidad de los adoptantes."
     ]
   ],
   "primario": [
@@ -385641,6 +386733,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title2",
       "art-5",
       "Artículo 5. Transportista único de la red troncal de tr"
+    ],
+    [
+      "BOE-A-2007-21493",
+      "title2",
+      "art-10",
+      "Artículo 10. Delimitación y calificación de zonas rural"
     ]
   ],
   "proclama": [
@@ -385933,6 +387031,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "art-3",
       "Artículo 3. Requisitos para concertar la operación de e"
+    ],
+    [
+      "BOE-A-2007-21086",
+      "title3",
+      "art-4",
+      "Artículo 4. Régimen sancionador."
     ]
   ],
   "progresividad": [
@@ -387973,6 +389077,18 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title5",
       "art-9",
       "Artículo 9. Obligaciones adicionales de servicio públic"
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title3",
+      "art-29",
+      "Artículo 29. Ayudas para las salas de exhibición cinema"
+    ],
+    [
+      "BOE-A-2007-21493",
+      "title2",
+      "art-31",
+      "Artículo 31. Empleo Público."
     ]
   ],
   "programatico": [
@@ -388661,6 +389777,30 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title4",
       "art-28",
       "Artículo 28. Valor de la documentación."
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-13",
+      "Artículo 13. . Facultades de inspección."
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-32",
+      "Artículo 32. Actos de investigación, alegaciones y prue"
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-43",
+      "Artículo 43. Declaraciones de inaplicabilidad."
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-45",
+      "Artículo 45. Procedimiento de retirada de la exención p"
     ]
   ],
   "proyecte": [
@@ -388843,6 +389983,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title9",
       "art-163",
       "Artículo 163. Transferencia directa."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title2",
+      "art-9",
+      "Artículo 9. Publicidad de la calificación de las pelícu"
     ]
   ],
   "presupuestado": [
@@ -389469,6 +390615,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
       "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-35",
+      "Artículo 35. Preclusión."
     ]
   ],
   "propiciando": [
@@ -390341,6 +391493,84 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title3",
       "art-11",
       "Artículo 11. Comisión Técnico-Asesora de Catalogación."
+    ],
+    [
+      "BOE-A-2008-4482",
+      "title1",
+      "art-12",
+      "Artículo 12. Administración y gestión de los incentivos"
+    ],
+    [
+      "BOE-A-2008-4483",
+      "title1",
+      "art-12",
+      "Artículo 12. Administración y gestión de los incentivos"
+    ],
+    [
+      "BOE-A-2008-4484",
+      "title1",
+      "art-12",
+      "Artículo 12. Administración y gestión de los incentivos"
+    ],
+    [
+      "BOE-A-2008-4485",
+      "title1",
+      "art-12",
+      "Artículo 12. Administración y gestión de los incentivos"
+    ],
+    [
+      "BOE-A-2008-4477",
+      "title1",
+      "art-12",
+      "Artículo 12. Administración y gestión de los incentivos"
+    ],
+    [
+      "BOE-A-2008-4479",
+      "title1",
+      "art-12",
+      "Artículo 12. Administración y gestión de los incentivos"
+    ],
+    [
+      "BOE-A-2008-4480",
+      "title1",
+      "art-12",
+      "Artículo 12. Administración y gestión de los incentivos"
+    ],
+    [
+      "BOE-A-2008-4481",
+      "title1",
+      "art-12",
+      "Artículo 12. Administración y gestión de los incentivos"
+    ],
+    [
+      "BOE-A-2008-4473",
+      "title1",
+      "art-12",
+      "Artículo 12. Administración y gestión de los incentivos"
+    ],
+    [
+      "BOE-A-2008-4474",
+      "title1",
+      "art-12",
+      "Artículo 12. Administración y gestión de los incentivos"
+    ],
+    [
+      "BOE-A-2008-4475",
+      "title1",
+      "art-12",
+      "Artículo 12. Administración y gestión de los incentivos"
+    ],
+    [
+      "BOE-A-2008-4476",
+      "title1",
+      "art-12",
+      "Artículo 12. Administración y gestión de los incentivos"
+    ],
+    [
+      "BOE-A-2008-4478",
+      "title1",
+      "art-12",
+      "Artículo 12. Administración y gestión de los incentivos"
     ]
   ],
   "priorizacion": [
@@ -391221,6 +392451,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "art-6",
       "Artículo 6. Obligaciones de las asociaciones de criador"
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title4",
+      "art-12",
+      "Artículo 12. Tratamiento y reciclaje."
     ]
   ],
   "preventivos": [
@@ -392335,6 +393571,18 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title6",
       "art-14",
       "Artículo 14. Aplicación a las entidades locales."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title2",
+      "art-15",
+      "Artículo 15. Normas generales."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title2",
+      "art-18",
+      "Artículo 18. Cuota de pantalla."
     ]
   ],
   "prevenga": [
@@ -393097,6 +394345,24 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines del Museo Nacional de Escultura."
+    ],
+    [
+      "BOE-A-2008-750",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2008-750",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2008-646",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
     ]
   ],
   "propicie": [
@@ -394003,6 +395269,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title3",
       "art-24",
       "Artículo 24. Lugar de reparación."
+    ],
+    [
+      "BOE-A-2008-5269",
+      "title2",
+      "art-6",
+      "Artículo 6. Cumplimiento de las prescripciones y excepc"
     ]
   ],
   "privilegiada": [
@@ -395905,6 +397177,18 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title5",
       "art-15",
       "Artículo 15. Objeto y régimen de ayudas."
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title3",
+      "art-5",
+      "Artículo 5. Clasificación de la cartografía oficial."
     ]
   ],
   "previenen": [
@@ -397265,6 +398549,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title2",
       "art-4",
       "Artículo 4. Objeto de la inspección aeronáutica."
+    ],
+    [
+      "BOE-A-2007-21493",
+      "title2",
+      "art-4",
+      "Artículo 4. Disposición general."
     ]
   ],
   "predoctorales": [
@@ -398955,6 +400245,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "art-15",
       "Artículo 15. Usos especiales en alimentación animal."
+    ],
+    [
+      "BOE-A-2008-2486",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "procedieran": [
@@ -401625,6 +402921,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title5",
       "art-25",
       "Artículo 25. De la ejecución de sentencias."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-117",
+      "Artículo 117. Garantía de financiación de los servicios"
     ]
   ],
   "presuntos": [
@@ -402047,6 +403349,24 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title4",
       "art-19",
       "Artículo 19. Procedimiento para el reconocimiento."
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-28",
+      "Artículo 28. Incoación del expediente."
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-29",
+      "Artículo 29. Acumulación, desglose y ampliación de expe"
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-39",
+      "Artículo 39. Terminación convencional de los procedimie"
     ]
   ],
   "promoverlo": [
@@ -402953,6 +404273,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title7",
       "art-125",
       "Artículo 125. Retenciones a practicar a las Entidades l"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-112",
+      "Artículo 112. Retenciones a practicar a las Entidades l"
     ]
   ],
   "presunciones": [
@@ -404265,6 +405591,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title3",
       "art-23",
       "Artículo 23. Beneficiarios."
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "precintas": [
@@ -407099,6 +408431,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2007-22438",
+      "title3",
+      "art-34",
+      "Artículo 34. Efectos legales en España de las decisione"
     ]
   ],
   "pretendiere": [
@@ -409763,6 +411101,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "art-10",
       "Artículo 10. Información."
+    ],
+    [
+      "BOE-A-2008-899",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "presumiese": [
@@ -411359,6 +412703,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "art-5",
       "Artículo 5. El Comité de Evaluación. Creación, composic"
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title6",
+      "art-32",
+      "Artículo 32. Composición del Pleno."
     ]
   ],
   "propusieran": [
@@ -412899,6 +414249,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-5159",
+      "title2",
+      "art-3",
+      "Artículo 3. Redes de distribución."
     ]
   ],
   "predictivo": [
@@ -413783,6 +415139,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "articulo-segundo-modificacion-del-real-decreto-225-2006-de-2",
       "Artículo segundo. Modificación del Real Decreto 225/200"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title3",
+      "art-32",
+      "Artículo 32. Retribuciones de los miembros de las Carre"
     ]
   ],
   "predecir": [
@@ -414427,6 +415789,18 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title3",
       "art-11",
       "Artículo 11. Tarifas."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title5",
+      "art-52",
+      "Artículo 52. Asunción de deuda de Renfe-Operadora y ADI"
+    ],
+    [
+      "BOE-A-2007-21086",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 26/1988, de 29 de ju"
     ]
   ],
   "promocione": [
@@ -414647,6 +416021,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "art-1",
       "Artículo 1. Designación de proveedores civiles de servi"
+    ],
+    [
+      "BOE-A-2007-22438",
+      "title1",
+      "art-5",
+      "Artículo 5. Intervención de las Entidades Públicas."
     ]
   ],
   "presencialidad": [
@@ -415373,6 +416753,48 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title3",
       "art-23",
       "Artículo 23. Beneficiarios."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title2",
+      "art-13",
+      "Artículo 13. Acreditación del coste de las películas."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title3",
+      "art-22",
+      "Artículo 22. Ayudas para la creación de guiones y al de"
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title3",
+      "art-24",
+      "Artículo 24. Criterios generales."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title3",
+      "art-25",
+      "Artículo 25. Ayudas selectivas para la producción de la"
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title3",
+      "art-12",
+      "Artículo 12. Producción cartográfica oficial no planifi"
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title4",
+      "art-18",
+      "Artículo 18. Procedimiento de inscripción de la cartogr"
     ]
   ],
   "prioricen": [
@@ -415591,6 +417013,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones de los capitanes marítimos."
     ]
   ],
   "prtr": [
@@ -417059,6 +418487,42 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title5",
       "art-9",
       "Artículo 9. Obligaciones adicionales de servicio públic"
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title2",
+      "art-11",
+      "Artículo 11. Normas generales."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title3",
+      "art-24",
+      "Artículo 24. Criterios generales."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title3",
+      "art-26",
+      "Artículo 26. Ayudas generales para la producción de lar"
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title3",
+      "art-30",
+      "Artículo 30. Ayudas para la conservación del patrimonio"
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title3",
+      "art-31",
+      "Artículo 31. Ayudas para la participación en festivales"
     ]
   ],
   "programara": [
@@ -417669,6 +419133,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "art-18",
       "Artículo 18. Convenios de colaboración con las entidade"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title5",
+      "art-60",
+      "Artículo 60. Fondo de Ayuda al Desarrollo."
     ]
   ],
   "presentarle": [
@@ -418801,6 +420271,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title3",
       "art-13",
       "Artículo 13. Planes de resolución."
+    ],
+    [
+      "BOE-A-2008-5269",
+      "title2",
+      "art-12",
+      "Artículo 12. Equipos y materiales."
     ]
   ],
   "preprofesionalizadores": [
@@ -419363,6 +420839,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title3",
       "art-5",
       "Artículo 5. Autopromociones de productos."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title3",
+      "art-37",
+      "Artículo 37. Promoción exterior."
     ]
   ],
   "progresivo": [
@@ -419551,6 +421033,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2008-1180",
+      "title4",
+      "art-24",
+      "Artículo 24. Seguimiento de los Planes de ejecución de "
     ]
   ],
   "profundizaran": [
@@ -419831,6 +421319,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "art-4",
       "Artículo 4. Inclusión de personas desempleadas en las a"
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title3",
+      "art-29",
+      "Artículo 29. Ayudas para las salas de exhibición cinema"
     ]
   ],
   "preexistencia": [
@@ -422175,6 +423669,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos de la reestructuración y resoluci"
+    ],
+    [
+      "BOE-A-2007-21493",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "primordiales": [
@@ -423469,6 +424969,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "art-8",
       "Artículo 8. Compatibilidad y límite de las ayudas."
+    ],
+    [
+      "BOE-A-2008-2486",
+      "title1",
+      "art-5",
+      "Artículo 5. Obligaciones del poseedor de residuos de co"
     ]
   ],
   "promulgado": [
@@ -424577,6 +426083,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
       "Artículo único. Modificación del texto refundido de la "
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title5",
+      "art-30",
+      "Artículo 30. Servicios de información geográfica."
     ]
   ],
   "prevaliendose": [
@@ -425977,6 +427489,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
       "Artículo único. Modificación del texto articulado de la"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title4",
+      "art-45",
+      "Artículo 45. Limitación del importe de la revalorizació"
     ]
   ],
   "preescolar": [
@@ -428287,6 +429805,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title2",
       "art-7",
       "Artículo 7. Medidas excepcionales de carácter social y "
+    ],
+    [
+      "BOE-A-2007-20910",
+      "title1",
+      "art-3",
+      "Artículo 3. Jubilación."
     ]
   ],
   "practicaron": [
@@ -428301,6 +429825,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title7",
       "art-121",
       "Artículo 121. Traslado a las partes."
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-34",
+      "Artículo 34. Propuesta de resolución e informe."
     ]
   ],
   "prociclicos": [
@@ -429275,6 +430805,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "art-7",
       "Artículo 7. Documentación."
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title3",
+      "art-5",
+      "Artículo 5. Clasificación de la cartografía oficial."
     ]
   ],
   "prolongadas": [
@@ -431399,6 +432935,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-54-2007-de-28-de-dic",
       "Artículo tercero. Modificación de la Ley 54/2007, de 28"
+    ],
+    [
+      "BOE-A-2007-22438",
+      "title2",
+      "art-26",
+      "Artículo 26. Requisitos para la validez en España de ad"
     ]
   ],
   "provocaran": [
@@ -432805,6 +434347,18 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title2",
       "art-11",
       "Artículo 11. Equipos y materiales."
+    ],
+    [
+      "BOE-A-2008-5269",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2008-5269",
+      "title2",
+      "art-12",
+      "Artículo 12. Equipos y materiales."
     ]
   ],
   "proteomica": [
@@ -432929,6 +434483,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title6",
       "art-60",
       "Artículo 60. Reducción por obtención de rendimientos de"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-65",
+      "Artículo 65. Reducción por obtención de rendimientos de"
     ]
   ],
   "protagonista": [
@@ -433449,6 +435009,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title4",
       "art-76",
       "Artículo 76. Polvorines de productos terminados y de co"
+    ],
+    [
+      "BOE-A-2008-4728",
+      "title1",
+      "art-2",
+      "Artículo 2. Sucesión de la Confederación Hidrográfica d"
     ]
   ],
   "projimo": [
@@ -435705,6 +437271,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title3",
       "art-10",
       "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title3",
+      "art-8",
+      "Artículo 8. Obligaciones del coordinador de seguridad."
     ]
   ],
   "propulsoras": [
@@ -436236,6 +437808,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
     ],
     [
       "BOE-A-2009-17606",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-2486",
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
@@ -437331,6 +438909,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title4",
       "art-4",
       "Artículo 4. Modificación de la Ley 29/2006, de 26 de ju"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-82",
+      "Artículo 82. Tasa por prestación de servicios y realiza"
     ]
   ],
   "profilactico": [
@@ -442989,6 +444573,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-54-2007-de-28-de-dic",
       "Artículo tercero. Modificación de la Ley 54/2007, de 28"
+    ],
+    [
+      "BOE-A-2007-22438",
+      "title1",
+      "art-5",
+      "Artículo 5. Intervención de las Entidades Públicas."
     ]
   ],
   "preadoptivas": [
@@ -442997,6 +444587,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-54-2007-de-28-de-dic",
       "Artículo tercero. Modificación de la Ley 54/2007, de 28"
+    ],
+    [
+      "BOE-A-2007-22438",
+      "title1",
+      "art-11",
+      "Artículo 11. Obligaciones preadoptivas y postadoptivas "
     ]
   ],
   "prefijadas": [
@@ -443064,6 +444660,84 @@ window.BOE_SEARCH_SHARDS["pr"] = {
     ],
     [
       "BOE-A-2015-4682",
+      "title1",
+      "art-7",
+      "Artículo 7. Sectores económicos promocionables."
+    ],
+    [
+      "BOE-A-2008-4482",
+      "title1",
+      "art-7",
+      "Artículo 7. Sectores económicos promocionables."
+    ],
+    [
+      "BOE-A-2008-4483",
+      "title1",
+      "art-7",
+      "Artículo 7. Sectores económicos promocionables."
+    ],
+    [
+      "BOE-A-2008-4484",
+      "title1",
+      "art-7",
+      "Artículo 7. Sectores económicos promocionables."
+    ],
+    [
+      "BOE-A-2008-4485",
+      "title1",
+      "art-7",
+      "Artículo 7. Sectores económicos promocionables."
+    ],
+    [
+      "BOE-A-2008-4477",
+      "title1",
+      "art-7",
+      "Artículo 7. Sectores económicos y promocionables."
+    ],
+    [
+      "BOE-A-2008-4479",
+      "title1",
+      "art-7",
+      "Artículo 7. Sectores económicos promocionables."
+    ],
+    [
+      "BOE-A-2008-4480",
+      "title1",
+      "art-7",
+      "Artículo 7. Sectores económicos promocionables."
+    ],
+    [
+      "BOE-A-2008-4481",
+      "title1",
+      "art-7",
+      "Artículo 7. Sectores económicos promocionables."
+    ],
+    [
+      "BOE-A-2008-4473",
+      "title1",
+      "art-7",
+      "Artículo 7. Sectores económicos promocionables."
+    ],
+    [
+      "BOE-A-2008-4474",
+      "title1",
+      "art-7",
+      "Artículo 7. Sectores económicos promocionables."
+    ],
+    [
+      "BOE-A-2008-4475",
+      "title1",
+      "art-7",
+      "Artículo 7. Sectores económicos promocionables."
+    ],
+    [
+      "BOE-A-2008-4476",
+      "title1",
+      "art-7",
+      "Artículo 7. Sectores económicos promocionables."
+    ],
+    [
+      "BOE-A-2008-4478",
       "title1",
       "art-7",
       "Artículo 7. Sectores económicos promocionables."
@@ -443669,6 +445343,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title2",
       "art-22",
       "Artículo 22. Actividades prohibidas."
+    ],
+    [
+      "BOE-A-2008-646",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "promocionarlas": [
@@ -443733,6 +445413,30 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "art-3",
       "Artículo 3. Elaboración y composición."
+    ]
+  ],
+  "programarla": [
+    [
+      "BOE-A-2008-750",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ]
+  ],
+  "primariamente": [
+    [
+      "BOE-A-2008-747",
+      "title3",
+      "art-3",
+      "Artículo 3. Competencias de la Junta Arbitral."
+    ]
+  ],
+  "producirla": [
+    [
+      "BOE-A-2007-20556",
+      "title4",
+      "art-19",
+      "Artículo 19. Efectos de la inscripción."
     ]
   ]
 };

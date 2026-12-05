@@ -362,5 +362,67 @@ window.BOE_SEARCH_SHARDS["ia"] = {
       "art-108",
       "Artículo 108. Cesión de rendimientos recaudatorios del "
     ]
+  ],
+  "ia0": [
+    [
+      "BOE-A-2008-5159",
+      "title3",
+      "art-8",
+      "Artículo 8. Retribución anual de la actividad de distri"
+    ]
+  ],
+  "ia1": [
+    [
+      "BOE-A-2008-5159",
+      "title3",
+      "art-8",
+      "Artículo 8. Retribución anual de la actividad de distri"
+    ]
+  ],
+  "ia4": [
+    [
+      "BOE-A-2008-5159",
+      "title3",
+      "art-8",
+      "Artículo 8. Retribución anual de la actividad de distri"
+    ]
+  ],
+  "ia3": [
+    [
+      "BOE-A-2008-5159",
+      "title3",
+      "art-8",
+      "Artículo 8. Retribución anual de la actividad de distri"
+    ]
+  ],
+  "ia2": [
+    [
+      "BOE-A-2008-5159",
+      "title3",
+      "art-8",
+      "Artículo 8. Retribución anual de la actividad de distri"
+    ]
+  ],
+  "ian": [
+    [
+      "BOE-A-2008-5159",
+      "title3",
+      "art-8",
+      "Artículo 8. Retribución anual de la actividad de distri"
+    ]
+  ],
+  "ia2008": [
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-87",
+      "Artículo 87. Cesión de rendimientos recaudatorios del I"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-95",
+      "Artículo 95. Cesión de rendimientos recaudatorios del I"
+    ]
   ]
 };

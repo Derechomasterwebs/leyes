@@ -19477,6 +19477,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-65",
       "Artículo 65. Centros en los que se realizarán las prueb"
+    ],
+    [
+      "BOE-A-2008-899",
+      "title2",
+      "art-12",
+      "Artículo 12. Medidas de emergencia."
+    ],
+    [
+      "BOE-A-2008-899",
+      "title2",
+      "art-18",
+      "Artículo 18. Obligaciones del Ministerio de Defensa."
+    ],
+    [
+      "BOE-A-2008-899",
+      "title3",
+      "art-21",
+      "Artículo 21. Servicio de Prevención."
     ]
   ],
   "autonomo": [
@@ -21717,6 +21735,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-5",
       "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2008-750",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2008-646",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2007-21493",
+      "title2",
+      "art-22",
+      "Artículo 22. Creación y mantenimiento del empleo."
     ]
   ],
   "autonomicos": [
@@ -38215,6 +38251,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
       "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2008-2389",
+      "title4",
+      "art-14",
+      "Artículo 14. Acceso de los ciudadanos."
     ]
   ],
   "audioconferencias": [
@@ -40527,6 +40569,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title7",
       "art-119",
       "Artículo 119. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title2",
+      "art-5",
+      "Artículo 5. Cálculo del volumen de negocios."
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title3",
+      "art-8",
+      "Artículo 8. Sistemas colectivos de responsabilidad ampl"
     ]
   ],
   "autoricen": [
@@ -42393,6 +42447,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-14",
       "Artículo 14. Secciones de Catalogación. Segundo Escalón"
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title2",
+      "art-16",
+      "Artículo 16. Control de asistencia y rendimientos de la"
     ]
   ],
   "autobuses": [
@@ -42785,6 +42845,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-5",
       "Artículo 5. Condiciones de expedición de los permisos d"
+    ],
+    [
+      "BOE-A-2007-20785",
+      "title1",
+      "art-5",
+      "Artículo 5. Transporte por carretera."
     ]
   ],
   "autentico": [
@@ -42949,6 +43015,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title10",
       "art-23",
       "Artículo 23. Formatos de los documentos."
+    ],
+    [
+      "BOE-A-2008-2389",
+      "title1",
+      "art-3",
+      "Artículo 3. Carácter oficial y auténtico."
     ]
   ],
   "autentican": [
@@ -45069,6 +45141,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-60-2003-de-23-de-dicie",
       "Artículo único. Modificación de la Ley 60/2003, de 23 d"
+    ],
+    [
+      "BOE-A-2007-22438",
+      "title2",
+      "art-20",
+      "Artículo 20. Consentimientos, audiencias y autorizacion"
+    ],
+    [
+      "BOE-A-2007-22438",
+      "title2",
+      "art-26",
+      "Artículo 26. Requisitos para la validez en España de ad"
     ]
   ],
   "autorizante": [
@@ -45563,6 +45647,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-114",
       "Artículo 114. Título de la acción."
+    ],
+    [
+      "BOE-A-2007-21086",
+      "title6",
+      "art-13",
+      "Artículo 13. Modificación de la Ley 2/1994, de 30 de ma"
     ]
   ],
   "auditados": [
@@ -45877,6 +45967,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-17",
       "Artículo 17. Empresas de trabajo temporal."
+    ],
+    [
+      "BOE-A-2008-5159",
+      "title3",
+      "art-5",
+      "Artículo 5. Retribución de la actividad de distribución"
+    ],
+    [
+      "BOE-A-2008-5159",
+      "title3",
+      "art-7",
+      "Artículo 7. Propuesta de nivel de retribución de refere"
     ]
   ],
   "aumentar": [
@@ -49241,6 +49343,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title15",
       "art-508",
       "Artículo 508. Entrega de las acciones en los aumentos d"
+    ],
+    [
+      "BOE-A-2008-5269",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title3",
+      "art-22",
+      "Artículo 22. Bases y coordinación de la planificación g"
     ]
   ],
   "auditores": [
@@ -53991,6 +54105,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-8",
       "Artículo 8. Modificación del Reglamento del Impuesto so"
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-60",
+      "Artículo 60. Tasa por análisis y estudio de las operaci"
     ]
   ],
   "autoturismos": [
@@ -54165,6 +54285,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-16",
       "Artículo 16. Aplicación del tipo superreducido del Impu"
+    ],
+    [
+      "BOE-A-2007-20785",
+      "title1",
+      "art-8",
+      "Artículo 8. Transporte en taxi adaptado."
     ]
   ],
   "auditorios": [
@@ -54379,6 +54505,72 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-100",
       "Artículo 100. Recursos propios."
+    ],
+    [
+      "BOE-A-2008-4482",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2008-4483",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2008-4477",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2008-4479",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2008-4480",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2008-4481",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2008-4473",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2008-4474",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2008-4475",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2008-4476",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2008-4478",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
     ]
   ],
   "autorizarla": [
@@ -54631,6 +54823,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-19",
       "Artículo 19. Transferencia a archivos históricos milita"
+    ],
+    [
+      "BOE-A-2008-1180",
+      "title3",
+      "art-22",
+      "Artículo 22. Del funcionamiento del Pleno y las Comisio"
     ]
   ],
   "autorizase": [
@@ -56095,6 +56293,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title7",
       "art-105",
       "Artículo 105. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2007-20785",
+      "title1",
+      "art-1",
+      "Artículo 1. Condiciones básicas de accesibilidad y util"
+    ],
+    [
+      "BOE-A-2007-20785",
+      "title1",
+      "art-5",
+      "Artículo 5. Transporte por carretera."
+    ],
+    [
+      "BOE-A-2007-20785",
+      "title1",
+      "art-6",
+      "Artículo 6. Transporte urbano y suburbano en autobús."
     ]
   ],
   "autotutela": [
@@ -56999,6 +57215,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-46",
       "Artículo 46. Permisos y licencias de conducción ordinar"
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title3",
+      "art-28",
+      "Artículo 28. Ayudas para la distribución de películas."
+    ],
+    [
+      "BOE-A-2007-19968",
+      "title5",
+      "art-12",
+      "Artículo 12. Condiciones básicas de accesibilidad de la"
     ]
   ],
   "aumentandose": [
@@ -58603,6 +58831,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-4",
       "Artículo 4. Clases de permiso de conducción y edad requ"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title2",
+      "art-18",
+      "Artículo 18. Autorización de los costes de personal de "
     ]
   ],
   "auditada": [
@@ -59937,6 +60171,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2008-750",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "autofinanciacion": [
@@ -60809,6 +61049,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-3",
       "Artículo 3. Flexibilidad de uso en los aeródromos de us"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-109",
+      "Artículo 109. Anticipos a favor de los Ayuntamientos po"
     ]
   ],
   "autocartera": [
@@ -61281,6 +61527,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo tercero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title8",
+      "art-122",
+      "Artículo 122. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "auna": [
@@ -61797,6 +62049,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-45",
       "Artículo 45. Comisión consultiva."
+    ],
+    [
+      "BOE-A-2007-19966",
+      "title1",
+      "art-4",
+      "Artículo 4. Criterios específicos aplicables por microe"
     ]
   ],
   "automaticidad": [
@@ -62095,6 +62353,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-24",
       "Artículo 24. Modificación de la Ley 39/2003, de 17 de n"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-75",
+      "Artículo 75. Cuantificación de la tasa por reserva del "
     ]
   ],
   "autorizarlas": [
@@ -62537,6 +62801,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title7",
       "art-119",
       "Artículo 119. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2008-5159",
+      "title3",
+      "art-7",
+      "Artículo 7. Propuesta de nivel de retribución de refere"
     ]
   ],
   "autoconsumidos": [
@@ -63895,6 +64165,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-8",
       "Artículo 8. Modificación del Reglamento del Impuesto so"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-66",
+      "Artículo 66. Mínimo personal y familiar."
     ]
   ],
   "autenticos": [
@@ -64291,6 +64567,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-9",
       "Artículo 9. Caracterización del agente causante del dañ"
+    ],
+    [
+      "BOE-A-2007-21916",
+      "title1",
+      "art-6",
+      "Artículo 6. Criterios objetivos de otorgamiento de la s"
     ]
   ],
   "aularios": [
@@ -65297,6 +65579,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-23",
       "Artículo 23. Fichero Informativo de Vehículos Asegurado"
+    ],
+    [
+      "BOE-A-2008-2389",
+      "title5",
+      "art-20",
+      "Artículo 20. Remisión de documentos."
     ]
   ],
   "autocontratacion": [
@@ -65597,6 +65885,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-9",
       "Artículo 9. Obligaciones adicionales de servicio públic"
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title2",
+      "art-8",
+      "Artículo 8. Calificación de las películas y obras audio"
     ]
   ],
   "autoctonos": [
@@ -65781,6 +66075,48 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-11",
       "Articulo 11. Dotación y finalidad del Fondo."
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title2",
+      "art-4",
+      "Artículo 4. Prohibiciones."
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title2",
+      "art-5",
+      "Artículo 5. Obligaciones derivadas de la puesta en el m"
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title4",
+      "art-11",
+      "Artículo 11. Recogida de los residuos de pilas y acumul"
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title5",
+      "art-14",
+      "Artículo 14. Financiación de la recogida y gestión de l"
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title6",
+      "art-15",
+      "Artículo 15. Objetivos ecológicos de recogida."
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title6",
+      "art-16",
+      "Artículo 16. Marcado e identificación de pilas, acumula"
     ]
   ],
   "autoinmunes": [
@@ -66385,6 +66721,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-7",
       "Artículo 7. Tramitación y resolución."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-106",
+      "Artículo 106. Subvenciones a las Entidades locales por "
     ]
   ],
   "autoliquidado": [
@@ -67427,6 +67769,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-26",
       "Artículo 26. Evaluaciones y proceso selectivo para el a"
+    ],
+    [
+      "BOE-A-2008-1180",
+      "title3",
+      "art-19",
+      "Artículo 19. De las Comisiones especiales."
     ]
   ],
   "aumentadas": [
@@ -68069,6 +68417,42 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-23",
       "Artículo 23. Bienes y servicios de carácter cultural e "
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title2",
+      "art-18",
+      "Artículo 18. Cuota de pantalla."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title3",
+      "art-19",
+      "Artículo 19. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title3",
+      "art-28",
+      "Artículo 28. Ayudas para la distribución de películas."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title3",
+      "art-29",
+      "Artículo 29. Ayudas para las salas de exhibición cinema"
+    ],
+    [
+      "BOE-A-2007-19968",
+      "title5",
+      "art-10",
+      "Artículo 10. Condiciones básicas de accesibilidad a los"
+    ],
+    [
+      "BOE-A-2007-19968",
+      "title5",
+      "art-12",
+      "Artículo 12. Condiciones básicas de accesibilidad de la"
     ]
   ],
   "audiodescritos": [
@@ -68891,6 +69275,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title6",
+      "art-18",
+      "Artículo 18. Información a las Administraciones pública"
     ]
   ],
   "aumentativos": [
@@ -69939,6 +70329,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
       "Artículo único. Modificación del texto articulado de la"
+    ],
+    [
+      "BOE-A-2007-19968",
+      "title3",
+      "art-4",
+      "Artículo 4. Condiciones básicas de accesibilidad al ser"
     ]
   ],
   "autentificar": [
@@ -70193,6 +70589,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-46",
       "Artículo 46. Permisos y licencias de conducción ordinar"
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "audibles": [
@@ -70479,6 +70881,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-8",
       "Artículo 8. Impuesto General Indirecto Canario."
+    ],
+    [
+      "BOE-A-2007-20785",
+      "title1",
+      "art-8",
+      "Artículo 8. Transporte en taxi adaptado."
     ]
   ],
   "aurata": [
@@ -71777,6 +72185,84 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-9",
       "Artículo 9. Requisitos de los proyectos."
+    ],
+    [
+      "BOE-A-2008-4482",
+      "title1",
+      "art-9",
+      "Artículo 9. Requisitos de los proyectos."
+    ],
+    [
+      "BOE-A-2008-4483",
+      "title1",
+      "art-9",
+      "Artículo 9. Requisitos de los proyectos."
+    ],
+    [
+      "BOE-A-2008-4484",
+      "title1",
+      "art-9",
+      "Artículo 9. Requisitos de los proyectos."
+    ],
+    [
+      "BOE-A-2008-4485",
+      "title1",
+      "art-9",
+      "Artículo 9. Requisitos de los proyectos."
+    ],
+    [
+      "BOE-A-2008-4477",
+      "title1",
+      "art-9",
+      "Artículo 9. Requisitos de los proyectos."
+    ],
+    [
+      "BOE-A-2008-4479",
+      "title1",
+      "art-9",
+      "Artículo 9. Requisitos de los proyectos."
+    ],
+    [
+      "BOE-A-2008-4480",
+      "title1",
+      "art-9",
+      "Artículo 9. Requisitos de los proyectos."
+    ],
+    [
+      "BOE-A-2008-4481",
+      "title1",
+      "art-9",
+      "Artículo 9. Requisitos de los proyectos."
+    ],
+    [
+      "BOE-A-2008-4473",
+      "title1",
+      "art-9",
+      "Artículo 9. Requisitos de los proyectos."
+    ],
+    [
+      "BOE-A-2008-4474",
+      "title1",
+      "art-9",
+      "Artículo 9. Requisitos de los proyectos."
+    ],
+    [
+      "BOE-A-2008-4475",
+      "title1",
+      "art-9",
+      "Artículo 9. Requisitos de los proyectos."
+    ],
+    [
+      "BOE-A-2008-4476",
+      "title1",
+      "art-9",
+      "Artículo 9. Requisitos de los proyectos."
+    ],
+    [
+      "BOE-A-2008-4478",
+      "title1",
+      "art-9",
+      "Artículo 9. Requisitos de los proyectos."
     ]
   ],
   "autorizaria": [
@@ -71825,6 +72311,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-9",
       "Artículo 9. Actualización de balances."
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-60",
+      "Artículo 60. Tasa por análisis y estudio de las operaci"
     ]
   ],
   "auge": [

@@ -655,6 +655,18 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title3",
       "art-12",
       "Artículo 12. Marcado de conformidad CE."
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title6",
+      "art-18",
+      "Artículo 18. Información a las Administraciones pública"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title3",
+      "art-32",
+      "Artículo 32. Retribuciones de los miembros de las Carre"
     ]
   ],
   "xiv": [
@@ -1077,6 +1089,12 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title6",
       "art-85",
       "Artículo 85. Requisitos."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los Entes referidos "
     ]
   ],
   "xiii": [
@@ -1595,6 +1613,12 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines del Museo Nacional de Escultura."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los Entes referidos "
     ]
   ],
   "xiphias": [
@@ -1767,6 +1791,12 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines del Museo Nacional de Escultura."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title5",
+      "art-52",
+      "Artículo 52. Asunción de deuda de Renfe-Operadora y ADI"
     ]
   ],
   "xinzo": [

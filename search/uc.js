@@ -2121,6 +2121,12 @@ window.BOE_SEARCH_SHARDS["uc"] = {
       "title2",
       "art-6",
       "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2008-646",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
     ]
   ],
   "uc1961": [
@@ -2342,6 +2348,12 @@ window.BOE_SEARCH_SHARDS["uc"] = {
     ],
     [
       "BOE-A-2010-8068",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2008-750",
       "title2",
       "art-6",
       "Artículo 6. Relación de cualificaciones y unidades de c"
@@ -2971,6 +2983,12 @@ window.BOE_SEARCH_SHARDS["uc"] = {
       "title2",
       "art-6",
       "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2008-750",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
     ]
   ],
   "uc0567": [
@@ -2984,6 +3002,12 @@ window.BOE_SEARCH_SHARDS["uc"] = {
   "uc0556": [
     [
       "BOE-A-2010-8068",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2008-750",
       "title2",
       "art-6",
       "Artículo 6. Relación de cualificaciones y unidades de c"
@@ -3107,6 +3131,48 @@ window.BOE_SEARCH_SHARDS["uc"] = {
       "title3",
       "art-15",
       "Artículo 15. Equipos de Identificación. Primer Escalón."
+    ],
+    [
+      "BOE-A-2008-899",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-899",
+      "title2",
+      "art-8",
+      "Artículo 8. Participación."
+    ],
+    [
+      "BOE-A-2008-899",
+      "title2",
+      "art-11",
+      "Artículo 11. Plan Ordinario de Prevención de Riesgos La"
+    ],
+    [
+      "BOE-A-2008-899",
+      "title2",
+      "art-12",
+      "Artículo 12. Medidas de emergencia."
+    ],
+    [
+      "BOE-A-2008-899",
+      "title2",
+      "art-19",
+      "Artículo 19. Documentación."
+    ],
+    [
+      "BOE-A-2008-899",
+      "title3",
+      "art-22",
+      "Artículo 22. Estructura de los servicios de prevención."
+    ],
+    [
+      "BOE-A-2008-899",
+      "title3",
+      "art-24",
+      "Artículo 24. Unidad de coordinación de los servicios de"
     ]
   ],
   "uc0529": [
@@ -3313,6 +3379,12 @@ window.BOE_SEARCH_SHARDS["uc"] = {
       "title2",
       "art-6",
       "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2008-750",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
     ]
   ],
   "uc0549": [
@@ -3342,6 +3414,102 @@ window.BOE_SEARCH_SHARDS["uc"] = {
   "uc0550": [
     [
       "BOE-A-2008-18993",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ]
+  ],
+  "uc0038": [
+    [
+      "BOE-A-2008-750",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ]
+  ],
+  "uc0039": [
+    [
+      "BOE-A-2008-750",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ]
+  ],
+  "uc0037": [
+    [
+      "BOE-A-2008-750",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ]
+  ],
+  "uc0768": [
+    [
+      "BOE-A-2008-750",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ]
+  ],
+  "uc0769": [
+    [
+      "BOE-A-2008-750",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ]
+  ],
+  "uc0040": [
+    [
+      "BOE-A-2008-750",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ]
+  ],
+  "uc0263": [
+    [
+      "BOE-A-2008-646",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ]
+  ],
+  "uc1068": [
+    [
+      "BOE-A-2008-646",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ]
+  ],
+  "uc2277": [
+    [
+      "BOE-A-2008-646",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ]
+  ],
+  "uc0265": [
+    [
+      "BOE-A-2008-646",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ]
+  ],
+  "uc0264": [
+    [
+      "BOE-A-2008-646",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ]
+  ],
+  "uc1067": [
+    [
+      "BOE-A-2008-646",
       "title2",
       "art-6",
       "Artículo 6. Relación de cualificaciones y unidades de c"

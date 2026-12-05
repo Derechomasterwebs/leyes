@@ -5121,6 +5121,18 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title2",
       "art-23",
       "Artículo 23. Fichero Informativo de Vehículos Asegurado"
+    ],
+    [
+      "BOE-A-2007-21086",
+      "title6",
+      "art-12",
+      "Artículo 12. Modificación de la Ley 2/1981, de 25 de ma"
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title4",
+      "art-19",
+      "Artículo 19. Efectos de la inscripción."
     ]
   ],
   "gozan": [
@@ -6639,6 +6651,18 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-2",
       "Artículo 2. Régimen jurídico de los Centros Tecnológico"
+    ],
+    [
+      "BOE-A-2008-2486",
+      "title1",
+      "art-9",
+      "Artículo 9. Actividades de valorización de residuos de "
+    ],
+    [
+      "BOE-A-2007-21086",
+      "title2",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 2/1981, de 25 de mar"
     ]
   ],
   "gob": [
@@ -9751,6 +9775,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-4",
       "Artículo 4. Edad mínima."
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title4",
+      "art-13",
+      "Artículo 13. Obligaciones del personal que gobierne las"
     ]
   ],
   "gobiernen": [
@@ -9899,6 +9929,14 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title2",
       "art-19",
       "Artículo 19. Programa de Protección Radiológica."
+    ]
+  ],
+  "gobernanta": [
+    [
+      "BOE-A-2008-646",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
     ]
   ]
 };

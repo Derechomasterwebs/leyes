@@ -3307,6 +3307,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "articulo-sexto-modificacion-de-la-ley-20-1991-de-7-de-junio-",
       "Artículo sexto. Modificación de la Ley 20/1991, de 7 de"
+    ],
+    [
+      "BOE-A-2007-21493",
+      "title2",
+      "art-18",
+      "Artículo 18. Infraestructuras de interés general."
     ]
   ],
   "impacto": [
@@ -32381,6 +32387,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title7",
       "art-17",
       "Artículo 17. Formatos, prescripción y dispensación."
+    ],
+    [
+      "BOE-A-2007-20910",
+      "title1",
+      "art-4",
+      "Artículo 4. Jubilación parcial."
     ]
   ],
   "impidan": [
@@ -33891,6 +33903,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title4",
+      "art-13",
+      "Artículo 13. Obligaciones del personal que gobierne las"
     ]
   ],
   "impartidos": [
@@ -37245,6 +37263,24 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-11",
       "Artículo 11. Espacios y equipamientos."
+    ],
+    [
+      "BOE-A-2008-750",
+      "title3",
+      "art-11",
+      "Artículo 11. Espacios y equipamientos."
+    ],
+    [
+      "BOE-A-2008-646",
+      "title3",
+      "art-11",
+      "Artículo 11. Espacios y equipamientos."
+    ],
+    [
+      "BOE-A-2008-646",
+      "title3",
+      "art-12",
+      "Artículo 12. Profesorado."
     ]
   ],
   "impartido": [
@@ -44189,6 +44225,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-7",
       "Artículo 7. Avales para garantizar valores de renta fij"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title5",
+      "art-57",
+      "Artículo 57. Avales para garantizar valores de renta fi"
     ]
   ],
   "implicando": [
@@ -49731,6 +49773,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-4",
       "Artículo 4. Procedimiento administrativo de revisión de"
+    ],
+    [
+      "BOE-A-2007-20274",
+      "title1",
+      "art-2",
+      "Artículo 2. Normativa aplicable y procedimiento de conc"
     ]
   ],
   "impida": [
@@ -51301,6 +51349,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-45",
       "Artículo 45. Comisión consultiva."
+    ],
+    [
+      "BOE-A-2008-2389",
+      "title4",
+      "art-14",
+      "Artículo 14. Acceso de los ciudadanos."
+    ],
+    [
+      "BOE-A-2008-2389",
+      "title4",
+      "art-17",
+      "Artículo 17. Servicio de base de datos."
     ]
   ],
   "impugnable": [
@@ -51393,6 +51453,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title6",
       "art-206",
       "Artículo 206. Legitimación para impugnar."
+    ],
+    [
+      "BOE-A-2007-21086",
+      "title6",
+      "art-12",
+      "Artículo 12. Modificación de la Ley 2/1981, de 25 de ma"
     ]
   ],
   "imparcialidad": [
@@ -56493,6 +56559,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-9",
       "Artículo 9. La Presidencia."
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title4",
+      "art-12",
+      "Artículo 12. Obligaciones del coordinador de seguridad "
     ]
   ],
   "impute": [
@@ -57325,6 +57397,24 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-21",
       "Artículo 21. Requisitos de los centros de enseñanzas ar"
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title3",
+      "art-9",
+      "Artículo 9. Obligaciones de los patrones de las embarca"
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title3",
+      "art-10",
+      "Artículo 10. Obligaciones de las personas embarcadas."
     ]
   ],
   "impulsara": [
@@ -61369,6 +61459,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo tercero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2007-21086",
+      "title3",
+      "art-6",
+      "Artículo 6. Régimen de participaciones significativas."
     ]
   ],
   "imperativo": [
@@ -63207,6 +63303,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-13",
       "Artículo 13. Difusión del Programa y de otras medidas p"
+    ],
+    [
+      "BOE-A-2008-899",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-21493",
+      "title2",
+      "art-22",
+      "Artículo 22. Creación y mantenimiento del empleo."
     ]
   ],
   "impulsando": [
@@ -63641,6 +63749,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-10",
       "Artículo 10. Director del Museo."
+    ],
+    [
+      "BOE-A-2007-21493",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "impositivo": [
@@ -69055,6 +69169,24 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-6",
       "Artículo 6. Comunicación a las autoridades competentes "
+    ],
+    [
+      "BOE-A-2008-646",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2007-22438",
+      "title1",
+      "art-5",
+      "Artículo 5. Intervención de las Entidades Públicas."
+    ],
+    [
+      "BOE-A-2007-22438",
+      "title1",
+      "art-6",
+      "Artículo 6. La actividad de intermediación en la adopci"
     ]
   ],
   "imputada": [
@@ -69429,6 +69561,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-117",
+      "Artículo 117. Garantía de financiación de los servicios"
     ]
   ],
   "imputadas": [
@@ -70806,6 +70944,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
     ],
     [
       "BOE-A-2010-8068",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2008-750",
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
@@ -72673,6 +72817,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-4",
       "Artículo 4. Incumplimientos."
+    ],
+    [
+      "BOE-A-2007-20910",
+      "title1",
+      "art-1",
+      "Artículo 1. Incapacidad temporal."
     ]
   ],
   "impugnadas": [
@@ -73029,6 +73179,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-4",
       "Artículo 4. Instrucción del procedimiento y resolución."
+    ],
+    [
+      "BOE-A-2007-21086",
+      "title6",
+      "art-12",
+      "Artículo 12. Modificación de la Ley 2/1981, de 25 de ma"
     ]
   ],
   "impugnaran": [
@@ -77061,6 +77217,30 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-13",
       "Artículo 13. Asistencia a los ciudadanos."
+    ],
+    [
+      "BOE-A-2008-2389",
+      "title1",
+      "art-2",
+      "Artículo 2. Edición electrónica."
+    ],
+    [
+      "BOE-A-2008-2389",
+      "title3",
+      "art-13",
+      "Artículo 13. Garantía de la edición."
+    ],
+    [
+      "BOE-A-2008-2389",
+      "title4",
+      "art-14",
+      "Artículo 14. Acceso de los ciudadanos."
+    ],
+    [
+      "BOE-A-2008-2389",
+      "title4",
+      "art-15",
+      "Artículo 15. Servicio de ayuda."
     ]
   ],
   "importaciones": [
@@ -78841,6 +79021,24 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "articulo-sexto-modificacion-de-la-ley-20-1991-de-7-de-junio-",
       "Artículo sexto. Modificación de la Ley 20/1991, de 7 de"
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title2",
+      "art-4",
+      "Artículo 4. Prohibiciones."
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title6",
+      "art-18",
+      "Artículo 18. Información a las Administraciones pública"
     ]
   ],
   "importado": [
@@ -80233,6 +80431,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-5",
       "Artículo 5. Infracciones derivadas del Reglamento (CE) "
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title6",
+      "art-18",
+      "Artículo 18. Información a las Administraciones pública"
     ]
   ],
   "imponibles": [
@@ -81123,6 +81327,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-43",
       "Artículo 43. Denegación de acceso a la comisión consult"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-93",
+      "Artículo 93. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-111",
+      "Artículo 111. Información a suministrar por las Corpora"
     ]
   ],
   "importarse": [
@@ -81349,6 +81565,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-31",
       "Artículo 31. Bibliotecario."
+    ],
+    [
+      "BOE-A-2008-2389",
+      "title4",
+      "art-14",
+      "Artículo 14. Acceso de los ciudadanos."
     ]
   ],
   "impresionados": [
@@ -82075,6 +82297,24 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-5",
       "Artículo 5. Edición impresa."
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title6",
+      "art-16",
+      "Artículo 16. Marcado e identificación de pilas, acumula"
+    ],
+    [
+      "BOE-A-2008-2389",
+      "title3",
+      "art-13",
+      "Artículo 13. Garantía de la edición."
+    ],
+    [
+      "BOE-A-2007-21501",
+      "title1",
+      "art-3",
+      "Artículo 3. Solicitud del ejercicio del derecho de sufr"
     ]
   ],
   "importadores": [
@@ -84111,6 +84351,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title9",
       "art-29",
       "Artículo 29. Tarjeta de implantación."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-82",
+      "Artículo 82. Tasa por prestación de servicios y realiza"
     ]
   ],
   "imputaran": [
@@ -84749,6 +84995,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "articulo-sexto-modificacion-de-la-ley-20-1991-de-7-de-junio-",
       "Artículo sexto. Modificación de la Ley 20/1991, de 7 de"
+    ],
+    [
+      "BOE-A-2008-4728",
+      "title1",
+      "art-2",
+      "Artículo 2. Sucesión de la Confederación Hidrográfica d"
     ]
   ],
   "imposiciones": [
@@ -85907,6 +86159,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-11",
       "Artículo 11. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title1",
+      "art-9",
+      "Artículo 9. Créditos vinculantes."
     ]
   ],
   "impulsen": [
@@ -86298,6 +86556,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
     ],
     [
       "BOE-A-2008-18993",
+      "title3",
+      "art-12",
+      "Artículo 12. Profesorado."
+    ],
+    [
+      "BOE-A-2008-750",
+      "title3",
+      "art-12",
+      "Artículo 12. Profesorado."
+    ],
+    [
+      "BOE-A-2008-646",
       "title3",
       "art-12",
       "Artículo 12. Profesorado."
@@ -87583,6 +87853,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-4",
       "Artículo 4. Pareja de hecho. Concepto. Acreditación."
+    ],
+    [
+      "BOE-A-2007-20910",
+      "title1",
+      "art-5",
+      "Artículo 5. Muerte y supervivencia."
     ]
   ],
   "impar": [
@@ -88241,6 +88517,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-4",
       "Artículo 4. Enseñanzas de grado, postgrado y líneas de "
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title3",
+      "art-8",
+      "Artículo 8. Obligaciones del coordinador de seguridad."
     ]
   ],
   "implicado": [
@@ -89345,6 +89627,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-15",
       "Artículo 15. Modificación de la Ley 38/1999, de 5 de no"
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title3",
+      "art-6",
+      "Artículo 6. Sistemas públicos de gestión."
     ]
   ],
   "impugnarlo": [
@@ -91507,6 +91795,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-11",
       "Artículo 11. Pasivo del Fondo de Titulización."
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones de los capitanes marítimos."
     ]
   ],
   "impugnando": [
@@ -92637,6 +92931,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title2",
+      "art-5",
+      "Artículo 5. Cálculo del volumen de negocios."
     ]
   ],
   "impedida": [
@@ -95625,6 +95925,24 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-3",
       "Artículo 3. Información precontractual al potencial fra"
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title2",
+      "art-5",
+      "Artículo 5. Obligaciones derivadas de la puesta en el m"
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title3",
+      "art-7",
+      "Artículo 7. Sistemas individuales de responsabilidad am"
+    ],
+    [
+      "BOE-A-2007-21916",
+      "title1",
+      "art-5",
+      "Artículo 5. Actividad subvencionable."
     ]
   ],
   "implementaran": [
@@ -96077,6 +96395,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-5",
       "Artículo 5. Registro central de títulos."
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title6",
+      "art-16",
+      "Artículo 16. Marcado e identificación de pilas, acumula"
     ]
   ],
   "imposibles": [
@@ -97223,6 +97547,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title8",
       "articulo-decimosexto-modificacion-del-texto-refundido-de-la-",
       "Artículo decimosexto. Modificación del texto refundido "
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-25",
+      "Artículo 25. Iniciación del procedimiento."
     ]
   ],
   "imprimir": [
@@ -98019,6 +98349,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-56",
       "Artículo 56. Modificación de la participación."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title1",
+      "art-13",
+      "Artículo 13. Imputaciones de crédito."
     ]
   ],
   "imd": [
@@ -98117,6 +98453,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title7",
       "art-58",
       "Artículo 58. Incorporación al destino."
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title3",
+      "art-12",
+      "Artículo 12. Producción cartográfica oficial no planifi"
     ]
   ],
   "impusiera": [
@@ -102017,6 +102359,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-14",
       "Artículo 14. Área de presentación y distancias de separ"
+    ],
+    [
+      "BOE-A-2008-516",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "imprima": [

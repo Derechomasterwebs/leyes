@@ -4771,6 +4771,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-5",
       "Artículo 5. Movimiento."
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title4",
+      "art-12",
+      "Artículo 12. Obligaciones del coordinador de seguridad "
     ]
   ],
   "bolsa": [
@@ -6071,6 +6077,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-21",
       "Artículo 21. La zona de conservación y custodia de cadá"
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title3",
+      "art-10",
+      "Artículo 10. Obligaciones de las personas embarcadas."
     ]
   ],
   "bonificacion": [
@@ -9473,6 +9485,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-38-1992-de-28-de-dic",
       "Artículo tercero. Modificación de la Ley 38/1992, de 28"
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-56",
+      "Artículo 56. Forma y contenido de la notificación."
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-58",
+      "Artículo 58. Levantamiento de la suspensión de la ejecu"
     ]
   ],
   "bonificara": [
@@ -12661,6 +12685,36 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
       "Artículo único. Modificación del texto refundido de la "
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title2",
+      "art-4",
+      "Artículo 4. Prohibiciones."
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title2",
+      "art-5",
+      "Artículo 5. Obligaciones derivadas de la puesta en el m"
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title4",
+      "art-10",
+      "Artículo 10. Recogida de los residuos de pilas y acumul"
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title6",
+      "art-16",
+      "Artículo 16. Marcado e identificación de pilas, acumula"
     ]
   ],
   "bodegas": [
@@ -13055,6 +13109,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-7",
       "Artículo 7. Emisión del informe de compatibilidad."
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title5",
+      "art-15",
+      "Artículo 15. Disposiciones especiales para las pruebas "
     ]
   ],
   "boya": [
@@ -16263,6 +16329,14 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
+    ]
+  ],
+  "bobina": [
+    [
+      "BOE-A-2007-19968",
+      "title3",
+      "art-4",
+      "Artículo 4. Condiciones básicas de accesibilidad al ser"
     ]
   ]
 };

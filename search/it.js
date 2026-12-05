@@ -2111,6 +2111,12 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title7",
       "art-115",
       "Artículo 115. Liquidación definitiva de los recursos de"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-117",
+      "Artículo 117. Garantía de financiación de los servicios"
     ]
   ],
   "itc": [
@@ -3799,6 +3805,36 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title1",
       "articulo-septimo-modificacion-del-real-decreto-842-2002-de-2",
       "Artículo séptimo. Modificación del Real Decreto 842/200"
+    ],
+    [
+      "BOE-A-2008-5269",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2008-5269",
+      "title2",
+      "art-8",
+      "Artículo 8. Normas de obligado cumplimiento."
+    ],
+    [
+      "BOE-A-2008-5269",
+      "title2",
+      "art-11",
+      "Artículo 11. Guía técnica."
+    ],
+    [
+      "BOE-A-2008-5269",
+      "title4",
+      "art-20",
+      "Artículo 20. Documentación, puesta en servicio y manten"
+    ],
+    [
+      "BOE-A-2008-5269",
+      "title4",
+      "art-21",
+      "Artículo 21. Inspecciones periódicas de las líneas."
     ]
   ],
   "itaca": [

@@ -9099,6 +9099,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-102",
       "Artículo 102. Otros derechos."
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title3",
+      "art-10",
+      "Artículo 10. Obligaciones de las personas embarcadas."
+    ],
+    [
+      "BOE-A-2008-899",
+      "title3",
+      "art-22",
+      "Artículo 22. Estructura de los servicios de prevención."
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title5",
+      "art-29",
+      "Artículo 29. Infraestructura de Datos Espaciales de Esp"
     ]
   ],
   "agroalimentaria": [
@@ -11135,6 +11153,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-2",
       "Artículo 2. Medidas de seguridad social para las person"
+    ],
+    [
+      "BOE-A-2007-21916",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos."
+    ],
+    [
+      "BOE-A-2007-21493",
+      "title2",
+      "art-20",
+      "Artículo 20. Diversificación Económica."
     ]
   ],
   "agrario": [
@@ -13649,6 +13679,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title6",
       "art-19",
       "Artículo 19. Criterios objetivos de otorgamiento de la "
+    ],
+    [
+      "BOE-A-2007-21916",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos."
     ]
   ],
   "agricola": [
@@ -15921,6 +15957,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-2",
       "Artículo 2. Programa de recualificación profesional de "
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title2",
+      "art-4",
+      "Artículo 4. Prohibiciones."
     ]
   ],
   "agrupaciones": [
@@ -18707,6 +18749,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-general-sobre-i",
       "Artículo primero. Modificación del Reglamento general s"
+    ],
+    [
+      "BOE-A-2007-20910",
+      "title1",
+      "art-1",
+      "Artículo 1. Incapacidad temporal."
     ]
   ],
   "agota": [
@@ -21907,6 +21955,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-7",
       "Artículo 7. Estructura de la sección primera y sus apar"
+    ],
+    [
+      "BOE-A-2008-2389",
+      "title2",
+      "art-8",
+      "Artículo 8. Contenido de las secciones y suplementos."
     ]
   ],
   "agiles": [
@@ -24199,6 +24253,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-6",
       "Artículo 6. Aportación a realizar por los prestadores d"
+    ],
+    [
+      "BOE-A-2007-21493",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "agropecuarios": [
@@ -27533,6 +27593,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-7",
       "Artículo 7. Avales para garantizar valores de renta fij"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title5",
+      "art-57",
+      "Artículo 57. Avales para garantizar valores de renta fi"
     ]
   ],
   "agotados": [
@@ -31661,6 +31727,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title7",
       "art-119",
       "Artículo 119. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-106",
+      "Artículo 106. Subvenciones a las Entidades locales por "
     ]
   ],
   "agricultora": [
@@ -32529,6 +32601,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2007-21493",
+      "title2",
+      "art-16",
+      "Artículo 16. Apoyo a la agricultura territorial."
     ]
   ],
   "agroturismo": [
@@ -32549,6 +32627,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-21493",
+      "title2",
+      "art-20",
+      "Artículo 20. Diversificación Económica."
     ]
   ],
   "agrupada": [
@@ -34129,6 +34213,42 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-19",
       "Artículo 19. Mesa de coordinación de laboratorios agroa"
+    ],
+    [
+      "BOE-A-2007-21916",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2007-21916",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-21916",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos."
+    ],
+    [
+      "BOE-A-2007-21916",
+      "title1",
+      "art-5",
+      "Artículo 5. Actividad subvencionable."
+    ],
+    [
+      "BOE-A-2007-21916",
+      "title1",
+      "art-6",
+      "Artículo 6. Criterios objetivos de otorgamiento de la s"
+    ],
+    [
+      "BOE-A-2007-21493",
+      "title2",
+      "art-20",
+      "Artículo 20. Diversificación Económica."
     ]
   ],
   "agrifish": [
@@ -34601,6 +34721,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-12",
       "Artículo 12. Archivo Judicial Militar Central."
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title5",
+      "art-29",
+      "Artículo 29. Infraestructura de Datos Espaciales de Esp"
     ]
   ],
   "age": [
@@ -34811,6 +34937,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-13",
       "Artículo 13. Graduación de las sanciones pecuniarias."
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-34",
+      "Artículo 34. Propuesta de resolución e informe."
     ]
   ],
   "agonistas": [
@@ -35201,6 +35333,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-1",
       "Artículo 1. Comunicación informática por parte de los s"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title5",
+      "art-58",
+      "Artículo 58. Reembolsos del Estado al Instituto de Créd"
     ]
   ],
   "agotase": [
@@ -35967,6 +36105,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-3-2004-de-29-de-dici",
       "Artículo primero. Modificación de la Ley 3/2004, de 29 "
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title8",
+      "art-122",
+      "Artículo 122. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "aglutina": [
@@ -36605,6 +36749,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-31",
       "Artículo 31. Otras prácticas agresivas."
+    ],
+    [
+      "BOE-A-2008-750",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "aglutine": [
@@ -36921,6 +37071,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-12",
       "Artículo 12."
+    ],
+    [
+      "BOE-A-2008-2389",
+      "title2",
+      "art-9",
+      "Artículo 9. Estructura de las secciones y subsecciones."
     ]
   ],
   "agravandola": [
@@ -37257,6 +37413,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-55",
       "Artículo 55. Objeto, ámbito de aplicación y dotación."
+    ],
+    [
+      "BOE-A-2007-21493",
+      "title2",
+      "art-20",
+      "Artículo 20. Diversificación Económica."
     ]
   ],
   "agudo": [

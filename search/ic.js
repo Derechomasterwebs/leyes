@@ -737,6 +737,12 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title2",
       "art-7",
       "Artículo 7. Convenios con las entidades de crédito."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title5",
+      "art-60",
+      "Artículo 60. Fondo de Ayuda al Desarrollo."
     ]
   ],
   "icom": [
@@ -1519,6 +1525,30 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title7",
       "art-110",
       "Artículo 110. Cesión de la recaudación líquida por Impu"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-88",
+      "Artículo 88. Cesión de la recaudación líquida por IVA: "
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-89",
+      "Artículo 89. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-96",
+      "Artículo 96. Cesión de la recaudación líquida por IVA: "
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-97",
+      "Artículo 97. Cesión de la recaudación líquida por Impue"
     ]
   ],
   "icei": [
@@ -2279,6 +2309,14 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title3",
       "art-11",
       "Artículo 11. Cálculo de la retribución base."
+    ]
+  ],
+  "iconica": [
+    [
+      "BOE-A-2007-22439",
+      "title2",
+      "art-9",
+      "Artículo 9. Publicidad de la calificación de las pelícu"
     ]
   ]
 };

@@ -4565,6 +4565,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-12",
       "Artículo 12. Préstamos convenidos: Características."
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title5",
+      "art-16",
+      "Artículo 16. Disposiciones especiales para las regatas "
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-75",
+      "Artículo 75. Cuantificación de la tasa por reserva del "
     ]
   ],
   "datos": [
@@ -10907,6 +10919,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-9",
       "Artículo 9. Concurso con otros procedimientos."
+    ],
+    [
+      "BOE-A-2008-5269",
+      "title4",
+      "art-20",
+      "Artículo 20. Documentación, puesta en servicio y manten"
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-28",
+      "Artículo 28. Incoación del expediente."
     ]
   ],
   "dada": [
@@ -14001,6 +14025,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title5",
       "art-31",
       "Artículo 31. Modificación de la Ley 44/2002, de 22 de n"
+    ],
+    [
+      "BOE-A-2007-21086",
+      "title2",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 2/1981, de 25 de mar"
     ]
   ],
   "dacion": [
@@ -14575,6 +14605,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title6",
       "art-106",
       "Artículo 106. Mecanismos de organización y control inte"
+    ],
+    [
+      "BOE-A-2008-2486",
+      "title1",
+      "art-9",
+      "Artículo 9. Actividades de valorización de residuos de "
+    ],
+    [
+      "BOE-A-2008-516",
+      "title1",
+      "art-4",
+      "Artículo 4. Medidas generales de protección."
     ]
   ],
   "danando": [
@@ -15973,6 +16015,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title6",
       "art-77",
       "Artículo 77. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-75",
+      "Artículo 75. Cuantificación de la tasa por reserva del "
     ]
   ],
   "danina": [
@@ -17437,6 +17485,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
+    ],
+    [
+      "BOE-A-2008-646",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "damping": [

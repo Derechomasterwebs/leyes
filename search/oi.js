@@ -4327,6 +4327,12 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title4",
       "art-18",
       "Artículo 18. Concesión de los ascensos."
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-41",
+      "Artículo 41. Adopción y régimen jurídico de las medidas"
     ]
   ],
   "oiran": [
@@ -4759,6 +4765,12 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title7",
       "art-153",
       "Artículo 153."
+    ],
+    [
+      "BOE-A-2007-21086",
+      "title6",
+      "art-13",
+      "Artículo 13. Modificación de la Ley 2/1994, de 30 de ma"
     ]
   ],
   "oiml": [

@@ -175,6 +175,18 @@ window.BOE_SEARCH_SHARDS["rp"] = {
       "title7",
       "art-109",
       "Artículo 109. Cesión de la recaudación líquida del Impu"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-88",
+      "Artículo 88. Cesión de la recaudación líquida por IVA: "
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-96",
+      "Artículo 96. Cesión de la recaudación líquida por IVA: "
     ]
   ],
   "rpiiee": [
@@ -513,6 +525,30 @@ window.BOE_SEARCH_SHARDS["rp"] = {
       "title7",
       "art-111",
       "Artículo 111. Cesión de la recaudación líquida por Impu"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-89",
+      "Artículo 89. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-90",
+      "Artículo 90. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-97",
+      "Artículo 97. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-98",
+      "Artículo 98. Cesión de la recaudación líquida por Impue"
     ]
   ],
   "rpm": [
@@ -629,6 +665,12 @@ window.BOE_SEARCH_SHARDS["rp"] = {
       "title7",
       "art-106",
       "Artículo 106. Participación de los municipios en los tr"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-93",
+      "Artículo 93. Participación de los municipios en los tri"
     ]
   ],
   "rpcpge": [

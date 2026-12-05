@@ -19099,6 +19099,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-6",
       "Artículo 6. Procedimiento."
+    ],
+    [
+      "BOE-A-2007-22438",
+      "title1",
+      "art-10",
+      "Artículo 10. Idoneidad de los adoptantes."
     ]
   ],
   "variables": [
@@ -23297,6 +23303,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-3",
       "Artículo 3. Representación aduanera."
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title3",
+      "art-10",
+      "Artículo 10. Obligaciones de las personas embarcadas."
     ]
   ],
   "valoraciones": [
@@ -25631,6 +25643,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-22",
       "Artículo 22. Situaciones protegidas."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-74",
+      "Artículo 74. Tasas."
     ]
   ],
   "valorando": [
@@ -26419,6 +26437,42 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-7",
       "Artículo 7. Comunicación al Ministerio de Agricultura, "
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-66",
+      "Artículo 66. Solicitud de condición de interesado."
+    ],
+    [
+      "BOE-A-2008-750",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2008-750",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title3",
+      "art-22",
+      "Artículo 22. Ayudas para la creación de guiones y al de"
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title3",
+      "art-28",
+      "Artículo 28. Ayudas para la distribución de películas."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title3",
+      "art-32",
+      "Artículo 32. Ayudas para la organización de festivales "
     ]
   ],
   "vagones": [
@@ -28791,6 +28845,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-13",
       "Artículo 13. Evaluaciones extraordinarias para determin"
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title3",
+      "art-35",
+      "Artículo 35. Investigación, Desarrollo e Innovación."
     ]
   ],
   "valoren": [
@@ -29003,6 +29063,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-22",
       "Artículo 22. Modificación del Texto Articulado de la Le"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-70",
+      "Artículo 70. Impuesto sobre Bienes Inmuebles."
     ]
   ],
   "variar": [
@@ -30723,6 +30789,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-15",
       "Artículo 15. Normas de referencia."
+    ],
+    [
+      "BOE-A-2008-5269",
+      "title2",
+      "art-8",
+      "Artículo 8. Normas de obligado cumplimiento."
     ]
   ],
   "validas": [
@@ -33007,6 +33079,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "articulo-quinto-modificacion-del-texto-refundido-de-la-ley-d",
       "Artículo quinto. Modificación del Texto Refundido de la"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-70",
+      "Artículo 70. Impuesto sobre Bienes Inmuebles."
     ]
   ],
   "valorizacion": [
@@ -34953,6 +35031,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "articulo-unico-determinacion-del-numero-maximo-de-fiscales-d",
       "Artículo único. Determinación del número máximo de fisc"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-119",
+      "Artículo 119. Fondos de Compensación Interterritorial."
     ]
   ],
   "valenciana": [
@@ -35609,6 +35693,42 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-1",
       "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2008-4478",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito geográfico."
+    ],
+    [
+      "BOE-A-2008-4478",
+      "title1",
+      "art-3",
+      "Artículo 3. Zonas prioritarias."
+    ],
+    [
+      "BOE-A-2008-4478",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2008-4478",
+      "title1",
+      "art-8",
+      "Artículo 8. Tipos y dimensiones mínimas de los proyecto"
+    ],
+    [
+      "BOE-A-2008-4478",
+      "title1",
+      "art-12",
+      "Artículo 12. Administración y gestión de los incentivos"
+    ],
+    [
+      "BOE-A-2008-4478",
+      "title1",
+      "art-13",
+      "Artículo 13. Informe sobre el grado de ejecución de los"
     ]
   ],
   "valenciano": [
@@ -36683,6 +36803,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-15",
       "Artículo 15. Ineficacia de contratos accesorios."
+    ],
+    [
+      "BOE-A-2008-646",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "validado": [
@@ -36883,6 +37009,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-30",
       "Artículo 30. Solicitud de la prestación económica por p"
+    ],
+    [
+      "BOE-A-2007-21091",
+      "title1",
+      "art-3",
+      "Artículo 3. Parámetros mínimos de autenticidad y calida"
     ]
   ],
   "variabilidad": [
@@ -42905,6 +43037,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-11",
       "Artículo 11. Cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-82",
+      "Artículo 82. Tasa por prestación de servicios y realiza"
     ]
   ],
   "variados": [
@@ -44851,6 +44989,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-33",
       "Artículo 33. Adquisición inversa."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-75",
+      "Artículo 75. Cuantificación de la tasa por reserva del "
     ]
   ],
   "varilla": [
@@ -46201,6 +46345,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title7",
       "art-109",
       "Artículo 109. Comunicaciones de las comunidades autónom"
+    ],
+    [
+      "BOE-A-2007-21916",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos."
     ]
   ],
   "valorizara": [
@@ -46333,6 +46483,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-93",
       "Artículo 93. Tasas en materia de Telecomunicaciones."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-75",
+      "Artículo 75. Cuantificación de la tasa por reserva del "
     ]
   ],
   "vano": [
@@ -46431,6 +46587,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-93",
       "Artículo 93. Tasas en materia de Telecomunicaciones."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-75",
+      "Artículo 75. Cuantificación de la tasa por reserva del "
     ]
   ],
   "varones": [
@@ -48615,6 +48777,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-17",
       "Artículo 17. Homogeneización valorativa."
+    ],
+    [
+      "BOE-A-2007-21086",
+      "title3",
+      "art-4",
+      "Artículo 4. Régimen sancionador."
     ]
   ],
   "valorem": [
@@ -49370,6 +49538,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
   "vandellos": [
     [
       "BOE-A-2009-1170",
+      "title1",
+      "articulo-unico-valor-unitario-especifico-por-central-a-aplic",
+      "Artículo único. Valor unitario específico por central a"
+    ],
+    [
+      "BOE-A-2007-22456",
       "title1",
       "articulo-unico-valor-unitario-especifico-por-central-a-aplic",
       "Artículo único. Valor unitario específico por central a"

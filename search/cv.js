@@ -38,5 +38,13 @@ window.BOE_SEARCH_SHARDS["cv"] = {
       "art-4",
       "Artículo 4. Controles y actuaciones."
     ]
+  ],
+  "cve": [
+    [
+      "BOE-A-2008-2112",
+      "title3",
+      "art-8",
+      "Artículo 8. Obligaciones del coordinador de seguridad."
+    ]
   ]
 };

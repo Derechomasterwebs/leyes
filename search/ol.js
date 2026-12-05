@@ -1179,6 +1179,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title6",
       "art-77",
       "Artículo 77. Requisitos."
+    ],
+    [
+      "BOE-A-2008-2486",
+      "title1",
+      "art-9",
+      "Artículo 9. Actividades de valorización de residuos de "
     ]
   ],
   "olvido": [

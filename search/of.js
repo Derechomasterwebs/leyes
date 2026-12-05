@@ -6281,6 +6281,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2007-22438",
+      "title1",
+      "art-8",
+      "Artículo 8. Relación de las personas que se ofrecen par"
+    ],
+    [
+      "BOE-A-2007-22438",
+      "title1",
+      "art-10",
+      "Artículo 10. Idoneidad de los adoptantes."
+    ],
+    [
+      "BOE-A-2007-22438",
+      "title2",
+      "art-14",
+      "Artículo 14. Competencia judicial internacional para la"
     ]
   ],
   "oficiales": [
@@ -9835,6 +9853,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-45",
       "Artículo 45. Comisión consultiva."
+    ],
+    [
+      "BOE-A-2008-750",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2008-646",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2007-22438",
+      "title1",
+      "art-6",
+      "Artículo 6. La actividad de intermediación en la adopci"
     ]
   ],
   "ofertados": [
@@ -13173,6 +13209,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-9",
       "Artículo 9. Tipos de módulos profesionales."
+    ],
+    [
+      "BOE-A-2008-5379",
+      "title1",
+      "art-2",
+      "Artículo 2. Descripción de las emisiones primarias."
     ]
   ],
   "ofertar": [
@@ -13553,6 +13595,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-17",
       "Artículo 17. Denominación de los centros de enseñanzas "
+    ],
+    [
+      "BOE-A-2008-5379",
+      "title1",
+      "art-4",
+      "Artículo 4. Calendario y características de las subasta"
     ]
   ],
   "ofrecido": [
@@ -16545,6 +16593,66 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2007-22438",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación de la ley."
+    ],
+    [
+      "BOE-A-2007-22438",
+      "title1",
+      "art-2",
+      "Artículo 2. Objeto y finalidad de la Ley."
+    ],
+    [
+      "BOE-A-2007-22438",
+      "title1",
+      "art-5",
+      "Artículo 5. Intervención de las Entidades Públicas."
+    ],
+    [
+      "BOE-A-2007-22438",
+      "title1",
+      "art-6",
+      "Artículo 6. La actividad de intermediación en la adopci"
+    ],
+    [
+      "BOE-A-2007-22438",
+      "title1",
+      "art-7",
+      "Artículo 7. Acreditación, seguimiento y control de los "
+    ],
+    [
+      "BOE-A-2007-22438",
+      "title1",
+      "art-8",
+      "Artículo 8. Relación de las personas que se ofrecen par"
+    ],
+    [
+      "BOE-A-2007-22438",
+      "title1",
+      "art-10",
+      "Artículo 10. Idoneidad de los adoptantes."
+    ],
+    [
+      "BOE-A-2007-22438",
+      "title1",
+      "art-11",
+      "Artículo 11. Obligaciones preadoptivas y postadoptivas "
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title2",
+      "art-9",
+      "Artículo 9. Publicidad de la calificación de las pelícu"
+    ],
+    [
+      "BOE-A-2007-19968",
+      "title5",
+      "art-11",
+      "Artículo 11. Condiciones básicas de accesibilidad a la "
     ]
   ],
   "oferentes": [
@@ -16619,6 +16727,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2008-5379",
+      "title1",
+      "art-9",
+      "Artículo 9. Gestión de las subastas."
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-54",
+      "Artículo 54. Notificación de concentración económica."
     ]
   ],
   "ofrecera": [
@@ -17233,6 +17353,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-13",
       "Artículo 13. Asistencia a los ciudadanos."
+    ],
+    [
+      "BOE-A-2008-2389",
+      "title4",
+      "art-15",
+      "Artículo 15. Servicio de ayuda."
+    ],
+    [
+      "BOE-A-2008-2389",
+      "title4",
+      "art-17",
+      "Artículo 17. Servicio de base de datos."
     ]
   ],
   "ofertado": [
@@ -20463,6 +20595,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-24-1988-de-28-de-jul",
       "Artículo primero. Modificación de la Ley 24/1988, de 28"
+    ],
+    [
+      "BOE-A-2007-21086",
+      "title6",
+      "art-13",
+      "Artículo 13. Modificación de la Ley 2/1994, de 30 de ma"
     ]
   ],
   "ofreciese": [
@@ -21669,6 +21807,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title6",
       "art-96",
       "Artículo 96. Tasas de la Propiedad Industrial: Patentes"
+    ],
+    [
+      "BOE-A-2007-22438",
+      "title1",
+      "art-4",
+      "Artículo 4. Política Exterior."
+    ],
+    [
+      "BOE-A-2007-22438",
+      "title1",
+      "art-5",
+      "Artículo 5. Intervención de las Entidades Públicas."
+    ],
+    [
+      "BOE-A-2007-22438",
+      "title1",
+      "art-6",
+      "Artículo 6. La actividad de intermediación en la adopci"
     ]
   ],
   "ofrecerlos": [

@@ -5243,6 +5243,36 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-51",
       "Artículo 51. Gestión y procedimiento."
+    ],
+    [
+      "BOE-A-2008-2486",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title3",
+      "art-8",
+      "Artículo 8. Obligaciones del coordinador de seguridad."
+    ],
+    [
+      "BOE-A-2008-899",
+      "title2",
+      "art-15",
+      "Artículo 15. Medidas de protección de la maternidad."
+    ],
+    [
+      "BOE-A-2008-516",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title5",
+      "art-30",
+      "Artículo 30. Servicios de información geográfica."
     ]
   ],
   "necesario": [
@@ -12645,6 +12675,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 26/2009, de 23 de di"
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-12",
+      "Artículo 12. Cómputo de los plazos máximos de los proce"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title3",
+      "art-25",
+      "Artículo 25. Personal laboral del sector público estata"
     ]
   ],
   "necrofaga": [
@@ -13227,6 +13269,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-51",
       "Artículo 51. Dictamen de la comisión."
+    ],
+    [
+      "BOE-A-2007-21086",
+      "title6",
+      "art-13",
+      "Artículo 13. Modificación de la Ley 2/1994, de 30 de ma"
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title4",
+      "art-17",
+      "Artículo 17. Cartografía inscribible."
     ]
   ],
   "negociados": [
@@ -14817,6 +14871,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-13-1982-de-10",
       "Artículo único. Modificación de la Ley Orgánica 13/1982"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title2",
+      "art-17",
+      "Artículo 17. Módulo económico de distribución de fondos"
     ]
   ],
   "negociacion": [
@@ -25149,6 +25209,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-2",
       "Artículo 2. Autorización para la adquisición de títulos"
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title2",
+      "art-7",
+      "Artículo 7. Registro Administrativo de Empresas Cinemat"
+    ],
+    [
+      "BOE-A-2007-21493",
+      "title2",
+      "art-23",
+      "Artículo 23. Infraestructuras, equipamientos y servicio"
     ]
   ],
   "netos": [
@@ -27359,6 +27431,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-23",
       "Artículo 23. Diligencias."
+    ],
+    [
+      "BOE-A-2007-21086",
+      "title6",
+      "art-13",
+      "Artículo 13. Modificación de la Ley 2/1994, de 30 de ma"
     ]
   ],
   "negada": [
@@ -28373,6 +28451,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2007-19966",
+      "title1",
+      "art-4",
+      "Artículo 4. Criterios específicos aplicables por microe"
     ]
   ],
   "negare": [
@@ -31163,6 +31247,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title7",
       "art-81",
       "Artículo 81. Estado de flujos de efectivo consolidado."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title5",
+      "art-49",
+      "Artículo 49. Deuda Pública."
     ]
   ],
   "necesitase": [
@@ -33095,6 +33185,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-2",
       "Artículo 2. Disposiciones específicas sobre etiquetado,"
+    ],
+    [
+      "BOE-A-2007-21091",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "nevadas": [
@@ -33155,6 +33251,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-47",
       "Artículo 47. Establecimiento obligatorio del sistema de"
+    ],
+    [
+      "BOE-A-2007-21091",
+      "title1",
+      "art-4",
+      "Artículo 4. Criterios de autenticidad y calidad de los "
     ]
   ],
   "neerlandes": [
@@ -33879,6 +33981,14 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-19",
       "Artículo 19. Control de Calidad."
+    ]
+  ],
+  "nen": [
+    [
+      "BOE-A-2008-5159",
+      "title2",
+      "art-4",
+      "Artículo 4. Gestores de las redes de distribución."
     ]
   ]
 };

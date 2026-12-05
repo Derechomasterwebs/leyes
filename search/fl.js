@@ -1749,6 +1749,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title6",
       "art-43",
       "Artículo 43. Honores fúnebres al Heredero de la Corona."
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title4",
+      "art-12",
+      "Artículo 12. Obligaciones del coordinador de seguridad "
     ]
   ],
   "flujos": [
@@ -4151,6 +4157,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title3",
       "art-49",
       "Artículo 49. Prueba de control de aptitudes y comportam"
+    ],
+    [
+      "BOE-A-2007-20910",
+      "title1",
+      "art-3",
+      "Artículo 3. Jubilación."
     ]
   ],
   "flora": [
@@ -4861,6 +4873,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title3",
       "art-9",
       "Artículo 9. Caracterización del agente causante del dañ"
+    ],
+    [
+      "BOE-A-2008-2486",
+      "title1",
+      "art-9",
+      "Artículo 9. Actividades de valorización de residuos de "
     ]
   ],
   "flagrante": [
@@ -11080,6 +11098,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
     ],
     [
       "BOE-A-2008-18993",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2008-750",
       "title2",
       "art-5",
       "Artículo 5. Competencias profesionales, personales y so"

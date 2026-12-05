@@ -1125,6 +1125,12 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title1",
       "art-14",
       "Artículo 14. Dirección General para Iberoamérica y el C"
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title3",
+      "art-32",
+      "Artículo 32. Ayudas para la organización de festivales "
     ]
   ],
   "iberoamerica": [
@@ -1405,6 +1411,18 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title2",
       "art-6",
       "Artículo 6. El Comité Ejecutivo del Fondo de Cooperació"
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title2",
+      "art-5",
+      "Artículo 5. Nacionalidad de las obras cinematográficas "
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title3",
+      "art-32",
+      "Artículo 32. Ayudas para la organización de festivales "
     ]
   ],
   "iberoamericanas": [
@@ -1467,6 +1485,18 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title3",
       "art-13",
       "Artículo 13. Académicos Correspondientes."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title3",
+      "art-28",
+      "Artículo 28. Ayudas para la distribución de películas."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title3",
+      "art-29",
+      "Artículo 29. Ayudas para las salas de exhibición cinema"
     ]
   ],
   "iberoamericanos": [
@@ -1589,6 +1619,12 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title2",
       "art-7",
       "Artículo 7. El Consejo Asesor."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title3",
+      "art-29",
+      "Artículo 29. Ayudas para las salas de exhibición cinema"
     ]
   ],
   "iba": [

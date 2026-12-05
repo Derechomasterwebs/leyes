@@ -2297,6 +2297,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-12",
       "Artículo 12. Información contenida en las inscripciones"
+    ],
+    [
+      "BOE-A-2008-2389",
+      "title2",
+      "art-8",
+      "Artículo 8. Contenido de las secciones y suplementos."
     ]
   ],
   "edicto": [
@@ -8503,6 +8509,24 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-4",
       "Artículo 4. Clases de permiso de conducción y edad requ"
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title2",
+      "art-8",
+      "Artículo 8. Calificación de las películas y obras audio"
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title2",
+      "art-11",
+      "Artículo 11. Normas generales."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title4",
+      "art-39",
+      "Artículo 39. Infracciones."
     ]
   ],
   "edificio": [
@@ -11421,6 +11445,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-2",
       "Artículo 2. Funciones relativas a la gestión del ISBN."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "editor": [
@@ -12997,6 +13027,78 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-13",
       "Artículo 13. Inclusión de datos en el sistema."
+    ],
+    [
+      "BOE-A-2008-2389",
+      "title2",
+      "art-7",
+      "Artículo 7. Estructura del diario oficial."
+    ],
+    [
+      "BOE-A-2008-2389",
+      "title2",
+      "art-8",
+      "Artículo 8. Contenido de las secciones y suplementos."
+    ],
+    [
+      "BOE-A-2008-2389",
+      "title3",
+      "art-13",
+      "Artículo 13. Garantía de la edición."
+    ],
+    [
+      "BOE-A-2008-2389",
+      "title4",
+      "art-14",
+      "Artículo 14. Acceso de los ciudadanos."
+    ],
+    [
+      "BOE-A-2008-2389",
+      "title4",
+      "art-15",
+      "Artículo 15. Servicio de ayuda."
+    ],
+    [
+      "BOE-A-2008-2389",
+      "title4",
+      "art-17",
+      "Artículo 17. Servicio de base de datos."
+    ],
+    [
+      "BOE-A-2008-2389",
+      "title5",
+      "art-19",
+      "Artículo 19. Facultad de ordenar la inserción."
+    ],
+    [
+      "BOE-A-2008-2389",
+      "title5",
+      "art-20",
+      "Artículo 20. Remisión de documentos."
+    ],
+    [
+      "BOE-A-2008-2389",
+      "title5",
+      "art-21",
+      "Artículo 21. Autenticidad de los documentos."
+    ],
+    [
+      "BOE-A-2008-2389",
+      "title5",
+      "art-22",
+      "Artículo 22. Competencia en relación con las diversas s"
+    ],
+    [
+      "BOE-A-2008-2389",
+      "title5",
+      "art-24",
+      "Artículo 24. Publicación íntegra y en extracto."
+    ],
+    [
+      "BOE-A-2008-2389",
+      "title5",
+      "art-27",
+      "Artículo 27. Inserciones gratuitas y de pago."
     ]
   ],
   "edificabilidad": [
@@ -13393,6 +13495,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-2",
       "Artículo 2. Funciones relativas a la gestión del ISBN."
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title3",
+      "art-10",
+      "Artículo 10. Programas operativos anuales."
     ]
   ],
   "editara": [
@@ -14585,6 +14693,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-15",
       "Artículo 15. Normas de referencia."
+    ],
+    [
+      "BOE-A-2008-5269",
+      "title2",
+      "art-8",
+      "Artículo 8. Normas de obligado cumplimiento."
     ]
   ],
   "editarse": [
@@ -15483,6 +15597,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-2",
       "Artículo 2. Funciones relativas a la gestión del ISBN."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title2",
+      "art-6",
+      "Artículo 6. Protección del patrimonio cinematográfico y"
     ]
   ],
   "edifact": [

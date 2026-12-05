@@ -9223,6 +9223,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-12",
       "Artículo 12. Actividades subvencionables."
+    ],
+    [
+      "BOE-A-2008-516",
+      "title1",
+      "art-5",
+      "Artículo 5. Medidas complementarias de protección."
     ]
   ],
   "muestreo": [
@@ -24443,6 +24449,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title10",
       "art-30",
       "Artículo 30. Inspección."
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-14",
+      "Artículo 14. Colaboración con los órganos competentes d"
     ]
   ],
   "mutua": [
@@ -26989,6 +27001,36 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-12",
       "Artículo 12. Funciones."
+    ],
+    [
+      "BOE-A-2008-750",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2008-750",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2008-646",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title3",
+      "art-32",
+      "Artículo 32. Ayudas para la organización de festivales "
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title3",
+      "art-37",
+      "Artículo 37. Promoción exterior."
     ]
   ],
   "multiplex": [
@@ -27407,6 +27449,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-4",
       "Artículo 4. Determinación y acreditación de los ingreso"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title4",
+      "art-39",
+      "Artículo 39. Determinación inicial de las pensiones del"
     ]
   ],
   "mutual": [
@@ -29095,6 +29143,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-91",
+      "Artículo 91. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-93",
+      "Artículo 93. Participación de los municipios en los tri"
     ]
   ],
   "multiplo": [
@@ -29223,6 +29283,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-83",
       "Artículo 83. Tasas."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-74",
+      "Artículo 74. Tasas."
     ]
   ],
   "multimedia": [
@@ -30057,6 +30123,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-8",
       "Artículo 8. Modificación del Reglamento del Impuesto so"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-93",
+      "Artículo 93. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-106",
+      "Artículo 106. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-117",
+      "Artículo 117. Garantía de financiación de los servicios"
     ]
   ],
   "mutilacion": [
@@ -30497,6 +30581,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-34",
       "Artículo 34. Recompensas, cruces, medallas y pensiones "
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title3",
+      "art-35",
+      "Artículo 35. Recompensas, cruces, medallas y pensiones "
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title4",
+      "art-40",
+      "Artículo 40. Determinación inicial y cuantía de las pen"
     ]
   ],
   "mutualismo": [
@@ -33427,6 +33523,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-4",
       "Artículo 4. Integración de fundaciones en organismos pú"
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title2",
+      "art-6",
+      "Artículo 6. Protección del patrimonio cinematográfico y"
     ]
   ],
   "mueble": [
@@ -34379,6 +34481,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-5",
       "Artículo 5. Jubilación anticipada."
+    ],
+    [
+      "BOE-A-2007-20910",
+      "title1",
+      "art-3",
+      "Artículo 3. Jubilación."
     ]
   ],
   "mugeju": [
@@ -34621,6 +34729,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-8",
       "Artículo 8. Información sobre prestación con productos "
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title8",
+      "art-123",
+      "Artículo 123. Cotización a las Mutualidades Generales d"
     ]
   ],
   "mutilaciones": [
@@ -35219,6 +35333,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-8",
       "Artículo 8. Información sobre prestación con productos "
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title8",
+      "art-123",
+      "Artículo 123. Cotización a las Mutualidades Generales d"
     ]
   ],
   "multiplicara": [
@@ -35611,6 +35731,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-93",
+      "Artículo 93. Participación de los municipios en los tri"
     ]
   ],
   "mueran": [
@@ -36121,6 +36247,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-39",
       "Artículo 39. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title4",
+      "art-39",
+      "Artículo 39. Determinación inicial de las pensiones del"
     ]
   ],
   "multigrupo": [
@@ -36339,6 +36471,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2007-19966",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación del Plan General de Co"
+    ],
+    [
+      "BOE-A-2007-19966",
+      "title1",
+      "art-4",
+      "Artículo 4. Criterios específicos aplicables por microe"
     ]
   ],
   "multado": [
@@ -37247,6 +37391,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones mínimas de las explotaciones po"
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title3",
+      "art-9",
+      "Artículo 9. Obligaciones de los patrones de las embarca"
     ]
   ],
   "multiplicacion": [
@@ -39191,6 +39341,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-2",
       "Artículo 2. Plan Anual Normativo de la Administración G"
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title1",
+      "art-2",
+      "Artículo 2. El Sistema Cartográfico Nacional."
     ]
   ],
   "multidimensional": [
@@ -39647,6 +39803,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-45",
       "Artículo 45. Pensiones del extinguido Seguro Obligatori"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title4",
+      "art-40",
+      "Artículo 40. Determinación inicial y cuantía de las pen"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title4",
+      "art-48",
+      "Artículo 48. Pensiones del extinguido Seguro Obligatori"
     ]
   ],
   "mutatis": [
@@ -41833,6 +42001,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2008-750",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "multicultural": [
@@ -42375,6 +42549,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title10",
       "art-187",
       "Artículo 187. Carga y descarga."
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "mutacion": [
@@ -42749,6 +42929,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-93",
       "Artículo 93. Tasas en materia de Telecomunicaciones."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-75",
+      "Artículo 75. Cuantificación de la tasa por reserva del "
     ]
   ],
   "multiprovincial": [
@@ -42829,6 +43015,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-93",
       "Artículo 93. Tasas en materia de Telecomunicaciones."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-75",
+      "Artículo 75. Cuantificación de la tasa por reserva del "
     ]
   ],
   "multiprofesionales": [
@@ -43493,6 +43685,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title3",
+      "art-9",
+      "Artículo 9. Obligaciones de los patrones de las embarca"
     ]
   ],
   "muda": [
@@ -43675,6 +43873,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-18",
       "Artículo 18. Consecuencias de la superación de los plan"
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title2",
+      "art-6",
+      "Artículo 6. Protección del patrimonio cinematográfico y"
     ]
   ],
   "multipropiedad": [
@@ -43777,6 +43981,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-2",
       "Articulo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-646",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "multiespecificas": [
@@ -45043,6 +45253,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-14",
       "Artículo 14. Tipo de proyectos."
+    ],
+    [
+      "BOE-A-2007-21493",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "multiuso": [
@@ -45311,6 +45527,14 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "articulo-tercero-modificacion-del-real-decreto-1955-2000-de-",
       "Artículo tercero. Modificación del Real Decreto 1955/20"
+    ]
+  ],
+  "multiplicadoresa": [
+    [
+      "BOE-A-2007-22295",
+      "title4",
+      "art-39",
+      "Artículo 39. Determinación inicial de las pensiones del"
     ]
   ]
 };

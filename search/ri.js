@@ -1453,6 +1453,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificación del Reglamento del Dominio Púb"
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "riesgo": [
@@ -2785,6 +2791,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title6",
       "art-47",
       "Artículo 47. Personal empleado y dependiente."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-70",
+      "Artículo 70. Impuesto sobre Bienes Inmuebles."
     ]
   ],
   "rinones": [
@@ -4347,6 +4359,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-8",
       "Artículo 8. Instrucción, resolución y pago."
+    ],
+    [
+      "BOE-A-2008-2251",
+      "title3",
+      "art-8",
+      "Artículo 8. Cuantificación de las ayudas de los gastos "
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title3",
+      "art-26",
+      "Artículo 26. Ayudas generales para la producción de lar"
     ]
   ],
   "rigen": [
@@ -6723,6 +6747,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title7",
       "art-94",
       "Artículo 94. Venta directa."
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title4",
+      "art-13",
+      "Artículo 13. Obligaciones del personal que gobierne las"
     ]
   ],
   "riego": [
@@ -8635,6 +8665,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-899",
+      "title3",
+      "art-22",
+      "Artículo 22. Estructura de los servicios de prevención."
     ]
   ],
   "rigiendo": [
@@ -8891,6 +8927,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-16",
       "Artículo 16. Tratamiento de los cadáveres no identifica"
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title6",
+      "art-19",
+      "Artículo 19. Información a los consumidores."
     ]
   ],
   "riqueza": [
@@ -10613,6 +10655,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-3",
       "Artículo 3. Retribución de las actividades de transport"
+    ],
+    [
+      "BOE-A-2008-5159",
+      "title3",
+      "art-8",
+      "Artículo 8. Retribución anual de la actividad de distri"
     ]
   ],
   "riguroso": [
@@ -13769,6 +13817,60 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-2",
       "Artículo 2. Ámbito territorial, sede y relación adminis"
+    ]
+  ],
+  "ribase": [
+    [
+      "BOE-A-2008-5159",
+      "title3",
+      "art-7",
+      "Artículo 7. Propuesta de nivel de retribución de refere"
+    ],
+    [
+      "BOE-A-2008-5159",
+      "title3",
+      "art-8",
+      "Artículo 8. Retribución anual de la actividad de distri"
+    ]
+  ],
+  "ri3": [
+    [
+      "BOE-A-2008-5159",
+      "title3",
+      "art-8",
+      "Artículo 8. Retribución anual de la actividad de distri"
+    ]
+  ],
+  "ri0": [
+    [
+      "BOE-A-2008-5159",
+      "title3",
+      "art-8",
+      "Artículo 8. Retribución anual de la actividad de distri"
+    ]
+  ],
+  "ri4": [
+    [
+      "BOE-A-2008-5159",
+      "title3",
+      "art-8",
+      "Artículo 8. Retribución anual de la actividad de distri"
+    ]
+  ],
+  "ri1": [
+    [
+      "BOE-A-2008-5159",
+      "title3",
+      "art-8",
+      "Artículo 8. Retribución anual de la actividad de distri"
+    ]
+  ],
+  "ri2": [
+    [
+      "BOE-A-2008-5159",
+      "title3",
+      "art-8",
+      "Artículo 8. Retribución anual de la actividad de distri"
     ]
   ]
 };

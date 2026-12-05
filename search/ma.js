@@ -10183,6 +10183,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-8",
       "Artículo 8. Mapas de peligrosidad por inundación."
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "mantiene": [
@@ -15559,6 +15565,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-9",
       "Artículo 9. Obligaciones adicionales de servicio públic"
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title3",
+      "art-24",
+      "Artículo 24. Criterios generales."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title4",
+      "art-44",
+      "Artículo 44. Pensiones no revalorizables durante el año"
     ]
   ],
   "maximo": [
@@ -20017,6 +20035,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-48",
       "Artículo 48. Prueba de control de aptitudes y comportam"
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title3",
+      "art-9",
+      "Artículo 9. Obligaciones de los patrones de las embarca"
+    ],
+    [
+      "BOE-A-2008-516",
+      "title1",
+      "art-5",
+      "Artículo 5. Medidas complementarias de protección."
     ]
   ],
   "maniobra": [
@@ -20745,6 +20775,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
       "Artículo único. Modificación del texto articulado de la"
+    ],
+    [
+      "BOE-A-2008-5159",
+      "title2",
+      "art-4",
+      "Artículo 4. Gestores de las redes de distribución."
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title3",
+      "art-9",
+      "Artículo 9. Obligaciones de los patrones de las embarca"
     ]
   ],
   "maquinas": [
@@ -26439,6 +26481,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-25",
       "Artículo 25. Objetivos de la Red de Áreas Marinas Prote"
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title3",
+      "art-5",
+      "Artículo 5. Clasificación de la cartografía oficial."
     ]
   ],
   "manifiesten": [
@@ -38493,6 +38541,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-21916",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos."
     ]
   ],
   "marca": [
@@ -43509,6 +43563,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-9",
       "Artículo 9. Beneficiarios y requisitos."
+    ],
+    [
+      "BOE-A-2007-21916",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos."
     ]
   ],
   "mantendran": [
@@ -44619,6 +44679,24 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-5",
       "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2008-750",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2008-646",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2008-646",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
     ]
   ],
   "manifestar": [
@@ -50871,6 +50949,96 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-14",
       "Artículo 14. Condiciones de acceso a los servicios de i"
+    ],
+    [
+      "BOE-A-2008-4482",
+      "title1",
+      "art-2",
+      "Artículo 2. Techo máximo de las ayudas."
+    ],
+    [
+      "BOE-A-2008-4483",
+      "title1",
+      "art-2",
+      "Artículo 2. Techo máximo de las ayudas."
+    ],
+    [
+      "BOE-A-2008-4484",
+      "title1",
+      "art-2",
+      "Artículo 2. Techo máximo de las ayudas."
+    ],
+    [
+      "BOE-A-2008-4485",
+      "title1",
+      "art-2",
+      "Artículo 2. Techo máximo de las ayudas."
+    ],
+    [
+      "BOE-A-2008-4477",
+      "title1",
+      "art-2",
+      "Artículo 2. Techo máximo de las ayudas."
+    ],
+    [
+      "BOE-A-2008-4479",
+      "title1",
+      "art-2",
+      "Artículo 2. Techo máximo de las ayudas."
+    ],
+    [
+      "BOE-A-2008-4480",
+      "title1",
+      "art-2",
+      "Artículo 2. Techo máximo de las ayudas."
+    ],
+    [
+      "BOE-A-2008-4481",
+      "title1",
+      "art-2",
+      "Artículo 2. Techo máximo de las ayudas."
+    ],
+    [
+      "BOE-A-2008-4473",
+      "title1",
+      "art-2",
+      "Artículo 2. Techo máximo de las ayudas."
+    ],
+    [
+      "BOE-A-2008-4474",
+      "title1",
+      "art-2",
+      "Artículo 2. Techo máximo de las ayudas."
+    ],
+    [
+      "BOE-A-2008-4475",
+      "title1",
+      "art-2",
+      "Artículo 2. Techo máximo de las ayudas."
+    ],
+    [
+      "BOE-A-2008-4476",
+      "title1",
+      "art-2",
+      "Artículo 2. Techo máximo de las ayudas."
+    ],
+    [
+      "BOE-A-2008-4478",
+      "title1",
+      "art-2",
+      "Artículo 2. Techo máximo de las ayudas."
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title3",
+      "art-7",
+      "Artículo 7. Competencias de la Administración General d"
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title4",
+      "art-24",
+      "Artículo 24. Nomenclátor Geográfico Básico de España."
     ]
   ],
   "mantengan": [
@@ -52629,6 +52797,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-21",
       "Artículo 21. Determinación de las zonas de escalafón."
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title6",
+      "art-16",
+      "Artículo 16. Marcado e identificación de pilas, acumula"
     ]
   ],
   "mantenga": [
@@ -55217,6 +55391,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-3",
       "Artículo 3. Reglas generales."
+    ],
+    [
+      "BOE-A-2007-21501",
+      "title1",
+      "art-5",
+      "Artículo 5. Votación."
     ]
   ],
   "matrimonio": [
@@ -57315,6 +57495,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-21",
       "Artículo 21. Adopción de acuerdos. Acta del Consejo."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "mandatarios": [
@@ -70887,6 +71073,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-32",
       "Artículo 32. Cumplimiento de la ejecución del proyecto "
+    ],
+    [
+      "BOE-A-2007-22438",
+      "title2",
+      "art-30",
+      "Artículo 30. Adopción simple o no plena legalmente cons"
+    ],
+    [
+      "BOE-A-2007-20910",
+      "title1",
+      "art-1",
+      "Artículo 1. Incapacidad temporal."
     ]
   ],
   "mantienen": [
@@ -72513,6 +72711,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-10",
       "Artículo 10. Información."
+    ],
+    [
+      "BOE-A-2008-899",
+      "title2",
+      "art-15",
+      "Artículo 15. Medidas de protección de la maternidad."
     ]
   ],
   "mandatos": [
@@ -73495,6 +73699,24 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-5",
       "Artículo 5. Subvenciones por daños en infraestructuras "
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title4",
+      "art-10",
+      "Artículo 10. Recogida de los residuos de pilas y acumul"
+    ],
+    [
+      "BOE-A-2007-21493",
+      "title2",
+      "art-25",
+      "Artículo 25. Agua."
+    ],
+    [
+      "BOE-A-2007-20785",
+      "title1",
+      "art-9",
+      "Artículo 9. Servicios de transporte especial."
     ]
   ],
   "marisqueo": [
@@ -73665,6 +73887,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-2",
       "Artículo 2. Certificados de profesionalidad que se esta"
+    ],
+    [
+      "BOE-A-2008-516",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "mancomunadas": [
@@ -74185,6 +74413,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-5",
       "Artículo 5. Condiciones para acogerse a la medida."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-80",
+      "Artículo 80. Tasa de seguridad aeroportuaria."
     ]
   ],
   "mantenidos": [
@@ -74859,6 +75093,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2007-19966",
+      "title1",
+      "art-3",
+      "Artículo 3. Aplicación del Plan General de Contabilidad"
     ]
   ],
   "margen": [
@@ -77615,6 +77855,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "articulo-septimo-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo séptimo. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2007-20910",
+      "title1",
+      "art-2",
+      "Artículo 2. Incapacidad permanente."
     ]
   ],
   "materializacion": [
@@ -78121,6 +78367,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-42",
       "Artículo 42. Reservas técnicas."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-113",
+      "Artículo 113. Financiación de instituciones del Municip"
     ]
   ],
   "magnitud": [
@@ -79553,6 +79805,24 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2008-1180",
+      "title4",
+      "art-27",
+      "Artículo 27. Objetivos."
+    ],
+    [
+      "BOE-A-2007-19966",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación del Plan General de Co"
+    ],
+    [
+      "BOE-A-2007-19966",
+      "title1",
+      "art-4",
+      "Artículo 4. Criterios específicos aplicables por microe"
     ]
   ],
   "materializan": [
@@ -82041,6 +82311,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-7",
       "Artículo 7. Servicios de Prevención."
+    ],
+    [
+      "BOE-A-2007-21493",
+      "title2",
+      "art-23",
+      "Artículo 23. Infraestructuras, equipamientos y servicio"
     ]
   ],
   "manifestados": [
@@ -83955,6 +84231,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-5",
       "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2008-646",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "mantenido": [
@@ -85395,6 +85677,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title9",
       "art-143",
       "Artículo 143. Publicidad de la actividad societaria."
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title2",
+      "art-4",
+      "Artículo 4. Cálculo de la cuota de mercado."
     ]
   ],
   "maquetas": [
@@ -86309,6 +86597,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title3",
+      "art-5",
+      "Artículo 5. Clasificación de la cartografía oficial."
     ]
   ],
   "manufactura": [
@@ -88109,6 +88403,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-24",
       "Artículo 24. Derechos del niño."
+    ],
+    [
+      "BOE-A-2007-22438",
+      "title2",
+      "art-30",
+      "Artículo 30. Adopción simple o no plena legalmente cons"
     ]
   ],
   "marginacion": [
@@ -90087,6 +90387,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title7",
       "art-123",
       "Artículo 123. Normas de gestión presupuestaria de deter"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-110",
+      "Artículo 110. Normas de gestión presupuestaria de deter"
     ]
   ],
   "materialicen": [
@@ -90287,6 +90593,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title6",
       "art-116",
       "Artículo 116. Financiación ajena de las SGIIC."
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title3",
+      "art-5",
+      "Artículo 5. Clasificación de la cartografía oficial."
     ]
   ],
   "magistrado": [
@@ -93467,6 +93779,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title7",
       "art-124",
       "Artículo 124. Información a suministrar por las Corpora"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-111",
+      "Artículo 111. Información a suministrar por las Corpora"
     ]
   ],
   "mallorca": [
@@ -99589,6 +99907,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines del Museo Nacional de Escultura."
+    ],
+    [
+      "BOE-A-2008-2486",
+      "title1",
+      "art-5",
+      "Artículo 5. Obligaciones del poseedor de residuos de co"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-73",
+      "Artículo 73. Impuesto sobre Hidrocarburos."
     ]
   ],
   "manifestando": [
@@ -100793,6 +101123,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-26",
       "Artículo 26. Tramitación de los partes técnicos."
+    ],
+    [
+      "BOE-A-2007-22438",
+      "title2",
+      "art-30",
+      "Artículo 30. Adopción simple o no plena legalmente cons"
     ]
   ],
   "mandando": [
@@ -101943,6 +102279,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
       "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2007-21086",
+      "title6",
+      "art-13",
+      "Artículo 13. Modificación de la Ley 2/1994, de 30 de ma"
     ]
   ],
   "manifestasen": [
@@ -105233,6 +105575,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title3",
+      "art-10",
+      "Artículo 10. Obligaciones de las personas embarcadas."
     ]
   ],
   "marquista": [
@@ -105655,6 +106003,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-5",
       "Artículo 5. Restitución material."
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito subjetivo de aplicación."
     ]
   ],
   "marginales": [
@@ -105939,6 +106293,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificación del Reglamento del Dominio Púb"
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-57",
+      "Artículo 57. Formulario abreviado de notificación."
     ]
   ],
   "manipuladora": [
@@ -106707,6 +107067,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-17",
       "Artículo 17. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title2",
+      "art-17",
+      "Artículo 17. Módulo económico de distribución de fondos"
     ]
   ],
   "matematico": [
@@ -107453,6 +107819,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-7-2010-de-31-de-marzo-",
       "Artículo único. Modificación de la Ley 7/2010, de 31 de"
+    ],
+    [
+      "BOE-A-2007-21493",
+      "title2",
+      "art-27",
+      "Artículo 27. Seguridad ciudadana."
     ]
   ],
   "madurativo": [
@@ -107883,6 +108255,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2008-2486",
+      "title1",
+      "art-5",
+      "Artículo 5. Obligaciones del poseedor de residuos de co"
     ]
   ],
   "manuscritos": [
@@ -108697,6 +109075,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-5",
       "Artículo 5. Órganos de evaluación y sus funciones."
+    ],
+    [
+      "BOE-A-2008-899",
+      "title2",
+      "art-20",
+      "Artículo 20. Obligaciones del personal."
+    ],
+    [
+      "BOE-A-2007-19968",
+      "title5",
+      "art-11",
+      "Artículo 11. Condiciones básicas de accesibilidad a la "
     ]
   ],
   "manifestarlas": [
@@ -109331,6 +109721,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "articulo-unico-determinacion-del-numero-maximo-de-fiscales-d",
       "Artículo único. Determinación del número máximo de fisc"
+    ],
+    [
+      "BOE-A-2008-4474",
+      "title1",
+      "art-2",
+      "Artículo 2. Techo máximo de las ayudas."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-81",
+      "Artículo 81. Tasa por prestación de servicios y utiliza"
     ]
   ],
   "marismas": [
@@ -110719,6 +111121,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-58",
       "Artículo 58. Personal y edificios del taller."
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title5",
+      "art-15",
+      "Artículo 15. Disposiciones especiales para las pruebas "
     ]
   ],
   "macroprudenciales": [
@@ -111333,6 +111741,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-4",
       "Artículo 4. Controles y toma de muestras previos al mov"
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title3",
+      "art-9",
+      "Artículo 9. Obligaciones de los patrones de las embarca"
     ]
   ],
   "marruecos": [
@@ -111961,6 +112375,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title3",
+      "art-8",
+      "Artículo 8. Obligaciones del coordinador de seguridad."
     ]
   ],
   "malla": [
@@ -112375,6 +112795,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title6",
+      "art-16",
+      "Artículo 16. Marcado e identificación de pilas, acumula"
     ]
   ],
   "manto": [
@@ -113299,6 +113725,48 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-1",
       "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2008-4480",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito geográfico."
+    ],
+    [
+      "BOE-A-2008-4480",
+      "title1",
+      "art-3",
+      "Artículo 3. Zonas prioritarias."
+    ],
+    [
+      "BOE-A-2008-4480",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2008-4480",
+      "title1",
+      "art-8",
+      "Artículo 8. Tipos y dimensiones mínimas de los proyecto"
+    ],
+    [
+      "BOE-A-2008-4480",
+      "title1",
+      "art-12",
+      "Artículo 12. Administración y gestión de los incentivos"
+    ],
+    [
+      "BOE-A-2008-4480",
+      "title1",
+      "art-13",
+      "Artículo 13. Informe sobre el grado de ejecución de los"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-119",
+      "Artículo 119. Fondos de Compensación Interterritorial."
     ]
   ],
   "mazonado": [
@@ -113525,6 +113993,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-4-2",
       "Artículo 4. Formalización y presentación de solicitudes"
+    ],
+    [
+      "BOE-A-2007-19968",
+      "title3",
+      "art-4",
+      "Artículo 4. Condiciones básicas de accesibilidad al ser"
     ]
   ],
   "maliciosas": [
@@ -113941,6 +114415,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-11",
       "Artículo 11. Equipos y materiales."
+    ],
+    [
+      "BOE-A-2008-5269",
+      "title2",
+      "art-12",
+      "Artículo 12. Equipos y materiales."
     ]
   ],
   "marchamar": [
@@ -117035,6 +117515,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-14",
       "Artículo 14. Requisitos sobre la paralización de la act"
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title3",
+      "art-10",
+      "Artículo 10. Obligaciones de las personas embarcadas."
     ]
   ],
   "manejando": [
@@ -118381,6 +118867,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-3",
       "Artículo 3. Manipulaciones permitidas."
+    ],
+    [
+      "BOE-A-2007-21091",
+      "title1",
+      "art-4",
+      "Artículo 4. Criterios de autenticidad y calidad de los "
     ]
   ],
   "males": [
@@ -119319,6 +119811,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-116",
       "Artículo 116. Porcentajes de pérdidas admisibles en los"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-71",
+      "Artículo 71. Impuesto sobre Actividades Económicas."
     ]
   ],
   "malformacion": [
@@ -120157,6 +120655,30 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-8",
       "Artículo 8. Entidades Colaboradoras en materia de segur"
+    ],
+    [
+      "BOE-A-2008-2486",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligaciones del productor de residuos de c"
+    ],
+    [
+      "BOE-A-2008-2486",
+      "title1",
+      "art-5",
+      "Artículo 5. Obligaciones del poseedor de residuos de co"
+    ],
+    [
+      "BOE-A-2008-2486",
+      "title1",
+      "art-7",
+      "Artículo 7. Obligaciones generales del gestor de residu"
+    ],
+    [
+      "BOE-A-2008-2486",
+      "title1",
+      "art-14",
+      "Artículo 14. Planificación sobre residuos de construcci"
     ]
   ],
   "maduras": [
@@ -122277,6 +122799,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-19",
       "Artículo 19. Deber de colaboración."
+    ],
+    [
+      "BOE-A-2007-21501",
+      "title1",
+      "art-5",
+      "Artículo 5. Votación."
     ]
   ],
   "macrodescripcion": [
@@ -122533,6 +123061,60 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-6",
       "Artículo 6. Etiquetado común."
+    ]
+  ],
+  "mandatarias": [
+    [
+      "BOE-A-2008-5269",
+      "title3",
+      "art-18",
+      "Artículo 18. Mantenimiento, verificaciones periódicas e"
+    ]
+  ],
+  "manifestandoles": [
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-35",
+      "Artículo 35. Preclusión."
+    ]
+  ],
+  "machaqueo": [
+    [
+      "BOE-A-2008-2486",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "manteniendola": [
+    [
+      "BOE-A-2008-2112",
+      "title3",
+      "art-9",
+      "Artículo 9. Obligaciones de los patrones de las embarca"
+    ]
+  ],
+  "masters": [
+    [
+      "BOE-A-2007-22439",
+      "title3",
+      "art-19",
+      "Artículo 19. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title3",
+      "art-30",
+      "Artículo 30. Ayudas para la conservación del patrimonio"
+    ]
+  ],
+  "matematicamente": [
+    [
+      "BOE-A-2007-20556",
+      "title3",
+      "art-5",
+      "Artículo 5. Clasificación de la cartografía oficial."
     ]
   ]
 };

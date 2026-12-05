@@ -8955,6 +8955,90 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-11",
       "Artículo 11. Comisión Nacional de Energía."
+    ],
+    [
+      "BOE-A-2008-5159",
+      "title2",
+      "art-4",
+      "Artículo 4. Gestores de las redes de distribución."
+    ],
+    [
+      "BOE-A-2008-4482",
+      "title1",
+      "art-8",
+      "Artículo 8. Tipos y dimensiones mínimas de los proyecto"
+    ],
+    [
+      "BOE-A-2008-4483",
+      "title1",
+      "art-8",
+      "Artículo 8. Tipos y dimensiones mínimas de los proyecto"
+    ],
+    [
+      "BOE-A-2008-4484",
+      "title1",
+      "art-8",
+      "Artículo 8. Tipos y dimensiones mínimas de los proyecto"
+    ],
+    [
+      "BOE-A-2008-4485",
+      "title1",
+      "art-8",
+      "Artículo 8. Tipos y dimensiones mínimas de los proyecto"
+    ],
+    [
+      "BOE-A-2008-4477",
+      "title1",
+      "art-8",
+      "Artículo 8. Tipos y dimensiones mínimas de los proyecto"
+    ],
+    [
+      "BOE-A-2008-4479",
+      "title1",
+      "art-8",
+      "Artículo 8. Tipos y dimensiones mínimas de los proyecto"
+    ],
+    [
+      "BOE-A-2008-4480",
+      "title1",
+      "art-8",
+      "Artículo 8. Tipos y dimensiones mínimas de los proyecto"
+    ],
+    [
+      "BOE-A-2008-4481",
+      "title1",
+      "art-8",
+      "Artículo 8. Tipos y dimensión mínima de los proyectos."
+    ],
+    [
+      "BOE-A-2008-4473",
+      "title1",
+      "art-8",
+      "Artículo 8. Tipos y dimensiones mínimas de los proyecto"
+    ],
+    [
+      "BOE-A-2008-4474",
+      "title1",
+      "art-8",
+      "Artículo 8. Tipos y dimensiones mínimas de los proyecto"
+    ],
+    [
+      "BOE-A-2008-4475",
+      "title1",
+      "art-8",
+      "Artículo 8. Tipos y dimensiones mínimas de los proyecto"
+    ],
+    [
+      "BOE-A-2008-4476",
+      "title1",
+      "art-8",
+      "Artículo 8. Tipos y dimensiones mínimas de los proyecto"
+    ],
+    [
+      "BOE-A-2008-4478",
+      "title1",
+      "art-8",
+      "Artículo 8. Tipos y dimensiones mínimas de los proyecto"
     ]
   ],
   "seran": [
@@ -37737,6 +37821,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-4",
       "Artículo 4. Controles y toma de muestras previos al mov"
+    ],
+    [
+      "BOE-A-2008-516",
+      "title1",
+      "art-4",
+      "Artículo 4. Medidas generales de protección."
     ]
   ],
   "semana": [
@@ -46347,6 +46437,48 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2008-5269",
+      "title3",
+      "art-15",
+      "Artículo 15. Especificaciones particulares de las empre"
+    ],
+    [
+      "BOE-A-2008-1180",
+      "title4",
+      "art-28",
+      "Artículo 28. Funciones."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title3",
+      "art-25",
+      "Artículo 25. Ayudas selectivas para la producción de la"
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title3",
+      "art-6",
+      "Artículo 6. Competencias de producción cartográfica."
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title3",
+      "art-7",
+      "Artículo 7. Competencias de la Administración General d"
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title4",
+      "art-17",
+      "Artículo 17. Cartografía inscribible."
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title6",
+      "art-33",
+      "Artículo 33. Funciones del Pleno."
     ]
   ],
   "seguras": [
@@ -47049,6 +47181,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-11",
       "Artículo 11. Protección de la confidencialidad de los d"
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title2",
+      "art-9",
+      "Artículo 9. Publicidad de la calificación de las pelícu"
     ]
   ],
   "septiembre": [
@@ -55697,6 +55835,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-31",
       "Artículo 31. Condiciones de trabajo justas y equitativa"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title2",
+      "art-17",
+      "Artículo 17. Módulo económico de distribución de fondos"
     ]
   ],
   "semestral": [
@@ -61591,6 +61735,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title6",
       "art-182-bis",
       "Artículo 182 bis. Junta exclusivamente telemática."
+    ],
+    [
+      "BOE-A-2008-5269",
+      "title4",
+      "art-21",
+      "Artículo 21. Inspecciones periódicas de las líneas."
     ]
   ],
   "secreto": [
@@ -63637,6 +63787,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-55",
       "Artículo 55. Publicación del acuerdo."
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-31",
+      "Artículo 31. Acceso al expediente."
     ]
   ],
   "setecientos": [
@@ -79099,6 +79255,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title14",
       "art-473",
       "Artículo 473. Protección de los socios de las sociedade"
+    ],
+    [
+      "BOE-A-2008-2486",
+      "title1",
+      "art-5",
+      "Artículo 5. Obligaciones del poseedor de residuos de co"
     ]
   ],
   "separase": [
@@ -80035,6 +80197,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-19",
       "Artículo 19. Comiso y enajenación cautelar."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title3",
+      "art-28",
+      "Artículo 28. Retribuciones de los funcionarios del Esta"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-70",
+      "Artículo 70. Impuesto sobre Bienes Inmuebles."
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title4",
+      "art-17",
+      "Artículo 17. Cartografía inscribible."
     ]
   ],
   "sextuplo": [
@@ -88697,6 +88877,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-10",
       "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2008-750",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title2",
+      "art-18",
+      "Artículo 18. Cuota de pantalla."
     ]
   ],
   "sensibilidad": [
@@ -90343,6 +90535,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-4",
       "Artículo 4. Los Colegios Profesionales. Ámbito territor"
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title4",
+      "art-10",
+      "Artículo 10. Recogida de los residuos de pilas y acumul"
     ]
   ],
   "secundario": [
@@ -91609,6 +91807,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación de la entidad ADIF-Alta Velocidad."
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title3",
+      "art-8",
+      "Artículo 8. Sistemas colectivos de responsabilidad ampl"
     ]
   ],
   "semestralmente": [
@@ -92223,6 +92427,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-57",
       "Artículo 57. Fondo de Cooperación para Agua y Saneamien"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title5",
+      "art-60",
+      "Artículo 60. Fondo de Ayuda al Desarrollo."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title5",
+      "art-61",
+      "Artículo 61. Fondo para la concesión de microcréditos p"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title5",
+      "art-63",
+      "Artículo 63. Fondo de Cooperación para Agua y Saneamien"
     ]
   ],
   "sensibles": [
@@ -92867,6 +93089,96 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-10",
       "Artículo 10. Identificación de los recursos naturales y"
+    ],
+    [
+      "BOE-A-2008-4482",
+      "title1",
+      "art-7",
+      "Artículo 7. Sectores económicos promocionables."
+    ],
+    [
+      "BOE-A-2008-4483",
+      "title1",
+      "art-7",
+      "Artículo 7. Sectores económicos promocionables."
+    ],
+    [
+      "BOE-A-2008-4484",
+      "title1",
+      "art-7",
+      "Artículo 7. Sectores económicos promocionables."
+    ],
+    [
+      "BOE-A-2008-4485",
+      "title1",
+      "art-7",
+      "Artículo 7. Sectores económicos promocionables."
+    ],
+    [
+      "BOE-A-2008-4477",
+      "title1",
+      "art-7",
+      "Artículo 7. Sectores económicos y promocionables."
+    ],
+    [
+      "BOE-A-2008-4479",
+      "title1",
+      "art-7",
+      "Artículo 7. Sectores económicos promocionables."
+    ],
+    [
+      "BOE-A-2008-4480",
+      "title1",
+      "art-7",
+      "Artículo 7. Sectores económicos promocionables."
+    ],
+    [
+      "BOE-A-2008-4481",
+      "title1",
+      "art-7",
+      "Artículo 7. Sectores económicos promocionables."
+    ],
+    [
+      "BOE-A-2008-4473",
+      "title1",
+      "art-7",
+      "Artículo 7. Sectores económicos promocionables."
+    ],
+    [
+      "BOE-A-2008-4474",
+      "title1",
+      "art-7",
+      "Artículo 7. Sectores económicos promocionables."
+    ],
+    [
+      "BOE-A-2008-4475",
+      "title1",
+      "art-7",
+      "Artículo 7. Sectores económicos promocionables."
+    ],
+    [
+      "BOE-A-2008-4476",
+      "title1",
+      "art-7",
+      "Artículo 7. Sectores económicos promocionables."
+    ],
+    [
+      "BOE-A-2008-4478",
+      "title1",
+      "art-7",
+      "Artículo 7. Sectores económicos promocionables."
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-516",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "separables": [
@@ -96481,6 +96793,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title7",
       "art-112",
       "Artículo 112. Convocatoria."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title3",
+      "art-31",
+      "Artículo 31. Ayudas para la participación en festivales"
     ]
   ],
   "seleccionara": [
@@ -99005,6 +99323,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-18",
       "Artículo 18. Convenios de colaboración con las entidade"
+    ],
+    [
+      "BOE-A-2008-2486",
+      "title1",
+      "art-5",
+      "Artículo 5. Obligaciones del poseedor de residuos de co"
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title3",
+      "art-31",
+      "Artículo 31. Ayudas para la participación en festivales"
     ]
   ],
   "segundas": [
@@ -103099,6 +103429,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-5",
       "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2008-750",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "semovientes": [
@@ -104073,6 +104409,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2008-2486",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "selladas": [
@@ -104323,6 +104665,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-20",
       "Artículo 20. Seguimiento."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-82",
+      "Artículo 82. Tasa por prestación de servicios y realiza"
+    ],
+    [
+      "BOE-A-2007-20910",
+      "title1",
+      "art-3",
+      "Artículo 3. Jubilación."
     ]
   ],
   "servi": [
@@ -105739,6 +106093,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-8",
       "Artículo 8. Gastos de sepelio e inhumación."
+    ],
+    [
+      "BOE-A-2007-20910",
+      "title1",
+      "art-5",
+      "Artículo 5. Muerte y supervivencia."
     ]
   ],
   "sedicion": [
@@ -106275,6 +106635,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-41",
       "Artículo 41. Limitación del señalamiento inicial de las"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title4",
+      "art-42",
+      "Artículo 42. Limitación del señalamiento inicial de las"
     ]
   ],
   "servidos": [
@@ -106705,6 +107071,36 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-8",
       "Artículo 8. La Comisión Permanente."
+    ],
+    [
+      "BOE-A-2008-2389",
+      "title1",
+      "art-5",
+      "Artículo 5. Competencias."
+    ],
+    [
+      "BOE-A-2008-2389",
+      "title3",
+      "art-13",
+      "Artículo 13. Garantía de la edición."
+    ],
+    [
+      "BOE-A-2008-2389",
+      "title5",
+      "art-21",
+      "Artículo 21. Autenticidad de los documentos."
+    ],
+    [
+      "BOE-A-2008-2389",
+      "title5",
+      "art-22",
+      "Artículo 22. Competencia en relación con las diversas s"
+    ],
+    [
+      "BOE-A-2008-2389",
+      "title5",
+      "art-26",
+      "Artículo 26. Correcciones."
     ]
   ],
   "senoria": [
@@ -107137,6 +107533,102 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title2",
+      "art-2",
+      "Artículo 2. Conductas excluidas del concepto de menor i"
+    ],
+    [
+      "BOE-A-2008-2486",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligaciones del productor de residuos de c"
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title2",
+      "art-5",
+      "Artículo 5. Obligaciones derivadas de la puesta en el m"
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title3",
+      "art-6",
+      "Artículo 6. Sistemas públicos de gestión."
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title3",
+      "art-8",
+      "Artículo 8. Sistemas colectivos de responsabilidad ampl"
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title4",
+      "art-10",
+      "Artículo 10. Recogida de los residuos de pilas y acumul"
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title4",
+      "art-11",
+      "Artículo 11. Recogida de los residuos de pilas y acumul"
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title5",
+      "art-14",
+      "Artículo 14. Financiación de la recogida y gestión de l"
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title6",
+      "art-16",
+      "Artículo 16. Marcado e identificación de pilas, acumula"
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title6",
+      "art-17",
+      "Artículo 17. Extracción de las pilas y acumuladores de "
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title6",
+      "art-19",
+      "Artículo 19. Información a los consumidores."
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title6",
+      "art-21",
+      "Artículo 21. Obligaciones de los usuarios finales y pos"
+    ],
+    [
+      "BOE-A-2008-750",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2007-21493",
+      "title2",
+      "art-23",
+      "Artículo 23. Infraestructuras, equipamientos y servicio"
     ]
   ],
   "senalandose": [
@@ -111625,6 +112117,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-4",
       "Artículo 4. Medidas para favorecer la empleabilidad y l"
+    ],
+    [
+      "BOE-A-2007-22438",
+      "title1",
+      "art-5",
+      "Artículo 5. Intervención de las Entidades Públicas."
     ]
   ],
   "sendas": [
@@ -112329,6 +112827,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-6",
       "Artículo 6. Medidas para prevenir o limitar las entrada"
+    ],
+    [
+      "BOE-A-2008-2486",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "sequia": [
@@ -113129,6 +113633,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-2",
       "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2007-21493",
+      "title2",
+      "art-25",
+      "Artículo 25. Agua."
     ]
   ],
   "sebastian": [
@@ -114489,6 +114999,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
       "Artículo único. Modificación de la Ley 58/2003, de 17 d"
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title4",
+      "art-10",
+      "Artículo 10. Recogida de los residuos de pilas y acumul"
     ]
   ],
   "servidor": [
@@ -116301,6 +116817,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-7",
       "Artículo 7. Medidas de prevención contra la colisión."
+    ],
+    [
+      "BOE-A-2008-516",
+      "title1",
+      "art-5",
+      "Artículo 5. Medidas complementarias de protección."
     ]
   ],
   "semiurbanas": [
@@ -117237,6 +117759,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "articulo-unico-creacion-de-la-oficina-del-fondo-de-cooperaci",
       "Artículo único. Creación de la Oficina del Fondo de Coo"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title5",
+      "art-63",
+      "Artículo 63. Fondo de Cooperación para Agua y Saneamien"
     ]
   ],
   "sellarse": [
@@ -117517,6 +118045,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title10",
       "art-144",
       "Artículo 144. Conflictos de interés."
+    ],
+    [
+      "BOE-A-2008-2486",
+      "title1",
+      "art-7",
+      "Artículo 7. Obligaciones generales del gestor de residu"
     ]
   ],
   "seprona": [
@@ -117801,6 +118335,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title7",
       "art-44",
       "Artículo 44. Empleados."
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title4",
+      "art-10",
+      "Artículo 10. Recogida de los residuos de pilas y acumul"
     ]
   ],
   "sencillos": [
@@ -119629,6 +120169,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "articulo-unico-determinacion-del-numero-maximo-de-fiscales-d",
       "Artículo único. Determinación del número máximo de fisc"
+    ],
+    [
+      "BOE-A-2008-4474",
+      "title1",
+      "art-2",
+      "Artículo 2. Techo máximo de las ayudas."
     ]
   ],
   "senas": [
@@ -121699,6 +122245,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title7",
       "art-109",
       "Artículo 109. Comunicaciones de las comunidades autónom"
+    ],
+    [
+      "BOE-A-2007-21493",
+      "title2",
+      "art-25",
+      "Artículo 25. Agua."
     ]
   ],
   "sebo": [
@@ -121897,6 +122449,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title6",
       "art-73",
       "Artículo 73. Pago fraccionado del Impuesto sobre Socied"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-69",
+      "Artículo 69. Pago fraccionado del Impuesto sobre Socied"
     ]
   ],
   "segrega": [
@@ -123565,6 +124123,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2008-750",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "secuenciacion": [
@@ -123729,6 +124293,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title11",
       "art-50",
       "Artículo 50. Condicionamientos específicos para los ámb"
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "semen": [
@@ -128217,6 +128787,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "articulo-veinte",
       "Artículo veinte."
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title4",
+      "art-12",
+      "Artículo 12. Obligaciones del coordinador de seguridad "
     ]
   ],
   "seleccione": [
@@ -130309,6 +130885,14 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-7",
       "Artículo 7. Medidas de prevención contra la colisión."
+    ]
+  ],
+  "selectivamente": [
+    [
+      "BOE-A-2008-2387",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ]
 };

@@ -307,6 +307,12 @@ window.BOE_SEARCH_SHARDS["ie"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-21916",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos."
     ]
   ],
   "iet": [
@@ -753,6 +759,30 @@ window.BOE_SEARCH_SHARDS["ie"] = {
       "title7",
       "art-84",
       "Artículo 84. Determinación de la participación total en"
+    ]
+  ],
+  "ie2008": [
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-84",
+      "Artículo 84. Determinación del Fondo Complementario de "
+    ]
+  ],
+  "ie2007": [
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-85",
+      "Artículo 85. Determinación de la participación total en"
+    ]
+  ],
+  "iesimo": [
+    [
+      "BOE-A-2007-20910",
+      "title1",
+      "art-2",
+      "Artículo 2. Incapacidad permanente."
     ]
   ]
 };

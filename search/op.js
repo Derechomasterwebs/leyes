@@ -3219,6 +3219,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-33",
       "Artículo 33. Requisitos relativos a las instalaciones d"
+    ],
+    [
+      "BOE-A-2008-646",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
     ]
   ],
   "optimizacion": [
@@ -21047,6 +21053,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-40",
       "Artículo 40. Garantía financiera en caso de pluralidad "
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title8",
+      "art-122",
+      "Artículo 122. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "opte": [
@@ -26039,6 +26051,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title6",
       "art-97",
       "Artículo 97. Tasas de la Propiedad Industrial: Diseño I"
+    ],
+    [
+      "BOE-A-2008-2389",
+      "title2",
+      "art-8",
+      "Artículo 8. Contenido de las secciones y suplementos."
     ]
   ],
   "operaran": [
@@ -26979,6 +26997,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-13",
       "Artículo 13. Beneficiarios y requisitos."
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title2",
+      "art-2",
+      "Artículo 2. Conductas excluidas del concepto de menor i"
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-57",
+      "Artículo 57. Formulario abreviado de notificación."
     ]
   ],
   "operar": [
@@ -30493,6 +30523,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-3-2",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-2251",
+      "title3",
+      "art-10",
+      "Artículo 10. Tope máximo."
     ]
   ],
   "opcionalmente": [
@@ -32725,6 +32761,30 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title11",
       "art-375",
       "Artículo 375. Los liquidadores."
+    ],
+    [
+      "BOE-A-2008-1180",
+      "title3",
+      "art-22",
+      "Artículo 22. Del funcionamiento del Pleno y las Comisio"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title3",
+      "art-22",
+      "Artículo 22. Bases y coordinación de la planificación g"
+    ],
+    [
+      "BOE-A-2007-21086",
+      "title2",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 2/1981, de 25 de mar"
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title3",
+      "art-13",
+      "Artículo 13. Normalización de criterios de producción c"
     ]
   ],
   "oponga": [
@@ -33435,6 +33495,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-46",
       "Artículo 46. Lista de personalidades independientes."
+    ],
+    [
+      "BOE-A-2007-22438",
+      "title2",
+      "art-17",
+      "Artículo 17. Competencia de los cónsules en la constitu"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-75",
+      "Artículo 75. Cuantificación de la tasa por reserva del "
     ]
   ],
   "oponen": [
@@ -33920,6 +33992,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
     ],
     [
       "BOE-A-2008-18993",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2008-750",
       "title3",
       "art-10",
       "Artículo 10. Módulos profesionales."
@@ -34817,6 +34895,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-4",
       "Artículo 4. Objeto."
+    ],
+    [
+      "BOE-A-2008-646",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title5",
+      "art-58",
+      "Artículo 58. Reembolsos del Estado al Instituto de Créd"
     ]
   ],
   "operatividad": [
@@ -35311,6 +35401,24 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-1",
       "Artículo 1. Normas técnicas de diseño y operación de ae"
+    ],
+    [
+      "BOE-A-2008-750",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2008-750",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title5",
+      "art-28",
+      "Artículo 28. Competencias."
     ]
   ],
   "optimicen": [
@@ -35803,6 +35911,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 39/2003, de 17 de no"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title5",
+      "art-52",
+      "Artículo 52. Asunción de deuda de Renfe-Operadora y ADI"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title5",
+      "art-54",
+      "Artículo 54. Importe de los avales del Estado."
     ]
   ],
   "optima": [
@@ -36057,6 +36177,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-58",
       "Artículo 58. Lugar de realización de las pruebas de con"
+    ],
+    [
+      "BOE-A-2008-5269",
+      "title2",
+      "art-12",
+      "Artículo 12. Equipos y materiales."
     ]
   ],
   "oponible": [
@@ -38455,6 +38581,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-12",
       "Artículo 12. Profesorado."
+    ],
+    [
+      "BOE-A-2008-750",
+      "title3",
+      "art-12",
+      "Artículo 12. Profesorado."
     ]
   ],
   "optativa": [
@@ -39707,6 +39839,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-10",
       "Artículo 10. Vigilancia de la salud."
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title3",
+      "art-10",
+      "Artículo 10. Obligaciones de las personas embarcadas."
     ]
   ],
   "optimistas": [
@@ -40703,6 +40841,14 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-11",
       "Artículo 11. Imaginaria."
+    ]
+  ],
+  "optimist": [
+    [
+      "BOE-A-2008-2112",
+      "title5",
+      "art-15",
+      "Artículo 15. Disposiciones especiales para las pruebas "
     ]
   ]
 };

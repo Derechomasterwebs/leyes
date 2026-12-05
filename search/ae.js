@@ -2309,6 +2309,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title2",
       "art-13",
       "Artículo 13. Estructura y contenido del manual del aero"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-81",
+      "Artículo 81. Tasa por prestación de servicios y utiliza"
     ]
   ],
   "aereas": [
@@ -6201,6 +6207,18 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title4",
       "art-28",
       "Artículo 28. Valor de la documentación."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-81",
+      "Artículo 81. Tasa por prestación de servicios y utiliza"
+    ],
+    [
+      "BOE-A-2007-20785",
+      "title1",
+      "art-4",
+      "Artículo 4. Transporte aéreo."
     ]
   ],
   "aespj": [
@@ -7881,6 +7899,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title2",
       "art-24",
       "Artículo 24. Solicitud."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-80",
+      "Artículo 80. Tasa de seguridad aeroportuaria."
     ]
   ],
   "aeronave": [
@@ -13765,6 +13789,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title2",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title6",
+      "art-32",
+      "Artículo 32. Composición del Pleno."
     ]
   ],
   "aerotermica": [
@@ -14971,6 +15001,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-3",
       "Artículo 3. Subvención extraordinaria para el fomento d"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-80",
+      "Artículo 80. Tasa de seguridad aeroportuaria."
     ]
   ],
   "aede": [
@@ -16661,6 +16697,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title4",
       "art-18",
       "Artículo 18. De los interesados en las actuaciones de i"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-75",
+      "Artículo 75. Cuantificación de la tasa por reserva del "
     ]
   ],
   "aeronavegabilidad": [

@@ -129,6 +129,12 @@ window.BOE_SEARCH_SHARDS["sm"] = {
       "title1",
       "art-1",
       "Artículo 1. Normas técnicas de diseño y operación de ae"
+    ],
+    [
+      "BOE-A-2007-19968",
+      "title3",
+      "art-4",
+      "Artículo 4. Condiciones básicas de accesibilidad al ser"
     ]
   ],
   "smjera": [

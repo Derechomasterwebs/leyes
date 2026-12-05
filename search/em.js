@@ -8271,6 +8271,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-39",
       "Artículo 39. Continuidad de la cobertura de la garantía"
+    ],
+    [
+      "BOE-A-2007-20274",
+      "title1",
+      "art-9",
+      "Artículo 9. Instrucción del procedimiento."
     ]
   ],
   "emitir": [
@@ -10767,6 +10773,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-5",
       "Artículo 5. Presidencia y Vicepresidencia."
+    ],
+    [
+      "BOE-A-2008-2",
+      "title3",
+      "art-6",
+      "Artículo 6. Del Presidente del Consejo de Cooperación B"
     ]
   ],
   "emergencias": [
@@ -15609,6 +15621,30 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title8",
       "art-113",
       "Artículo 113. Infracciones."
+    ],
+    [
+      "BOE-A-2008-2389",
+      "title2",
+      "art-8",
+      "Artículo 8. Contenido de las secciones y suplementos."
+    ],
+    [
+      "BOE-A-2008-2389",
+      "title5",
+      "art-19",
+      "Artículo 19. Facultad de ordenar la inserción."
+    ],
+    [
+      "BOE-A-2008-1",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y fines."
+    ],
+    [
+      "BOE-A-2008-2",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones del Consejo de Cooperación Biblio"
     ]
   ],
   "emanadas": [
@@ -16109,6 +16145,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-26",
       "Artículo 26. Funciones y competencias del Consejo Gener"
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title2",
+      "art-8",
+      "Artículo 8. Mecanismos de comunicación de las ayudas pú"
+    ],
+    [
+      "BOE-A-2008-2389",
+      "title1",
+      "art-3",
+      "Artículo 3. Carácter oficial y auténtico."
+    ],
+    [
+      "BOE-A-2008-2389",
+      "title2",
+      "art-9",
+      "Artículo 9. Estructura de las secciones y subsecciones."
     ]
   ],
   "embargo": [
@@ -18523,6 +18577,30 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title10",
       "art-193",
       "Artículo 193. Vehículos."
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title2",
+      "art-6",
+      "Artículo 6. Seguros y garantías de la responsabilidad."
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title3",
+      "art-9",
+      "Artículo 9. Obligaciones de los patrones de las embarca"
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title3",
+      "art-10",
+      "Artículo 10. Obligaciones de las personas embarcadas."
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title6",
+      "art-20",
+      "Artículo 20. Personas responsables."
     ]
   ],
   "embarque": [
@@ -22325,6 +22403,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-14",
       "Artículo 14. Convalidaciones y exenciones."
+    ],
+    [
+      "BOE-A-2008-646",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2008-646",
+      "title4",
+      "art-15",
+      "Artículo 15. Convalidaciones y exenciones."
     ]
   ],
   "emprendedoras": [
@@ -23729,6 +23819,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación del Programa de fomento del em"
+    ],
+    [
+      "BOE-A-2008-1180",
+      "title4",
+      "art-27",
+      "Artículo 27. Objetivos."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title8",
+      "art-122",
+      "Artículo 122. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "empresarios": [
@@ -25573,6 +25675,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-14",
       "Artículo 14. Secciones de Catalogación. Segundo Escalón"
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title3",
+      "art-8",
+      "Artículo 8. Sistemas colectivos de responsabilidad ampl"
     ]
   ],
   "empleen": [
@@ -27409,6 +27517,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-18",
       "Artículo 18. Modificación del Reglamento para el desarr"
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title4",
+      "art-13",
+      "Artículo 13. Medidas de prevención, de mejora del rendi"
     ]
   ],
   "emitidas": [
@@ -29221,6 +29335,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito objetivo de aplicación."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-75",
+      "Artículo 75. Cuantificación de la tasa por reserva del "
     ]
   ],
   "empleado": [
@@ -30617,6 +30737,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación de la Ley 2/1974, de 13 de feb"
+    ],
+    [
+      "BOE-A-2008-899",
+      "title2",
+      "art-20",
+      "Artículo 20. Obligaciones del personal."
     ]
   ],
   "empleara": [
@@ -31399,6 +31525,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-14",
       "Artículo 14. Consideraciones sobre la justificación de "
+    ],
+    [
+      "BOE-A-2008-5159",
+      "title3",
+      "art-6",
+      "Artículo 6. Modelo de Red de Referencia."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-94",
+      "Artículo 94. Entregas a cuenta."
+    ],
+    [
+      "BOE-A-2007-21086",
+      "title4",
+      "art-9",
+      "Artículo 9. Compensación por riesgo de tipo de interés."
     ]
   ],
   "emitidos": [
@@ -33649,6 +33793,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-14",
       "Artículo 14. Responsabilidades."
+    ],
+    [
+      "BOE-A-2008-646",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
     ]
   ],
   "emitio": [
@@ -37093,6 +37243,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-10",
       "Artículo 10. Información."
+    ],
+    [
+      "BOE-A-2008-899",
+      "title2",
+      "art-15",
+      "Artículo 15. Medidas de protección de la maternidad."
     ]
   ],
   "embriaguez": [
@@ -41261,6 +41417,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2007-20274",
+      "title1",
+      "art-9",
+      "Artículo 9. Instrucción del procedimiento."
     ]
   ],
   "emitan": [
@@ -43869,6 +44031,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2008-750",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2008-646",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "emprendedores": [
@@ -45288,6 +45462,84 @@ window.BOE_SEARCH_SHARDS["em"] = {
     ],
     [
       "BOE-A-2015-4682",
+      "title1",
+      "art-9",
+      "Artículo 9. Requisitos de los proyectos."
+    ],
+    [
+      "BOE-A-2008-4482",
+      "title1",
+      "art-9",
+      "Artículo 9. Requisitos de los proyectos."
+    ],
+    [
+      "BOE-A-2008-4483",
+      "title1",
+      "art-9",
+      "Artículo 9. Requisitos de los proyectos."
+    ],
+    [
+      "BOE-A-2008-4484",
+      "title1",
+      "art-9",
+      "Artículo 9. Requisitos de los proyectos."
+    ],
+    [
+      "BOE-A-2008-4485",
+      "title1",
+      "art-9",
+      "Artículo 9. Requisitos de los proyectos."
+    ],
+    [
+      "BOE-A-2008-4477",
+      "title1",
+      "art-9",
+      "Artículo 9. Requisitos de los proyectos."
+    ],
+    [
+      "BOE-A-2008-4479",
+      "title1",
+      "art-9",
+      "Artículo 9. Requisitos de los proyectos."
+    ],
+    [
+      "BOE-A-2008-4480",
+      "title1",
+      "art-9",
+      "Artículo 9. Requisitos de los proyectos."
+    ],
+    [
+      "BOE-A-2008-4481",
+      "title1",
+      "art-9",
+      "Artículo 9. Requisitos de los proyectos."
+    ],
+    [
+      "BOE-A-2008-4473",
+      "title1",
+      "art-9",
+      "Artículo 9. Requisitos de los proyectos."
+    ],
+    [
+      "BOE-A-2008-4474",
+      "title1",
+      "art-9",
+      "Artículo 9. Requisitos de los proyectos."
+    ],
+    [
+      "BOE-A-2008-4475",
+      "title1",
+      "art-9",
+      "Artículo 9. Requisitos de los proyectos."
+    ],
+    [
+      "BOE-A-2008-4476",
+      "title1",
+      "art-9",
+      "Artículo 9. Requisitos de los proyectos."
+    ],
+    [
+      "BOE-A-2008-4478",
       "title1",
       "art-9",
       "Artículo 9. Requisitos de los proyectos."
@@ -47901,6 +48153,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-2",
       "Artículo 2. Programa de recualificación profesional de "
+    ],
+    [
+      "BOE-A-2007-21493",
+      "title2",
+      "art-22",
+      "Artículo 22. Creación y mantenimiento del empleo."
     ]
   ],
   "emisoras": [
@@ -48533,6 +48791,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-8",
       "Artículo 8. Servicios de las Administraciones públicas "
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-75",
+      "Artículo 75. Cuantificación de la tasa por reserva del "
     ]
   ],
   "emisor": [
@@ -52669,6 +52933,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title8",
       "art-32",
       "Artículo 32. Solicitud de un certificado de tipo suplem"
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-70",
+      "Artículo 70. Intervención del Consejo de Ministros."
     ]
   ],
   "emano": [
@@ -52887,6 +53157,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-8",
       "Artículo 8. Procedimientos de tramitación de quejas y m"
+    ],
+    [
+      "BOE-A-2007-21501",
+      "title1",
+      "art-3",
+      "Artículo 3. Solicitud del ejercicio del derecho de sufr"
     ]
   ],
   "emanen": [
@@ -53125,6 +53401,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title6",
       "art-92",
       "Artículo 92. Condiciones de concesión."
+    ],
+    [
+      "BOE-A-2008-2251",
+      "title2",
+      "art-2",
+      "Artículo 2. Finalidad y carácter singular de las ayudas"
     ]
   ],
   "emprestitos": [
@@ -53387,6 +53669,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-23",
       "Artículo 23. Honores a los jefes de representación dipl"
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title3",
+      "art-7",
+      "Artículo 7. Obligaciones de la entidad organizadora."
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title3",
+      "art-8",
+      "Artículo 8. Obligaciones del coordinador de seguridad."
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title3",
+      "art-10",
+      "Artículo 10. Obligaciones de las personas embarcadas."
     ]
   ],
   "embarquen": [
@@ -55731,6 +56031,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-3",
       "Artículo 3. Definición del umbral de exclusión."
+    ],
+    [
+      "BOE-A-2007-20910",
+      "title1",
+      "art-5",
+      "Artículo 5. Muerte y supervivencia."
+    ],
+    [
+      "BOE-A-2007-20274",
+      "title1",
+      "art-8",
+      "Artículo 8. Solicitudes."
     ]
   ],
   "empadronada": [
@@ -58825,6 +59137,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2008-750",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2008-750",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "embotelladas": [
@@ -60975,6 +61299,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2007-21493",
+      "title2",
+      "art-17",
+      "Artículo 17. Fomento de la actividad económica en el me"
     ]
   ],
   "empezaran": [
@@ -61091,6 +61421,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-24",
       "Artículo 24. Incorporación y relevos."
+    ],
+    [
+      "BOE-A-2008-5159",
+      "title3",
+      "art-8",
+      "Artículo 8. Retribución anual de la actividad de distri"
     ]
   ],
   "embarazos": [
@@ -61479,6 +61815,36 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-5",
       "Artículo 5. Gestión y pago."
+    ],
+    [
+      "BOE-A-2008-1180",
+      "title3",
+      "art-9",
+      "Artículo 9. Funciones."
+    ],
+    [
+      "BOE-A-2007-20274",
+      "title1",
+      "art-7",
+      "Artículo 7. Financiación."
+    ],
+    [
+      "BOE-A-2007-20274",
+      "title1",
+      "art-8",
+      "Artículo 8. Solicitudes."
+    ],
+    [
+      "BOE-A-2007-20274",
+      "title1",
+      "art-10",
+      "Artículo 10. Resolución."
+    ],
+    [
+      "BOE-A-2007-20274",
+      "title1",
+      "art-12",
+      "Artículo 12. Obligaciones de los beneficiarios y reinte"
     ]
   ],
   "ema": [
@@ -61629,6 +61995,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-28",
       "Artículo 28. Información al público."
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones de los capitanes marítimos."
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title3",
+      "art-8",
+      "Artículo 8. Obligaciones del coordinador de seguridad."
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title4",
+      "art-12",
+      "Artículo 12. Obligaciones del coordinador de seguridad "
     ]
   ],
   "embajador": [
@@ -61927,6 +62311,84 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-3",
       "Artículo 3. Red de alerta rápida para los piensos."
+    ],
+    [
+      "BOE-A-2008-4482",
+      "title1",
+      "art-9",
+      "Artículo 9. Requisitos de los proyectos."
+    ],
+    [
+      "BOE-A-2008-4483",
+      "title1",
+      "art-9",
+      "Artículo 9. Requisitos de los proyectos."
+    ],
+    [
+      "BOE-A-2008-4484",
+      "title1",
+      "art-9",
+      "Artículo 9. Requisitos de los proyectos."
+    ],
+    [
+      "BOE-A-2008-4485",
+      "title1",
+      "art-9",
+      "Artículo 9. Requisitos de los proyectos."
+    ],
+    [
+      "BOE-A-2008-4477",
+      "title1",
+      "art-9",
+      "Artículo 9. Requisitos de los proyectos."
+    ],
+    [
+      "BOE-A-2008-4479",
+      "title1",
+      "art-9",
+      "Artículo 9. Requisitos de los proyectos."
+    ],
+    [
+      "BOE-A-2008-4480",
+      "title1",
+      "art-9",
+      "Artículo 9. Requisitos de los proyectos."
+    ],
+    [
+      "BOE-A-2008-4481",
+      "title1",
+      "art-9",
+      "Artículo 9. Requisitos de los proyectos."
+    ],
+    [
+      "BOE-A-2008-4473",
+      "title1",
+      "art-9",
+      "Artículo 9. Requisitos de los proyectos."
+    ],
+    [
+      "BOE-A-2008-4474",
+      "title1",
+      "art-9",
+      "Artículo 9. Requisitos de los proyectos."
+    ],
+    [
+      "BOE-A-2008-4475",
+      "title1",
+      "art-9",
+      "Artículo 9. Requisitos de los proyectos."
+    ],
+    [
+      "BOE-A-2008-4476",
+      "title1",
+      "art-9",
+      "Artículo 9. Requisitos de los proyectos."
+    ],
+    [
+      "BOE-A-2008-4478",
+      "title1",
+      "art-9",
+      "Artículo 9. Requisitos de los proyectos."
     ]
   ],
   "empresariado": [
@@ -62369,6 +62831,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-81",
+      "Artículo 81. Tasa por prestación de servicios y utiliza"
     ]
   ],
   "embarcada": [
@@ -65125,6 +65593,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-2008-5269",
+      "title2",
+      "art-14",
+      "Artículo 14. Interrupción y alteración del servicio."
     ]
   ],
   "embalar": [

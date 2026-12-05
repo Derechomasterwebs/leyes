@@ -16,5 +16,45 @@ window.BOE_SEARCH_SHARDS["qi"] = {
       "art-7",
       "Artículo 7. Cálculo de la cuantía de la minoración."
     ]
+  ],
+  "qi1": [
+    [
+      "BOE-A-2008-5159",
+      "title3",
+      "art-8",
+      "Artículo 8. Retribución anual de la actividad de distri"
+    ]
+  ],
+  "qi3": [
+    [
+      "BOE-A-2008-5159",
+      "title3",
+      "art-8",
+      "Artículo 8. Retribución anual de la actividad de distri"
+    ]
+  ],
+  "qi0": [
+    [
+      "BOE-A-2008-5159",
+      "title3",
+      "art-8",
+      "Artículo 8. Retribución anual de la actividad de distri"
+    ]
+  ],
+  "qi2": [
+    [
+      "BOE-A-2008-5159",
+      "title3",
+      "art-8",
+      "Artículo 8. Retribución anual de la actividad de distri"
+    ]
+  ],
+  "qin": [
+    [
+      "BOE-A-2008-5159",
+      "title3",
+      "art-8",
+      "Artículo 8. Retribución anual de la actividad de distri"
+    ]
   ]
 };

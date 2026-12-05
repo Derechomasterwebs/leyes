@@ -279,6 +279,12 @@ window.BOE_SEARCH_SHARDS["za"] = {
       "title1",
       "art-2",
       "Artículo 2. Creación y titularidad de los centros."
+    ],
+    [
+      "BOE-A-2008-4479",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito geográfico."
     ]
   ],
   "zanjas": [
@@ -493,6 +499,12 @@ window.BOE_SEARCH_SHARDS["za"] = {
       "title1",
       "art-5",
       "Artículo 5. Amortización de Notarías."
+    ],
+    [
+      "BOE-A-2008-4483",
+      "title1",
+      "art-2",
+      "Artículo 2. Techo máximo de las ayudas."
     ]
   ],
   "zafra": [

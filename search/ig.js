@@ -4129,6 +4129,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title4",
       "art-23",
       "Artículo 23. Principios."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "iglesia": [
@@ -5421,6 +5427,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title1",
       "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo tercero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2007-21086",
+      "title6",
+      "art-13",
+      "Artículo 13. Modificación de la Ley 2/1994, de 30 de ma"
     ]
   ],
   "igd": [

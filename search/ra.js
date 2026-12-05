@@ -373,6 +373,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-35",
       "Artículo 35. Reparto de muestras."
+    ],
+    [
+      "BOE-A-2008-646",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title2",
+      "art-16",
+      "Artículo 16. Control de asistencia y rendimientos de la"
     ]
   ],
   "razon": [
@@ -3621,6 +3633,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-93",
       "Artículo 93. Tasas en materia de Telecomunicaciones."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-75",
+      "Artículo 75. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2007-19968",
+      "title3",
+      "art-4",
+      "Artículo 4. Condiciones básicas de accesibilidad al ser"
     ]
   ],
   "radioelectronico": [
@@ -6155,6 +6179,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-8",
       "Artículo 8. Obligaciones de los titulares."
+    ],
+    [
+      "BOE-A-2007-21916",
+      "title1",
+      "art-6",
+      "Artículo 6. Criterios objetivos de otorgamiento de la s"
     ]
   ],
   "raza": [
@@ -14417,6 +14447,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-13",
       "Artículo 13. Modificación de la Ley 21/1992, de 16 de j"
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title3",
+      "art-29",
+      "Artículo 29. Ayudas para las salas de exhibición cinema"
     ]
   ],
   "ratificados": [
@@ -17143,6 +17179,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-21",
       "Artículo 21. Cláusula contractual de catalogación."
+    ],
+    [
+      "BOE-A-2007-22438",
+      "title1",
+      "art-6",
+      "Artículo 6. La actividad de intermediación en la adopci"
+    ],
+    [
+      "BOE-A-2007-21086",
+      "title2",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 2/1981, de 25 de mar"
     ]
   ],
   "ratificar": [
@@ -18409,6 +18457,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-20-1991-de-7-de-juni",
       "Artículo segundo. Modificación de la Ley 20/1991, de 7 "
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-75",
+      "Artículo 75. Cuantificación de la tasa por reserva del "
     ]
   ],
   "radio": [
@@ -19835,6 +19895,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 56/2003, de 16 de di"
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title3",
+      "art-25",
+      "Artículo 25. Ayudas selectivas para la producción de la"
     ]
   ],
   "racismo": [
@@ -22653,6 +22719,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-93",
       "Artículo 93. Tasas en materia de Telecomunicaciones."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-75",
+      "Artículo 75. Cuantificación de la tasa por reserva del "
     ]
   ],
   "radiofonica": [
@@ -23185,6 +23257,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "articulo-sexto-modificacion-de-la-ley-20-1991-de-7-de-junio-",
       "Artículo sexto. Modificación de la Ley 20/1991, de 7 de"
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title2",
+      "art-5",
+      "Artículo 5. Cálculo del volumen de negocios."
     ]
   ],
   "razonadamente": [
@@ -24107,6 +24185,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-27",
       "Artículo 27. Requisitos relativos a las instalaciones d"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title2",
+      "art-17",
+      "Artículo 17. Módulo económico de distribución de fondos"
     ]
   ],
   "ratios": [
@@ -28259,6 +28343,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-3",
       "Artículo 3. Red de alerta rápida para los piensos."
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones de los capitanes marítimos."
     ]
   ],
   "racionales": [
@@ -29203,6 +29293,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-45",
       "Artículo 45. Acceso al Inventario General de Bienes y D"
+    ],
+    [
+      "BOE-A-2008-516",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "radica": [
@@ -29633,6 +29729,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title8",
       "art-124",
       "Artículo 124. Red Técnica Española de Televisión (RETEV"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title5",
+      "art-51",
+      "Artículo 51. Asunción de deuda del Ente Público Radiote"
     ]
   ],
   "radicado": [
@@ -32609,6 +32711,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-10",
       "Artículo 10. Prescripción de infracciones."
+    ],
+    [
+      "BOE-A-2008-5269",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "ratificando": [
@@ -32937,6 +33045,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title2",
+      "art-5",
+      "Artículo 5. Cálculo del volumen de negocios."
     ]
   ],
   "ratificarla": [
@@ -33197,6 +33311,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-3",
       "Artículo 3. Requisitos de titulación."
+    ],
+    [
+      "BOE-A-2008-747",
+      "title6",
+      "art-13",
+      "Artículo 13. Procedimiento a seguir para el inicio de l"
     ]
   ],
   "ratificarse": [
@@ -36151,6 +36271,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-75",
+      "Artículo 75. Cuantificación de la tasa por reserva del "
     ]
   ],
   "rastreo": [
@@ -38431,6 +38557,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-13",
       "Artículo 13. Estructura y contenido del manual del aero"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-75",
+      "Artículo 75. Cuantificación de la tasa por reserva del "
     ]
   ],
   "rasantes": [
@@ -38545,6 +38677,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-9",
       "Artículo 9. Cambios o intercambios definitivos de censo"
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title2",
+      "art-15",
+      "Artículo 15. Normas generales."
     ]
   ],
   "rape": [
@@ -38823,6 +38961,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-33",
       "Artículo 33. Procedimiento."
+    ],
+    [
+      "BOE-A-2008-747",
+      "title6",
+      "art-13",
+      "Artículo 13. Procedimiento a seguir para el inicio de l"
     ]
   ],
   "raspadura": [
@@ -39315,6 +39459,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-93",
       "Artículo 93. Tasas en materia de Telecomunicaciones."
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title3",
+      "art-10",
+      "Artículo 10. Obligaciones de las personas embarcadas."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-75",
+      "Artículo 75. Cuantificación de la tasa por reserva del "
     ]
   ],
   "radiocomunicaciones": [
@@ -39767,6 +39923,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-3",
       "Artículo 3. Documentación exigible."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-75",
+      "Artículo 75. Cuantificación de la tasa por reserva del "
     ]
   ],
   "ralentizaran": [
@@ -40103,6 +40265,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-93",
       "Artículo 93. Tasas en materia de Telecomunicaciones."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-75",
+      "Artículo 75. Cuantificación de la tasa por reserva del "
     ]
   ],
   "radiolocalizacion": [
@@ -40195,6 +40363,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-93",
       "Artículo 93. Tasas en materia de Telecomunicaciones."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-75",
+      "Artículo 75. Cuantificación de la tasa por reserva del "
     ]
   ],
   "radioenlace": [
@@ -40281,6 +40455,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-93",
       "Artículo 93. Tasas en materia de Telecomunicaciones."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-75",
+      "Artículo 75. Cuantificación de la tasa por reserva del "
     ]
   ],
   "radioelectricamente": [
@@ -40483,6 +40663,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-93",
       "Artículo 93. Tasas en materia de Telecomunicaciones."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-75",
+      "Artículo 75. Cuantificación de la tasa por reserva del "
     ]
   ],
   "radioenlaces": [
@@ -40569,6 +40755,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-93",
       "Artículo 93. Tasas en materia de Telecomunicaciones."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-75",
+      "Artículo 75. Cuantificación de la tasa por reserva del "
     ]
   ],
   "radiobusqueda": [
@@ -40667,6 +40859,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-93",
       "Artículo 93. Tasas en materia de Telecomunicaciones."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-75",
+      "Artículo 75. Cuantificación de la tasa por reserva del "
     ]
   ],
   "ram": [
@@ -42143,6 +42341,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-30",
       "Artículo 30. Requisitos para los establecimientos de co"
+    ],
+    [
+      "BOE-A-2008-1180",
+      "title2",
+      "art-6",
+      "Artículo 6. Funciones."
     ]
   ],
   "radioinmunoensayo": [
@@ -44709,6 +44913,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-20",
       "Artículo 20. Comunicación pública."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "radiodifusiones": [
@@ -46605,6 +46815,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-3",
       "Artículo 3. Documentación exigible."
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title3",
+      "art-10",
+      "Artículo 10. Obligaciones de las personas embarcadas."
     ]
   ],
   "ratafia": [
@@ -46763,6 +46979,14 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-12",
       "Artículo 12. Actividades subvencionables."
+    ]
+  ],
+  "ratificandose": [
+    [
+      "BOE-A-2008-747",
+      "title6",
+      "art-13",
+      "Artículo 13. Procedimiento a seguir para el inicio de l"
     ]
   ]
 };

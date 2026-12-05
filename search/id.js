@@ -2663,6 +2663,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-10",
       "Artículo 10. Potencia de los proyectos."
+    ],
+    [
+      "BOE-A-2008-5379",
+      "title1",
+      "art-3",
+      "Artículo 3. Sujetos vendedores."
     ]
   ],
   "identicas": [
@@ -3469,6 +3475,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-2389",
+      "title1",
+      "art-2",
+      "Artículo 2. Edición electrónica."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-82",
+      "Artículo 82. Tasa por prestación de servicios y realiza"
     ]
   ],
   "identificara": [
@@ -10529,6 +10547,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title7",
       "art-25",
       "Artículo 25. Exportación."
+    ],
+    [
+      "BOE-A-2007-21916",
+      "title1",
+      "art-7",
+      "Artículo 7. Presentación de solicitudes."
     ]
   ],
   "idioma": [
@@ -13765,6 +13789,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-24",
       "Artículo 24. Primera remisión de datos y su actualizaci"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-75",
+      "Artículo 75. Cuantificación de la tasa por reserva del "
     ]
   ],
   "ideas": [
@@ -15451,6 +15481,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-14",
       "Artículo 14. Sistemas de ascensos."
+    ],
+    [
+      "BOE-A-2008-1180",
+      "title3",
+      "art-20",
+      "Artículo 20. Convocatoria."
     ]
   ],
   "identica": [
@@ -17985,6 +18021,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-2389",
+      "title5",
+      "art-20",
+      "Artículo 20. Remisión de documentos."
+    ],
+    [
+      "BOE-A-2007-21086",
+      "title3",
+      "art-6",
+      "Artículo 6. Régimen de participaciones significativas."
     ]
   ],
   "ideologicas": [
@@ -19149,6 +19197,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones y obligaciones del órgano evaluad"
+    ],
+    [
+      "BOE-A-2007-22438",
+      "title1",
+      "art-10",
+      "Artículo 10. Idoneidad de los adoptantes."
     ]
   ],
   "identifique": [
@@ -20425,6 +20479,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-14",
       "Artículo 14. Área de presentación y distancias de separ"
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-69",
+      "Artículo 69. Presentación de compromisos en primera y e"
     ]
   ],
   "idiomas": [
@@ -22663,6 +22723,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-36",
       "Artículo 36. Cálculo de la garantía financiera mediante"
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title3",
+      "art-9",
+      "Artículo 9. Sistema de depósito, devolución y retorno."
     ]
   ],
   "ida": [
@@ -23025,6 +23091,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-20-1991-de-7-de-juni",
       "Artículo segundo. Modificación de la Ley 20/1991, de 7 "
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-106",
+      "Artículo 106. Subvenciones a las Entidades locales por "
     ]
   ],
   "idoneamente": [
@@ -24381,6 +24453,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title5",
       "art-21",
       "Artículo 21. Cláusula contractual de catalogación."
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title2",
+      "art-7",
+      "Artículo 7. Informes y propuestas."
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title3",
+      "art-5",
+      "Artículo 5. Clasificación de la cartografía oficial."
     ]
   ],
   "identificandose": [
@@ -24807,6 +24891,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2008-5269",
+      "title2",
+      "art-12",
+      "Artículo 12. Equipos y materiales."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title2",
+      "art-13",
+      "Artículo 13. Acreditación del coste de las películas."
     ]
   ],
   "ideales": [
@@ -24833,6 +24929,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "articulo-cuarto",
       "Artículo cuarto."
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title4",
+      "art-21",
+      "Artículo 21. Organización de la información sobre Delim"
     ]
   ],
   "identifican": [
@@ -25919,6 +26021,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title5",
       "art-6",
       "Artículo 6. Financiación de las ayudas."
+    ],
+    [
+      "BOE-A-2008-646",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "identificadoras": [
@@ -26213,6 +26321,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-7",
       "Artículo 7. Banco de Datos de la Naturaleza."
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title5",
+      "art-29",
+      "Artículo 29. Infraestructura de Datos Espaciales de Esp"
     ]
   ],
   "idtb": [
@@ -26279,6 +26393,14 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-10",
       "Artículo 10. Información."
+    ]
+  ],
+  "ideage": [
+    [
+      "BOE-A-2007-20556",
+      "title5",
+      "art-29",
+      "Artículo 29. Infraestructura de Datos Espaciales de Esp"
     ]
   ]
 };

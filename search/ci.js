@@ -22337,6 +22337,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-12",
       "Artículo 12. Actividades subvencionables."
+    ],
+    [
+      "BOE-A-2008-4483",
+      "title1",
+      "art-2",
+      "Artículo 2. Techo máximo de las ayudas."
     ]
   ],
   "citara": [
@@ -23059,6 +23065,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-65",
       "Artículo 65. Instrucción del procedimiento."
+    ],
+    [
+      "BOE-A-2007-21086",
+      "title6",
+      "art-13",
+      "Artículo 13. Modificación de la Ley 2/1994, de 30 de ma"
     ]
   ],
   "ciertas": [
@@ -23655,6 +23667,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-2",
       "Artículo 2. Actividad comercial en régimen de franquici"
+    ],
+    [
+      "BOE-A-2008-899",
+      "title3",
+      "art-21",
+      "Artículo 21. Servicio de Prevención."
     ]
   ],
   "circunscrita": [
@@ -24501,6 +24519,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-6",
       "Artículo 6. Secretaría."
+    ],
+    [
+      "BOE-A-2008-2389",
+      "title2",
+      "art-6",
+      "Artículo 6. Contenido."
+    ],
+    [
+      "BOE-A-2008-1180",
+      "title3",
+      "art-20",
+      "Artículo 20. Convocatoria."
+    ],
+    [
+      "BOE-A-2008-747",
+      "title4",
+      "art-7",
+      "Artículo 7. El Secretario de la Junta Arbitral."
     ]
   ],
   "ciencia": [
@@ -27763,6 +27799,60 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-2",
       "Artículo 2. Identificación."
+    ],
+    [
+      "BOE-A-2008-750",
+      "title2",
+      "art-2",
+      "Artículo 2. Identificación."
+    ],
+    [
+      "BOE-A-2008-646",
+      "title2",
+      "art-2",
+      "Artículo 2. Identificación."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title2",
+      "art-6",
+      "Artículo 6. Protección del patrimonio cinematográfico y"
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title2",
+      "art-15",
+      "Artículo 15. Normas generales."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title3",
+      "art-19",
+      "Artículo 19. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title3",
+      "art-31",
+      "Artículo 31. Ayudas para la participación en festivales"
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title3",
+      "art-32",
+      "Artículo 32. Ayudas para la organización de festivales "
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title3",
+      "art-37",
+      "Artículo 37. Promoción exterior."
     ]
   ],
   "cigarritos": [
@@ -29615,6 +29705,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-12",
       "Artículo 12. Libertad de reunión y de asociación."
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title6",
+      "art-19",
+      "Artículo 19. Información a los consumidores."
     ]
   ],
   "civica": [
@@ -30185,6 +30281,114 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-4",
       "Artículo 4. Publicaciones objeto de depósito legal."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title2",
+      "art-5",
+      "Artículo 5. Nacionalidad de las obras cinematográficas "
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title2",
+      "art-6",
+      "Artículo 6. Protección del patrimonio cinematográfico y"
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title2",
+      "art-7",
+      "Artículo 7. Registro Administrativo de Empresas Cinemat"
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title2",
+      "art-8",
+      "Artículo 8. Calificación de las películas y obras audio"
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title2",
+      "art-11",
+      "Artículo 11. Normas generales."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title2",
+      "art-12",
+      "Artículo 12. Certificado de nacionalidad española de un"
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title2",
+      "art-15",
+      "Artículo 15. Normas generales."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title2",
+      "art-16",
+      "Artículo 16. Control de asistencia y rendimientos de la"
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title2",
+      "art-18",
+      "Artículo 18. Cuota de pantalla."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title3",
+      "art-19",
+      "Artículo 19. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title3",
+      "art-22",
+      "Artículo 22. Ayudas para la creación de guiones y al de"
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title3",
+      "art-23",
+      "Artículo 23. Ayudas a proyectos culturales y de formaci"
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title3",
+      "art-29",
+      "Artículo 29. Ayudas para las salas de exhibición cinema"
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title3",
+      "art-33",
+      "Artículo 33. Financiación cinematográfica y audiovisual"
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title3",
+      "art-36",
+      "Artículo 36. Fomento de la cinematografía y el audiovis"
     ]
   ],
   "circo": [
@@ -34297,6 +34501,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-6",
       "Artículo 6. Comunicación a las autoridades competentes "
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-111",
+      "Artículo 111. Información a suministrar por las Corpora"
     ]
   ],
   "cinematograficas": [
@@ -34917,6 +35127,90 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-9",
       "Artículo 9. Obligaciones adicionales de servicio públic"
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title2",
+      "art-5",
+      "Artículo 5. Nacionalidad de las obras cinematográficas "
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title2",
+      "art-7",
+      "Artículo 7. Registro Administrativo de Empresas Cinemat"
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title2",
+      "art-8",
+      "Artículo 8. Calificación de las películas y obras audio"
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title2",
+      "art-9",
+      "Artículo 9. Publicidad de la calificación de las pelícu"
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title2",
+      "art-14",
+      "Artículo 14. Normas generales."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title2",
+      "art-15",
+      "Artículo 15. Normas generales."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title2",
+      "art-16",
+      "Artículo 16. Control de asistencia y rendimientos de la"
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title2",
+      "art-17",
+      "Artículo 17. Normas generales para Salas «X»."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title2",
+      "art-18",
+      "Artículo 18. Cuota de pantalla."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title3",
+      "art-19",
+      "Artículo 19. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title3",
+      "art-35",
+      "Artículo 35. Investigación, Desarrollo e Innovación."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title4",
+      "art-39",
+      "Artículo 39. Infracciones."
     ]
   ],
   "ciegos": [
@@ -35437,6 +35731,30 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-7",
       "Artículo 7. Plan de emergencia para la alimentación ani"
+    ],
+    [
+      "BOE-A-2008-5269",
+      "title2",
+      "art-3",
+      "Artículo 3. Tensiones nominales. Categorías de las líne"
+    ],
+    [
+      "BOE-A-2008-5269",
+      "title2",
+      "art-12",
+      "Artículo 12. Equipos y materiales."
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title5",
+      "art-15",
+      "Artículo 15. Disposiciones especiales para las pruebas "
+    ],
+    [
+      "BOE-A-2008-750",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "cigarrillos": [
@@ -40383,6 +40701,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title5",
+      "art-15",
+      "Artículo 15. Disposiciones especiales para las pruebas "
     ]
   ],
   "circunstanciada": [
@@ -41365,6 +41695,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-9",
       "Artículo 9. Inscripciones y marcado."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-75",
+      "Artículo 75. Cuantificación de la tasa por reserva del "
     ]
   ],
   "cinematografia": [
@@ -41829,6 +42165,114 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de la Ley 55/2007, de 28 de di"
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title1",
+      "art-3",
+      "Artículo 3. Órgano competente de la Administración Gene"
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title2",
+      "art-6",
+      "Artículo 6. Protección del patrimonio cinematográfico y"
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title2",
+      "art-7",
+      "Artículo 7. Registro Administrativo de Empresas Cinemat"
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title2",
+      "art-8",
+      "Artículo 8. Calificación de las películas y obras audio"
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title2",
+      "art-10",
+      "Artículo 10. Defensa de la libre competencia."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title2",
+      "art-11",
+      "Artículo 11. Normas generales."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title2",
+      "art-12",
+      "Artículo 12. Certificado de nacionalidad española de un"
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title2",
+      "art-15",
+      "Artículo 15. Normas generales."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title2",
+      "art-16",
+      "Artículo 16. Control de asistencia y rendimientos de la"
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title2",
+      "art-17",
+      "Artículo 17. Normas generales para Salas «X»."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title3",
+      "art-19",
+      "Artículo 19. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title3",
+      "art-21",
+      "Artículo 21. Incentivos fiscales."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title3",
+      "art-24",
+      "Artículo 24. Criterios generales."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title3",
+      "art-32",
+      "Artículo 32. Ayudas para la organización de festivales "
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title3",
+      "art-35",
+      "Artículo 35. Investigación, Desarrollo e Innovación."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title3",
+      "art-36",
+      "Artículo 36. Fomento de la cinematografía y el audiovis"
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title3",
+      "art-37",
+      "Artículo 37. Promoción exterior."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title4",
+      "art-38",
+      "Artículo 38. Competencias."
     ]
   ],
   "circunscriban": [
@@ -43191,6 +43635,54 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-10-bis",
       "Artículo 10 bis. Filmoteca Española."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title2",
+      "art-6",
+      "Artículo 6. Protección del patrimonio cinematográfico y"
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title3",
+      "art-19",
+      "Artículo 19. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title3",
+      "art-21",
+      "Artículo 21. Incentivos fiscales."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title3",
+      "art-25",
+      "Artículo 25. Ayudas selectivas para la producción de la"
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title3",
+      "art-30",
+      "Artículo 30. Ayudas para la conservación del patrimonio"
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title3",
+      "art-32",
+      "Artículo 32. Ayudas para la organización de festivales "
     ]
   ],
   "cisternas": [
@@ -47893,6 +48385,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-2",
       "Artículo 2. Misión y fines."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title3",
+      "art-28",
+      "Artículo 28. Ayudas para la distribución de películas."
     ]
   ],
   "cibelina": [
@@ -48683,6 +49181,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-9",
       "Artículo 9. Obligaciones adicionales de servicio públic"
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title2",
+      "art-15",
+      "Artículo 15. Normas generales."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title2",
+      "art-18",
+      "Artículo 18. Cuota de pantalla."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title3",
+      "art-32",
+      "Artículo 32. Ayudas para la organización de festivales "
     ]
   ],
   "circunscritos": [
@@ -50071,6 +50587,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-10",
       "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2007-21493",
+      "title2",
+      "art-21",
+      "Artículo 21. Conservación de la naturaleza y gestión de"
     ]
   ],
   "ciclismo": [
@@ -52101,6 +52623,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "articulo-decimonoveno-beneficios-fiscales-aplicables-al-prog",
       "Artículo decimonoveno. Beneficios fiscales apli­cables "
+    ],
+    [
+      "BOE-A-2007-21916",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos."
     ]
   ],
   "cicc": [
@@ -52603,6 +53131,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title14",
       "art-23-2",
       "Artículo 23. Toma de muestras."
+    ],
+    [
+      "BOE-A-2008-516",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "cipf": [
@@ -52787,6 +53321,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title32",
       "art-14-6",
       "Artículo 14. Distancias entre recipientes."
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title6",
+      "art-16",
+      "Artículo 16. Marcado e identificación de pilas, acumula"
     ]
   ],
   "cilindrico": [
@@ -52999,6 +53539,22 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
       "Artículo único. Modificación del texto articulado de la"
+    ]
+  ],
+  "ciibase": [
+    [
+      "BOE-A-2008-5159",
+      "title3",
+      "art-7",
+      "Artículo 7. Propuesta de nivel de retribución de refere"
+    ]
+  ],
+  "ciudadaniaexterior": [
+    [
+      "BOE-A-2007-20274",
+      "title1",
+      "art-8",
+      "Artículo 8. Solicitudes."
     ]
   ]
 };

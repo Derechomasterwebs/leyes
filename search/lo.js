@@ -1467,6 +1467,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-4",
       "Artículo 4. Departamentos."
+    ],
+    [
+      "BOE-A-2008-750",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2008-750",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
     ]
   ],
   "lograr": [
@@ -2889,6 +2901,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title7",
       "art-58",
       "Artículo 58. Cooperación y coordinación con otras autor"
+    ],
+    [
+      "BOE-A-2007-21493",
+      "title2",
+      "art-16",
+      "Artículo 16. Apoyo a la agricultura territorial."
     ]
   ],
   "localizacion": [
@@ -7693,6 +7711,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-11",
       "Artículo 11. Subdirección General de Tecnologías de la "
+    ],
+    [
+      "BOE-A-2008-1180",
+      "title4",
+      "art-28",
+      "Artículo 28. Funciones."
     ]
   ],
   "logico": [
@@ -10217,6 +10241,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-15",
       "Artículo 15. Equipos de Identificación. Primer Escalón."
+    ],
+    [
+      "BOE-A-2008-750",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "localizarse": [
@@ -10721,6 +10751,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-5",
       "Artículo 5. Medidas obligatorias."
+    ],
+    [
+      "BOE-A-2007-21493",
+      "title2",
+      "art-33",
+      "Artículo 33. Urbanismo y vivienda."
     ]
   ],
   "localizadas": [
@@ -11783,6 +11819,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "articulo-sexto-modificacion-de-la-ley-35-2006-de-28-de-novie",
       "Artículo sexto. Modificación de la Ley 35/2006, de 28 d"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title3",
+      "art-23",
+      "Artículo 23. Oferta de empleo público u otro instrument"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title3",
+      "art-36",
+      "Artículo 36. Otras normas comunes."
     ]
   ],
   "logopedas": [
@@ -12751,6 +12799,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title7",
       "art-109",
       "Artículo 109. Comunicaciones de las comunidades autónom"
+    ],
+    [
+      "BOE-A-2008-1180",
+      "title3",
+      "art-11",
+      "Artículo 11. Sede."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-75",
+      "Artículo 75. Cuantificación de la tasa por reserva del "
     ]
   ],
   "localicen": [
@@ -13415,6 +13475,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-11",
       "Artículo 11. Criterios geográficos de actuación."
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title4",
+      "art-10",
+      "Artículo 10. Recogida de los residuos de pilas y acumul"
     ]
   ],
   "locomocion": [
@@ -14879,6 +14945,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-5",
       "Artículo 5. Presentación de solicitudes."
+    ],
+    [
+      "BOE-A-2007-21916",
+      "title1",
+      "art-10",
+      "Artículo 10. Instrucción, resolución y pago."
     ]
   ],
   "losas": [
@@ -15229,6 +15301,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2008-2486",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "logran": [
@@ -15687,6 +15765,84 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title7",
       "art-140",
       "Artículo 140. Seguridad del producto."
+    ],
+    [
+      "BOE-A-2008-4482",
+      "title1",
+      "art-9",
+      "Artículo 9. Requisitos de los proyectos."
+    ],
+    [
+      "BOE-A-2008-4483",
+      "title1",
+      "art-9",
+      "Artículo 9. Requisitos de los proyectos."
+    ],
+    [
+      "BOE-A-2008-4484",
+      "title1",
+      "art-9",
+      "Artículo 9. Requisitos de los proyectos."
+    ],
+    [
+      "BOE-A-2008-4485",
+      "title1",
+      "art-9",
+      "Artículo 9. Requisitos de los proyectos."
+    ],
+    [
+      "BOE-A-2008-4477",
+      "title1",
+      "art-9",
+      "Artículo 9. Requisitos de los proyectos."
+    ],
+    [
+      "BOE-A-2008-4479",
+      "title1",
+      "art-9",
+      "Artículo 9. Requisitos de los proyectos."
+    ],
+    [
+      "BOE-A-2008-4480",
+      "title1",
+      "art-9",
+      "Artículo 9. Requisitos de los proyectos."
+    ],
+    [
+      "BOE-A-2008-4481",
+      "title1",
+      "art-9",
+      "Artículo 9. Requisitos de los proyectos."
+    ],
+    [
+      "BOE-A-2008-4473",
+      "title1",
+      "art-9",
+      "Artículo 9. Requisitos de los proyectos."
+    ],
+    [
+      "BOE-A-2008-4474",
+      "title1",
+      "art-9",
+      "Artículo 9. Requisitos de los proyectos."
+    ],
+    [
+      "BOE-A-2008-4475",
+      "title1",
+      "art-9",
+      "Artículo 9. Requisitos de los proyectos."
+    ],
+    [
+      "BOE-A-2008-4476",
+      "title1",
+      "art-9",
+      "Artículo 9. Requisitos de los proyectos."
+    ],
+    [
+      "BOE-A-2008-4478",
+      "title1",
+      "art-9",
+      "Artículo 9. Requisitos de los proyectos."
     ]
   ],
   "logo": [
@@ -16471,6 +16627,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title9",
       "art-18",
       "Artículo 18. Interoperabilidad en la política de firma "
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-75",
+      "Artículo 75. Cuantificación de la tasa por reserva del "
     ]
   ],
   "localmente": [
@@ -16721,6 +16883,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title5",
       "art-50",
       "Artículo 50. Numeración de abonado."
+    ],
+    [
+      "BOE-A-2007-19968",
+      "title5",
+      "art-12",
+      "Artículo 12. Condiciones básicas de accesibilidad de la"
     ]
   ],
   "lopj": [

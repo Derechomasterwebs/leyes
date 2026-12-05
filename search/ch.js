@@ -2069,6 +2069,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title2",
       "art-26",
       "Artículo 26. Reconocimiento inicial."
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title3",
+      "art-9",
+      "Artículo 9. Obligaciones de los patrones de las embarca"
     ]
   ],
   "chasis": [

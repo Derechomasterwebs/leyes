@@ -15,6 +15,12 @@ window.BOE_SEARCH_SHARDS["ft"] = {
       "title2",
       "art-116",
       "Artículo 116. Porcentajes de pérdidas admisibles en los"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-71",
+      "Artículo 71. Impuesto sobre Actividades Económicas."
     ]
   ],
   "ftj": [

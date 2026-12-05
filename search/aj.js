@@ -7459,6 +7459,18 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title2",
       "art-21",
       "Artículo 21. Objeto."
+    ],
+    [
+      "BOE-A-2007-22438",
+      "title2",
+      "art-30",
+      "Artículo 30. Adopción simple o no plena legalmente cons"
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title3",
+      "art-12",
+      "Artículo 12. Producción cartográfica oficial no planifi"
     ]
   ],
   "ajustes": [
@@ -14743,6 +14755,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title3",
       "art-28",
       "Artículo 28. Ejecución del proyecto de reparación."
+    ],
+    [
+      "BOE-A-2008-899",
+      "title3",
+      "art-21",
+      "Artículo 21. Servicio de Prevención."
     ]
   ],
   "ajuar": [

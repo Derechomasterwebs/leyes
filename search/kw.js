@@ -385,6 +385,12 @@ window.BOE_SEARCH_SHARDS["kw"] = {
       "title3",
       "art-11",
       "Artículo 11. Tarifas."
+    ],
+    [
+      "BOE-A-2007-22456",
+      "title1",
+      "articulo-unico-valor-unitario-especifico-por-central-a-aplic",
+      "Artículo único. Valor unitario específico por central a"
     ]
   ]
 };

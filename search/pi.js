@@ -1533,6 +1533,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title5",
       "art-21",
       "Artículo 21. Cláusula contractual de catalogación."
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-51",
+      "Artículo 51. Tratamiento de las solicitudes de exención"
     ]
   ],
   "piensos": [
@@ -3069,6 +3075,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-5",
       "Artículo 5. Destino y ocupación de las viviendas. Limit"
+    ],
+    [
+      "BOE-A-2007-19966",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación del Plan General de Co"
+    ],
+    [
+      "BOE-A-2007-19966",
+      "title1",
+      "art-4",
+      "Artículo 4. Criterios específicos aplicables por microe"
     ]
   ],
   "pierdan": [
@@ -3629,6 +3647,36 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title7",
       "art-31",
       "Artículo 31. Colaboración público-privada."
+    ],
+    [
+      "BOE-A-2008-646",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2008-646",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2008-646",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2008-646",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2008-646",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
     ]
   ],
   "pignoraticios": [
@@ -5245,6 +5293,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title6",
       "art-77",
       "Artículo 77. Requisitos."
+    ],
+    [
+      "BOE-A-2008-2486",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "pinos": [
@@ -6475,6 +6529,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-3",
       "Artículo 3. Regla de gasto de las administraciones públ"
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title6",
+      "art-15",
+      "Artículo 15. Objetivos ecológicos de recogida."
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title6",
+      "art-18",
+      "Artículo 18. Información a las Administraciones pública"
     ]
   ],
   "piscinas": [
@@ -6721,6 +6787,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title7",
       "art-84",
       "Artículo 84. Determinación de la participación total en"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-84",
+      "Artículo 84. Determinación del Fondo Complementario de "
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-85",
+      "Artículo 85. Determinación de la participación total en"
     ]
   ],
   "piva2004m": [
@@ -6769,6 +6847,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title7",
       "art-84",
       "Artículo 84. Determinación de la participación total en"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-85",
+      "Artículo 85. Determinación de la participación total en"
     ]
   ],
   "pirpf2004m": [
@@ -7879,6 +7963,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-5",
       "Artículo 5. Presentación de solicitudes."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "pie": [
@@ -8717,6 +8807,126 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-16",
       "Artículo 16. Modificación del Real Decreto 106/2008, de"
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title2",
+      "art-4",
+      "Artículo 4. Prohibiciones."
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title2",
+      "art-5",
+      "Artículo 5. Obligaciones derivadas de la puesta en el m"
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title3",
+      "art-6",
+      "Artículo 6. Sistemas públicos de gestión."
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title3",
+      "art-7",
+      "Artículo 7. Sistemas individuales de responsabilidad am"
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title3",
+      "art-8",
+      "Artículo 8. Sistemas colectivos de responsabilidad ampl"
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title3",
+      "art-9",
+      "Artículo 9. Sistema de depósito, devolución y retorno."
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title4",
+      "art-10",
+      "Artículo 10. Recogida de los residuos de pilas y acumul"
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title4",
+      "art-11",
+      "Artículo 11. Recogida de los residuos de pilas y acumul"
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title4",
+      "art-12",
+      "Artículo 12. Tratamiento y reciclaje."
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title4",
+      "art-13",
+      "Artículo 13. Medidas de prevención, de mejora del rendi"
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title5",
+      "art-14",
+      "Artículo 14. Financiación de la recogida y gestión de l"
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title6",
+      "art-15",
+      "Artículo 15. Objetivos ecológicos de recogida."
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title6",
+      "art-16",
+      "Artículo 16. Marcado e identificación de pilas, acumula"
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title6",
+      "art-17",
+      "Artículo 17. Extracción de las pilas y acumuladores de "
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title6",
+      "art-18",
+      "Artículo 18. Información a las Administraciones pública"
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title6",
+      "art-19",
+      "Artículo 19. Información a los consumidores."
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title6",
+      "art-21",
+      "Artículo 21. Obligaciones de los usuarios finales y pos"
     ]
   ],
   "pidan": [
@@ -11167,6 +11377,48 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title2",
+      "art-5",
+      "Artículo 5. Obligaciones derivadas de la puesta en el m"
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title3",
+      "art-9",
+      "Artículo 9. Sistema de depósito, devolución y retorno."
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title4",
+      "art-11",
+      "Artículo 11. Recogida de los residuos de pilas y acumul"
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title5",
+      "art-14",
+      "Artículo 14. Financiación de la recogida y gestión de l"
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title6",
+      "art-16",
+      "Artículo 16. Marcado e identificación de pilas, acumula"
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title6",
+      "art-17",
+      "Artículo 17. Extracción de las pilas y acumuladores de "
     ]
   ],
   "pino": [
@@ -16309,6 +16561,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-9",
       "Artículo 9. Clasificación de la cartuchería."
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title3",
+      "art-10",
+      "Artículo 10. Obligaciones de las personas embarcadas."
     ]
   ],
   "pie2015m": [
@@ -16729,6 +16987,100 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "pi3": [
+    [
+      "BOE-A-2008-5159",
+      "title3",
+      "art-8",
+      "Artículo 8. Retribución anual de la actividad de distri"
+    ]
+  ],
+  "pi0": [
+    [
+      "BOE-A-2008-5159",
+      "title3",
+      "art-8",
+      "Artículo 8. Retribución anual de la actividad de distri"
+    ]
+  ],
+  "pi1": [
+    [
+      "BOE-A-2008-5159",
+      "title3",
+      "art-8",
+      "Artículo 8. Retribución anual de la actividad de distri"
+    ]
+  ],
+  "pin": [
+    [
+      "BOE-A-2008-5159",
+      "title3",
+      "art-8",
+      "Artículo 8. Retribución anual de la actividad de distri"
+    ]
+  ],
+  "pi2": [
+    [
+      "BOE-A-2008-5159",
+      "title3",
+      "art-8",
+      "Artículo 8. Retribución anual de la actividad de distri"
+    ]
+  ],
+  "pirpf2008m": [
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-84",
+      "Artículo 84. Determinación del Fondo Complementario de "
+    ]
+  ],
+  "piva2008m": [
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-84",
+      "Artículo 84. Determinación del Fondo Complementario de "
+    ]
+  ],
+  "pie2007m": [
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-84",
+      "Artículo 84. Determinación del Fondo Complementario de "
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-85",
+      "Artículo 85. Determinación de la participación total en"
+    ]
+  ],
+  "pie2008m": [
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-84",
+      "Artículo 84. Determinación del Fondo Complementario de "
+    ]
+  ],
+  "pirpf2007m": [
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-85",
+      "Artículo 85. Determinación de la participación total en"
+    ]
+  ],
+  "piva2007m": [
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-85",
+      "Artículo 85. Determinación de la participación total en"
     ]
   ]
 };

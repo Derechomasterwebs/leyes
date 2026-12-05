@@ -1545,6 +1545,30 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-51",
       "Artículo 51. Organización y regulación de las pruebas d"
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title2",
+      "art-7",
+      "Artículo 7. Informes y propuestas."
+    ],
+    [
+      "BOE-A-2008-517",
+      "title1",
+      "art-5",
+      "Artículo 5. Contenido."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title3",
+      "art-37",
+      "Artículo 37. Requisitos para la determinación o modific"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title3",
+      "art-38",
+      "Artículo 38. Contratación de personal laboral con cargo"
     ]
   ],
   "verse": [
@@ -11631,6 +11655,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-8",
       "Artículo 8. Información y formación de los trabajadores"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title4",
+      "art-41",
+      "Artículo 41. Determinación inicial de las pensiones no "
     ]
   ],
   "vendran": [
@@ -24673,6 +24703,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "articulo-decimosexto-modificacion-del-real-decreto-2060-2008",
       "Artículo decimosexto. Modificación del Real Decreto 206"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-81",
+      "Artículo 81. Tasa por prestación de servicios y utiliza"
     ]
   ],
   "venian": [
@@ -34745,6 +34781,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-5",
       "Artículo 5. Generadores aerosoles."
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title5",
+      "art-14",
+      "Artículo 14. Financiación de la recogida y gestión de l"
     ]
   ],
   "veintisiete": [
@@ -37891,6 +37939,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-4",
       "Artículo 4. Garantías sanitarias de los productos sanit"
+    ],
+    [
+      "BOE-A-2007-22438",
+      "title1",
+      "art-5",
+      "Artículo 5. Intervención de las Entidades Públicas."
     ]
   ],
   "vela": [
@@ -38529,6 +38583,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificación del Reglamento del Dominio Púb"
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title5",
+      "art-15",
+      "Artículo 15. Disposiciones especiales para las pruebas "
     ]
   ],
   "version": [
@@ -42925,6 +42985,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-8",
       "Artículo 8. Cancelación de la inscripción en el Registr"
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title2",
+      "art-2",
+      "Artículo 2. Conductas excluidas del concepto de menor i"
     ]
   ],
   "verdadera": [
@@ -44553,6 +44619,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-22",
       "Artículo 22. Bases y coordinación de la planificación g"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title2",
+      "art-17",
+      "Artículo 17. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title3",
+      "art-22",
+      "Artículo 22. Bases y coordinación de la planificación g"
     ]
   ],
   "versen": [
@@ -45439,6 +45517,60 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title6",
       "art-126",
       "Artículo 126. Prohibiciones a la venta."
+    ],
+    [
+      "BOE-A-2008-5379",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2008-5379",
+      "title1",
+      "art-3",
+      "Artículo 3. Sujetos vendedores."
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title2",
+      "art-5",
+      "Artículo 5. Cálculo del volumen de negocios."
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title2",
+      "art-5",
+      "Artículo 5. Obligaciones derivadas de la puesta en el m"
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title3",
+      "art-7",
+      "Artículo 7. Sistemas individuales de responsabilidad am"
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title3",
+      "art-9",
+      "Artículo 9. Sistema de depósito, devolución y retorno."
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title4",
+      "art-10",
+      "Artículo 10. Recogida de los residuos de pilas y acumul"
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title5",
+      "art-14",
+      "Artículo 14. Financiación de la recogida y gestión de l"
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title6",
+      "art-21",
+      "Artículo 21. Obligaciones de los usuarios finales y pos"
     ]
   ],
   "ventajosa": [
@@ -48189,6 +48321,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-516",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-21493",
+      "title2",
+      "art-20",
+      "Artículo 20. Diversificación Económica."
     ]
   ],
   "verbalmente": [
@@ -48629,6 +48773,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-68",
       "Artículo 68. Ejercicio de la recuperación de la posesió"
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-46",
+      "Artículo 46. Presentación de las solicitudes de exenció"
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-48",
+      "Artículo 48. Solicitudes abreviadas de exención."
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-50",
+      "Artículo 50. Presentación y tramitación de las solicitu"
     ]
   ],
   "vencida": [
@@ -49713,6 +49875,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title6",
       "art-22",
       "Artículo 22. Cancelación de inscripciones de medidas ca"
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title3",
+      "art-7",
+      "Artículo 7. Sistemas individuales de responsabilidad am"
     ]
   ],
   "verificables": [
@@ -50709,6 +50877,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-8",
       "Artículo 8. Modificación del Reglamento del Impuesto so"
+    ],
+    [
+      "BOE-A-2008-2251",
+      "title3",
+      "art-9",
+      "Artículo 9. Cuantificación de las ayudas por costes sal"
+    ],
+    [
+      "BOE-A-2007-20910",
+      "title1",
+      "art-4",
+      "Artículo 4. Jubilación parcial."
     ]
   ],
   "velarse": [
@@ -51421,6 +51601,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title6",
       "art-42",
       "Artículo 42. Honores fúnebres al titular de la Corona y"
+    ],
+    [
+      "BOE-A-2008-5269",
+      "title4",
+      "art-20",
+      "Artículo 20. Documentación, puesta en servicio y manten"
     ]
   ],
   "ventajosas": [
@@ -53077,6 +53263,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-46",
       "Artículo 46. Gestión y pago de la prestación económica."
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-66",
+      "Artículo 66. Solicitud de condición de interesado."
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-67",
+      "Artículo 67. Vista del expediente y alegaciones."
+    ],
+    [
+      "BOE-A-2007-20910",
+      "title1",
+      "art-3",
+      "Artículo 3. Jubilación."
     ]
   ],
   "vencidas": [
@@ -53797,6 +54001,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "vegetales": [
@@ -55219,6 +55429,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-39",
       "Artículo 39. Prima por vaca nodriza."
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "vendidos": [
@@ -55773,6 +55989,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-6",
       "Artículo 6. Envases múltiples formados por dos o más en"
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title2",
+      "art-5",
+      "Artículo 5. Cálculo del volumen de negocios."
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title2",
+      "art-5",
+      "Artículo 5. Obligaciones derivadas de la puesta en el m"
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title6",
+      "art-15",
+      "Artículo 15. Objetivos ecológicos de recogida."
     ]
   ],
   "veterinario": [
@@ -58183,6 +58417,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones mínimas de las explotaciones po"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title3",
+      "art-29",
+      "Artículo 29. Retribuciones del personal de las Fuerzas "
     ]
   ],
   "verificarlos": [
@@ -58773,6 +59013,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2008-2486",
+      "title1",
+      "art-11",
+      "Artículo 11. Actividades de eliminación de residuos de "
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title2",
+      "art-4",
+      "Artículo 4. Prohibiciones."
     ]
   ],
   "veintinueve": [
@@ -61419,6 +61671,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-36",
       "Artículo 36. Modificación de la Ley 42/2007, de 13 de d"
+    ],
+    [
+      "BOE-A-2008-5159",
+      "title2",
+      "art-4",
+      "Artículo 4. Gestores de las redes de distribución."
     ]
   ],
   "veintiun": [
@@ -63341,6 +63599,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-3",
       "Artículo 3. Finalidades del contrato territorial."
+    ],
+    [
+      "BOE-A-2007-21493",
+      "title2",
+      "art-10",
+      "Artículo 10. Delimitación y calificación de zonas rural"
     ]
   ],
   "velando": [
@@ -64177,6 +64441,30 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-6",
       "Artículo 6. Comunicación a las autoridades competentes "
+    ],
+    [
+      "BOE-A-2008-2389",
+      "title1",
+      "art-5",
+      "Artículo 5. Competencias."
+    ],
+    [
+      "BOE-A-2008-2389",
+      "title5",
+      "art-22",
+      "Artículo 22. Competencia en relación con las diversas s"
+    ],
+    [
+      "BOE-A-2008-2",
+      "title3",
+      "art-6",
+      "Artículo 6. Del Presidente del Consejo de Cooperación B"
+    ],
+    [
+      "BOE-A-2007-22438",
+      "title1",
+      "art-5",
+      "Artículo 5. Intervención de las Entidades Públicas."
     ]
   ],
   "verdadero": [
@@ -64607,6 +64895,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-5",
       "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2007-22438",
+      "title2",
+      "art-27",
+      "Artículo 27. Control de la validez de la adopción const"
     ]
   ],
   "veraces": [
@@ -65725,6 +66019,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificación del Reglamento del Dominio Púb"
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title3",
+      "art-5",
+      "Artículo 5. Clasificación de la cartografía oficial."
     ]
   ],
   "verter": [
@@ -66337,6 +66637,30 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-34",
       "Artículo 34. Seguridad social y ayuda social."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title4",
+      "art-42",
+      "Artículo 42. Limitación del señalamiento inicial de las"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title4",
+      "art-44",
+      "Artículo 44. Pensiones no revalorizables durante el año"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title4",
+      "art-45",
+      "Artículo 45. Limitación del importe de la revalorizació"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title4",
+      "art-48",
+      "Artículo 48. Pensiones del extinguido Seguro Obligatori"
     ]
   ],
   "veda": [
@@ -68083,6 +68407,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-57",
+      "Artículo 57. Formulario abreviado de notificación."
     ]
   ],
   "ventanas": [
@@ -69025,6 +69355,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-6",
       "Artículo 6. Medidas para prevenir o limitar las entrada"
+    ],
+    [
+      "BOE-A-2008-2486",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-2486",
+      "title1",
+      "art-11",
+      "Artículo 11. Actividades de eliminación de residuos de "
+    ],
+    [
+      "BOE-A-2008-2486",
+      "title1",
+      "art-13",
+      "Artículo 13. Utilización de residuos inertes en obras d"
     ]
   ],
   "veterinaria": [
@@ -70045,6 +70393,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificación del Reglamento del Dominio Púb"
+    ],
+    [
+      "BOE-A-2008-5159",
+      "title4",
+      "art-9",
+      "Artículo 9. Extensión de las redes de distribución."
     ]
   ],
   "vegetativa": [
@@ -70145,6 +70499,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title6",
       "art-21",
       "Artículo 21. Extensión de las redes de distribución."
+    ],
+    [
+      "BOE-A-2008-5159",
+      "title4",
+      "art-9",
+      "Artículo 9. Extensión de las redes de distribución."
     ]
   ],
   "verterla": [
@@ -70647,6 +71007,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-18",
       "Artículo 18. Coordinación del espacio aéreo."
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title2",
+      "art-2",
+      "Artículo 2. Conductas excluidas del concepto de menor i"
     ]
   ],
   "venideras": [
@@ -71247,6 +71613,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "articulo-primero-modificacion-del-real-decreto-1882-1978-de-",
       "Artículo primero. Modificación del Real Decreto 1882/19"
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title2",
+      "art-9",
+      "Artículo 9. Publicidad de la calificación de las pelícu"
     ]
   ],
   "venteada": [
@@ -72575,6 +72947,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-68",
       "Artículo 68. Modificación de la Ley 22/1973, de 21 de j"
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title4",
+      "art-21",
+      "Artículo 21. Organización de la información sobre Delim"
     ]
   ],
   "veinteava": [
@@ -74461,6 +74839,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title7",
       "art-118",
       "Artículo 118."
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "vendrell": [
@@ -75819,6 +76203,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title7",
       "art-16",
       "Artículo 16. Inserción de comunicación comercial que no"
+    ],
+    [
+      "BOE-A-2007-19968",
+      "title5",
+      "art-12",
+      "Artículo 12. Condiciones básicas de accesibilidad de la"
     ]
   ],
   "ventiladas": [
@@ -77259,6 +77649,22 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-10",
       "Artículo 10. Precios máximos de las viviendas protegida"
+    ]
+  ],
+  "venderselos": [
+    [
+      "BOE-A-2008-3646",
+      "title2",
+      "art-2",
+      "Artículo 2. Conductas excluidas del concepto de menor i"
+    ]
+  ],
+  "vence": [
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-56",
+      "Artículo 56. Forma y contenido de la notificación."
     ]
   ]
 };

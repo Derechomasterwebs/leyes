@@ -2585,6 +2585,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-17",
       "Artículo 17. Empresas de trabajo temporal."
+    ],
+    [
+      "BOE-A-2007-22438",
+      "title1",
+      "art-12",
+      "Artículo 12. Derecho a conocer los orígenes biológicos."
     ]
   ],
   "bilateral": [
@@ -5045,6 +5051,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-13",
       "Artículo 13. Actuaciones de restauración forestal y med"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-73",
+      "Artículo 73. Impuesto sobre Hidrocarburos."
+    ],
+    [
+      "BOE-A-2007-21493",
+      "title2",
+      "art-24",
+      "Artículo 24. Energías renovables."
     ]
   ],
   "biologica": [
@@ -7397,6 +7415,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-31",
       "Artículo 31. Actuación específica de los miembros de la"
+    ],
+    [
+      "BOE-A-2008-2486",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "billete": [
@@ -8451,6 +8475,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title6",
       "art-79",
       "Artículo 79. Adaptación de la Ley del Impuesto sobre el"
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title4",
+      "art-39",
+      "Artículo 39. Infracciones."
     ]
   ],
   "bienal": [
@@ -8897,6 +8927,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-18",
       "Artículo 18. Obligaciones del titular de la instalación"
+    ],
+    [
+      "BOE-A-2008-517",
+      "title1",
+      "art-4",
+      "Artículo 4. Periodicidad."
+    ],
+    [
+      "BOE-A-2007-21493",
+      "title2",
+      "art-15",
+      "Artículo 15. Seguimiento externo."
     ]
   ],
   "biblioteca": [
@@ -11789,6 +11831,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-46",
       "Artículo 46. Régimen de sustitución de los cargos direc"
+    ],
+    [
+      "BOE-A-2008-2",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones del Consejo de Cooperación Biblio"
     ]
   ],
   "bibliografico": [
@@ -12007,6 +12055,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-3",
       "Artículo 3. Requisitos generales de instalaciones de lo"
+    ],
+    [
+      "BOE-A-2008-1",
+      "title1",
+      "art-3",
+      "Artículo 3. Colecciones y accesibilidad a las bibliotec"
     ]
   ],
   "bibliograficos": [
@@ -14103,6 +14157,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-5",
       "Artículo 5. Medidas obligatorias."
+    ],
+    [
+      "BOE-A-2008-2486",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-21493",
+      "title2",
+      "art-19",
+      "Artículo 19. Planificación ambiental."
     ]
   ],
   "bibliografia": [
@@ -14221,6 +14287,102 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-6",
       "Artículo 6. Colaboración entre Administraciones Pública"
+    ],
+    [
+      "BOE-A-2008-1",
+      "title1",
+      "art-4",
+      "Artículo 4. De la Comisión General de Coordinación de B"
+    ],
+    [
+      "BOE-A-2008-1",
+      "title1",
+      "art-9",
+      "Artículo 9. De la secretaría permanente."
+    ],
+    [
+      "BOE-A-2008-2",
+      "title1",
+      "articulo-unico-aprobacion-del-reglamento-del-consejo-de-coop",
+      "Artículo único. Aprobación del Reglamento del Consejo d"
+    ],
+    [
+      "BOE-A-2008-2",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2008-2",
+      "title2",
+      "art-2",
+      "Artículo 2. Composición."
+    ],
+    [
+      "BOE-A-2008-2",
+      "title2",
+      "art-3",
+      "Artículo 3. Nombramiento, renovación y sustitución de l"
+    ],
+    [
+      "BOE-A-2008-2",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones del Consejo de Cooperación Biblio"
+    ],
+    [
+      "BOE-A-2008-2",
+      "title3",
+      "art-5",
+      "Artículo 5. Del Pleno, de la Comisión Permanente y de l"
+    ],
+    [
+      "BOE-A-2008-2",
+      "title3",
+      "art-6",
+      "Artículo 6. Del Presidente del Consejo de Cooperación B"
+    ],
+    [
+      "BOE-A-2008-2",
+      "title3",
+      "art-7",
+      "Artículo 7. Del Vicepresidente."
+    ],
+    [
+      "BOE-A-2008-2",
+      "title3",
+      "art-9",
+      "Artículo 9. De la Comisión Permanente."
+    ],
+    [
+      "BOE-A-2008-2",
+      "title3",
+      "art-11",
+      "Artículo 11. De la secretaría permanente."
+    ],
+    [
+      "BOE-A-2008-2",
+      "title3",
+      "art-12",
+      "Artículo 12. De los derechos y obligaciones de los miem"
+    ],
+    [
+      "BOE-A-2008-2",
+      "title4",
+      "art-13",
+      "Artículo 13. Convocatorias."
+    ],
+    [
+      "BOE-A-2008-2",
+      "title4",
+      "art-14",
+      "Artículo 14. De las sesiones."
+    ],
+    [
+      "BOE-A-2008-2",
+      "title4",
+      "art-16",
+      "Artículo 16. De los medios."
     ]
   ],
   "bibliotecarias": [
@@ -14241,6 +14403,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos del depósito legal."
+    ],
+    [
+      "BOE-A-2008-2",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones del Consejo de Cooperación Biblio"
     ]
   ],
   "bibliograficas": [
@@ -14464,6 +14632,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
     ],
     [
       "BOE-A-2012-8745",
+      "title4",
+      "art-39",
+      "Artículo 39. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-2008-2",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones del Consejo de Cooperación Biblio"
+    ],
+    [
+      "BOE-A-2007-22295",
       "title4",
       "art-39",
       "Artículo 39. Determinación inicial de las pensiones del"
@@ -14885,6 +15065,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2007-21493",
+      "title2",
+      "art-24",
+      "Artículo 24. Energías renovables."
     ]
   ],
   "bioetanol": [
@@ -15339,6 +15525,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-73",
+      "Artículo 73. Impuesto sobre Hidrocarburos."
     ]
   ],
   "biodegradable": [
@@ -15419,6 +15611,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-22-2011-de-28-de-jul",
       "Artículo tercero. Modificación de la Ley 22/2011, de 28"
+    ],
+    [
+      "BOE-A-2008-2486",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-73",
+      "Artículo 73. Impuesto sobre Hidrocarburos."
     ]
   ],
   "biocarburante": [
@@ -15487,6 +15691,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "articulo-sexto-modificacion-de-la-ley-20-1991-de-7-de-junio-",
       "Artículo sexto. Modificación de la Ley 20/1991, de 7 de"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-73",
+      "Artículo 73. Impuesto sobre Hidrocarburos."
     ]
   ],
   "bituminosas": [
@@ -15537,6 +15747,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-general-de-la-ley",
       "Artículo único. Modificación del Reglamento general de "
+    ],
+    [
+      "BOE-A-2008-2486",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "biocombustible": [
@@ -20675,6 +20891,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-8",
       "Artículo 8. Requisitos específicos de la autorización d"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-82",
+      "Artículo 82. Tasa por prestación de servicios y realiza"
     ]
   ],
   "biosimilares": [
@@ -20833,6 +21055,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-750",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
     ]
   ],
   "biometrico": [
@@ -21085,6 +21313,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-29",
       "Artículo 29. Superación de las normas de calidad ambien"
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title5",
+      "art-27",
+      "Artículo 27. Contenido de la Infraestructura Nacional d"
     ]
   ],
   "biera": [
@@ -22211,6 +22445,14 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-10",
       "Artículo 10. Información."
+    ]
+  ],
+  "bioequivalencias": [
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-82",
+      "Artículo 82. Tasa por prestación de servicios y realiza"
     ]
   ]
 };

@@ -31541,6 +31541,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-17",
       "Artículo 17. Indemnización por daños en los bienes en l"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title3",
+      "art-33",
+      "Artículo 33. Retribuciones del personal de la Seguridad"
+    ],
+    [
+      "BOE-A-2007-20785",
+      "title1",
+      "art-8-bis",
+      "Artículo 8 bis. Transporte en vehículo adaptado de arre"
     ]
   ],
   "satisfechas": [
@@ -35693,6 +35705,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-38-1992-de-28-de-dic",
       "Artículo tercero. Modificación de la Ley 38/1992, de 28"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title3",
+      "art-25",
+      "Artículo 25. Personal laboral del sector público estata"
     ]
   ],
   "sancionarse": [
@@ -35881,6 +35899,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-9",
       "Artículo 9. Concurso con otros procedimientos."
+    ],
+    [
+      "BOE-A-2008-516",
+      "title1",
+      "art-7",
+      "Artículo 7. Régimen sancionador."
     ]
   ],
   "satisfactoria": [
@@ -37115,6 +37139,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-16",
       "Artículo 16. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2008-5269",
+      "title2",
+      "art-10",
+      "Artículo 10. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title4",
+      "art-40",
+      "Artículo 40. Sanciones."
+    ],
+    [
+      "BOE-A-2007-21091",
+      "title1",
+      "art-5",
+      "Artículo 5. Infracciones y sanciones."
     ]
   ],
   "sancionada": [
@@ -40075,6 +40117,36 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title15",
       "art-529-sexies",
       "Artículo 529 sexies. Presidente del consejo de administ"
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title1",
+      "art-2",
+      "Artículo 2. El Sistema Cartográfico Nacional."
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title3",
+      "art-7",
+      "Artículo 7. Competencias de la Administración General d"
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title3",
+      "art-9",
+      "Artículo 9. Estructura del Plan Cartográfico Nacional."
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title4",
+      "art-17",
+      "Artículo 17. Cartografía inscribible."
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title4",
+      "art-19",
+      "Artículo 19. Efectos de la inscripción."
     ]
   ],
   "satisfacerla": [
@@ -40679,6 +40751,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo tercero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2007-21086",
+      "title3",
+      "art-4",
+      "Artículo 4. Régimen sancionador."
     ]
   ],
   "saldos": [
@@ -44709,6 +44787,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones mínimas de las explotaciones po"
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title2",
+      "art-5",
+      "Artículo 5. Obligaciones derivadas de la puesta en el m"
     ]
   ],
   "sake": [
@@ -46343,6 +46427,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "articulo-unico-valor-unitario-especifico-por-central-a-aplic",
       "Artículo único. Valor unitario específico por central a"
+    ],
+    [
+      "BOE-A-2007-22456",
+      "title1",
+      "articulo-unico-valor-unitario-especifico-por-central-a-aplic",
+      "Artículo único. Valor unitario específico por central a"
     ]
   ],
   "salvoconductos": [
@@ -47223,6 +47313,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-4",
       "Artículo 4. Patronato del Museo Nacional Colegio de San"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title3",
+      "art-35",
+      "Artículo 35. Recompensas, cruces, medallas y pensiones "
     ]
   ],
   "sancionar": [
@@ -48217,6 +48313,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-3",
       "Artículo 3. Características."
+    ],
+    [
+      "BOE-A-2008-5379",
+      "title1",
+      "art-2",
+      "Artículo 2. Descripción de las emisiones primarias."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-81",
+      "Artículo 81. Tasa por prestación de servicios y utiliza"
     ]
   ],
   "sancione": [
@@ -49485,6 +49593,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-8",
       "Artículo 8. La Subdirección General de Relaciones Insti"
+    ],
+    [
+      "BOE-A-2008-2389",
+      "title1",
+      "art-5",
+      "Artículo 5. Competencias."
     ]
   ],
   "salubridad": [
@@ -51121,6 +51235,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito objetivo de aplicación."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-75",
+      "Artículo 75. Cuantificación de la tasa por reserva del "
     ]
   ],
   "saludables": [
@@ -53161,6 +53281,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-202",
       "Artículo 202."
+    ],
+    [
+      "BOE-A-2007-21086",
+      "title2",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 2/1981, de 25 de mar"
     ]
   ],
   "satisficiera": [
@@ -53563,6 +53689,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-25",
       "Artículo 25. Definición de los instrumentos de resoluci"
+    ],
+    [
+      "BOE-A-2007-22438",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios informadores."
     ]
   ],
   "sabores": [
@@ -56743,6 +56875,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-89",
       "Artículo 89. Tasa por prestación de servicios y utiliza"
+    ],
+    [
+      "BOE-A-2008-4483",
+      "title1",
+      "art-2",
+      "Artículo 2. Techo máximo de las ayudas."
     ]
   ],
   "satisfaciendose": [
@@ -57149,6 +57287,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title25",
       "art-706",
       "Artículo 706."
+    ],
+    [
+      "BOE-A-2008-2389",
+      "title5",
+      "art-26",
+      "Artículo 26. Correcciones."
     ]
   ],
   "saladas": [
@@ -58061,6 +58205,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-8",
       "Artículo 8. Bienes inmuebles de características especia"
+    ],
+    [
+      "BOE-A-2008-516",
+      "title1",
+      "art-5",
+      "Artículo 5. Medidas complementarias de protección."
     ]
   ],
   "saciedad": [
@@ -58483,6 +58633,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-20",
       "Artículo 20. Reglas especiales sobre usos y aguas abrig"
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title3",
+      "art-9",
+      "Artículo 9. Obligaciones de los patrones de las embarca"
     ]
   ],
   "salio": [
@@ -59247,6 +59403,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-21493",
+      "title2",
+      "art-25",
+      "Artículo 25. Agua."
     ]
   ],
   "salmueras": [
@@ -60173,6 +60335,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-9",
       "Artículo 9. Requisitos de garantía."
+    ],
+    [
+      "BOE-A-2008-2389",
+      "title5",
+      "art-24",
+      "Artículo 24. Publicación íntegra y en extracto."
     ]
   ],
   "sacado": [

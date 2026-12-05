@@ -12523,6 +12523,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2007-20785",
+      "title1",
+      "art-5",
+      "Artículo 5. Transporte por carretera."
+    ],
+    [
+      "BOE-A-2007-19966",
+      "title1",
+      "art-4",
+      "Artículo 4. Criterios específicos aplicables por microe"
     ]
   ],
   "mientras": [
@@ -22573,6 +22585,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-47",
       "Artículo 47. Operaciones de crédito autorizadas a Organ"
+    ],
+    [
+      "BOE-A-2007-21493",
+      "title2",
+      "art-19",
+      "Artículo 19. Planificación ambiental."
+    ],
+    [
+      "BOE-A-2007-21493",
+      "title2",
+      "art-22",
+      "Artículo 22. Creación y mantenimiento del empleo."
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title6",
+      "art-32",
+      "Artículo 32. Composición del Pleno."
     ]
   ],
   "minerales": [
@@ -24697,6 +24727,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-9",
       "Artículo 9. Informe sobre el grado de cumplimiento de l"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title4",
+      "art-47",
+      "Artículo 47. Reconocimiento de los complementos para la"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title4",
+      "art-48",
+      "Artículo 48. Pensiones del extinguido Seguro Obligatori"
     ]
   ],
   "mineros": [
@@ -25661,6 +25703,30 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2008-2",
+      "title3",
+      "art-5",
+      "Artículo 5. Del Pleno, de la Comisión Permanente y de l"
+    ],
+    [
+      "BOE-A-2008-2",
+      "title3",
+      "art-10",
+      "Artículo 10. De las comisiones técnicas de cooperación."
+    ],
+    [
+      "BOE-A-2008-2",
+      "title4",
+      "art-14",
+      "Artículo 14. De las sesiones."
+    ],
+    [
+      "BOE-A-2007-21493",
+      "title2",
+      "art-22",
+      "Artículo 22. Creación y mantenimiento del empleo."
     ]
   ],
   "mixta": [
@@ -26979,6 +27045,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-27",
       "Artículo 27. La zona de obtención de datos «ante mortem"
+    ],
+    [
+      "BOE-A-2008-2",
+      "title3",
+      "art-9",
+      "Artículo 9. De la Comisión Permanente."
     ]
   ],
   "minoraran": [
@@ -28251,6 +28323,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-16",
       "Artículo 16. Responsabilidades del proveedor designado "
+    ],
+    [
+      "BOE-A-2008-2486",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "minorara": [
@@ -29719,6 +29797,60 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-37",
       "Artículo 37. Operadores exentos de constituir garantía "
+    ],
+    [
+      "BOE-A-2008-2251",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2008-2251",
+      "title2",
+      "art-2",
+      "Artículo 2. Finalidad y carácter singular de las ayudas"
+    ],
+    [
+      "BOE-A-2008-2251",
+      "title2",
+      "art-4",
+      "Artículo 4. Beneficiarios."
+    ],
+    [
+      "BOE-A-2008-2251",
+      "title2",
+      "art-5",
+      "Artículo 5. Financiación."
+    ],
+    [
+      "BOE-A-2008-2251",
+      "title3",
+      "art-7",
+      "Artículo 7. Requisitos."
+    ],
+    [
+      "BOE-A-2008-2251",
+      "title3",
+      "art-9",
+      "Artículo 9. Cuantificación de las ayudas por costes sal"
+    ],
+    [
+      "BOE-A-2008-2251",
+      "title4",
+      "art-12",
+      "Artículo 12. Instrucción de las ayudas."
+    ],
+    [
+      "BOE-A-2008-2251",
+      "title4",
+      "art-13",
+      "Artículo 13. Resolución."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title8",
+      "art-122",
+      "Artículo 122. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "minusvalia": [
@@ -30147,6 +30279,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-8",
       "Artículo 8. Modificación del Reglamento del Impuesto so"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-65",
+      "Artículo 65. Reducción por obtención de rendimientos de"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-66",
+      "Artículo 66. Mínimo personal y familiar."
     ]
   ],
   "minorias": [
@@ -30781,6 +30925,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-4",
       "Artículo 4. Modificación de la Ley 29/2006, de 26 de ju"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title1",
+      "art-14",
+      "Artículo 14. Modificaciones de crédito por reprogramaci"
     ]
   ],
   "milesimas": [
@@ -31247,6 +31397,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "articulo-septimo-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo séptimo. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title4",
+      "art-45",
+      "Artículo 45. Limitación del importe de la revalorizació"
     ]
   ],
   "mineralogia": [
@@ -32969,6 +33125,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-12",
       "Artículo 12. Distribución y comercialización."
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "milesima": [
@@ -35017,6 +35179,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-21",
       "Artículo 21. No discriminación."
+    ],
+    [
+      "BOE-A-2007-22438",
+      "title1",
+      "art-12",
+      "Artículo 12. Derecho a conocer los orígenes biológicos."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title4",
+      "art-48",
+      "Artículo 48. Pensiones del extinguido Seguro Obligatori"
     ]
   ],
   "miras": [
@@ -36549,6 +36723,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-2",
       "Artículo 2. Determinación de los pagos fraccionados a c"
+    ],
+    [
+      "BOE-A-2007-19966",
+      "title1",
+      "art-4",
+      "Artículo 4. Criterios específicos aplicables por microe"
+    ],
+    [
+      "BOE-A-2007-19966",
+      "title1",
+      "art-5",
+      "Artículo 5. Entidades no mercantiles."
     ]
   ],
   "miento": [
@@ -37459,6 +37645,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-5",
       "Artículo 5. Definición y condiciones de aplicación de l"
+    ],
+    [
+      "BOE-A-2007-19966",
+      "title1",
+      "art-4",
+      "Artículo 4. Criterios específicos aplicables por microe"
     ]
   ],
   "minimizacion": [
@@ -38275,6 +38467,42 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de las disposiciones adicional"
+    ],
+    [
+      "BOE-A-2008-2251",
+      "title2",
+      "art-5",
+      "Artículo 5. Financiación."
+    ],
+    [
+      "BOE-A-2008-2251",
+      "title4",
+      "art-12",
+      "Artículo 12. Instrucción de las ayudas."
+    ],
+    [
+      "BOE-A-2008-2251",
+      "title4",
+      "art-13",
+      "Artículo 13. Resolución."
+    ],
+    [
+      "BOE-A-2008-2251",
+      "title5",
+      "art-15",
+      "Artículo 15. Inspección e información."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title8",
+      "art-122",
+      "Artículo 122. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2007-20910",
+      "title1",
+      "art-9",
+      "Artículo 9. Normas de desarrollo y aplicación a Regímen"
     ]
   ],
   "minoritarios": [
@@ -41075,6 +41303,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 35/2006, de 28 de no"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title2",
+      "art-17",
+      "Artículo 17. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-64",
+      "Artículo 64. Coeficientes de actualización del valor de"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-65",
+      "Artículo 65. Reducción por obtención de rendimientos de"
     ]
   ],
   "miercoles": [
@@ -42215,6 +42461,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2008-750",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2008-750",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2008-750",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "mitiguen": [
@@ -42573,6 +42837,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-9",
       "Artículo 9. Mantenimiento de las líneas eléctricas."
+    ],
+    [
+      "BOE-A-2008-750",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "mimeticas": [
@@ -43233,6 +43503,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-2",
       "Artículo 2. Visados obligatorios."
+    ],
+    [
+      "BOE-A-2008-2251",
+      "title3",
+      "art-9",
+      "Artículo 9. Cuantificación de las ayudas por costes sal"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title1",
+      "art-9",
+      "Artículo 9. Créditos vinculantes."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencias específicas en materia de mod"
     ]
   ],
   "mino": [
@@ -43487,6 +43775,36 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-4",
       "Artículo 4. Composición del Pleno."
+    ],
+    [
+      "BOE-A-2008-4728",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Confederación Hidrográfi"
+    ],
+    [
+      "BOE-A-2008-4728",
+      "title1",
+      "art-2",
+      "Artículo 2. Sucesión de la Confederación Hidrográfica d"
+    ],
+    [
+      "BOE-A-2008-4728",
+      "title1",
+      "art-3",
+      "Artículo 3. Afectación de los bienes de dominio público"
+    ],
+    [
+      "BOE-A-2008-4728",
+      "title1",
+      "art-4",
+      "Artículo 4. Estructura orgánica y funciones."
+    ],
+    [
+      "BOE-A-2008-4728",
+      "title1",
+      "art-5",
+      "Artículo 5. Composición de los órganos de gobierno, adm"
     ]
   ],
   "minusvaloren": [
@@ -43547,6 +43865,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-55",
       "Artículo 55. Fondo para la Promoción del Desarrollo (FO"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title5",
+      "art-61",
+      "Artículo 61. Fondo para la concesión de microcréditos p"
     ]
   ],
   "midan": [
@@ -43825,6 +44149,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title8",
       "art-133",
       "Artículo 133. Cotización a derechos pasivos y a las Mut"
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title3",
+      "art-24",
+      "Artículo 24. Criterios generales."
     ]
   ],
   "midad": [
@@ -45341,6 +45671,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-282",
       "Artículo 282."
+    ],
+    [
+      "BOE-A-2008-2251",
+      "title3",
+      "art-10",
+      "Artículo 10. Tope máximo."
     ]
   ],
   "mimbre": [
@@ -45955,6 +46291,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-8",
       "Artículo 8. Indicaciones facultativas para las bebidas "
+    ],
+    [
+      "BOE-A-2007-21916",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "microbios": [
@@ -46061,6 +46403,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title8",
       "art-58",
       "Artículo 58. Cooperación y coordinación con otras autor"
+    ],
+    [
+      "BOE-A-2008-5159",
+      "title3",
+      "art-6",
+      "Artículo 6. Modelo de Red de Referencia."
     ]
   ],
   "mitocondrial": [
@@ -48139,6 +48487,14 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-4",
       "Artículo 4. Prospecciones."
+    ]
+  ],
+  "misionales": [
+    [
+      "BOE-A-2007-22111",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito personal de aplicación."
     ]
   ]
 };

@@ -14805,6 +14805,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
       "Artículo único. Modificación del texto articulado de la"
+    ],
+    [
+      "BOE-A-2007-20910",
+      "title1",
+      "art-1",
+      "Artículo 1. Incapacidad temporal."
     ]
   ],
   "plenamente": [
@@ -17633,6 +17639,30 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-7",
       "Artículo 7. Plan de emergencia para la alimentación ani"
+    ],
+    [
+      "BOE-A-2008-899",
+      "title3",
+      "art-23",
+      "Artículo 23. Procedimiento para el establecimiento de m"
+    ],
+    [
+      "BOE-A-2008-747",
+      "title6",
+      "art-13",
+      "Artículo 13. Procedimiento a seguir para el inicio de l"
+    ],
+    [
+      "BOE-A-2008-747",
+      "title6",
+      "art-14",
+      "Artículo 14. Planteamiento del conflicto por falta de a"
+    ],
+    [
+      "BOE-A-2008-747",
+      "title6",
+      "art-17",
+      "Artículo 17. Resolución."
     ]
   ],
   "plurianuales": [
@@ -19209,6 +19239,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-21",
       "Artículo 21. Determinación de las zonas de escalafón."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title3",
+      "art-23",
+      "Artículo 23. Oferta de empleo público u otro instrument"
     ]
   ],
   "plantee": [
@@ -21001,6 +21037,54 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-2-1979-de-3",
       "Artículo primero. Modificación de la Ley Orgánica 2/197"
+    ],
+    [
+      "BOE-A-2008-747",
+      "title6",
+      "art-9",
+      "Artículo 9. Iniciación del procedimiento ante la Junta "
+    ],
+    [
+      "BOE-A-2008-747",
+      "title6",
+      "art-10",
+      "Artículo 10. Planteamiento del conflicto por la Adminis"
+    ],
+    [
+      "BOE-A-2008-747",
+      "title6",
+      "art-11",
+      "Artículo 11. Planteamiento del conflicto por las Diputa"
+    ],
+    [
+      "BOE-A-2008-747",
+      "title6",
+      "art-12",
+      "Artículo 12. Planteamiento del conflicto por la Adminis"
+    ],
+    [
+      "BOE-A-2008-747",
+      "title6",
+      "art-13",
+      "Artículo 13. Procedimiento a seguir para el inicio de l"
+    ],
+    [
+      "BOE-A-2008-747",
+      "title6",
+      "art-14",
+      "Artículo 14. Planteamiento del conflicto por falta de a"
+    ],
+    [
+      "BOE-A-2008-747",
+      "title6",
+      "art-15",
+      "Artículo 15. Notificación del planteamiento del conflic"
+    ],
+    [
+      "BOE-A-2008-747",
+      "title6",
+      "art-16",
+      "Artículo 16. Tramitación."
     ]
   ],
   "planteada": [
@@ -24519,6 +24603,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title9",
       "art-45",
       "Artículo 45. Reglamento de régimen interior."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-117",
+      "Artículo 117. Garantía de financiación de los servicios"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-120",
+      "Artículo 120. Dotación Complementaria para la Financiac"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-121",
+      "Artículo 121. Dotación de Compensación de Insularidad."
     ]
   ],
   "plenas": [
@@ -24773,6 +24875,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-2",
       "Artículo 2. Naturaleza del sistema de registros de apoy"
+    ],
+    [
+      "BOE-A-2007-21501",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "pluralismo": [
@@ -28311,6 +28419,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-11",
       "Artículo 11. Admisión de inicio."
+    ],
+    [
+      "BOE-A-2008-747",
+      "title6",
+      "art-13",
+      "Artículo 13. Procedimiento a seguir para el inicio de l"
+    ],
+    [
+      "BOE-A-2008-747",
+      "title6",
+      "art-16",
+      "Artículo 16. Tramitación."
     ]
   ],
   "planos": [
@@ -29729,6 +29849,42 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "articulo-sexto-modificacion-de-la-ley-20-1991-de-7-de-junio-",
       "Artículo sexto. Modificación de la Ley 20/1991, de 7 de"
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title2",
+      "art-5",
+      "Artículo 5. Obligaciones derivadas de la puesta en el m"
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title4",
+      "art-10",
+      "Artículo 10. Recogida de los residuos de pilas y acumul"
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title4",
+      "art-13",
+      "Artículo 13. Medidas de prevención, de mejora del rendi"
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title6",
+      "art-15",
+      "Artículo 15. Objetivos ecológicos de recogida."
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title6",
+      "art-16",
+      "Artículo 16. Marcado e identificación de pilas, acumula"
     ]
   ],
   "plasticos": [
@@ -31335,6 +31491,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-2",
       "Artículo 2. Definición de generador de aerosol."
+    ],
+    [
+      "BOE-A-2008-2486",
+      "title1",
+      "art-5",
+      "Artículo 5. Obligaciones del poseedor de residuos de co"
     ]
   ],
   "plaguicidas": [
@@ -31667,6 +31829,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-5",
       "Artículo 5. Limitaciones de uso de plaguicidas."
+    ],
+    [
+      "BOE-A-2007-21493",
+      "title2",
+      "art-19",
+      "Artículo 19. Planificación ambiental."
     ]
   ],
   "plantacion": [
@@ -34423,6 +34591,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title4",
+      "art-46",
+      "Artículo 46. Reconocimiento de complementos para mínimo"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title4",
+      "art-47",
+      "Artículo 47. Reconocimiento de los complementos para la"
     ]
   ],
   "planchas": [
@@ -35499,6 +35679,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title3",
+      "art-12",
+      "Artículo 12. Producción cartográfica oficial no planifi"
     ]
   ],
   "pluripatologias": [
@@ -38169,6 +38355,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-5",
       "Artículo 5. Formación del profesorado."
+    ],
+    [
+      "BOE-A-2007-20785",
+      "title1",
+      "art-8",
+      "Artículo 8. Transporte en taxi adaptado."
+    ],
+    [
+      "BOE-A-2007-20785",
+      "title1",
+      "art-8-bis",
+      "Artículo 8 bis. Transporte en vehículo adaptado de arre"
     ]
   ],
   "plenario": [
@@ -40067,6 +40265,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del texto refundido de l"
+    ],
+    [
+      "BOE-A-2007-21493",
+      "title2",
+      "art-23",
+      "Artículo 23. Infraestructuras, equipamientos y servicio"
     ]
   ],
   "planificador": [
@@ -41553,6 +41757,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-3",
       "Artículo 3. Naturaleza y régimen del medio marino."
+    ],
+    [
+      "BOE-A-2008-899",
+      "title2",
+      "art-6",
+      "Artículo 6. Integración de la prevención de riesgos lab"
     ]
   ],
   "plurinacionales": [
@@ -41789,6 +41999,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-36",
       "Artículo 36. Objeto de las ayudas."
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title2",
+      "art-4",
+      "Artículo 4. Contenido, elaboración y difusión."
     ]
   ],
   "planificarse": [
@@ -43231,6 +43447,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-23",
       "Artículo 23. Prórroga de los plazos de cumplimiento y e"
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title2",
+      "art-7",
+      "Artículo 7. Informes y propuestas."
+    ],
+    [
+      "BOE-A-2008-747",
+      "title6",
+      "art-13",
+      "Artículo 13. Procedimiento a seguir para el inicio de l"
     ]
   ],
   "platica": [
@@ -44023,6 +44251,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-54-2007-de-28-de-dic",
       "Artículo tercero. Modificación de la Ley 54/2007, de 28"
+    ],
+    [
+      "BOE-A-2007-22438",
+      "title1",
+      "art-7",
+      "Artículo 7. Acreditación, seguimiento y control de los "
     ]
   ],
   "plastificado": [

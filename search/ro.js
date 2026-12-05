@@ -1563,6 +1563,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2008-750",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2008-646",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "rodeado": [
@@ -2949,6 +2961,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-4",
       "Artículo 4. Nombramiento y mandato."
+    ],
+    [
+      "BOE-A-2008-2",
+      "title3",
+      "art-7",
+      "Artículo 7. Del Vicepresidente."
     ]
   ],
   "rotulacion": [
@@ -3539,6 +3557,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-53",
       "Artículo 53. Modificación de la Ley 21/2003, de 7 de ju"
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title2",
+      "art-5",
+      "Artículo 5. Nacionalidad de las obras cinematográficas "
     ]
   ],
   "rogado": [
@@ -4319,6 +4349,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-24",
       "Artículo 24. Modificación de la Ley 39/2003, de 17 de n"
+    ],
+    [
+      "BOE-A-2007-20785",
+      "title1",
+      "art-2",
+      "Artículo 2. Transporte ferroviario."
+    ],
+    [
+      "BOE-A-2007-20785",
+      "title1",
+      "art-7",
+      "Artículo 7. Transporte en ferrocarril metropolitano."
     ]
   ],
   "rodado": [
@@ -4809,6 +4851,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-13",
       "Artículo 13. Modificación de la Ley 21/1992, de 16 de j"
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title2",
+      "art-17",
+      "Artículo 17. Normas generales para Salas «X»."
     ]
   ],
   "rotaciones": [
@@ -6935,6 +6989,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-21",
       "Artículo 21. Otras excepciones para fabricantes, import"
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title2",
+      "art-6",
+      "Artículo 6. Protección del patrimonio cinematográfico y"
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title3",
+      "art-24",
+      "Artículo 24. Criterios generales."
     ]
   ],
   "roce": [
@@ -7809,6 +7875,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-4",
       "Artículo 4. Composición."
+    ],
+    [
+      "BOE-A-2008-747",
+      "title4",
+      "art-7",
+      "Artículo 7. El Secretario de la Junta Arbitral."
     ]
   ],
   "rompehielos": [

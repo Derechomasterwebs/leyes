@@ -17495,6 +17495,18 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title7",
       "art-103",
       "Artículo 103. Compatibilidad de los regímenes de ayuda "
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-75",
+      "Artículo 75. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-81",
+      "Artículo 81. Tasa por prestación de servicios y utiliza"
     ]
   ],
   "uti": [
@@ -17591,6 +17603,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title1",
       "art-1",
       "Artículo 1. Declaración del Corredor de migración de ce"
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title2",
+      "art-4",
+      "Artículo 4. Contenido, elaboración y difusión."
     ]
   ],
   "utillaje": [

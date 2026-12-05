@@ -9105,6 +9105,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title5",
       "art-9",
       "Artículo 9. Obligaciones adicionales de servicio públic"
+    ],
+    [
+      "BOE-A-2008-5379",
+      "title1",
+      "art-2",
+      "Artículo 2. Descripción de las emisiones primarias."
     ]
   ],
   "laborable": [
@@ -12311,6 +12317,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-13",
       "Artículo 13. Información sobre comercialización de los "
+    ],
+    [
+      "BOE-A-2008-899",
+      "title2",
+      "art-15",
+      "Artículo 15. Medidas de protección de la maternidad."
     ]
   ],
   "laser": [
@@ -13713,6 +13725,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-14",
       "Artículo 14. Área de presentación y distancias de separ"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-75",
+      "Artículo 75. Cuantificación de la tasa por reserva del "
     ]
   ],
   "laminados": [
@@ -14335,6 +14353,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title3",
+      "art-9",
+      "Artículo 9. Obligaciones de los patrones de las embarca"
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title3",
+      "art-10",
+      "Artículo 10. Obligaciones de las personas embarcadas."
     ]
   ],
   "largas": [
@@ -14767,6 +14797,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2008-2486",
+      "title1",
+      "art-5",
+      "Artículo 5. Obligaciones del poseedor de residuos de co"
     ]
   ],
   "lacas": [
@@ -16625,6 +16661,36 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title5",
       "art-9",
       "Artículo 9. Obligaciones adicionales de servicio públic"
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title3",
+      "art-22",
+      "Artículo 22. Ayudas para la creación de guiones y al de"
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title3",
+      "art-25",
+      "Artículo 25. Ayudas selectivas para la producción de la"
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title3",
+      "art-26",
+      "Artículo 26. Ayudas generales para la producción de lar"
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title3",
+      "art-29",
+      "Artículo 29. Ayudas para las salas de exhibición cinema"
     ]
   ],
   "lacustres": [
@@ -16817,6 +16883,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title4",
       "art-180",
       "Artículo 180. Destino de los cadáveres."
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title3",
+      "art-9",
+      "Artículo 9. Obligaciones de los patrones de las embarca"
     ]
   ],
   "largados": [
@@ -17357,6 +17429,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-34",
       "Artículo 34. Recompensas, cruces, medallas y pensiones "
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title3",
+      "art-35",
+      "Artículo 35. Recompensas, cruces, medallas y pensiones "
     ]
   ],
   "lactacion": [
@@ -17617,6 +17695,60 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-8",
       "Artículo 8. Contenido de los proyectos."
+    ],
+    [
+      "BOE-A-2008-5269",
+      "title1",
+      "articulo-unico-aprobacion-del-reglamento-y-sus-instrucciones",
+      "Artículo único. Aprobación del Reglamento y sus instruc"
+    ],
+    [
+      "BOE-A-2008-5269",
+      "title2",
+      "art-8",
+      "Artículo 8. Normas de obligado cumplimiento."
+    ],
+    [
+      "BOE-A-2008-5269",
+      "title2",
+      "art-12",
+      "Artículo 12. Equipos y materiales."
+    ],
+    [
+      "BOE-A-2008-5269",
+      "title3",
+      "art-16",
+      "Artículo 16. Capacidad técnica de las empresas de trans"
+    ],
+    [
+      "BOE-A-2008-5269",
+      "title3",
+      "art-17",
+      "Artículo 17. Documentación y puesta en servicio de las "
+    ],
+    [
+      "BOE-A-2008-5269",
+      "title3",
+      "art-18",
+      "Artículo 18. Mantenimiento, verificaciones periódicas e"
+    ],
+    [
+      "BOE-A-2008-5269",
+      "title4",
+      "art-19",
+      "Artículo 19. Empresas instaladoras para líneas de alta "
+    ],
+    [
+      "BOE-A-2008-5269",
+      "title4",
+      "art-20",
+      "Artículo 20. Documentación, puesta en servicio y manten"
+    ],
+    [
+      "BOE-A-2008-5269",
+      "title4",
+      "art-21",
+      "Artículo 21. Inspecciones periódicas de las líneas."
     ]
   ],
   "labajos": [
@@ -18503,6 +18635,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title3",
+      "art-26",
+      "Artículo 26. Ayudas generales para la producción de lar"
     ]
   ],
   "lasanas": [
@@ -19471,6 +19615,14 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ]
+  ],
+  "laboralidad": [
+    [
+      "BOE-A-2008-5159",
+      "title3",
+      "art-8",
+      "Artículo 8. Retribución anual de la actividad de distri"
     ]
   ]
 };

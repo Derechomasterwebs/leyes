@@ -299,6 +299,12 @@ window.BOE_SEARCH_SHARDS["92"] = {
       "title5",
       "art-59",
       "Artículo 59. Adquisición de acciones y participaciones "
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title5",
+      "art-60",
+      "Artículo 60. Fondo de Ayuda al Desarrollo."
     ]
   ],
   "921p": [

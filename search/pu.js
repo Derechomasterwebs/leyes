@@ -21747,6 +21747,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2008-750",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title2",
+      "art-9",
+      "Artículo 9. Publicidad de la calificación de las pelícu"
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title2",
+      "art-18",
+      "Artículo 18. Cuota de pantalla."
     ]
   ],
   "publicara": [
@@ -23705,6 +23723,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-2486",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligaciones del productor de residuos de c"
     ]
   ],
   "publicacion": [
@@ -27723,6 +27747,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title7",
       "art-47",
       "Artículo 47. Derecho a la tutela judicial efectiva y a "
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-54",
+      "Artículo 54. Notificación de concentración económica."
     ]
   ],
   "publicitaria": [
@@ -29109,6 +29139,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-37",
       "Artículo 37. Centro de Integración de Datos."
+    ],
+    [
+      "BOE-A-2008-746",
+      "title1",
+      "art-5",
+      "Artículo 5. Solicitud de acceso y gestión de usuarios."
     ]
   ],
   "puestas": [
@@ -30411,6 +30447,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-15",
       "Artículo 15. Proclamación de candidaturas. Recursos."
+    ],
+    [
+      "BOE-A-2008-5269",
+      "title3",
+      "art-15",
+      "Artículo 15. Especificaciones particulares de las empre"
     ]
   ],
   "publicaciones": [
@@ -35323,6 +35365,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-5",
       "Artículo 5. Delegados de Prevención."
+    ],
+    [
+      "BOE-A-2007-19966",
+      "title1",
+      "art-4",
+      "Artículo 4. Criterios específicos aplicables por microe"
     ]
   ],
   "publicarlas": [
@@ -35585,6 +35633,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-27",
       "Artículo 27. Modificación de la Ley 32/2003, de 3 de no"
+    ],
+    [
+      "BOE-A-2008-899",
+      "title2",
+      "art-6",
+      "Artículo 6. Integración de la prevención de riesgos lab"
     ]
   ],
   "publicarlo": [
@@ -37073,6 +37127,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-33",
       "Artículo 33. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title4",
+      "art-40",
+      "Artículo 40. Determinación inicial y cuantía de las pen"
     ]
   ],
   "publicandolos": [
@@ -38469,6 +38529,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title3",
+      "art-19",
+      "Artículo 19. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-82",
+      "Artículo 82. Tasa por prestación de servicios y realiza"
     ]
   ],
   "puros": [
@@ -39677,6 +39749,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-9",
       "Artículo 9. Los Grupos de trabajo."
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-16",
+      "Artículo 16. Coordinación con los Presidentes de los ór"
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "punible": [
@@ -40431,6 +40515,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-34",
       "Artículo 34. Cesión de muestras biológicas de origen hu"
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito subjetivo de aplicación."
     ]
   ],
   "pudiere": [
@@ -41593,6 +41683,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-16",
       "Artículo 16. Obligaciones de los Académicos Correspondi"
+    ],
+    [
+      "BOE-A-2008-2389",
+      "title1",
+      "art-3",
+      "Artículo 3. Carácter oficial y auténtico."
+    ],
+    [
+      "BOE-A-2008-2389",
+      "title5",
+      "art-21",
+      "Artículo 21. Autenticidad de los documentos."
     ]
   ],
   "pudo": [
@@ -42655,6 +42757,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-6",
       "Artículo 6. Modificación de la Ley 38/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-73",
+      "Artículo 73. Impuesto sobre Hidrocarburos."
     ]
   ],
   "pusiere": [
@@ -42845,6 +42953,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title7",
       "art-104",
       "Artículo 104. Subasta al alza."
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title2",
+      "art-2",
+      "Artículo 2. Conductas excluidas del concepto de menor i"
     ]
   ],
   "punta": [
@@ -43039,6 +43153,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-5379",
+      "title1",
+      "art-2",
+      "Artículo 2. Descripción de las emisiones primarias."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-81",
+      "Artículo 81. Tasa por prestación de servicios y utiliza"
     ]
   ],
   "publiciten": [

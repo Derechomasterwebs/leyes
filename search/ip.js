@@ -831,6 +831,18 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title2",
       "art-10",
       "Artículo 10. Subvenciones para facilitar la movilidad g"
+    ],
+    [
+      "BOE-A-2007-20274",
+      "title1",
+      "art-4",
+      "Artículo 4. Criterios para la concesión de las ayudas."
+    ],
+    [
+      "BOE-A-2007-20274",
+      "title1",
+      "art-6",
+      "Artículo 6. Modalidad y cuantía de la ayuda."
     ]
   ],
   "ipeem": [
@@ -1009,6 +1021,12 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title7",
       "art-103",
       "Artículo 103. Cesión de la recaudación líquida por Impu"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-90",
+      "Artículo 90. Cesión de la recaudación líquida por Impue"
     ]
   ],
   "ipp": [
@@ -1095,6 +1113,12 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title7",
       "art-111",
       "Artículo 111. Cesión de la recaudación líquida por Impu"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-98",
+      "Artículo 98. Cesión de la recaudación líquida por Impue"
     ]
   ],
   "ipsi": [
@@ -1321,6 +1345,22 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title1",
       "articulo-sexto-modificacion-del-real-decreto-1427-1997-de-15",
       "Artículo sexto. Modificación del Real Decreto 1427/1997"
+    ]
+  ],
+  "iprin": [
+    [
+      "BOE-A-2008-5159",
+      "title3",
+      "art-8",
+      "Artículo 8. Retribución anual de la actividad de distri"
+    ]
+  ],
+  "ipcn": [
+    [
+      "BOE-A-2008-5159",
+      "title3",
+      "art-8",
+      "Artículo 8. Retribución anual de la actividad de distri"
     ]
   ]
 };

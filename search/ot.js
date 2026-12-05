@@ -9857,6 +9857,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title6",
       "art-25",
       "Artículo 25. Justificación del cumplimiento."
+    ],
+    [
+      "BOE-A-2007-21916",
+      "title1",
+      "art-13",
+      "Artículo 13. Justificación del cumplimiento y controles"
     ]
   ],
   "otorgaron": [
@@ -10759,6 +10765,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title6",
       "art-61",
       "Artículo 61. Solicitud de suspensión."
+    ],
+    [
+      "BOE-A-2007-21086",
+      "title6",
+      "art-11",
+      "Artículo 11. Modificación de la Ley Hipotecaria de 8 de"
     ]
   ],
   "otorgaran": [
@@ -12839,6 +12851,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title5",
       "art-21",
       "Artículo 21. Cláusula contractual de catalogación."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencias específicas en materia de mod"
     ]
   ],
   "otpce": [

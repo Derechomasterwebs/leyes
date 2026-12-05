@@ -1819,6 +1819,30 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title2",
       "art-10",
       "Artículo 10. Subvenciones para facilitar la movilidad g"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-71",
+      "Artículo 71. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-75",
+      "Artículo 75. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-106",
+      "Artículo 106. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2007-20785",
+      "title1",
+      "art-5",
+      "Artículo 5. Transporte por carretera."
     ]
   ],
   "kilogramo": [
@@ -2601,6 +2625,18 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title4",
       "art-69",
       "Artículo 69. Solicitudes."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-75",
+      "Artículo 75. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2007-20785",
+      "title1",
+      "art-5",
+      "Artículo 5. Transporte por carretera."
     ]
   ],
   "kilotoneladas": [
@@ -2919,6 +2955,14 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title1",
       "art-6",
       "Artículo 6. Etiquetado común."
+    ]
+  ],
+  "kilovoltio": [
+    [
+      "BOE-A-2008-5269",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ]
 };

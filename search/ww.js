@@ -835,6 +835,24 @@ window.BOE_SEARCH_SHARDS["ww"] = {
       "title1",
       "art-3",
       "Artículo 3. Solicitud."
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-23",
+      "Artículo 23. Publicidad."
+    ],
+    [
+      "BOE-A-2008-746",
+      "title1",
+      "art-5",
+      "Artículo 5. Solicitud de acceso y gestión de usuarios."
+    ],
+    [
+      "BOE-A-2007-20274",
+      "title1",
+      "art-8",
+      "Artículo 8. Solicitudes."
     ]
   ],
   "wwwx": [

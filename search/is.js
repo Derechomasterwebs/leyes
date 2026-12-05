@@ -1751,6 +1751,12 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2007-21916",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos."
     ]
   ],
   "isla": [
@@ -3475,6 +3481,12 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title1",
       "art-8",
       "Artículo 8. Información sobre prestación con productos "
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title8",
+      "art-123",
+      "Artículo 123. Cotización a las Mutualidades Generales d"
     ]
   ],
   "isciii": [
@@ -4617,6 +4629,22 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title2",
       "art-6",
       "Artículo 6. Regiones, subregiones y demarcaciones marin"
+    ]
+  ],
+  "isoftalico": [
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-71",
+      "Artículo 71. Impuesto sobre Actividades Económicas."
+    ]
+  ],
+  "isomaltosa": [
+    [
+      "BOE-A-2007-21091",
+      "title1",
+      "art-4",
+      "Artículo 4. Criterios de autenticidad y calidad de los "
     ]
   ]
 };

@@ -1917,6 +1917,12 @@ window.BOE_SEARCH_SHARDS["cn"] = {
       "title6",
       "art-93",
       "Artículo 93. Tasas en materia de Telecomunicaciones."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-75",
+      "Artículo 75. Cuantificación de la tasa por reserva del "
     ]
   ],
   "cni": [
@@ -2971,6 +2977,14 @@ window.BOE_SEARCH_SHARDS["cn"] = {
       "title3",
       "art-13",
       "Artículo 13. Coordinación archivística."
+    ]
+  ],
+  "cncompetencia": [
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-23",
+      "Artículo 23. Publicidad."
     ]
   ]
 };

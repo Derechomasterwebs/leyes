@@ -6059,6 +6059,48 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title5",
       "art-33",
       "Artículo 33. Vida familiar y vida profesional."
+    ],
+    [
+      "BOE-A-2007-22438",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios informadores."
+    ],
+    [
+      "BOE-A-2007-22438",
+      "title1",
+      "art-6",
+      "Artículo 6. La actividad de intermediación en la adopci"
+    ],
+    [
+      "BOE-A-2007-22438",
+      "title1",
+      "art-9",
+      "Artículo 9. Comunicación entre autoridades competentes "
+    ],
+    [
+      "BOE-A-2007-22438",
+      "title1",
+      "art-12",
+      "Artículo 12. Derecho a conocer los orígenes biológicos."
+    ],
+    [
+      "BOE-A-2007-22438",
+      "title1",
+      "art-13",
+      "Artículo 13. Protección de datos de carácter personal."
+    ],
+    [
+      "BOE-A-2007-22438",
+      "title2",
+      "art-25",
+      "Artículo 25. Normas internacionales."
+    ],
+    [
+      "BOE-A-2007-22438",
+      "title2",
+      "art-27",
+      "Artículo 27. Control de la validez de la adopción const"
     ]
   ],
   "nivelacion": [
@@ -6417,6 +6459,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-20-1991-de-7-de-juni",
       "Artículo segundo. Modificación de la Ley 20/1991, de 7 "
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "nif": [
@@ -7283,6 +7331,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title4",
       "art-44",
       "Artículo 44. Fondo de compensación de daños medioambien"
+    ],
+    [
+      "BOE-A-2008-2251",
+      "title4",
+      "art-11",
+      "Artículo 11. Solicitud."
     ]
   ],
   "nie": [
@@ -10907,6 +10961,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificación del Reglamento del Dominio Púb"
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title2",
+      "art-4",
+      "Artículo 4. Contenido, elaboración y difusión."
     ]
   ],
   "nival": [

@@ -8205,6 +8205,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-9",
       "Artículo 9. Secretaría General Técnica de Sanidad, Serv"
+    ],
+    [
+      "BOE-A-2008-5269",
+      "title2",
+      "art-13",
+      "Artículo 13. Proyecto de las líneas."
     ]
   ],
   "anuales": [
@@ -15885,6 +15891,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-44",
       "Artículo 44. Casos en que las Juntas extraordinarias se"
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title5",
+      "art-14",
+      "Artículo 14. Normas específicas de seguridad."
     ]
   ],
   "analizar": [
@@ -18749,6 +18761,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-26",
       "Artículo 26. Aprobación del proyecto de reparación."
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title2",
+      "art-7",
+      "Artículo 7. Informes y propuestas."
     ]
   ],
   "anticipar": [
@@ -19363,6 +19381,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-15",
       "Artículo 15. Tratamiento de los datos objeto de publica"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-109",
+      "Artículo 109. Anticipos a favor de los Ayuntamientos po"
     ]
   ],
   "animales": [
@@ -30571,6 +30595,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-28",
       "Artículo 28. Traslado de talleres."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title1",
+      "art-13",
+      "Artículo 13. Imputaciones de crédito."
     ]
   ],
   "anticipos": [
@@ -33097,6 +33127,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title11",
       "art-371",
       "Artículo 371. Sociedad en liquidación."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title4",
+      "art-45",
+      "Artículo 45. Limitación del importe de la revalorizació"
     ]
   ],
   "anulabilidad": [
@@ -33511,6 +33547,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-6",
       "Artículo 6. Banda de frecuencias de 800 MHz."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-75",
+      "Artículo 75. Cuantificación de la tasa por reserva del "
     ]
   ],
   "anormal": [
@@ -41395,6 +41437,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-59",
       "Artículo 59. Financiación de las actuaciones protegidas"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title4",
+      "art-42",
+      "Artículo 42. Limitación del señalamiento inicial de las"
     ]
   ],
   "antiguo": [
@@ -44267,6 +44315,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "articulo-unico-establecimiento-de-una-modalidad-de-pago-anti",
       "Artículo único. Establecimiento de una modalidad de pag"
+    ],
+    [
+      "BOE-A-2007-21086",
+      "title4",
+      "art-8",
+      "Artículo 8. Compensación por desistimiento."
     ]
   ],
   "analogo": [
@@ -45267,6 +45321,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-5",
       "Artículo 5. Períodos mínimos de cotización."
+    ],
+    [
+      "BOE-A-2008-646",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "anticipado": [
@@ -50379,6 +50439,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-5269",
+      "title2",
+      "art-9",
+      "Artículo 9. Accidentes."
     ]
   ],
   "analizadas": [
@@ -52789,6 +52855,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-15",
       "Artículo 15. Normas de referencia."
+    ],
+    [
+      "BOE-A-2008-5269",
+      "title2",
+      "art-8",
+      "Artículo 8. Normas de obligado cumplimiento."
+    ],
+    [
+      "BOE-A-2008-2",
+      "title3",
+      "art-7",
+      "Artículo 7. Del Vicepresidente."
     ]
   ],
   "anormales": [
@@ -53091,6 +53169,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2008-5269",
+      "title2",
+      "art-5",
+      "Artículo 5. Compatibilidad con otras instalaciones."
     ]
   ],
   "anadirse": [
@@ -53771,6 +53855,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title11",
       "art-38",
       "Artículo 38. Publicidad y promoción de los productos."
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-54",
+      "Artículo 54. Notificación de concentración económica."
     ]
   ],
   "antecedente": [
@@ -54727,6 +54817,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-19",
       "Artículo 19. Determinación del estado básico."
+    ],
+    [
+      "BOE-A-2007-21916",
+      "title1",
+      "art-7",
+      "Artículo 7. Presentación de solicitudes."
     ]
   ],
   "antiguedades": [
@@ -55555,6 +55651,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-8",
       "Artículo 8. Instrucción, resolución y pago."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title3",
+      "art-26",
+      "Artículo 26. Ayudas generales para la producción de lar"
     ]
   ],
   "anticipadas": [
@@ -55839,6 +55941,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-29",
       "Artículo 29. Anticipo de las subvenciones."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title3",
+      "art-26",
+      "Artículo 26. Ayudas generales para la producción de lar"
     ]
   ],
   "anomalo": [
@@ -56143,6 +56251,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-14",
       "Artículo 14. Procedimiento de catalogación de artículos"
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-62",
+      "Artículo 62. Procedimiento en la primera fase."
     ]
   ],
   "anadidos": [
@@ -56887,6 +57001,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-33",
       "Artículo 33. Garantía financiera obligatoria y comunica"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-92",
+      "Artículo 92. Liquidación definitiva."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-93",
+      "Artículo 93. Participación de los municipios en los tri"
     ]
   ],
   "anatomia": [
@@ -57695,6 +57821,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-10",
       "Artículo 10. Subvenciones para facilitar la movilidad g"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-91",
+      "Artículo 91. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-94",
+      "Artículo 94. Entregas a cuenta."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-99",
+      "Artículo 99. Determinación de las entregas a cuenta."
     ]
   ],
   "anadirla": [
@@ -58397,6 +58541,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-6",
       "Artículo 6. Medidas de prevención contra la electrocuci"
+    ],
+    [
+      "BOE-A-2007-19968",
+      "title5",
+      "art-12",
+      "Artículo 12. Condiciones básicas de accesibilidad de la"
     ]
   ],
   "andorra": [
@@ -61565,6 +61715,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title8",
       "art-51",
       "Artículo 51. Requisitos del medicamento objeto de comer"
+    ],
+    [
+      "BOE-A-2007-20785",
+      "title1",
+      "art-9",
+      "Artículo 9. Servicios de transporte especial."
     ]
   ],
   "anteiglesias": [
@@ -61971,6 +62127,30 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-6",
       "Artículo 6. Procedimiento de inclusión en el Registro d"
+    ],
+    [
+      "BOE-A-2008-2251",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2008-2251",
+      "title2",
+      "art-2",
+      "Artículo 2. Finalidad y carácter singular de las ayudas"
+    ],
+    [
+      "BOE-A-2008-2251",
+      "title2",
+      "art-3",
+      "Artículo 3. Límites temporales."
+    ],
+    [
+      "BOE-A-2008-2251",
+      "title3",
+      "art-8",
+      "Artículo 8. Cuantificación de las ayudas de los gastos "
     ]
   ],
   "animacion": [
@@ -62303,6 +62483,48 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-9",
       "Artículo 9. Obligaciones adicionales de servicio públic"
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title2",
+      "art-5",
+      "Artículo 5. Nacionalidad de las obras cinematográficas "
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title2",
+      "art-18",
+      "Artículo 18. Cuota de pantalla."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title3",
+      "art-24",
+      "Artículo 24. Criterios generales."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title3",
+      "art-25",
+      "Artículo 25. Ayudas selectivas para la producción de la"
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title3",
+      "art-32",
+      "Artículo 32. Ayudas para la organización de festivales "
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title3",
+      "art-35",
+      "Artículo 35. Investigación, Desarrollo e Innovación."
     ]
   ],
   "anule": [
@@ -62913,6 +63135,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones de los capitanes marítimos."
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title4",
+      "art-12",
+      "Artículo 12. Obligaciones del coordinador de seguridad "
     ]
   ],
   "ancianidad": [
@@ -63307,6 +63541,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-93",
       "Artículo 93. Tasas en materia de Telecomunicaciones."
+    ],
+    [
+      "BOE-A-2007-21493",
+      "title2",
+      "art-26",
+      "Artículo 26. Tecnologías de la información y la comunic"
     ]
   ],
   "analizando": [
@@ -63711,6 +63951,30 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-10",
       "Artículo 10. La Subdirección General de Estadística e I"
+    ],
+    [
+      "BOE-A-2008-750",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2008-750",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2008-646",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2008-646",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "anticipen": [
@@ -66129,6 +66393,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-6",
       "Artículo 6. Jubilación parcial."
+    ],
+    [
+      "BOE-A-2007-20910",
+      "title1",
+      "art-4",
+      "Artículo 4. Jubilación parcial."
     ]
   ],
   "anexa": [
@@ -66323,6 +66593,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-17",
       "Artículo 17. Ayudas y procedimiento de concesión de la "
+    ],
+    [
+      "BOE-A-2008-747",
+      "title6",
+      "art-16",
+      "Artículo 16. Tramitación."
     ]
   ],
   "anclados": [
@@ -67023,6 +67299,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-26",
       "Artículo 26. Fondo de comercio de consolidación y difer"
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-12",
+      "Artículo 12. Cómputo de los plazos máximos de los proce"
+    ],
+    [
+      "BOE-A-2008-646",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "antieconomicos": [
@@ -67737,6 +68025,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-5",
       "Artículo 5. Limitaciones de uso de plaguicidas."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-106",
+      "Artículo 106. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2007-21091",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la norma."
     ]
   ],
   "analcoholica": [
@@ -67881,6 +68181,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-9",
       "Artículo 9. Etiquetado y publicidad."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-71",
+      "Artículo 71. Impuesto sobre Actividades Económicas."
     ]
   ],
   "anhidrico": [
@@ -68397,6 +68703,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-93",
       "Artículo 93. Tasas en materia de Telecomunicaciones."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-75",
+      "Artículo 75. Cuantificación de la tasa por reserva del "
     ]
   ],
   "anclajes": [
@@ -72245,6 +72557,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-70",
       "Artículo 70. Notificaciones, citaciones, emplazamientos"
+    ],
+    [
+      "BOE-A-2007-20274",
+      "title1",
+      "art-9",
+      "Artículo 9. Instrucción del procedimiento."
     ]
   ],
   "anteponer": [
@@ -73627,6 +73945,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 26/2009, de 23 de di"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title3",
+      "art-32",
+      "Artículo 32. Retribuciones de los miembros de las Carre"
     ]
   ],
   "anodos": [
@@ -73843,6 +74167,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-93",
       "Artículo 93. Tasas en materia de Telecomunicaciones."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-75",
+      "Artículo 75. Cuantificación de la tasa por reserva del "
     ]
   ],
   "antedicha": [
@@ -74007,6 +74337,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title7",
       "art-131",
       "Artículo 131. Fondos de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-119",
+      "Artículo 119. Fondos de Compensación Interterritorial."
     ]
   ],
   "analogias": [
@@ -74693,6 +75029,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-15",
       "Artículo 15. Principios de la acción preventiva."
+    ],
+    [
+      "BOE-A-2008-899",
+      "title2",
+      "art-5",
+      "Artículo 5. Principios de la acción preventiva."
     ]
   ],
   "anunciando": [
@@ -74783,6 +75125,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-9",
       "Artículo 9. Obligaciones adicionales de servicio públic"
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title3",
+      "art-5",
+      "Artículo 5. Clasificación de la cartografía oficial."
     ]
   ],
   "anticipe": [
@@ -77459,6 +77807,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-21",
       "Artículo 21. De las personas sujetas a la jurisdicción "
+    ],
+    [
+      "BOE-A-2008-646",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "antropogenos": [

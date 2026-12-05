@@ -3135,6 +3135,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
       "Artículo único. Modificación del texto articulado de la"
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-63",
+      "Artículo 63. Informe de los reguladores sectoriales."
+    ],
+    [
+      "BOE-A-2008-516",
+      "title1",
+      "art-6",
+      "Artículo 6. Labores de vigilancia, inspección y control"
     ]
   ],
   "legales": [
@@ -12245,6 +12257,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-9",
       "Artículo 9. Inscripciones y marcado."
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title6",
+      "art-16",
+      "Artículo 16. Marcado e identificación de pilas, acumula"
     ]
   ],
   "legitimo": [
@@ -23447,6 +23465,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title8",
       "art-52",
       "Artículo 52. Alcance e interpretación de los derechos y"
+    ],
+    [
+      "BOE-A-2008-2389",
+      "title2",
+      "art-8",
+      "Artículo 8. Contenido de las secciones y suplementos."
+    ],
+    [
+      "BOE-A-2008-2389",
+      "title5",
+      "art-19",
+      "Artículo 19. Facultad de ordenar la inserción."
     ]
   ],
   "legislador": [
@@ -32193,6 +32223,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-26-1988-de-29-de-jul",
       "Artículo segundo. Modificación de la Ley 26/1988, de 29"
+    ],
+    [
+      "BOE-A-2007-21086",
+      "title3",
+      "art-6",
+      "Artículo 6. Régimen de participaciones significativas."
     ]
   ],
   "leyendas": [
@@ -38637,6 +38673,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-18",
       "Artículo 18. Adopción de medidas provisionales."
+    ],
+    [
+      "BOE-A-2008-516",
+      "title1",
+      "art-6",
+      "Artículo 6. Labores de vigilancia, inspección y control"
     ]
   ],
   "legalizada": [
@@ -40033,6 +40075,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-17",
       "Artículo 17. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title2",
+      "art-17",
+      "Artículo 17. Módulo económico de distribución de fondos"
     ]
   ],
   "lechos": [
@@ -40609,6 +40657,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-2",
       "Artículo 2. Visados obligatorios."
+    ],
+    [
+      "BOE-A-2007-22438",
+      "title2",
+      "art-26",
+      "Artículo 26. Requisitos para la validez en España de ad"
+    ],
+    [
+      "BOE-A-2007-22438",
+      "title3",
+      "art-34",
+      "Artículo 34. Efectos legales en España de las decisione"
     ]
   ],
   "leon": [
@@ -43003,6 +43063,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title10",
       "art-55",
       "Artículo 55. La plataforma electrónica de gestión de RA"
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "letonia": [
@@ -44295,6 +44361,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-3",
       "Artículo 3. Dirección General de Desarrollo Rural, Inno"
+    ],
+    [
+      "BOE-A-2007-21493",
+      "title2",
+      "art-20",
+      "Artículo 20. Diversificación Económica."
     ]
   ],
   "legislacio": [

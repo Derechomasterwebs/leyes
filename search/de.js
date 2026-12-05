@@ -4739,6 +4739,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-2",
       "Artículo 2. Sistema de catalogación adoptado."
+    ],
+    [
+      "BOE-A-2008-5159",
+      "title4",
+      "art-9",
+      "Artículo 9. Extensión de las redes de distribución."
     ]
   ],
   "desatraque": [
@@ -4801,6 +4807,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title3",
+      "art-9",
+      "Artículo 9. Obligaciones de los patrones de las embarca"
     ]
   ],
   "desarrollo": [
@@ -22393,6 +22405,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-general-sobre-i",
       "Artículo primero. Modificación del Reglamento general s"
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title3",
+      "art-32",
+      "Artículo 32. Ayudas para la organización de festivales "
     ]
   ],
   "designaran": [
@@ -31185,6 +31203,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-18",
       "Artículo 18. Procedimiento del organismo notificado."
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title4",
+      "art-19",
+      "Artículo 19. Efectos de la inscripción."
     ]
   ],
   "desarrollara": [
@@ -59863,6 +59887,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-39",
+      "Artículo 39. Terminación convencional de los procedimie"
     ]
   ],
   "desarrollar": [
@@ -65881,6 +65911,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-17",
       "Artículo 17. Gestión financiera del Fondo."
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title6",
+      "art-17",
+      "Artículo 17. Extracción de las pilas y acumuladores de "
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title6",
+      "art-19",
+      "Artículo 19. Información a los consumidores."
     ]
   ],
   "determinen": [
@@ -75507,6 +75555,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-10",
       "Artículo 10. Prescripciones generales sobre los represe"
+    ],
+    [
+      "BOE-A-2008-899",
+      "title2",
+      "art-14",
+      "Artículo 14. Vigilancia de la salud."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title3",
+      "art-23",
+      "Artículo 23. Oferta de empleo público u otro instrument"
     ]
   ],
   "derivarse": [
@@ -80051,6 +80111,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-63",
       "Artículo 63. Diferencias de cambio derivadas de partida"
+    ],
+    [
+      "BOE-A-2008-5269",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "determinados": [
@@ -86267,6 +86333,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 30/1992, de 26 de no"
+    ],
+    [
+      "BOE-A-2007-21086",
+      "title2",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 2/1981, de 25 de mar"
     ]
   ],
   "desempeno": [
@@ -93141,6 +93213,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-64",
+      "Artículo 64. Coeficientes de actualización del valor de"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-68",
+      "Artículo 68. Coeficientes de corrección monetaria."
     ]
   ],
   "derivadas": [
@@ -96089,6 +96173,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación del Plan General de Contabilid"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-84",
+      "Artículo 84. Determinación del Fondo Complementario de "
     ]
   ],
   "devengadas": [
@@ -99091,6 +99181,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-37-1992-de-28-de-dic",
       "Artículo primero. Modificación de la Ley 37/1992, de 28"
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title3",
+      "art-9",
+      "Artículo 9. Obligaciones de los patrones de las embarca"
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title3",
+      "art-10",
+      "Artículo 10. Obligaciones de las personas embarcadas."
     ]
   ],
   "deficiente": [
@@ -112309,6 +112411,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-12",
       "Artículo 12. Evaluaciones extraordinarias para determin"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-106",
+      "Artículo 106. Subvenciones a las Entidades locales por "
     ]
   ],
   "destruidos": [
@@ -113573,6 +113681,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-26",
       "Artículo 26. La oficina de recepción de denuncias."
+    ],
+    [
+      "BOE-A-2008-516",
+      "title1",
+      "art-7",
+      "Artículo 7. Régimen sancionador."
     ]
   ],
   "demanda": [
@@ -117641,6 +117755,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-11",
       "Artículo 11. Procedimiento de concesión de las subvenci"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-65",
+      "Artículo 65. Reducción por obtención de rendimientos de"
+    ],
+    [
+      "BOE-A-2007-21493",
+      "title2",
+      "art-22",
+      "Artículo 22. Creación y mantenimiento del empleo."
     ]
   ],
   "desarrollados": [
@@ -124811,6 +124937,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-14",
       "Artículo 14. Inspección de las instalaciones fotovoltai"
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title2",
+      "art-4",
+      "Artículo 4. Prohibiciones."
     ]
   ],
   "desagregados": [
@@ -127669,6 +127801,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-4",
       "Artículo 4. Comunicación de las medidas adoptadas en el"
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-69",
+      "Artículo 69. Presentación de compromisos en primera y e"
     ]
   ],
   "desarrolladas": [
@@ -129613,6 +129751,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificación del Reglamento del Dominio Púb"
+    ],
+    [
+      "BOE-A-2008-2486",
+      "title1",
+      "art-7",
+      "Artículo 7. Obligaciones generales del gestor de residu"
     ]
   ],
   "deficit": [
@@ -141015,6 +141159,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-7",
       "Artículo 7. Inspección y seguimiento a los gestores de "
+    ],
+    [
+      "BOE-A-2008-2486",
+      "title1",
+      "art-7",
+      "Artículo 7. Obligaciones generales del gestor de residu"
     ]
   ],
   "declarada": [
@@ -143301,6 +143451,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-15",
       "Artículo 15. Inicio del procedimiento de certificación."
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title2",
+      "art-5",
+      "Artículo 5. Obligaciones derivadas de la puesta en el m"
     ]
   ],
   "defectuosa": [
@@ -146141,6 +146297,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-12",
       "Artículo 12. Modificación de la Ley 11/1986, de 20 de m"
+    ],
+    [
+      "BOE-A-2007-21091",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la norma."
     ]
   ],
   "depende": [
@@ -153839,6 +154001,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-2",
       "Artículo 2. Naturaleza del sistema de registros de apoy"
+    ],
+    [
+      "BOE-A-2007-21493",
+      "title2",
+      "art-9",
+      "Artículo 9. Zonas rurales."
+    ],
+    [
+      "BOE-A-2007-21493",
+      "title2",
+      "art-19",
+      "Artículo 19. Planificación ambiental."
     ]
   ],
   "despejada": [
@@ -153877,6 +154051,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-12",
       "Artículo 12. Zonas de aterrizaje y despegue."
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title3",
+      "art-9",
+      "Artículo 9. Obligaciones de los patrones de las embarca"
     ]
   ],
   "delimitada": [
@@ -154317,6 +154497,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-52",
       "Artículo 52. Financiación de las actuaciones protegidas"
+    ],
+    [
+      "BOE-A-2007-21493",
+      "title2",
+      "art-33",
+      "Artículo 33. Urbanismo y vivienda."
     ]
   ],
   "desea": [
@@ -157343,6 +157529,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-10",
       "Artículo 10. Acreditación de los centros de reconocimie"
+    ],
+    [
+      "BOE-A-2007-21501",
+      "title1",
+      "art-3",
+      "Artículo 3. Solicitud del ejercicio del derecho de sufr"
+    ],
+    [
+      "BOE-A-2007-20274",
+      "title1",
+      "art-8",
+      "Artículo 8. Solicitudes."
     ]
   ],
   "deshabilitar": [
@@ -163747,6 +163945,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-7",
       "Artículo 7. Criterios objetivos de concesión de las ayu"
+    ],
+    [
+      "BOE-A-2007-21916",
+      "title1",
+      "art-6",
+      "Artículo 6. Criterios objetivos de otorgamiento de la s"
     ]
   ],
   "definen": [
@@ -165407,6 +165611,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-4",
       "Artículo 4. Enseñanzas de posgrado y líneas de investig"
+    ],
+    [
+      "BOE-A-2008-5379",
+      "title1",
+      "art-4",
+      "Artículo 4. Calendario y características de las subasta"
     ]
   ],
   "denominados": [
@@ -172481,6 +172691,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-9",
       "Artículo 9. Iniciación de procedimiento."
+    ],
+    [
+      "BOE-A-2008-2251",
+      "title4",
+      "art-13",
+      "Artículo 13. Resolución."
     ]
   ],
   "desestimada": [
@@ -185043,6 +185259,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-5",
       "Artículo 5. Presidencia y Vicepresidencia."
+    ],
+    [
+      "BOE-A-2008-899",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2008-899",
+      "title2",
+      "art-18",
+      "Artículo 18. Obligaciones del Ministerio de Defensa."
     ]
   ],
   "dedicado": [
@@ -186493,6 +186721,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-8",
       "Artículo 8. La Comisión Permanente."
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title6",
+      "art-37",
+      "Artículo 37. Secretaría Técnica."
     ]
   ],
   "desfavorables": [
@@ -193325,6 +193559,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 26/2009, de 23 de di"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title3",
+      "art-25",
+      "Artículo 25. Personal laboral del sector público estata"
     ]
   ],
   "descanso": [
@@ -198971,6 +199211,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-2",
       "Artículo 2. Supuestos de exclusión."
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-60",
+      "Artículo 60. Tasa por análisis y estudio de las operaci"
     ]
   ],
   "decaigan": [
@@ -200303,6 +200549,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-6",
       "Artículo 6. Modificación de la Ley 20/1991, de 7 de jun"
+    ],
+    [
+      "BOE-A-2007-20910",
+      "title1",
+      "art-8",
+      "Artículo 8. Incapacidad temporal y desempleo."
     ]
   ],
   "desaparezcan": [
@@ -213753,6 +214005,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-8",
       "Artículo 8. Información de carácter general contenida e"
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-26",
+      "Artículo 26. Información reservada."
     ]
   ],
   "decaeran": [
@@ -218991,6 +219249,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title15",
       "art-521",
       "Artículo 521. Participación a distancia."
+    ],
+    [
+      "BOE-A-2008-1180",
+      "title3",
+      "art-22",
+      "Artículo 22. Del funcionamiento del Pleno y las Comisio"
     ]
   ],
   "decline": [
@@ -220779,6 +221043,30 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-5",
       "Artículo 5. Presidencia y Vicepresidencia."
+    ],
+    [
+      "BOE-A-2008-1180",
+      "title2",
+      "art-7",
+      "Artículo 7. Comisión Técnica de Trabajo de Directores G"
+    ],
+    [
+      "BOE-A-2008-1180",
+      "title3",
+      "art-12",
+      "Artículo 12. Del Presidente."
+    ],
+    [
+      "BOE-A-2008-1180",
+      "title3",
+      "art-14",
+      "Artículo 14. De los Vocales."
+    ],
+    [
+      "BOE-A-2008-747",
+      "title4",
+      "art-6",
+      "Artículo 6. Competencias de los árbitros."
     ]
   ],
   "desempenan": [
@@ -221249,6 +221537,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-12",
       "Artículo 12. Fuentes de información y su carácter públi"
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title6",
+      "art-32",
+      "Artículo 32. Composición del Pleno."
     ]
   ],
   "decisorias": [
@@ -226757,6 +227051,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-7",
       "Artículo 7. Departamento de Seguridad."
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito subjetivo de aplicación."
     ]
   ],
   "dependen": [
@@ -236137,6 +236437,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-1",
       "Artículo 1. Financiación del déficit de tarifa."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-109",
+      "Artículo 109. Anticipos a favor de los Ayuntamientos po"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-112",
+      "Artículo 112. Retenciones a practicar a las Entidades l"
     ]
   ],
   "determinarse": [
@@ -237893,6 +238205,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-16",
       "Artículo 16. Desembolso de los fondos."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title5",
+      "art-52",
+      "Artículo 52. Asunción de deuda de Renfe-Operadora y ADI"
     ]
   ],
   "deliberar": [
@@ -238351,6 +238669,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-9",
       "Artículo 9. Funciones de la Comisión Permanente."
+    ],
+    [
+      "BOE-A-2008-1180",
+      "title2",
+      "art-6",
+      "Artículo 6. Funciones."
     ]
   ],
   "decisorio": [
@@ -239617,6 +239941,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-8",
       "Artículo 8. Modificación del Reglamento del Impuesto so"
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title3",
+      "art-30",
+      "Artículo 30. Ayudas para la conservación del patrimonio"
     ]
   ],
   "definida": [
@@ -244745,6 +245075,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-23",
       "Artículo 23. Acreditación de la capacitación."
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title6",
+      "art-15",
+      "Artículo 15. Objetivos ecológicos de recogida."
     ]
   ],
   "degusten": [
@@ -248957,6 +249293,30 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-30",
       "Artículo 30. Denuncia de infracción aeronáutica."
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-25",
+      "Artículo 25. Iniciación del procedimiento."
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-26",
+      "Artículo 26. Información reservada."
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-28",
+      "Artículo 28. Incoación del expediente."
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-29",
+      "Artículo 29. Acumulación, desglose y ampliación de expe"
     ]
   ],
   "deberia": [
@@ -251043,6 +251403,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-13-1982-de-10",
       "Artículo único. Modificación de la Ley Orgánica 13/1982"
+    ],
+    [
+      "BOE-A-2008-1180",
+      "title3",
+      "art-22",
+      "Artículo 22. Del funcionamiento del Pleno y las Comisio"
     ]
   ],
   "defensor": [
@@ -255539,6 +255905,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo tercero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2007-20785",
+      "title1",
+      "art-2",
+      "Artículo 2. Transporte ferroviario."
     ]
   ],
   "demarcaciones": [
@@ -259385,6 +259757,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones mínimas de las explotaciones po"
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-56",
+      "Artículo 56. Forma y contenido de la notificación."
+    ],
+    [
+      "BOE-A-2007-19966",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación del Plan General de Co"
     ]
   ],
   "deslinde": [
@@ -260083,6 +260467,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-67",
       "Artículo 67. Resolución."
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title4",
+      "art-22",
+      "Artículo 22. Procedimiento de inscripción de las Delimi"
     ]
   ],
   "deduzcan": [
@@ -260685,6 +261075,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-organica-6-1985-de-1",
       "Artículo segundo. Modificación de la Ley Orgánica 6/198"
+    ],
+    [
+      "BOE-A-2008-2389",
+      "title5",
+      "art-26",
+      "Artículo 26. Correcciones."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-106",
+      "Artículo 106. Subvenciones a las Entidades locales por "
     ]
   ],
   "democracia": [
@@ -261451,6 +261853,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-6",
       "Artículo 6. Procedimiento administrativo de determinaci"
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-25",
+      "Artículo 25. Iniciación del procedimiento."
     ]
   ],
   "despilfarro": [
@@ -263195,6 +263603,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-14",
       "Artículo 14. Solicitud de la prestación económica por m"
+    ],
+    [
+      "BOE-A-2007-20910",
+      "title1",
+      "art-5",
+      "Artículo 5. Muerte y supervivencia."
+    ],
+    [
+      "BOE-A-2007-20274",
+      "title1",
+      "art-8",
+      "Artículo 8. Solicitudes."
     ]
   ],
   "defensores": [
@@ -264004,6 +264424,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
     ],
     [
       "BOE-A-2008-18993",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2008-750",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2008-646",
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
@@ -265545,6 +265977,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificación del Reglamento del Dominio Púb"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-82",
+      "Artículo 82. Tasa por prestación de servicios y realiza"
     ]
   ],
   "depositados": [
@@ -268345,6 +268789,30 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-13",
       "Artículo 13. Medición del contenido efectivo de los env"
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title4",
+      "art-10",
+      "Artículo 10. Recogida de los residuos de pilas y acumul"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-75",
+      "Artículo 75. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2007-21493",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-21493",
+      "title2",
+      "art-10",
+      "Artículo 10. Delimitación y calificación de zonas rural"
     ]
   ],
   "delegarla": [
@@ -270079,6 +270547,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-5",
       "Artículo 5. Requisitos esenciales."
+    ],
+    [
+      "BOE-A-2008-5159",
+      "title4",
+      "art-9",
+      "Artículo 9. Extensión de las redes de distribución."
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title4",
+      "art-12",
+      "Artículo 12. Tratamiento y reciclaje."
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title6",
+      "art-18",
+      "Artículo 18. Información a las Administraciones pública"
     ]
   ],
   "decimales": [
@@ -270651,6 +271137,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-8",
       "Artículo 8. Modificación del Reglamento del Impuesto so"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-74",
+      "Artículo 74. Tasas."
     ]
   ],
   "demostrable": [
@@ -280091,6 +280583,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title11",
       "art-380",
       "Artículo 380. Separación de los liquidadores."
+    ],
+    [
+      "BOE-A-2008-5269",
+      "title2",
+      "art-14",
+      "Artículo 14. Interrupción y alteración del servicio."
     ]
   ],
   "deducidas": [
@@ -280789,6 +281287,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-93",
+      "Artículo 93. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-111",
+      "Artículo 111. Información a suministrar por las Corpora"
     ]
   ],
   "defina": [
@@ -281385,6 +281895,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-4",
       "Artículo 4. Ámbito territorial de la zona remota y lími"
+    ],
+    [
+      "BOE-A-2008-5269",
+      "title3",
+      "art-17",
+      "Artículo 17. Documentación y puesta en servicio de las "
+    ],
+    [
+      "BOE-A-2008-5269",
+      "title4",
+      "art-20",
+      "Artículo 20. Documentación, puesta en servicio y manten"
+    ],
+    [
+      "BOE-A-2008-746",
+      "title1",
+      "art-3",
+      "Artículo 3. Tipos de información a remitir."
     ]
   ],
   "denegara": [
@@ -282471,6 +282999,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title8",
       "art-260",
       "Artículo 260. Contenido de la memoria."
+    ],
+    [
+      "BOE-A-2008-2486",
+      "title1",
+      "art-14",
+      "Artículo 14. Planificación sobre residuos de construcci"
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title6",
+      "art-18",
+      "Artículo 18. Información a las Administraciones pública"
     ]
   ],
   "dejen": [
@@ -283633,6 +284173,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-12",
       "Artículo 12. Remanentes."
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-60",
+      "Artículo 60. Tasa por análisis y estudio de las operaci"
     ]
   ],
   "destinarlas": [
@@ -283871,6 +284417,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-general-sobre-pro",
       "Artículo único. Modificación del Reglamento general sob"
+    ],
+    [
+      "BOE-A-2007-20910",
+      "title1",
+      "art-5",
+      "Artículo 5. Muerte y supervivencia."
     ]
   ],
   "desviacion": [
@@ -285591,6 +286143,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-tercero-modificacion-del-real-decreto-1955-2000-de-",
       "Artículo tercero. Modificación del Real Decreto 1955/20"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-75",
+      "Artículo 75. Cuantificación de la tasa por reserva del "
     ]
   ],
   "destinaran": [
@@ -287031,6 +287589,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-cuarto-informacion-y-documentacion",
       "Artículo cuarto. Información y documentación."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title1",
+      "art-9",
+      "Artículo 9. Créditos vinculantes."
     ]
   ],
   "detallado": [
@@ -288355,6 +288919,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-11",
       "Artículo 11. Contenido de la solicitud y de la proposic"
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title3",
+      "art-8",
+      "Artículo 8. Obligaciones del coordinador de seguridad."
     ]
   ],
   "desglosados": [
@@ -290697,6 +291267,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-4",
       "Artículo 4. Ámbito."
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title5",
+      "art-26",
+      "Artículo 26. Infraestructura Nacional de Información Ge"
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title5",
+      "art-28",
+      "Artículo 28. Competencias."
     ]
   ],
   "describa": [
@@ -291819,6 +292401,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 35/2006, de 28 de no"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-106",
+      "Artículo 106. Subvenciones a las Entidades locales por "
     ]
   ],
   "desembolsados": [
@@ -292575,6 +293163,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-30",
       "Artículo 30. Denuncia de infracción aeronáutica."
+    ],
+    [
+      "BOE-A-2008-899",
+      "title2",
+      "art-6",
+      "Artículo 6. Integración de la prevención de riesgos lab"
     ]
   ],
   "describen": [
@@ -295171,6 +295765,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-50",
       "Artículo 50. Costes del procedimiento."
+    ],
+    [
+      "BOE-A-2007-20910",
+      "title1",
+      "art-3",
+      "Artículo 3. Jubilación."
     ]
   ],
   "dejando": [
@@ -298349,6 +298949,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-8",
       "Artículo 8. Modificación del Reglamento del Impuesto so"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title4",
+      "art-46",
+      "Artículo 46. Reconocimiento de complementos para mínimo"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title4",
+      "art-47",
+      "Artículo 47. Reconocimiento de los complementos para la"
     ]
   ],
   "desestimado": [
@@ -298923,6 +299535,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-16",
       "Artículo 16. Valoración de documentos de los Archivos J"
+    ],
+    [
+      "BOE-A-2008-1180",
+      "title3",
+      "art-12",
+      "Artículo 12. Del Presidente."
+    ],
+    [
+      "BOE-A-2008-747",
+      "title7",
+      "art-21",
+      "Artículo 21. Extensión de efectos de la resolución firm"
     ]
   ],
   "desestimara": [
@@ -300431,6 +301055,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-3",
       "Artículo 3. Elaboración y composición."
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title5",
+      "art-14",
+      "Artículo 14. Normas específicas de seguridad."
     ]
   ],
   "dedicar": [
@@ -301377,6 +302007,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-8",
       "Artículo 8. Activo del Fondo de Titulización."
+    ],
+    [
+      "BOE-A-2008-5159",
+      "title4",
+      "art-9",
+      "Artículo 9. Extensión de las redes de distribución."
     ]
   ],
   "detallara": [
@@ -302509,6 +303145,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title7",
       "art-109",
       "Artículo 109. Comunicaciones de las comunidades autónom"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-118",
+      "Artículo 118. Transferencias a Comunidades Autónomas co"
     ]
   ],
   "desglosara": [
@@ -304353,6 +304995,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-9",
       "Artículo 9. Aval."
+    ],
+    [
+      "BOE-A-2008-5269",
+      "title4",
+      "art-20",
+      "Artículo 20. Documentación, puesta en servicio y manten"
     ]
   ],
   "decretarse": [
@@ -305235,6 +305883,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-48",
       "Artículo 48. Financiación de las actuaciones protegidas"
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title3",
+      "art-23",
+      "Artículo 23. Oferta de empleo público u otro instrument"
+    ],
+    [
+      "BOE-A-2007-21493",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "descriptivo": [
@@ -309665,6 +310331,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-44",
       "Artículo 44. Fondo de compensación de daños medioambien"
+    ],
+    [
+      "BOE-A-2007-22456",
+      "title1",
+      "articulo-unico-valor-unitario-especifico-por-central-a-aplic",
+      "Artículo único. Valor unitario específico por central a"
     ]
   ],
   "desglosen": [
@@ -311547,6 +312219,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title8",
       "art-260",
       "Artículo 260. Contenido de la memoria."
+    ],
+    [
+      "BOE-A-2008-5159",
+      "title3",
+      "art-6",
+      "Artículo 6. Modelo de Red de Referencia."
+    ],
+    [
+      "BOE-A-2008-5159",
+      "title4",
+      "art-9",
+      "Artículo 9. Extensión de las redes de distribución."
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title5",
+      "art-27",
+      "Artículo 27. Contenido de la Infraestructura Nacional d"
     ]
   ],
   "demande": [
@@ -314545,6 +315235,90 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-6",
       "Artículo 6. Modificación de la Ley 20/1991, de 7 de jun"
+    ],
+    [
+      "BOE-A-2008-2486",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2008-2486",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-2486",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2008-2486",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligaciones del productor de residuos de c"
+    ],
+    [
+      "BOE-A-2008-2486",
+      "title1",
+      "art-5",
+      "Artículo 5. Obligaciones del poseedor de residuos de co"
+    ],
+    [
+      "BOE-A-2008-2486",
+      "title1",
+      "art-6",
+      "Artículo 6. Régimen de control de la producción, posesi"
+    ],
+    [
+      "BOE-A-2008-2486",
+      "title1",
+      "art-7",
+      "Artículo 7. Obligaciones generales del gestor de residu"
+    ],
+    [
+      "BOE-A-2008-2486",
+      "title1",
+      "art-8",
+      "Artículo 8. Actividades de valorización de residuos de "
+    ],
+    [
+      "BOE-A-2008-2486",
+      "title1",
+      "art-9",
+      "Artículo 9. Actividades de valorización de residuos de "
+    ],
+    [
+      "BOE-A-2008-2486",
+      "title1",
+      "art-10",
+      "Artículo 10. Tratamiento de residuos de construcción y "
+    ],
+    [
+      "BOE-A-2008-2486",
+      "title1",
+      "art-11",
+      "Artículo 11. Actividades de eliminación de residuos de "
+    ],
+    [
+      "BOE-A-2008-2486",
+      "title1",
+      "art-12",
+      "Artículo 12. Actividades de recogida, transporte y alma"
+    ],
+    [
+      "BOE-A-2008-2486",
+      "title1",
+      "art-13",
+      "Artículo 13. Utilización de residuos inertes en obras d"
+    ],
+    [
+      "BOE-A-2008-2486",
+      "title1",
+      "art-14",
+      "Artículo 14. Planificación sobre residuos de construcci"
     ]
   ],
   "descompuestos": [
@@ -314743,6 +315517,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificación del Reglamento del Dominio Púb"
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title5",
+      "art-15",
+      "Artículo 15. Disposiciones especiales para las pruebas "
     ]
   ],
   "destrozos": [
@@ -319005,6 +319785,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-6",
       "Artículo 6. Procedimiento de inclusión en el Registro d"
+    ],
+    [
+      "BOE-A-2008-747",
+      "title6",
+      "art-13",
+      "Artículo 13. Procedimiento a seguir para el inicio de l"
     ]
   ],
   "denegarse": [
@@ -319457,6 +320243,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-197",
       "Artículo 197. Derecho de información en la sociedad anó"
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title3",
+      "art-12",
+      "Artículo 12. Producción cartográfica oficial no planifi"
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title5",
+      "art-30",
+      "Artículo 30. Servicios de información geográfica."
     ]
   ],
   "devastacion": [
@@ -320253,6 +321051,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-37",
       "Artículo 37. Fase de evaluación."
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-71",
+      "Artículo 71. Vigilancia de las obligaciones, resolucion"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-112",
+      "Artículo 112. Retenciones a practicar a las Entidades l"
     ]
   ],
   "demolidos": [
@@ -321287,6 +322097,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title7",
       "art-29",
       "Artículo 29. Pagos por derechos de enganche, verificaci"
+    ],
+    [
+      "BOE-A-2008-5159",
+      "title4",
+      "art-9",
+      "Artículo 9. Extensión de las redes de distribución."
+    ],
+    [
+      "BOE-A-2008-5159",
+      "title4",
+      "art-10",
+      "Artículo 10. Retribución por acometidas."
     ]
   ],
   "desviare": [
@@ -322237,6 +323059,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-4",
       "Artículo 4. Objeto de las medidas financieras."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title3",
+      "art-25",
+      "Artículo 25. Personal laboral del sector público estata"
     ]
   ],
   "detalla": [
@@ -322971,6 +323799,48 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-3-2",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-5269",
+      "title3",
+      "art-18",
+      "Artículo 18. Mantenimiento, verificaciones periódicas e"
+    ],
+    [
+      "BOE-A-2008-5269",
+      "title4",
+      "art-20",
+      "Artículo 20. Documentación, puesta en servicio y manten"
+    ],
+    [
+      "BOE-A-2008-5269",
+      "title4",
+      "art-21",
+      "Artículo 21. Inspecciones periódicas de las líneas."
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones de los capitanes marítimos."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title1",
+      "art-2",
+      "Artículo 2. De la aprobación de los estados de gastos e"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title3",
+      "art-32",
+      "Artículo 32. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-75",
+      "Artículo 75. Cuantificación de la tasa por reserva del "
     ]
   ],
   "devengar": [
@@ -323141,6 +324011,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-21",
       "Artículo 21. Cobertura financiera de eventuales desfase"
+    ],
+    [
+      "BOE-A-2008-5159",
+      "title3",
+      "art-5",
+      "Artículo 5. Retribución de la actividad de distribución"
     ]
   ],
   "descontados": [
@@ -324229,6 +325105,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-14",
       "Artículo 14. Acceso a la documentación de los Archivos "
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title3",
+      "art-9",
+      "Artículo 9. Sistema de depósito, devolución y retorno."
     ]
   ],
   "despegue": [
@@ -325457,6 +326339,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-8",
       "Artículo 8. Modificación del Reglamento del Impuesto so"
+    ],
+    [
+      "BOE-A-2007-19966",
+      "title1",
+      "art-4",
+      "Artículo 4. Criterios específicos aplicables por microe"
     ]
   ],
   "depositante": [
@@ -331435,6 +332323,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-decimo-modificacion-de-la-ley-58-2003-de-17-de-dici",
       "Artículo décimo. Modificación de la Ley 58/2003, de 17 "
+    ],
+    [
+      "BOE-A-2007-20910",
+      "title1",
+      "art-3",
+      "Artículo 3. Jubilación."
     ]
   ],
   "debieran": [
@@ -333295,6 +334189,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-1",
       "Artículo 1. Nueva deducción en el Impuesto sobre la Ren"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-112",
+      "Artículo 112. Retenciones a practicar a las Entidades l"
+    ],
+    [
+      "BOE-A-2007-21086",
+      "title6",
+      "art-13",
+      "Artículo 13. Modificación de la Ley 2/1994, de 30 de ma"
     ]
   ],
   "desratizacion": [
@@ -336475,6 +337381,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-decimoquinto-modificacion-del-real-decreto-223-2008",
       "Artículo decimoquinto. Modificación del Real Decreto 22"
+    ],
+    [
+      "BOE-A-2008-2486",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "descuente": [
@@ -336507,6 +337419,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-3",
       "Artículo 3. Beneficiarios."
+    ],
+    [
+      "BOE-A-2007-20910",
+      "title1",
+      "art-8",
+      "Artículo 8. Incapacidad temporal y desempleo."
     ]
   ],
   "destinara": [
@@ -341413,6 +342331,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-48",
       "Artículo 48. Situaciones de pluriactividad."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title3",
+      "art-28",
+      "Artículo 28. Retribuciones de los funcionarios del Esta"
     ]
   ],
   "depender": [
@@ -342766,6 +343690,84 @@ window.BOE_SEARCH_SHARDS["de"] = {
     ],
     [
       "BOE-A-2015-4682",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2008-4482",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2008-4483",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2008-4484",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2008-4485",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2008-4477",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2008-4479",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2008-4480",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2008-4481",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2008-4473",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2008-4474",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2008-4475",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2008-4476",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2008-4478",
       "title1",
       "art-4",
       "Artículo 4. Objetivos."
@@ -345037,6 +346039,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-40",
       "Artículo 40. Resolución de la admisión de inicio por pa"
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title3",
+      "art-8",
+      "Artículo 8. El Plan Cartográfico Nacional."
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title3",
+      "art-11",
+      "Artículo 11. Planes y programas de producción cartográf"
     ]
   ],
   "denegaran": [
@@ -347851,6 +348865,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-54-2007-de-28-de-dic",
       "Artículo tercero. Modificación de la Ley 54/2007, de 28"
+    ],
+    [
+      "BOE-A-2007-22438",
+      "title2",
+      "art-19",
+      "Artículo 19. Capacidad del adoptando y consentimientos "
     ]
   ],
   "denegados": [
@@ -348885,6 +349905,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-30",
       "Artículo 30. Denuncia de infracción aeronáutica."
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-25",
+      "Artículo 25. Iniciación del procedimiento."
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-26",
+      "Artículo 26. Información reservada."
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-27",
+      "Artículo 27. Acuerdo de no incoación y archivo de la de"
     ]
   ],
   "derivacion": [
@@ -350227,6 +351265,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-24-1988-de-28-de-jul",
       "Artículo primero. Modificación de la Ley 24/1988, de 28"
+    ],
+    [
+      "BOE-A-2007-20910",
+      "title1",
+      "art-4",
+      "Artículo 4. Jubilación parcial."
+    ],
+    [
+      "BOE-A-2007-20910",
+      "title1",
+      "art-9",
+      "Artículo 9. Normas de desarrollo y aplicación a Regímen"
     ]
   ],
   "desplazado": [
@@ -350337,6 +351387,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-54-2007-de-28-de-dic",
       "Artículo tercero. Modificación de la Ley 54/2007, de 28"
+    ],
+    [
+      "BOE-A-2007-22438",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación de la ley."
     ]
   ],
   "decadactilar": [
@@ -354567,6 +355623,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-93",
+      "Artículo 93. Participación de los municipios en los tri"
     ]
   ],
   "declinado": [
@@ -355207,6 +356269,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-17",
       "Artículo 17. Vacantes para el ascenso."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-81",
+      "Artículo 81. Tasa por prestación de servicios y utiliza"
     ]
   ],
   "declararan": [
@@ -356271,6 +357339,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-tercero-modificacion-del-real-decreto-1955-2000-de-",
       "Artículo tercero. Modificación del Real Decreto 1955/20"
+    ],
+    [
+      "BOE-A-2008-747",
+      "title6",
+      "art-13",
+      "Artículo 13. Procedimiento a seguir para el inicio de l"
     ]
   ],
   "defraudaciones": [
@@ -357485,6 +358559,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title12",
       "art-62",
       "Artículo 62. Relaciones con los clientes y las clientas"
+    ],
+    [
+      "BOE-A-2008-747",
+      "title6",
+      "art-17",
+      "Artículo 17. Resolución."
     ]
   ],
   "desempenarlas": [
@@ -361063,6 +362143,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-3",
       "Artículo 3. Condiciones generales de aplicación del pea"
+    ],
+    [
+      "BOE-A-2008-2486",
+      "title1",
+      "art-13",
+      "Artículo 13. Utilización de residuos inertes en obras d"
+    ],
+    [
+      "BOE-A-2007-21091",
+      "title1",
+      "art-4",
+      "Artículo 4. Criterios de autenticidad y calidad de los "
     ]
   ],
   "dependiesen": [
@@ -365801,6 +366893,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
       "Artículo único. Modificación del texto articulado de la"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title8",
+      "art-122",
+      "Artículo 122. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "demorarse": [
@@ -367961,6 +369059,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-43",
       "Artículo 43. Consecuencias de la falta de asistencia a "
+    ],
+    [
+      "BOE-A-2008-899",
+      "title2",
+      "art-6",
+      "Artículo 6. Integración de la prevención de riesgos lab"
     ]
   ],
   "destacadas": [
@@ -368163,6 +369267,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación del Reglamento de ejecución de"
+    ],
+    [
+      "BOE-A-2008-5159",
+      "title4",
+      "art-9",
+      "Artículo 9. Extensión de las redes de distribución."
     ]
   ],
   "desfavorecidos": [
@@ -368883,6 +369993,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
       "Artículo único. Modificación del texto articulado de la"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title3",
+      "art-29",
+      "Artículo 29. Retribuciones del personal de las Fuerzas "
     ]
   ],
   "deseado": [
@@ -369883,6 +370999,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-8",
       "Artículo 8. Comité de Evaluación. Informes propuesta de"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-81",
+      "Artículo 81. Tasa por prestación de servicios y utiliza"
     ]
   ],
   "declarante": [
@@ -371443,6 +372565,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-42-1997-de-14-de-nov",
       "Artículo tercero. Modificación de la Ley 42/1997, de 14"
+    ],
+    [
+      "BOE-A-2008-747",
+      "title4",
+      "art-6",
+      "Artículo 6. Competencias de los árbitros."
+    ],
+    [
+      "BOE-A-2008-747",
+      "title4",
+      "art-7",
+      "Artículo 7. El Secretario de la Junta Arbitral."
     ]
   ],
   "descubra": [
@@ -372759,6 +373893,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-3",
       "Artículo 3. Condiciones generales de los demandantes de"
+    ],
+    [
+      "BOE-A-2007-21916",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos."
+    ],
+    [
+      "BOE-A-2007-21916",
+      "title1",
+      "art-7",
+      "Artículo 7. Presentación de solicitudes."
     ]
   ],
   "descendente": [
@@ -373007,6 +374153,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-93",
       "Artículo 93. Tasas en materia de Telecomunicaciones."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-75",
+      "Artículo 75. Cuantificación de la tasa por reserva del "
     ]
   ],
   "desafios": [
@@ -373407,6 +374559,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-93",
       "Artículo 93. Tasas en materia de Telecomunicaciones."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-75",
+      "Artículo 75. Cuantificación de la tasa por reserva del "
     ]
   ],
   "demandan": [
@@ -375505,6 +376663,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-23",
       "Artículo 23. Distribución y venta."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title3",
+      "art-32",
+      "Artículo 32. Ayudas para la organización de festivales "
     ]
   ],
   "deportividad": [
@@ -375979,6 +377143,36 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-17",
       "Artículo 17. El Sistema Cartográfico Nacional."
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title2",
+      "art-4",
+      "Artículo 4. Contenido, elaboración y difusión."
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title4",
+      "art-15",
+      "Artículo 15. El Registro Central de Cartografía."
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title4",
+      "art-20",
+      "Artículo 20. Delimitaciones territoriales."
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title4",
+      "art-21",
+      "Artículo 21. Organización de la información sobre Delim"
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title4",
+      "art-22",
+      "Artículo 22. Procedimiento de inscripción de las Delimi"
     ]
   ],
   "delimite": [
@@ -376355,6 +377549,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-7",
       "Artículo 7. Denuncia."
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-25",
+      "Artículo 25. Iniciación del procedimiento."
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-28",
+      "Artículo 28. Incoación del expediente."
     ]
   ],
   "decoro": [
@@ -376519,6 +377725,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-49",
       "Artículo 49. Presidente."
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title3",
+      "art-9",
+      "Artículo 9. Obligaciones de los patrones de las embarca"
     ]
   ],
   "desatendiendo": [
@@ -377493,6 +378705,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-8",
       "Artículo 8. Contenido de los proyectos."
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title2",
+      "art-6",
+      "Artículo 6. Valoración de las eficiencias económicas."
+    ],
+    [
+      "BOE-A-2008-750",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "decae": [
@@ -379701,6 +380925,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-quinto-modificacion-de-la-ley-1-2005-de-9-de-marzo-",
       "Artículo quinto. Modificación de la Ley 1/2005, de 9 de"
+    ],
+    [
+      "BOE-A-2007-20910",
+      "title1",
+      "art-1",
+      "Artículo 1. Incapacidad temporal."
     ]
   ],
   "deacciones": [
@@ -383205,6 +384435,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-2",
       "Artículo 2. Objeto de las condecoraciones."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title3",
+      "art-28",
+      "Artículo 28. Ayudas para la distribución de películas."
     ]
   ],
   "desalacion": [
@@ -385235,6 +386471,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-19-1994-de-6-de-julio-",
       "Artículo único. Modificación de la Ley 19/1994, de 6 de"
+    ],
+    [
+      "BOE-A-2007-21493",
+      "title2",
+      "art-25",
+      "Artículo 25. Agua."
     ]
   ],
   "desecacion": [
@@ -385365,6 +386607,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-46",
       "Artículo 46. Establecimiento obligatorio del sistema de"
+    ],
+    [
+      "BOE-A-2007-21493",
+      "title2",
+      "art-33",
+      "Artículo 33. Urbanismo y vivienda."
     ]
   ],
   "deteriorar": [
@@ -386803,6 +388051,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-66",
+      "Artículo 66. Mínimo personal y familiar."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title8",
+      "art-122",
+      "Artículo 122. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "desconocian": [
@@ -388673,6 +389933,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-16",
       "Artículo 16. Prestación económica."
+    ],
+    [
+      "BOE-A-2007-20910",
+      "title1",
+      "art-8",
+      "Artículo 8. Incapacidad temporal y desempleo."
     ]
   ],
   "descontandose": [
@@ -389021,6 +390287,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title8",
       "art-263",
       "Artículo 263. Auditor de cuentas."
+    ],
+    [
+      "BOE-A-2007-19966",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación del Plan General de Co"
+    ],
+    [
+      "BOE-A-2007-19966",
+      "title1",
+      "art-4",
+      "Artículo 4. Criterios específicos aplicables por microe"
     ]
   ],
   "desembarco": [
@@ -390523,6 +391801,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-22438",
+      "title1",
+      "art-4",
+      "Artículo 4. Política Exterior."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title4",
+      "art-48",
+      "Artículo 48. Pensiones del extinguido Seguro Obligatori"
     ]
   ],
   "definiendose": [
@@ -391583,6 +392873,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-52",
+      "Artículo 52. Deber de cooperación de los solicitantes d"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title4",
+      "art-46",
+      "Artículo 46. Reconocimiento de complementos para mínimo"
     ]
   ],
   "destilador": [
@@ -392171,6 +393473,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-6",
       "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2008-750",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
     ]
   ],
   "destilado": [
@@ -393015,6 +394323,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-8",
       "Artículo 8. Modificación del Reglamento del Impuesto so"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-74",
+      "Artículo 74. Tasas."
     ]
   ],
   "devolviendo": [
@@ -393879,6 +395193,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-11",
       "Artículo 11. Marcado de conformidad CE."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title4",
+      "art-47",
+      "Artículo 47. Reconocimiento de los complementos para la"
     ]
   ],
   "demostrado": [
@@ -394687,6 +396007,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-30",
       "Artículo 30. Denuncia de infracción aeronáutica."
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-53",
+      "Artículo 53. Mecanismos de coordinación con los órganos"
     ]
   ],
   "denuncie": [
@@ -398051,6 +399377,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-20",
       "Artículo 20. Matrícula."
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title4",
+      "art-11",
+      "Artículo 11. Recogida de los residuos de pilas y acumul"
     ]
   ],
   "desconocer": [
@@ -398805,6 +400137,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2008-750",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "desaloje": [
@@ -399065,6 +400403,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-102",
       "Artículo 102."
+    ],
+    [
+      "BOE-A-2008-646",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "descubrieren": [
@@ -401021,6 +402365,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-72",
       "Artículo 72. Usos prohibidos de estacionamiento, circul"
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-19",
+      "Artículo 19. Vista ante el Consejo de la Comisión Nacio"
     ]
   ],
   "desalojados": [
@@ -401913,6 +403263,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-8",
       "Artículo 8. Criterios específicos aplicables por microe"
+    ],
+    [
+      "BOE-A-2007-19966",
+      "title1",
+      "art-4",
+      "Artículo 4. Criterios específicos aplicables por microe"
     ]
   ],
   "desvios": [
@@ -409127,6 +410483,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-6",
       "Artículo 6. Devolución de pasaportes."
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title4",
+      "art-11",
+      "Artículo 11. Recogida de los residuos de pilas y acumul"
     ]
   ],
   "detectarse": [
@@ -411127,6 +412489,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-10",
       "Artículo 10. Criterios de valoración específicos para l"
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title3",
+      "art-5",
+      "Artículo 5. Clasificación de la cartografía oficial."
     ]
   ],
   "desdoblar": [
@@ -411269,6 +412637,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title7",
       "art-15",
       "Artículo 15. Hora oficial."
+    ],
+    [
+      "BOE-A-2007-21086",
+      "title2",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 2/1981, de 25 de mar"
     ]
   ],
   "desfavorecida": [
@@ -412165,6 +413539,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-13",
       "Artículo 13. Medidas de seguridad y conservación."
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title3",
+      "art-6",
+      "Artículo 6. Sistemas públicos de gestión."
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title6",
+      "art-17",
+      "Artículo 17. Extracción de las pilas y acumuladores de "
     ]
   ],
   "depositarlas": [
@@ -412999,6 +414385,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-76",
       "Artículo 76. Subsanación de deficiencias."
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-39",
+      "Artículo 39. Terminación convencional de los procedimie"
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-59",
+      "Artículo 59. Consulta previa a la notificación."
     ]
   ],
   "destruiran": [
@@ -413477,6 +414875,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-3",
       "Artículo 3. Composición."
+    ],
+    [
+      "BOE-A-2007-21493",
+      "title2",
+      "art-19",
+      "Artículo 19. Planificación ambiental."
     ]
   ],
   "decimosexta": [
@@ -413935,6 +415339,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-7",
       "Artículo 7. Justificación y última remesa de fondos."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title3",
+      "art-23",
+      "Artículo 23. Oferta de empleo público u otro instrument"
+    ],
+    [
+      "BOE-A-2007-20910",
+      "title1",
+      "art-2",
+      "Artículo 2. Incapacidad permanente."
+    ],
+    [
+      "BOE-A-2007-20910",
+      "title1",
+      "art-9",
+      "Artículo 9. Normas de desarrollo y aplicación a Regímen"
     ]
   ],
   "desprecintado": [
@@ -414845,6 +416267,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-9",
       "Artículo 9. Circunscripción electoral."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title3",
+      "art-23",
+      "Artículo 23. Oferta de empleo público u otro instrument"
     ]
   ],
   "desarme": [
@@ -414939,6 +416367,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-5",
       "Artículo 5. Fases preliminares de actuación al tratamie"
+    ],
+    [
+      "BOE-A-2007-22438",
+      "title1",
+      "art-4",
+      "Artículo 4. Política Exterior."
     ]
   ],
   "descentralizar": [
@@ -417245,6 +418679,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-22",
       "Artículo 22. Bases y coordinación de la planificación g"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title3",
+      "art-22",
+      "Artículo 22. Bases y coordinación de la planificación g"
     ]
   ],
   "descargarlo": [
@@ -417807,6 +419247,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-general-sobre-i",
       "Artículo primero. Modificación del Reglamento general s"
+    ],
+    [
+      "BOE-A-2008-899",
+      "title2",
+      "art-15",
+      "Artículo 15. Medidas de protección de la maternidad."
     ]
   ],
   "defraudadas": [
@@ -422509,6 +423955,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-101",
       "Artículo 101."
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title3",
+      "art-9",
+      "Artículo 9. Sistema de depósito, devolución y retorno."
     ]
   ],
   "describiendolos": [
@@ -423011,6 +424463,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-111",
       "Artículo 111."
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-39",
+      "Artículo 39. Terminación convencional de los procedimie"
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-54",
+      "Artículo 54. Notificación de concentración económica."
     ]
   ],
   "deshacerlo": [
@@ -423361,6 +424825,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-81",
+      "Artículo 81. Tasa por prestación de servicios y utiliza"
     ]
   ],
   "densificaciones": [
@@ -424077,6 +425547,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title3",
+      "art-8",
+      "Artículo 8. Obligaciones del coordinador de seguridad."
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title5",
+      "art-16",
+      "Artículo 16. Disposiciones especiales para las regatas "
+    ],
+    [
+      "BOE-A-2007-20785",
+      "title1",
+      "art-3",
+      "Artículo 3. Transporte marítimo."
     ]
   ],
   "desaconseja": [
@@ -424557,6 +426045,84 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-1",
       "Artículo 1. Ámbito geográfico."
+    ],
+    [
+      "BOE-A-2008-4482",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito geográfico."
+    ],
+    [
+      "BOE-A-2008-4483",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito geográfico."
+    ],
+    [
+      "BOE-A-2008-4484",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito geográfico."
+    ],
+    [
+      "BOE-A-2008-4485",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito geográfico."
+    ],
+    [
+      "BOE-A-2008-4477",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito geográfico."
+    ],
+    [
+      "BOE-A-2008-4479",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito geográfico."
+    ],
+    [
+      "BOE-A-2008-4480",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito geográfico."
+    ],
+    [
+      "BOE-A-2008-4481",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito geográfico."
+    ],
+    [
+      "BOE-A-2008-4473",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito geográfico."
+    ],
+    [
+      "BOE-A-2008-4474",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito geográfico."
+    ],
+    [
+      "BOE-A-2008-4475",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito geográfico."
+    ],
+    [
+      "BOE-A-2008-4476",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito geográfico."
+    ],
+    [
+      "BOE-A-2008-4478",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito geográfico."
     ]
   ],
   "desprovisto": [
@@ -424922,6 +426488,30 @@ window.BOE_SEARCH_SHARDS["de"] = {
     ],
     [
       "BOE-A-2008-18993",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2008-750",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2008-750",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2008-750",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2008-750",
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
@@ -426597,6 +428187,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2007-21086",
+      "title6",
+      "art-13",
+      "Artículo 13. Modificación de la Ley 2/1994, de 30 de ma"
     ]
   ],
   "despachante": [
@@ -428519,6 +430115,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-20",
       "Artículo 20. Oferta de Empleo Público, contratos y nomb"
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "despuntes": [
@@ -428663,6 +430265,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-6",
       "Artículo 6. Modificación de la Ley 20/1991, de 7 de jun"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-108",
+      "Artículo 108. Otras subvenciones a las Entidades locale"
     ]
   ],
   "desagregando": [
@@ -429817,6 +431425,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-45",
       "Artículo 45. Objeto del programa."
+    ],
+    [
+      "BOE-A-2008-2486",
+      "title1",
+      "art-13",
+      "Artículo 13. Utilización de residuos inertes en obras d"
     ]
   ],
   "desprendimiento": [
@@ -430891,6 +432505,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "detrayendo": [
@@ -431653,6 +433273,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-3",
       "Artículo 3. Características de los vehículos."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-82",
+      "Artículo 82. Tasa por prestación de servicios y realiza"
     ]
   ],
   "derramamientos": [
@@ -434539,6 +436165,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-47",
       "Artículo 47. Modificación de la Ley 29/2006, de 26 de j"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-82",
+      "Artículo 82. Tasa por prestación de servicios y realiza"
     ]
   ],
   "delas": [
@@ -434781,6 +436413,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-34",
       "Artículo 34. Disposiciones generales y trámites previos"
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-67",
+      "Artículo 67. Vista del expediente y alegaciones."
     ]
   ],
   "desbordamiento": [
@@ -435181,6 +436819,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-7",
       "Artículo 7. Medidas de prevención contra la colisión."
+    ],
+    [
+      "BOE-A-2008-5269",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "destoconado": [
@@ -444883,6 +446527,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title7",
       "art-95",
       "Artículo 95. Participación de las Comunidades Autónomas"
+    ],
+    [
+      "BOE-A-2008-4728",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Confederación Hidrográfi"
     ]
   ],
   "dereto": [
@@ -445659,6 +447309,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-29",
       "Artículo 29. Solicitud de certificados de aeronavegabil"
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "depurada": [
@@ -445953,6 +447609,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-29",
       "Artículo 29. Generación de un estado de conservación su"
+    ],
+    [
+      "BOE-A-2008-2486",
+      "title1",
+      "art-13",
+      "Artículo 13. Utilización de residuos inertes en obras d"
     ]
   ],
   "dedicatoria": [
@@ -446205,6 +447867,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-33",
       "Artículo 33. Propuesta de diligencias."
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-66",
+      "Artículo 66. Solicitud de condición de interesado."
     ]
   ],
   "denegandolo": [
@@ -446617,6 +448285,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-57",
       "Artículo 57. Limitaciones sobre los áridos."
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "deshacerse": [
@@ -448421,6 +450095,38 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-7",
       "Artículo 7. Régimen de funcionamiento."
+    ]
+  ],
+  "descendentemente": [
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-57",
+      "Artículo 57. Formulario abreviado de notificación."
+    ]
+  ],
+  "derrotas": [
+    [
+      "BOE-A-2008-2112",
+      "title5",
+      "art-17",
+      "Artículo 17. Regatas internacionales."
+    ]
+  ],
+  "densamente": [
+    [
+      "BOE-A-2007-21493",
+      "title2",
+      "art-10",
+      "Artículo 10. Delimitación y calificación de zonas rural"
+    ]
+  ],
+  "deslocalizado": [
+    [
+      "BOE-A-2007-21493",
+      "title2",
+      "art-28",
+      "Artículo 28. Educación."
     ]
   ]
 };

@@ -187,6 +187,12 @@ window.BOE_SEARCH_SHARDS["xv"] = {
       "title6",
       "art-82",
       "Artículo 82. Empresas de primera transformación de taba"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title1",
+      "art-15",
+      "Artículo 15. Autorización para adquirir compromisos de "
     ]
   ],
   "xvi": [
@@ -387,6 +393,12 @@ window.BOE_SEARCH_SHARDS["xv"] = {
       "title7",
       "art-101",
       "Artículo 101. Comunicación de no siembra."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title5",
+      "art-51",
+      "Artículo 51. Asunción de deuda del Ente Público Radiote"
     ]
   ],
   "xviii": [
@@ -515,6 +527,12 @@ window.BOE_SEARCH_SHARDS["xv"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines del Museo Nacional de Escultura."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title5",
+      "art-52",
+      "Artículo 52. Asunción de deuda de Renfe-Operadora y ADI"
     ]
   ]
 };

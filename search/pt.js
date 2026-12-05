@@ -47,6 +47,12 @@ window.BOE_SEARCH_SHARDS["pt"] = {
       "title1",
       "art-5",
       "Artículo 5. Informes."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title5",
+      "art-54",
+      "Artículo 54. Importe de los avales del Estado."
     ]
   ],
   "ptp": [

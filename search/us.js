@@ -5047,6 +5047,24 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-43",
       "Artículo 43. Subsidiación de préstamos convenidos a los"
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title4",
+      "art-11",
+      "Artículo 11. Recogida de los residuos de pilas y acumul"
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title6",
+      "art-19",
+      "Artículo 19. Información a los consumidores."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-75",
+      "Artículo 75. Cuantificación de la tasa por reserva del "
     ]
   ],
   "usados": [
@@ -10403,6 +10421,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "usual": [
@@ -11115,6 +11139,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-9",
       "Artículo 9. Sede electrónica."
+    ],
+    [
+      "BOE-A-2008-2389",
+      "title3",
+      "art-10",
+      "Artículo 10. Publicación de la edición electrónica."
     ]
   ],
   "usada": [
@@ -12019,6 +12049,14 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ]
+  ],
+  "usarian": [
+    [
+      "BOE-A-2008-3646",
+      "title2",
+      "art-2",
+      "Artículo 2. Conductas excluidas del concepto de menor i"
     ]
   ]
 };

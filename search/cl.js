@@ -12291,6 +12291,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-17",
       "Artículo 17. Clasificación de las instalaciones de rayo"
+    ],
+    [
+      "BOE-A-2008-5269",
+      "title2",
+      "art-3",
+      "Artículo 3. Tensiones nominales. Categorías de las líne"
     ]
   ],
   "clases": [
@@ -15023,6 +15029,24 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-5",
       "Artículo 5. Cobertura de la responsabilidad civil media"
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title4",
+      "art-11",
+      "Artículo 11. Obligaciones de la entidad organizadora y "
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title4",
+      "art-12",
+      "Artículo 12. Obligaciones del coordinador de seguridad "
     ]
   ],
   "clara": [
@@ -16347,6 +16371,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-8",
       "Artículo 8. Especialidades en la comercialización y rep"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title5",
+      "art-60",
+      "Artículo 60. Fondo de Ayuda al Desarrollo."
     ]
   ],
   "climatica": [
@@ -19095,6 +19125,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-10",
       "Artículo 10. Información."
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title6",
+      "art-17",
+      "Artículo 17. Extracción de las pilas y acumuladores de "
     ]
   ],
   "clasificaciones": [
@@ -19601,6 +19637,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-7",
       "Artículo 7. Registro de explotaciones."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-75",
+      "Artículo 75. Cuantificación de la tasa por reserva del "
     ]
   ],
   "clemencia": [
@@ -19645,6 +19687,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-55",
       "Artículo 55. Decisión de entrega condicionada."
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-46",
+      "Artículo 46. Presentación de las solicitudes de exenció"
     ]
   ],
   "clasificada": [
@@ -20457,6 +20505,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title5",
       "art-14",
       "Artículo 14. Inspección de las instalaciones fotovoltai"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title3",
+      "art-31",
+      "Artículo 31. Retribuciones del personal del Cuerpo Naci"
     ]
   ],
   "clasificado": [
@@ -21639,6 +21693,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-8",
       "Artículo 8. Identificación del agente causante del daño"
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title5",
+      "art-27",
+      "Artículo 27. Contenido de la Infraestructura Nacional d"
     ]
   ],
   "claros": [
@@ -24823,6 +24883,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title8",
       "art-27",
       "Artículo 27. Procedimiento para la autorización de las "
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-82",
+      "Artículo 82. Tasa por prestación de servicios y realiza"
     ]
   ],
   "cliches": [
@@ -26493,6 +26559,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-7",
       "Artículo 7. Elaboración de la evaluación preliminar del"
+    ],
+    [
+      "BOE-A-2008-5269",
+      "title2",
+      "art-13",
+      "Artículo 13. Proyecto de las líneas."
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title5",
+      "art-27",
+      "Artículo 27. Contenido de la Infraestructura Nacional d"
     ]
   ],
   "clientela": [
@@ -28757,6 +28835,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-7",
       "Artículo 7. Retribuciones."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title3",
+      "art-28",
+      "Artículo 28. Retribuciones de los funcionarios del Esta"
     ]
   ],
   "climaticos": [
@@ -30251,6 +30335,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title6",
       "art-93",
       "Artículo 93. Tasas en materia de Telecomunicaciones."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-75",
+      "Artículo 75. Cuantificación de la tasa por reserva del "
     ]
   ],
   "cl2020m": [
@@ -31677,6 +31767,22 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title7",
       "art-108",
       "Artículo 108. Cesión de rendimientos recaudatorios del "
+    ]
+  ],
+  "cl2005m": [
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-87",
+      "Artículo 87. Cesión de rendimientos recaudatorios del I"
+    ]
+  ],
+  "cl2005p": [
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-95",
+      "Artículo 95. Cesión de rendimientos recaudatorios del I"
     ]
   ]
 };

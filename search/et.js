@@ -6385,6 +6385,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-7",
       "Artículo 7. El Pleno."
+    ],
+    [
+      "BOE-A-2007-22438",
+      "title1",
+      "art-4",
+      "Artículo 4. Política Exterior."
     ]
   ],
   "etiquetas": [
@@ -10275,6 +10281,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title6",
       "art-93",
       "Artículo 93. Tasas en materia de Telecomunicaciones."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-75",
+      "Artículo 75. Cuantificación de la tasa por reserva del "
     ]
   ],
   "etologicas": [
@@ -10925,6 +10937,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "articulo-quinto-modificacion-del-real-decreto-ley-9-2014-de-",
       "Artículo quinto. Modificación del Real Decreto-ley 9/20"
+    ],
+    [
+      "BOE-A-2007-20785",
+      "title1",
+      "art-2",
+      "Artículo 2. Transporte ferroviario."
     ]
   ],
   "etiquetadora": [
@@ -10941,6 +10959,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-10-bis",
       "Artículo 10 bis. Filmoteca Española."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title2",
+      "art-6",
+      "Artículo 6. Protección del patrimonio cinematográfico y"
     ]
   ],
   "etiquete": [

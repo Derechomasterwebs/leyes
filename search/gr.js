@@ -5881,6 +5881,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title2",
+      "art-15",
+      "Artículo 15. Normas generales."
     ]
   ],
   "gravemente": [
@@ -10923,6 +10929,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-28",
       "Artículo 28. Vigilantes."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title2",
+      "art-17",
+      "Artículo 17. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2007-20910",
+      "title1",
+      "art-3",
+      "Artículo 3. Jubilación."
+    ],
+    [
+      "BOE-A-2007-20910",
+      "title1",
+      "art-4",
+      "Artículo 4. Jubilación parcial."
     ]
   ],
   "grafica": [
@@ -12033,6 +12057,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-5",
       "Articulo 5. Códigos de Identificación."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title2",
+      "art-15",
+      "Artículo 15. Normas generales."
     ]
   ],
   "grabacion": [
@@ -12863,6 +12893,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-29-1998-de-13-de-jul",
       "Artículo tercero. Modificación de la Ley 29/1998, de 13"
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title2",
+      "art-15",
+      "Artículo 15. Normas generales."
     ]
   ],
   "graduado": [
@@ -15283,6 +15319,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 26/2009, de 23 de di"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title3",
+      "art-29",
+      "Artículo 29. Retribuciones del personal de las Fuerzas "
     ]
   ],
   "gratificaciones": [
@@ -16095,6 +16137,36 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-2",
       "Artículo 2. Créditos de productividad, dedicación espec"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title3",
+      "art-22",
+      "Artículo 22. Bases y coordinación de la planificación g"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title3",
+      "art-28",
+      "Artículo 28. Retribuciones de los funcionarios del Esta"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title3",
+      "art-29",
+      "Artículo 29. Retribuciones del personal de las Fuerzas "
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title3",
+      "art-30",
+      "Artículo 30. Retribuciones del personal del Cuerpo de l"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title3",
+      "art-31",
+      "Artículo 31. Retribuciones del personal del Cuerpo Naci"
     ]
   ],
   "gran": [
@@ -18701,6 +18773,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-14",
       "Artículo 14. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title4",
+      "art-40",
+      "Artículo 40. Sanciones."
     ]
   ],
   "grandes": [
@@ -21521,6 +21599,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-19",
       "Artículo 19. Modificación de la Ley 34/1998, de 7 de oc"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-82",
+      "Artículo 82. Tasa por prestación de servicios y realiza"
     ]
   ],
   "gracia": [
@@ -21993,6 +22077,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-42",
       "Artículo 42. Préstamos convenidos a los adquirentes."
+    ],
+    [
+      "BOE-A-2008-2486",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "gratuitas": [
@@ -22439,6 +22529,30 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-30",
       "Artículo 30. Gratuidad de la donación y utilización de "
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title4",
+      "art-10",
+      "Artículo 10. Recogida de los residuos de pilas y acumul"
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title4",
+      "art-11",
+      "Artículo 11. Recogida de los residuos de pilas y acumul"
+    ],
+    [
+      "BOE-A-2008-2389",
+      "title5",
+      "art-27",
+      "Artículo 27. Inserciones gratuitas y de pago."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title2",
+      "art-15",
+      "Artículo 15. Normas generales."
     ]
   ],
   "graficos": [
@@ -25181,6 +25295,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-6",
       "Artículo 6. Aportación a realizar por los prestadores d"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-75",
+      "Artículo 75. Cuantificación de la tasa por reserva del "
     ]
   ],
   "grasas": [
@@ -27069,6 +27189,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-22",
       "Artículo 22. Principios y requisitos de la prestación d"
+    ],
+    [
+      "BOE-A-2007-21086",
+      "title2",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 2/1981, de 25 de mar"
     ]
   ],
   "granalla": [
@@ -27553,6 +27679,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-67",
+      "Artículo 67. Escalas general y complementaria del Impue"
     ]
   ],
   "grandeza": [
@@ -27699,6 +27831,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-80",
       "Artículo 80. Escala por transmisiones y rehabilitacione"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-72",
+      "Artículo 72. Escala por transmisiones y rehabilitacione"
     ]
   ],
   "gravoso": [
@@ -27927,6 +28065,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title7",
       "art-62",
       "Artículo 62. Descripción de las condecoraciones."
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-46",
+      "Artículo 46. Presentación de las solicitudes de exenció"
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-50",
+      "Artículo 50. Presentación y tramitación de las solicitu"
     ]
   ],
   "graduara": [
@@ -29033,6 +29183,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-80",
       "Artículo 80. Escala por transmisiones y rehabilitacione"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-72",
+      "Artículo 72. Escala por transmisiones y rehabilitacione"
     ]
   ],
   "gravaran": [
@@ -30209,6 +30365,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-7",
       "Artículo 7. Etiquetado específico de los preparados par"
+    ],
+    [
+      "BOE-A-2008-646",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
     ]
   ],
   "grande": [
@@ -30319,6 +30481,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-57",
       "Artículo 57. Disposiciones especiales."
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title6",
+      "art-16",
+      "Artículo 16. Marcado e identificación de pilas, acumula"
     ]
   ],
   "graneles": [
@@ -30641,6 +30809,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-4",
       "Artículo 4. Título de Graduado o Graduada en Diseño y e"
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title6",
+      "art-16",
+      "Artículo 16. Marcado e identificación de pilas, acumula"
+    ],
+    [
+      "BOE-A-2008-2389",
+      "title5",
+      "art-20",
+      "Artículo 20. Remisión de documentos."
     ]
   ],
   "granada": [
@@ -30871,6 +31051,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "articulo-unico-determinacion-del-numero-maximo-de-fiscales-d",
       "Artículo único. Determinación del número máximo de fisc"
+    ],
+    [
+      "BOE-A-2008-4474",
+      "title1",
+      "art-2",
+      "Artículo 2. Techo máximo de las ayudas."
     ]
   ],
   "graciable": [
@@ -32369,6 +32555,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-93",
       "Artículo 93. Tasas en materia de Telecomunicaciones."
+    ],
+    [
+      "BOE-A-2008-747",
+      "title6",
+      "art-15",
+      "Artículo 15. Notificación del planteamiento del conflic"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-75",
+      "Artículo 75. Cuantificación de la tasa por reserva del "
     ]
   ],
   "gradualidad": [
@@ -33177,6 +33375,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-23",
       "Artículo 23. Activos de cobertura admisibles para las c"
+    ],
+    [
+      "BOE-A-2007-21086",
+      "title2",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 2/1981, de 25 de mar"
     ]
   ],
   "gravarlos": [

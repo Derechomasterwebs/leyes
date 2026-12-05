@@ -12763,6 +12763,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-2",
       "Artículo 2. Supresión de la entidad pública empresarial"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title5",
+      "art-52",
+      "Artículo 52. Asunción de deuda de Renfe-Operadora y ADI"
     ]
   ],
   "adecuado": [
@@ -34003,6 +34009,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-9",
       "Artículo 9. Circunscripción electoral."
+    ],
+    [
+      "BOE-A-2008-4728",
+      "title1",
+      "art-4",
+      "Artículo 4. Estructura orgánica y funciones."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title8",
+      "art-122",
+      "Artículo 122. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "adecuacion": [
@@ -37461,6 +37479,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-58",
       "Artículo 58. Actuaciones protegidas."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title2",
+      "art-17",
+      "Artículo 17. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2007-20910",
+      "title1",
+      "art-3",
+      "Artículo 3. Jubilación."
     ]
   ],
   "adoptaran": [
@@ -40667,6 +40697,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-516",
+      "title1",
+      "art-4",
+      "Artículo 4. Medidas generales de protección."
     ]
   ],
   "adicion": [
@@ -41557,6 +41593,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-4",
       "Artículo 4. Prohibiciones y limitaciones generales."
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-57",
+      "Artículo 57. Formulario abreviado de notificación."
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title3",
+      "art-5",
+      "Artículo 5. Clasificación de la cartografía oficial."
     ]
   ],
   "adultos": [
@@ -41793,6 +41841,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-6",
       "Artículo 6. Formadores."
+    ],
+    [
+      "BOE-A-2008-516",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "admisible": [
@@ -43521,6 +43575,36 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-58",
       "Artículo 58. Actuaciones protegidas."
+    ],
+    [
+      "BOE-A-2007-21493",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2007-21493",
+      "title2",
+      "art-24",
+      "Artículo 24. Energías renovables."
+    ],
+    [
+      "BOE-A-2007-20785",
+      "title1",
+      "art-8",
+      "Artículo 8. Transporte en taxi adaptado."
+    ],
+    [
+      "BOE-A-2007-20785",
+      "title1",
+      "art-8-bis",
+      "Artículo 8 bis. Transporte en vehículo adaptado de arre"
+    ],
+    [
+      "BOE-A-2007-19968",
+      "title3",
+      "art-4",
+      "Artículo 4. Condiciones básicas de accesibilidad al ser"
     ]
   ],
   "advertidos": [
@@ -43805,6 +43889,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-16",
       "Artículo 16. Rectificación de errores."
+    ],
+    [
+      "BOE-A-2008-747",
+      "title6",
+      "art-16",
+      "Artículo 16. Tramitación."
     ]
   ],
   "adoptara": [
@@ -48359,6 +48449,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-112",
+      "Artículo 112. Retenciones a practicar a las Entidades l"
     ]
   ],
   "adaptar": [
@@ -51971,6 +52067,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-11",
       "Artículo 11. Información contenida en las inscripciones"
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-57",
+      "Artículo 57. Formulario abreviado de notificación."
+    ],
+    [
+      "BOE-A-2008-2251",
+      "title4",
+      "art-11",
+      "Artículo 11. Solicitud."
+    ],
+    [
+      "BOE-A-2007-22438",
+      "title2",
+      "art-19",
+      "Artículo 19. Capacidad del adoptando y consentimientos "
     ]
   ],
   "adoptandose": [
@@ -52195,6 +52309,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title7",
       "art-123",
       "Artículo 123. Normas de gestión presupuestaria de deter"
+    ],
+    [
+      "BOE-A-2008-899",
+      "title2",
+      "art-16",
+      "Artículo 16. Medidas de protección al personal con insu"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-110",
+      "Artículo 110. Normas de gestión presupuestaria de deter"
     ]
   ],
   "adscritas": [
@@ -53735,6 +53861,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-8",
       "Artículo 8. Actuaciones en caso de incumplimiento. [Ane"
+    ],
+    [
+      "BOE-A-2007-20274",
+      "title1",
+      "art-8",
+      "Artículo 8. Solicitudes."
     ]
   ],
   "admitidos": [
@@ -55213,6 +55345,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "art-9",
       "Artículo 9. Obligaciones adicionales de servicio públic"
+    ],
+    [
+      "BOE-A-2007-20910",
+      "title1",
+      "art-1",
+      "Artículo 1. Incapacidad temporal."
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title4",
+      "art-19",
+      "Artículo 19. Efectos de la inscripción."
     ]
   ],
   "adquiriran": [
@@ -57345,6 +57489,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-6",
       "Artículo 6. Etiquetado común."
+    ],
+    [
+      "BOE-A-2007-21493",
+      "title2",
+      "art-33",
+      "Artículo 33. Urbanismo y vivienda."
+    ],
+    [
+      "BOE-A-2007-20785",
+      "title1",
+      "art-8",
+      "Artículo 8. Transporte en taxi adaptado."
+    ],
+    [
+      "BOE-A-2007-20785",
+      "title1",
+      "art-8-bis",
+      "Artículo 8 bis. Transporte en vehículo adaptado de arre"
     ]
   ],
   "adverso": [
@@ -57901,6 +58063,54 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-14",
       "Artículo 14. Solicitud de la prestación económica por m"
+    ],
+    [
+      "BOE-A-2007-22438",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación de la ley."
+    ],
+    [
+      "BOE-A-2007-22438",
+      "title1",
+      "art-5",
+      "Artículo 5. Intervención de las Entidades Públicas."
+    ],
+    [
+      "BOE-A-2007-22438",
+      "title1",
+      "art-6",
+      "Artículo 6. La actividad de intermediación en la adopci"
+    ],
+    [
+      "BOE-A-2007-22438",
+      "title1",
+      "art-10",
+      "Artículo 10. Idoneidad de los adoptantes."
+    ],
+    [
+      "BOE-A-2007-22438",
+      "title1",
+      "art-11",
+      "Artículo 11. Obligaciones preadoptivas y postadoptivas "
+    ],
+    [
+      "BOE-A-2007-22438",
+      "title2",
+      "art-16",
+      "Artículo 16. Competencia objetiva y territorial del órg"
+    ],
+    [
+      "BOE-A-2007-22438",
+      "title2",
+      "art-26",
+      "Artículo 26. Requisitos para la validez en España de ad"
+    ],
+    [
+      "BOE-A-2007-22438",
+      "title2",
+      "art-29",
+      "Artículo 29. Inscripción de la adopción en el Registro "
     ]
   ],
   "adoptante": [
@@ -58137,6 +58347,42 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-23",
       "Artículo 23. Beneficiarios."
+    ],
+    [
+      "BOE-A-2007-22438",
+      "title2",
+      "art-14",
+      "Artículo 14. Competencia judicial internacional para la"
+    ],
+    [
+      "BOE-A-2007-22438",
+      "title2",
+      "art-15",
+      "Artículo 15. Competencia judicial internacional para la"
+    ],
+    [
+      "BOE-A-2007-22438",
+      "title2",
+      "art-17",
+      "Artículo 17. Competencia de los cónsules en la constitu"
+    ],
+    [
+      "BOE-A-2007-22438",
+      "title2",
+      "art-20",
+      "Artículo 20. Consentimientos, audiencias y autorizacion"
+    ],
+    [
+      "BOE-A-2007-22438",
+      "title2",
+      "art-24",
+      "Artículo 24. Cooperación internacional de autoridades."
+    ],
+    [
+      "BOE-A-2007-22438",
+      "title2",
+      "art-26",
+      "Artículo 26. Requisitos para la validez en España de ad"
     ]
   ],
   "adquirido": [
@@ -64939,6 +65185,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-4",
       "Artículo 4. Participación y representación."
+    ],
+    [
+      "BOE-A-2007-20785",
+      "title1",
+      "art-2",
+      "Artículo 2. Transporte ferroviario."
+    ],
+    [
+      "BOE-A-2007-20785",
+      "title1",
+      "art-5",
+      "Artículo 5. Transporte por carretera."
+    ],
+    [
+      "BOE-A-2007-20785",
+      "title1",
+      "art-6",
+      "Artículo 6. Transporte urbano y suburbano en autobús."
     ]
   ],
   "adaptando": [
@@ -65145,6 +65409,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-53",
       "Artículo 53. Requisitos y contenido de la certificación"
+    ],
+    [
+      "BOE-A-2007-21493",
+      "title2",
+      "art-33",
+      "Artículo 33. Urbanismo y vivienda."
     ]
   ],
   "adaptarlos": [
@@ -67499,6 +67769,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-6",
       "Artículo 6. Modificación de la Ley 20/1991, de 7 de jun"
+    ],
+    [
+      "BOE-A-2008-516",
+      "title1",
+      "art-7",
+      "Artículo 7. Régimen sancionador."
     ]
   ],
   "admitidas": [
@@ -71479,6 +71755,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-2",
       "Artículo 2. Naturaleza y adscripción."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title3",
+      "art-36",
+      "Artículo 36. Otras normas comunes."
     ]
   ],
   "adscribira": [
@@ -72453,6 +72735,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-6",
       "Artículo 6. Adjudicaciones de las obras."
+    ],
+    [
+      "BOE-A-2007-21086",
+      "title6",
+      "art-12",
+      "Artículo 12. Modificación de la Ley 2/1981, de 25 de ma"
     ]
   ],
   "aduana": [
@@ -77221,6 +77509,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-7",
       "Artículo 7. Programa formativo específico para favorece"
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-45",
+      "Artículo 45. Procedimiento de retirada de la exención p"
     ]
   ],
   "adopta": [
@@ -77697,6 +77991,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-2",
+      "title3",
+      "art-10",
+      "Artículo 10. De las comisiones técnicas de cooperación."
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title3",
+      "art-6",
+      "Artículo 6. Competencias de producción cartográfica."
     ]
   ],
   "adjudica": [
@@ -79993,6 +80299,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2008-646",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "advirtiendole": [
@@ -81409,6 +81721,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "articulo-cuarto-modificacion-del-reglamento-sobre-colaboraci",
       "Artículo cuarto. Modificación del Reglamento sobre cola"
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title3",
+      "art-8",
+      "Artículo 8. Sistemas colectivos de responsabilidad ampl"
     ]
   ],
   "adaptara": [
@@ -82125,6 +82443,30 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-15",
       "Artículo 15. Transferencia de documentos judiciales mil"
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title3",
+      "art-8",
+      "Artículo 8. Obligaciones del coordinador de seguridad."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title4",
+      "art-45",
+      "Artículo 45. Limitación del importe de la revalorizació"
+    ],
+    [
+      "BOE-A-2007-20785",
+      "title1",
+      "art-2",
+      "Artículo 2. Transporte ferroviario."
+    ],
+    [
+      "BOE-A-2007-20785",
+      "title1",
+      "art-7",
+      "Artículo 7. Transporte en ferrocarril metropolitano."
     ]
   ],
   "adhieran": [
@@ -82337,6 +82679,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-4",
       "Artículo 4. Condiciones básicas de la aceptación en rea"
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title4",
+      "art-13",
+      "Artículo 13. Medidas de prevención, de mejora del rendi"
     ]
   ],
   "adecue": [
@@ -84889,6 +85237,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-40",
       "Artículo 40. Garantía financiera en caso de pluralidad "
+    ],
+    [
+      "BOE-A-2007-21091",
+      "title1",
+      "art-4",
+      "Artículo 4. Criterios de autenticidad y calidad de los "
     ]
   ],
   "adheridas": [
@@ -90209,6 +90563,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-6",
       "Artículo 6. Procedimiento de inclusión en el Registro d"
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-45",
+      "Artículo 45. Procedimiento de retirada de la exención p"
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title2",
+      "art-15",
+      "Artículo 15. Normas generales."
     ]
   ],
   "adjudicatarias": [
@@ -92777,6 +93143,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-2",
       "Artículo 2. Derechos y obligaciones de los suministrado"
+    ],
+    [
+      "BOE-A-2008-5159",
+      "title2",
+      "art-2",
+      "Artículo 2. Actividad de distribución."
     ]
   ],
   "adjudique": [
@@ -95935,6 +96307,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-27",
       "Artículo 27. Consulta del fichero."
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-13",
+      "Artículo 13. . Facultades de inspección."
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title5",
+      "art-15",
+      "Artículo 15. Disposiciones especiales para las pruebas "
+    ],
+    [
+      "BOE-A-2008-747",
+      "title6",
+      "art-14",
+      "Artículo 14. Planteamiento del conflicto por falta de a"
     ]
   ],
   "adquieran": [
@@ -97257,6 +97647,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-5",
       "Artículo 5. Valoración y selección del trabajo."
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-17",
+      "Artículo 17. Deber de colaboración."
     ]
   ],
   "admisibilidad": [
@@ -98133,6 +98529,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-58",
       "Artículo 58. Actuaciones protegidas."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title3",
+      "art-24",
+      "Artículo 24. Personal del sector público estatal someti"
     ]
   ],
   "advertido": [
@@ -98885,6 +99287,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title10",
       "art-348-bis",
       "Artículo 348 bis. Derecho de separación en caso de falt"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title3",
+      "art-37",
+      "Artículo 37. Requisitos para la determinación o modific"
     ]
   ],
   "adjudicando": [
@@ -99401,6 +99809,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-11",
       "Artículo 11. Del despacho de buques y del régimen sanci"
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title6",
+      "art-19",
+      "Artículo 19. Procedimiento."
     ]
   ],
   "adjudicadoras": [
@@ -100145,6 +100559,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title6",
       "art-91",
       "Artículo 91. Requisitos."
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-57",
+      "Artículo 57. Formulario abreviado de notificación."
     ]
   ],
   "adaptadores": [
@@ -100671,6 +101091,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-8",
       "Artículo 8. Superficies mínima y máxima de las vivienda"
+    ],
+    [
+      "BOE-A-2007-22438",
+      "title2",
+      "art-26",
+      "Artículo 26. Requisitos para la validez en España de ad"
     ]
   ],
   "adorno": [
@@ -100917,6 +101343,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-117",
+      "Artículo 117. Garantía de financiación de los servicios"
     ]
   ],
   "adviertan": [
@@ -102699,6 +103131,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "art-32",
       "Artículo 32. Prohibición del trabajo infantil y protecc"
+    ],
+    [
+      "BOE-A-2007-20785",
+      "title1",
+      "art-2",
+      "Artículo 2. Transporte ferroviario."
     ]
   ],
   "adoptivos": [
@@ -104491,6 +104929,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-5",
       "Artículo 5. Solicitud de recursos del Fondo."
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title3",
+      "art-7",
+      "Artículo 7. Obligaciones de la entidad organizadora."
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title4",
+      "art-11",
+      "Artículo 11. Obligaciones de la entidad organizadora y "
+    ],
+    [
+      "BOE-A-2008-747",
+      "title6",
+      "art-16",
+      "Artículo 16. Tramitación."
     ]
   ],
   "adjuntado": [
@@ -106233,6 +106689,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2008-646",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2007-21493",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "adiciones": [
@@ -108725,6 +109193,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "art-36",
       "Artículo 36. Trámite de audiencia."
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-34",
+      "Artículo 34. Propuesta de resolución e informe."
     ]
   ],
   "adoptasen": [
@@ -109361,6 +109835,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2008-899",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-899",
+      "title2",
+      "art-6",
+      "Artículo 6. Integración de la prevención de riesgos lab"
     ]
   ],
   "aduciendo": [
@@ -109715,6 +110201,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "art-33",
       "Artículo 33. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-42",
+      "Artículo 42. Vigilancia del cumplimiento de las obligac"
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title2",
+      "art-17",
+      "Artículo 17. Normas generales para Salas «X»."
     ]
   ],
   "admisiones": [
@@ -110581,6 +111079,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-24",
       "Artículo 24. Modificación de la Ley 39/2003, de 17 de n"
+    ],
+    [
+      "BOE-A-2007-22438",
+      "title1",
+      "art-7",
+      "Artículo 7. Acreditación, seguimiento y control de los "
     ]
   ],
   "adhiera": [
@@ -113235,6 +113739,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-30",
       "Artículo 30. Prueba."
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-32",
+      "Artículo 32. Actos de investigación, alegaciones y prue"
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-39",
+      "Artículo 39. Terminación convencional de los procedimie"
     ]
   ],
   "adujere": [
@@ -114179,6 +114695,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-14",
       "Artículo 14. Solicitud de la prestación económica por m"
+    ],
+    [
+      "BOE-A-2008-747",
+      "title6",
+      "art-13",
+      "Artículo 13. Procedimiento a seguir para el inicio de l"
     ]
   ],
   "aditivo": [
@@ -115147,6 +115669,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title7",
       "art-212-bis",
       "Artículo 212 bis. Administrador persona jurídica."
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title6",
+      "art-18",
+      "Artículo 18. Información a las Administraciones pública"
     ]
   ],
   "adjudicada": [
@@ -116605,6 +117133,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 26/2009, de 23 de di"
+    ],
+    [
+      "BOE-A-2008-5159",
+      "title4",
+      "art-9",
+      "Artículo 9. Extensión de las redes de distribución."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title3",
+      "art-22",
+      "Artículo 22. Bases y coordinación de la planificación g"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title3",
+      "art-24",
+      "Artículo 24. Personal del sector público estatal someti"
     ]
   ],
   "adaptandolas": [
@@ -118281,6 +118827,48 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-26",
       "Artículo 26. Nacimiento, duración y extinción del derec"
+    ],
+    [
+      "BOE-A-2007-22438",
+      "title1",
+      "art-2",
+      "Artículo 2. Objeto y finalidad de la Ley."
+    ],
+    [
+      "BOE-A-2007-22438",
+      "title1",
+      "art-4",
+      "Artículo 4. Política Exterior."
+    ],
+    [
+      "BOE-A-2007-22438",
+      "title1",
+      "art-6",
+      "Artículo 6. La actividad de intermediación en la adopci"
+    ],
+    [
+      "BOE-A-2007-22438",
+      "title1",
+      "art-7",
+      "Artículo 7. Acreditación, seguimiento y control de los "
+    ],
+    [
+      "BOE-A-2007-22438",
+      "title2",
+      "art-17",
+      "Artículo 17. Competencia de los cónsules en la constitu"
+    ],
+    [
+      "BOE-A-2007-22438",
+      "title2",
+      "art-26",
+      "Artículo 26. Requisitos para la validez en España de ad"
+    ],
+    [
+      "BOE-A-2007-22438",
+      "title2",
+      "art-30",
+      "Artículo 30. Adopción simple o no plena legalmente cons"
     ]
   ],
   "administrada": [
@@ -119979,6 +120567,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-20",
       "Artículo 20. Los equipos actuantes «post mortem»."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title3",
+      "art-28",
+      "Artículo 28. Retribuciones de los funcionarios del Esta"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title3",
+      "art-29",
+      "Artículo 29. Retribuciones del personal de las Fuerzas "
     ]
   ],
   "adoquin": [
@@ -120031,6 +120631,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-2",
       "Artículo 2. Composición."
+    ],
+    [
+      "BOE-A-2008-1180",
+      "title3",
+      "art-9",
+      "Artículo 9. Funciones."
     ]
   ],
   "adic": [
@@ -120251,6 +120857,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-general-sobre-i",
       "Artículo primero. Modificación del Reglamento general s"
+    ],
+    [
+      "BOE-A-2007-21086",
+      "title6",
+      "art-12",
+      "Artículo 12. Modificación de la Ley 2/1981, de 25 de ma"
     ]
   ],
   "admitirlo": [
@@ -120379,6 +120991,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-54-2007-de-28-de-dic",
       "Artículo tercero. Modificación de la Ley 54/2007, de 28"
+    ],
+    [
+      "BOE-A-2007-22438",
+      "title1",
+      "art-4",
+      "Artículo 4. Política Exterior."
     ]
   ],
   "adquirientes": [
@@ -123393,6 +124011,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-54-2007-de-28-de-dic",
       "Artículo tercero. Modificación de la Ley 54/2007, de 28"
+    ],
+    [
+      "BOE-A-2007-22438",
+      "title1",
+      "art-4",
+      "Artículo 4. Política Exterior."
+    ],
+    [
+      "BOE-A-2007-22438",
+      "title1",
+      "art-5",
+      "Artículo 5. Intervención de las Entidades Públicas."
     ]
   ],
   "adoptable": [
@@ -123401,6 +124031,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-54-2007-de-28-de-dic",
       "Artículo tercero. Modificación de la Ley 54/2007, de 28"
+    ],
+    [
+      "BOE-A-2007-22438",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación de la ley."
     ]
   ],
   "adgs": [
@@ -123519,6 +124155,30 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-7",
       "Artículo 7. Ingresos derivados de la actividad."
+    ]
+  ],
+  "adecuase": [
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-59",
+      "Artículo 59. Consulta previa a la notificación."
+    ]
+  ],
+  "adrizada": [
+    [
+      "BOE-A-2008-2112",
+      "title3",
+      "art-9",
+      "Artículo 9. Obligaciones de los patrones de las embarca"
+    ]
+  ],
+  "adoptandos": [
+    [
+      "BOE-A-2007-22438",
+      "title2",
+      "art-19",
+      "Artículo 19. Capacidad del adoptando y consentimientos "
     ]
   ]
 };

@@ -7025,6 +7025,18 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title4",
       "art-14",
       "Artículo 14. Acceso y vinculación a otros estudios."
+    ],
+    [
+      "BOE-A-2008-750",
+      "title4",
+      "art-14",
+      "Artículo 14. Acceso y vinculación a otros estudios."
+    ],
+    [
+      "BOE-A-2008-646",
+      "title4",
+      "art-14",
+      "Artículo 14. Acceso y vinculación con otros estudios."
     ]
   ],
   "ecologia": [
@@ -8493,6 +8505,18 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title3",
       "art-28",
       "Artículo 28. Ejecución del proyecto de reparación."
+    ],
+    [
+      "BOE-A-2007-21493",
+      "title2",
+      "art-16",
+      "Artículo 16. Apoyo a la agricultura territorial."
+    ],
+    [
+      "BOE-A-2007-21493",
+      "title2",
+      "art-19",
+      "Artículo 19. Planificación ambiental."
     ]
   ],
   "ecologicos": [
@@ -10449,6 +10473,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title3",
       "art-29",
       "Artículo 29. Generación de un estado de conservación su"
+    ],
+    [
+      "BOE-A-2007-21493",
+      "title2",
+      "art-22",
+      "Artículo 22. Creación y mantenimiento del empleo."
     ]
   ],
   "economizando": [
@@ -10739,6 +10769,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title4",
       "art-11",
       "Artículo 11. Composición."
+    ],
+    [
+      "BOE-A-2007-21493",
+      "title4",
+      "art-40",
+      "Artículo 40. Mesa de Asociaciones de Desarrollo Rural."
     ]
   ],
   "ecodiseno": [
@@ -12719,6 +12755,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title7",
       "art-100",
       "Artículo 100. Cesión de rendimientos recaudatorios del "
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-87",
+      "Artículo 87. Cesión de rendimientos recaudatorios del I"
     ]
   ],
   "ecivam": [
@@ -12805,6 +12847,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title7",
       "art-101",
       "Artículo 101. Cesión de la recaudación líquida del Impu"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-88",
+      "Artículo 88. Cesión de la recaudación líquida por IVA: "
     ]
   ],
   "eciiee": [
@@ -13149,6 +13197,30 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title7",
       "art-111",
       "Artículo 111. Cesión de la recaudación líquida por Impu"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-89",
+      "Artículo 89. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-90",
+      "Artículo 90. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-97",
+      "Artículo 97. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-98",
+      "Artículo 98. Cesión de la recaudación líquida por Impue"
     ]
   ],
   "ecirpfp": [
@@ -13235,6 +13307,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title7",
       "art-108",
       "Artículo 108. Cesión de rendimientos recaudatorios del "
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-95",
+      "Artículo 95. Cesión de rendimientos recaudatorios del I"
     ]
   ],
   "ecivap": [
@@ -13321,6 +13399,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title7",
       "art-109",
       "Artículo 109. Cesión de la recaudación líquida del Impu"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-96",
+      "Artículo 96. Cesión de la recaudación líquida por IVA: "
     ]
   ],
   "ecd": [
@@ -13509,6 +13593,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-4",
       "Artículo 4. Evaluación de peligros de accidente grave p"
+    ],
+    [
+      "BOE-A-2008-2486",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "ecm": [

@@ -541,6 +541,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-43",
       "Artículo 43. Pruebas a realizar."
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title3",
+      "art-10",
+      "Artículo 10. Obligaciones de las personas embarcadas."
     ]
   ],
   "psicologicos": [
@@ -2713,6 +2719,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title5",
       "art-28",
       "Artículo 28. Funciones de las Oficinas de Asistencia a "
+    ],
+    [
+      "BOE-A-2007-22438",
+      "title1",
+      "art-10",
+      "Artículo 10. Idoneidad de los adoptantes."
     ]
   ],
   "psiquicas": [
@@ -4919,6 +4931,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title7",
       "art-114",
       "Artículo 114. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-101",
+      "Artículo 101. Determinación de las entregas a cuenta."
     ]
   ],
   "psicosocial": [
@@ -5053,6 +5071,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-12",
       "Artículo 12. Contratos formativos."
+    ],
+    [
+      "BOE-A-2007-22438",
+      "title1",
+      "art-5",
+      "Artículo 5. Intervención de las Entidades Públicas."
+    ],
+    [
+      "BOE-A-2007-22438",
+      "title1",
+      "art-10",
+      "Artículo 10. Idoneidad de los adoptantes."
     ]
   ],
   "psicofisico": [

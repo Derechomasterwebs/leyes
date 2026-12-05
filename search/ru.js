@@ -367,6 +367,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title2",
       "art-18",
       "Artículo 18. Actividades subvencionables."
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title3",
+      "art-8",
+      "Artículo 8. Sistemas colectivos de responsabilidad ampl"
     ]
   ],
   "rural": [
@@ -1853,6 +1859,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-12",
       "Artículo 12. Criterios de valoración de los proyectos o"
+    ],
+    [
+      "BOE-A-2007-20785",
+      "title1",
+      "art-5",
+      "Artículo 5. Transporte por carretera."
     ]
   ],
   "ruct": [
@@ -2289,6 +2301,24 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title4",
       "art-15",
       "Artículo 15. De los derechos y obligaciones de los miem"
+    ],
+    [
+      "BOE-A-2008-1180",
+      "title3",
+      "art-14",
+      "Artículo 14. De los Vocales."
+    ],
+    [
+      "BOE-A-2008-747",
+      "title4",
+      "art-6",
+      "Artículo 6. Competencias de los árbitros."
+    ],
+    [
+      "BOE-A-2008-2",
+      "title3",
+      "art-12",
+      "Artículo 12. De los derechos y obligaciones de los miem"
     ]
   ],
   "rubrica": [
@@ -5053,6 +5083,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
       "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-70",
+      "Artículo 70. Impuesto sobre Bienes Inmuebles."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-93",
+      "Artículo 93. Participación de los municipios en los tri"
     ]
   ],
   "ruedas": [
@@ -6227,6 +6269,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title2",
       "art-58",
       "Artículo 58. Actuaciones protegidas."
+    ],
+    [
+      "BOE-A-2008-2486",
+      "title1",
+      "art-9",
+      "Artículo 9. Actividades de valorización de residuos de "
     ]
   ],
   "rumores": [
@@ -6819,6 +6867,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2008-516",
+      "title1",
+      "art-4",
+      "Artículo 4. Medidas generales de protección."
     ]
   ],
   "rumania": [

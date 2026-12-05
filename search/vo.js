@@ -11925,6 +11925,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title14",
       "art-468",
       "Artículo 468. Derecho de separación de los accionistas."
+    ],
+    [
+      "BOE-A-2008-1180",
+      "title3",
+      "art-14",
+      "Artículo 14. De los Vocales."
     ]
   ],
   "volviendo": [
@@ -17549,6 +17555,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title5",
       "art-21",
       "Artículo 21. Disposiciones generales sobre votaciones."
+    ],
+    [
+      "BOE-A-2008-747",
+      "title6",
+      "art-17",
+      "Artículo 17. Resolución."
+    ],
+    [
+      "BOE-A-2007-21501",
+      "title1",
+      "art-5",
+      "Artículo 5. Votación."
     ]
   ],
   "votarse": [

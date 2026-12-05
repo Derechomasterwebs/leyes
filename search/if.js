@@ -204,5 +204,13 @@ window.BOE_SEARCH_SHARDS["if"] = {
       "art-10",
       "Artículo 10. Puntos habilitados para los controles y pe"
     ]
+  ],
+  "ifla": [
+    [
+      "BOE-A-2008-2",
+      "title3",
+      "art-10",
+      "Artículo 10. De las comisiones técnicas de cooperación."
+    ]
   ]
 };

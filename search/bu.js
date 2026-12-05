@@ -6333,6 +6333,18 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title3",
       "art-16",
       "Artículo 16. Obligaciones de los Académicos Correspondi"
+    ],
+    [
+      "BOE-A-2008-1180",
+      "title3",
+      "art-22",
+      "Artículo 22. Del funcionamiento del Pleno y las Comisio"
+    ],
+    [
+      "BOE-A-2008-747",
+      "title4",
+      "art-7",
+      "Artículo 7. El Secretario de la Junta Arbitral."
     ]
   ],
   "bulto": [
@@ -7249,6 +7261,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-10",
       "Artículo 10. Beneficios fiscales para la isla de El Hie"
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title5",
+      "art-14",
+      "Artículo 14. Normas específicas de seguridad."
     ]
   ],
   "bursatil": [
@@ -8853,6 +8871,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title3",
       "art-12",
       "Artículo 12. Consulta de la edición electrónica del «Bo"
+    ],
+    [
+      "BOE-A-2008-2389",
+      "title4",
+      "art-14",
+      "Artículo 14. Acceso de los ciudadanos."
     ]
   ],
   "bursatiles": [
@@ -9277,6 +9301,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-7",
       "Artículo 7. Consecuencias de la aplicación indebida por"
+    ],
+    [
+      "BOE-A-2008-646",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "bucodental": [
@@ -9461,6 +9491,18 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-7",
       "Artículo 7. Gratuidad de las donaciones."
+    ],
+    [
+      "BOE-A-2008-899",
+      "title2",
+      "art-5",
+      "Artículo 5. Principios de la acción preventiva."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title3",
+      "art-37",
+      "Artículo 37. Promoción exterior."
     ]
   ],
   "buscaran": [
@@ -9639,6 +9681,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2008-2486",
+      "title1",
+      "art-13",
+      "Artículo 13. Utilización de residuos inertes en obras d"
     ]
   ],
   "busca": [
@@ -11509,6 +11557,14 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ]
+  ],
+  "bucear": [
+    [
+      "BOE-A-2008-516",
+      "title1",
+      "art-4",
+      "Artículo 4. Medidas generales de protección."
     ]
   ]
 };

@@ -631,6 +631,12 @@ window.BOE_SEARCH_SHARDS["py"] = {
       "title1",
       "art-5",
       "Artículo 5. Presentación de solicitudes."
+    ],
+    [
+      "BOE-A-2007-21916",
+      "title1",
+      "art-7",
+      "Artículo 7. Presentación de solicitudes."
     ]
   ],
   "pymes": [
@@ -1125,6 +1131,42 @@ window.BOE_SEARCH_SHARDS["py"] = {
       "title3",
       "art-25",
       "Artículo 25. Prelación de las ayudas."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title1",
+      "art-2",
+      "Artículo 2. De la aprobación de los estados de gastos e"
+    ],
+    [
+      "BOE-A-2007-19966",
+      "title1",
+      "art-1",
+      "Artículo 1. Aprobación del Plan General de Contabilidad"
+    ],
+    [
+      "BOE-A-2007-19966",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación del Plan General de Co"
+    ],
+    [
+      "BOE-A-2007-19966",
+      "title1",
+      "art-3",
+      "Artículo 3. Aplicación del Plan General de Contabilidad"
+    ],
+    [
+      "BOE-A-2007-19966",
+      "title1",
+      "art-4",
+      "Artículo 4. Criterios específicos aplicables por microe"
+    ],
+    [
+      "BOE-A-2007-19966",
+      "title1",
+      "art-5",
+      "Artículo 5. Entidades no mercantiles."
     ]
   ],
   "pygmaeus": [

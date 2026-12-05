@@ -1527,6 +1527,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-5",
       "Artículo 5. Ceremonial para recibir y despedir a la Ban"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-70",
+      "Artículo 70. Impuesto sobre Bienes Inmuebles."
     ]
   ],
   "oceanografia": [
@@ -1739,6 +1745,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-47",
       "Artículo 47. Operaciones de crédito autorizadas a Organ"
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title6",
+      "art-32",
+      "Artículo 32. Composición del Pleno."
     ]
   ],
   "ocasionados": [
@@ -4807,6 +4819,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-7",
       "Artículo 7. Cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2008-2486",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "ocasion": [
@@ -6853,6 +6871,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-6",
       "Artículo 6. Secretaría."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title4",
+      "art-46",
+      "Artículo 46. Reconocimiento de complementos para mínimo"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title4",
+      "art-47",
+      "Artículo 47. Reconocimiento de los complementos para la"
     ]
   ],
   "ocasione": [
@@ -7653,6 +7683,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-2",
       "Artículo 2. Financiación del Fondo para la Adquisición "
+    ],
+    [
+      "BOE-A-2008-5269",
+      "title2",
+      "art-9",
+      "Artículo 9. Accidentes."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title5",
+      "art-62",
+      "Artículo 62. Fondo de Garantía del Pago de Alimentos."
     ]
   ],
   "ocupabilidad": [
@@ -8155,6 +8197,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-10",
       "Artículo 10. La Subdirección General de Estadística e I"
+    ],
+    [
+      "BOE-A-2007-21493",
+      "title2",
+      "art-28",
+      "Artículo 28. Educación."
     ]
   ],
   "ocupaciones": [
@@ -12331,6 +12379,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-9",
       "Artículo 9. Toma de posesión de los Académicos de Númer"
+    ],
+    [
+      "BOE-A-2008-899",
+      "title3",
+      "art-22",
+      "Artículo 22. Estructura de los servicios de prevención."
     ]
   ],
   "ocupe": [
@@ -15931,6 +15985,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "articulo-octavo-modificacion-de-la-ley-38-1992-de-28-de-dici",
       "Artículo octavo. Modificación de la Ley 38/1992, de 28 "
+    ],
+    [
+      "BOE-A-2007-20910",
+      "title1",
+      "art-3",
+      "Artículo 3. Jubilación."
     ]
   ],
   "ocupen": [
@@ -19193,6 +19253,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-46",
+      "Artículo 46. Presentación de las solicitudes de exenció"
+    ],
+    [
+      "BOE-A-2008-2",
+      "title3",
+      "art-10",
+      "Artículo 10. De las comisiones técnicas de cooperación."
     ]
   ],
   "ocupando": [
@@ -19675,6 +19747,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2008-899",
+      "title2",
+      "art-15",
+      "Artículo 15. Medidas de protección de la maternidad."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-81",
+      "Artículo 81. Tasa por prestación de servicios y utiliza"
     ]
   ],
   "oculten": [
@@ -21731,6 +21815,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title8",
       "art-263",
       "Artículo 263. Auditor de cuentas."
+    ],
+    [
+      "BOE-A-2007-20910",
+      "title1",
+      "art-2",
+      "Artículo 2. Incapacidad permanente."
     ]
   ],
   "occitana": [
@@ -22473,6 +22563,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-104",
       "Artículo 104. Diversificación de riesgos."
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title4",
+      "art-12",
+      "Artículo 12. Tratamiento y reciclaje."
     ]
   ],
   "ocurrencia": [
@@ -23711,6 +23807,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-44",
       "Artículo 44. Casos en que las Juntas extraordinarias se"
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title3",
+      "art-25",
+      "Artículo 25. Ayudas selectivas para la producción de la"
     ]
   ],
   "ocasionan": [
@@ -24157,6 +24259,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-4",
       "Artículo 4. Ayudas excepcionales en materia de vivienda"
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title3",
+      "art-8",
+      "Artículo 8. Obligaciones del coordinador de seguridad."
     ]
   ],
   "ocuparen": [
@@ -24767,6 +24875,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-61",
       "Artículo 61. Financiación de la rehabilitación de vivie"
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title3",
+      "art-9",
+      "Artículo 9. Obligaciones de los patrones de las embarca"
     ]
   ],
   "ocasionadas": [
@@ -27095,6 +27209,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-52",
+      "Artículo 52. Deber de cooperación de los solicitantes d"
     ]
   ],
   "ocasionara": [
@@ -28105,6 +28225,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-43",
       "Artículo 43. Honores fúnebres al Heredero de la Corona."
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title3",
+      "art-9",
+      "Artículo 9. Obligaciones de los patrones de las embarca"
     ]
   ],
   "oceanografica": [
@@ -28173,6 +28299,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title3",
+      "art-5",
+      "Artículo 5. Clasificación de la cartografía oficial."
     ]
   ],
   "oceanos": [
@@ -28199,6 +28331,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-9",
       "Artículo 9. Definición del buen estado ambiental."
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title3",
+      "art-5",
+      "Artículo 5. Clasificación de la cartografía oficial."
     ]
   ],
   "ocurran": [
@@ -29961,6 +30099,14 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ]
+  ],
+  "ocdibase": [
+    [
+      "BOE-A-2008-5159",
+      "title3",
+      "art-7",
+      "Artículo 7. Propuesta de nivel de retribución de refere"
     ]
   ]
 };

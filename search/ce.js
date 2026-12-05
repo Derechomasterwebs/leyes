@@ -187,6 +187,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-14",
       "Artículo 14. Actividades subvencionables."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title3",
+      "art-31",
+      "Artículo 31. Ayudas para la participación en festivales"
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title3",
+      "art-32",
+      "Artículo 32. Ayudas para la organización de festivales "
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title3",
+      "art-37",
+      "Artículo 37. Promoción exterior."
     ]
   ],
   "ceuta": [
@@ -10477,6 +10495,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-2",
       "Artículo 2. Extinción del contrato de trabajo."
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-38",
+      "Artículo 38. Contenido de la resolución."
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-40",
+      "Artículo 40. Clases de medidas cautelares."
     ]
   ],
   "certificado": [
@@ -18375,6 +18405,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-20",
       "Artículo 20. Informe de maternidad."
+    ],
+    [
+      "BOE-A-2008-5269",
+      "title3",
+      "art-15",
+      "Artículo 15. Especificaciones particulares de las empre"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-114",
+      "Artículo 114. Fondo especial de financiación a favor de"
     ]
   ],
   "certificar": [
@@ -19687,6 +19729,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-5",
       "Artículo 5. Cupos de potencia."
+    ],
+    [
+      "BOE-A-2008-2",
+      "title3",
+      "art-11",
+      "Artículo 11. De la secretaría permanente."
     ]
   ],
   "cedidas": [
@@ -20193,6 +20241,54 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title8",
       "art-16",
       "Artículo 16. Condiciones de licenciamiento aplicables."
+    ],
+    [
+      "BOE-A-2008-5269",
+      "title2",
+      "art-13",
+      "Artículo 13. Proyecto de las líneas."
+    ],
+    [
+      "BOE-A-2008-5269",
+      "title3",
+      "art-15",
+      "Artículo 15. Especificaciones particulares de las empre"
+    ],
+    [
+      "BOE-A-2008-5269",
+      "title3",
+      "art-18",
+      "Artículo 18. Mantenimiento, verificaciones periódicas e"
+    ],
+    [
+      "BOE-A-2008-5269",
+      "title4",
+      "art-20",
+      "Artículo 20. Documentación, puesta en servicio y manten"
+    ],
+    [
+      "BOE-A-2008-5159",
+      "title3",
+      "art-7",
+      "Artículo 7. Propuesta de nivel de retribución de refere"
+    ],
+    [
+      "BOE-A-2008-5159",
+      "title4",
+      "art-9",
+      "Artículo 9. Extensión de las redes de distribución."
+    ],
+    [
+      "BOE-A-2008-5159",
+      "title4",
+      "art-10",
+      "Artículo 10. Retribución por acometidas."
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title2",
+      "art-5",
+      "Artículo 5. Cálculo del volumen de negocios."
     ]
   ],
   "celebrar": [
@@ -28371,6 +28467,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-105",
       "Artículo 105. Adjudicación."
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-68",
+      "Artículo 68. Vista oral."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-120",
+      "Artículo 120. Dotación Complementaria para la Financiac"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-121",
+      "Artículo 121. Dotación de Compensación de Insularidad."
     ]
   ],
   "cesar": [
@@ -34061,6 +34175,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones mínimas de las explotaciones po"
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "celebra": [
@@ -44003,6 +44123,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-31",
       "Artículo 31. Modificación de la Ley 44/2002, de 22 de n"
+    ],
+    [
+      "BOE-A-2007-21086",
+      "title2",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 2/1981, de 25 de mar"
     ]
   ],
   "cedula": [
@@ -45213,6 +45339,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-5",
       "Artículo 5. Efectos del coeficiente reductor."
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones de los capitanes marítimos."
     ]
   ],
   "cerramientos": [
@@ -45494,6 +45626,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
     ],
     [
       "BOE-A-2008-18993",
+      "title3",
+      "art-11",
+      "Artículo 11. Espacios y equipamientos."
+    ],
+    [
+      "BOE-A-2008-750",
+      "title3",
+      "art-11",
+      "Artículo 11. Espacios y equipamientos."
+    ],
+    [
+      "BOE-A-2008-646",
       "title3",
       "art-11",
       "Artículo 11. Espacios y equipamientos."
@@ -46219,6 +46363,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "articulo-octavo-modificacion-de-la-ley-38-1992-de-28-de-dici",
       "Artículo octavo. Modificación de la Ley 38/1992, de 28 "
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-89",
+      "Artículo 89. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-97",
+      "Artículo 97. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-117",
+      "Artículo 117. Garantía de financiación de los servicios"
     ]
   ],
   "ceremonias": [
@@ -49295,6 +49457,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-49",
       "Artículo 49. Situación protegida."
+    ],
+    [
+      "BOE-A-2007-21501",
+      "title1",
+      "art-5",
+      "Artículo 5. Votación."
     ]
   ],
   "centesima": [
@@ -50163,6 +50331,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-7",
       "Artículo 7. Régimen de funcionamiento."
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-16",
+      "Artículo 16. Coordinación con los Presidentes de los ór"
+    ],
+    [
+      "BOE-A-2008-2389",
+      "title4",
+      "art-16",
+      "Artículo 16. Convenios con otras Administraciones públi"
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones de los capitanes marítimos."
     ]
   ],
   "censal": [
@@ -51609,6 +51795,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-2",
       "Artículo 2. Composición."
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-41",
+      "Artículo 41. Adopción y régimen jurídico de las medidas"
+    ],
+    [
+      "BOE-A-2008-747",
+      "title4",
+      "art-5",
+      "Artículo 5. Nombramiento, cese y retribución de los árb"
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title6",
+      "art-32",
+      "Artículo 32. Composición del Pleno."
     ]
   ],
   "cervantes": [
@@ -51818,6 +52022,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
     ],
     [
       "BOE-A-2010-19703",
+      "title1",
+      "art-5",
+      "Artículo 5. De la cuenta de operaciones comerciales."
+    ],
+    [
+      "BOE-A-2007-22295",
       "title1",
       "art-5",
       "Artículo 5. De la cuenta de operaciones comerciales."
@@ -54117,6 +54327,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-10",
       "Artículo 10. Consejería delegada."
+    ],
+    [
+      "BOE-A-2008-2251",
+      "title3",
+      "art-9",
+      "Artículo 9. Cuantificación de las ayudas por costes sal"
     ]
   ],
   "centraran": [
@@ -54229,6 +54445,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-40",
       "Artículo 40. Convocatoria electoral y proceso de elecci"
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-21501",
+      "title1",
+      "art-3",
+      "Artículo 3. Solicitud del ejercicio del derecho de sufr"
     ]
   ],
   "cerebrales": [
@@ -54589,6 +54817,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-28",
       "Artículo 28. Control de la obligación de asegurarse."
+    ],
+    [
+      "BOE-A-2007-21086",
+      "title6",
+      "art-11",
+      "Artículo 11. Modificación de la Ley Hipotecaria de 8 de"
     ]
   ],
   "cercanas": [
@@ -55239,6 +55473,30 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-73",
       "Artículo 73. Canje de los permisos de conducción y de l"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title8",
+      "art-122",
+      "Artículo 122. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2007-20910",
+      "title1",
+      "art-2",
+      "Artículo 2. Incapacidad permanente."
+    ],
+    [
+      "BOE-A-2007-20910",
+      "title1",
+      "art-3",
+      "Artículo 3. Jubilación."
+    ],
+    [
+      "BOE-A-2007-20910",
+      "title1",
+      "art-5",
+      "Artículo 5. Muerte y supervivencia."
     ]
   ],
   "cercas": [
@@ -55669,6 +55927,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title10",
       "art-173",
       "Artículo 173. Regulación."
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title3",
+      "art-9",
+      "Artículo 9. Obligaciones de los patrones de las embarca"
     ]
   ],
   "cervezas": [
@@ -56301,6 +56565,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-24",
       "Artículo 24. Lugar de reparación."
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title5",
+      "art-15",
+      "Artículo 15. Disposiciones especiales para las pruebas "
     ]
   ],
   "cercarlo": [
@@ -57143,6 +57413,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-13",
       "Artículo 13. Estructura y contenido del manual del aero"
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title4",
+      "art-10",
+      "Artículo 10. Recogida de los residuos de pilas y acumul"
+    ],
+    [
+      "BOE-A-2007-21493",
+      "title2",
+      "art-23",
+      "Artículo 23. Infraestructuras, equipamientos y servicio"
     ]
   ],
   "cerramiento": [
@@ -57909,6 +58191,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-20",
       "Artículo 20. Servicios de emergencia aeronáuticos."
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title4",
+      "art-11",
+      "Artículo 11. Recogida de los residuos de pilas y acumul"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-74",
+      "Artículo 74. Tasas."
     ]
   ],
   "certificable": [
@@ -58437,6 +58731,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-19",
       "Artículo 19. De las deliberaciones."
+    ],
+    [
+      "BOE-A-2007-21501",
+      "title1",
+      "art-5",
+      "Artículo 5. Votación."
     ]
   ],
   "cesadas": [
@@ -59117,6 +59417,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "articulo-unico-valor-unitario-especifico-por-central-a-aplic",
       "Artículo único. Valor unitario específico por central a"
+    ],
+    [
+      "BOE-A-2007-22456",
+      "title1",
+      "articulo-unico-valor-unitario-especifico-por-central-a-aplic",
+      "Artículo único. Valor unitario específico por central a"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-74",
+      "Artículo 74. Tasas."
     ]
   ],
   "centralizando": [
@@ -59733,6 +60045,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "articulo-tercero",
       "Artículo tercero."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-74",
+      "Artículo 74. Tasas."
     ]
   ],
   "cediendo": [
@@ -60055,6 +60373,42 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-3",
       "Artículo 3. Naturaleza y régimen del medio marino."
+    ],
+    [
+      "BOE-A-2008-516",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2008-516",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-516",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2008-516",
+      "title1",
+      "art-4",
+      "Artículo 4. Medidas generales de protección."
+    ],
+    [
+      "BOE-A-2008-516",
+      "title1",
+      "art-5",
+      "Artículo 5. Medidas complementarias de protección."
+    ],
+    [
+      "BOE-A-2008-516",
+      "title1",
+      "art-6",
+      "Artículo 6. Labores de vigilancia, inspección y control"
     ]
   ],
   "cerbere": [
@@ -60809,6 +61163,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-10",
       "Artículo 10. Registro de Proyectos de Investigación."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-75",
+      "Artículo 75. Cuantificación de la tasa por reserva del "
     ]
   ],
   "certifican": [
@@ -61431,6 +61791,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-31",
       "Artículo 31. Requisitos de instalaciones de los centros"
+    ],
+    [
+      "BOE-A-2008-2486",
+      "title1",
+      "art-5",
+      "Artículo 5. Obligaciones del poseedor de residuos de co"
     ]
   ],
   "cerda": [
@@ -61899,6 +62265,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-3",
       "Artículo 3. Clasificación de las explotaciones de ganad"
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title3",
+      "art-31",
+      "Artículo 31. Ayudas para la participación en festivales"
     ]
   ],
   "cebados": [
@@ -62301,6 +62673,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-15",
       "Artículo 15. Correspondencia de los módulos profesional"
+    ],
+    [
+      "BOE-A-2008-750",
+      "title4",
+      "art-15",
+      "Artículo 15. Convalidaciones y exenciones."
     ]
   ],
   "censadas": [
@@ -62387,6 +62765,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-119",
       "Artículo 119. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-106",
+      "Artículo 106. Subvenciones a las Entidades locales por "
     ]
   ],
   "cerradura": [
@@ -63233,6 +63617,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2008-2486",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "cebra": [
@@ -67101,6 +67491,34 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-9",
       "Artículo 9. Inscripciones y marcado."
+    ]
+  ],
+  "cetaceo": [
+    [
+      "BOE-A-2008-516",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-516",
+      "title1",
+      "art-4",
+      "Artículo 4. Medidas generales de protección."
+    ],
+    [
+      "BOE-A-2008-516",
+      "title1",
+      "art-5",
+      "Artículo 5. Medidas complementarias de protección."
+    ]
+  ],
+  "cedulistas": [
+    [
+      "BOE-A-2007-21086",
+      "title2",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 2/1981, de 25 de mar"
     ]
   ]
 };

@@ -12189,6 +12189,18 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title2",
       "art-3",
       "Artículo 3. Referencias a la Ley del Patrimonio de las "
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-118",
+      "Artículo 118. Transferencias a Comunidades Autónomas co"
     ]
   ],
   "efectuara": [
@@ -23537,6 +23549,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title1",
       "art-7",
       "Artículo 7. Medidas de prevención contra la colisión."
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-15",
+      "Artículo 15. Colaboración con la Comisión Europea y con"
     ]
   ],
   "eficientes": [
@@ -24205,6 +24223,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title5",
       "art-19",
       "Artículo 19. Empresas de servicios energéticos."
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title4",
+      "art-13",
+      "Artículo 13. Medidas de prevención, de mejora del rendi"
     ]
   ],
   "efectuando": [
@@ -25185,6 +25209,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title3",
       "art-42",
       "Artículo 42. Reversión de los bienes y derechos."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-112",
+      "Artículo 112. Retenciones a practicar a las Entidades l"
     ]
   ],
   "efluente": [
@@ -25969,6 +25999,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title7",
       "art-106",
       "Artículo 106. Participación de los municipios en los tr"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-93",
+      "Artículo 93. Participación de los municipios en los tri"
     ]
   ],
   "efp": [
@@ -26083,6 +26119,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title15",
       "art-28-11",
       "Artículo 28. Dotaciones de agua para regadío."
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title2",
+      "art-6",
+      "Artículo 6. Valoración de las eficiencias económicas."
     ]
   ],
   "efimeras": [
@@ -26199,6 +26241,20 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title1",
       "art-6",
       "Artículo 6. Garantía de acceso a bordo a la copia del A"
+    ]
+  ],
+  "efemeride": [
+    [
+      "BOE-A-2008-2112",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title3",
+      "art-10",
+      "Artículo 10. Obligaciones de las personas embarcadas."
     ]
   ]
 };

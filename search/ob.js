@@ -17047,6 +17047,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-34",
       "Artículo 34. Cumplimiento de trámites por los inspeccio"
+    ],
+    [
+      "BOE-A-2007-21086",
+      "title3",
+      "art-4",
+      "Artículo 4. Régimen sancionador."
     ]
   ],
   "obstaculizacion": [
@@ -17681,6 +17687,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
       "Artículo único. Modificación del texto articulado de la"
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-62",
+      "Artículo 62. Procedimiento en la primera fase."
     ]
   ],
   "obligacion": [
@@ -27395,6 +27407,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-16",
       "Artículo 16. Tratamiento de los cadáveres no identifica"
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title4",
+      "art-19",
+      "Artículo 19. Efectos de la inscripción."
     ]
   ],
   "obran": [
@@ -30213,6 +30231,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title6",
+      "art-16",
+      "Artículo 16. Marcado e identificación de pilas, acumula"
     ]
   ],
   "observados": [
@@ -40225,6 +40249,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title7",
       "art-232",
       "Artículo 232. Acciones derivadas de la infracción del d"
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-56",
+      "Artículo 56. Forma y contenido de la notificación."
     ]
   ],
   "objetiva": [
@@ -42415,6 +42445,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-49-1960-de-21-de-jul",
       "Artículo tercero. Modificación de la Ley 49/1960, de 21"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-75",
+      "Artículo 75. Cuantificación de la tasa por reserva del "
     ]
   ],
   "observado": [
@@ -46305,6 +46341,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-7",
       "Artículo 7. Criterios objetivos de concesión de las ayu"
+    ],
+    [
+      "BOE-A-2007-21916",
+      "title1",
+      "art-6",
+      "Artículo 6. Criterios objetivos de otorgamiento de la s"
     ]
   ],
   "obtenerla": [
@@ -47487,6 +47529,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-8",
       "Artículo 8. Modificación del Reglamento del Impuesto so"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-75",
+      "Artículo 75. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title3",
+      "art-5",
+      "Artículo 5. Clasificación de la cartografía oficial."
     ]
   ],
   "observara": [
@@ -49965,6 +50019,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-5",
       "Artículo 5. Contenido de la solicitud."
+    ],
+    [
+      "BOE-A-2007-22438",
+      "title2",
+      "art-24",
+      "Artículo 24. Cooperación internacional de autoridades."
     ]
   ],
   "obstara": [
@@ -51967,6 +52027,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-1",
       "Artículo 1. Concesión de la nacionalidad española por c"
+    ],
+    [
+      "BOE-A-2007-22438",
+      "title2",
+      "art-26",
+      "Artículo 26. Requisitos para la validez en España de ad"
     ]
   ],
   "obligara": [
@@ -54487,6 +54553,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title6",
       "art-61",
       "Artículo 61. Solicitud de suspensión."
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title6",
+      "art-20",
+      "Artículo 20. Acuerdos Voluntarios."
     ]
   ],
   "obedecieren": [
@@ -56969,6 +57041,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title2",
+      "art-16",
+      "Artículo 16. Control de asistencia y rendimientos de la"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-75",
+      "Artículo 75. Cuantificación de la tasa por reserva del "
     ]
   ],
   "obrante": [
@@ -57301,6 +57385,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-16",
       "Artículo 16. Registro."
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-30",
+      "Artículo 30. Incorporación de información a un expedien"
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-50",
+      "Artículo 50. Presentación y tramitación de las solicitu"
     ]
   ],
   "objetivadas": [
@@ -57897,6 +57993,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-17",
       "Artículo 17. Actuaciones del organismo notificado."
+    ],
+    [
+      "BOE-A-2008-5269",
+      "title2",
+      "art-14",
+      "Artículo 14. Interrupción y alteración del servicio."
     ]
   ],
   "obtendria": [
@@ -58133,6 +58235,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title7",
       "art-106",
       "Artículo 106. Participación de los municipios en los tr"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-93",
+      "Artículo 93. Participación de los municipios en los tri"
     ]
   ],
   "obedeciere": [
@@ -60401,6 +60509,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-54",
       "Artículo 54. Limitaciones del buceo extractivo."
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title3",
+      "art-5",
+      "Artículo 5. Clasificación de la cartografía oficial."
     ]
   ],
   "objetivado": [
@@ -60913,6 +61027,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-15-2007-de-3-de-juli",
       "Artículo primero. Modificación de la Ley 15/2007, de 3 "
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-13",
+      "Artículo 13. . Facultades de inspección."
     ]
   ],
   "obligadamente": [

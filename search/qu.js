@@ -8983,6 +8983,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-2",
       "Artículo 2. Ayudas al comercio de Lorca."
+    ],
+    [
+      "BOE-A-2007-20910",
+      "title1",
+      "art-5",
+      "Artículo 5. Muerte y supervivencia."
     ]
   ],
   "quorum": [
@@ -9699,6 +9705,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-40",
       "Artículo 40. Adopción de acuerdos."
+    ],
+    [
+      "BOE-A-2008-2",
+      "title4",
+      "art-13",
+      "Artículo 13. Convocatorias."
     ]
   ],
   "quejas": [
@@ -16485,6 +16497,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-19",
       "Artículo 19. Modificación de la Ley 34/1998, de 7 de oc"
+    ],
+    [
+      "BOE-A-2008-5269",
+      "title3",
+      "art-15",
+      "Artículo 15. Especificaciones particulares de las empre"
     ]
   ],
   "quebrantos": [
@@ -18067,6 +18085,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-8",
       "Artículo 8. Factor de sostenibilidad del sistema de la "
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title5",
+      "art-62",
+      "Artículo 62. Fondo de Garantía del Pago de Alimentos."
     ]
   ],
   "quedo": [
@@ -18313,6 +18337,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title6",
       "art-77",
       "Artículo 77. Requisitos."
+    ],
+    [
+      "BOE-A-2008-2486",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "quimicos": [
@@ -20201,6 +20231,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-34",
       "Artículo 34. Cumplimiento de trámites por los inspeccio"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-112",
+      "Artículo 112. Retenciones a practicar a las Entidades l"
     ]
   ],
   "quaterdecies": [
@@ -20967,6 +21003,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-6",
       "Artículo 6. Procedimiento de inclusión en el Registro d"
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title4",
+      "art-19",
+      "Artículo 19. Efectos de la inscripción."
     ]
   ],
   "quisiera": [
@@ -23261,6 +23303,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-9",
       "Artículo 9. Caracterización del agente causante del dañ"
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title4",
+      "art-11",
+      "Artículo 11. Recogida de los residuos de pilas y acumul"
+    ],
+    [
+      "BOE-A-2008-646",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
     ]
   ],
   "quimico": [
@@ -24049,6 +24109,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-17",
       "Artículo 17. Significatividad del daño por referencia a"
+    ],
+    [
+      "BOE-A-2008-2486",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title6",
+      "art-16",
+      "Artículo 16. Marcado e identificación de pilas, acumula"
     ]
   ],
   "quiebra": [
@@ -24681,6 +24753,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title7",
       "art-106",
       "Artículo 106. Participación de los municipios en los tr"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-93",
+      "Artículo 93. Participación de los municipios en los tri"
     ]
   ],
   "quincena": [
@@ -26401,6 +26479,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title9",
       "art-310",
       "Artículo 310. Aumento incompleto en las sociedades de r"
+    ],
+    [
+      "BOE-A-2007-21086",
+      "title4",
+      "art-9",
+      "Artículo 9. Compensación por riesgo de tipo de interés."
     ]
   ],
   "quemar": [
@@ -27367,6 +27451,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title9",
       "art-48",
       "Artículo 48. Faltas disciplinarias graves."
+    ],
+    [
+      "BOE-A-2008-899",
+      "title2",
+      "art-7",
+      "Artículo 7. Información."
     ]
   ],
   "quitaran": [
@@ -28457,6 +28547,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title3",
+      "art-9",
+      "Artículo 9. Obligaciones de los patrones de las embarca"
     ]
   ],
   "queridos": [

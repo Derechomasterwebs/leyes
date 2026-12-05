@@ -853,6 +853,18 @@ window.BOE_SEARCH_SHARDS["iv"] = {
       "title1",
       "art-2",
       "Articulo 2. Márgenes y deducciones correspondientes a l"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-88",
+      "Artículo 88. Cesión de la recaudación líquida por IVA: "
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-96",
+      "Artículo 96. Cesión de la recaudación líquida por IVA: "
     ]
   ],
   "ive": [

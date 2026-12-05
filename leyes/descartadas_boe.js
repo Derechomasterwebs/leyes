@@ -2155,5 +2155,93 @@ window.BOE_DESCARTADAS = {
   "BOE-A-2008-9043": {
     "fechaAct": "20251219T114536Z",
     "motivo": "sin fecha informada"
+  },
+  "BOE-A-2008-5378": {
+    "fechaAct": "20251219T114522Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2008-4143": {
+    "fechaAct": "20251219T114512Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2008-4207": {
+    "fechaAct": "20251219T114512Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2008-4208": {
+    "fechaAct": "20251219T114512Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2008-4211": {
+    "fechaAct": "20251219T114512Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2008-4060": {
+    "fechaAct": "20251219T114509Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2008-3177": {
+    "fechaAct": "20251219T114501Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2008-2823": {
+    "fechaAct": "20251219T114500Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2008-2824": {
+    "fechaAct": "20251219T114500Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2008-2596": {
+    "fechaAct": "20251219T114459Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2008-1833": {
+    "fechaAct": "20251219T114452Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2008-1628": {
+    "fechaAct": "20251219T114451Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2008-1405": {
+    "fechaAct": "20251219T114448Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2008-980": {
+    "fechaAct": "20251219T114444Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2008-823": {
+    "fechaAct": "20251219T114442Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2008-519": {
+    "fechaAct": "20251219T114436Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2007-22528": {
+    "fechaAct": "20251219T112133Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2007-22533": {
+    "fechaAct": "20251219T112133Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2007-22293": {
+    "fechaAct": "20251219T112129Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2007-21092": {
+    "fechaAct": "20251219T112122Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2007-20783": {
+    "fechaAct": "20251219T112119Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2007-20275": {
+    "fechaAct": "20251219T112115Z",
+    "motivo": "sin fecha informada"
   }
 };

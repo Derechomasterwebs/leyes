@@ -2561,6 +2561,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title6",
       "art-23",
       "Artículo 23. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2007-21086",
+      "title3",
+      "art-4",
+      "Artículo 4. Régimen sancionador."
     ]
   ],
   "aisladamente": [
@@ -2893,6 +2899,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title1",
       "art-10",
       "Artículo 10. Acumulación y compatibilidad de las ayudas"
+    ],
+    [
+      "BOE-A-2007-21916",
+      "title1",
+      "art-11",
+      "Artículo 11. Compatibilidad de las subvenciones."
     ]
   ],
   "aislada": [
@@ -3765,6 +3777,18 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title2",
       "art-62",
       "Artículo 62. Financiación de la rehabilitación de vivie"
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title2",
+      "art-2",
+      "Artículo 2. Conductas excluidas del concepto de menor i"
+    ],
+    [
+      "BOE-A-2008-2486",
+      "title1",
+      "art-11",
+      "Artículo 11. Actividades de eliminación de residuos de "
     ]
   ],
   "aisladas": [
@@ -4313,6 +4337,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title2",
       "art-62",
       "Artículo 62. Financiación de la rehabilitación de vivie"
+    ],
+    [
+      "BOE-A-2008-2486",
+      "title1",
+      "art-11",
+      "Artículo 11. Actividades de eliminación de residuos de "
     ]
   ],
   "aislando": [
@@ -5987,6 +6017,14 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "aijn": [
+    [
+      "BOE-A-2007-21091",
+      "title1",
+      "art-4",
+      "Artículo 4. Criterios de autenticidad y calidad de los "
     ]
   ]
 };

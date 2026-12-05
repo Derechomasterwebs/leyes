@@ -10297,6 +10297,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title2",
       "art-52",
       "Artículo 52. Financiación de las actuaciones protegidas"
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title5",
+      "art-27",
+      "Artículo 27. Contenido de la Infraestructura Nacional d"
     ]
   ],
   "urbana": [
@@ -11721,6 +11727,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2008-2486",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "urbanas": [
@@ -12957,6 +12969,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title2",
       "art-20",
       "Artículo 20. Servicios de emergencia aeronáuticos."
+    ],
+    [
+      "BOE-A-2007-21493",
+      "title2",
+      "art-30",
+      "Artículo 30. Sanidad."
     ]
   ],
   "urbanizado": [
@@ -13277,6 +13295,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title7",
       "art-93",
       "Artículo 93. Subasta."
+    ],
+    [
+      "BOE-A-2008-5159",
+      "title4",
+      "art-9",
+      "Artículo 9. Extensión de las redes de distribución."
     ]
   ],
   "urbanizables": [
@@ -13891,6 +13915,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title6",
       "art-93",
       "Artículo 93. Tasas en materia de Telecomunicaciones."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-75",
+      "Artículo 75. Cuantificación de la tasa por reserva del "
     ]
   ],
   "urgell": [

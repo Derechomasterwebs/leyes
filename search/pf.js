@@ -45,6 +45,12 @@ window.BOE_SEARCH_SHARDS["pf"] = {
       "title7",
       "art-83",
       "Artículo 83. Determinación del Fondo Complementario de "
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-84",
+      "Artículo 84. Determinación del Fondo Complementario de "
     ]
   ],
   "pfanuali": [
@@ -197,6 +203,22 @@ window.BOE_SEARCH_SHARDS["pf"] = {
       "title1",
       "art-5",
       "Artículo 5. Precio final horario del sistema eléctrico "
+    ]
+  ],
+  "pfc2008m": [
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-84",
+      "Artículo 84. Determinación del Fondo Complementario de "
+    ]
+  ],
+  "pfc2007m": [
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-85",
+      "Artículo 85. Determinación de la participación total en"
     ]
   ]
 };

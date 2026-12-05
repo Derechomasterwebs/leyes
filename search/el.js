@@ -6743,6 +6743,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-11",
       "Artículo 11. Subdirección General de Tecnologías de la "
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-43",
+      "Artículo 43. Declaraciones de inaplicabilidad."
     ]
   ],
   "elaboracion": [
@@ -19561,6 +19567,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title8",
       "art-52",
       "Artículo 52. Alcance e interpretación de los derechos y"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-106",
+      "Artículo 106. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title3",
+      "art-8",
+      "Artículo 8. El Plan Cartográfico Nacional."
     ]
   ],
   "elaborada": [
@@ -20445,6 +20463,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-17",
       "Artículo 17. Beneficiarios y requisitos."
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title6",
+      "art-18",
+      "Artículo 18. Información a las Administraciones pública"
+    ],
+    [
+      "BOE-A-2008-747",
+      "title6",
+      "art-14",
+      "Artículo 14. Planteamiento del conflicto por falta de a"
+    ],
+    [
+      "BOE-A-2008-747",
+      "title6",
+      "art-17",
+      "Artículo 17. Resolución."
     ]
   ],
   "electronicas": [
@@ -27025,6 +27061,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
       "Artículo único. Modificación del texto articulado de la"
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title6",
+      "art-20",
+      "Artículo 20. Acuerdos Voluntarios."
     ]
   ],
   "elegiran": [
@@ -27459,6 +27501,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-46",
       "Artículo 46. Lista de personalidades independientes."
+    ],
+    [
+      "BOE-A-2008-2",
+      "title3",
+      "art-10",
+      "Artículo 10. De las comisiones técnicas de cooperación."
     ]
   ],
   "electorales": [
@@ -28735,6 +28783,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-35",
       "Artículo 35. Análisis de riesgos medioambientales secto"
+    ],
+    [
+      "BOE-A-2008-5269",
+      "title4",
+      "art-20",
+      "Artículo 20. Documentación, puesta en servicio y manten"
     ]
   ],
   "electoral": [
@@ -32855,6 +32909,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-23",
       "Artículo 23. Escrutinio general y actas de escrutinio y"
+    ],
+    [
+      "BOE-A-2007-21501",
+      "title1",
+      "art-3",
+      "Artículo 3. Solicitud del ejercicio del derecho de sufr"
+    ],
+    [
+      "BOE-A-2007-21501",
+      "title1",
+      "art-5",
+      "Artículo 5. Votación."
     ]
   ],
   "elige": [
@@ -36977,6 +37043,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-16",
       "Artículo 16. Formas de participación."
+    ],
+    [
+      "BOE-A-2007-22438",
+      "title2",
+      "art-16",
+      "Artículo 16. Competencia objetiva y territorial del órg"
     ]
   ],
   "eligen": [
@@ -40007,6 +40079,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-9",
       "Artículo 9. Evaluaciones para la renovación del comprom"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-74",
+      "Artículo 74. Tasas."
     ]
   ],
   "elevado": [
@@ -41947,6 +42025,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-15",
       "Artículo 15. Requisitos para ejercer la docencia en las"
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title3",
+      "art-9",
+      "Artículo 9. Obligaciones de los patrones de las embarca"
     ]
   ],
   "electrica": [
@@ -45225,6 +45309,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-26",
       "Artículo 26. Evaluaciones y proceso selectivo para el a"
+    ],
+    [
+      "BOE-A-2007-20910",
+      "title1",
+      "art-3",
+      "Artículo 3. Jubilación."
     ]
   ],
   "elevando": [
@@ -45467,6 +45557,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title9",
       "art-296",
       "Artículo 296. El acuerdo de aumento."
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-62",
+      "Artículo 62. Procedimiento en la primera fase."
     ]
   ],
   "electas": [
@@ -49745,6 +49841,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title7",
       "art-131",
       "Artículo 131. Fondos de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-119",
+      "Artículo 119. Fondos de Compensación Interterritorial."
     ]
   ],
   "elcano": [
@@ -50789,6 +50891,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title2",
+      "art-4",
+      "Artículo 4. Prohibiciones."
     ]
   ],
   "eliminado": [
@@ -51451,6 +51559,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-40",
       "Artículo 40. Relación de aprobados y aportación de docu"
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title3",
+      "art-33",
+      "Artículo 33. Pliego de concreción de hechos."
     ]
   ],
   "elimine": [
@@ -51883,6 +51997,36 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title6",
       "art-89",
       "Artículo 89. Tasa por prestación de servicios y utiliza"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-74",
+      "Artículo 74. Tasas."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-78",
+      "Artículo 78. Tasa de aproximación."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-79",
+      "Artículo 79. Tasa de aterrizaje."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-80",
+      "Artículo 80. Tasa de seguridad aeroportuaria."
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-81",
+      "Artículo 81. Tasa por prestación de servicios y utiliza"
     ]
   ],
   "electromagneticas": [
@@ -52891,6 +53035,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-22",
       "Artículo 22. Sujetos obligados al reporte de informació"
+    ],
+    [
+      "BOE-A-2008-5269",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "eliminaciones": [
@@ -53127,6 +53277,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2007-19966",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación del Plan General de Co"
     ]
   ],
   "elaboradoras": [
@@ -53277,6 +53433,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title7",
       "art-131",
       "Artículo 131."
+    ],
+    [
+      "BOE-A-2008-5159",
+      "title4",
+      "art-9",
+      "Artículo 9. Extensión de las redes de distribución."
     ]
   ],
   "electrotecnica": [
@@ -53359,6 +53521,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title6",
       "art-55",
       "Artículo 55. Autonomía local."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title2",
+      "art-5",
+      "Artículo 5. Nacionalidad de las obras cinematográficas "
     ]
   ],
   "electa": [
@@ -53977,6 +54145,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-17",
       "Artículo 17. Obstáculos a la resolubilidad de entidades"
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title6",
+      "art-16",
+      "Artículo 16. Marcado e identificación de pilas, acumula"
     ]
   ],
   "eludirlo": [
@@ -54243,6 +54417,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-8",
       "Artículo 8. Contenido de los proyectos."
+    ],
+    [
+      "BOE-A-2008-5269",
+      "title2",
+      "art-10",
+      "Artículo 10. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2008-5269",
+      "title2",
+      "art-13",
+      "Artículo 13. Proyecto de las líneas."
     ]
   ],
   "eleva": [

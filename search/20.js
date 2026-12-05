@@ -116,5 +116,21 @@ window.BOE_SEARCH_SHARDS["20"] = {
       "art-84",
       "Artículo 84. Determinación de la participación total en"
     ]
+  ],
+  "2008m": [
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-84",
+      "Artículo 84. Determinación del Fondo Complementario de "
+    ]
+  ],
+  "2007m": [
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-85",
+      "Artículo 85. Determinación de la participación total en"
+    ]
   ]
 };

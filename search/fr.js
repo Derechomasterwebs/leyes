@@ -2479,6 +2479,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-9",
       "Artículo 9. Obligaciones adicionales de servicio públic"
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title5",
+      "art-14",
+      "Artículo 14. Normas específicas de seguridad."
     ]
   ],
   "fresco": [
@@ -3777,6 +3783,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-6",
       "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2008-750",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
     ]
   ],
   "frontera": [
@@ -6141,6 +6153,24 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-14",
       "Artículo 14. Subsidiación de préstamos convenidos."
+    ],
+    [
+      "BOE-A-2008-2486",
+      "title1",
+      "art-5",
+      "Artículo 5. Obligaciones del poseedor de residuos de co"
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-2387",
+      "title6",
+      "art-18",
+      "Artículo 18. Información a las Administraciones pública"
     ]
   ],
   "fraccionada": [
@@ -7559,6 +7589,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-d",
       "Artículo cuarto. Modificación del texto refundido de la"
+    ],
+    [
+      "BOE-A-2008-3646",
+      "title2",
+      "art-2",
+      "Artículo 2. Conductas excluidas del concepto de menor i"
     ]
   ],
   "fraudes": [
@@ -12191,6 +12227,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-24",
       "Artículo 24. Lugar de reparación."
+    ],
+    [
+      "BOE-A-2007-21493",
+      "title2",
+      "art-23",
+      "Artículo 23. Infraestructuras, equipamientos y servicio"
     ]
   ],
   "frutas": [
@@ -14373,6 +14415,30 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-11",
       "Artículo 11. Libertad de expresión y de información."
+    ],
+    [
+      "BOE-A-2007-22439",
+      "title3",
+      "art-37",
+      "Artículo 37. Promoción exterior."
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title4",
+      "art-20",
+      "Artículo 20. Delimitaciones territoriales."
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title4",
+      "art-21",
+      "Artículo 21. Organización de la información sobre Delim"
+    ],
+    [
+      "BOE-A-2007-20556",
+      "title4",
+      "art-22",
+      "Artículo 22. Procedimiento de inscripción de las Delimi"
     ]
   ],
   "fronterizo": [
@@ -16195,6 +16261,24 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-2",
       "Artículo 2. Determinación de los pagos fraccionados a c"
+    ],
+    [
+      "BOE-A-2008-2251",
+      "title3",
+      "art-8",
+      "Artículo 8. Cuantificación de las ayudas de los gastos "
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-87",
+      "Artículo 87. Cesión de rendimientos recaudatorios del I"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title7",
+      "art-95",
+      "Artículo 95. Cesión de rendimientos recaudatorios del I"
     ]
   ],
   "frustrado": [
@@ -16769,6 +16853,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-3",
       "Artículo 3. Plazo para efectuar el pago fraccionado del"
+    ],
+    [
+      "BOE-A-2007-22295",
+      "title6",
+      "art-69",
+      "Artículo 69. Pago fraccionado del Impuesto sobre Socied"
     ]
   ],
   "franjas": [
@@ -23103,6 +23193,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-3",
       "Artículo 3. Documentación exigible."
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title3",
+      "art-8",
+      "Artículo 8. Obligaciones del coordinador de seguridad."
+    ],
+    [
+      "BOE-A-2008-2112",
+      "title3",
+      "art-9",
+      "Artículo 9. Obligaciones de los patrones de las embarca"
     ]
   ],
   "fraccione": [
